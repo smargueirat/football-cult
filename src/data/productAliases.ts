@@ -10,6 +10,17 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-11-28: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "chequia-retro-202425-away": "chequia-retro-202223-away",
+  "braga-home-202526": "braga-home-202627",
+  "galatasaray-third-202526": "galatasaray-retro-202021-third",
+  "nashvillesc-retro-202425-away": "nashvillesc-retro-2023-away",
+  "werderbremen-retro-201314-away": "werderbremen-retro-201112-away",
+  "francia-retro-2004-away": "francia-retro-2006-away",
+  "intermilan-retro-2002-home": "intermilan-retro-200304-home",
+  "wydad-away-202526": "wydad-retro-2009-away",
+  "celtic-retro-200809-away": "celtic-retro-200910-away",
   // 2026-11-28: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
   "millwall-retro-2007-away": "millwall-retro-200708-away",
@@ -599,7 +610,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "venezia-retro-202122-home": "venezia-retro-202223-home",
   "honduras-retro-2010-away": "honduras-retro-202425-away",
-  "galatasaray-third-202627": "galatasaray-third-202526",
+  "galatasaray-third-202627": "galatasaray-retro-202021-third",
   "fcingolstadt-retro-202425-home": "fcingolstadt-retro-2015-home",
   "guatemala-retro-201920-away": "guatemala-retro-201718-away",
   "schalke04-home-202627": "schalke04-home-202526",
@@ -1122,7 +1133,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "genoa-home-2026": "genoa-home-202526",
   "genoa-third-2026": "genoa-third-202526",
   "galatasaray-home-2026": "galatasaray-home-202627",
-  "galatasaray-third-2026": "galatasaray-third-202526",
+  "galatasaray-third-2026": "galatasaray-retro-202021-third",
   "napoli-third-2026": "napoli-third-202526",
   "rangers-third-2025": "rangers-third-202526",
   "stuttgart-home-2026": "stuttgart-home-202526",
@@ -1442,7 +1453,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "honduras-retro-2019-away": "honduras-retro-202425-away",
   "hellasverona-retro-2020-third": "hellasverona-retro-202021-third",
   "burnley-retro-2023-third": "burnley-retro-202324-third",
-  "celtic-retro-2008-away": "celtic-retro-200809-away",
+  "celtic-retro-2008-away": "celtic-retro-200910-away",
   "napoli-retro-2009-away": "napoli-retro-200910-away",
   "newcastle-retro-2000-away": "newcastle-retro-200001-away",
   "arsenal-retro-2023-home": "arsenal-retro-202324-home",
