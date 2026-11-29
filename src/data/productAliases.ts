@@ -10,6 +10,10 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-11-29: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "portugal-retro-2010-home": "portugal-retro-201213-home",
+  "juventus-retro-201516-third": "juventus-retro-201718-third",
   // 2026-11-29: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
   "fcingolstadt-retro-2015-home": "fcingolstadt-retro-201516-home",
@@ -483,7 +487,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "riverplate-retro-200506-away": "riverplate-retro-2004-away",
   "ghana-retro-200809-home": "ghana-retro-201011-home",
   "psg-retro-2017-home": "psg-retro-201718-home",
-  "juventus-retro-2016-third": "juventus-retro-201516-third",
+  "juventus-retro-2016-third": "juventus-retro-201718-third",
   "brasil-retro-2011-home": "brasil-retro-201213-home",
   "juventus-retro-202223-prematch": "juventus-retro-202324-prematch",
   "mexico-retro-2006-away": "mexico-retro-200809-away",
@@ -930,7 +934,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "romania-retro-202425-home": "romania-home-202526",
   "manutd-retro-198688-third": "manutd-retro-199496-third",
   "napoli-retro-199596-away": "napoli-retro-199697-away",
-  "chequia-retro-2024-away": "chequia-away-2026",
+  "chequia-retro-2024-away": "chequia-retro-202223-away",
   "nyredbulls-retro-201718-home": "nyredbulls-retro-2017-home",
   "venezuela-retro-202324-home": "venezuela-retro-2024-home",
   "tailandia-home-2026": "tailandia-retro-2010-home",
@@ -1733,7 +1737,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "chelsea-retro-2021-away": "chelsea-retro-202122-away",
   "everton-retro-2023-home": "everton-retro-202324-home",
   "juventus-retro-2024-home": "juventus-retro-202425-home",
-  "juventus-retro-2015-third": "juventus-retro-201516-third",
+  "juventus-retro-2015-third": "juventus-retro-201718-third",
   "leeds-retro-2014-away": "leeds-retro-201415-away",
   "mancity-retro-2021-home": "mancity-retro-202122-home",
   "manutd-retro-2023-third": "manutd-retro-202324-third-mens",
