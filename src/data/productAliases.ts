@@ -10,6 +10,11 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-11-29: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
+  // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
+  "fcingolstadt-retro-2015-home": "fcingolstadt-retro-201516-home",
+  "prestonnorthend-retro-2023-home": "prestonnorthend-retro-202324-home",
+  "fcingolstadt-retro-2016-away": "fcingolstadt-retro-201617-away",
   // 2026-11-28: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "chequia-retro-202425-away": "chequia-retro-202223-away",
@@ -611,7 +616,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "venezia-retro-202122-home": "venezia-retro-202223-home",
   "honduras-retro-2010-away": "honduras-retro-202425-away",
   "galatasaray-third-202627": "galatasaray-retro-202021-third",
-  "fcingolstadt-retro-202425-home": "fcingolstadt-retro-2015-home",
+  "fcingolstadt-retro-202425-home": "fcingolstadt-retro-201516-home",
   "guatemala-retro-201920-away": "guatemala-retro-201718-away",
   "schalke04-home-202627": "schalke04-home-202526",
   "eslovaquia-retro-201516-home": "eslovaquia-retro-2014-home",
@@ -682,7 +687,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "panama-retro-2018-home": "panama-retro-201516-home",
   "nyredbulls-retro-2024-home": "nyredbulls-retro-202425-home",
   "leverkusen-retro-2004-home": "leverkusen-retro-199900-home",
-  "prestonnorthend-retro-202425-home": "prestonnorthend-retro-2023-home",
+  "prestonnorthend-retro-202425-home": "prestonnorthend-retro-202324-home",
   "nuevazelanda-retro-2023-away": "nuevazelanda-away-2026",
   "fenerbahce-away-202627": "fenerbahce-away-202526",
   "clubamerica-retro-2005-home": "clubamerica-retro-2004-home",
