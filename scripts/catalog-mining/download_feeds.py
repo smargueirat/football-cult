@@ -76,6 +76,11 @@ def lines(path):
     return n
 
 
+# Las partes 2 y 3 de Sport Is Good FR (fid 119715/119717) no traen delivery_cost; la parte 1
+# dice 7,99 en el 99,8 % de sus filas de fútbol (2026-11-30), sin un umbral de envío gratis claro.
+SHIP = {"61919": "7.99"}
+
+
 def to_google(src, dst):
     """Feed estándar de Awin (cabecera aw_product_id...) -> esquema Google del feed darwin."""
     with open(src, newline="", encoding="utf-8-sig") as f, open(dst, "w", newline="", encoding="utf-8-sig") as g:
@@ -113,7 +118,7 @@ def to_google(src, dst):
                 "in_stock" if r["in_stock"] == "1" else "out_of_stock",
                 f"{was} {cur}", f"{now} {cur}" if was != now else "", "new", r["colour"],
                 r["custom_2"].lower(), r["custom_1"], r["parent_product_id"],
-                f"FR:::{r['delivery_cost']} {cur}" if r["delivery_cost"] else ""])
+                f"FR:::{ship} {cur}" if (ship := r["delivery_cost"] or SHIP.get(r["merchant_id"])) else ""])
 
 
 def impact_to_google(src, dst):
@@ -140,17 +145,30 @@ def download(name, url):
     dst = os.path.join(FEED_DIR, f"{name}.csv")
     tmp = dst + ".tmp"
     try:
-        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"})
-        with urllib.request.urlopen(req, timeout=300) as r, open(tmp + ".raw", "wb") as f:
-            shutil.copyfileobj(r, f, 1 << 20)
-        if open(tmp + ".raw", "rb").read(2) == b"\x1f\x8b":
-            # gzip.open lee los gzip de varios miembros (Awin los manda así) y
-            # lanza EOFError si el archivo viene cortado.
-            with gzip.open(tmp + ".raw") as g, open(tmp, "wb") as f:
-                shutil.copyfileobj(g, f, 1 << 20)
-            os.remove(tmp + ".raw")
-        else:
-            os.replace(tmp + ".raw", tmp)
+        # Varias URLs separadas por espacio = un feed partido en trozos con la misma cabecera
+        # (Sport Is Good FR desde 2026-11: fid 87833/119715/119717, ~950k filas cada uno,
+        # sin productos repetidos entre partes). Se pegan en un solo <NOMBRE>.csv.
+        head0 = None
+        with open(tmp, "w+b") as out:
+            for part in url.split():
+                req = urllib.request.Request(part, headers={"User-Agent": "Mozilla/5.0"})
+                with urllib.request.urlopen(req, timeout=900) as r, open(tmp + ".raw", "wb") as f:  # Awin tarda en generar un feed grande
+                    shutil.copyfileobj(r, f, 1 << 20)
+                gz = open(tmp + ".raw", "rb").read(2) == b"\x1f\x8b"
+                # gzip.open lee los gzip de varios miembros (Awin los manda así) y
+                # lanza EOFError si el archivo viene cortado.
+                with (gzip.open(tmp + ".raw") if gz else open(tmp + ".raw", "rb")) as g:
+                    h = g.readline()
+                    if head0 is None:
+                        head0 = h
+                        out.write(h)
+                    elif h != head0:
+                        raise ValueError(f"parte con otra cabecera: {h[:60]!r}")
+                    shutil.copyfileobj(g, out, 1 << 20)
+                out.seek(-1, 2)
+                if out.read(1) != b"\n":  # la parte siguiente no puede pegarse a la última fila
+                    out.write(b"\n")
+                os.remove(tmp + ".raw")
         head = open(tmp, encoding="utf-8", errors="replace").readline()
         if name in GOOGLE and "aw_product_id" in head:
             to_google(tmp, tmp + ".raw")
