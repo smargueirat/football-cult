@@ -515,49 +515,6 @@ const minedBallProductsChunk1: BallProduct[] = [
     ],
   },
   {
-    id: "adidas-balones-de-futbol-adidas-fifa-world-cup-26tm-trionda-league-blanco",
-    brand: "Adidas",
-    model: "Ballon de football adidas FIFA World Cup 26™ Trionda League - Blanc",
-    colour: "Blanc",
-    offers: [
-      {
-        store: "FootStoreFR",
-        price: 40.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjd8030-ballon-de-football-adidas-fifa-world-cup-26tm-trionda-league-white-royblu-solblu-powred",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jd8030_white-royblu-solblu-powred_1.webp",
-        sizes: ["5"],
-      },
-      {
-        store: "AdidasCO",
-        price: 119970.0,
-        shipping: 0,
-        currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=42666148120&a=3013769&m=79924",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F003fe4f765104f48944e88b35da0047b_9366%2FBalon_Trionda_League_Copa_Mundial_de_la_FIFA_26tm_Blanco_JD8030_01_00_standard.jpg&feedId=95017&k=b5c06d1171444d24df907ee96385b9ce5a7ed68f",
-        sizes: ["4", "5"],
-      },
-    ],
-  },
-  {
-    id: "adidas-ballon-de-football-adidas-major-league-soccer-26-club-bleu",
-    brand: "Adidas",
-    model: "Ballon de football adidas Major League Soccer 26 Club - Bleu",
-    colour: "Bleu",
-    offers: [
-      {
-        store: "FootStoreFR",
-        price: 25.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw1324-ballon-de-football-adidas-major-league-soccer-26-club-hirblu-green-orange-yellow",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jw1324_1_hardware_photography_front_center_view_white.webp",
-        sizes: ["5"],
-      },
-    ],
-  },
-  {
     id: "adidas-balones-de-futbol-adidas-tiro-club-blanc",
     brand: "Adidas",
     model: "Ballon de football adidas Tiro Club - Blanc",
@@ -577,23 +534,6 @@ const minedBallProductsChunk1: BallProduct[] = [
           { size: "4", price: 22.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred" },
           { size: "5", price: 15.92, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred" },
         ],
-      },
-    ],
-  },
-  {
-    id: "adidas-balones-de-futbol-adidas-uefa-champions-league-foil-multicolor",
-    brand: "Adidas",
-    model: "Ballon de football adidas UEFA Champions League Foil - Multicolore",
-    colour: "Multicolore",
-    offers: [
-      {
-        store: "FootStoreFR",
-        price: 35.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjp1549-ballon-de-football-adidas-uefa-champions-league-foil-multco-dkblue-panton-white",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jp1549_multco-dkblue-panton-white_1.webp",
-        sizes: ["4"],
       },
     ],
   },
@@ -620,6 +560,32 @@ const minedBallProductsChunk1: BallProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fin9372-ballon-de-football-de-club-adidas-euro-2024-white-solred-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_in9372_2_hardware_photography_back_center_view_white.webp",
         sizes: ["5"],
+      },
+    ],
+  },
+  {
+    id: "adidas-ballon-de-football-italie-2024-bleu",
+    brand: "Adidas",
+    model: "Ballon de football Italie 2024 - Bleu",
+    colour: "Bleu",
+    offers: [
+      {
+        store: "FootStoreFR",
+        price: 19.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiw6440-ballon-de-football-italie-2024-blue-royblu-white-panton-taille-mini",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_iw6440_blue-royblu-white-panton_1.webp",
+        sizes: ["mini"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 19.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fiw6440-ballon-de-football-italie-2024-blue-royblu-white-panton-taille-mini",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_iw6440_blue-royblu-white-panton_1.webp",
+        sizes: ["mini"],
       },
     ],
   },
@@ -828,6 +794,24 @@ const minedBallProductsChunk1: BallProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fballon-real-madrid-club-domicile-blanc-vert-ke5125%3Fvariant%3D54365464068437",
         imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/ballon-real-madrid-club-domicile-blanc-vert-ke5125-1.avif?v=1789652618",
         sizes: [],
+      },
+      {
+        store: "FootStoreES",
+        price: 23.0,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45145695438&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ke5125_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=73db30e14a344282e6f6dab48ec3ec7ccf3cfdd8",
+        sizes: ["Talla 5"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 24.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke5125-ballon-de-football-domicile-real-madrid-club-2026-27-white-aurivy-taille-5",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_ke5125_1_hardware_photography_front_center_view_white.webp",
+        sizes: ["5"],
       },
       {
         store: "AdidasCL",
@@ -1240,23 +1224,6 @@ const minedBallProductsChunk1: BallProduct[] = [
     ],
   },
   {
-    id: "adidas-balon-adidas-club-local-real-madrid-blanco",
-    brand: "Adidas",
-    model: "Balón adidas Club Local Real Madrid - Blanco",
-    colour: "Blanco",
-    offers: [
-      {
-        store: "AdidasCO",
-        price: 109950.0,
-        shipping: 0,
-        currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=46620036023&a=3013769&m=79924",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fb5cea0d47f97438586409022eeb649bb_9366%2FBalon_Club_Local_Real_Madrid_Blanco_KX4250_01_00_standard.jpg&feedId=95017&k=16dd998a50a7d9cd5eafb06645eb1112071a6b42",
-        sizes: ["4", "5"],
-      },
-    ],
-  },
-  {
     id: "adidas-balones-de-futbol-adidas-club-uefa-champions-league-2026-27-jaune",
     brand: "Adidas",
     model: "Balón adidas Club UEFA Champions League 26/27 - Violeta",
@@ -1352,32 +1319,30 @@ const minedBallProductsChunk1: BallProduct[] = [
       },
       {
         store: "FootStoreES",
-        price: 16.25,
+        price: 17.56,
         priceMax: 19.3,
         shipping: 9.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42663844304&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=42663844302&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jd8028_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=0ca0def682d2fb3424fd89c8251f616b00f0892d",
-        sizes: ["Talla 3", "Talla 4", "Talla 5"],
+        sizes: ["Talla 3", "Talla 4"],
         sizePrices: [
           { size: "Talla 3", price: 17.56, url: "https://www.awin1.com/pclick.php?p=42663844302&a=3013769&m=65912" },
           { size: "Talla 4", price: 19.3, url: "https://www.awin1.com/pclick.php?p=42663844303&a=3013769&m=65912" },
-          { size: "Talla 5", price: 16.25, url: "https://www.awin1.com/pclick.php?p=42663844304&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 16.25,
+        price: 16.88,
         priceMax: 18.65,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjd8028-ballon-de-football-adidas-coupe-du-monde-2026-trionda-club-white-vivred-globlu-green",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jd8028_1_hardware_photography_front_center_view_white.webp",
-        sizes: ["3", "4", "5"],
+        sizes: ["3", "4"],
         sizePrices: [
           { size: "3", price: 16.88, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjd8028-ballon-de-football-adidas-coupe-du-monde-2026-trionda-club-white-vivred-globlu-green" },
           { size: "4", price: 18.65, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjd8028-ballon-de-football-adidas-coupe-du-monde-2026-trionda-club-white-vivred-globlu-green" },
-          { size: "5", price: 16.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjd8028-ballon-de-football-adidas-coupe-du-monde-2026-trionda-club-white-vivred-globlu-green" },
         ],
       },
       {
@@ -1560,15 +1525,6 @@ const minedBallProductsChunk1: BallProduct[] = [
         sizes: ["5"],
       },
       {
-        store: "ForumSport",
-        price: 95.54,
-        shipping: 3.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249372941&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001090377-00-P-X-20250930112633.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzg1M3xpbWFnZS9qcGVnfGFHWTFMMmd3Tmk4eE16SXhOVFk0TWpReU9EazFPQzl0WldScFlYTmZNVEF3TVRBNU1ETTNOMTh3TUY5UVgxZ3RNakF5TlRBNU16QXhNVEkyTXpNdWFuQm58MGNmMWZkM2YwZTZhMjY0NzcxNDU4NDkyMmI5NDQxOTRjN2FlYjM4ZWE1YTUzNDJmYjA4OWYzZmIzMjM4NzI4Mw&feedId=58083&k=f1e9a07ddb89c6973618f7f9d9b50c992c4c6379",
-        sizes: ["5"],
-      },
-      {
         store: "AdidasCL",
         price: 73990.0,
         shipping: 0,
@@ -1584,6 +1540,15 @@ const minedBallProductsChunk1: BallProduct[] = [
         currency: "MXN",
         url: "https://www.awin1.com/pclick.php?p=46682703275&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F85b5779aefa848be98681d87e1e3d75c_faec%2FBalon_Trionda_Pro_Copa_Mundial_de_la_FIFA_26tm_Blanco_JD8021_db01_00_standard.tiff.jpg&feedId=95013&k=92c9f32e5fed3407be11f95fadc822f180fac663",
+        sizes: ["5"],
+      },
+      {
+        store: "ForumSport",
+        price: 95.54,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46249372941&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001090377-00-P-X-20250930112633.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzg1M3xpbWFnZS9qcGVnfGFHWTFMMmd3Tmk4eE16SXhOVFk0TWpReU9EazFPQzl0WldScFlYTmZNVEF3TVRBNU1ETTNOMTh3TUY5UVgxZ3RNakF5TlRBNU16QXhNVEkyTXpNdWFuQm58MGNmMWZkM2YwZTZhMjY0NzcxNDU4NDkyMmI5NDQxOTRjN2FlYjM4ZWE1YTUzNDJmYjA4OWYzZmIzMjM4NzI4Mw&feedId=58083&k=f1e9a07ddb89c6973618f7f9d9b50c992c4c6379",
         sizes: ["5"],
       },
       {
@@ -1811,12 +1776,11 @@ const minedBallProductsChunk1: BallProduct[] = [
         priceMax: 18.0,
         shipping: 9.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46255309956&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=46163844448&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-jw4011-black-pink-6a444d57e47a9-1.webp&feedId=89032&k=a15ed66411a3b6662db5ed2a7bc7135f6e8eba36",
-        sizes: ["Talla 3", "Talla 4", "Talla 5"],
+        sizes: ["Talla 3", "Talla 5"],
         sizePrices: [
           { size: "Talla 3", price: 18.0, url: "https://www.awin1.com/pclick.php?p=46255331261&a=3013769&m=65912" },
-          { size: "Talla 4", price: 13.11, url: "https://www.awin1.com/pclick.php?p=46255309956&a=3013769&m=65912" },
           { size: "Talla 5", price: 13.11, url: "https://www.awin1.com/pclick.php?p=46163844448&a=3013769&m=65912" },
         ],
       },
@@ -1828,29 +1792,28 @@ const minedBallProductsChunk1: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw4011-ballon-de-football-adidas-epp-club-black-pink",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-jw4011-black-pink-6a444d57e47a9-1.webp",
-        sizes: ["3", "4", "5"],
+        sizes: ["3", "5"],
         sizePrices: [
           { size: "3", price: 19.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw4011-ballon-de-football-adidas-epp-club-black-pink" },
-          { size: "4", price: 12.46, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw4011-ballon-de-football-adidas-epp-club-black-pink" },
           { size: "5", price: 12.46, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw4011-ballon-de-football-adidas-epp-club-black-pink" },
         ],
       },
     ],
   },
   {
-    id: "adidas-espana-mundial-2026-pro-blanco",
+    id: "adidas-balon-euro-femenina-2025-club-blanco",
     brand: "Adidas",
-    model: "Balón Adidas Espana Mundial 2026 Pro - Blanco",
+    model: "Balón adidas EURO Femenina 2025 Club - Blanco (JH1267)",
     colour: "Blanco",
     offers: [
       {
-        store: "ForumSport",
-        price: 104.99,
-        shipping: 3.99,
+        store: "AdidasES",
+        price: 25.0,
+        shipping: 4.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249379743&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001121161-00-P-X-20260408121617.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTg0N3xpbWFnZS9qcGVnfGFEUTFMMmd4Tnk4eE16WTROVFF5T1RJek9UZ3pPQzl0WldScFlYTmZNVEF3TVRFeU1URTJNVjh3TUY5UVgxZ3RNakF5TmpBME1EZ3hNakUyTVRjdWFuQm58YTIzMjJjMzA5Nzc2MGE0NzQ3MDc0MTg3ZDM0NjhjM2QzMTdlMmVlZjNmODdlY2I2NjA2ZGIyYjU3OTU3ZGFjOA&feedId=58083&k=d3211eba75f8b013278517cf696fed3d24902112",
-        sizes: ["5"],
+        url: "https://www.awin1.com/pclick.php?p=42382382014&a=3013769&m=77008",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F397280e164124c53bbe5b57ddce2cc53_9366%2FBalon_EURO_Femenina_2025_Club_Blanco_JH1267_01_00_standard.jpg&feedId=92152&k=b43688f4a4d93c2043f6d60a62a17386a8c1370f",
+        sizes: ["3"],
       },
     ],
   },
@@ -2428,7 +2391,7 @@ const minedBallProductsChunk1: BallProduct[] = [
       },
       {
         store: "PlanetFoot",
-        price: 22.49,
+        price: 20.49,
         shipping: 5.95,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fballon-exterieur-real-madrid-club-2026-27-taille-5-vert-ivoire-ke5123%3Fvariant%3D54556888793429",
@@ -2484,9 +2447,9 @@ const minedBallProductsChunk1: BallProduct[] = [
         price: 14.84,
         shipping: 9.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39158357366&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=39158357367&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_it6382_luclem-black_1.webp&feedId=89032&k=28e88c4671f6362319adeadac65e21fde2125513",
-        sizes: ["Talla 4", "Talla 5"],
+        sizes: ["Talla 5"],
       },
       {
         store: "FootStoreFR",
@@ -2495,7 +2458,7 @@ const minedBallProductsChunk1: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fit6382-ballon-de-football-adidas-starlancer-club-luclem-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_it6382_luclem-black_1.webp",
-        sizes: ["4", "5"],
+        sizes: ["5"],
       },
       {
         store: "AdidasMX",
@@ -3061,7 +3024,7 @@ const minedBallProductsChunk1: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44905097001&a=3013769&m=77008",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F8ad9a5f67b6f49d781aed8757001a848_9366%2FBALON_TIRO_LEAGUE_Blanco_KA5262_01_00_standard.jpg&feedId=92152&k=02b0b321bf5d10a67249aeb4ede7467130cb32f0",
-        sizes: ["4"],
+        sizes: ["4", "5"],
       },
       {
         store: "FootStoreES",
@@ -3103,7 +3066,7 @@ const minedBallProductsChunk1: BallProduct[] = [
   {
     id: "adidas-balon-adidas-tiro-league-thermally-bonded-blanco",
     brand: "Adidas",
-    model: "Balón adidas Tiro League Thermally Bonded - Blanco",
+    model: "Balón adidas Tiro League Thermally Bonded - Blanco (HT2429)",
     colour: "Blanco",
     offers: [
       {
@@ -3120,7 +3083,7 @@ const minedBallProductsChunk1: BallProduct[] = [
   {
     id: "adidas-balon-tiro-league-thermally-bonded-blanco",
     brand: "Adidas",
-    model: "Balón adidas Tiro League Thermally Bonded - Blanco (HZ1294)",
+    model: "Balón adidas Tiro League Thermally Bonded - Blanco",
     colour: "Blanco",
     offers: [
       {
@@ -3222,6 +3185,23 @@ const minedBallProductsChunk1: BallProduct[] = [
     ],
   },
   {
+    id: "adidas-balon-adidas-trionda-club-visitante-seleccion-nacional-de-mexico-blanco",
+    brand: "Adidas",
+    model: "Balón adidas Trionda Club Visitante Selección Nacional de México - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "AdidasMX",
+        price: 454.0,
+        shipping: 0,
+        currency: "MXN",
+        url: "https://www.awin1.com/pclick.php?p=44828513706&a=3013769&m=79918",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F484617879b4e42dcb585b9ec1d5edc74_9366%2FBalon_Trionda_Club_Visitante_Seleccion_Nacional_de_Mexico_Blanco_JY0308_01_00_standard.jpg&feedId=95013&k=ac83300d87b7be7371fcff1180c4923254c41be7",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
     id: "adidas-balon-adidas-trionda-league-finals-copa-mundial-de-la-fifa-26tm-blanco",
     brand: "Adidas",
     model: "Balón adidas Trionda League Finals Copa Mundial de la Fifa 26™ - Blanco",
@@ -3239,23 +3219,6 @@ const minedBallProductsChunk1: BallProduct[] = [
     ],
   },
   {
-    id: "adidas-balones-de-futbol-adidas-coupe-du-monde-2026-trionda-training-blanco",
-    brand: "Adidas",
-    model: "Balón adidas Trionda Training Copa Mundial de la FIFA 26™ - Blanco",
-    colour: "Blanco",
-    offers: [
-      {
-        store: "AdidasCO",
-        price: 83970.0,
-        shipping: 0,
-        currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=43247157086&a=3013769&m=79924",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3f6dcc811fbe49a38397134fbfc5c3f9_9366%2FBalon_Trionda_Training_Copa_Mundial_de_la_FIFA_26tm_Blanco_JD8032_01_00_standard.jpg&feedId=95017&k=2a354df87c5d151ae00461570668f415cd01ed6b",
-        sizes: ["3"],
-      },
-    ],
-  },
-  {
     id: "adidas-balon-de-futbol-liga-de-campeones-uefa-gris",
     brand: "Adidas",
     model: "Balón adidas UCL Club 24/25 Knockout Phase - Gris",
@@ -3268,6 +3231,50 @@ const minedBallProductsChunk1: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45574303345&a=3013769&m=77008",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F871f4653c463454199a7096a0b1e2599_9366%2FBalon_UCL_Club_24-25_Knockout_Phase_Gris_JH1283_01_00_standard.jpg&feedId=92152&k=7ed7f51484e60e21956e5e47350a475cd23cd2c5",
+        sizes: ["4", "5"],
+      },
+    ],
+  },
+  {
+    id: "adidas-balones-de-futbol-adidas-ucl-2026-27-blanc-2",
+    brand: "Adidas",
+    model: "Balón Adidas Uefa Champions League 26/27",
+    colour: "N/D",
+    offers: [
+      {
+        store: "AdidasCL",
+        price: 34990.0,
+        shipping: 0,
+        currency: "CLP",
+        url: "https://www.awin1.com/pclick.php?p=45351695373&a=3013769&m=79922",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fc991e983aa4a4676be39649f100718b4_9366%2FPelota_League_UEFA_Champions_League_26-27_Blanco_KE9765_01_00_standard.jpg&feedId=95016&k=d65e9f5b61c741ca34000c226a9626e0955fc6b4",
+        sizes: ["4", "5"],
+      },
+      {
+        store: "AdidasMX",
+        price: 1099.0,
+        shipping: 0,
+        currency: "MXN",
+        url: "https://www.awin1.com/pclick.php?p=46163005032&a=3013769&m=79918",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fc991e983aa4a4676be39649f100718b4_9366%2FBalon_League_UEFA_Champions_League_26-27_Blanco_KE9765_01_00_standard.jpg&feedId=95013&k=eb7be7e6426580c6a9365679eb04690b59e2fb2d",
+        sizes: ["4", "5"],
+      },
+      {
+        store: "ForumSport",
+        price: 27.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45352681981&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102065-00-P-X-20260525112510.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzU0MHxpbWFnZS9qcGVnfGFHVTBMMmhsWXk4eE16YzROamsxTVRrM05EazBNaTl0WldScFlYTmZNVEF3TVRFd01qQTJOVjh3TUY5UVgxZ3RNakF5TmpBMU1qVXhNVEkxTVRBdWFuQm58OTdhNGY5OGUyYmRlOGYxMjZlNzUyYzdkMGE3OGFhYTY5NDI4ZDNlOGM1Y2MwNjkyN2NiODA0MWYxZTVkNWU5MA&feedId=58083&k=864c267627162855beb1f4ef1e3cc357f0889f44",
+        sizes: ["5"],
+      },
+      {
+        store: "AdidasCO",
+        price: 199950.0,
+        shipping: 0,
+        currency: "COP",
+        url: "https://www.awin1.com/pclick.php?p=45353497282&a=3013769&m=79924",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fc991e983aa4a4676be39649f100718b4_9366%2FBalon_League_UEFA_Champions_League_26-27_Blanco_KE9765_01_00_standard.jpg&feedId=95017&k=eb7be7e6426580c6a9365679eb04690b59e2fb2d",
         sizes: ["4", "5"],
       },
     ],
@@ -3290,16 +3297,11 @@ const minedBallProductsChunk1: BallProduct[] = [
       {
         store: "FootStoreES",
         price: 25.0,
-        priceMax: 26.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46163912585&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-ke9764-white-multco-silvmt-6a444d73614c5-1.webp&feedId=89032&k=bbacb146bde0a17818edca7a6663117ba0ca0581",
-        sizes: ["Talla 3", "Talla 4"],
-        sizePrices: [
-          { size: "Talla 3", price: 25.0, url: "https://www.awin1.com/pclick.php?p=46163912585&a=3013769&m=65912" },
-          { size: "Talla 4", price: 26.0, url: "https://www.awin1.com/pclick.php?p=46163825293&a=3013769&m=65912" },
-        ],
+        sizes: ["Talla 3", "Talla 4", "Talla 5"],
       },
       {
         store: "FootStoreFR",
@@ -3308,60 +3310,7 @@ const minedBallProductsChunk1: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9764-ballon-de-football-adidas-uefa-champions-league-club-2026-27-white-multco-silvmt",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-ke9764-white-multco-silvmt-6a444d73614c5-1.webp",
-        sizes: ["3", "4"],
-      },
-    ],
-  },
-  {
-    id: "adidas-balones-de-futbol-adidas-ucl-2026-27-blanc-2",
-    brand: "Adidas",
-    model: "Balón adidas UEFA Champions League 26/27 League - Blanco",
-    colour: "Blanco",
-    offers: [
-      {
-        store: "AdidasES",
-        price: 40.0,
-        shipping: 4.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45355989974&a=3013769&m=77008",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fc991e983aa4a4676be39649f100718b4_9366%2FBalon_UEFA_Champions_League_26-27_League_Blanco_KE9765_01_00_standard.jpg&feedId=92152&k=d66ae05706989dae52126e84aae8a6adc2637883",
-        sizes: ["5"],
-      },
-      {
-        store: "ForumSport",
-        price: 27.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45352681981&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102065-00-P-X-20260525112510.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzU0MHxpbWFnZS9qcGVnfGFHVTBMMmhsWXk4eE16YzROamsxTVRrM05EazBNaTl0WldScFlYTmZNVEF3TVRFd01qQTJOVjh3TUY5UVgxZ3RNakF5TmpBMU1qVXhNVEkxTVRBdWFuQm58OTdhNGY5OGUyYmRlOGYxMjZlNzUyYzdkMGE3OGFhYTY5NDI4ZDNlOGM1Y2MwNjkyN2NiODA0MWYxZTVkNWU5MA&feedId=58083&k=864c267627162855beb1f4ef1e3cc357f0889f44",
-        sizes: ["5"],
-      },
-      {
-        store: "AdidasCL",
-        price: 34990.0,
-        shipping: 0,
-        currency: "CLP",
-        url: "https://www.awin1.com/pclick.php?p=45351695373&a=3013769&m=79922",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fc991e983aa4a4676be39649f100718b4_9366%2FPelota_League_UEFA_Champions_League_26-27_Blanco_KE9765_01_00_standard.jpg&feedId=95016&k=d65e9f5b61c741ca34000c226a9626e0955fc6b4",
-        sizes: ["4", "5"],
-      },
-      {
-        store: "AdidasMX",
-        price: 1099.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=46163005032&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fc991e983aa4a4676be39649f100718b4_9366%2FBalon_League_UEFA_Champions_League_26-27_Blanco_KE9765_01_00_standard.jpg&feedId=95013&k=eb7be7e6426580c6a9365679eb04690b59e2fb2d",
-        sizes: ["4", "5"],
-      },
-      {
-        store: "AdidasCO",
-        price: 199950.0,
-        shipping: 0,
-        currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=45353497282&a=3013769&m=79924",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fc991e983aa4a4676be39649f100718b4_9366%2FBalon_League_UEFA_Champions_League_26-27_Blanco_KE9765_01_00_standard.jpg&feedId=95017&k=eb7be7e6426580c6a9365679eb04690b59e2fb2d",
-        sizes: ["4", "5"],
+        sizes: ["3", "4", "5"],
       },
     ],
   },
@@ -3471,6 +3420,41 @@ const minedBallProductsChunk1: BallProduct[] = [
     ],
   },
   {
+    id: "adidas-balones-de-futbol-adidas-univers-blanco",
+    brand: "Adidas",
+    model: "Balón adidas Universadi - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "AdidasMX",
+        price: 349.0,
+        shipping: 0,
+        currency: "MXN",
+        url: "https://www.awin1.com/pclick.php?p=41485920334&a=3013769&m=79918",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F84e42fb8e93146d1a121548e088f84e3_9366%2FBalon_Universadi_Blanco_IW3729_01_standard.jpg&feedId=95013&k=93423a0990d69b4480b3cf35ac6f4107ad317dec",
+        sizes: ["5"],
+      },
+      {
+        store: "AdidasCO",
+        price: 69950.0,
+        shipping: 0,
+        currency: "COP",
+        url: "https://www.awin1.com/pclick.php?p=41166398448&a=3013769&m=79924",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F84e42fb8e93146d1a121548e088f84e3_9366%2FBalon_Universadi_Blanco_IW3729_01_standard.jpg&feedId=95017&k=93423a0990d69b4480b3cf35ac6f4107ad317dec",
+        sizes: ["5"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 13.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fiw3729-ballon-de-football-adidas-univers-white-black-taille-5",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_iw3729_white-black_1.webp",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
     id: "adidas-balones-de-futbol-adidas-uefa-champions-league-league-blanco-2",
     brand: "Adidas",
     model: "Balón adidas UWCL League 25/26 League Stage - Blanco",
@@ -3528,6 +3512,23 @@ const minedBallProductsChunk1: BallProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw1528-ballon-de-football-adidas-tiro-white-poblue",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jw1528_1_hardware_photography_front_center_view_white.webp",
         sizes: ["3", "4", "5"],
+      },
+    ],
+  },
+  {
+    id: "adidas-balon-de-futbol-alemania-fussballliebe-club-blanco",
+    brand: "Adidas",
+    model: "Balón de fútbol Alemania Fussballliebe Club - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 27.0,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46995156959&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ip2924_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=74359f2573e5074ab9bc32f2bb5e5d1251e98e43",
+        sizes: ["Talla 5"],
       },
     ],
   },
@@ -3687,12 +3688,21 @@ const minedBallProductsChunk1: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 28.0,
+        price: 25.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46737275140&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_in9371_2_hardware_photography_back_center_view_white.webp&feedId=89032&k=da2edf91e3283a1662816f4459d4003ed7115f57",
         sizes: ["Talla 5"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 25.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fin9371-ballon-de-football-de-club-adidas-euro-2024-white-globlu-lucora",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_in9371_2_hardware_photography_back_center_view_white.webp",
+        sizes: ["5"],
       },
     ],
   },
@@ -3863,7 +3873,7 @@ const minedBallProductsChunk1: BallProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 39.0,
+        price: 40.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjz9994-ballon-de-football-d-hiver-adidas-uefa-champions-league-league-syello-black-goldmt-silvmt",
@@ -3880,7 +3890,7 @@ const minedBallProductsChunk1: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 144.0,
+        price: 145.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45184771356&a=3013769&m=65912",
@@ -4004,6 +4014,58 @@ const minedBallProductsChunk1: BallProduct[] = [
     ],
   },
   {
+    id: "adidas-balon-de-futbol-espana-pro-2026-blanc",
+    brand: "Adidas",
+    model: "Balón de fútbol España Pro 2026 - Blanc",
+    colour: "Blanc",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 117.17,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46995180654&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-ke5082-white-red-black-6a444da316600-2.webp&feedId=89032&k=ab4653116f2676c7753321e8eb75af3f2c724695",
+        sizes: ["Talla 5"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 115.71,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke5082-ballon-de-football-espagne-pro-2026-white-red-black-taille-5",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-ke5082-white-red-black-6a444da316600-2.webp",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
+    id: "adidas-balon-de-futbol-euro-2024-final-adidas-plateado",
+    brand: "Adidas",
+    model: "Balón de fútbol Euro 2024 final adidas - Plateado",
+    colour: "Plateado",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 40.0,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46995158749&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ix4046_4_hardware_photography_back_center_view_white.webp&feedId=89032&k=66c29f3966e7579da86b540b1a29f7345e4916d9",
+        sizes: ["Talla 5"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 40.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fix4046-ballon-de-football-euro-2024-final-adidas-silver",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_ix4046_4_hardware_photography_back_center_view_white.webp",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
     id: "adidas-balon-de-futbol-fase-de-grupo-adidas-uefa-champions-league-club-2025-26-plateado",
     brand: "Adidas",
     model: "Balón de fútbol fase de grupo adidas UEFA Champions League Club 2025/26 - Plateado",
@@ -4052,41 +4114,6 @@ const minedBallProductsChunk1: BallProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjp1535-ballon-de-football-phase-de-groupes-adidas-uefa-champions-league-club-2025-2026-white-panton-magold",
         imageUrl: "https://cdn.blazimg.com/1800/product/2/0/2025_09_adidas_jp1535_1_hardware_photography_front_center_view_white.webp",
         sizes: ["5"],
-      },
-    ],
-  },
-  {
-    id: "adidas-ballon-de-football-italie-2024-bleu",
-    brand: "Adidas",
-    model: "Balón de fútbol Italia 2024 - Azul",
-    colour: "Azul",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 19.0,
-        shipping: 9.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45335618308&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_iw6440_blue-royblu-white-panton_1.webp&feedId=89032&k=05016202f1e65587886ef8abe9ece42466abbb49",
-        sizes: ["Talla mini"],
-      },
-      {
-        store: "FootStoreFR",
-        price: 19.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiw6440-ballon-de-football-italie-2024-blue-royblu-white-panton-taille-mini",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_iw6440_blue-royblu-white-panton_1.webp",
-        sizes: ["mini"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 19.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fiw6440-ballon-de-football-italie-2024-blue-royblu-white-panton-taille-mini",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_iw6440_blue-royblu-white-panton_1.webp",
-        sizes: ["mini"],
       },
     ],
   },
@@ -4176,7 +4203,7 @@ const minedBallProductsChunk1: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 150.0,
+        price: 148.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43994232013&a=3013769&m=65912",
@@ -4532,7 +4559,7 @@ const minedBallProductsChunk1: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.0,
+        price: 26.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45515707932&a=3013769&m=65912",
@@ -5260,7 +5287,7 @@ const minedBallProductsChunk1: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 41.0,
+        price: 40.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42721414112&a=3013769&m=65912",
@@ -5277,15 +5304,6 @@ const minedBallProductsChunk1: BallProduct[] = [
         sizes: ["4"],
       },
       {
-        store: "ForumSport",
-        price: 27.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42538362741&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001048402-00-P-X-20260528160027.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTAzNXxpbWFnZS9qcGVnfGFEY3lMMmcxTUM4eE16YzVORGM0TkRJNE1EWXdOaTl0WldScFlYTmZNVEF3TVRBME9EUXdNbDh3TUY5UVgxZ3RNakF5TmpBMU1qZ3hOakF3TWpjdWFuQm58NDkxZTYwZGQxNDM1NTBmYTI5MWQwZTEyY2E2YTUzNTEzMTAzNzVhMDMzNmM1MjllMGE3YTE5MTEzYzVmNjczMw&feedId=58083&k=0fb47fdd489c0297003fe1ed74044b156457dcff",
-        sizes: ["5"],
-      },
-      {
         store: "AdidasMX",
         price: 999.0,
         shipping: 0,
@@ -5293,6 +5311,15 @@ const minedBallProductsChunk1: BallProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=46682703279&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Ffa5659d887cb4767aeb6009a62602197_9366%2FBalon_League_Copa_Mundial_de_la_FIFA_26tm_Blanco_JD8045_41_detail.jpg&feedId=95013&k=9f18805606bb82c33a0158fe347b8f45eb78fe4f",
         sizes: ["4", "5"],
+      },
+      {
+        store: "ForumSport",
+        price: 27.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=42538362741&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001048402-00-P-X-20260528160027.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTAzNXxpbWFnZS9qcGVnfGFEY3lMMmcxTUM4eE16YzVORGM0TkRJNE1EWXdOaTl0WldScFlYTmZNVEF3TVRBME9EUXdNbDh3TUY5UVgxZ3RNakF5TmpBMU1qZ3hOakF3TWpjdWFuQm58NDkxZTYwZGQxNDM1NTBmYTI5MWQwZTEyY2E2YTUzNTEzMTAzNzVhMDMzNmM1MjllMGE3YTE5MTEzYzVmNjczMw&feedId=58083&k=0fb47fdd489c0297003fe1ed74044b156457dcff",
+        sizes: ["5"],
       },
       {
         store: "AdidasCO",
@@ -5311,32 +5338,6 @@ const minedBallProductsChunk1: BallProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjd8045-ballon-de-football-adidas-coupe-du-monde-2026-trionda-league-box-white-royblu-solblu-powred",
         imageUrl: "https://cdn.blazimg.com/1800/product/j/d/jd8045_5.webp",
         sizes: ["4", "5"],
-      },
-    ],
-  },
-  {
-    id: "adidas-balones-de-futbol-adidas-coupe-du-monde-2026-trionda-training-blanco-2",
-    brand: "Adidas",
-    model: "Balones de Fútbol adidas Coupe du Monde 2026 Trionda Training - Blanco",
-    colour: "Blanco",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 19.5,
-        shipping: 9.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42663840712&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jd8032_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=393f091d4df4da0bd08da2634fe92fdb8a130b40",
-        sizes: ["Talla 5"],
-      },
-      {
-        store: "FootStoreFR",
-        price: 19.5,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjd8032-ballon-de-football-adidas-coupe-du-monde-2026-trionda-training-white-royblu-solblu-powred",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jd8032_1_hardware_photography_front_center_view_white.webp",
-        sizes: ["5"],
       },
     ],
   },
@@ -5426,7 +5427,7 @@ const minedBallProductsChunk1: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 122.0,
+        price: 123.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44480981276&a=3013769&m=65912",
@@ -5441,6 +5442,23 @@ const minedBallProductsChunk1: BallProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjy1297-ballon-de-football-adidas-ekstraklasa-pro-white-taille-5",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-jy1297-white-6.webp",
         sizes: ["5"],
+      },
+    ],
+  },
+  {
+    id: "adidas-balones-de-futbol-adidas-epp-club-amarillo",
+    brand: "Adidas",
+    model: "Balones de Fútbol adidas EPP Club - Amarillo",
+    colour: "Amarillo",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 21.0,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46995156823&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ip1653_syello-black_1.webp&feedId=89032&k=73facb45fa8b5723379ad83b1df35b485fd49036",
+        sizes: ["Talla 5"],
       },
     ],
   },
@@ -5548,7 +5566,7 @@ const minedBallProductsChunk1: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 145.0,
+        price: 146.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44269890782&a=3013769&m=65912",
@@ -5557,7 +5575,7 @@ const minedBallProductsChunk1: BallProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 146.0,
+        price: 147.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjx9077-ballon-de-football-adidas-euro-2025-26-dark-purple-taille-5",
@@ -5623,7 +5641,7 @@ const minedBallProductsChunk1: BallProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 113.0,
+        price: 112.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjn5397-ballon-de-football-adidas-euro-25-pro-final-white-silvmt-luclem-taille-5",
@@ -5649,7 +5667,7 @@ const minedBallProductsChunk1: BallProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 139.0,
+        price: 140.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq3682-ballon-de-football-adidas-euro-pro-2024-white-black-globlu-taille-5",
@@ -5860,32 +5878,6 @@ const minedBallProductsChunk1: BallProduct[] = [
     ],
   },
   {
-    id: "adidas-balones-de-futbol-adidas-messi-league-azul",
-    brand: "Adidas",
-    model: "Balones de Fútbol adidas Messi League - Azul",
-    colour: "Azul",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 40.0,
-        shipping: 9.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46157586741&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ji8290_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=a4b52b55225636c97c215eb846f93921b0d418f1",
-        sizes: ["Talla 5"],
-      },
-      {
-        store: "FootStoreFR",
-        price: 40.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fji8290-ballon-de-football-adidas-messi-league-royblu-seblbu-syello-white",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_ji8290_1_hardware_photography_front_center_view_white.webp",
-        sizes: ["5"],
-      },
-    ],
-  },
-  {
     id: "adidas-balones-de-futbol-adidas-messi-league-beige",
     brand: "Adidas",
     model: "Balones de Fútbol adidas Messi League - Beige",
@@ -5911,9 +5903,6 @@ const minedBallProductsChunk1: BallProduct[] = [
       },
     ],
   },
-];
-
-const minedBallProductsChunk2: BallProduct[] = [
   {
     id: "adidas-balones-de-futbol-adidas-mls-25-club-plateado",
     brand: "Adidas",
@@ -5961,6 +5950,9 @@ const minedBallProductsChunk2: BallProduct[] = [
       },
     ],
   },
+];
+
+const minedBallProductsChunk2: BallProduct[] = [
   {
     id: "adidas-ballon-de-football-adidas-mls-club-2024-blanc",
     brand: "Adidas",
@@ -6048,7 +6040,7 @@ const minedBallProductsChunk2: BallProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 33.0,
+        price: 34.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjd3824-ballon-de-football-adidas-mundial-clubes-fifa-25-league-white-poblue-lucred-silvmt",
@@ -6263,7 +6255,7 @@ const minedBallProductsChunk2: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 138.0,
+        price: 139.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45254166763&a=3013769&m=65912",
@@ -6291,6 +6283,32 @@ const minedBallProductsChunk2: BallProduct[] = [
     ],
   },
   {
+    id: "adidas-balones-de-futbol-adidas-real-madrid-blanco",
+    brand: "Adidas",
+    model: "Balones de Fútbol adidas Real Madrid - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 24.0,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46246407601&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jn7360_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=8182cea1916ad753011c74b6cc694d1b81019123",
+        sizes: ["Talla 5"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 26.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjn7360-ballon-adidas-real-madrid-white-bogold-lgsogr-taille-5",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jn7360_1_hardware_photography_front_center_view_white.webp",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
     id: "adidas-balones-de-futbol-adidas-starlancer-argente",
     brand: "Adidas",
     model: "Balones de Fútbol adidas Starlancer - Argenté",
@@ -6298,7 +6316,7 @@ const minedBallProductsChunk2: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.0,
+        price: 21.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43479569651&a=3013769&m=65912",
@@ -6358,7 +6376,7 @@ const minedBallProductsChunk2: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 10.47,
+        price: 10.12,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=39262210499&a=3013769&m=65912",
@@ -6415,11 +6433,10 @@ const minedBallProductsChunk2: BallProduct[] = [
         priceMax: 20.0,
         shipping: 9.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43717950722&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=38434580332&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ip1646_white-sopink_1.webp&feedId=89032&k=ccd48187476d37753dcf307879d612f2477ba45c",
-        sizes: ["Talla 3", "Talla 4", "Talla 5"],
+        sizes: ["Talla 4", "Talla 5"],
         sizePrices: [
-          { size: "Talla 3", price: 18.0, url: "https://www.awin1.com/pclick.php?p=43717950722&a=3013769&m=65912" },
           { size: "Talla 4", price: 20.0, url: "https://www.awin1.com/pclick.php?p=38434580331&a=3013769&m=65912" },
           { size: "Talla 5", price: 18.0, url: "https://www.awin1.com/pclick.php?p=38434580332&a=3013769&m=65912" },
         ],
@@ -6431,7 +6448,7 @@ const minedBallProductsChunk2: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fip1646-ballon-de-football-adidas-starlancer-club-white-sopink",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_ip1646_white-sopink_1.webp",
-        sizes: ["3", "5"],
+        sizes: ["5"],
       },
       {
         store: "AdidasMX",
@@ -6470,7 +6487,7 @@ const minedBallProductsChunk2: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.0,
+        price: 21.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46572061236&a=3013769&m=65912",
@@ -6624,23 +6641,6 @@ const minedBallProductsChunk2: BallProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhz6913-ballon-de-football-adidas-tiro-white-team-shock-pink",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_hz6913_2_hardware_photography_back_center_view_white.webp",
         sizes: ["5"],
-      },
-    ],
-  },
-  {
-    id: "adidas-balones-de-futbol-adidas-tiro-blanco-3",
-    brand: "Adidas",
-    model: "Balones de Fútbol adidas Tiro - Blanco (HT2430)",
-    colour: "Blanco",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 23.0,
-        shipping: 9.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46309355972&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ht2430_2_hardware_photography_back_center_view_white.webp&feedId=89032&k=8cafd05776d00f16ef3ff9741420ef0ec76f4e05",
-        sizes: ["Talla 5"],
       },
     ],
   },
@@ -6800,7 +6800,7 @@ const minedBallProductsChunk2: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 76.0,
+        price: 77.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44093081192&a=3013769&m=65912",
@@ -6936,7 +6936,7 @@ const minedBallProductsChunk2: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.0,
+        price: 22.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46381753424&a=3013769&m=65912",
@@ -7006,7 +7006,7 @@ const minedBallProductsChunk2: BallProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.0,
+        price: 24.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjn7307-ballon-de-football-adidas-ucl-rm-clb-almlim-silvmt-nobink-taille-5",
@@ -7128,9 +7128,10 @@ const minedBallProductsChunk2: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45348247705&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-ke9760-bopink-multco-sollem-6a444d6da42b5-1.webp&feedId=89032&k=f8f6f4af97b2eecda3086a8dc160a6ce20bc54d8",
-        sizes: ["Talla 3", "Talla 5"],
+        sizes: ["Talla 3", "Talla 4", "Talla 5"],
         sizePrices: [
           { size: "Talla 3", price: 25.0, url: "https://www.awin1.com/pclick.php?p=46277681472&a=3013769&m=65912" },
+          { size: "Talla 4", price: 25.0, url: "https://www.awin1.com/pclick.php?p=45348247704&a=3013769&m=65912" },
           { size: "Talla 5", price: 20.72, url: "https://www.awin1.com/pclick.php?p=45348247705&a=3013769&m=65912" },
         ],
       },
@@ -7142,9 +7143,10 @@ const minedBallProductsChunk2: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9760-ballon-de-football-adidas-uefa-champions-league-club-2026-27-bopink-multco-sollem",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-ke9760-bopink-multco-sollem-6a444d6da42b5-1.webp",
-        sizes: ["3", "5"],
+        sizes: ["3", "4", "5"],
         sizePrices: [
           { size: "3", price: 25.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9760-ballon-de-football-adidas-uefa-champions-league-club-2026-27-bopink-multco-sollem" },
+          { size: "4", price: 25.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9760-ballon-de-football-adidas-uefa-champions-league-club-2026-27-bopink-multco-sollem" },
           { size: "5", price: 20.05, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9760-ballon-de-football-adidas-uefa-champions-league-club-2026-27-bopink-multco-sollem" },
         ],
       },
@@ -7283,6 +7285,15 @@ const minedBallProductsChunk2: BallProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jp1541_white-dkblue-panton-goldmt_1.webp&feedId=89032&k=62af79d9ab567bbafa01df45c807ba5f65e80fa4",
         sizes: ["Talla 4"],
       },
+      {
+        store: "FootStoreFR",
+        price: 60.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjp1541-ballon-de-football-adidas-uefa-champions-league-competition-white-dkblue-panton-goldmt",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jp1541_white-dkblue-panton-goldmt_1.webp",
+        sizes: ["5"],
+      },
     ],
   },
   {
@@ -7293,17 +7304,12 @@ const minedBallProductsChunk2: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 39.0,
-        priceMax: 40.0,
+        price: 40.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46391407160&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jp1540_white-dkblue-panton-goldmt_1.webp&feedId=89032&k=1673f8ab07d13c3c4265c7be24fab6363926db6e",
         sizes: ["Talla 4", "Talla 5"],
-        sizePrices: [
-          { size: "Talla 4", price: 39.0, url: "https://www.awin1.com/pclick.php?p=46391407160&a=3013769&m=65912" },
-          { size: "Talla 5", price: 40.0, url: "https://www.awin1.com/pclick.php?p=46226020026&a=3013769&m=65912" },
-        ],
       },
       {
         store: "FootStoreFR",
@@ -7378,7 +7384,7 @@ const minedBallProductsChunk2: BallProduct[] = [
     ],
   },
   {
-    id: "adidas-balones-de-futbol-adidas-univers-blanco",
+    id: "adidas-balones-de-futbol-adidas-univers-blanco-2",
     brand: "Adidas",
     model: "Balones de Fútbol adidas Univers - Blanco",
     colour: "Blanco",
@@ -7415,26 +7421,8 @@ const minedBallProductsChunk2: BallProduct[] = [
         price: 349.0,
         shipping: 0,
         currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=41485920334&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F84e42fb8e93146d1a121548e088f84e3_9366%2FBalon_Universadi_Blanco_IW3729_01_standard.jpg&feedId=95013&k=93423a0990d69b4480b3cf35ac6f4107ad317dec",
-        sizes: ["5"],
-      },
-      {
-        store: "AdidasCO",
-        price: 69950.0,
-        shipping: 0,
-        currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=41166398448&a=3013769&m=79924",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F84e42fb8e93146d1a121548e088f84e3_9366%2FBalon_Universadi_Blanco_IW3729_01_standard.jpg&feedId=95017&k=93423a0990d69b4480b3cf35ac6f4107ad317dec",
-        sizes: ["5"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 13.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fiw3729-ballon-de-football-adidas-univers-white-black-taille-5",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_iw3729_white-black_1.webp",
+        url: "https://www.awin1.com/pclick.php?p=42271411244&a=3013769&m=79918",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fffebe908636346eba3eaaab073377458_9366%2FBalon_Universadi_Blanco_KB9775_01_00_standard.jpg&feedId=95013&k=7d2b3021bcc27a2af530c3509003acef1ef170bd",
         sizes: ["5"],
       },
     ],
@@ -7470,15 +7458,6 @@ const minedBallProductsChunk2: BallProduct[] = [
         currency: "CLP",
         url: "https://www.awin1.com/pclick.php?p=46202270955&a=3013769&m=79922",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fffebe908636346eba3eaaab073377458_9366%2FPelota_Universadi_Blanco_KB9775_01_00_standard.jpg&feedId=95016&k=668911b2acb8d0f42b4fe2048929db709c78ce3e",
-        sizes: ["5"],
-      },
-      {
-        store: "AdidasMX",
-        price: 349.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=42271411244&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fffebe908636346eba3eaaab073377458_9366%2FBalon_Universadi_Blanco_KB9775_01_00_standard.jpg&feedId=95013&k=7d2b3021bcc27a2af530c3509003acef1ef170bd",
         sizes: ["5"],
       },
     ],
@@ -7754,7 +7733,7 @@ const minedBallProductsChunk2: BallProduct[] = [
   {
     id: "adidas-ballon-de-football-d-entrainement-adidas-predator-blanc",
     brand: "Adidas",
-    model: "Fútbol formativo adidas Predator - Blanco",
+    model: "Fútbol formativo adidas Predator - Blanco (IA0918)",
     colour: "Blanco",
     offers: [
       {
@@ -7783,6 +7762,23 @@ const minedBallProductsChunk2: BallProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fia0918-ballon-de-football-d-entrainement-adidas-predator-white-luclem-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_ia0918_2_hardware_photography_back_center_view_white.webp",
         sizes: ["4"],
+      },
+    ],
+  },
+  {
+    id: "adidas-futbol-formativo-adidas-predator-blanco",
+    brand: "Adidas",
+    model: "Fútbol formativo adidas Predator - Blanco (JZ9997)",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 31.0,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=44223822117&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jz9997_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=ea4c84a1d03927e6b8ca83ee5cd1b43a1ed78985",
+        sizes: ["Talla 5"],
       },
     ],
   },
@@ -8031,6 +8027,23 @@ const minedBallProductsChunk2: BallProduct[] = [
     ],
   },
   {
+    id: "adidas-mini-balon-de-futbol-adidas-wc-2026-blanco",
+    brand: "Adidas",
+    model: "Minibalón adidas Copa Mundial de la FIFA 26™ Trionda - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "AdidasES",
+        price: 15.0,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=42672216677&a=3013769&m=77008",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Ff51412dc4ee44330a1d39fcdbb8613e2_9366%2FMinibalon_Copa_Mundial_de_la_FIFA_26tm_Trionda_Blanco_JD8034_01_00_standard.jpg&feedId=92152&k=f7c804997322a8e8d8131b8d92e5e5531aa34081",
+        sizes: ["1"],
+      },
+    ],
+  },
+  {
     id: "adidas-minibalon-adidas-finales-trionda-copa-mundial-de-la-fifa-26tm-blanco",
     brand: "Adidas",
     model: "Minibalón adidas Copa Mundial de la FIFA 26™ Trionda Finals - Blanco",
@@ -8103,23 +8116,6 @@ const minedBallProductsChunk2: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44944154240&a=3013769&m=77008",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fa9c144b8b5644db88d7fb9855008dbfc_9366%2FMinibalon_Messi_Beige_KE7540_01_00_standard.jpg&feedId=92152&k=4283bee552f0354963710de08a666a0c4fb771ea",
-        sizes: ["1"],
-      },
-    ],
-  },
-  {
-    id: "adidas-minibalon-adidas-messi-rojo",
-    brand: "Adidas",
-    model: "Minibalón adidas Messi - Rojo",
-    colour: "Rojo",
-    offers: [
-      {
-        store: "AdidasCO",
-        price: 79950.0,
-        shipping: 0,
-        currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=45422275980&a=3013769&m=79924",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F6554e153ef9045a791068aeb078960fd_9366%2FMinibalon_Messi_Rojo_KE5170_01_00_standard.jpg&feedId=95017&k=d8b6cb0e2e5dae81d32b4fb6154d0fc33c7c9ed6",
         sizes: ["1"],
       },
     ],
@@ -8558,6 +8554,15 @@ const minedBallProductsChunk2: BallProduct[] = [
         sizes: ["4", "5"],
       },
       {
+        store: "AdidasMX",
+        price: 1999.0,
+        shipping: 0,
+        currency: "MXN",
+        url: "https://www.awin1.com/pclick.php?p=46682703278&a=3013769&m=79918",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3a5965320eeb418bb674cc98e81c7f6a_9366%2FBalon_Trionda_Competition_Copa_Mundial_de_la_FIFA_26tm_Blanco_JD8031_01_00_standard.jpg&feedId=95013&k=6906303941cb424c7fae1acd7936c564f5cd1f47",
+        sizes: ["5"],
+      },
+      {
         store: "AdidasCO",
         price: 209970.0,
         shipping: 0,
@@ -8695,74 +8700,6 @@ const minedBallProductsChunk2: BallProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fm592551-ballon-de-football-sensori-moteur-ark-therapeutics-blanc-noir-21-6-cm",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/r/ark-therapeutics_m592551_blanc-noir_1.webp",
         sizes: ["21.6 cm"],
-      },
-    ],
-  },
-  {
-    id: "athletic-club-escudo-unique-in-the-world-rojo",
-    brand: "Athletic Club",
-    model: "Balón Athletic Club Escudo Unique In The World - Rojo",
-    colour: "Rojo",
-    offers: [
-      {
-        store: "ForumSport",
-        price: 25.2,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44212218946&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001118570-00-P-X-20260311150058.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODA5MHxpbWFnZS9qcGVnfGFEYzRMMmcwWmk4eE16WXpNakExTkRReU56WTNPQzl0WldScFlYTmZNVEF3TVRFeE9EVTNNRjh3TUY5UVgxZ3RNakF5TmpBek1URXhOVEF3TlRndWFuQm58NzAxMTMwZWE3NWNkYWI2NjFhM2JmMjRmZjlkMTBmZGEzOWQ0MzMwN2MzNjViZDU2ZjA3M2M3M2U2OTM1MTcwMg&feedId=58083&k=4cfbfc051100c554adc3ce2435ee8a4f833efc92",
-        sizes: ["5"],
-      },
-    ],
-  },
-  {
-    id: "athletic-club-firmas-25-26-blanco",
-    brand: "Athletic Club",
-    model: "Balón Athletic Club Firmas 25/26 - Blanco",
-    colour: "Blanco",
-    offers: [
-      {
-        store: "ForumSport",
-        price: 28.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43960702210&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001110789-00-P-X-20260205155057.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTI4NXxpbWFnZS9qcGVnfGFEWTNMMmd6Tnk4eE16VTFNRE15TlRRNU56ZzROaTl0WldScFlYTmZNVEF3TVRFeE1EYzRPVjh3TUY5UVgxZ3RNakF5TmpBeU1EVXhOVFV3TlRjdWFuQm58ODM1ZWJmZTVhM2IxYmFhOTQzMGMyZmY0NzY3ZDQ5YjZmOGJhZjZhZWE5Mjg0MjM3NTBmMmI1ZTYyZWM3ZjcyYw&feedId=58083&k=31f0f61f87f1e2dc698ae96810a308427a002cd5",
-        sizes: [],
-      },
-    ],
-  },
-  {
-    id: "athletic-club-balon-athletic-club-retro-historico-marron",
-    brand: "Athletic Club",
-    model: "Balón Athletic Club Retro Historico - Marron",
-    colour: "Marron",
-    offers: [
-      {
-        store: "ForumSport",
-        price: 35.69,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45692355186&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095699-00-P-X-20251021155025.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTUwNXxpbWFnZS9qcGVnfGFETmxMMmd6TUM4eE16STJNVFF5TkRFMk5EZzVOQzl0WldScFlYTmZNVEF3TVRBNU5UWTVPVjh3TUY5UVgxZ3RNakF5TlRFd01qRXhOVFV3TWpVdWFuQm58MjBiMjIzYTA5ZTkwZTcyNWE4YTZjMWM5YjY5NzA0YzhmYWUzZDE0NGE5ZmQzNzBlODM0NmUwMDM1YTNhYWI2MQ&feedId=58083&k=21ed943d36b4a7d6d27c185e1fa86f833234c2b6",
-        sizes: [],
-      },
-    ],
-  },
-  {
-    id: "athletic-club-unique-in-the-world-5-negro",
-    brand: "Athletic Club",
-    model: "Balón Athletic Club Unique In The World 5 - Negro",
-    colour: "Negro",
-    offers: [
-      {
-        store: "ForumSport",
-        price: 26.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42943329799&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095727-00-P-X-20251021153719.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTU3OHxpbWFnZS9qcGVnfGFHSXdMMmhoTXk4eE16STJNVFF5TmpFNU5qVXhNQzl0WldScFlYTmZNVEF3TVRBNU5UY3lOMTh3TUY5UVgxZ3RNakF5TlRFd01qRXhOVE0zTVRrdWFuQm58ODAxNTQxZDU2ZDAwODFhYWFkNWQ4MzQ1MDJjYWVkYWFlOGE0YmE5YTBmYWJiZDZmZjBiYWYyYzljYTJmN2M5Yw&feedId=58083&k=cced934901e06ff2894da6f85f70f05b3eab01e0",
-        sizes: ["5"],
       },
     ],
   },
@@ -9725,6 +9662,32 @@ const minedBallProductsChunk2: BallProduct[] = [
     ],
   },
   {
+    id: "derbystar-balones-de-futbol-derbystar-apus-tt-db-bleu",
+    brand: "Derbystar",
+    model: "Balones de Fútbol Derbystar APUS TT DB - Bleu",
+    colour: "Bleu",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 36.56,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=44719157526&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fd%2Fe%2Fderbystar-f17714-01-blue-69fdf0f4e3418-1.webp&feedId=89032&k=4037b5d5d086d06c6f9d7e8b5f7b0a95077a2d68",
+        sizes: ["Talla 5"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 35.73,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff17714-01-ballon-de-football-derbystar-apus-tt-db-blue-taille-5",
+        imageUrl: "https://cdn.blazimg.com/1800/product/d/e/derbystar-f17714-01-blue-69fdf0f4e3418-1.webp",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
     id: "derbystar-balones-de-futbol-derbystar-apus-tt-db-jaune",
     brand: "Derbystar",
     model: "Balones de Fútbol Derbystar APUS TT DB - Jaune",
@@ -9906,7 +9869,7 @@ const minedBallProductsChunk2: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 102.0,
+        price: 103.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42785604733&a=3013769&m=65912",
@@ -9932,7 +9895,7 @@ const minedBallProductsChunk2: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 152.0,
+        price: 153.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529930479&a=3013769&m=65912",
@@ -9941,7 +9904,7 @@ const minedBallProductsChunk2: BallProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 143.0,
+        price: 144.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff17653-ballon-de-football-derbystar-bundesliga-aps-season-2024-25-blue-taille-5",
@@ -10096,6 +10059,32 @@ const minedBallProductsChunk2: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ff17442-ballon-de-football-derbystar-stratos-s-light-yellow-white-red-20-cm",
         imageUrl: "https://cdn.blazimg.com/1800/product/d/e/derbystar_f17442_yellow-white-red_1.webp",
+        sizes: ["20 cm"],
+      },
+    ],
+  },
+  {
+    id: "derbystar-balones-de-futbol-derbystar-stratos-tt-amarillo",
+    brand: "Derbystar",
+    model: "Balones de Fútbol Derbystar Stratos TT - Amarillo",
+    colour: "Amarillo",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 33.49,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=42529856335&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fd%2Fe%2Fderbystar_f17443_yellow-green-white_1.webp&feedId=89032&k=5a26330244dfab10ca2be5709a531d16cd40f7de",
+        sizes: ["20 cm"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 32.73,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff17443-ballon-de-football-derbystar-stratos-tt-yellow-green-white-20-cm",
+        imageUrl: "https://cdn.blazimg.com/1800/product/d/e/derbystar_f17443_yellow-green-white_1.webp",
         sizes: ["20 cm"],
       },
     ],
@@ -11297,9 +11286,6 @@ const minedBallProductsChunk2: BallProduct[] = [
       },
     ],
   },
-];
-
-const minedBallProductsChunk3: BallProduct[] = [
   {
     id: "errea-balones-de-futbol-errea-new-team-bleu",
     brand: "Errea",
@@ -11352,6 +11338,9 @@ const minedBallProductsChunk3: BallProduct[] = [
       },
     ],
   },
+];
+
+const minedBallProductsChunk3: BallProduct[] = [
   {
     id: "errea-balones-de-futbol-errea-new-team-bleu-3",
     brand: "Errea",
@@ -13684,7 +13673,7 @@ const minedBallProductsChunk3: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 28.0,
+        price: 29.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41104827326&a=3013769&m=65912",
@@ -14635,7 +14624,7 @@ const minedBallProductsChunk3: BallProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 35.0,
+        price: 36.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2353-u-704-ballon-de-football-entrainement-jako-striker-2-0-blanc-noir-jaune-taille-4",
@@ -14903,7 +14892,7 @@ const minedBallProductsChunk3: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.0,
+        price: 26.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44212468247&a=3013769&m=65912",
@@ -15146,7 +15135,7 @@ const minedBallProductsChunk3: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.11,
+        price: 18.45,
         priceMax: 30.0,
         shipping: 9.99,
         currency: "EUR",
@@ -15156,12 +15145,12 @@ const minedBallProductsChunk3: BallProduct[] = [
         sizePrices: [
           { size: "Talla 3", price: 26.02, url: "https://www.awin1.com/pclick.php?p=44510944306&a=3013769&m=65912" },
           { size: "Talla 4", price: 30.0, url: "https://www.awin1.com/pclick.php?p=46542532482&a=3013769&m=65912" },
-          { size: "Talla 5", price: 21.11, url: "https://www.awin1.com/pclick.php?p=44510944307&a=3013769&m=65912" },
+          { size: "Talla 5", price: 18.45, url: "https://www.awin1.com/pclick.php?p=44510944307&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 20.6,
+        price: 18.04,
         priceMax: 25.31,
         shipping: 7.99,
         currency: "EUR",
@@ -15170,7 +15159,7 @@ const minedBallProductsChunk3: BallProduct[] = [
         sizes: ["3", "5"],
         sizePrices: [
           { size: "3", price: 25.31, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400649-497-ballon-de-football-joma-dali-ii-fuscia-turquesa" },
-          { size: "5", price: 20.6, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400649-497-ballon-de-football-joma-dali-ii-fuscia-turquesa" },
+          { size: "5", price: 18.04, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400649-497-ballon-de-football-joma-dali-ii-fuscia-turquesa" },
         ],
       },
       {
@@ -15364,7 +15353,7 @@ const minedBallProductsChunk3: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 46.0,
+        price: 47.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529497207&a=3013769&m=65912",
@@ -15373,7 +15362,7 @@ const minedBallProductsChunk3: BallProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 46.0,
+        price: 47.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400854-216-ballon-de-football-joma-iceberg-iii-blanco-turquesa-taille-5",
@@ -15683,40 +15672,6 @@ const minedBallProductsChunk3: BallProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=43930872452&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fk%2Fa%2Fkappa_381t3pw-a02_grey-lt-blue-black_1.jpg&feedId=89044&k=d3cb4132aa165f4205bc841f736203fda72d0c09",
         sizes: ["Talla 4"],
-      },
-    ],
-  },
-  {
-    id: "kempa-buteo-naranja",
-    brand: "kempa",
-    model: "Balón kempa Buteo - Naranja",
-    colour: "Naranja",
-    offers: [
-      {
-        store: "ForumSport",
-        price: 38.39,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42273448917&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069765-00-P-X-20250829115507.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzkwOHxpbWFnZS9qcGVnfGFHWmhMMmczT1M4eE16RTBOekF5TWprNE16RTVPQzl0WldScFlYTmZNVEF3TVRBMk9UYzJOVjh3TUY5UVgxZ3RNakF5TlRBNE1qa3hNVFUxTURjdWFuQm58OGE2MzMxMzk3MGNiMjRhZjhiMDZkMWVlZjM4MmFlZTE5MmYyZGEzNWQyZTliOThmMjIyYmExMTYzNTFkOWM4NQ&feedId=58083&k=de38cd37c3892f7417e708ff2382dfb3be44bced",
-        sizes: [],
-      },
-    ],
-  },
-  {
-    id: "kempa-spectrum-synergy-primo-negro",
-    brand: "kempa",
-    model: "Balón kempa Spectrum Synergy Primo - Negro",
-    colour: "Negro",
-    offers: [
-      {
-        store: "ForumSport",
-        price: 31.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42273448909&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069766-00-P-X-20250829115507.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTA0OHxpbWFnZS9qcGVnfGFEa3lMMmd5WWk4eE16RTBOekF5TXpFM09UZ3dOaTl0WldScFlYTmZNVEF3TVRBMk9UYzJObDh3TUY5UVgxZ3RNakF5TlRBNE1qa3hNVFUxTURjdWFuQm58ZTllNzE5ZDIwM2EzNWJkMzZhMjhjZGY1N2I3NTgyZGNmYTljMWY3ZTU1OWUzMjYwNjk4NzVlNzJlYmQyMzY2Mg&feedId=58083&k=e4b6e17d49620a756d93272bf13dc6b06bbab766",
-        sizes: [],
       },
     ],
   },
@@ -16328,9 +16283,6 @@ const minedBallProductsChunk3: BallProduct[] = [
       },
     ],
   },
-];
-
-const minedBallProductsChunk4: BallProduct[] = [
   {
     id: "macron-ballon-de-football-macron-lancer-n-3-blanc",
     brand: "Macron",
@@ -16383,32 +16335,6 @@ const minedBallProductsChunk4: BallProduct[] = [
     ],
   },
   {
-    id: "macron-ballon-de-football-macron-oasis-xg-n-3-blanc",
-    brand: "Macron",
-    model: "Ballon de football Macron Oasis XG N.3 - Blanc",
-    colour: "Blanc",
-    offers: [
-      {
-        store: "FootStoreFR",
-        price: 27.44,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5910374-ballon-de-football-macron-oasis-xg-n-3-blanc-bleu-noir-taille-3",
-        imageUrl: "https://cdn.blazimg.com/1800/product/m/a/macron_5910374_blanc-bleu-noir_1.webp",
-        sizes: ["3"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 30.27,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F5910374-ballon-de-football-macron-oasis-xg-n-3-blanc-bleu-noir-taille-3",
-        imageUrl: "https://cdn.blazimg.com/1800/product/m/a/macron_5910374_blanc-bleu-noir_1.webp",
-        sizes: ["3"],
-      },
-    ],
-  },
-  {
     id: "macron-ballon-de-football-macron-oasis-xg-n-5-blanc",
     brand: "Macron",
     model: "Ballon de football Macron Oasis XG N.5 - Blanc",
@@ -16434,6 +16360,9 @@ const minedBallProductsChunk4: BallProduct[] = [
       },
     ],
   },
+];
+
+const minedBallProductsChunk4: BallProduct[] = [
   {
     id: "macron-ballon-de-football-macron-solstice-xi-n-4-blanc",
     brand: "Macron",
@@ -17215,7 +17144,7 @@ const minedBallProductsChunk4: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.1,
+        price: 19.44,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42761966158&a=3013769&m=65912",
@@ -17224,7 +17153,7 @@ const minedBallProductsChunk4: BallProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.06,
+        price: 18.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff5-wbk-ballon-de-football-mikasa-f5-wbk-blanc-noir-taille-5",
@@ -18938,19 +18867,19 @@ const minedBallProductsChunk4: BallProduct[] = [
     ],
   },
   {
-    id: "muwo-muwo-topscorer-goma-balon-de-futbol-blanco-rojo",
-    brand: "MUWO",
-    model: "MUWO \"Topscorer\" goma Balón de fútbol blanco rojo",
-    colour: "rojo",
+    id: "nike-balones-de-futbol-nike-park-2-0-amarillo",
+    brand: "Nike",
+    model: "Ballon de football Nike Park 2.0 - Jaune",
+    colour: "Jaune",
     offers: [
       {
-        store: "DeporteOutlet",
-        price: 2.55,
-        shipping: 8.0,
+        store: "FootStoreFR",
+        price: 22.0,
+        shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=40324654664&a=3013769&m=19598",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2Ff9%2F01%2Fb8%2FMW-322-1_600x600.jpg&feedId=99907&k=9f8506f8b292ab098ef34ded8f0498c7789dcad3",
-        sizes: [],
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffz7551-765-ballon-de-football-nike-park-2-0-yellow-blue-taille-5",
+        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_fz7551-765-phsfz001-ss25.webp",
+        sizes: ["5"],
       },
     ],
   },
@@ -19357,7 +19286,7 @@ const minedBallProductsChunk4: BallProduct[] = [
   {
     id: "nike-ballon-de-football-nike-academy-blanc",
     brand: "Nike",
-    model: "Balones de Fútbol Nike Academy - Blanc",
+    model: "Balones de Fútbol Nike Academy - Blanc (IQ0642-100)",
     colour: "Blanc",
     offers: [
       {
@@ -19366,11 +19295,10 @@ const minedBallProductsChunk4: BallProduct[] = [
         priceMax: 25.03,
         shipping: 9.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45348247861&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=45348247862&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-iq0642-100-white-bright-crimson-anthracite-black-6a5a5ae7e580a-1.webp&feedId=89032&k=73e310666fb550b30ae7d91057c17581635a159b",
-        sizes: ["Talla 3", "Talla 4", "Talla 5"],
+        sizes: ["Talla 4", "Talla 5"],
         sizePrices: [
-          { size: "Talla 3", price: 23.3, url: "https://www.awin1.com/pclick.php?p=45348247861&a=3013769&m=65912" },
           { size: "Talla 4", price: 23.3, url: "https://www.awin1.com/pclick.php?p=45348247862&a=3013769&m=65912" },
           { size: "Talla 5", price: 25.03, url: "https://www.awin1.com/pclick.php?p=45348247863&a=3013769&m=65912" },
         ],
@@ -19383,12 +19311,37 @@ const minedBallProductsChunk4: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq0642-100-ballon-de-football-nike-academy-white-bright-crimson-anthracite-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-iq0642-100-white-bright-crimson-anthracite-black-6a5a5ae7e580a-1.webp",
-        sizes: ["3", "4", "5"],
+        sizes: ["4", "5"],
         sizePrices: [
-          { size: "3", price: 22.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq0642-100-ballon-de-football-nike-academy-white-bright-crimson-anthracite-black" },
           { size: "4", price: 22.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq0642-100-ballon-de-football-nike-academy-white-bright-crimson-anthracite-black" },
           { size: "5", price: 24.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq0642-100-ballon-de-football-nike-academy-white-bright-crimson-anthracite-black" },
         ],
+      },
+    ],
+  },
+  {
+    id: "nike-balones-de-futbol-nike-academy-blanc",
+    brand: "Nike",
+    model: "Balones de Fútbol Nike Academy - Blanc (IQ0642-103)",
+    colour: "Blanc",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 25.03,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46995188860&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-iq0642-103-white-dusty-cactus-smokey-blue-black-6b09b9de6c290-1.webp&feedId=89032&k=021fc3cb58dc9fb6000ff85130e4e1006e9dae58",
+        sizes: ["Talla 5"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 24.33,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq0642-103-ballon-de-football-nike-academy-white-dusty-cactus-smokey-blue-black",
+        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-iq0642-103-white-dusty-cactus-smokey-blue-black-6b09b9de6c290-1.webp",
+        sizes: ["5"],
       },
     ],
   },
@@ -19415,23 +19368,6 @@ const minedBallProductsChunk4: BallProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv4386-100-ballon-de-football-nike-academy-white-black-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_hv4386-100_white-black-black_1.webp",
         sizes: ["5"],
-      },
-    ],
-  },
-  {
-    id: "nike-balones-de-futbol-nike-academy-blanco-2",
-    brand: "Nike",
-    model: "Balones de Fútbol Nike Academy - Blanco (FZ2966-100)",
-    colour: "Blanco",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 24.0,
-        shipping: 9.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44890840002&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fz2966-100-phsfz001.webp&feedId=89032&k=61787226837b9c30f57d49a9e5c0c4c29a4a1bf9",
-        sizes: ["Talla 3"],
       },
     ],
   },
@@ -19480,9 +19416,9 @@ const minedBallProductsChunk4: BallProduct[] = [
         price: 22.72,
         shipping: 9.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46680367272&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=46737467541&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hv4386-450-blue-glow-black-pink-blast-1.webp&feedId=89032&k=dafaca5f65517498185c6fd5a9c82ae2c4195327",
-        sizes: ["Talla 5"],
+        sizes: ["Talla 3", "Talla 4", "Talla 5"],
       },
       {
         store: "FootStoreFR",
@@ -19491,33 +19427,7 @@ const minedBallProductsChunk4: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv4386-450-ballon-de-football-nike-academy-blue-glow-black-pink-blast",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-hv4386-450-blue-glow-black-pink-blast-1.webp",
-        sizes: ["5"],
-      },
-    ],
-  },
-  {
-    id: "nike-balones-de-futbol-nike-academy-erling-haaland-bleu",
-    brand: "Nike",
-    model: "Balones de Fútbol Nike Academy \"Erling Haaland\" - Bleu",
-    colour: "Bleu",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 26.58,
-        shipping: 9.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46956722881&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-iq0659-474-glacier-blue-blue-eclipse-thunder-grey-smokey-blue-6b05c08acc41f-1.webp&feedId=89032&k=8065151f5c4fb9e3952a4a9af42ab520d9e92d64",
-        sizes: ["Talla 4"],
-      },
-      {
-        store: "FootStoreFR",
-        price: 25.86,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Flb8150-baskets-adidas-spezial-licensed-nindig-shafig-nindig",
-        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-iq0659-474-glacier-blue-blue-eclipse-thunder-grey-smokey-blue-6b05c08acc41f-1.webp",
-        sizes: ["4"],
+        sizes: ["3", "4", "5"],
       },
     ],
   },
@@ -19529,7 +19439,7 @@ const minedBallProductsChunk4: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.0,
+        price: 26.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46391437921&a=3013769&m=65912",
@@ -19609,25 +19519,45 @@ const minedBallProductsChunk4: BallProduct[] = [
     ],
   },
   {
+    id: "nike-balones-de-futbol-nike-academy-plus-blanco",
+    brand: "Nike",
+    model: "Balones de Fútbol Nike Academy Plus - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 39.0,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45995960379&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_hv4392-100_white-black-black_1.webp&feedId=89032&k=13c2a140ae284051e83e1692bc3336492aeadc2c",
+        sizes: ["Talla 5"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 39.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv4392-100-ballon-de-football-nike-academy-plus-white-black-black",
+        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_hv4392-100_white-black-black_1.webp",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
     id: "nike-balones-de-futbol-nike-academy-team-fa25-blanc",
     brand: "Nike",
-    model: "Balones de Fútbol Nike Academy Team FA25 - Blanc (HV4387-101-3)",
+    model: "Balones de Fútbol Nike Academy Team FA25 - Blanc (HV4387-101-4)",
     colour: "Blanc",
     offers: [
       {
         store: "FootStoreES",
-        price: 31.0,
-        priceMax: 31.08,
+        price: 31.08,
         shipping: 9.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44078833769&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=44078833770&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hv4387-101-3-white-lt-blue-fury-black-1.webp&feedId=89032&k=ff0328f657b179413ac3ca7d7f8f0925bcf68a75",
-        sizes: ["Talla 3", "Talla 4", "Talla 5"],
-        sizePrices: [
-          { size: "Talla 3", price: 31.0, url: "https://www.awin1.com/pclick.php?p=44078833769&a=3013769&m=65912" },
-          { size: "Talla 4", price: 31.08, url: "https://www.awin1.com/pclick.php?p=44078833770&a=3013769&m=65912" },
-          { size: "Talla 5", price: 31.08, url: "https://www.awin1.com/pclick.php?p=44078833771&a=3013769&m=65912" },
-        ],
+        sizes: ["Talla 4", "Talla 5"],
       },
       {
         store: "FootStoreFR",
@@ -19748,6 +19678,32 @@ const minedBallProductsChunk4: BallProduct[] = [
   {
     id: "nike-ballon-de-football-nike-control-blanc",
     brand: "Nike",
+    model: "Balones de Fútbol Nike Control - Blanc",
+    colour: "Blanc",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 125.0,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45940204313&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-iq0618-100-blanc-bright-crimson-anthracite-noir-6aa0153c08f52-1.webp&feedId=89032&k=d4dd36798e9b44d0fb875f2a8c8be0a43fb1876c",
+        sizes: ["Talla 5"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 122.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq0618-100-ballon-de-football-nike-control-blanc-bright-crimson-anthracite-noir-taille-5",
+        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-iq0618-100-blanc-bright-crimson-anthracite-noir-6aa0153c08f52-1.webp",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
+    id: "nike-balones-de-futbol-nike-control-blanco",
+    brand: "Nike",
     model: "Balones de Fútbol Nike Control - Blanco",
     colour: "Blanco",
     offers: [
@@ -19779,28 +19735,19 @@ const minedBallProductsChunk4: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.0,
+        price: 26.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46427072873&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F2%2F0%2F2025_08_nike_hv6249-635-phsfz001.webp&feedId=89032&k=9a9e784298e0c3c5614439d7f6adf74aae8d2a99",
         sizes: ["Talla 4", "Talla 5"],
       },
-      {
-        store: "FootStoreFR",
-        price: 26.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv6249-635-ballon-de-football-nike-fa25-bright-crimson-black-white",
-        imageUrl: "https://cdn.blazimg.com/1800/product/2/0/2025_08_nike_hv6249-635-phsfz001.webp",
-        sizes: ["4", "5"],
-      },
     ],
   },
   {
     id: "nike-ballon-de-football-nike-flight-blanc",
     brand: "Nike",
-    model: "Balones de Fútbol Nike Flight - Blanco",
+    model: "Balones de Fútbol Nike Flight - Blanco (FB2901-100)",
     colour: "Blanco",
     offers: [
       {
@@ -19812,36 +19759,31 @@ const minedBallProductsChunk4: BallProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fb2901-100-phsbz001.webp&feedId=89032&k=f880b6862df23ec6e465a78b009f36995268e270",
         sizes: ["Talla 5"],
       },
+      {
+        store: "FootStoreFR",
+        price: 132.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2901-100-ballon-de-football-nike-flight-blanc-noir-rouge-cramoisi-taille-5",
+        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_fb2901-100-phsbz001.webp",
+        sizes: ["5"],
+      },
     ],
   },
   {
     id: "nike-balones-de-futbol-nike-flight-blanco",
     brand: "Nike",
-    model: "Balones de Fútbol Nike Flight - Blanco",
+    model: "Balones de Fútbol Nike Flight - Blanco (FZ3023-100)",
     colour: "Blanco",
     offers: [
       {
         store: "FootStoreES",
-        price: 133.0,
+        price: 134.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46075560501&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fz3023-100-phsfz001-nw112724.webp&feedId=89032&k=f34d9b888d229cfd0bf6a833e62da05d0ac1319a",
         sizes: ["Talla 5"],
-      },
-      {
-        store: "FootStoreFR",
-        price: 132.0,
-        priceMax: 133.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffz3023-100-ballon-de-football-nike-flight-blanc-blackened-blue-hyper-crimson-taille-5",
-        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_fz3023-100-phsfz001-nw112724.webp",
-        sizes: ["5"],
-        sizePrices: [
-          { size: "5", price: 133.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2901-100-ballon-de-football-nike-flight-blanc-noir-rouge-cramoisi-taille-5" },
-          { size: "5", price: 132.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffz3023-100-ballon-de-football-nike-flight-blanc-blackened-blue-hyper-crimson-taille-5" },
-        ],
       },
     ],
   },
@@ -20026,7 +19968,7 @@ const minedBallProductsChunk4: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 28.0,
+        price: 27.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46889809177&a=3013769&m=65912",
@@ -20043,7 +19985,7 @@ const minedBallProductsChunk4: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.0,
+        price: 26.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46391407328&a=3013769&m=65912",
@@ -20057,32 +19999,6 @@ const minedBallProductsChunk4: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv6330-702-ballon-de-football-nike-mercurial-fade-volt-hyper-crimson-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-hv6330-702-volt-hyper-crimson-white-1.webp",
-        sizes: ["5"],
-      },
-    ],
-  },
-  {
-    id: "nike-balones-de-futbol-nike-park-2-0-amarillo",
-    brand: "Nike",
-    model: "Balones de Fútbol Nike Park 2.0 - Amarillo",
-    colour: "Amarillo",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 23.0,
-        shipping: 9.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45819212210&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fz7551-765-phsfz001-ss25.webp&feedId=89032&k=db86df71db07fef9343cfdae576badcc28c63692",
-        sizes: ["Talla 5"],
-      },
-      {
-        store: "FootStoreFR",
-        price: 22.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffz7551-765-ballon-de-football-nike-park-2-0-yellow-blue-taille-5",
-        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_fz7551-765-phsfz001-ss25.webp",
         sizes: ["5"],
       },
     ],
@@ -20158,9 +20074,9 @@ const minedBallProductsChunk4: BallProduct[] = [
         price: 25.03,
         shipping: 9.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46318094408&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=46318095503&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hv6335-106-white-smokey-blue-off-white-dusty-cactus-6acf78b2e9b98-1.webp&feedId=89032&k=47fd903c29b0304fa82bdce8cf8ce97eabb9c008",
-        sizes: ["Talla 4"],
+        sizes: ["Talla 3", "Talla 4", "Talla 5"],
       },
       {
         store: "FootStoreFR",
@@ -20169,7 +20085,7 @@ const minedBallProductsChunk4: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv6335-106-ballon-de-football-nike-phantom-white-smokey-blue-off-white-dusty-cactus",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-hv6335-106-white-smokey-blue-off-white-dusty-cactus-6acf78b2e9b98-1.webp",
-        sizes: ["4"],
+        sizes: ["3", "4", "5"],
       },
     ],
   },
@@ -20181,7 +20097,7 @@ const minedBallProductsChunk4: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.0,
+        price: 25.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46696878450&a=3013769&m=65912",
@@ -20258,21 +20174,12 @@ const minedBallProductsChunk4: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.0,
+        price: 26.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46427072852&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hv6249-102-white-volt-hyper-crimson-1.webp&feedId=89032&k=fb4e45c1680290b9467cd261a11864bfff7a56c6",
         sizes: ["Talla 5"],
-      },
-      {
-        store: "FootStoreFR",
-        price: 26.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv6249-102-ballon-nike-pitch-fa-25-white-volt-hyper-crimson",
-        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-hv6249-102-white-volt-hyper-crimson-1.webp",
-        sizes: ["5"],
       },
     ],
   },
@@ -20284,21 +20191,12 @@ const minedBallProductsChunk4: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.0,
+        price: 26.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46391408424&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F2%2F0%2F2025_12_nike_hv6249-710_0.webp&feedId=89032&k=ebc77a87e8c8a4012cba78412ebecee459ee7303",
         sizes: ["Talla 4", "Talla 5"],
-      },
-      {
-        store: "FootStoreFR",
-        price: 26.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv6249-710-ballon-de-football-nike-pitch-fa-25-yellow-purple-hyper-pink",
-        imageUrl: "https://cdn.blazimg.com/1800/product/2/0/2025_12_nike_hv6249-710_0.webp",
-        sizes: ["4", "5"],
       },
     ],
   },
@@ -20316,6 +20214,23 @@ const minedBallProductsChunk4: BallProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=46422339453&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fd%2Fh%2Fdh9796-100-phsfz001.webp&feedId=89032&k=a3433cc7ba98e533ae9e6c85591a78231466f3cc",
         sizes: ["Talla 3"],
+      },
+    ],
+  },
+  {
+    id: "nike-balones-de-futbol-nike-pitch-training-blanco",
+    brand: "Nike",
+    model: "Balones de Fútbol Nike Pitch Training - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 21.0,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46995150102&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fc%2Fu%2Fcu8034-100-phsfh001.webp&feedId=89032&k=e26a55758cfc6e2590223114afd05aac216947f6",
+        sizes: ["Talla 4", "Talla 5"],
       },
     ],
   },
@@ -20502,23 +20417,6 @@ const minedBallProductsChunk4: BallProduct[] = [
     ],
   },
   {
-    id: "nike-balones-de-futbol-nike-skills-total-90-blanco",
-    brand: "Nike",
-    model: "Balones de Fútbol Nike Skills Total 90 - Blanco",
-    colour: "Blanco",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 23.0,
-        shipping: 9.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46450297350&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_ih7533-100_white-black-red-black_1.webp&feedId=89032&k=57393ae9640c88e6f4047ceb4c917cf39adfa020",
-        sizes: ["Talla 1"],
-      },
-    ],
-  },
-  {
     id: "nike-ballon-de-football-nike-strike-team-blanc",
     brand: "Nike",
     model: "Balones de Fútbol Nike Strike Team - Blanco",
@@ -20545,6 +20443,32 @@ const minedBallProductsChunk4: BallProduct[] = [
     ],
   },
   {
+    id: "nike-balones-de-futbol-nike-wsl-academy-blanc",
+    brand: "Nike",
+    model: "Balones de Fútbol Nike WSL Academy - Blanc",
+    colour: "Blanc",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 25.03,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46995181345&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hv6373-100-white-multi-color-gold-6a68c83462af5-1.webp&feedId=89032&k=1d473b43ec6807dc9a417bd3c064e9968222442b",
+        sizes: ["Talla 3", "Talla 4"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 24.33,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv6373-100-ballon-de-football-nike-wsl-academy-white-multi-color-gold",
+        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-hv6373-100-white-multi-color-gold-6a68c83462af5-1.webp",
+        sizes: ["3", "4"],
+      },
+    ],
+  },
+  {
     id: "nike-futbol-formativo-nike-pitch-fa25-amarillo",
     brand: "Nike",
     model: "Fútbol formativo Nike Pitch FA25 - Amarillo (HV6341-710)",
@@ -20555,9 +20479,9 @@ const minedBallProductsChunk4: BallProduct[] = [
         price: 21.18,
         shipping: 9.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44914975229&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=46660175970&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_hv6341-710_yellow-fierce-purple-fierce-purple_1.webp&feedId=89032&k=71b89f9f4122ac5c8207637f5e3fc6b5639f881d",
-        sizes: ["Talla 5"],
+        sizes: ["Talla 3", "Talla 4", "Talla 5"],
       },
       {
         store: "FootStoreFR",
@@ -20566,7 +20490,7 @@ const minedBallProductsChunk4: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv6341-710-ballon-de-football-d-entrainement-nike-pitch-fa25-yellow-fierce-purple-fierce-purple",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_hv6341-710_yellow-fierce-purple-fierce-purple_1.webp",
-        sizes: ["5"],
+        sizes: ["3", "4", "5"],
       },
     ],
   },
@@ -20581,9 +20505,9 @@ const minedBallProductsChunk4: BallProduct[] = [
         price: 21.18,
         shipping: 9.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46037729777&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=46889808525&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_hv6341-702_volt-black-black_1.webp&feedId=89032&k=cd0156aafa60d44275d56e375eb699f976e4aaf4",
-        sizes: ["Talla 5"],
+        sizes: ["Talla 4", "Talla 5"],
       },
       {
         store: "FootStoreFR",
@@ -20592,7 +20516,7 @@ const minedBallProductsChunk4: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv6341-702-ballon-de-football-d-entrainement-nike-pitch-fa25-volt-black-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_hv6341-702_volt-black-black_1.webp",
-        sizes: ["5"],
+        sizes: ["4", "5"],
       },
       {
         store: "ForumSport",
@@ -20613,33 +20537,21 @@ const minedBallProductsChunk4: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.18,
-        priceMax: 23.0,
+        price: 23.0,
         shipping: 9.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45184753496&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=46226026086&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_hv6341-100_white-black-black_1.webp&feedId=89032&k=82d94271f4b6c83141c8794d4c0831cc8cbc0300",
-        sizes: ["Talla 3", "Talla 4", "Talla 5"],
-        sizePrices: [
-          { size: "Talla 3", price: 21.18, url: "https://www.awin1.com/pclick.php?p=45184753496&a=3013769&m=65912" },
-          { size: "Talla 4", price: 21.18, url: "https://www.awin1.com/pclick.php?p=45184753497&a=3013769&m=65912" },
-          { size: "Talla 5", price: 23.0, url: "https://www.awin1.com/pclick.php?p=46226026086&a=3013769&m=65912" },
-        ],
+        sizes: ["Talla 5"],
       },
       {
         store: "FootStoreFR",
-        price: 20.51,
-        priceMax: 23.0,
+        price: 23.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv6341-100-ballon-de-football-d-entrainement-nike-pitch-fa25-white-black-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_hv6341-100_white-black-black_1.webp",
-        sizes: ["3", "4", "5"],
-        sizePrices: [
-          { size: "3", price: 20.51, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv6341-100-ballon-de-football-d-entrainement-nike-pitch-fa25-white-black-black" },
-          { size: "4", price: 20.51, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv6341-100-ballon-de-football-d-entrainement-nike-pitch-fa25-white-black-black" },
-          { size: "5", price: 23.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv6341-100-ballon-de-football-d-entrainement-nike-pitch-fa25-white-black-black" },
-        ],
+        sizes: ["5"],
       },
     ],
   },
@@ -20694,7 +20606,7 @@ const minedBallProductsChunk4: BallProduct[] = [
     offers: [
       {
         store: "PlanetFoot",
-        price: 22.49,
+        price: 20.49,
         shipping: 5.95,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fballon-logo-ii-om-2026-27-bleu-roi-blanc-m26070%3Fvariant%3D54556915728725",
@@ -20711,7 +20623,7 @@ const minedBallProductsChunk4: BallProduct[] = [
     offers: [
       {
         store: "PlanetFoot",
-        price: 22.49,
+        price: 20.49,
         shipping: 5.95,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fballon-metallic-i-om-2026-27-noir-jaune-blanc-taille-5-m26072%3Fvariant%3D54556914680149",
@@ -20762,7 +20674,7 @@ const minedBallProductsChunk4: BallProduct[] = [
     offers: [
       {
         store: "PlanetFoot",
-        price: 24.99,
+        price: 18.99,
         shipping: 5.95,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fballon-om-big-logo-bleu-orange%3Fvariant%3D50607607808341",
@@ -20796,7 +20708,7 @@ const minedBallProductsChunk4: BallProduct[] = [
     offers: [
       {
         store: "PlanetFoot",
-        price: 24.99,
+        price: 16.99,
         shipping: 5.95,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fballon-om-logo-2025-26-bleu%3Fvariant%3D51402033496405",
@@ -20813,7 +20725,7 @@ const minedBallProductsChunk4: BallProduct[] = [
     offers: [
       {
         store: "PlanetFoot",
-        price: 24.99,
+        price: 18.99,
         shipping: 5.95,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fballon-om-logo-embossed-2025-26-bleu-jaune%3Fvariant%3D51402033430869",
@@ -20881,7 +20793,7 @@ const minedBallProductsChunk4: BallProduct[] = [
     offers: [
       {
         store: "PlanetFoot",
-        price: 14.99,
+        price: 9.99,
         shipping: 5.95,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fballon-om-mini-logo-2025-26-bleu%3Fvariant%3D51402031563093",
@@ -21009,9 +20921,6 @@ const minedBallProductsChunk4: BallProduct[] = [
       },
     ],
   },
-];
-
-const minedBallProductsChunk5: BallProduct[] = [
   {
     id: "om-mini-ballon-om-or-2026-heritage-100-ans",
     brand: "Om",
@@ -21107,6 +21016,9 @@ const minedBallProductsChunk5: BallProduct[] = [
       },
     ],
   },
+];
+
+const minedBallProductsChunk5: BallProduct[] = [
   {
     id: "out2play-balon-de-futbol-usa-cosido-out2play-negro",
     brand: "Out2Play",
@@ -21699,7 +21611,7 @@ const minedBallProductsChunk5: BallProduct[] = [
     offers: [
       {
         store: "PlanetFoot",
-        price: 22.49,
+        price: 20.49,
         shipping: 5.95,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fballon-logo-ii-paris-saint-germain-2026-27-bleu-marine-rouge-taille-5-p26120%3Fvariant%3D54556911305045",
@@ -21774,41 +21686,6 @@ const minedBallProductsChunk5: BallProduct[] = [
         imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/ballon-ac-milan-2026-27-rouge-noir-taille-5-085216-01-2.avif?v=1788452845",
         sizes: [],
       },
-      {
-        store: "FootStoreES",
-        price: 18.65,
-        shipping: 9.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46945329601&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2Fu%2Fpuma-085216-01-red-6aa558230d490-1.webp&feedId=89032&k=b2923e0ecea633af38ed33e273ef28cd5109d894",
-        sizes: ["Talla 5"],
-      },
-      {
-        store: "FootStoreFR",
-        price: 18.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F085216-01-ballon-de-football-milan-ac-2026-27-red-taille-5",
-        imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma-085216-01-red-6aa558230d490-1.webp",
-        sizes: ["5"],
-      },
-    ],
-  },
-  {
-    id: "puma-ballon-borussia-dortmund-2026-27-jaune-noir",
-    brand: "Puma",
-    model: "Ballon Borussia Dortmund 2026/27 Jaune Noir",
-    colour: "N/D",
-    offers: [
-      {
-        store: "PlanetFoot",
-        price: 22.49,
-        shipping: 5.95,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fballon-borussia-dortmund-2026-27-jaune-noir-taille-5-085224-01%3Fvariant%3D54228781859157",
-        imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/ballon-borussia-dortmund-2026-27-jaune-noir-taille-5-085224-01-1.jpg?v=1788789112",
-        sizes: [],
-      },
     ],
   },
   {
@@ -21864,6 +21741,23 @@ const minedBallProductsChunk5: BallProduct[] = [
           { size: "5", price: 28.94, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F085064-01-ballon-de-football-puma-stellar-goal-white-black-lime-taille-5" },
           { size: "5", price: 26.34, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F085064-05-ballon-de-football-puma-stellar-goal-white-black-taille-5" },
         ],
+      },
+    ],
+  },
+  {
+    id: "puma-ballon-de-football-puma-stellar-pro-blanc",
+    brand: "Puma",
+    model: "Ballon de football Puma Stellar Pro - Blanc",
+    colour: "Blanc",
+    offers: [
+      {
+        store: "FootStoreFR",
+        price: 50.26,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F085058-01-ballon-de-football-puma-stellar-pro-white-taille-5",
+        imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma-085058-01-white-6a831aad72d75-1.webp",
+        sizes: ["5"],
       },
     ],
   },
@@ -21978,7 +21872,7 @@ const minedBallProductsChunk5: BallProduct[] = [
     offers: [
       {
         store: "PlanetFoot",
-        price: 9.99,
+        price: 7.99,
         shipping: 5.95,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fballon-om-mini-pre-match-orange%3Fvariant%3D47856237838677",
@@ -22031,6 +21925,32 @@ const minedBallProductsChunk5: BallProduct[] = [
     ],
   },
   {
+    id: "puma-balon-de-futbol-prematch-om-2025-264-blanco",
+    brand: "Puma",
+    model: "Balón de fútbol Prematch OM 2025/264 - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 11.77,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46995169302&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2Fu%2Fpuma_084057-01_white_1.webp&feedId=89032&k=92ab413dd5e164756f2afe2fcead37e8f9f776e1",
+        sizes: ["Talla mini"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 11.18,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F084057-01-ballon-de-football-prematch-om-2025-264-white-taille-mini",
+        imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma_084057-01_white_1.webp",
+        sizes: ["mini"],
+      },
+    ],
+  },
+  {
     id: "puma-balon-de-futbol-training-puma-league-blanc",
     brand: "Puma",
     model: "Balón de fútbol Training Puma League - Blanc",
@@ -22052,74 +21972,6 @@ const minedBallProductsChunk5: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F085132-01-ballon-de-football-training-puma-league-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma-085132-01-white-6b05ac4a805ee-1.webp",
-        sizes: ["5"],
-      },
-    ],
-  },
-  {
-    id: "puma-borussia-dortmund-culture-negro",
-    brand: "Puma",
-    model: "Balón Puma Borussia Dortmund Culture - Negro",
-    colour: "Negro",
-    offers: [
-      {
-        store: "ForumSport",
-        price: 16.97,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45295252810&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001140387-00-P-X-20260714082042.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzk5NXxpbWFnZS9qcGVnfGFESm1MMmhsTnk4eE16ZzVNVGs0TVRJM09USTJNaTl0WldScFlYTmZNVEF3TVRFME1ETTROMTh3TUY5UVgxZ3RNakF5TmpBM01UUXdPREl3TkRJdWFuQm58YTJmMTkxNGE5MGUxYzZiMDQ4ZDJjZGI0MmQwNTIzMDcyOTM1N2ZkMjcyNzVkOWEyZmU5ZDg0NTM5ZTc0YTNjOQ&feedId=58083&k=a00c1c70633959111a65411906e84d212c10669f",
-        sizes: ["5"],
-      },
-    ],
-  },
-  {
-    id: "puma-orbita-la-liga-1-fifa-quality-pro",
-    brand: "Puma",
-    model: "Balón Puma Orbita La Liga 1 Fifa Quality Pro",
-    colour: "N/D",
-    offers: [
-      {
-        store: "ForumSport",
-        price: 97.99,
-        shipping: 3.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44341425336&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001007473-00-P-X-20240116161328.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODIzMHxpbWFnZS9qcGVnfGFERXpMMmcyTUM4eE1Ua3hOVFk1T1RBNU16VXpOQzl0WldScFlYTmZNVEF3TVRBd056UTNNMTh3TUY5UVgxZ3RNakF5TkRBeE1UWXhOakV6TWpndWFuQm58Y2Q1ZDdkYzBmNTc4NWI3YTNhODU3M2E5NWMzNThlNDJkZWVmMWMzZjU3NzMxNDNjNzAyYmE1ZDY4ZjkxZWY0NQ&feedId=58083&k=95d4652ef572a391fe9f7d10baedbc6d2f165038",
-        sizes: ["5"],
-      },
-    ],
-  },
-  {
-    id: "puma-orbita-serie-a-blanco",
-    brand: "Puma",
-    model: "Balón Puma Orbita Serie A - Blanco",
-    colour: "Blanco",
-    offers: [
-      {
-        store: "ForumSport",
-        price: 23.09,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41944453452&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001007477-00-P-X-20240116161328.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODMyOHxpbWFnZS9qcGVnfGFEY3hMMmczTkM4eE1Ua3hOVFk1T1RZNE16TTFPQzl0WldScFlYTmZNVEF3TVRBd056UTNOMTh3TUY5UVgxZ3RNakF5TkRBeE1UWXhOakV6TWpndWFuQm58Yzc5NTg3ZjJiNzg2NDg2NzNlNzA4MDFjZTRiMWNlZGQxNDgxZWRiZTdlZjAyYmYyNzkyMjU1MGNiMmQ1NTVlMA&feedId=58083&k=74148899c0077139018a19052b09d40bbe07572c",
-        sizes: ["5"],
-      },
-    ],
-  },
-  {
-    id: "puma-orbita-ultimate-premier-league-blanco",
-    brand: "Puma",
-    model: "Balón Puma Orbita Ultimate Premier League - Blanco",
-    colour: "Blanco",
-    offers: [
-      {
-        store: "ForumSport",
-        price: 81.33,
-        shipping: 3.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45841261646&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001107999-00-P-X-20260220152323.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzYxMXxpbWFnZS9qcGVnfGFEWXlMMmczWWk4eE16VTVNakV3TnpBMU56RTRNaTl0WldScFlYTmZNVEF3TVRFd056azVPVjh3TUY5UVgxZ3RNakF5TmpBeU1qQXhOVEl6TWpNdWFuQm58MTZiNzVjODZiYjY0YmQ3ZjQyMDQwNDQ3NWJkM2M4ZjA0MTE1ZjZiYjg0NzY0ZWY1MjZmZGU2YjM0MDc0MWMyMA&feedId=58083&k=dec52e9a85209325279eb901902bd56e06b4c4f8",
         sizes: ["5"],
       },
     ],
@@ -22426,32 +22278,6 @@ const minedBallProductsChunk5: BallProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F085149-01-ballon-de-football-puma-stellar-cup-laliga-hi-viz-yellow",
         imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma-085149-01-6ae908c30324f-1.webp",
         sizes: ["5"],
-      },
-    ],
-  },
-  {
-    id: "puma-balones-de-futbol-puma-stellar-cup-pl-reactivity-blanc",
-    brand: "Puma",
-    model: "Balones de Fútbol Puma Stellar Cup Pl Reactivity - Blanc",
-    colour: "Blanc",
-    offers: [
-      {
-        store: "ForumSport",
-        price: 20.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45595710280&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102154-00-P-X-20260812114412.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODY3OHxpbWFnZS9qcGVnfGFEUmxMMmhrTXk4eE16azFNRFE1TURBMU1EVTVNQzl0WldScFlYTmZNVEF3TVRFd01qRTFORjh3TUY5UVgxZ3RNakF5TmpBNE1USXhNVFEwTVRJdWFuQm58MTlhNDcyODg1YjA1YWY4MWIyOTI3NzJlZjI3Mjk2NTkwY2NmNTY1YjliNTAxNmVmNWYxNDlhNWY5Y2Y4NTUxOA&feedId=58083&k=2fad203cc79ff434d5b6b5d1f02cd3a369f3c79e",
-        sizes: ["5"],
-      },
-      {
-        store: "SportIsGoodES",
-        price: 25.34,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45177897916&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fp%2Fu%2Fpuma-085113-01-puma-white-multicolor-6a428fa1b5b28-1.jpg&feedId=89044&k=26ef2a70cb260e6ec819cac29b072d31d4f74e3d",
-        sizes: ["Talla 5"],
       },
     ],
   },
@@ -23017,7 +22843,7 @@ const minedBallProductsChunk5: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.0,
+        price: 22.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45130825120&a=3013769&m=65912",
@@ -23527,7 +23353,7 @@ const minedBallProductsChunk5: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.0,
+        price: 28.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46414685462&a=3013769&m=65912",
@@ -23681,6 +23507,32 @@ const minedBallProductsChunk5: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fl110049-140-ballon-de-football-select-planet-v23-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/L/1/L110049-140.webp",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
+    id: "select-balones-de-futbol-select-planet-v26-28-blanc",
+    brand: "Select",
+    model: "Balones de Fútbol Select Planet V26_28 - Blanc",
+    colour: "Blanc",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 46.19,
+        shipping: 9.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46995179174&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fe%2Fselect-l310021-140-white-green-6a3bbb8b7ac7d-1.webp&feedId=89032&k=5a936fdc9270b41e3528e93d5a9e592187c0619f",
+        sizes: ["Talla 5"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 45.32,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fl310021-140-ballon-de-football-select-planet-v26-28-white-green-taille-5",
+        imageUrl: "https://cdn.blazimg.com/1800/product/s/e/select-l310021-140-white-green-6a3bbb8b7ac7d-1.webp",
         sizes: ["5"],
       },
     ],
@@ -23875,23 +23727,6 @@ const minedBallProductsChunk5: BallProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Febsb004-ballon-de-football-senseball-blanc-bleu-taille-3",
         imageUrl: "https://cdn.blazimg.com/1800/product/s/e/senseball_ebsb004_blanc-bleu_1.webp",
         sizes: ["3"],
-      },
-    ],
-  },
-  {
-    id: "sklz-balon-de-futbol-de-entrenamiento-sklz-golden-touch-weighted-marron",
-    brand: "SKLZ",
-    model: "Balón de fútbol de entrenamiento SKLZ Golden Touch Weighted - Marrón",
-    colour: "Marrón",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 37.0,
-        shipping: 9.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46508604087&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fk%2Fsklz_3406_1.webp&feedId=89032&k=cc27faa244d1276796cf4e89d5f9a497437ab6f9",
-        sizes: ["Talla 3"],
       },
     ],
   },
@@ -25899,9 +25734,6 @@ const minedBallProductsChunk5: BallProduct[] = [
       },
     ],
   },
-];
-
-const minedBallProductsChunk6: BallProduct[] = [
   {
     id: "sportsafe-balon-de-futbol-sportsafe-pvc-practice-naranja",
     brand: "Sportsafe",
@@ -25932,23 +25764,6 @@ const minedBallProductsChunk6: BallProduct[] = [
         currency: "GBP",
         url: "https://www.awin1.com/pclick.php?p=42124683164&a=3013769&m=118941",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Asportsafeuk.com%2Fwp-content%2Fuploads%2F2025%2F02%2FHE1827000_1430631-DAV-SPT-P01.jpg&feedId=109102&k=7fd369cba85ab384f3fe977a88a6428b80e13c28",
-        sizes: [],
-      },
-    ],
-  },
-  {
-    id: "spyro-trainer-11",
-    brand: "Spyro",
-    model: "Balón Spyro Trainer 11",
-    colour: "N/D",
-    offers: [
-      {
-        store: "ForumSport",
-        price: 11.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39265360846&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000979131-00-P-X-20240712135400.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODg3NHxpbWFnZS9qcGVnfGFHSmlMMmc1WVM4eE1qSTFNamt5T1RVMU5qVXhNQzl0WldScFlYTmZNVEF3TURrM09URXpNVjh3TUY5UVgxZ3RNakF5TkRBM01USXhNelUwTURBdWFuQm58ZGI3MzZlZjE3YjE4YWJjZTQyZDhmZTA4NGRmMjVjMGU4N2YxZTRmMWQ4ODZjMWE0YjRkMTdkNjM3MTBiYTdhZg&feedId=58083&k=fd0ffa46dce7534dd62481e62aab8d4539e82f63",
         sizes: [],
       },
     ],
@@ -26145,6 +25960,9 @@ const minedBallProductsChunk6: BallProduct[] = [
       },
     ],
   },
+];
+
+const minedBallProductsChunk6: BallProduct[] = [
   {
     id: "team-merchandise-balon-de-futbol-32-panel-camo-signature-team-merchandise-gris-2",
     brand: "Team Merchandise",
@@ -27153,7 +26971,7 @@ const minedBallProductsChunk6: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 44.0,
+        price: 45.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41446541893&a=3013769&m=65912",
@@ -27162,7 +26980,7 @@ const minedBallProductsChunk6: BallProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 43.0,
+        price: 44.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100176001-ballon-de-football-uhlsport-attack-addglue-blanc-vert-fonce-argent",
@@ -27588,7 +27406,7 @@ const minedBallProductsChunk6: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.0,
+        price: 23.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40944592335&a=3013769&m=65912",
@@ -27616,63 +27434,9 @@ const minedBallProductsChunk6: BallProduct[] = [
     ],
   },
   {
-    id: "uhlsport-ballon-de-football-uhlsport-revolution-thermobonded-jaune",
-    brand: "Uhlsport",
-    model: "Balones de Fútbol Uhlsport Revolution Thermobonded - Amarillo (100171502)",
-    colour: "Amarillo",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 58.49,
-        shipping: 9.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39599634689&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_100171502_jaune-fluo-orange-fluo-noir_1.webp&feedId=89032&k=0f8c21911f646abf8703bf7f7b7d15f39d98b8c5",
-        sizes: ["Talla 5"],
-      },
-      {
-        store: "FootStoreFR",
-        price: 57.66,
-        priceMax: 80.26,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100171502-ballon-de-football-uhlsport-revolution-thermobonded-jaune-fluo-orange-fluo-noir-taille-5",
-        imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_100171502_jaune-fluo-orange-fluo-noir_1.webp",
-        sizes: ["5"],
-        sizePrices: [
-          { size: "5", price: 57.66, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100171502-ballon-de-football-uhlsport-revolution-thermobonded-jaune-fluo-orange-fluo-noir-taille-5" },
-          { size: "5", price: 80.26, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100176202-ballon-de-football-uhlsport-revolution-thermobonded-jaune-fluo-rouge-fluo-noir-taille-5" },
-        ],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 69.66,
-        priceMax: 85.26,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100171502-ballon-de-football-uhlsport-revolution-thermobonded-jaune-fluo-orange-fluo-noir-taille-5",
-        imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_100171502_jaune-fluo-orange-fluo-noir_1.webp",
-        sizes: ["5"],
-        sizePrices: [
-          { size: "5", price: 69.66, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100171502-ballon-de-football-uhlsport-revolution-thermobonded-jaune-fluo-orange-fluo-noir-taille-5" },
-          { size: "5", price: 85.26, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100176202-ballon-de-football-uhlsport-revolution-thermobonded-jaune-fluo-rouge-fluo-noir-taille-5" },
-        ],
-      },
-      {
-        store: "SportIsGoodES",
-        price: 70.59,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45925129215&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fu%2Fh%2Fuhlsport_100171502_jaune-fluo-orange-fluo-noir_1.jpg&feedId=89044&k=75b1b567f5b089e723e7662fb12f2e91101345b6",
-        sizes: ["Talla 5"],
-      },
-    ],
-  },
-  {
     id: "uhlsport-balones-de-futbol-uhlsport-revolution-thermobonded-amarillo",
     brand: "Uhlsport",
-    model: "Balones de Fútbol Uhlsport Revolution Thermobonded - Amarillo (100176202)",
+    model: "Balones de Fútbol Uhlsport Revolution Thermobonded - Amarillo",
     colour: "Amarillo",
     offers: [
       {
@@ -27683,6 +27447,15 @@ const minedBallProductsChunk6: BallProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=41323543490&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_100176202_jaune-fluo-rouge-fluo-noir_1.webp&feedId=89032&k=9c3cd3c38f714de81d891c098dcd5696ce00a304",
         sizes: ["Talla 5"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 80.26,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100176202-ballon-de-football-uhlsport-revolution-thermobonded-jaune-fluo-rouge-fluo-noir-taille-5",
+        imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_100176202_jaune-fluo-rouge-fluo-noir_1.webp",
+        sizes: ["5"],
       },
     ],
   },
@@ -27835,7 +27608,7 @@ const minedBallProductsChunk6: BallProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 19.0,
+        price: 20.0,
         shipping: 9.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38914635728&a=3013769&m=65912",
@@ -28524,6 +28297,352 @@ const minedBallProductsChunk6: BallProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=40656540348&a=3013769&m=19598",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2F5a%2F04%2Fd0%2F201441-1_600x600.jpg&feedId=99907&k=f521d310f08d40a9d8a145d8a70771a315d050ec",
         sizes: [],
+      },
+    ],
+  },
+  {
+    id: "adidas-balones-de-futbol-adidas-fifa-world-cup-26tm-trionda-league-blanco",
+    brand: "Adidas",
+    model: "Ballon de football adidas FIFA World Cup 26™ Trionda League - Blanc",
+    colour: "Blanc",
+    offers: [
+      {
+        store: "AdidasCO",
+        price: 119970.0,
+        shipping: 0,
+        currency: "COP",
+        url: "https://www.awin1.com/pclick.php?p=42666148120&a=3013769&m=79924",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F003fe4f765104f48944e88b35da0047b_9366%2FBalon_Trionda_League_Copa_Mundial_de_la_FIFA_26tm_Blanco_JD8030_01_00_standard.jpg&feedId=95017&k=b5c06d1171444d24df907ee96385b9ce5a7ed68f",
+        sizes: ["4", "5"],
+      },
+    ],
+  },
+  {
+    id: "adidas-balon-adidas-club-local-real-madrid-blanco",
+    brand: "Adidas",
+    model: "Balón adidas Club Local Real Madrid - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "AdidasCO",
+        price: 109950.0,
+        shipping: 0,
+        currency: "COP",
+        url: "https://www.awin1.com/pclick.php?p=46620036023&a=3013769&m=79924",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fb5cea0d47f97438586409022eeb649bb_9366%2FBalon_Club_Local_Real_Madrid_Blanco_KX4250_01_00_standard.jpg&feedId=95017&k=16dd998a50a7d9cd5eafb06645eb1112071a6b42",
+        sizes: ["4", "5"],
+      },
+    ],
+  },
+  {
+    id: "adidas-espana-mundial-2026-pro-blanco",
+    brand: "Adidas",
+    model: "Balón Adidas Espana Mundial 2026 Pro - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 104.99,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46249379743&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001121161-00-P-X-20260408121617.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTg0N3xpbWFnZS9qcGVnfGFEUTFMMmd4Tnk4eE16WTROVFF5T1RJek9UZ3pPQzl0WldScFlYTmZNVEF3TVRFeU1URTJNVjh3TUY5UVgxZ3RNakF5TmpBME1EZ3hNakUyTVRjdWFuQm58YTIzMjJjMzA5Nzc2MGE0NzQ3MDc0MTg3ZDM0NjhjM2QzMTdlMmVlZjNmODdlY2I2NjA2ZGIyYjU3OTU3ZGFjOA&feedId=58083&k=d3211eba75f8b013278517cf696fed3d24902112",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
+    id: "adidas-balones-de-futbol-adidas-coupe-du-monde-2026-trionda-training-blanco",
+    brand: "Adidas",
+    model: "Balón adidas Trionda Training Copa Mundial de la FIFA 26™ - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "AdidasCO",
+        price: 83970.0,
+        shipping: 0,
+        currency: "COP",
+        url: "https://www.awin1.com/pclick.php?p=43247157086&a=3013769&m=79924",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3f6dcc811fbe49a38397134fbfc5c3f9_9366%2FBalon_Trionda_Training_Copa_Mundial_de_la_FIFA_26tm_Blanco_JD8032_01_00_standard.jpg&feedId=95017&k=2a354df87c5d151ae00461570668f415cd01ed6b",
+        sizes: ["3"],
+      },
+    ],
+  },
+  {
+    id: "adidas-minibalon-adidas-messi-rojo",
+    brand: "Adidas",
+    model: "Minibalón adidas Messi - Rojo",
+    colour: "Rojo",
+    offers: [
+      {
+        store: "AdidasCO",
+        price: 79950.0,
+        shipping: 0,
+        currency: "COP",
+        url: "https://www.awin1.com/pclick.php?p=45422275980&a=3013769&m=79924",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F6554e153ef9045a791068aeb078960fd_9366%2FMinibalon_Messi_Rojo_KE5170_01_00_standard.jpg&feedId=95017&k=d8b6cb0e2e5dae81d32b4fb6154d0fc33c7c9ed6",
+        sizes: ["1"],
+      },
+    ],
+  },
+  {
+    id: "athletic-club-escudo-unique-in-the-world-rojo",
+    brand: "Athletic Club",
+    model: "Balón Athletic Club Escudo Unique In The World - Rojo",
+    colour: "Rojo",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 25.2,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=44212218946&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001118570-00-P-X-20260311150058.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODA5MHxpbWFnZS9qcGVnfGFEYzRMMmcwWmk4eE16WXpNakExTkRReU56WTNPQzl0WldScFlYTmZNVEF3TVRFeE9EVTNNRjh3TUY5UVgxZ3RNakF5TmpBek1URXhOVEF3TlRndWFuQm58NzAxMTMwZWE3NWNkYWI2NjFhM2JmMjRmZjlkMTBmZGEzOWQ0MzMwN2MzNjViZDU2ZjA3M2M3M2U2OTM1MTcwMg&feedId=58083&k=4cfbfc051100c554adc3ce2435ee8a4f833efc92",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
+    id: "athletic-club-firmas-25-26-blanco",
+    brand: "Athletic Club",
+    model: "Balón Athletic Club Firmas 25/26 - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 28.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=43960702210&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001110789-00-P-X-20260205155057.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTI4NXxpbWFnZS9qcGVnfGFEWTNMMmd6Tnk4eE16VTFNRE15TlRRNU56ZzROaTl0WldScFlYTmZNVEF3TVRFeE1EYzRPVjh3TUY5UVgxZ3RNakF5TmpBeU1EVXhOVFV3TlRjdWFuQm58ODM1ZWJmZTVhM2IxYmFhOTQzMGMyZmY0NzY3ZDQ5YjZmOGJhZjZhZWE5Mjg0MjM3NTBmMmI1ZTYyZWM3ZjcyYw&feedId=58083&k=31f0f61f87f1e2dc698ae96810a308427a002cd5",
+        sizes: [],
+      },
+    ],
+  },
+  {
+    id: "athletic-club-balon-athletic-club-retro-historico-marron",
+    brand: "Athletic Club",
+    model: "Balón Athletic Club Retro Historico - Marron",
+    colour: "Marron",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 35.69,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45692355186&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095699-00-P-X-20251021155025.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTUwNXxpbWFnZS9qcGVnfGFETmxMMmd6TUM4eE16STJNVFF5TkRFMk5EZzVOQzl0WldScFlYTmZNVEF3TVRBNU5UWTVPVjh3TUY5UVgxZ3RNakF5TlRFd01qRXhOVFV3TWpVdWFuQm58MjBiMjIzYTA5ZTkwZTcyNWE4YTZjMWM5YjY5NzA0YzhmYWUzZDE0NGE5ZmQzNzBlODM0NmUwMDM1YTNhYWI2MQ&feedId=58083&k=21ed943d36b4a7d6d27c185e1fa86f833234c2b6",
+        sizes: [],
+      },
+    ],
+  },
+  {
+    id: "athletic-club-unique-in-the-world-5-negro",
+    brand: "Athletic Club",
+    model: "Balón Athletic Club Unique In The World 5 - Negro",
+    colour: "Negro",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 26.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=42943329799&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095727-00-P-X-20251021153719.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTU3OHxpbWFnZS9qcGVnfGFHSXdMMmhoTXk4eE16STJNVFF5TmpFNU5qVXhNQzl0WldScFlYTmZNVEF3TVRBNU5UY3lOMTh3TUY5UVgxZ3RNakF5TlRFd01qRXhOVE0zTVRrdWFuQm58ODAxNTQxZDU2ZDAwODFhYWFkNWQ4MzQ1MDJjYWVkYWFlOGE0YmE5YTBmYWJiZDZmZjBiYWYyYzljYTJmN2M5Yw&feedId=58083&k=cced934901e06ff2894da6f85f70f05b3eab01e0",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
+    id: "kempa-buteo-naranja",
+    brand: "kempa",
+    model: "Balón kempa Buteo - Naranja",
+    colour: "Naranja",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 38.39,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=42273448917&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069765-00-P-X-20250829115507.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzkwOHxpbWFnZS9qcGVnfGFHWmhMMmczT1M4eE16RTBOekF5TWprNE16RTVPQzl0WldScFlYTmZNVEF3TVRBMk9UYzJOVjh3TUY5UVgxZ3RNakF5TlRBNE1qa3hNVFUxTURjdWFuQm58OGE2MzMxMzk3MGNiMjRhZjhiMDZkMWVlZjM4MmFlZTE5MmYyZGEzNWQyZTliOThmMjIyYmExMTYzNTFkOWM4NQ&feedId=58083&k=de38cd37c3892f7417e708ff2382dfb3be44bced",
+        sizes: [],
+      },
+    ],
+  },
+  {
+    id: "kempa-spectrum-synergy-primo-negro",
+    brand: "kempa",
+    model: "Balón kempa Spectrum Synergy Primo - Negro",
+    colour: "Negro",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 31.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=42273448909&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069766-00-P-X-20250829115507.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTA0OHxpbWFnZS9qcGVnfGFEa3lMMmd5WWk4eE16RTBOekF5TXpFM09UZ3dOaTl0WldScFlYTmZNVEF3TVRBMk9UYzJObDh3TUY5UVgxZ3RNakF5TlRBNE1qa3hNVFUxTURjdWFuQm58ZTllNzE5ZDIwM2EzNWJkMzZhMjhjZGY1N2I3NTgyZGNmYTljMWY3ZTU1OWUzMjYwNjk4NzVlNzJlYmQyMzY2Mg&feedId=58083&k=e4b6e17d49620a756d93272bf13dc6b06bbab766",
+        sizes: [],
+      },
+    ],
+  },
+  {
+    id: "macron-ballon-de-football-macron-oasis-xg-n-3-blanc",
+    brand: "Macron",
+    model: "Ballon de football Macron Oasis XG N.3 - Blanc",
+    colour: "Blanc",
+    offers: [
+      {
+        store: "SportIsGoodFR",
+        price: 30.27,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F5910374-ballon-de-football-macron-oasis-xg-n-3-blanc-bleu-noir-taille-3",
+        imageUrl: "https://cdn.blazimg.com/1800/product/m/a/macron_5910374_blanc-bleu-noir_1.webp",
+        sizes: ["3"],
+      },
+    ],
+  },
+  {
+    id: "puma-borussia-dortmund-culture-negro",
+    brand: "Puma",
+    model: "Balón Puma Borussia Dortmund Culture - Negro",
+    colour: "Negro",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 16.97,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45295252810&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001140387-00-P-X-20260714082042.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzk5NXxpbWFnZS9qcGVnfGFESm1MMmhsTnk4eE16ZzVNVGs0TVRJM09USTJNaTl0WldScFlYTmZNVEF3TVRFME1ETTROMTh3TUY5UVgxZ3RNakF5TmpBM01UUXdPREl3TkRJdWFuQm58YTJmMTkxNGE5MGUxYzZiMDQ4ZDJjZGI0MmQwNTIzMDcyOTM1N2ZkMjcyNzVkOWEyZmU5ZDg0NTM5ZTc0YTNjOQ&feedId=58083&k=a00c1c70633959111a65411906e84d212c10669f",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
+    id: "puma-orbita-la-liga-1-fifa-quality-pro",
+    brand: "Puma",
+    model: "Balón Puma Orbita La Liga 1 Fifa Quality Pro",
+    colour: "N/D",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 97.99,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=44341425336&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001007473-00-P-X-20240116161328.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODIzMHxpbWFnZS9qcGVnfGFERXpMMmcyTUM4eE1Ua3hOVFk1T1RBNU16VXpOQzl0WldScFlYTmZNVEF3TVRBd056UTNNMTh3TUY5UVgxZ3RNakF5TkRBeE1UWXhOakV6TWpndWFuQm58Y2Q1ZDdkYzBmNTc4NWI3YTNhODU3M2E5NWMzNThlNDJkZWVmMWMzZjU3NzMxNDNjNzAyYmE1ZDY4ZjkxZWY0NQ&feedId=58083&k=95d4652ef572a391fe9f7d10baedbc6d2f165038",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
+    id: "puma-orbita-serie-a-blanco",
+    brand: "Puma",
+    model: "Balón Puma Orbita Serie A - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 23.09,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=41944453452&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001007477-00-P-X-20240116161328.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODMyOHxpbWFnZS9qcGVnfGFEY3hMMmczTkM4eE1Ua3hOVFk1T1RZNE16TTFPQzl0WldScFlYTmZNVEF3TVRBd056UTNOMTh3TUY5UVgxZ3RNakF5TkRBeE1UWXhOakV6TWpndWFuQm58Yzc5NTg3ZjJiNzg2NDg2NzNlNzA4MDFjZTRiMWNlZGQxNDgxZWRiZTdlZjAyYmYyNzkyMjU1MGNiMmQ1NTVlMA&feedId=58083&k=74148899c0077139018a19052b09d40bbe07572c",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
+    id: "puma-orbita-ultimate-premier-league-blanco",
+    brand: "Puma",
+    model: "Balón Puma Orbita Ultimate Premier League - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 81.33,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45841261646&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001107999-00-P-X-20260220152323.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzYxMXxpbWFnZS9qcGVnfGFEWXlMMmczWWk4eE16VTVNakV3TnpBMU56RTRNaTl0WldScFlYTmZNVEF3TVRFd056azVPVjh3TUY5UVgxZ3RNakF5TmpBeU1qQXhOVEl6TWpNdWFuQm58MTZiNzVjODZiYjY0YmQ3ZjQyMDQwNDQ3NWJkM2M4ZjA0MTE1ZjZiYjg0NzY0ZWY1MjZmZGU2YjM0MDc0MWMyMA&feedId=58083&k=dec52e9a85209325279eb901902bd56e06b4c4f8",
+        sizes: ["5"],
+      },
+    ],
+  },
+  {
+    id: "puma-balones-de-futbol-puma-stellar-cup-pl-reactivity-blanc",
+    brand: "Puma",
+    model: "Balones de Fútbol Puma Stellar Cup Pl Reactivity - Blanc",
+    colour: "Blanc",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 20.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45595710280&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102154-00-P-X-20260812114412.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODY3OHxpbWFnZS9qcGVnfGFEUmxMMmhrTXk4eE16azFNRFE1TURBMU1EVTVNQzl0WldScFlYTmZNVEF3TVRFd01qRTFORjh3TUY5UVgxZ3RNakF5TmpBNE1USXhNVFEwTVRJdWFuQm58MTlhNDcyODg1YjA1YWY4MWIyOTI3NzJlZjI3Mjk2NTkwY2NmNTY1YjliNTAxNmVmNWYxNDlhNWY5Y2Y4NTUxOA&feedId=58083&k=2fad203cc79ff434d5b6b5d1f02cd3a369f3c79e",
+        sizes: ["5"],
+      },
+      {
+        store: "SportIsGoodES",
+        price: 25.34,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45177897916&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fp%2Fu%2Fpuma-085113-01-puma-white-multicolor-6a428fa1b5b28-1.jpg&feedId=89044&k=26ef2a70cb260e6ec819cac29b072d31d4f74e3d",
+        sizes: ["Talla 5"],
+      },
+    ],
+  },
+  {
+    id: "spyro-trainer-11",
+    brand: "Spyro",
+    model: "Balón Spyro Trainer 11",
+    colour: "N/D",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 11.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=39265360846&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000979131-00-P-X-20240712135400.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODg3NHxpbWFnZS9qcGVnfGFHSmlMMmc1WVM4eE1qSTFNamt5T1RVMU5qVXhNQzl0WldScFlYTmZNVEF3TURrM09URXpNVjh3TUY5UVgxZ3RNakF5TkRBM01USXhNelUwTURBdWFuQm58ZGI3MzZlZjE3YjE4YWJjZTQyZDhmZTA4NGRmMjVjMGU4N2YxZTRmMWQ4ODZjMWE0YjRkMTdkNjM3MTBiYTdhZg&feedId=58083&k=fd0ffa46dce7534dd62481e62aab8d4539e82f63",
+        sizes: [],
+      },
+    ],
+  },
+  {
+    id: "uhlsport-ballon-de-football-uhlsport-revolution-thermobonded-jaune",
+    brand: "Uhlsport",
+    model: "Balones de Fútbol Uhlsport Revolution Thermobonded - Amarillo (100171502)",
+    colour: "Amarillo",
+    offers: [
+      {
+        store: "SportIsGoodFR",
+        price: 69.66,
+        priceMax: 85.26,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100171502-ballon-de-football-uhlsport-revolution-thermobonded-jaune-fluo-orange-fluo-noir-taille-5",
+        imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_100171502_jaune-fluo-orange-fluo-noir_1.webp",
+        sizes: ["5"],
+        sizePrices: [
+          { size: "5", price: 69.66, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100171502-ballon-de-football-uhlsport-revolution-thermobonded-jaune-fluo-orange-fluo-noir-taille-5" },
+          { size: "5", price: 85.26, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100176202-ballon-de-football-uhlsport-revolution-thermobonded-jaune-fluo-rouge-fluo-noir-taille-5" },
+        ],
+      },
+      {
+        store: "SportIsGoodES",
+        price: 70.59,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45925129215&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fu%2Fh%2Fuhlsport_100171502_jaune-fluo-orange-fluo-noir_1.jpg&feedId=89044&k=75b1b567f5b089e723e7662fb12f2e91101345b6",
+        sizes: ["Talla 5"],
       },
     ],
   },
