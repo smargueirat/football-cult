@@ -27,7 +27,7 @@ tr '\0' '\n' < "$W/l" | grep -v -e __pycache__ -e '^\.claude/' -e '^\.rc-phone' 
 cd /
 extra=(); for p in home/piojo/.oci home/piojo/.config/fc-alerts.env; do [ -e "$p" ] && extra+=("$p"); done
 # Exit 1 de tar = "un archivo cambió mientras lo leía" (un log): no es fallo.
-tar -czf "$W/b.tgz" --ignore-failed-read -C "$W" redis.json repo.bundle repo-files.lst \
+tar -czf "$W/b.tgz" --ignore-failed-read --exclude=home/piojo/fc-data/feeds --exclude=home/piojo/fc-data/feeds-bak -C "$W" redis.json repo.bundle repo-files.lst \
   -C / home/piojo/fc-data home/piojo/.cloudflared home/piojo/.ssh/oracle_fc* "${extra[@]}" \
   -C "$REPO" .env.local -T "$W/repo-files.lst" || [ $? -eq 1 ]
 openssl enc -aes-256-cbc -pbkdf2 -iter 200000 -salt -pass "file:$KEY" -in "$W/b.tgz" -out "$W/$name"
