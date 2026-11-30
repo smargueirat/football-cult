@@ -10,6 +10,22 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-11-30: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "lyon-retro-2003-home": "lyon-retro-2006-home",
+  "gremio-retro-1990-home": "gremio-retro-202021-home",
+  "canada-retro-201920-home": "canada-retro-2019-home",
+  "torino-retro-199697-home": "torino-retro-199798-home",
+  "italia-retro-1994-away": "italia-retro-200203-away",
+  "werderbremen-third-202526": "werderbremen-retro-202021-third",
+  "estadosunidos-retro-201617-home": "estadosunidos-retro-2016-home",
+  "astonvilla-retro-1997-home": "astonvilla-retro-1994-home",
+  "juventus-retro-201415-away": "juventus-retro-201718-away",
+  "roma-third-202526-kids": "roma-third-202627-kids",
+  "mallorca-away-202526": "mallorca-retro-202324-away",
+  "nigeria-retro-1994-away": "nigeria-retro-1996-away",
+  "brasil-home-202627": "bra-home-2026",
+  "parmacalcio-retro-202021-third": "parmacalcio-retro-202223-third",
   // 2026-11-30: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
   "laspalmas-retro-2019-away": "laspalmas-retro-201920-away",
@@ -392,7 +408,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "santos-retro-2023-home": "santos-retro-2024-home",
   "reading-home-202526": "reading-retro-202223-home",
   "burnley-retro-202223-home": "burnley-retro-202122-home",
-  "gremio-retro-199596-home": "gremio-retro-1990-home",
+  "gremio-retro-199596-home": "gremio-retro-202021-home",
   "monterrey-retro-202021-away": "monterrey-retro-201920-away",
   "werderbremen-retro-202223-away": "werderbremen-retro-202122-away",
   "koln-retro-2023-home": "koln-retro-202425-home",
@@ -499,7 +515,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "juventus-retro-202223-prematch": "juventus-retro-202324-prematch",
   "mexico-retro-2006-away": "mexico-retro-200809-away",
   "mancity-retro-2003-home": "mancity-retro-199901-home",
-  "juventus-retro-201516-away": "juventus-retro-201415-away",
+  "juventus-retro-201516-away": "juventus-retro-201718-away",
   "juventus-retro-199596-away": "juventus-retro-199697-away",
   "ghana-retro-2014-away": "ghana-retro-201819-away",
   "peru-retro-2019-home": "peru-retro-2018-home",
@@ -609,7 +625,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // 2026-11-05: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "barcelona-retro-200708-away": "barcelona-retro-200809-away",
-  "italia-retro-1996-away": "italia-retro-1994-away",
+  "italia-retro-1996-away": "italia-retro-200203-away",
   "barcelona-retro-199697-away": "barcelona-retro-1992-away",
   "costarica-retro-1990-home": "costarica-retro-2015-home",
   "iran-retro-1998-away": "iran-retro-201011-away",
@@ -845,7 +861,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "clubamerica-retro-201314-third": "clubamerica-retro-201011-third",
   "alnassr-retro-202425-away": "alnassr-away-202526",
   "nuevazelanda-retro-2003-home": "nuevazelanda-retro-202223-home",
-  "gremio-retro-198384-home": "gremio-retro-1990-home",
+  "gremio-retro-198384-home": "gremio-retro-202021-home",
   "sampdoria-home-202526": "sampdoria-home-202627",
   "realmadrid-training-jacket-202526": "realmadrid-training-202526",
   "barcelona-retro-2014-home": "barcelona-retro-201415-home",
@@ -1184,7 +1200,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "monterrey-away-kids": "monterrey-away-202627-kids",
   "newcastle-away-kids": "newcastle-away-202526-kids",
   "roma-home-kids": "roma-home-202526-kids",
-  "roma-third-kids": "roma-third-202526-kids",
+  "roma-third-kids": "roma-third-202627-kids",
   "unionberlin-away-kids": "unionberlin-away-202526-kids",
   "pumasunam-home-kids": "pumasunam-home-202526-kids",
   "osasuna-home-2027": "osasuna-home-202627",
