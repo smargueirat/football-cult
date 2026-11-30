@@ -19,7 +19,7 @@ descargado hoy" y no toca esa tienda). Nunca deja un archivo a medias.
 
 Uso: python3 scripts/catalog-mining/download_feeds.py [NOMBRE ...]
 """
-import concurrent.futures, csv, gzip, os, re, shutil, sys, time, urllib.parse, urllib.request
+import concurrent.futures, csv, glob, gzip, os, re, shutil, sys, time, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
@@ -210,6 +210,12 @@ def main(only):
         age = time.time() - os.path.getmtime(p) if os.path.exists(p) else 0
         if age > 48 * 3600:
             print(f"STALE {name} {int(age // 86400)} días")
+    # Pro:Direct ES va por cron semanal (sáb botas, mié camisetas) y Cloudflare nos da 429:
+    # más de 9 días sin renovarse = otra semana perdida, mismo aviso.
+    for p in glob.glob(os.path.join(FEED_DIR, "PRODIRECT_ES*")):
+        age = time.time() - os.path.getmtime(p)
+        if age > 9 * 86400:
+            print(f"STALE {os.path.basename(p)} {int(age // 86400)} días (crontab semanal; motivo en scripts/prodirect_es*.log)")
     return 0
 
 
