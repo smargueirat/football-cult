@@ -6,6 +6,7 @@ set -uo pipefail
 cd "$(dirname "${BASH_SOURCE[0]}")/.."
 
 echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) daily scan start ==="
+bash scripts/ops/feeds_dir.sh  # /tmp/feeds -> disco (cuota de tmpfs, 2026-11-30)
 
 # Real bug found (2026-08-08's cron run): cron runs with a minimal PATH
 # that doesn't include ~/.local/bin, so a bare `claude` failed every

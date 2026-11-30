@@ -35,7 +35,7 @@ Fuentes sin feed descargable:
     script la ve se toma hoy); a los AMAZON_MAX_DAYS días sin verificar pasa a
     inStock: false (no se borra). Avisa con "AVISO amazon:" 3 días antes. Tras
     comprobar a mano una oferta (y corregir su precio si hace falta):
-        python3 refresh_offers.py --apply --no-net --verified <url> [<url> ...]
+        python3 refresh_offers.py --apply --no-net --only Amazon --verified <url> [<url> ...]
 
 Uso:
   python3 scripts/catalog-mining/refresh_offers.py            # ensayo, no escribe
@@ -493,7 +493,7 @@ def main(argv):
         print(f"{'Amazon':16} {json.dumps(st, ensure_ascii=False)}")
         if soon:
             print(f"AVISO amazon: {len(soon)} ofertas sin verificar caducan en <=3 dias "
-                  f"(comprobar precio y: python3 scripts/catalog-mining/refresh_offers.py --apply --no-net --verified <url>):")
+                  f"(comprobar precio y: python3 scripts/catalog-mining/refresh_offers.py --apply --no-net --only Amazon --verified <url>; abrir cada enlace antes: --verified no lee precios):")
             for u in soon:
                 print("   ", u)
 

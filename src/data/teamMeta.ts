@@ -82,6 +82,7 @@ export const TEAM_LEAGUE: Record<string, string> = {
   wolves: "premier-league",
   birminghamcity: "efl",
   blackburn: "efl",
+  cheltenhamtown: "efl",
   hartlepool: "efl",
   hashtagunited: "efl",
   huddersfield: "efl",

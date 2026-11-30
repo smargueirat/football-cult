@@ -279,9 +279,21 @@ def merge_by_code(groups):
     return out
 
 
-def build_entries(mined, used_ids):
+def old_ids_by_url(auto_section_src):
+    """url de oferta -> id de la ficha que la tenía ayer."""
+    out, cur = {}, None
+    for m in re.finditer(r'\bid: "([^"]+)"|\burl: "([^"]+)"', auto_section_src):
+        if m.group(1):
+            cur = m.group(1)
+        elif cur:
+            out.setdefault(m.group(2), cur)
+    return out
+
+
+def build_entries(mined, used_ids, old_id_by_url=None):
     entries = []
     seen_ids = set(used_ids)
+    old_id_by_url = old_id_by_url or {}
     # Los feeds no vienen en un orden estable entre dias. Sin ordenar aca,
     # boots.ts se reescribe casi entero cada scan (303 ids solo movidos de
     # sitio en el pase del 2026-09-21) y -- peor -- el sufijo "-2" que
@@ -303,7 +315,18 @@ def build_entries(mined, used_ids):
     base_count = {}
     for g in groups:
         base_count[base_of(g)] = base_count.get(base_of(g), 0) + 1
-    for group in groups:
+    # La ficha conserva la URL de ayer si alguna de sus ofertas ya estaba en
+    # ella: si no, una tienda que se suma (Sport is Good ES pasó de 7.700 a
+    # 23.000 filas de fútbol el 2026-11-30) le cambiaba el prefijo del id a
+    # ~1.000 fichas indexadas. Se reservan antes que los ids calculados, para
+    # que uno calculado no le quite a otra ficha el suyo de ayer.
+    sticky = {}
+    for k, g in enumerate(groups):
+        o = next((o for x in g if (o := old_id_by_url.get(x["url"])) and o not in seen_ids), None)
+        if o:
+            sticky[k] = o
+            seen_ids.add(o)
+    for k, group in enumerate(groups):
         d = group[0]
         base = base_of(group)
         # Varios colorways con el mismo nombre: el sufijo es su código de
@@ -313,11 +336,14 @@ def build_entries(mined, used_ids):
         # que no traen código.
         style = next((slugify(x["style"]) for x in group if x.get("style")), "")
         sid = f"{base}-{style}" if base_count[base] > 1 and style else base
-        i = 2
-        while sid in seen_ids:
-            sid = f"{base}-{i}"
-            i += 1
-        seen_ids.add(sid)
+        if k in sticky:
+            sid = sticky[k]
+        else:
+            i = 2
+            while sid in seen_ids:
+                sid = f"{base}-{i}"
+                i += 1
+            seen_ids.add(sid)
         entries.append({
             "id": sid,
             "brand": d["brand"],
@@ -605,7 +631,7 @@ def main():
             "borraria esas ofertas del sitio. Reconstrui el feed que falte y volve a correr."
         )
 
-    entries = build_entries(mined, legacy_ids)
+    entries = build_entries(mined, legacy_ids, old_ids_by_url(old_auto_section))
     write_boots_ts(prefix, entries)
 
     new_ids = {e["id"] for e in entries}

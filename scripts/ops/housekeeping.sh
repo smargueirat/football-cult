@@ -9,7 +9,7 @@ H=$(cd "$(dirname "$0")" && pwd)
 S="$HOME/.local/state/fc-ops"; mkdir -p "$S"
 /usr/sbin/logrotate -s "$S/logrotate.state" "$H/logrotate.conf"
 find /tmp/tsx-"$(id -u)" -type f -mtime +7 -delete 2>/dev/null
-find /tmp/feeds -type f -mtime +14 -delete 2>/dev/null
+find /tmp/feeds/ -type f -mtime +14 -delete 2>/dev/null
 find /tmp -mindepth 1 -maxdepth 1 -user "$(id -un)" -mtime +14 \
   ! -name feeds ! -name 'claude-*' ! -name 'tmux-*' ! -name 'tsx-*' ! -name '.*' \
   -exec rm -rf {} + 2>/dev/null
