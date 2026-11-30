@@ -10,6 +10,13 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-11-30: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
+  // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
+  "laspalmas-retro-2019-away": "laspalmas-retro-201920-away",
+  "laspalmas-retro-2017-home": "laspalmas-retro-201718-home",
+  "blackburn-retro-2003-away": "blackburn-retro-200304-away",
+  "blackburn-retro-2004-away": "blackburn-retro-200304-away",
+  "norwich-retro-2017-third": "norwich-retro-201718-third",
   // 2026-11-29: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "portugal-retro-2010-home": "portugal-retro-201213-home",
@@ -244,7 +251,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "austria-retro-202223-away": "austria-retro-2022-away",
   "burnley-home-202526": "burnley-retro-202324-home",
   "watford-retro-202324-third": "watford-retro-202122-third",
-  "laspalmas-retro-201516-home": "laspalmas-retro-2017-home",
+  "laspalmas-retro-201516-home": "laspalmas-retro-201718-home",
   "realbetis-away-202627": "realbetis-away-202526",
   "chivas-retro-2024-away": "chivas-retro-202425-away",
   "portugal-retro-2012-away": "portugal-retro-2013-away",
