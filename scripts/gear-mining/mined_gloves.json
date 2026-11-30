@@ -46,6 +46,41 @@
   ]
  },
  {
+  "brand": "Erima",
+  "model": "Guantes de portero Erima Flexinator Knit - Negro",
+  "colour": "Negro",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 70.0,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=46157590441&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F7%2F2%2F7221902_v.webp&feedId=89032&k=0999cb68010a8641a9dec8ff059c309fed37456e",
+    "sizes": [
+     "12"
+    ]
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 70.0,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fgants-de-gardiens-erima-flexinator-knit-noir-gris-vert",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/7/2/7221902_v.webp",
+    "sizes": [
+     "12"
+    ]
+   }
+  ],
+  "eans": [
+   "4043523917383"
+  ],
+  "mpns": [
+   "7221902"
+  ]
+ },
+ {
   "brand": "Joma",
   "model": "Guantes de portero Joma Area 19 - Blanco",
   "colour": "Blanco",
@@ -314,7 +349,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 135.0,
+    "price": 134.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=46779476757&a=3013769&m=65912",
@@ -325,7 +360,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 134.0,
+    "price": 133.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel20000-gants-de-gardien-elite-sport-neo-black-noir",
@@ -360,8 +395,8 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 118.0,
-    "priceMax": 137.0,
+    "price": 116.0,
+    "priceMax": 135.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=46654812904&a=3013769&m=65912",
@@ -375,30 +410,30 @@
     "sizePrices": [
      {
       "size": "7",
-      "price": 118.0,
+      "price": 116.0,
       "url": "https://www.awin1.com/pclick.php?p=46654812904&a=3013769&m=65912"
      },
      {
       "size": "8",
-      "price": 137.0,
+      "price": 135.0,
       "url": "https://www.awin1.com/pclick.php?p=46669732063&a=3013769&m=65912"
      },
      {
       "size": "10",
-      "price": 120.0,
+      "price": 119.0,
       "url": "https://www.awin1.com/pclick.php?p=46669732064&a=3013769&m=65912"
      },
      {
       "size": "11",
-      "price": 120.0,
+      "price": 119.0,
       "url": "https://www.awin1.com/pclick.php?p=46654812905&a=3013769&m=65912"
      }
     ]
    },
    {
     "store": "FootStoreFR",
-    "price": 116.0,
-    "priceMax": 130.0,
+    "price": 115.0,
+    "priceMax": 129.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel20001-gants-de-gardien-elite-sport-neo-diablo-red-rouge",
@@ -412,22 +447,22 @@
     "sizePrices": [
      {
       "size": "7",
-      "price": 116.0,
+      "price": 115.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel20001-gants-de-gardien-elite-sport-neo-diablo-red-rouge"
      },
      {
       "size": "8",
-      "price": 130.0,
+      "price": 129.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel20001-gants-de-gardien-elite-sport-neo-diablo-red-rouge"
      },
      {
       "size": "10",
-      "price": 119.0,
+      "price": 118.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel20001-gants-de-gardien-elite-sport-neo-diablo-red-rouge"
      },
      {
       "size": "11",
-      "price": 119.0,
+      "price": 118.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel20001-gants-de-gardien-elite-sport-neo-diablo-red-rouge"
      }
     ]
@@ -490,7 +525,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 135.0,
+    "price": 134.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=46669732065&a=3013769&m=65912",
@@ -501,7 +536,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 134.0,
+    "price": 133.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel20001-gants-de-gardien-elite-sport-neo-white-blanc",
@@ -4069,7 +4104,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 133.0,
+    "price": 132.0,
     "priceMax": 139.0,
     "shipping": 7.99,
     "currency": "EUR",
@@ -4084,7 +4119,7 @@
     "sizePrices": [
      {
       "size": "7",
-      "price": 133.0,
+      "price": 132.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel30030-gants-de-gardien-elite-sport-neo-revolution-rouge-blanc"
      },
      {
@@ -4094,7 +4129,7 @@
      },
      {
       "size": "9",
-      "price": 133.0,
+      "price": 132.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel30030-gants-de-gardien-elite-sport-neo-revolution-rouge-blanc"
      },
      {
@@ -4140,7 +4175,7 @@
    {
     "store": "FootStoreES",
     "price": 24.0,
-    "priceMax": 26.0,
+    "priceMax": 27.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=45906301903&a=3013769&m=65912",
@@ -4163,7 +4198,7 @@
      },
      {
       "size": "Talla 9",
-      "price": 26.0,
+      "price": 27.0,
       "url": "https://www.awin1.com/pclick.php?p=46584823751&a=3013769&m=65912"
      }
     ]
@@ -4393,7 +4428,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 28.0,
+    "price": 29.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400909-042-gants-de-gardien-joma-hunter-coral-blanco",
@@ -4699,7 +4734,7 @@
    {
     "store": "FootStoreES",
     "price": 56.35,
-    "priceMax": 58.0,
+    "priceMax": 57.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=44338937044&a=3013769&m=65912",
@@ -4718,7 +4753,7 @@
      },
      {
       "size": "Talla 11",
-      "price": 58.0,
+      "price": 57.0,
       "url": "https://www.awin1.com/pclick.php?p=42529441718&a=3013769&m=65912"
      },
      {
@@ -4825,8 +4860,8 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 53.0,
-    "priceMax": 62.0,
+    "price": 52.0,
+    "priceMax": 61.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=42553066809&a=3013769&m=65912",
@@ -4857,12 +4892,12 @@
      },
      {
       "size": "Talla 7",
-      "price": 62.0,
+      "price": 61.0,
       "url": "https://www.awin1.com/pclick.php?p=42553066808&a=3013769&m=65912"
      },
      {
       "size": "Talla 8",
-      "price": 53.0,
+      "price": 52.0,
       "url": "https://www.awin1.com/pclick.php?p=42553066809&a=3013769&m=65912"
      },
      {
@@ -4874,7 +4909,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 53.0,
+    "price": 52.0,
     "priceMax": 55.39,
     "shipping": 7.99,
     "currency": "EUR",
@@ -4896,7 +4931,7 @@
      },
      {
       "size": "8",
-      "price": 53.0,
+      "price": 52.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-317-gants-de-gardien-joma-gk-panther-bleu-vert-jaune"
      },
      {
@@ -4990,7 +5025,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 46.0,
+    "price": 45.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=42529441714&a=3013769&m=65912",
@@ -5157,7 +5192,6 @@
    {
     "store": "FootStoreFR",
     "price": 43.0,
-    "priceMax": 44.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401195-201-gants-de-gardien-joma-premier-blanc-noir-corail-fluor",
@@ -5166,23 +5200,6 @@
      "8",
      "11",
      "12"
-    ],
-    "sizePrices": [
-     {
-      "size": "8",
-      "price": 44.0,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401195-201-gants-de-gardien-joma-premier-blanc-noir-corail-fluor"
-     },
-     {
-      "size": "11",
-      "price": 43.0,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401195-201-gants-de-gardien-joma-premier-blanc-noir-corail-fluor"
-     },
-     {
-      "size": "12",
-      "price": 43.0,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401195-201-gants-de-gardien-joma-premier-blanc-noir-corail-fluor"
-     }
     ]
    },
    {
@@ -5292,7 +5309,7 @@
     "sizePrices": [
      {
       "size": "8",
-      "price": 54.0,
+      "price": 53.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401195-301-gants-de-gardien-joma-premier-bleu-noir-jaune-fluo"
      },
      {
@@ -5472,7 +5489,7 @@
    {
     "store": "FootStoreES",
     "price": 36.31,
-    "priceMax": 58.0,
+    "priceMax": 59.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=41104842471&a=3013769&m=65912",
@@ -5497,7 +5514,7 @@
      },
      {
       "size": "Talla 7.5",
-      "price": 38.0,
+      "price": 39.0,
       "url": "https://www.awin1.com/pclick.php?p=41104842466&a=3013769&m=65912"
      },
      {
@@ -5507,7 +5524,7 @@
      },
      {
       "size": "Talla 9",
-      "price": 58.0,
+      "price": 59.0,
       "url": "https://www.awin1.com/pclick.php?p=41104842469&a=3013769&m=65912"
      }
     ]
@@ -5537,7 +5554,7 @@
    {
     "store": "FootStoreFR",
     "price": 35.66,
-    "priceMax": 57.0,
+    "priceMax": 58.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101130901-gants-de-gardien-uhlsport-powerline-supersoft-noir-rouge-blanc",
@@ -5567,7 +5584,7 @@
      },
      {
       "size": "9",
-      "price": 57.0,
+      "price": 58.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101130901-gants-de-gardien-uhlsport-powerline-supersoft-noir-rouge-blanc"
      },
      {
@@ -6608,7 +6625,8 @@
     "url": "https://www.awin1.com/pclick.php?p=41104843812&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Ft%2Fstanno_481373-8000_1.webp&feedId=89032&k=4b9009ba60dbe92306f800049346173b15fff99c",
     "sizes": [
-     "Talla 7"
+     "Talla 7",
+     "Talla 7.5"
     ]
    },
    {
@@ -6619,12 +6637,14 @@
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F481373-8000-gants-de-gardien-stanno-thunder-v-black",
     "imageUrl": "https://cdn.blazimg.com/1800/product/s/t/stanno_481373-8000_1.webp",
     "sizes": [
-     "7"
+     "7",
+     "7.5"
     ]
    }
   ],
   "eans": [
-   "8718726706220"
+   "8718726706220",
+   "8718726706237"
   ],
   "mpns": [
    "481373-8000"
@@ -6891,7 +6911,7 @@
    {
     "store": "FootStoreES",
     "price": 60.0,
-    "priceMax": 88.0,
+    "priceMax": 90.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=41104844067&a=3013769&m=65912",
@@ -6908,7 +6928,7 @@
      },
      {
       "size": "Talla 8",
-      "price": 88.0,
+      "price": 90.0,
       "url": "https://www.awin1.com/pclick.php?p=41104844068&a=3013769&m=65912"
      }
     ]
@@ -6916,7 +6936,7 @@
    {
     "store": "FootStoreFR",
     "price": 62.0,
-    "priceMax": 90.0,
+    "priceMax": 89.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101131401-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc",
@@ -6933,7 +6953,7 @@
      },
      {
       "size": "8",
-      "price": 90.0,
+      "price": 89.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101131401-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc"
      }
     ]
@@ -6979,8 +6999,8 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 71.0,
-    "priceMax": 84.0,
+    "price": 72.0,
+    "priceMax": 82.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=42529517135&a=3013769&m=65912",
@@ -6992,12 +7012,12 @@
     "sizePrices": [
      {
       "size": "Talla 10",
-      "price": 84.0,
+      "price": 82.0,
       "url": "https://www.awin1.com/pclick.php?p=42529517139&a=3013769&m=65912"
      },
      {
       "size": "Talla 8",
-      "price": 71.0,
+      "price": 72.0,
       "url": "https://www.awin1.com/pclick.php?p=42529517135&a=3013769&m=65912"
      }
     ]
@@ -7268,7 +7288,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 75.0,
+    "price": 74.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fin1602-gants-de-gardien-adidas-predator-com-black-solred-syello",
@@ -9046,19 +9066,38 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 87.0,
+    "price": 86.0,
+    "priceMax": 89.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=42630363616&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fr%2Ferima_7222407_0.webp&feedId=89032&k=8a65f3927d6f9361cede10d7bdd9220fe864db0e",
     "sizes": [
+     "Talla 11",
      "Talla 12",
      "Talla 8"
+    ],
+    "sizePrices": [
+     {
+      "size": "Talla 11",
+      "price": 89.0,
+      "url": "https://www.awin1.com/pclick.php?p=42630363617&a=3013769&m=65912"
+     },
+     {
+      "size": "Talla 12",
+      "price": 87.0,
+      "url": "https://www.awin1.com/pclick.php?p=42630363618&a=3013769&m=65912"
+     },
+     {
+      "size": "Talla 8",
+      "price": 86.0,
+      "url": "https://www.awin1.com/pclick.php?p=42630363616&a=3013769&m=65912"
+     }
     ]
    },
    {
     "store": "FootStoreFR",
-    "price": 79.0,
+    "price": 78.0,
     "priceMax": 89.0,
     "shipping": 7.99,
     "currency": "EUR",
@@ -9072,7 +9111,7 @@
     "sizePrices": [
      {
       "size": "8",
-      "price": 79.0,
+      "price": 78.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F7222407-gants-de-gardien-erima-flex-ray-match-eco-gris"
      },
      {
@@ -9082,7 +9121,7 @@
      },
      {
       "size": "12",
-      "price": 79.0,
+      "price": 78.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F7222407-gants-de-gardien-erima-flex-ray-match-eco-gris"
      }
     ]
@@ -9350,10 +9389,16 @@
     "url": "https://www.awin1.com/pclick.php?p=37146361025&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ff%2Fj%2Ffj4862-013_8.webp&feedId=89032&k=c1d75afaa1c6b9f07670cad2a38221931c6613d3",
     "sizes": [
+     "Talla 6",
      "Talla 7",
      "Talla 9"
     ],
     "sizePrices": [
+     {
+      "size": "Talla 6",
+      "price": 29.0,
+      "url": "https://www.awin1.com/pclick.php?p=46696877306&a=3013769&m=65912"
+     },
      {
       "size": "Talla 7",
       "price": 29.0,
@@ -9379,62 +9424,12 @@
    }
   ],
   "eans": [
+   "196974638001",
    "196974639893",
    "196974641308"
   ],
   "mpns": [
    "FJ4862-013"
-  ]
- },
- {
-  "brand": "uhlsport",
-  "model": "Guantes de portero Uhlsport Comfort Absolutgrip HN - Negro",
-  "colour": "Negro",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 75.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46956701259&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101134901_0.webp&feedId=89032&k=baa7d7834a7c0dbc80ea1eadffd7c3094813fa77",
-    "sizes": [
-     "Talla 9"
-    ]
-   },
-   {
-    "store": "FootStoreFR",
-    "price": 75.0,
-    "shipping": 7.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134901-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-noir",
-    "imageUrl": "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101134901_0.webp",
-    "sizes": [
-     "7.5",
-     "9"
-    ]
-   },
-   {
-    "store": "SportIsGoodFR",
-    "price": 75.0,
-    "shipping": 7.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101134901-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-noir",
-    "imageUrl": "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101134901_0.webp",
-    "sizes": [
-     "7.5",
-     "8",
-     "9"
-    ]
-   }
-  ],
-  "eans": [
-   "4099803091939",
-   "4099803091946",
-   "4099803091960"
-  ],
-  "mpns": [
-   "101134901"
   ]
  },
  {
@@ -13024,23 +13019,17 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 30.0,
+    "price": 31.0,
     "priceMax": 32.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=45361861781&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_hf0546-010_black-black-black_1.webp&feedId=89032&k=304c05b0d6c798f100323837f2efaef82a949ace",
     "sizes": [
-     "S",
      "M",
      "L"
     ],
     "sizePrices": [
-     {
-      "size": "S",
-      "price": 30.0,
-      "url": "https://www.awin1.com/pclick.php?p=43745910825&a=3013769&m=65912"
-     },
      {
       "size": "M",
       "price": 32.0,
@@ -13048,7 +13037,7 @@
      },
      {
       "size": "L",
-      "price": 30.0,
+      "price": 31.0,
       "url": "https://www.awin1.com/pclick.php?p=45361861781&a=3013769&m=65912"
      }
     ]
@@ -13061,15 +13050,13 @@
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhf0546-010-gants-de-gardien-nike-academy-black-black-black",
     "imageUrl": "https://cdn.blazimg.com/1800/product/n/i/nike_hf0546-010_black-black-black_1.webp",
     "sizes": [
-     "S",
      "L"
     ]
    }
   ],
   "eans": [
    "197600432123",
-   "197600436763",
-   "197600440388"
+   "197600436763"
   ],
   "mpns": [
    "HF0546-010"
@@ -13269,7 +13256,7 @@
    {
     "store": "FootStoreES",
     "price": 14.52,
-    "priceMax": 31.0,
+    "priceMax": 32.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=39603007648&a=3013769&m=65912",
@@ -13292,7 +13279,7 @@
      },
      {
       "size": "L",
-      "price": 31.0,
+      "price": 32.0,
       "url": "https://www.awin1.com/pclick.php?p=39603007650&a=3013769&m=65912"
      }
     ]
@@ -13300,32 +13287,13 @@
    {
     "store": "FootStoreFR",
     "price": 14.4,
-    "priceMax": 30.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhf0546-013-gants-de-gardien-nike-academy-black-black-volt",
     "imageUrl": "https://cdn.blazimg.com/1800/product/n/i/nike_hf0546-013-phslh001-ss25.webp",
     "sizes": [
      "S",
-     "M",
-     "L"
-    ],
-    "sizePrices": [
-     {
-      "size": "S",
-      "price": 14.4,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhf0546-013-gants-de-gardien-nike-academy-black-black-volt"
-     },
-     {
-      "size": "M",
-      "price": 14.4,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhf0546-013-gants-de-gardien-nike-academy-black-black-volt"
-     },
-     {
-      "size": "L",
-      "price": 30.0,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhf0546-013-gants-de-gardien-nike-academy-black-black-volt"
-     }
+     "M"
     ]
    }
   ],
@@ -13336,30 +13304,6 @@
   ],
   "mpns": [
    "HF0546-013"
-  ]
- },
- {
-  "brand": "uhlsport",
-  "model": "Guantes de portero Uhlsport Prediction Starter Soft - Azul",
-  "colour": "Azul",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 20.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46889820244&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101133801_bleu-marine-blanc-jaune-fluo_1.webp&feedId=89032&k=4df0ee01881a9fd8cd422d9d2d4ac9a8c6dc9bc7",
-    "sizes": [
-     "Talla 9"
-    ]
-   }
-  ],
-  "eans": [
-   "4099803117561"
-  ],
-  "mpns": [
-   "101133801"
   ]
  },
  {
@@ -13601,7 +13545,8 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 16.0,
+    "price": 15.0,
+    "priceMax": 16.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=45028630360&a=3013769&m=65912",
@@ -13609,6 +13554,18 @@
     "sizes": [
      "Talla 11",
      "Talla 7"
+    ],
+    "sizePrices": [
+     {
+      "size": "Talla 11",
+      "price": 15.0,
+      "url": "https://www.awin1.com/pclick.php?p=45028630360&a=3013769&m=65912"
+     },
+     {
+      "size": "Talla 7",
+      "price": 16.0,
+      "url": "https://www.awin1.com/pclick.php?p=45028630361&a=3013769&m=65912"
+     }
     ]
    },
    {
@@ -13701,30 +13658,6 @@
   ],
   "mpns": [
    "GU09-3410"
-  ]
- },
- {
-  "brand": "uhlsport",
-  "model": "Guantes de portero Uhlsport Prediction Ultragrip HN - Azul",
-  "colour": "Azul",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 124.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46875379259&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101132801_bleu-marine-blanc-jaune-fluo_1.webp&feedId=89032&k=2e1036412a23f0894708647f0708aff28b55e280",
-    "sizes": [
-     "Talla 7"
-    ]
-   }
-  ],
-  "eans": [
-   "4099803116311"
-  ],
-  "mpns": [
-   "101132801"
   ]
  },
  {
@@ -15325,13 +15258,32 @@
    {
     "store": "FootStoreES",
     "price": 38.0,
+    "priceMax": 39.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=45698844068&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat_krtfa1090_black_1.webp&feedId=89032&k=e988129146c4d6c4c5de7b06fd23d782c98b80f3",
     "sizes": [
+     "Talla 10",
      "Talla 7",
      "Talla 8"
+    ],
+    "sizePrices": [
+     {
+      "size": "Talla 10",
+      "price": 39.0,
+      "url": "https://www.awin1.com/pclick.php?p=45698844067&a=3013769&m=65912"
+     },
+     {
+      "size": "Talla 7",
+      "price": 38.0,
+      "url": "https://www.awin1.com/pclick.php?p=45698844068&a=3013769&m=65912"
+     },
+     {
+      "size": "Talla 8",
+      "price": 38.0,
+      "url": "https://www.awin1.com/pclick.php?p=45698844069&a=3013769&m=65912"
+     }
     ]
    },
    {
@@ -15819,24 +15771,76 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 72.78,
+    "price": 71.0,
+    "priceMax": 72.78,
     "shipping": 9.99,
     "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=45698844077&a=3013769&m=65912",
+    "url": "https://www.awin1.com/pclick.php?p=45698844079&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat_saaa1100_white_1.webp&feedId=89032&k=0d0772645b6142e7ce055447b8456ed4e7866d53",
     "sizes": [
-     "Talla 7"
+     "Talla 10",
+     "Talla 7",
+     "Talla 8",
+     "Talla 9"
+    ],
+    "sizePrices": [
+     {
+      "size": "Talla 10",
+      "price": 72.78,
+      "url": "https://www.awin1.com/pclick.php?p=45698844076&a=3013769&m=65912"
+     },
+     {
+      "size": "Talla 7",
+      "price": 72.78,
+      "url": "https://www.awin1.com/pclick.php?p=45698844077&a=3013769&m=65912"
+     },
+     {
+      "size": "Talla 8",
+      "price": 72.78,
+      "url": "https://www.awin1.com/pclick.php?p=45698844078&a=3013769&m=65912"
+     },
+     {
+      "size": "Talla 9",
+      "price": 71.0,
+      "url": "https://www.awin1.com/pclick.php?p=45698844079&a=3013769&m=65912"
+     }
     ]
    },
    {
     "store": "FootStoreFR",
-    "price": 71.9,
+    "price": 71.0,
+    "priceMax": 71.9,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaai1105-gants-de-gardien-rinat-santoloco-alpha-white",
     "imageUrl": "https://cdn.blazimg.com/1800/product/r/i/rinat_saaa1100_white_1.webp",
     "sizes": [
-     "7"
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "sizePrices": [
+     {
+      "size": "7",
+      "price": 71.9,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaai1105-gants-de-gardien-rinat-santoloco-alpha-white"
+     },
+     {
+      "size": "8",
+      "price": 71.9,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaai1105-gants-de-gardien-rinat-santoloco-alpha-white"
+     },
+     {
+      "size": "9",
+      "price": 71.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaai1105-gants-de-gardien-rinat-santoloco-alpha-white"
+     },
+     {
+      "size": "10",
+      "price": 71.9,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaai1105-gants-de-gardien-rinat-santoloco-alpha-white"
+     }
     ]
    },
    {
@@ -15874,7 +15878,10 @@
    "7506611504102"
   ],
   "mpns": [
-   "SAAA1107"
+   "SAAA1100",
+   "SAAA1107",
+   "SAAA1108",
+   "SAAA1109"
   ]
  },
  {
@@ -15884,7 +15891,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 112.0,
+    "price": 111.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=42630371721&a=3013769&m=65912",
@@ -15895,7 +15902,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 107.0,
+    "price": 104.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fxtpa2000-gants-de-gardien-rinat-dominius-pro-yellow-white",
@@ -16177,7 +16184,7 @@
    {
     "store": "FootStoreES",
     "price": 38.73,
-    "priceMax": 118.0,
+    "priceMax": 120.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=41843982319&a=3013769&m=65912",
@@ -16198,17 +16205,17 @@
      },
      {
       "size": "Talla 11",
-      "price": 112.0,
+      "price": 113.0,
       "url": "https://www.awin1.com/pclick.php?p=42529796810&a=3013769&m=65912"
      },
      {
       "size": "Talla 8",
-      "price": 118.0,
+      "price": 119.0,
       "url": "https://www.awin1.com/pclick.php?p=41843982320&a=3013769&m=65912"
      },
      {
       "size": "Talla 8.5",
-      "price": 118.0,
+      "price": 120.0,
       "url": "https://www.awin1.com/pclick.php?p=42529796815&a=3013769&m=65912"
      },
      {
@@ -16218,7 +16225,7 @@
      },
      {
       "size": "Talla 9.5",
-      "price": 118.0,
+      "price": 119.0,
       "url": "https://www.awin1.com/pclick.php?p=42529796814&a=3013769&m=65912"
      }
     ]
@@ -16237,7 +16244,7 @@
    {
     "store": "FootStoreFR",
     "price": 38.25,
-    "priceMax": 95.0,
+    "priceMax": 94.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiw6276-gants-de-gardien-adidas-predator-pro-lucid-red",
@@ -16268,7 +16275,7 @@
      },
      {
       "size": "9.5",
-      "price": 95.0,
+      "price": 94.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiw6276-gants-de-gardien-adidas-predator-pro-lucid-red"
      },
      {
@@ -17899,7 +17906,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 104.0,
+    "price": 105.0,
     "priceMax": 120.0,
     "shipping": 9.99,
     "currency": "EUR",
@@ -17917,7 +17924,7 @@
     "sizePrices": [
      {
       "size": "Talla 11",
-      "price": 104.0,
+      "price": 105.0,
       "url": "https://www.awin1.com/pclick.php?p=42529885413&a=3013769&m=65912"
      },
      {
@@ -17932,12 +17939,12 @@
      },
      {
       "size": "Talla 8",
-      "price": 109.0,
+      "price": 110.0,
       "url": "https://www.awin1.com/pclick.php?p=42529885407&a=3013769&m=65912"
      },
      {
       "size": "Talla 8.5",
-      "price": 109.0,
+      "price": 110.0,
       "url": "https://www.awin1.com/pclick.php?p=42529885408&a=3013769&m=65912"
      },
      {
@@ -17947,7 +17954,7 @@
      },
      {
       "size": "Talla 9.5",
-      "price": 109.0,
+      "price": 110.0,
       "url": "https://www.awin1.com/pclick.php?p=42529885410&a=3013769&m=65912"
      }
     ]
@@ -17955,7 +17962,7 @@
    {
     "store": "FootStoreFR",
     "price": 75.0,
-    "priceMax": 107.0,
+    "priceMax": 105.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjf8897-gants-de-gardien-adidas-copa-pro-blufus-halblu-luclem",
@@ -17992,7 +17999,7 @@
      },
      {
       "size": "9",
-      "price": 107.0,
+      "price": 105.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjf8897-gants-de-gardien-adidas-copa-pro-blufus-halblu-luclem"
      },
      {
@@ -18083,7 +18090,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 130.0,
+    "price": 129.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=43984919585&a=3013769&m=65912",
@@ -18139,17 +18146,6 @@
     ]
    },
    {
-    "store": "AdidasES",
-    "price": 65.0,
-    "shipping": 4.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=45304053050&a=3013769&m=77008",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F475c59fb96db4d1cb415c737dba755ab_9366%2FGuantes_de_portero_COPA_League_Blanco_KE9737_21_model.jpg&feedId=92152&k=cc9e98aa826c6e09a1fa6377a5bfaae66aac081c",
-    "sizes": [
-     "7"
-    ]
-   },
-   {
     "store": "FootStoreFR",
     "price": 48.0,
     "shipping": 7.99,
@@ -18173,11 +18169,9 @@
    }
   ],
   "eans": [
-   "4068801220382",
-   "4069987888601"
+   "4068801220382"
   ],
   "mpns": [
-   "CN484",
    "JH3794"
   ]
  },
@@ -18924,8 +18918,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 128.0,
-    "priceMax": 130.0,
+    "price": 130.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjj3533-gants-de-gardien-de-but-sans-protege-doigts-adidas-predator-pro-sigcor-white-lucblu",
@@ -18933,18 +18926,6 @@
     "sizes": [
      "8.5",
      "10"
-    ],
-    "sizePrices": [
-     {
-      "size": "8.5",
-      "price": 130.0,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjj3533-gants-de-gardien-de-but-sans-protege-doigts-adidas-predator-pro-sigcor-white-lucblu"
-     },
-     {
-      "size": "10",
-      "price": 128.0,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjj3533-gants-de-gardien-de-but-sans-protege-doigts-adidas-predator-pro-sigcor-white-lucblu"
-     }
     ]
    },
    {
@@ -18976,9 +18957,10 @@
    {
     "store": "FootStoreES",
     "price": 67.0,
+    "priceMax": 68.0,
     "shipping": 9.99,
     "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=42721414404&a=3013769&m=65912",
+    "url": "https://www.awin1.com/pclick.php?p=42721414405&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-jn5369-sigcor-white-lucblu-6aff6117d707f-1.webp&feedId=89032&k=117c4a0c18cc7bc8f7888f3ffc1202402198878d",
     "sizes": [
      "Talla 10",
@@ -18986,12 +18968,39 @@
      "Talla 11",
      "Talla 11.5",
      "Talla 9.5"
+    ],
+    "sizePrices": [
+     {
+      "size": "Talla 10",
+      "price": 67.0,
+      "url": "https://www.awin1.com/pclick.php?p=45254167605&a=3013769&m=65912"
+     },
+     {
+      "size": "Talla 10.5",
+      "price": 67.0,
+      "url": "https://www.awin1.com/pclick.php?p=42721414406&a=3013769&m=65912"
+     },
+     {
+      "size": "Talla 11",
+      "price": 67.0,
+      "url": "https://www.awin1.com/pclick.php?p=42721414405&a=3013769&m=65912"
+     },
+     {
+      "size": "Talla 11.5",
+      "price": 68.0,
+      "url": "https://www.awin1.com/pclick.php?p=42721414404&a=3013769&m=65912"
+     },
+     {
+      "size": "Talla 9.5",
+      "price": 67.0,
+      "url": "https://www.awin1.com/pclick.php?p=42630378050&a=3013769&m=65912"
+     }
     ]
    },
    {
     "store": "FootStoreFR",
     "price": 55.0,
-    "priceMax": 67.0,
+    "priceMax": 60.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjn5369-gants-de-gardien-de-but-sans-protege-doigts-adidas-predator-lge-sigcor-white-lucblu",
@@ -19016,7 +19025,7 @@
      },
      {
       "size": "10.5",
-      "price": 67.0,
+      "price": 55.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjn5369-gants-de-gardien-de-but-sans-protege-doigts-adidas-predator-lge-sigcor-white-lucblu"
      },
      {
@@ -19185,7 +19194,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 94.0,
+    "price": 95.0,
     "priceMax": 99.0,
     "shipping": 9.99,
     "currency": "EUR",
@@ -19204,20 +19213,20 @@
      },
      {
       "size": "Talla 12",
-      "price": 94.0,
+      "price": 95.0,
       "url": "https://www.awin1.com/pclick.php?p=42630379248&a=3013769&m=65912"
      },
      {
       "size": "Talla 7.5",
-      "price": 94.0,
+      "price": 95.0,
       "url": "https://www.awin1.com/pclick.php?p=42630379239&a=3013769&m=65912"
      }
     ]
    },
    {
     "store": "FootStoreFR",
-    "price": 85.0,
-    "priceMax": 97.0,
+    "price": 86.0,
+    "priceMax": 99.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2591-u-014-gants-de-gardien-jako-animal-wrc-protection-blanc-noir-vert-fluo",
@@ -19230,17 +19239,17 @@
     "sizePrices": [
      {
       "size": "7.5",
-      "price": 85.0,
+      "price": 86.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2591-u-014-gants-de-gardien-jako-animal-wrc-protection-blanc-noir-vert-fluo"
      },
      {
       "size": "11.5",
-      "price": 97.0,
+      "price": 99.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2591-u-014-gants-de-gardien-jako-animal-wrc-protection-blanc-noir-vert-fluo"
      },
      {
       "size": "12",
-      "price": 85.0,
+      "price": 86.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2591-u-014-gants-de-gardien-jako-animal-wrc-protection-blanc-noir-vert-fluo"
      }
     ]
@@ -19276,26 +19285,20 @@
    {
     "store": "FootStoreES",
     "price": 57.0,
-    "priceMax": 89.0,
+    "priceMax": 88.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=42630379208&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fa%2Fjako_2592-u-014_blanc-noir-vert-fluo_1.webp&feedId=89032&k=01573603697dfa2f519469736c676bbcf5b12dac",
     "sizes": [
      "Talla 11.5",
-     "Talla 12",
      "Talla 7.5"
     ],
     "sizePrices": [
      {
       "size": "Talla 11.5",
-      "price": 87.0,
+      "price": 88.0,
       "url": "https://www.awin1.com/pclick.php?p=42630379216&a=3013769&m=65912"
-     },
-     {
-      "size": "Talla 12",
-      "price": 89.0,
-      "url": "https://www.awin1.com/pclick.php?p=42630379217&a=3013769&m=65912"
      },
      {
       "size": "Talla 7.5",
@@ -19325,7 +19328,7 @@
      },
      {
       "size": "11.5",
-      "price": 78.0,
+      "price": 79.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2592-u-014-gants-de-gardien-jako-animal-giga-nc-blanc-noir-vert-fluo"
      },
      {
@@ -19386,10 +19389,9 @@
     "price": 59.0,
     "shipping": 9.99,
     "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=42630379235&a=3013769&m=65912",
+    "url": "https://www.awin1.com/pclick.php?p=42630379236&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fa%2Fjako_2593-u-806_noir-vert-fluo_1.webp&feedId=89032&k=fe3b96f06b00f3ead59abfebae41bb02cc42c364",
     "sizes": [
-     "Talla 11",
      "Talla 11.5",
      "Talla 12"
     ]
@@ -19455,7 +19457,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 45.0,
+    "price": 46.0,
     "priceMax": 59.0,
     "shipping": 9.99,
     "currency": "EUR",
@@ -19479,7 +19481,7 @@
      },
      {
       "size": "Talla 9.5",
-      "price": 45.0,
+      "price": 46.0,
       "url": "https://www.awin1.com/pclick.php?p=42630379222&a=3013769&m=65912"
      }
     ]
@@ -20284,7 +20286,7 @@
    {
     "store": "FootStoreES",
     "price": 45.5,
-    "priceMax": 64.0,
+    "priceMax": 65.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=42370948067&a=3013769&m=65912",
@@ -20310,7 +20312,7 @@
      },
      {
       "size": "Talla 5",
-      "price": 64.0,
+      "price": 65.0,
       "url": "https://www.awin1.com/pclick.php?p=42370948069&a=3013769&m=65912"
      },
      {
@@ -20400,7 +20402,7 @@
    {
     "store": "FootStoreES",
     "price": 39.0,
-    "priceMax": 56.0,
+    "priceMax": 57.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=42529973939&a=3013769&m=65912",
@@ -20440,7 +20442,7 @@
      },
      {
       "size": "Talla 7",
-      "price": 56.0,
+      "price": 57.0,
       "url": "https://www.awin1.com/pclick.php?p=41670116788&a=3013769&m=65912"
      },
      {
@@ -21334,7 +21336,7 @@
    {
     "store": "FootStoreES",
     "price": 22.52,
-    "priceMax": 39.0,
+    "priceMax": 40.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=41740155781&a=3013769&m=65912",
@@ -21382,7 +21384,7 @@
      },
      {
       "size": "Talla 6",
-      "price": 39.0,
+      "price": 40.0,
       "url": "https://www.awin1.com/pclick.php?p=41740155783&a=3013769&m=65912"
      },
      {
@@ -21674,7 +21676,7 @@
     "sizePrices": [
      {
       "size": "Talla 10.5",
-      "price": 142.0,
+      "price": 143.0,
       "url": "https://www.awin1.com/pclick.php?p=46956705889&a=3013769&m=65912"
      },
      {
@@ -21689,17 +21691,17 @@
      },
      {
       "size": "Talla 8.5",
-      "price": 142.0,
+      "price": 143.0,
       "url": "https://www.awin1.com/pclick.php?p=46779434994&a=3013769&m=65912"
      },
      {
       "size": "Talla 9",
-      "price": 142.0,
+      "price": 143.0,
       "url": "https://www.awin1.com/pclick.php?p=46956705887&a=3013769&m=65912"
      },
      {
       "size": "Talla 9.5",
-      "price": 142.0,
+      "price": 143.0,
       "url": "https://www.awin1.com/pclick.php?p=46956705888&a=3013769&m=65912"
      }
     ]
@@ -21903,7 +21905,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 48.0,
+    "price": 47.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjn5344-gants-de-gardien-adidas-copa-league-black-black-luclem",
@@ -22113,7 +22115,7 @@
    {
     "store": "FootStoreES",
     "price": 87.79,
-    "priceMax": 98.0,
+    "priceMax": 99.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=42530113059&a=3013769&m=65912",
@@ -22148,7 +22150,7 @@
      },
      {
       "size": "Talla 9",
-      "price": 98.0,
+      "price": 99.0,
       "url": "https://www.awin1.com/pclick.php?p=46660172388&a=3013769&m=65912"
      }
     ]
@@ -23246,9 +23248,10 @@
     "price": 374.0,
     "shipping": 0,
     "currency": "MXN",
-    "url": "https://www.awin1.com/pclick.php?p=38263309171&a=3013769&m=79918",
+    "url": "https://www.awin1.com/pclick.php?p=43275496194&a=3013769&m=79918",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F39cf6b0606bf449daec6373bf71a3493_9366%2FGuantes_de_Arquero_Copa_Club_Beige_IQ4016_01_standard_hover.jpg&feedId=95013&k=b988dafde54233e9ca9a3bcd855c732e25157ad6",
     "sizes": [
+     "7",
      "8",
      "9",
      "10"
@@ -23257,6 +23260,7 @@
   ],
   "eans": [
    "4067891831546",
+   "4067891831553",
    "4067891831577",
    "4067891831621"
   ],
@@ -23267,12 +23271,129 @@
  },
  {
   "brand": "Adidas",
+  "model": "Guantes de portero adidas Copa Club - Negro (IW6282)",
+  "colour": "Negro",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 20.0,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=44212475212&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F2%2F0%2F2025_09_adidas_iw6282_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=0dde9b7b1ab3790d535595bba5538eda4faa7157",
+    "sizes": [
+     "Talla 8"
+    ]
+   },
+   {
+    "store": "AdidasES",
+    "price": 23.0,
+    "shipping": 4.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=46381361964&a=3013769&m=77008",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9ec6c5c7a40044e99ce0b917a90c50b6_9366%2FGUANTES_DE_PORTERO_COPA_CLUB_Negro_KA7805_21_model.jpg&feedId=92152&k=4572fadbc74966a7d31c9ac09b54ef3ca4dc5c59",
+    "sizes": [
+     "7",
+     "7 1/2",
+     "8",
+     "8 1/2",
+     "9",
+     "9 1/2",
+     "10",
+     "10 1/2",
+     "11",
+     "11 1/2"
+    ]
+   },
+   {
+    "store": "AdidasMX",
+    "price": 314.0,
+    "shipping": 0,
+    "currency": "MXN",
+    "url": "https://www.awin1.com/pclick.php?p=44903088906&a=3013769&m=79918",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9ec6c5c7a40044e99ce0b917a90c50b6_9366%2FGUANTES_DE_PORTERO_COPA_CLUB_Negro_KA7805_21_model.jpg&feedId=95013&k=4572fadbc74966a7d31c9ac09b54ef3ca4dc5c59",
+    "sizes": [
+     "8"
+    ]
+   }
+  ],
+  "eans": [
+   "4067891835445",
+   "4068818880586",
+   "4068818880593",
+   "4068818880609",
+   "4068818880616",
+   "4068818880623",
+   "4068818880630",
+   "4068818880647",
+   "4068818880654",
+   "4068818880661",
+   "4068818880678"
+  ],
+  "mpns": [
+   "IW6282",
+   "UP061"
+  ]
+ },
+ {
+  "brand": "Adidas",
+  "model": "Guantes de portero adidas Predator - Azul",
+  "colour": "Azul",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 60.0,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=44746185127&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F2%2F0%2F2025_09_adidas_ix3878_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=746d0619006a1a904c8b274a953ef1cf0f7e11e1",
+    "sizes": [
+     "Talla 9",
+     "Talla 9.5"
+    ]
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 59.0,
+    "priceMax": 60.0,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fix3878-gants-de-gardien-adidas-predator-lucblu-solarred-white",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/2/0/2025_09_adidas_ix3878_1_hardware_photography_front_center_view_white.webp",
+    "sizes": [
+     "9",
+     "9.5"
+    ],
+    "sizePrices": [
+     {
+      "size": "9",
+      "price": 59.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fix3878-gants-de-gardien-adidas-predator-lucblu-solarred-white"
+     },
+     {
+      "size": "9.5",
+      "price": 60.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fix3878-gants-de-gardien-adidas-predator-lucblu-solarred-white"
+     }
+    ]
+   }
+  ],
+  "eans": [
+   "4067896764382",
+   "4067896764429"
+  ],
+  "mpns": [
+   "IX3878"
+  ]
+ },
+ {
+  "brand": "Adidas",
   "model": "Guantes de portero adidas Copa Pro - Rojo",
   "colour": "Rojo",
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 110.0,
+    "price": 111.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=42530173282&a=3013769&m=65912",
@@ -23537,78 +23658,32 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 47.0,
-    "priceMax": 51.62,
+    "price": 51.62,
     "shipping": 9.99,
     "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=42964795360&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat-aeei1094-black-1.webp&feedId=89032&k=17f4ece46fcc1c7f1ab1b5480bf74221181510ab",
+    "url": "https://www.awin1.com/pclick.php?p=42964795359&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat-aeea1090-black-1.webp&feedId=89032&k=f81e2c2ca738bb3e3fbe6d1e0cbce31401b6b7d7",
     "sizes": [
-     "Talla 7",
-     "Talla 8"
-    ],
-    "sizePrices": [
-     {
-      "size": "Talla 7",
-      "price": 51.62,
-      "url": "https://www.awin1.com/pclick.php?p=42964795359&a=3013769&m=65912"
-     },
-     {
-      "size": "Talla 8",
-      "price": 47.0,
-      "url": "https://www.awin1.com/pclick.php?p=42964795360&a=3013769&m=65912"
-     }
+     "Talla 7"
     ]
    },
    {
     "store": "FootStoreFR",
-    "price": 48.0,
-    "priceMax": 50.71,
+    "price": 50.71,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faeea1090-gants-de-gardien-rinat-aries-prime-black",
-    "imageUrl": "https://cdn.blazimg.com/1800/product/r/i/rinat-aeei1094-black-1.webp",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/r/i/rinat-aeea1090-black-1.webp",
     "sizes": [
-     "7",
-     "8"
-    ],
-    "sizePrices": [
-     {
-      "size": "7",
-      "price": 50.71,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faeea1090-gants-de-gardien-rinat-aries-prime-black"
-     },
-     {
-      "size": "8",
-      "price": 48.0,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faeea1090-gants-de-gardien-rinat-aries-prime-black"
-     }
-    ]
-   },
-   {
-    "store": "ForumSport",
-    "price": 26.94,
-    "shipping": 5.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=44281365508&a=3013769&m=23805",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001107710-00-P-X-20260114162419.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTMzN3xpbWFnZS9qcGVnfGFEZzJMMmhoT1M4eE16UTVOekV6TlRRMk5EUTNPQzl0WldScFlYTmZNVEF3TVRFd056Y3hNRjh3TUY5UVgxZ3RNakF5TmpBeE1UUXhOakkwTVRrdWFuQm58YjZlMTcyMWRjMTQyMmEwZjNiMzMxYWQyMjViZjYxMGQxNTk5OWRlMDIxNTkxNjA4NTM5ZDQ0MWJjY2ViYTUxZg&feedId=58083&k=36050faeabd6b56aa06beb4b7b3a5b920fdfc978",
-    "sizes": [
-     "8",
-     "9",
-     "10"
+     "7"
     ]
    }
   ],
   "eans": [
-   "7506611518253",
-   "7506611518260",
-   "7506611518277",
-   "7506611518284"
+   "7506611518253"
   ],
   "mpns": [
-   "AEEA1097",
-   "AEEA1098",
-   "AEEA109X"
+   "AEEA1097"
   ]
  },
  {
@@ -23659,8 +23734,7 @@
     "url": "https://www.awin1.com/pclick.php?p=46956706963&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat-aeti1094-black-1.webp&feedId=89032&k=d8c504daa18bf7a69ab2486d54c84af7d0575849",
     "sizes": [
-     "Talla 10",
-     "Talla 9"
+     "Talla 10"
     ]
    },
    {
@@ -23671,18 +23745,15 @@
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faeta1090-gants-de-gardien-rinat-aries-turf-black",
     "imageUrl": "https://cdn.blazimg.com/1800/product/r/i/rinat-aeti1094-black-1.webp",
     "sizes": [
-     "9",
      "10"
     ]
    }
   ],
   "eans": [
-   "7506611518413",
    "7506611518420"
   ],
   "mpns": [
-   "AETA1090",
-   "AETA1099"
+   "AETA1090"
   ]
  },
  {
@@ -23692,31 +23763,72 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 47.65,
+    "price": 44.0,
+    "priceMax": 47.65,
     "shipping": 9.99,
     "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46530327509&a=3013769&m=65912",
+    "url": "https://www.awin1.com/pclick.php?p=42964795381&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat-aeti5614-blue-1.webp&feedId=89032&k=5a73e1808eb1cb78a00323a9e20a18f142bf6c66",
     "sizes": [
+     "Talla 7",
      "Talla 8"
+    ],
+    "sizePrices": [
+     {
+      "size": "Talla 7",
+      "price": 44.0,
+      "url": "https://www.awin1.com/pclick.php?p=42964795381&a=3013769&m=65912"
+     },
+     {
+      "size": "Talla 8",
+      "price": 47.65,
+      "url": "https://www.awin1.com/pclick.php?p=46530327509&a=3013769&m=65912"
+     }
     ]
    },
    {
     "store": "FootStoreFR",
-    "price": 46.78,
+    "price": 45.0,
+    "priceMax": 46.78,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faeta5610-gants-de-gardien-rinat-aries-turf-blue",
     "imageUrl": "https://cdn.blazimg.com/1800/product/r/i/rinat-aeti5614-blue-1.webp",
     "sizes": [
+     "7",
      "8"
+    ],
+    "sizePrices": [
+     {
+      "size": "7",
+      "price": 45.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faeta5610-gants-de-gardien-rinat-aries-turf-blue"
+     },
+     {
+      "size": "8",
+      "price": 46.78,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faeta5610-gants-de-gardien-rinat-aries-turf-blue"
+     }
+    ]
+   },
+   {
+    "store": "ForumSport",
+    "price": 32.19,
+    "shipping": 5.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=46276727031&a=3013769&m=23805",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148575-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzc3MXxpbWFnZS9qcGVnfGFEUTFMMmd5T0M4eE5EQTJOelF3TVRJNU16ZzFOQzl0WldScFlYTmZNVEF3TVRFME9EVTNOVjh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58ZTc1MjVlZGYyNTkxOWMzOWUwODEyYTMxNzhmYjIwODMxZDA0NmY5YmUyMzMwZjZmMzU3ZmMwZjE5ZmQ0NjZlYg&feedId=58083&k=1c6e9145aa98e944430eb490a2274e46026f80e4",
+    "sizes": [
+     "7"
     ]
    }
   ],
   "eans": [
+   "7506611518437",
    "7506611518444"
   ],
   "mpns": [
+   "AETA5617",
    "AETA5618"
   ]
  },
@@ -24924,9 +25036,10 @@
     "price": 80.51,
     "shipping": 9.99,
     "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=42964795480&a=3013769&m=65912",
+    "url": "https://www.awin1.com/pclick.php?p=42964795478&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat-xtma6470-white-red-blue-1.webp&feedId=89032&k=7227f6bc2f01eb2d218d69adff137ace3c1dc3b4",
     "sizes": [
+     "Talla 10",
      "Talla 7"
     ]
    },
@@ -24938,15 +25051,36 @@
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fxtma6470-gants-de-gardien-rinat-xtreme-dominius-premium-white-red-blue",
     "imageUrl": "https://cdn.blazimg.com/1800/product/r/i/rinat-xtma6470-white-red-blue-1.webp",
     "sizes": [
-     "7"
+     "7",
+     "10"
+    ]
+   },
+   {
+    "store": "ForumSport",
+    "price": 54.87,
+    "shipping": 3.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=45849119566&a=3013769&m=23805",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001068549-00-P-X-20250910170903.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzc3MnxpbWFnZS9qcGVnfGFHWmtMMmcxWlM4eE16RTNOVEF3T1RJME56STJNaTl0WldScFlYTmZNVEF3TVRBMk9EVTBPVjh3TUY5UVgxZ3RNakF5TlRBNU1UQXhOekE1TURNdWFuQm58NTcxNDUwNzNjM2JhMzkxMTkxYjE4YzFmNmUzNjVkN2MyNmQyNTJlZmI5ZmNmMTA3OGQ2MjlkOTE5ZGUyNGZkMQ&feedId=58083&k=5b373b93ef7fb2599ef505568a83469098b48da0",
+    "sizes": [
+     "8",
+     "9",
+     "10",
+     "11"
     ]
    }
   ],
   "eans": [
-   "7506611520669"
+   "7506611520669",
+   "7506611520676",
+   "7506611520683",
+   "7506611520690",
+   "7506611520706"
   ],
   "mpns": [
-   "XTMA6477"
+   "XTMA6470",
+   "XTMA6477",
+   "XTMA647X"
   ]
  },
  {
@@ -25112,7 +25246,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 102.0,
+    "price": 101.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=44406810491&a=3013769&m=65912",
@@ -25123,7 +25257,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 100.0,
+    "price": 99.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjy6296-gants-de-gardien-adidas-predator-pro-ray-blue",
@@ -25158,7 +25292,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 69.0,
+    "price": 68.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7799-gants-de-gardien-adidas-predator-white",
@@ -27372,6 +27506,7 @@
     "url": "https://www.awin1.com/pclick.php?p=43755752982&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jy6311_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=b1980d18ad92d7b02a3d4eb5e723b2b64fda52a0",
     "sizes": [
+     "Talla 10",
      "Talla 7",
      "Talla 8",
      "Talla 9"
@@ -27424,48 +27559,13 @@
  },
  {
   "brand": "Adidas",
-  "model": "Guantes de portero adidas Predator Match - Blanc (KA7783)",
-  "colour": "Blanc",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 45.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=43705565612&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F2%2F0%2F2025_12_adidas_ka7783_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=a5579d4331a6f01f520376b8a2e32d2308f256f4",
-    "sizes": [
-     "Talla 8"
-    ]
-   },
-   {
-    "store": "FootStoreFR",
-    "price": 45.0,
-    "shipping": 7.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7783-gants-de-gardien-adidas-predator-match-white-lucred-black",
-    "imageUrl": "https://cdn.blazimg.com/1800/product/2/0/2025_12_adidas_ka7783_1_hardware_photography_front_center_view_white.webp",
-    "sizes": [
-     "8"
-    ]
-   }
-  ],
-  "eans": [
-   "4068818696217"
-  ],
-  "mpns": [
-   "KA7783"
-  ]
- },
- {
-  "brand": "Adidas",
   "model": "Guantes de portero adidas Copa Pro - Blanc (KA7801)",
   "colour": "Blanc",
   "offers": [
    {
     "store": "FootStoreES",
     "price": 103.0,
-    "priceMax": 126.0,
+    "priceMax": 125.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=43877230543&a=3013769&m=65912",
@@ -27495,7 +27595,7 @@
      },
      {
       "size": "Talla 8",
-      "price": 126.0,
+      "price": 125.0,
       "url": "https://www.awin1.com/pclick.php?p=43877230544&a=3013769&m=65912"
      },
      {
@@ -27508,7 +27608,7 @@
    {
     "store": "FootStoreFR",
     "price": 90.0,
-    "priceMax": 103.0,
+    "priceMax": 105.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7801-gants-de-gardien-adidas-copa-pro-white-lucred-black",
@@ -27528,7 +27628,7 @@
      },
      {
       "size": "8",
-      "price": 102.0,
+      "price": 104.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7801-gants-de-gardien-adidas-copa-pro-white-lucred-black"
      },
      {
@@ -27543,7 +27643,7 @@
      },
      {
       "size": "11",
-      "price": 103.0,
+      "price": 105.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7801-gants-de-gardien-adidas-copa-pro-white-lucred-black"
      }
     ]
@@ -27598,7 +27698,6 @@
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F5af2e5307ea542beb8cf7b9c091d0dcf_9366%2FGUANTES_DE_ARQUERO_COPA_CLUB_Blanco_KA7804_21_model.jpg&feedId=95016&k=ca76a01b95c5652c0976c14e027f2e6c8c7a3baf",
     "sizes": [
      "8",
-     "8.5",
      "9",
      "10",
      "11"
@@ -27607,7 +27706,6 @@
   ],
   "eans": [
    "4068818878989",
-   "4068818878996",
    "4068818879023",
    "4068818879061",
    "4068818879580"
@@ -27635,7 +27733,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 58.0,
+    "price": 57.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7810-gants-de-gardien-adidas-copa-league-white-lucred-black",
@@ -27749,17 +27847,17 @@
     "sizePrices": [
      {
       "size": "Talla 10",
-      "price": 110.0,
+      "price": 111.0,
       "url": "https://www.awin1.com/pclick.php?p=45304855235&a=3013769&m=65912"
      },
      {
       "size": "Talla 10.5",
-      "price": 110.0,
+      "price": 111.0,
       "url": "https://www.awin1.com/pclick.php?p=45304855236&a=3013769&m=65912"
      },
      {
       "size": "Talla 11",
-      "price": 110.0,
+      "price": 111.0,
       "url": "https://www.awin1.com/pclick.php?p=45304855237&a=3013769&m=65912"
      },
      {
@@ -27779,7 +27877,7 @@
      },
      {
       "size": "Talla 8",
-      "price": 110.0,
+      "price": 111.0,
       "url": "https://www.awin1.com/pclick.php?p=45304855231&a=3013769&m=65912"
      },
      {
@@ -27794,7 +27892,7 @@
      },
      {
       "size": "Talla 9.5",
-      "price": 110.0,
+      "price": 111.0,
       "url": "https://www.awin1.com/pclick.php?p=45304855234&a=3013769&m=65912"
      }
     ]
@@ -27955,60 +28053,15 @@
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7805-gants-de-gardien-adidas-copa-club-black-white-lucred"
      }
     ]
-   },
-   {
-    "store": "AdidasES",
-    "price": 23.0,
-    "shipping": 4.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46381361964&a=3013769&m=77008",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9ec6c5c7a40044e99ce0b917a90c50b6_9366%2FGUANTES_DE_PORTERO_COPA_CLUB_Negro_KA7805_21_model.jpg&feedId=92152&k=4572fadbc74966a7d31c9ac09b54ef3ca4dc5c59",
-    "sizes": [
-     "7",
-     "7 1/2",
-     "8",
-     "8 1/2",
-     "9",
-     "9 1/2",
-     "10",
-     "10 1/2",
-     "11",
-     "11 1/2"
-    ]
-   },
-   {
-    "store": "AdidasMX",
-    "price": 559.0,
-    "shipping": 0,
-    "currency": "MXN",
-    "url": "https://www.awin1.com/pclick.php?p=42111793346&a=3013769&m=79918",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fb0d9318e6ed2494a8380b024ee1d5c19_9366%2FGuantes_de_portero_Copa_Club_Negro_JN5340_21_model.jpg&feedId=95013&k=a5746e707575ebb446393f9e3cfb6d3f3f24bf5c",
-    "sizes": [
-     "8",
-     "9",
-     "10"
-    ]
    }
   ],
   "eans": [
-   "4068807991460",
-   "4068807991507",
-   "4068807991538",
-   "4068818880586",
-   "4068818880593",
-   "4068818880609",
-   "4068818880616",
-   "4068818880623",
    "4068818880630",
-   "4068818880647",
    "4068818880654",
-   "4068818880661",
    "4068818880678"
   ],
   "mpns": [
-   "KA7805",
-   "KSZ21",
-   "UP061"
+   "KA7805"
   ]
  },
  {
@@ -28815,7 +28868,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 123.0,
+    "price": 124.0,
     "priceMax": 129.0,
     "shipping": 7.99,
     "currency": "EUR",
@@ -28834,7 +28887,7 @@
     "sizePrices": [
      {
       "size": "7",
-      "price": 123.0,
+      "price": 124.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu"
      },
      {
@@ -28844,32 +28897,32 @@
      },
      {
       "size": "9",
-      "price": 123.0,
+      "price": 124.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu"
      },
      {
       "size": "9.5",
-      "price": 123.0,
+      "price": 124.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu"
      },
      {
       "size": "10",
-      "price": 123.0,
+      "price": 124.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu"
      },
      {
       "size": "10.5",
-      "price": 123.0,
+      "price": 124.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu"
      },
      {
       "size": "11",
-      "price": 123.0,
+      "price": 124.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu"
      },
      {
       "size": "12",
-      "price": 123.0,
+      "price": 124.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu"
      }
     ]
@@ -29108,14 +29161,15 @@
    {
     "store": "FootStoreFR",
     "price": 57.0,
-    "priceMax": 61.0,
+    "priceMax": 65.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7785-gants-de-gardien-adidas-predator-match-crsk-rayblu-syello",
     "imageUrl": "https://cdn.blazimg.com/1800/product/a/d/adidas_ka7785_1_hardware_photography_front_center_view_white.webp",
     "sizes": [
      "9",
-     "10"
+     "10",
+     "11"
     ],
     "sizePrices": [
      {
@@ -29127,13 +29181,19 @@
       "size": "10",
       "price": 57.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7785-gants-de-gardien-adidas-predator-match-crsk-rayblu-syello"
+     },
+     {
+      "size": "11",
+      "price": 65.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7785-gants-de-gardien-adidas-predator-match-crsk-rayblu-syello"
      }
     ]
    }
   ],
   "eans": [
    "4068812003363",
-   "4068812003417"
+   "4068812003417",
+   "4068812242489"
   ],
   "mpns": [
    "KA7785"
@@ -29146,7 +29206,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 110.0,
+    "price": 109.0,
     "priceMax": 130.0,
     "shipping": 9.99,
     "currency": "EUR",
@@ -29160,12 +29220,12 @@
     "sizePrices": [
      {
       "size": "Talla 11",
-      "price": 110.0,
+      "price": 111.0,
       "url": "https://www.awin1.com/pclick.php?p=44729494573&a=3013769&m=65912"
      },
      {
       "size": "Talla 8",
-      "price": 110.0,
+      "price": 109.0,
       "url": "https://www.awin1.com/pclick.php?p=44729494570&a=3013769&m=65912"
      },
      {
@@ -29178,7 +29238,7 @@
    {
     "store": "FootStoreFR",
     "price": 95.0,
-    "priceMax": 111.0,
+    "priceMax": 108.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7803-gants-de-gardien-adidas-copa-pro-glogry-luaq-white",
@@ -29196,7 +29256,7 @@
      },
      {
       "size": "9",
-      "price": 111.0,
+      "price": 108.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7803-gants-de-gardien-adidas-copa-pro-glogry-luaq-white"
      },
      {
@@ -29989,70 +30049,28 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 93.0,
-    "priceMax": 113.0,
+    "price": 97.95,
     "shipping": 9.99,
     "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46089289873&a=3013769&m=65912",
+    "url": "https://www.awin1.com/pclick.php?p=46089289871&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ke9697_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=156a6b1ac63335c26a2eff4280be5a4e5c1a30df",
     "sizes": [
-     "Talla 10",
-     "Talla 9",
-     "Talla 9.5"
-    ],
-    "sizePrices": [
-     {
-      "size": "Talla 10",
-      "price": 93.0,
-      "url": "https://www.awin1.com/pclick.php?p=46089289873&a=3013769&m=65912"
-     },
-     {
-      "size": "Talla 9",
-      "price": 97.95,
-      "url": "https://www.awin1.com/pclick.php?p=46089289871&a=3013769&m=65912"
-     },
-     {
-      "size": "Talla 9.5",
-      "price": 113.0,
-      "url": "https://www.awin1.com/pclick.php?p=46089289872&a=3013769&m=65912"
-     }
+     "Talla 9"
     ]
    },
    {
     "store": "FootStoreFR",
-    "price": 91.0,
-    "priceMax": 104.0,
+    "price": 97.15,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9697-gants-de-gardien-adidas-predator-pro-black-pulmin-silvmt",
     "imageUrl": "https://cdn.blazimg.com/1800/product/a/d/adidas_ke9697_1_hardware_photography_front_center_view_white.webp",
     "sizes": [
-     "9",
-     "9.5",
-     "10"
-    ],
-    "sizePrices": [
-     {
-      "size": "9",
-      "price": 97.15,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9697-gants-de-gardien-adidas-predator-pro-black-pulmin-silvmt"
-     },
-     {
-      "size": "9.5",
-      "price": 104.0,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9697-gants-de-gardien-adidas-predator-pro-black-pulmin-silvmt"
-     },
-     {
-      "size": "10",
-      "price": 91.0,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9697-gants-de-gardien-adidas-predator-pro-black-pulmin-silvmt"
-     }
+     "9"
     ]
    }
   ],
   "eans": [
-   "4069999223247",
-   "4069999226910",
    "4069999226934"
   ],
   "mpns": [
@@ -30073,22 +30091,10 @@
     "url": "https://www.awin1.com/pclick.php?p=45302526759&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ke9698_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=d470a75ae67219d826e434d359cc230c0a3c997e",
     "sizes": [
-     "Talla 10",
-     "Talla 10.5",
      "Talla 11",
      "Talla 8"
     ],
     "sizePrices": [
-     {
-      "size": "Talla 10",
-      "price": 93.0,
-      "url": "https://www.awin1.com/pclick.php?p=45302526763&a=3013769&m=65912"
-     },
-     {
-      "size": "Talla 10.5",
-      "price": 93.0,
-      "url": "https://www.awin1.com/pclick.php?p=45302526764&a=3013769&m=65912"
-     },
      {
       "size": "Talla 11",
       "price": 134.0,
@@ -30111,23 +30117,11 @@
     "imageUrl": "https://cdn.blazimg.com/1800/product/a/d/adidas_ke9698_1_hardware_photography_front_center_view_white.webp",
     "sizes": [
      "8",
-     "10",
-     "10.5",
      "11"
     ],
     "sizePrices": [
      {
       "size": "8",
-      "price": 91.0,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9698-gants-de-gardien-adidas-predator-pro-soltur-black-white"
-     },
-     {
-      "size": "10",
-      "price": 91.0,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9698-gants-de-gardien-adidas-predator-pro-soltur-black-white"
-     },
-     {
-      "size": "10.5",
       "price": 91.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9698-gants-de-gardien-adidas-predator-pro-soltur-black-white"
      },
@@ -30157,8 +30151,7 @@
      "9",
      "9 1/2",
      "10",
-     "10 1/2",
-     "11"
+     "10 1/2"
     ]
    }
   ],
@@ -30354,7 +30347,6 @@
     "sizes": [
      "Talla 10.5",
      "Talla 11",
-     "Talla 11.5",
      "Talla 5",
      "Talla 5.5",
      "Talla 6",
@@ -30372,11 +30364,6 @@
       "size": "Talla 11",
       "price": 89.97,
       "url": "https://www.awin1.com/pclick.php?p=44914988153&a=3013769&m=65912"
-     },
-     {
-      "size": "Talla 11.5",
-      "price": 93.0,
-      "url": "https://www.awin1.com/pclick.php?p=44914988154&a=3013769&m=65912"
      },
      {
       "size": "Talla 5",
@@ -30426,8 +30413,7 @@
      "7.5",
      "9.5",
      "10.5",
-     "11",
-     "11.5"
+     "11"
     ],
     "sizePrices": [
      {
@@ -30469,11 +30455,6 @@
       "size": "11",
       "price": 89.24,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fkv6524-gants-de-gardien-adidas-predator-pro-ivory-solar-turbo-gold-met"
-     },
-     {
-      "size": "11.5",
-      "price": 91.0,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fkv6524-gants-de-gardien-adidas-predator-pro-ivory-solar-turbo-gold-met"
      }
     ]
    },
@@ -30497,7 +30478,6 @@
   "eans": [
    "4068804769864",
    "4068804769895",
-   "4068804769918",
    "4068804769925",
    "4068804769949",
    "4068804769963",
@@ -30900,38 +30880,14 @@
    {
     "store": "FootStoreES",
     "price": 62.99,
-    "priceMax": 80.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=46246404757&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport-101141501-rouge-fluo-blanc-jaune-fluo-6a3267f898829-1.webp&feedId=89032&k=ff4a44ff604864283734f7935034cc5ea4741401",
     "sizes": [
-     "Talla 10.5",
      "Talla 8",
      "Talla 8.5",
      "Talla 9"
-    ],
-    "sizePrices": [
-     {
-      "size": "Talla 10.5",
-      "price": 80.0,
-      "url": "https://www.awin1.com/pclick.php?p=45819221860&a=3013769&m=65912"
-     },
-     {
-      "size": "Talla 8",
-      "price": 62.99,
-      "url": "https://www.awin1.com/pclick.php?p=46246404757&a=3013769&m=65912"
-     },
-     {
-      "size": "Talla 8.5",
-      "price": 62.99,
-      "url": "https://www.awin1.com/pclick.php?p=45075022544&a=3013769&m=65912"
-     },
-     {
-      "size": "Talla 9",
-      "price": 62.99,
-      "url": "https://www.awin1.com/pclick.php?p=45075022545&a=3013769&m=65912"
-     }
     ]
    },
    {
@@ -30948,7 +30904,6 @@
    {
     "store": "FootStoreFR",
     "price": 62.99,
-    "priceMax": 80.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141501-gants-de-gardien-uhlsport-fm-zne-absolutgrip-hn-rouge-fluo-blanc-jaune-fluo",
@@ -30956,30 +30911,7 @@
     "sizes": [
      "8",
      "8.5",
-     "9",
-     "10.5"
-    ],
-    "sizePrices": [
-     {
-      "size": "8",
-      "price": 62.99,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141501-gants-de-gardien-uhlsport-fm-zne-absolutgrip-hn-rouge-fluo-blanc-jaune-fluo"
-     },
-     {
-      "size": "8.5",
-      "price": 62.99,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141501-gants-de-gardien-uhlsport-fm-zne-absolutgrip-hn-rouge-fluo-blanc-jaune-fluo"
-     },
-     {
-      "size": "9",
-      "price": 62.99,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141501-gants-de-gardien-uhlsport-fm-zne-absolutgrip-hn-rouge-fluo-blanc-jaune-fluo"
-     },
-     {
-      "size": "10.5",
-      "price": 80.0,
-      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141501-gants-de-gardien-uhlsport-fm-zne-absolutgrip-hn-rouge-fluo-blanc-jaune-fluo"
-     }
+     "9"
     ]
    },
    {
@@ -30999,7 +30931,6 @@
   ],
   "eans": [
    "4099803286014",
-   "4099803286021",
    "4099803286038",
    "4099803286076",
    "4099803286083",
@@ -31583,41 +31514,6 @@
  },
  {
   "brand": "Adidas",
-  "model": "Guantes de portero adidas Predator Pro Strap - Noir",
-  "colour": "Noir",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 93.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46075567186&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-ke9722-black-pulmin-silvmt-6aff65bcd039a-1.webp&feedId=89032&k=ef96ae3e77f3a3b310db4d9ebab8284734353ccd",
-    "sizes": [
-     "Talla 11"
-    ]
-   },
-   {
-    "store": "FootStoreFR",
-    "price": 91.0,
-    "shipping": 7.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9722-gants-de-gardien-adidas-predator-pro-strap-black-pulmin-silvmt",
-    "imageUrl": "https://cdn.blazimg.com/1800/product/a/d/adidas-ke9722-black-pulmin-silvmt-6aff65bcd039a-1.webp",
-    "sizes": [
-     "11"
-    ]
-   }
-  ],
-  "eans": [
-   "4069999188706"
-  ],
-  "mpns": [
-   "KE9722"
-  ]
- },
- {
-  "brand": "Adidas",
   "model": "Guantes de portero de poliéster reciclado adidas Copa Pro - Vert",
   "colour": "Vert",
   "offers": [
@@ -31784,7 +31680,6 @@
     "url": "https://www.awin1.com/pclick.php?p=46163914294&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-ke9744-white-lurabl-dkblue-6a444d7c30759-2.webp&feedId=89032&k=78ab23f798c1b25b0610b039cbe283e1608e3ed2",
     "sizes": [
-     "Talla 10.5",
      "Talla 11",
      "Talla 7",
      "Talla 7.5",
@@ -31808,7 +31703,6 @@
      "8.5",
      "9",
      "9.5",
-     "10.5",
      "11"
     ]
    },
@@ -31832,7 +31726,6 @@
   "eans": [
    "4069999211749",
    "4069999211756",
-   "4069999215396",
    "4069999215402",
    "4069999215419",
    "4069999215426",
@@ -35306,6 +35199,47 @@
  },
  {
   "brand": "Nike",
+  "model": "Guantes de portero Nike Grip3 - Blanc",
+  "colour": "Blanc",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 57.46,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=46353987711&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hq0256-100-white-dusty-cactus-dusty-cactus-6acf7d50f29a3-1.webp&feedId=89032&k=069c8622ef523a6ba05293f56a27f2ed66affda1",
+    "sizes": [
+     "Talla 10",
+     "Talla 6",
+     "Talla 8"
+    ]
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 56.5,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhq0256-100-gants-de-gardien-nike-grip3-white-dusty-cactus-dusty-cactus",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/n/i/nike-hq0256-100-white-dusty-cactus-dusty-cactus-6acf7d50f29a3-1.webp",
+    "sizes": [
+     "6",
+     "8",
+     "10"
+    ]
+   }
+  ],
+  "eans": [
+   "198965410696",
+   "198965414304",
+   "198965442857"
+  ],
+  "mpns": [
+   "HQ0256-100"
+  ]
+ },
+ {
+  "brand": "Nike",
   "model": "Guantes de portero Nike - Blanc",
   "colour": "Blanc",
   "offers": [
@@ -35314,12 +35248,14 @@
     "price": 28.9,
     "shipping": 9.99,
     "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46353982611&a=3013769&m=65912",
+    "url": "https://www.awin1.com/pclick.php?p=46353991846&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hq0257-101-white-dusty-cactus-dusty-cactus-6acf7d4d6c3b8-1.webp&feedId=89032&k=f1c54682e88e69251a907f220e7339c5a5c6a8d6",
     "sizes": [
      "Talla 10",
      "Talla 11",
-     "Talla 8"
+     "Talla 7",
+     "Talla 8",
+     "Talla 9"
     ]
    },
    {
@@ -35330,16 +35266,20 @@
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhq0257-101-gants-de-gardien-nike-white-dusty-cactus-dusty-cactus",
     "imageUrl": "https://cdn.blazimg.com/1800/product/n/i/nike-hq0257-101-white-dusty-cactus-dusty-cactus-6acf7d4d6c3b8-1.webp",
     "sizes": [
+     "7",
      "8",
+     "9",
      "10",
      "11"
     ]
    }
   ],
   "eans": [
+   "198965384942",
    "198965388209",
    "198965410757",
-   "198965431219"
+   "198965431219",
+   "198965457011"
   ],
   "mpns": [
    "HQ0257-101"
@@ -36099,6 +36039,41 @@
  },
  {
   "brand": "Rinat",
+  "model": "Guantes de portero Rinat Asimetrik Sgr - Blanc",
+  "colour": "Blanc",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 49.59,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=46995186645&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat-asra6390-white-orange-6ae480e65df36-1.webp&feedId=89032&k=4e02f3ca0076e2a9fab433eafa6f6918fdf29091",
+    "sizes": [
+     "Talla 9"
+    ]
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 48.7,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasra6390-gants-de-gardien-rinat-asimetrik-sgr-white-orange",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/r/i/rinat-asra6390-white-orange-6ae480e65df36-1.webp",
+    "sizes": [
+     "9"
+    ]
+   }
+  ],
+  "eans": [
+   "7506611523479"
+  ],
+  "mpns": [
+   "ASRA6399"
+  ]
+ },
+ {
+  "brand": "Rinat",
   "model": "Guantes de portero Rinat Condor As - Jaune",
   "colour": "Jaune",
   "offers": [
@@ -36152,30 +36127,60 @@
    {
     "store": "FootStoreES",
     "price": 31.0,
+    "priceMax": 33.25,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=46584850897&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat-egoa2510-blue-orange-6ae480ed86fc9-1.webp&feedId=89032&k=0ea0c64640c1f3be99a4f9ec9b8849b88126590d",
     "sizes": [
+     "Talla 10",
      "Talla 7"
+    ],
+    "sizePrices": [
+     {
+      "size": "Talla 10",
+      "price": 33.25,
+      "url": "https://www.awin1.com/pclick.php?p=46530354782&a=3013769&m=65912"
+     },
+     {
+      "size": "Talla 7",
+      "price": 31.0,
+      "url": "https://www.awin1.com/pclick.php?p=46584850897&a=3013769&m=65912"
+     }
     ]
    },
    {
     "store": "FootStoreFR",
     "price": 31.0,
+    "priceMax": 32.5,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegoa2510-gants-de-gardien-rinat-egotiko-x-training-blue-orange",
     "imageUrl": "https://cdn.blazimg.com/1800/product/r/i/rinat-egoa2510-blue-orange-6ae480ed86fc9-1.webp",
     "sizes": [
-     "7"
+     "7",
+     "10"
+    ],
+    "sizePrices": [
+     {
+      "size": "7",
+      "price": 31.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegoa2510-gants-de-gardien-rinat-egotiko-x-training-blue-orange"
+     },
+     {
+      "size": "10",
+      "price": 32.5,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegoa2510-gants-de-gardien-rinat-egotiko-x-training-blue-orange"
+     }
     ]
    }
   ],
   "eans": [
-   "7506611528719"
+   "7506611528719",
+   "7506611528740"
   ],
   "mpns": [
+   "EGOA2510",
    "EGOA2517"
   ]
  },
@@ -37091,6 +37096,45 @@
   ]
  },
  {
+  "brand": "uhlsport",
+  "model": "Gants de gardien Uhlsport Comfort Absolutgrip HN - Noir",
+  "colour": "Noir",
+  "offers": [
+   {
+    "store": "FootStoreFR",
+    "price": 75.0,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134901-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-noir",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101134901_0.webp",
+    "sizes": [
+     "7.5"
+    ]
+   },
+   {
+    "store": "SportIsGoodFR",
+    "price": 75.0,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101134901-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-noir",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101134901_0.webp",
+    "sizes": [
+     "7.5",
+     "8",
+     "9"
+    ]
+   }
+  ],
+  "eans": [
+   "4099803091939",
+   "4099803091946",
+   "4099803091960"
+  ],
+  "mpns": [
+   "101134901"
+  ]
+ },
+ {
   "brand": "Jako",
   "model": "Gants de gardien Jako Animal Basic RC Protection - Noir",
   "colour": "Noir",
@@ -37182,6 +37226,30 @@
   "mpns": [
    "JN5356",
    "KSZ31"
+  ]
+ },
+ {
+  "brand": "Adidas",
+  "model": "Gants de gardien adidas Predator League - Noir",
+  "colour": "Noir",
+  "offers": [
+   {
+    "store": "FootStoreFR",
+    "price": 75.0,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fin1600-gants-de-gardien-adidas-predator-league-black-solar-red-solar-yellow",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/a/d/adidas_in1600_1_hardware_photography_front_center_view_white.webp",
+    "sizes": [
+     "11"
+    ]
+   }
+  ],
+  "eans": [
+   "4067891888533"
+  ],
+  "mpns": [
+   "IN1600"
   ]
  },
  {
@@ -37402,7 +37470,6 @@
      "7",
      "7.5",
      "8",
-     "8.5",
      "9",
      "9.5",
      "10",
@@ -37415,7 +37482,6 @@
    "8051565104551",
    "8051565104568",
    "8051565104575",
-   "8051565104582",
    "8051565104599",
    "8051565104605",
    "8051565104612",
@@ -37506,16 +37572,14 @@
     "price": 13.99,
     "shipping": 8.0,
     "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=45457989008&a=3013769&m=19598",
+    "url": "https://www.awin1.com/pclick.php?p=45457989012&a=3013769&m=19598",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2F60%2F46%2F08%2FJH3790-1_600x600.jpg&feedId=99907&k=0969b8129e14ec3d4a3c3cd96fdd12abfda9c4e2",
     "sizes": [
-     "9",
      "10"
     ]
    }
   ],
   "eans": [
-   "4068801216545",
    "4068801216576"
   ],
   "mpns": []
@@ -37530,16 +37594,14 @@
     "price": 29.99,
     "shipping": 8.0,
     "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46664306640&a=3013769&m=19598",
+    "url": "https://www.awin1.com/pclick.php?p=46664306642&a=3013769&m=19598",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2Fdb%2Fe5%2Fd0%2FJM6828-1_600x600.jpg&feedId=99907&k=faa902b2bc0e524d36a1f1bd51b00f7c8b36c4da",
     "sizes": [
-     "9.5",
-     "10"
+     "9.5"
     ]
    }
   ],
   "eans": [
-   "4068801205006",
    "4068801205037"
   ],
   "mpns": []
@@ -39255,36 +39317,6 @@
   ]
  },
  {
-  "brand": "Rinat",
-  "model": "Guantes de portero Rinat Xtreme Guard Dominus - Rojo",
-  "colour": "Rojo",
-  "offers": [
-   {
-    "store": "ForumSport",
-    "price": 54.87,
-    "shipping": 3.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=45849119566&a=3013769&m=23805",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001068549-00-P-X-20250910170903.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzc3MnxpbWFnZS9qcGVnfGFHWmtMMmcxWlM4eE16RTNOVEF3T1RJME56STJNaTl0WldScFlYTmZNVEF3TVRBMk9EVTBPVjh3TUY5UVgxZ3RNakF5TlRBNU1UQXhOekE1TURNdWFuQm58NTcxNDUwNzNjM2JhMzkxMTkxYjE4YzFmNmUzNjVkN2MyNmQyNTJlZmI5ZmNmMTA3OGQ2MjlkOTE5ZGUyNGZkMQ&feedId=58083&k=5b373b93ef7fb2599ef505568a83469098b48da0",
-    "sizes": [
-     "8",
-     "9",
-     "10",
-     "11"
-    ]
-   }
-  ],
-  "eans": [
-   "7506611520676",
-   "7506611520683",
-   "7506611520690",
-   "7506611520706"
-  ],
-  "mpns": [
-   "XTMA647X"
-  ]
- },
- {
   "brand": "Ho Soccer",
   "model": "Guantes de portero Ho Soccer Guerrero Pro Justice Ng - Blanco",
   "colour": "Blanco",
@@ -39890,6 +39922,34 @@
   ],
   "mpns": [
    "042081"
+  ]
+ },
+ {
+  "brand": "Rinat",
+  "model": "Guantes de portero Rinat Aries X Prime - Negro",
+  "colour": "Negro",
+  "offers": [
+   {
+    "store": "ForumSport",
+    "price": 26.94,
+    "shipping": 5.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=44281365508&a=3013769&m=23805",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001107710-00-P-X-20260114162419.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTMzN3xpbWFnZS9qcGVnfGFEZzJMMmhoT1M4eE16UTVOekV6TlRRMk5EUTNPQzl0WldScFlYTmZNVEF3TVRFd056Y3hNRjh3TUY5UVgxZ3RNakF5TmpBeE1UUXhOakkwTVRrdWFuQm58YjZlMTcyMWRjMTQyMmEwZjNiMzMxYWQyMjViZjYxMGQxNTk5OWRlMDIxNTkxNjA4NTM5ZDQ0MWJjY2ViYTUxZg&feedId=58083&k=36050faeabd6b56aa06beb4b7b3a5b920fdfc978",
+    "sizes": [
+     "8",
+     "9",
+     "10"
+    ]
+   }
+  ],
+  "eans": [
+   "7506611518260",
+   "7506611518277",
+   "7506611518284"
+  ],
+  "mpns": [
+   "AEEA109X"
   ]
  },
  {
@@ -41798,27 +41858,111 @@
   ]
  },
  {
-  "brand": "Rinat",
-  "model": "Guantes de portero Rinat Aries X Turf - Azul",
+  "brand": "Adidas",
+  "model": "Guantes De Portero adidas Predator Pro Hybrid - Blanco",
+  "colour": "Blanco",
+  "offers": [
+   {
+    "store": "AdidasES",
+    "price": 140.0,
+    "shipping": 0,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=46841259701&a=3013769&m=77008",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F5191f341dbb84a319c0a1a07cd993265_9366%2FGUANTES_DE_PORTERO_PREDATOR_PRO_HYBRID_Blanco_JY6300_21_model.jpg&feedId=92152&k=84b72f35e401d3138864534317f08b42b2298961",
+    "sizes": [
+     "7",
+     "8"
+    ]
+   }
+  ],
+  "eans": [
+   "4068818499450",
+   "4068818499481"
+  ],
+  "mpns": [
+   "TT232"
+  ]
+ },
+ {
+  "brand": "Adidas",
+  "model": "Guante de portero COPA Club - Azul",
   "colour": "Azul",
   "offers": [
    {
-    "store": "ForumSport",
-    "price": 32.19,
-    "shipping": 5.99,
+    "store": "AdidasES",
+    "price": 23.0,
+    "shipping": 4.99,
     "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46276727031&a=3013769&m=23805",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148575-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzc3MXxpbWFnZS9qcGVnfGFEUTFMMmd5T0M4eE5EQTJOelF3TVRJNU16ZzFOQzl0WldScFlYTmZNVEF3TVRFME9EVTNOVjh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58ZTc1MjVlZGYyNTkxOWMzOWUwODEyYTMxNzhmYjIwODMxZDA0NmY5YmUyMzMwZjZmMzU3ZmMwZjE5ZmQ0NjZlYg&feedId=58083&k=1c6e9145aa98e944430eb490a2274e46026f80e4",
+    "url": "https://www.awin1.com/pclick.php?p=45304053035&a=3013769&m=77008",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fbdb72d2ffa344089afab6e8c246fd944_9366%2FGuante_de_portero_COPA_Club_Blanco_KE9731_21_model.jpg&feedId=92152&k=ef0e3e8d8577edbe42e9a50176b934cb4271f831",
+    "sizes": [
+     "7",
+     "8",
+     "8 1/2",
+     "9",
+     "10",
+     "10 1/2"
+    ]
+   }
+  ],
+  "eans": [
+   "4068818207642",
+   "4068818207659",
+   "4068818207680",
+   "4068818207697",
+   "4068818207710",
+   "4068818207741"
+  ],
+  "mpns": [
+   "E4932"
+  ]
+ },
+ {
+  "brand": "Adidas",
+  "model": "Guante de portero Predator Pro de corte híbrido con correa - Amarillo",
+  "colour": "Amarillo",
+  "offers": [
+   {
+    "store": "AdidasES",
+    "price": 140.0,
+    "shipping": 0,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=45241855465&a=3013769&m=77008",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F4cd40472101542cfaaa1de5d737c6ac1_9366%2FGuante_de_portero_Predator_Pro_de_corte_hibrido_con_correa_Rosa_KE9725_21_model.jpg&feedId=92152&k=397bd2b85b3ad22c9eddcc6355137387c5122905",
     "sizes": [
      "7"
     ]
    }
   ],
   "eans": [
-   "7506611518437"
+   "4069999259208"
   ],
   "mpns": [
-   "AETA5617"
+   "DVZ92"
+  ]
+ },
+ {
+  "brand": "Adidas",
+  "model": "Guantes de portero adidas de corte híbrido Predator Pro - Amarillo",
+  "colour": "Amarillo",
+  "offers": [
+   {
+    "store": "AdidasES",
+    "price": 140.0,
+    "shipping": 0,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=45241854232&a=3013769&m=77008",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F406bccafeb0c42059c82b797b674dde4_9366%2FGuantes_de_portero_de_corte_hibrido_Predator_Pro_Rosa_KE9714_21_model.jpg&feedId=92152&k=7a4e6ea52709d901a0d30f325a1b89fd2d7fc724",
+    "sizes": [
+     "7"
+    ]
+   }
+  ],
+  "eans": [
+   "4069999192567"
+  ],
+  "mpns": [
+   "DVU39"
   ]
  },
  {
@@ -41857,40 +42001,6 @@
   ],
   "mpns": [
    "CI205"
-  ]
- },
- {
-  "brand": "Adidas",
-  "model": "Guante de portero COPA Club - Azul",
-  "colour": "Azul",
-  "offers": [
-   {
-    "store": "AdidasES",
-    "price": 23.0,
-    "shipping": 4.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=45304053035&a=3013769&m=77008",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fbdb72d2ffa344089afab6e8c246fd944_9366%2FGuante_de_portero_COPA_Club_Blanco_KE9731_21_model.jpg&feedId=92152&k=ef0e3e8d8577edbe42e9a50176b934cb4271f831",
-    "sizes": [
-     "7",
-     "8",
-     "8 1/2",
-     "9",
-     "10",
-     "10 1/2"
-    ]
-   }
-  ],
-  "eans": [
-   "4068818207642",
-   "4068818207659",
-   "4068818207680",
-   "4068818207697",
-   "4068818207710",
-   "4068818207741"
-  ],
-  "mpns": [
-   "E4932"
   ]
  },
  {
@@ -41947,6 +42057,62 @@
  },
  {
   "brand": "Adidas",
+  "model": "Guantes portero Predator Training - Negro",
+  "colour": "Negro",
+  "offers": [
+   {
+    "store": "AdidasES",
+    "price": 30.0,
+    "shipping": 4.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=43791538442&a=3013769&m=77008",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fdb7ec13e59d446bfb88e8a95e13616d5_9366%2FGuantes_portero_Predator_Training_Negro_JM6827_21_model.jpg&feedId=92152&k=701941dee37dfd4e211dae3b336d239f491d81da",
+    "sizes": [
+     "8",
+     "9",
+     "9 1/2",
+     "10"
+    ]
+   }
+  ],
+  "eans": [
+   "4068801205112",
+   "4068801208755",
+   "4068801208786",
+   "4068801208793"
+  ],
+  "mpns": [
+   "KWA46"
+  ]
+ },
+ {
+  "brand": "Adidas",
+  "model": "Guantes De Portero adidas Copa Pro Fingersave - Blanco",
+  "colour": "Blanco",
+  "offers": [
+   {
+    "store": "AdidasES",
+    "price": 140.0,
+    "shipping": 0,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=45585790156&a=3013769&m=77008",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F581fdc1b933442e99302a2afe3a5720e_9366%2FGUANTES_DE_PORTERO_COPA_PRO_FINGERSAVE_Blanco_KA7818_21_model.jpg&feedId=92152&k=461324f04c84872aa1e8e203cd82ef08824a8ab8",
+    "sizes": [
+     "7",
+     "8"
+    ]
+   }
+  ],
+  "eans": [
+   "4068812060533",
+   "4068812060540"
+  ],
+  "mpns": [
+   "CI205"
+  ]
+ },
+ {
+  "brand": "Adidas",
   "model": "Guantes de portero adidas Copa Club - Blanco",
   "colour": "Blanco",
   "offers": [
@@ -41990,136 +42156,6 @@
  },
  {
   "brand": "Adidas",
-  "model": "Guantes De Portero adidas Predator Pro Hybrid - Blanco",
-  "colour": "Blanco",
-  "offers": [
-   {
-    "store": "AdidasES",
-    "price": 140.0,
-    "shipping": 0,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46841259701&a=3013769&m=77008",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F5191f341dbb84a319c0a1a07cd993265_9366%2FGUANTES_DE_PORTERO_PREDATOR_PRO_HYBRID_Blanco_JY6300_21_model.jpg&feedId=92152&k=84b72f35e401d3138864534317f08b42b2298961",
-    "sizes": [
-     "7",
-     "8"
-    ]
-   }
-  ],
-  "eans": [
-   "4068818499450",
-   "4068818499481"
-  ],
-  "mpns": [
-   "TT232"
-  ]
- },
- {
-  "brand": "Adidas",
-  "model": "Guantes portero Predator Training - Negro",
-  "colour": "Negro",
-  "offers": [
-   {
-    "store": "AdidasES",
-    "price": 30.0,
-    "shipping": 4.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=43791538442&a=3013769&m=77008",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fdb7ec13e59d446bfb88e8a95e13616d5_9366%2FGuantes_portero_Predator_Training_Negro_JM6827_21_model.jpg&feedId=92152&k=701941dee37dfd4e211dae3b336d239f491d81da",
-    "sizes": [
-     "8",
-     "9",
-     "9 1/2",
-     "10"
-    ]
-   }
-  ],
-  "eans": [
-   "4068801205112",
-   "4068801208755",
-   "4068801208786",
-   "4068801208793"
-  ],
-  "mpns": [
-   "KWA46"
-  ]
- },
- {
-  "brand": "Adidas",
-  "model": "Guante de portero Predator Pro de corte híbrido con correa - Amarillo",
-  "colour": "Amarillo",
-  "offers": [
-   {
-    "store": "AdidasES",
-    "price": 140.0,
-    "shipping": 0,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=45241855465&a=3013769&m=77008",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F4cd40472101542cfaaa1de5d737c6ac1_9366%2FGuante_de_portero_Predator_Pro_de_corte_hibrido_con_correa_Rosa_KE9725_21_model.jpg&feedId=92152&k=397bd2b85b3ad22c9eddcc6355137387c5122905",
-    "sizes": [
-     "7"
-    ]
-   }
-  ],
-  "eans": [
-   "4069999259208"
-  ],
-  "mpns": [
-   "DVZ92"
-  ]
- },
- {
-  "brand": "Adidas",
-  "model": "Guantes de portero adidas de corte híbrido Predator Pro - Amarillo",
-  "colour": "Amarillo",
-  "offers": [
-   {
-    "store": "AdidasES",
-    "price": 140.0,
-    "shipping": 0,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=45241854232&a=3013769&m=77008",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F406bccafeb0c42059c82b797b674dde4_9366%2FGuantes_de_portero_de_corte_hibrido_Predator_Pro_Rosa_KE9714_21_model.jpg&feedId=92152&k=7a4e6ea52709d901a0d30f325a1b89fd2d7fc724",
-    "sizes": [
-     "7"
-    ]
-   }
-  ],
-  "eans": [
-   "4069999192567"
-  ],
-  "mpns": [
-   "DVU39"
-  ]
- },
- {
-  "brand": "Adidas",
-  "model": "Guantes De Portero adidas Copa Pro Fingersave - Blanco",
-  "colour": "Blanco",
-  "offers": [
-   {
-    "store": "AdidasES",
-    "price": 140.0,
-    "shipping": 0,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=45585790156&a=3013769&m=77008",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F581fdc1b933442e99302a2afe3a5720e_9366%2FGUANTES_DE_PORTERO_COPA_PRO_FINGERSAVE_Blanco_KA7818_21_model.jpg&feedId=92152&k=461324f04c84872aa1e8e203cd82ef08824a8ab8",
-    "sizes": [
-     "7",
-     "8"
-    ]
-   }
-  ],
-  "eans": [
-   "4068812060533",
-   "4068812060540"
-  ],
-  "mpns": [
-   "CI205"
-  ]
- },
- {
-  "brand": "Adidas",
   "model": "Guantes de Arquero adidas Predator Training - Blanco",
   "colour": "Blanco",
   "offers": [
@@ -42158,9 +42194,10 @@
     "price": 559.0,
     "shipping": 0,
     "currency": "MXN",
-    "url": "https://www.awin1.com/pclick.php?p=40357933198&a=3013769&m=79918",
+    "url": "https://www.awin1.com/pclick.php?p=40357933197&a=3013769&m=79918",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Ffa387625369146a691ba7d8c84784be0_9366%2FGuantes_de_Arquero_Copa_Club_Blanco_JH3789_01_00_standard_hover.jpg&feedId=95013&k=822353ec24ccef713d52d160daaf54b11e12ba16",
     "sizes": [
+     "7",
      "7.5",
      "8",
      "9",
@@ -42174,10 +42211,35 @@
    "4067905527397",
    "4067905527441",
    "4067905527458",
+   "4067905527465",
    "4067905527472"
   ],
   "mpns": [
    "KWA37"
+  ]
+ },
+ {
+  "brand": "Adidas",
+  "model": "Guantes de Arquero adidas Copa Club (Adolescentes) - Rojo",
+  "colour": "Rojo",
+  "offers": [
+   {
+    "store": "AdidasMX",
+    "price": 299.0,
+    "shipping": 0,
+    "currency": "MXN",
+    "url": "https://www.awin1.com/pclick.php?p=44138103751&a=3013769&m=79918",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fc488ed67b55548469323183d711e7382_9366%2FGuantes_de_Arquero_Copa_Club_Adolescentes_Granate_IN1605_23_hover_model.jpg&feedId=95013&k=a5a8ae4495e92325a9d566deea73ba3e011e2a8a",
+    "sizes": [
+     "3"
+    ]
+   }
+  ],
+  "eans": [
+   "4067891831690"
+  ],
+  "mpns": [
+   "KMR35"
   ]
  },
  {
@@ -42212,26 +42274,30 @@
  },
  {
   "brand": "Adidas",
-  "model": "Guantes DE Portero adidas Copa Club - Negro",
+  "model": "Guantes de Portero adidas Copa Club - Negro (KSZ21)",
   "colour": "Negro",
   "offers": [
    {
     "store": "AdidasMX",
-    "price": 314.0,
+    "price": 559.0,
     "shipping": 0,
     "currency": "MXN",
-    "url": "https://www.awin1.com/pclick.php?p=44903088906&a=3013769&m=79918",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9ec6c5c7a40044e99ce0b917a90c50b6_9366%2FGUANTES_DE_PORTERO_COPA_CLUB_Negro_KA7805_21_model.jpg&feedId=95013&k=4572fadbc74966a7d31c9ac09b54ef3ca4dc5c59",
+    "url": "https://www.awin1.com/pclick.php?p=42111793346&a=3013769&m=79918",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fb0d9318e6ed2494a8380b024ee1d5c19_9366%2FGuantes_de_portero_Copa_Club_Negro_JN5340_21_model.jpg&feedId=95013&k=a5746e707575ebb446393f9e3cfb6d3f3f24bf5c",
     "sizes": [
-     "8"
+     "8",
+     "9",
+     "10"
     ]
    }
   ],
   "eans": [
-   "4068818880616"
+   "4068807991460",
+   "4068807991507",
+   "4068807991538"
   ],
   "mpns": [
-   "UP061"
+   "KSZ21"
   ]
  },
  {

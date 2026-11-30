@@ -3596,31 +3596,6 @@
   ]
  },
  {
-  "brand": "SKLZ",
-  "model": "Cable de resistencia SKLZ - Naranja (2723)",
-  "colour": "Naranja",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 31.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46905495198&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F2%2F7%2F2723.webp&feedId=89032&k=71e2e6c4a99a2e6a13742b7cd3941762ad7cfe1c",
-    "sizes": [
-     "L"
-    ]
-   }
-  ],
-  "type": "material",
-  "eans": [
-   "849102027238"
-  ],
-  "mpns": [
-   "2723"
-  ]
- },
- {
   "brand": "Tremblay CT",
   "model": "Sifflet Tremblay fox 40 sharx - Jaune",
   "colour": "Jaune",
@@ -4447,6 +4422,40 @@
   ],
   "mpns": [
    "TA003"
+  ]
+ },
+ {
+  "brand": "Powershot",
+  "model": "Kit de entrenamiento en exteriores Power Shot - Multicolor",
+  "colour": "Multicolor",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 100.0,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=46696881562&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ft%2Fa%2Fta014_outdoor_training_kit.webp&feedId=89032&k=26b59f9f13facb438acb853d320da43bfa7c6254",
+    "sizes": []
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 100.0,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta014-kit-d-entrainement-d-exterieur-powershot-multicolore-tu",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/t/a/ta014_outdoor_training_kit.webp",
+    "sizes": [
+     "TU"
+    ]
+   }
+  ],
+  "type": "material",
+  "eans": [
+   "4260382036769"
+  ],
+  "mpns": [
+   "TA014"
   ]
  },
  {
@@ -6267,7 +6276,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 3.04,
+    "price": 2.9,
     "priceMax": 7.43,
     "shipping": 9.99,
     "currency": "EUR",
@@ -6291,7 +6300,7 @@
      },
      {
       "size": "Mini",
-      "price": 3.04,
+      "price": 2.9,
       "url": "https://www.awin1.com/pclick.php?p=40985446158&a=3013769&m=65912"
      }
     ]
@@ -6787,7 +6796,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 30.0,
+    "price": 31.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm770s15270-chasuble-femme-errea-smith-bleu-blanc",
@@ -7845,7 +7854,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 139.0,
+    "price": 142.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fad503-kit-d-entrainement-de-foot-powershot-multi-couleur-tu",
@@ -9750,6 +9759,7 @@
     "url": "https://www.awin1.com/pclick.php?p=42529143870&a=3013769&m=65912",
     "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ff%2Fm%2Ffm910s00120_1.webp&feedId=89032&k=5723c539a1ea93320365cea751a75c9951d594c5",
     "sizes": [
+     "S",
      "M",
      "L",
      "2XL",
@@ -9764,6 +9774,7 @@
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00120-chasuble-errea-darrell-noir",
     "imageUrl": "https://cdn.blazimg.com/1800/product/f/m/fm910s00120_1.webp",
     "sizes": [
+     "S",
      "M",
      "L",
      "2XL",
@@ -9787,6 +9798,7 @@
   ],
   "type": "petos",
   "eans": [
+   "8051976732657",
    "8051976732664",
    "8051976732671",
    "8051976732695",
@@ -26993,6 +27005,42 @@
  },
  {
   "brand": "Powershot",
+  "model": "Red de fútbol PowerShot - Rojo",
+  "colour": "Rojo",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 47.26,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=46995150492&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fl%2Fy%2Flynx-sport_fn721u_mag4563682_1.webp&feedId=89032&k=4cb1d3f30578e50458125cb375cc2815bef1869d",
+    "sizes": [
+     "5 x 2 m - 4 mm"
+    ]
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 46.37,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn721u-filet-football-powershot-rouge-blanc-5-x-2-m-4-mm",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/l/y/lynx-sport_fn721u_mag4563682_1.webp",
+    "sizes": [
+     "5 x 2 m - 4 mm"
+    ]
+   }
+  ],
+  "type": "redes",
+  "eans": [
+   "4260637556226"
+  ],
+  "mpns": [
+   "FN721U"
+  ]
+ },
+ {
+  "brand": "Powershot",
   "model": "Estadio de fútbol red PowerShot - Blanco (FNB1102U)",
   "colour": "Blanco",
   "offers": [
@@ -27292,7 +27340,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 123.0,
+    "price": 125.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=43362467416&a=3013769&m=65912",
@@ -27301,7 +27349,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 122.0,
+    "price": 124.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fl800020-100-tableau-tactique-pliable-select-blanc-tu",
@@ -27456,6 +27504,40 @@
  },
  {
   "brand": "Powershot",
+  "model": "Lote de 12 aros planos de coordinación PowerShot - Multicolor",
+  "colour": "Multicolor",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 22.25,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=46995150870&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ft%2Fa%2Fta009_gre_4722.webp&feedId=89032&k=df559348fbe6212f44588c74334187882f370b28",
+    "sizes": []
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 21.57,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta009-cerceaux-de-coordination-plats-powershot-x12-multicolore-tu",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/t/a/ta009_gre_4722.webp",
+    "sizes": [
+     "TU"
+    ]
+   }
+  ],
+  "type": "aros",
+  "eans": [
+   "4260382036691"
+  ],
+  "mpns": [
+   "TA009"
+  ]
+ },
+ {
+  "brand": "Powershot",
   "model": "Kit de entrenamiento en interior PowerShot - Multicolor",
   "colour": "Multicolor",
   "offers": [
@@ -27502,7 +27584,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 15.0,
+    "price": 14.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta093yoy-chasubles-d-entrainement-reversibles-powershot-orange-jaune-tu",
@@ -27529,6 +27611,40 @@
   ],
   "mpns": [
    "TA093YOY"
+  ]
+ },
+ {
+  "brand": "Powershot",
+  "model": "Juego de 5 vallas de entrenamiento de fútbol - Multicolor (TA019)",
+  "colour": "Multicolor",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 29.33,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=43945397743&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2Fo%2Fpowershot-ta019-multicolore-6b0431a10929d-1.webp&feedId=89032&k=f18ef466f7bf39b12e02372404753ced9b24cc6f",
+    "sizes": []
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 28.59,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta019-haies-d-entrainement-foot-45cm-powershot-x5-multicolore-tu",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/p/o/powershot-ta019-multicolore-6b0431a10929d-1.webp",
+    "sizes": [
+     "TU"
+    ]
+   }
+  ],
+  "type": "vallas",
+  "eans": [
+   "4260382031030"
+  ],
+  "mpns": [
+   "TA019"
   ]
  },
  {
@@ -28104,7 +28220,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 18.0,
+    "price": 19.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=46842582911&a=3013769&m=65912",
@@ -29192,7 +29308,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 16.0,
+    "price": 17.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063330-t270442-c270443-cone-souple-en-caoutchouc-35cm-sporti-jaune-35-cm",
@@ -29228,7 +29344,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 16.0,
+    "price": 17.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063330-t270442-c270444-cone-souple-en-caoutchouc-35cm-sporti-rouge-35-cm",
@@ -29264,7 +29380,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 16.0,
+    "price": 17.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063330-t270442-c270445-cone-souple-en-caoutchouc-35cm-sporti-vert-35-cm",
@@ -30623,6 +30739,40 @@
   ],
   "mpns": [
    "100122901"
+  ]
+ },
+ {
+  "brand": "Uhlsport",
+  "model": "Conos de entrenamiento y 1 palo Uhlsport (x2) - Amarillo",
+  "colour": "Amarillo",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 20.13,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=44905479146&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_100122801_0.webp&feedId=89032&k=aa6b5979b77915a776af577bf02038344de10794",
+    "sizes": []
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 19.47,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100122801-cones-d-entrainement-et-1-baton-uhlsport-x2-jaune-fluo-tu",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/u/h/uhlsport_100122801_0.webp",
+    "sizes": [
+     "TU"
+    ]
+   }
+  ],
+  "type": "conos",
+  "eans": [
+   "4051309958833"
+  ],
+  "mpns": [
+   "100122801"
   ]
  },
  {
@@ -34523,29 +34673,6 @@
  },
  {
   "brand": "SKLZ",
-  "model": "Material de entrenamiento SKLZ Reactive Agility Targets - Amarillo",
-  "colour": "Amarillo",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 34.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46501528667&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fk%2Fsklz_10666_2.webp&feedId=89032&k=c7e9de520143b487cec1549bfd8a527978b5ac5c",
-    "sizes": []
-   }
-  ],
-  "type": "material",
-  "eans": [
-   "96506106667"
-  ],
-  "mpns": [
-   "10666"
-  ]
- },
- {
-  "brand": "SKLZ",
   "model": "Échelle de rythme SKLZ Quick Ladder - Negro",
   "colour": "Negro",
   "offers": [
@@ -34600,75 +34727,6 @@
  },
  {
   "brand": "SKLZ",
-  "model": "Échelle de rythme SKLZ Reactive Agility - Azul",
-  "colour": "Azul",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 49.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46501530673&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fk%2Fsklz_13586.webp&feedId=89032&k=3e5a04a472d3d2b971e93f6014d7350894390d90",
-    "sizes": []
-   }
-  ],
-  "type": "escaleras",
-  "eans": [
-   "96506135865"
-  ],
-  "mpns": [
-   "13586"
-  ]
- },
- {
-  "brand": "SKLZ",
-  "model": "Élastique de résistance SKLZ Lateral Resistor Pro - Negro",
-  "colour": "Negro",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 34.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46508605381&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fk%2Fsklz_1695_1.webp&feedId=89032&k=100b18b324ba4d58abad0c21ab064198b6208ca9",
-    "sizes": []
-   }
-  ],
-  "type": "elasticos",
-  "eans": [
-   "849102016959"
-  ],
-  "mpns": [
-   "1695"
-  ]
- },
- {
-  "brand": "SKLZ",
-  "model": "Juego de 6 vallas SKLZ - Amarillo",
-  "colour": "Amarillo",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 59.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46905495191&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fk%2Fsklz_1860_1.webp&feedId=89032&k=d500dde3a5f2cf47c45498e92fe46bf6d8328c3c",
-    "sizes": []
-   }
-  ],
-  "type": "vallas",
-  "eans": [
-   "849102018601"
-  ],
-  "mpns": [
-   "1860"
-  ]
- },
- {
-  "brand": "SKLZ",
   "model": "Échelle de rythme SKLZ Quick Ladder Pro - Negro",
   "colour": "Negro",
   "offers": [
@@ -34692,35 +34750,12 @@
  },
  {
   "brand": "SKLZ",
-  "model": "Material de entrenamiento SKLZ Slidez - Amarillo",
-  "colour": "Amarillo",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 31.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46508624766&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fk%2Fsklz_1862_1.webp&feedId=89032&k=6d7ba25ccbcd195edf3810e26c219ac51d5df08b",
-    "sizes": []
-   }
-  ],
-  "type": "material",
-  "eans": [
-   "849102018625"
-  ],
-  "mpns": [
-   "1862"
-  ]
- },
- {
-  "brand": "SKLZ",
   "model": "Paracaídas SKLZ Speed Chute - Negro",
   "colour": "Negro",
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 35.0,
+    "price": 36.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=44023880874&a=3013769&m=65912",
@@ -34747,77 +34782,6 @@
  },
  {
   "brand": "SKLZ",
-  "model": "Material de entrenamiento SKLZ Star Kick - Azul",
-  "colour": "Azul",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 23.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46905495193&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fk%2Fsklz_212693_1.webp&feedId=89032&k=051f05356b12b008106fe500277da9b04e07e748",
-    "sizes": []
-   }
-  ],
-  "type": "material",
-  "eans": [
-   "38472126935"
-  ],
-  "mpns": [
-   "212693"
-  ]
- },
- {
-  "brand": "SKLZ",
-  "model": "Cable de resistencia SKLZ - Naranja (2721)",
-  "colour": "Naranja",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 28.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46905495197&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fk%2Fsklz_2721_2.webp&feedId=89032&k=1e4ac1eca3905129b2a85b1f1b8e9220900f8550",
-    "sizes": [
-     "S"
-    ]
-   }
-  ],
-  "type": "material",
-  "eans": [
-   "849102027214"
-  ],
-  "mpns": [
-   "2721"
-  ]
- },
- {
-  "brand": "SKLZ",
-  "model": "Material de entrenamiento SKLZ Agility Trainer Pro - Amarillo",
-  "colour": "Amarillo",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 119.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46980335235&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fk%2Fsklz_2915_1.webp&feedId=89032&k=68c30b41c7bc6f2dc24c7131375d55946ebc0771",
-    "sizes": []
-   }
-  ],
-  "type": "material",
-  "eans": [
-   "849102029157"
-  ],
-  "mpns": [
-   "2915"
-  ]
- },
- {
-  "brand": "SKLZ",
   "model": "Élastique de résistance SKLZ Acceleration Trainer - Negro",
   "colour": "Negro",
   "offers": [
@@ -34837,52 +34801,6 @@
   ],
   "mpns": [
    "2961"
-  ]
- },
- {
-  "brand": "SKLZ",
-  "model": "Bolsa de pesas SKLZ Speedsac ECN - Negro",
-  "colour": "Negro",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 99.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46905495203&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fk%2Fsklz_3417_1.webp&feedId=89032&k=ac317d6d33827ecd3233a8bf7e88eceac14f11e6",
-    "sizes": []
-   }
-  ],
-  "type": "material",
-  "eans": [
-   "849102034175"
-  ],
-  "mpns": [
-   "3417"
-  ]
- },
- {
-  "brand": "SKLZ",
-  "model": "Juego de 20 mini conos de entrenamiento SKLZ - Amarillo",
-  "colour": "Amarillo",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 21.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46905495205&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fk%2Fsklz_3426_1.webp&feedId=89032&k=0d0db88d3d7cf096fd49232663f536f32fcdf5a5",
-    "sizes": []
-   }
-  ],
-  "type": "conos",
-  "eans": [
-   "849102034267"
-  ],
-  "mpns": [
-   "3426"
   ]
  },
  {
@@ -35042,7 +34960,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 113.0,
+    "price": 112.62,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fco-hin-defense-gonflable-rinat-hinchable-rinat-nrg-blanc-jaune-2-05-m",
@@ -36085,6 +36003,7 @@
    {
     "store": "FootStoreFR",
     "price": 14.0,
+    "priceMax": 15.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0732-chasuble-adidas-teassg",
@@ -36094,6 +36013,28 @@
      "M",
      "XL",
      "2XL"
+    ],
+    "sizePrices": [
+     {
+      "size": "S",
+      "price": 14.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0732-chasuble-adidas-teassg"
+     },
+     {
+      "size": "M",
+      "price": 14.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0732-chasuble-adidas-teassg"
+     },
+     {
+      "size": "XL",
+      "price": 15.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0732-chasuble-adidas-teassg"
+     },
+     {
+      "size": "2XL",
+      "price": 15.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0732-chasuble-adidas-teassg"
+     }
     ]
    },
    {
@@ -36177,6 +36118,7 @@
      "S",
      "M",
      "L",
+     "XL",
      "2XL"
     ],
     "sizePrices": [
@@ -36192,12 +36134,17 @@
      },
      {
       "size": "L",
-      "price": 14.0,
+      "price": 15.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0733-chasuble-adidas-brcyan"
+     },
+     {
+      "size": "XL",
+      "price": 16.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0733-chasuble-adidas-brcyan"
      },
      {
       "size": "2XL",
-      "price": 14.0,
+      "price": 15.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0733-chasuble-adidas-brcyan"
      }
     ]
@@ -36260,7 +36207,7 @@
    {
     "store": "FootStoreES",
     "price": 14.0,
-    "priceMax": 15.0,
+    "priceMax": 16.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=41855850304&a=3013769&m=65912",
@@ -36286,7 +36233,7 @@
      },
      {
       "size": "M",
-      "price": 15.0,
+      "price": 16.0,
       "url": "https://www.awin1.com/pclick.php?p=41855850303&a=3013769&m=65912"
      },
      {
@@ -36330,7 +36277,7 @@
      },
      {
       "size": "S",
-      "price": 14.0,
+      "price": 15.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0734-chasuble-adidas-ltflre"
      },
      {
@@ -36345,7 +36292,7 @@
      },
      {
       "size": "XL",
-      "price": 14.0,
+      "price": 15.0,
       "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0734-chasuble-adidas-ltflre"
      },
      {
@@ -36435,6 +36382,7 @@
    {
     "store": "FootStoreFR",
     "price": 14.0,
+    "priceMax": 15.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0735-chasuble-adidas-actpur",
@@ -36445,6 +36393,33 @@
      "L",
      "XL",
      "2XL"
+    ],
+    "sizePrices": [
+     {
+      "size": "S",
+      "price": 14.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0735-chasuble-adidas-actpur"
+     },
+     {
+      "size": "M",
+      "price": 14.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0735-chasuble-adidas-actpur"
+     },
+     {
+      "size": "L",
+      "price": 14.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0735-chasuble-adidas-actpur"
+     },
+     {
+      "size": "XL",
+      "price": 15.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0735-chasuble-adidas-actpur"
+     },
+     {
+      "size": "2XL",
+      "price": 14.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0735-chasuble-adidas-actpur"
+     }
     ]
    },
    {
@@ -46887,6 +46862,7 @@
    {
     "store": "FootStoreFR",
     "price": 14.0,
+    "priceMax": 15.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fji6405-chasuble-adidas-bib22-white-black",
@@ -46896,6 +46872,28 @@
      "M",
      "L",
      "2XL"
+    ],
+    "sizePrices": [
+     {
+      "size": "S",
+      "price": 14.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fji6405-chasuble-adidas-bib22-white-black"
+     },
+     {
+      "size": "M",
+      "price": 14.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fji6405-chasuble-adidas-bib22-white-black"
+     },
+     {
+      "size": "L",
+      "price": 15.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fji6405-chasuble-adidas-bib22-white-black"
+     },
+     {
+      "size": "2XL",
+      "price": 14.0,
+      "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fji6405-chasuble-adidas-bib22-white-black"
+     }
     ]
    },
    {
@@ -51344,7 +51342,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 28.0,
+    "price": 29.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=42576861882&a=3013769&m=65912",
@@ -51560,6 +51558,40 @@
   ],
   "mpns": [
    "17-44-531"
+  ]
+ },
+ {
+  "brand": "HMS",
+  "model": "Aro con pesas y contador HMS HHW06 - Verde",
+  "colour": "Verde",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 44.0,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=42529782001&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fm%2Fhms_17-44-560_green_1.webp&feedId=89032&k=7800be6b51d3731274e0a36060fb2f675bb3946d",
+    "sizes": []
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 42.0,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F17-44-560-cerceau-avec-poids-et-compteur-hms-hhw06-green-tu",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/h/m/hms_17-44-560_green_1.webp",
+    "sizes": [
+     "TU"
+    ]
+   }
+  ],
+  "type": "aros",
+  "eans": [
+   "5907695511949"
+  ],
+  "mpns": [
+   "17-44-560"
   ]
  },
  {
@@ -52010,6 +52042,42 @@
   ],
   "mpns": [
    "17-44-585"
+  ]
+ },
+ {
+  "brand": "HMS",
+  "model": "Conjunto de aro con peso magnético y soporte para la cintura HMS HHM16 - Blanco",
+  "colour": "Blanco",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 66.0,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=46501531980&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fm%2Fhms_17-44-585_white_1.webp&feedId=89032&k=cd69ac80213694c87bdaa330f12a89e045c514bc",
+    "sizes": [
+     "113/59 cm"
+    ]
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 66.0,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F17-44-607-ensemble-cerceau-leste-magnetique-et-support-de-taille-hms-hhm16-white-113-59-cm",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/h/m/hms_17-44-585_white_1.webp",
+    "sizes": [
+     "113/59 cm"
+    ]
+   }
+  ],
+  "type": "aros",
+  "eans": [
+   "5907695552751"
+  ],
+  "mpns": [
+   "17-44-607"
   ]
  },
  {
@@ -52472,6 +52540,42 @@
  },
  {
   "brand": "HMS",
+  "model": "Conjunto de aros con peso HMS HHW11 - Rosa",
+  "colour": "Rosa",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 35.0,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=46450295009&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fm%2Fhms_17-44-523_light-pink_3.webp&feedId=89032&k=38add5026fd51d812d4be7ae5e8781ee25fa393f",
+    "sizes": [
+     "60 /126 cm"
+    ]
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 35.0,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F17-44-635-ensemble-cerceau-leste-hms-hhw11-pink-60-126-cm",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/h/m/hms_17-44-523_light-pink_3.webp",
+    "sizes": [
+     "60 /126 cm"
+    ]
+   }
+  ],
+  "type": "aros",
+  "eans": [
+   "5907695557701"
+  ],
+  "mpns": [
+   "17-44-635"
+  ]
+ },
+ {
+  "brand": "HMS",
   "model": "Conjunto de aro con peso magnético y cinturón moldeador. HMS HHM21 - Blanco",
   "colour": "Blanco",
   "offers": [
@@ -52618,7 +52722,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 60.0,
+    "price": 61.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=46501536041&a=3013769&m=65912",
@@ -53448,7 +53552,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 17.0,
+    "price": 16.0,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=42529796693&a=3013769&m=65912",
@@ -53457,7 +53561,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 22.0,
+    "price": 21.0,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fv0103411-bande-de-resistance-avec-accessoires-et-guide-d-entrainement-innovagoods-tribainer-x3-bleu-vert-noir-tu",
@@ -53484,6 +53588,40 @@
   ],
   "mpns": [
    "V0103411"
+  ]
+ },
+ {
+  "brand": "Schildkröt",
+  "model": "Equipo de entrenamiento Schildkröt Sling Trainer - Negro",
+  "colour": "Negro",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 69.0,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=44149486090&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fc%2Fschildkrot_960026_noir-vert_1.webp&feedId=89032&k=85d96841990ec95d771c400301b3fa199fb07497",
+    "sizes": []
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 69.0,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F960026-materiel-d-entrainement-schildkrot-sling-trainer-noir-vert-tu",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/s/c/schildkrot_960026_noir-vert_1.webp",
+    "sizes": [
+     "TU"
+    ]
+   }
+  ],
+  "type": "material",
+  "eans": [
+   "4000885600261"
+  ],
+  "mpns": [
+   "960026"
   ]
  },
  {
@@ -59050,51 +59188,6 @@
   ]
  },
  {
-  "brand": "Polanik",
-  "model": "Equipo de entrenamiento Polanik - Plateado",
-  "colour": "Plateado",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 137.77,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=44552705846&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2Fo%2Fpolanik_l2768_silver_1.webp&feedId=89032&k=77c346898f5bdc2b1460ca501b55651e43efb356",
-    "sizes": []
-   },
-   {
-    "store": "FootStoreFR",
-    "price": 136.15,
-    "shipping": 7.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fl2768-materiel-d-entrainement-polanik-silver-tu",
-    "imageUrl": "https://cdn.blazimg.com/1800/product/p/o/polanik_l2768_silver_1.webp",
-    "sizes": [
-     "TU"
-    ]
-   },
-   {
-    "store": "SportIsGoodFR",
-    "price": 137.57,
-    "shipping": 7.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fl2768-materiel-d-entrainement-polanik-silver-tu",
-    "imageUrl": "https://cdn.blazimg.com/1800/product/p/o/polanik_l2768_silver_1.webp",
-    "sizes": [
-     "TU"
-    ]
-   }
-  ],
-  "type": "material",
-  "eans": [
-   "5907751204570"
-  ],
-  "mpns": [
-   "L2768"
-  ]
- },
- {
   "brand": "Power-Web",
   "model": "Entrenador manual para manos Power-Web Combo - Verde",
   "colour": "Verde",
@@ -61560,6 +61653,17 @@
     "sizes": [
      "M"
     ]
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 35.0,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063120-vert-fluo-chasuble-numerote-de-1-a-10-sporti-x10-vert-fluo",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/s/p/sporti_063120-vert-fluo_vert-fluo_1.webp",
+    "sizes": [
+     "M"
+    ]
    }
   ],
   "type": "petos",
@@ -63004,6 +63108,42 @@
  },
  {
   "brand": "Huck",
+  "model": "Red de fútbol con malla cuadrada Huck - Blanc",
+  "colour": "Blanc",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 138.43,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=45783110118&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fu%2Fhuck-f1318-blue-white-1.webp&feedId=89032&k=691edbbd5988c0addfaddfab2cb1c1c0dc813112",
+    "sizes": [
+     "5.15x2.05 m"
+    ]
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 136.81,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff1318-filet-football-avec-maille-carre-huck-blue-white-5-15x2-05-m",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/h/u/huck-f1318-blue-white-1.webp",
+    "sizes": [
+     "5.15x2.05 m"
+    ]
+   }
+  ],
+  "type": "redes",
+  "eans": [
+   "4251279533102"
+  ],
+  "mpns": [
+   "F1318"
+  ]
+ },
+ {
+  "brand": "Huck",
   "model": "Red de fútbol con malla cuadrada Huck - Rouge",
   "colour": "Rouge",
   "offers": [
@@ -63534,75 +63674,6 @@
   ]
  },
  {
-  "brand": "SKLZ",
-  "model": "Banda de resistencia SKLZ Pro Light - Jaune",
-  "colour": "Jaune",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 22.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=46508605811&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fk%2Fsklz-1678-yellow-69bbb15b55a8a-1.webp&feedId=89032&k=ba2754c49bef6169280732cb07a41cea6c4be79a",
-    "sizes": []
-   }
-  ],
-  "type": "elasticos",
-  "eans": [
-   "849102016782"
-  ],
-  "mpns": [
-   "1678"
-  ]
- },
- {
-  "brand": "SKLZ",
-  "model": "Banda de resistencia SKLZ Pro Medium - Rouge",
-  "colour": "Rouge",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 30.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=44263437965&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fk%2Fsklz-1679-red-69bbb15c2d92b-1.webp&feedId=89032&k=8401a099db338672a2474aaff2c5a4b7f7f958b9",
-    "sizes": []
-   }
-  ],
-  "type": "elasticos",
-  "eans": [
-   "849102016799"
-  ],
-  "mpns": [
-   "1679"
-  ]
- },
- {
-  "brand": "SKLZ",
-  "model": "Banda de resistencia SKLZ Pro Heavy - Noir",
-  "colour": "Noir",
-  "offers": [
-   {
-    "store": "FootStoreES",
-    "price": 39.0,
-    "shipping": 9.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/pclick.php?p=44263437963&a=3013769&m=65912",
-    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fk%2Fsklz-1680-black-69bbb15980f91-1.webp&feedId=89032&k=d4a96317bf9c6c7c001ceb9e980ac5a38db6fbff",
-    "sizes": []
-   }
-  ],
-  "type": "elasticos",
-  "eans": [
-   "849102016805"
-  ],
-  "mpns": [
-   "1680"
-  ]
- },
- {
   "brand": "Emdé",
   "model": "Red de fútbol Emdé - Jaune",
   "colour": "Jaune",
@@ -63745,7 +63816,7 @@
   "offers": [
    {
     "store": "FootStoreES",
-    "price": 21.32,
+    "price": 20.97,
     "shipping": 9.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/pclick.php?p=44507729870&a=3013769&m=65912",
@@ -63756,7 +63827,7 @@
    },
    {
     "store": "FootStoreFR",
-    "price": 20.65,
+    "price": 20.32,
     "shipping": 7.99,
     "currency": "EUR",
     "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F42hf-pkg-cerceau-de-fitness-avento-pink-grey-1-2-kg",
@@ -69872,6 +69943,42 @@
   ]
  },
  {
+  "brand": "SpaceWheel",
+  "model": "Material de entrenamiento isoinercial SpaceWheel Infinity Easy - Noir",
+  "colour": "Noir",
+  "offers": [
+   {
+    "store": "FootStoreES",
+    "price": 1197.49,
+    "shipping": 9.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/pclick.php?p=46995188251&a=3013769&m=65912",
+    "imageUrl": "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fp%2Fspacewheel-10005844-black-6b08283909e86-1.webp&feedId=89032&k=17a0618bf3c882c1850b4a1e9bf83fe4d2adba79",
+    "sizes": [
+     "30x50x208 cm"
+    ]
+   },
+   {
+    "store": "FootStoreFR",
+    "price": 1187.1,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F10005844-materiel-d-entrainement-isoinertele-spacewheel-infinity-easy-black-30x50x208-cm",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/s/p/spacewheel-10005844-black-6b08283909e86-1.webp",
+    "sizes": [
+     "30x50x208 cm"
+    ]
+   }
+  ],
+  "type": "material",
+  "eans": [
+   "8055305210069"
+  ],
+  "mpns": [
+   "10005844"
+  ]
+ },
+ {
   "brand": "AIREX",
   "model": "Banda de resistencia AIREX Heartbeat - Noir",
   "colour": "Noir",
@@ -72087,78 +72194,6 @@
   ]
  },
  {
-  "brand": "Macron",
-  "model": "Anneau de vitesse plat Macron 60 cm x24 - Rouge",
-  "colour": "Rouge",
-  "offers": [
-   {
-    "store": "FootStoreFR",
-    "price": 145.0,
-    "shipping": 7.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F962760-anneau-de-vitesse-plat-macron-60-cm-x24-rouge-tu",
-    "imageUrl": "https://cdn.blazimg.com/1800/product/m/a/macron_962760_rouge_1.webp",
-    "sizes": [
-     "TU"
-    ]
-   },
-   {
-    "store": "SportIsGoodFR",
-    "price": 152.66,
-    "shipping": 7.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F962760-anneau-de-vitesse-plat-macron-60-cm-x24-rouge-tu",
-    "imageUrl": "https://cdn.blazimg.com/1800/product/m/a/macron_962760_rouge_1.webp",
-    "sizes": [
-     "TU"
-    ]
-   }
-  ],
-  "type": "material",
-  "eans": [
-   "8058847090946"
-  ],
-  "mpns": [
-   "962760"
-  ]
- },
- {
-  "brand": "Macron",
-  "model": "Anneau de vitesse plat Macron 70 cm x24 - Vert",
-  "colour": "Vert",
-  "offers": [
-   {
-    "store": "FootStoreFR",
-    "price": 179.1,
-    "shipping": 7.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F962770-anneau-de-vitesse-plat-macron-70-cm-x24-vert-tu",
-    "imageUrl": "https://cdn.blazimg.com/1800/product/9/6/962770.webp",
-    "sizes": [
-     "TU"
-    ]
-   },
-   {
-    "store": "SportIsGoodFR",
-    "price": 188.16,
-    "shipping": 7.99,
-    "currency": "EUR",
-    "url": "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F962770-anneau-de-vitesse-plat-macron-70-cm-x24-vert-tu",
-    "imageUrl": "https://cdn.blazimg.com/1800/product/9/6/962770.webp",
-    "sizes": [
-     "TU"
-    ]
-   }
-  ],
-  "type": "material",
-  "eans": [
-   "8058847090953"
-  ],
-  "mpns": [
-   "962770"
-  ]
- },
- {
   "brand": "Tremblay CT",
   "model": "Kit d'entraînement Tremblay CT Socle Lourd - Bleu",
   "colour": "Bleu",
@@ -72539,6 +72574,81 @@
   ],
   "mpns": [
    "SH-BANDS"
+  ]
+ },
+ {
+  "brand": "Sveltus",
+  "model": "Bande de résistance TPE/TPR faible Sveltus distributeur 50 m - Jaune",
+  "colour": "Jaune",
+  "offers": [
+   {
+    "store": "FootStoreFR",
+    "price": 66.66,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F0537-bande-de-resistance-tpe-tpr-faible-sveltus-distributeur-50-m-jaune-tu",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/s/v/sveltus-0537-jaune-6b0852c77e1f6-1.webp",
+    "sizes": [
+     "TU"
+    ]
+   }
+  ],
+  "type": "elasticos",
+  "eans": [
+   "3412181005373"
+  ],
+  "mpns": [
+   "0537"
+  ]
+ },
+ {
+  "brand": "Sveltus",
+  "model": "Bande de résistance TPE/TPR moyenne Sveltus distributeur 50 m - Vert",
+  "colour": "Vert",
+  "offers": [
+   {
+    "store": "FootStoreFR",
+    "price": 80.39,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F0538-bande-de-resistance-tpe-tpr-moyenne-sveltus-distributeur-50-m-vert-tu",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/s/v/sveltus-0538-vert-6b0852c7dc9c6-1.webp",
+    "sizes": [
+     "TU"
+    ]
+   }
+  ],
+  "type": "elasticos",
+  "eans": [
+   "3412181005380"
+  ],
+  "mpns": [
+   "0538"
+  ]
+ },
+ {
+  "brand": "Sveltus",
+  "model": "Bande de résistance TPE/TPR forte Sveltus distributeur 50 m - Rouge",
+  "colour": "Rouge",
+  "offers": [
+   {
+    "store": "FootStoreFR",
+    "price": 94.03,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F0539-bande-de-resistance-tpe-tpr-forte-sveltus-distributeur-50-m-rouge-tu",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/s/v/sveltus-0539-rouge-6b0852c7c85ab-1.webp",
+    "sizes": [
+     "TU"
+    ]
+   }
+  ],
+  "type": "elasticos",
+  "eans": [
+   "3412181005397"
+  ],
+  "mpns": [
+   "0539"
   ]
  },
  {
@@ -75432,6 +75542,56 @@
   ],
   "mpns": [
    "CA016"
+  ]
+ },
+ {
+  "brand": "Macron",
+  "model": "Anneau de vitesse plat Macron 60 cm x24 - Rouge",
+  "colour": "Rouge",
+  "offers": [
+   {
+    "store": "SportIsGoodFR",
+    "price": 152.66,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F962760-anneau-de-vitesse-plat-macron-60-cm-x24-rouge-tu",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/m/a/macron_962760_rouge_1.webp",
+    "sizes": [
+     "TU"
+    ]
+   }
+  ],
+  "type": "material",
+  "eans": [
+   "8058847090946"
+  ],
+  "mpns": [
+   "962760"
+  ]
+ },
+ {
+  "brand": "Macron",
+  "model": "Anneau de vitesse plat Macron 70 cm x24 - Vert",
+  "colour": "Vert",
+  "offers": [
+   {
+    "store": "SportIsGoodFR",
+    "price": 188.16,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F962770-anneau-de-vitesse-plat-macron-70-cm-x24-vert-tu",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/9/6/962770.webp",
+    "sizes": [
+     "TU"
+    ]
+   }
+  ],
+  "type": "material",
+  "eans": [
+   "8058847090953"
+  ],
+  "mpns": [
+   "962770"
   ]
  },
  {
@@ -80084,6 +80244,31 @@
   ],
   "mpns": [
    "G2150"
+  ]
+ },
+ {
+  "brand": "Polanik",
+  "model": "Matériel d'entraînement Polanik - Argenté",
+  "colour": "Argenté",
+  "offers": [
+   {
+    "store": "SportIsGoodFR",
+    "price": 137.57,
+    "shipping": 7.99,
+    "currency": "EUR",
+    "url": "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fl2768-materiel-d-entrainement-polanik-silver-tu",
+    "imageUrl": "https://cdn.blazimg.com/1800/product/p/o/polanik_l2768_silver_1.webp",
+    "sizes": [
+     "TU"
+    ]
+   }
+  ],
+  "type": "material",
+  "eans": [
+   "5907751204570"
+  ],
+  "mpns": [
+   "L2768"
   ]
  },
  {

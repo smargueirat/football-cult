@@ -481,6 +481,7 @@
 "barcelona-retro-202324-home",
 "barcelona-retro-202425-away",
 "barcelona-retro-202425-home",
+"bari-retro-201718-away",
 "bastia-retro-200607-away",
 "bastia-retro-200607-home",
 "bayern-retro-1991-home",
@@ -607,6 +608,7 @@
 "blackburn-retro-200001-home",
 "blackburn-retro-2002-away",
 "blackburn-retro-2003-away",
+"blackburn-retro-200304-away",
 "blackburn-retro-2004-away",
 "blackburn-retro-2004-home",
 "blackburn-retro-2005-away",
@@ -624,6 +626,7 @@
 "blackburn-retro-201920-home",
 "blackburn-retro-202324-third",
 "blackburn-retro-202425-away",
+"blackburn-retro-202425-third",
 "boca-retro-199798-home",
 "boca-retro-199799-home",
 "boca-retro-199900-home",
@@ -1379,6 +1382,7 @@
 "dinamozagreb-retro-200708-home",
 "dinamozagreb-retro-201314-home",
 "dinamozagreb-retro-2022-home",
+"dinamozagreb-retro-202425-home",
 "doradossinaloa-retro-201718-away",
 "doradossinaloa-retro-2019-away",
 "doradossinaloa-retro-202021-home",
@@ -2595,6 +2599,7 @@
 "kaizerchiefs-retro-202425-home",
 "kallithea-retro-202425-third",
 "kashimaantlers-retro-2002-away",
+"kashimaantlers-retro-2011-home",
 "kashimaantlers-retro-2018-home",
 "kawasakifrontale-retro-2019-home",
 "kawasakifrontale-retro-2019-third",
@@ -2669,7 +2674,9 @@
 "laspalmas-retro-2010-home",
 "laspalmas-retro-201516-home",
 "laspalmas-retro-2017-home",
+"laspalmas-retro-201718-home",
 "laspalmas-retro-2019-away",
+"laspalmas-retro-201920-away",
 "laspalmas-retro-202425-away",
 "lasvegaslights-retro-2018-away",
 "lasvegaslights-retro-201819-home",
@@ -3159,6 +3166,7 @@
 "mkdons-retro-2015-home",
 "mkdons-retro-2017-home",
 "mkdons-retro-201718-home",
+"mkdons-retro-201718-third",
 "mkdons-retro-201920-away",
 "mkdons-retro-201920-third",
 "mkdons-retro-2022-home",
@@ -3371,6 +3379,7 @@
 "norwich-retro-201516-home",
 "norwich-retro-2017-third",
 "norwich-retro-201718-home",
+"norwich-retro-201718-third",
 "norwich-retro-2019-away",
 "norwich-retro-2019-home",
 "norwich-retro-2019-third",
@@ -4581,6 +4590,7 @@
 "swansea-retro-201415-home",
 "swansea-retro-2015-away",
 "swansea-retro-201516-away",
+"swansea-retro-201617-away",
 "swansea-retro-2017-home",
 "swansea-retro-201718-away",
 "swansea-retro-201718-home",
@@ -24996,6 +25006,54 @@
 "L"
 ],
 "shipping": 0.0
+},
+"dinamozagreb-retro-202425-home": {
+"title": "DINAMO ZAGREB Castore Home Football Shirt 2024-25 NEW Mens Sizes BNWT Jersey Kit",
+"price": 41.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/177139126549?_skw=Dinamo+Zagreb+2024+home+shirt&hash=item293e509115%3Ag%3AHNoAAeSwNLtoOY7c&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|177139126549|476820516395",
+"image": "https://i.ebayimg.com/images/g/HNoAAeSwNLtoOY7c/s-l1600.jpg",
+"sizes": [
+"S"
+],
+"shipping": 0.0
+},
+"laspalmas-retro-201718-home": {
+"title": "LAS PALMAS 2017-18 HOME FOOTBALL SHIRT MEDIUM ADULT ACERBRIS (BNWT)",
+"price": 30.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/168878037959?_skw=Las+Palmas+2017+home+shirt&hash=item2751ea5bc7%3Ag%3ADjUAAOSwjDhoRCbu&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|168878037959|0",
+"image": "https://i.ebayimg.com/images/g/DjUAAOSwjDhoRCbu/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 3.75
+},
+"mkdons-retro-201718-third": {
+"title": "MN186 Errea Mk Dons Third Jersey Men Match 2017/18",
+"price": 40.93,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/407370465480?_skw=MK+Dons+2017+third+shirt&hash=item5ed92c00c8%3Ag%3A0MgAAOSwNetn5AXw&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|407370465480|677553921099",
+"image": "https://i.ebayimg.com/images/g/0MgAAOSwNetn5AXw/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 13.92
+},
+"swansea-retro-201617-away": {
+"title": "SWANSEA CITY 2016 2017 AWAY FOOTBALL SHIRT JERSEY JOMA SIZE XL ADULT. NWOT",
+"price": 24.62,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/307143909021?_skw=Swansea+City+2016+away+shirt&hash=item4783341e9d%3Ag%3ADQkAAeSw-95qjGW%7E&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|307143909021|0",
+"image": "https://i.ebayimg.com/images/g/DQkAAeSw-95qjGW~/s-l1600.jpg",
+"sizes": [
+"XL"
+],
+"shipping": 2.94
 }
 }
 }
