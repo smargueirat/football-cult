@@ -412,7 +412,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "werderbremen-retro-202223-away": "werderbremen-retro-202122-away",
   "koln-retro-2023-home": "koln-retro-202425-home",
   "croacia-retro-202425-away": "croacia-retro-2024-away",
-  "leonesnegros-retro-201920-home": "leonesnegros-retro-201617-home",
   "flamengo-retro-199495-home": "flamengo-retro-1996-home",
   "canada-third-2026": "canada-retro-2022-third",
   "minnesotaunited-retro-201819-home": "minnesotaunited-retro-2019-home",
@@ -698,7 +697,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "sudafrica-retro-2012-home": "sudafrica-retro-201214-home",
   // 2026-11-01: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
-  "kaizerchiefs-retro-2021-home": "kaizerchiefs-retro-2018-home",
   "roma-away-kids": "roma-away-202627-kids",
   "fiorentina-retro-199293-home": "fiorentina-retro-198990-home",
   "vancouverwhitecaps-retro-201112-away": "vancouverwhitecaps-retro-202021-away",
@@ -713,7 +711,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "panama-retro-2018-home": "panama-retro-201516-home",
   "nyredbulls-retro-2024-home": "nyredbulls-retro-202425-home",
   "leverkusen-retro-2004-home": "leverkusen-retro-199900-home",
-  "prestonnorthend-retro-202425-home": "prestonnorthend-retro-202324-home",
   "nuevazelanda-retro-2023-away": "nuevazelanda-away-2026",
   "fenerbahce-away-202627": "fenerbahce-away-202526",
   "clubamerica-retro-2005-home": "clubamerica-retro-2004-home",
