@@ -11,7 +11,7 @@
 //
 // Familia = la empresa detrás del nombre, sin la variante regional:
 //   FootStoreES / FootStoreFR            -> footstore
-//   eBay / eBay ES / eBay IT / eBay GB   -> ebay   (marketplace)
+//   eBay / eBay ES / IT / GB / FR / DE   -> ebay   (marketplace)
 //   Pro:Direct ES / Pro:Direct Soccer    -> prodirect
 //   AdidasES / AdidasPT, NikeCL / NikeAR -> adidas, nike ...
 //

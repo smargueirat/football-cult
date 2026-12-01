@@ -70,11 +70,25 @@ SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 GB_LEAGUES = {"premier-league", "efl", "scottish-premiership"}
 
 
-def gb_teams():
+# eBay Francia/Alemania (2026-12-01): su liga va primero en el ciclo. Sin
+# esto la primera tanda fueron Leicester, Watford, Norwich... (orden de
+# TEAM_PATTERNS) y 0 camisetas actuales en eBay FR, cuando lo que buscan los
+# visitantes de Francia/Bélgica/Alemania es PSG, OM, Bayern. Reordenar es
+# seguro: el estado guarda equipos hechos por nombre, no por posición.
+LOCAL_LEAGUES = {
+    "EBAY_FR": ["ligue-1", "pro-league-belgica", "ligue-2"],
+    "EBAY_DE": ["bundesliga", "2-bundesliga"],
+}
+
+
+def team_leagues():
     tm = open(os.path.join(SCRIPT_DIR, "..", "..", "src", "data", "teamMeta.ts"), encoding="utf-8").read()
     tm = tm[tm.index("TEAM_LEAGUE"):]
-    league = dict(re.findall(r'^  "?([a-z0-9]+)"?: "([a-z0-9-]+)",$', tm[:tm.index("\n};")], re.M))
-    return {t for t, lg in league.items() if lg in GB_LEAGUES}
+    return dict(re.findall(r'^  "?([a-z0-9]+)"?: "([a-z0-9-]+)",$', tm[:tm.index("\n};")], re.M))
+
+
+def gb_teams():
+    return {t for t, lg in team_leagues().items() if lg in GB_LEAGUES}
 
 DEFAULT_BATCH_SIZE = 60
 MAX_CONSECUTIVE_RATE_LIMITED = 3
@@ -118,6 +132,10 @@ def mine_batch(out_dir, batch_size=DEFAULT_BATCH_SIZE, marketplace_id="EBAY_US")
     if current_only:
         uk = gb_teams()
         all_teams = [t for t in all_teams if t in uk]
+    if marketplace_id in LOCAL_LEAGUES:
+        league = team_leagues()
+        order = LOCAL_LEAGUES[marketplace_id]
+        all_teams.sort(key=lambda t: order.index(league[t]) if league.get(t) in order else len(order))
     done = set(state["done_teams"])
     pending = [t for t in all_teams if t not in done]
 

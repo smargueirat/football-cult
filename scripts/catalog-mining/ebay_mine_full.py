@@ -55,6 +55,25 @@ TYPE_QUERY_WORD = {
     "training": "training",
     "prematch": "pre-match",
 }
+# eBay Francia/Alemania (2026-12-01): con la consulta en inglés ("PSG home
+# soccer jersey") EBAY_FR devolvía 0 resultados y EBAY_DE 1-5, contra 30 con
+# "maillot domicile" / "Heimtrikot". Los títulos allí están en el idioma local.
+LOCAL_QUERY = {
+    "EBAY_FR": ({"home": "maillot domicile", "away": "maillot extérieur", "third": "maillot third",
+                 "goalkeeper": "maillot gardien", "training": "maillot entraînement",
+                 "prematch": "maillot pré-match"}, "enfant"),
+    "EBAY_DE": ({"home": "Heimtrikot", "away": "Auswärtstrikot", "third": "Ausweichtrikot",
+                 "goalkeeper": "Torwarttrikot", "training": "Trainingsshirt",
+                 "prematch": "Prematch Trikot"}, "Kinder"),
+}
+
+
+def query_for(client, team_en, type_key, kids=False):
+    local = LOCAL_QUERY.get(client.marketplace_id)
+    if local:
+        words, kid = local
+        return f"{team_en} {words[type_key]}" + (f" {kid}" if kids else "")
+    return f"{team_en} {TYPE_QUERY_WORD[type_key]} soccer jersey" + (" kids youth" if kids else "")
 # Real bug found: the old hand-rolled regex here only matched a full
 # 4-digit-prefixed season ("2025/26") or a bare "2026" -- but the
 # overwhelming majority of real eBay titles use the short 2-digit form
@@ -104,8 +123,7 @@ def mine_current(client, team_key, team_en, teams_re, types_re):
         # no year at all dropped out of the top results. Season filtering
         # already happens via is_current_season() below -- the query itself
         # should stay broad.
-        query = f"{team_en} {TYPE_QUERY_WORD[type_key]} soccer jersey"
-        results = client.search(query, limit=30)
+        results = client.search(query_for(client, team_en, type_key), limit=30)
         candidates = []
         for item in results:
             title = item.get("title") or ""
@@ -160,8 +178,7 @@ def mine_current(client, team_key, team_en, teams_re, types_re):
 def mine_kids(client, team_key, team_en, teams_re, types_re):
     out = {}
     for type_key in KIDS_TYPES:
-        query = f"{team_en} {TYPE_QUERY_WORD[type_key]} soccer jersey kids youth"
-        results = client.search(query, limit=25)
+        results = client.search(query_for(client, team_en, type_key, kids=True), limit=25)
         candidates = []
         for item in results:
             title = item.get("title") or ""
@@ -225,8 +242,7 @@ def mine_retro(client, team_key, team_en, teams_re, types_re):
         # wording at all) dropped out of results when those words were
         # baked into the query. parse_retro_season() below already does
         # the real classification -- broad query, then filter.
-        query = f"{team_en} {TYPE_QUERY_WORD[type_key]} soccer jersey"
-        results = client.search(query, limit=50)
+        results = client.search(query_for(client, team_en, type_key), limit=50)
         by_season = {}
         for item in results:
             title = item.get("title") or ""

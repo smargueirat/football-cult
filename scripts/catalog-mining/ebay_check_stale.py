@@ -43,7 +43,7 @@ STATE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ebay_stal
 ITEM_URL = "https://api.ebay.com/buy/browse/v1/item/"
 RATE_URL = "https://api.ebay.com/developer/analytics/v1_beta/rate_limit/?api_name=browse&api_context=buy"
 LINE_RE = re.compile(r'\{ store: "(eBay(?: [A-Z]{2})?)", [^\n]*?url: "https://www\.ebay\.[a-z.]+/itm/(\d+)[^\n]*?inStock: (true|false)')
-MARKETPLACE = {"eBay": "EBAY_US", "eBay ES": "EBAY_ES", "eBay IT": "EBAY_IT", "eBay GB": "EBAY_GB"}
+MARKETPLACE = {"eBay": "EBAY_US", "eBay ES": "EBAY_ES", "eBay IT": "EBAY_IT", "eBay GB": "EBAY_GB", "eBay FR": "EBAY_FR", "eBay DE": "EBAY_DE"}
 
 
 def scan(content):

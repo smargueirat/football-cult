@@ -1323,6 +1323,7 @@ const productsData = [
       { store: "FansJerseyHub", price: 36.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fretro-blackburn-rovers-home-soccer-jersey-1994-95%3Fvariant%3D42826366058601", title: "Retro Blackburn Rovers Home Soccer Jersey 1994/95", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/RetroBlackburnRoversHomeJersey199495_5.webp?v=1768817539" },
       { store: "eBay GB", price: 29.82, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/327365166942?_skw=Blackburn+Rovers+1994+home+shirt&hash=item4c387c075e%3Ag%3Akt4AAeSwS5hqrp81&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Blackburn Rovers 1994/95 Home Large Retro Football Shirt Vintage Jersey", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/kt4AAeSwS5hqrp81/s-l1600.jpg" },
       { store: "eBay", price: 81.23, shipping: 31.29, currency: "USD", url: "https://www.ebay.com/itm/327312697450?_skw=Blackburn+Rovers+home+soccer+jersey&hash=item4c355b686a%3Ag%3A8IcAAeSw5ZZqDI7o&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Vintage Blackburn Rovers Home Shirt XXL Large Asics 1994 1995 Soccer Jersey", inStock: false, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/8IcAAeSw5ZZqDI7o/s-l1600.jpg" },
+      { store: "eBay DE", price: 42.78, shipping: 14.72, currency: "EUR", url: "https://www.ebay.de/itm/820402341819?_skw=Blackburn+Rovers+Heimtrikot&hash=itembf03ca47bb%3Ag%3AfTQAAeSwjtdqUMS5&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Blackburn Rovers 1994/95 Home Medium Retro Football Shirt Vintage Trikot", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/fTQAAeSwjtdqUMS5/s-l1600.jpg" },
     ],
   },
 {
@@ -1920,6 +1921,7 @@ const productsData = [
     colorHexSecondary: "#000000",
     jerseyPattern: "solid",
     offers: [
+      { store: "eBay FR", price: 135.48, shipping: 0.0, currency: "EUR", url: "https://www.ebay.fr/itm/237090399811?_skw=Club+Brugge+maillot+ext%C3%A9rieur&hash=item3733b06643%3Ag%3An-QAAeSwvnRq9eQ1&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Club Brugge KV - Maillot extérieur motif/style Macron 23/24 - Homme (GT40405)", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/n-QAAeSwvnRq9eQ1/s-l1600.jpg" },
     ],
   },
 {
@@ -4223,6 +4225,7 @@ const productsData = [
       { store: "eBay IT", price: 38.06, shipping: 18.64, currency: "EUR", url: "https://www.ebay.it/itm/800398014741?_skw=Bayern+Munich+home+soccer+jersey&hash=itemba5b707915%3Ag%3Axk0AAeSweXxqYuPZ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7khb1r7pbqsO9OkR%2Be%2BS5eLyIz5Fpv1X3w17krXIqtg2aiyMhieAMZJ5Ew0NFmwFSaj%2BhOjHuSYJS6udfaEcZ5KpzCRoCc8VUb%2BsDfXbdRF93cAYg6OnfBOG0QaDR6P486XwpjjStVkiA8bwQu6XOBeggfxhAx3JsRigDwEX7FMbvWmPT%2BHciUJSbVE0HhmR9XUtWdp2garUlfikUBZEfBSVhBtkZGXiwgN8CxtQCJV92%2FrXiEY0Ytrodpc9XM6FBpbOmAlnW9XVI02vJEgY3SPQp16pLysW32yQL9Zhmy1%2BQwDeT49zyhJQXxRqKOeC98%3D&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Taglia Small - 2023-24 Maglia Calcio Bayern Monaco Adidas Home Abbigliamento Tifoso", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/xk0AAeSweXxqYuPZ/s-l1600.jpg" },
       { store: "eBay ES", price: 50.77, shipping: 19.74, currency: "EUR", url: "https://www.ebay.es/itm/227009507941?_skw=Bayern+Munich+home+soccer+jersey&hash=item34dad23265%3Ag%3A1qQAAeSwl31o4nON&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol Adidas Bayern Munich local 2023/24 nueva con etiquetas tallas para hombre - IJ7442", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/1qQAAeSwl31o4nON/s-l1600.jpg" },
       { store: "eBay ES", price: 52.68, shipping: 8.79, currency: "EUR", url: "https://www.ebay.es/itm/157330273115?_skw=Bayern+Munich+home+soccer+jersey&hash=item24a19d735b%3Ag%3AmzcAAeSwD5poy9To&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nuevo con etiquetas Camiseta de fútbol Adidas local Bayern Munich 2023 2024 nueva con etiquetas", inStock: true, sizes: ["3XL"], imageUrl: "https://i.ebayimg.com/images/g/mzcAAeSwD5poy9To/s-l1600.jpg" },
+      { store: "eBay DE", price: 52.69, shipping: 11.56, currency: "EUR", url: "https://www.ebay.de/itm/389712224910?_skw=Bayern+Munich+Heimtrikot&hash=item5abca8a28e%3Ag%3ALDIAAeSwbQhprFic&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Official XXXL Adidas FC Bayern München Herren 3XL Home Shirt Trikot 23/24 UVP 100£", inStock: true, sizes: ["3XL"], imageUrl: "https://i.ebayimg.com/images/g/LDIAAeSwbQhprFic/s-l1600.jpg" },
     ],
   },
 {
@@ -6391,6 +6394,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 37.09, shipping: 3.58, currency: "GBP", url: "https://www.ebay.co.uk/itm/318778134835?_skw=Borussia+Dortmund+2014+home+shirt&hash=item4a38a85133%3Ag%3AeygAAeSwWkZqjcol&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Borussia Dortmund 2014-2015 Puma Home Football Shirt #9 Immobile - XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/eygAAeSwWkZqjcol/s-l1600.jpg" },
       { store: "eBay ES", price: 53.65, shipping: 26.66, currency: "EUR", url: "https://www.ebay.es/itm/377317491762?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item57d9e00432%3Ag%3Ap2UAAeSwVSNqSQwu&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol Borussia Dortmund 2014/15 local Puma BVB para hombre L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/p2UAAeSwVSNqSQwu/s-l1600.jpg" },
+      { store: "eBay DE", price: 49.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/257838697653?_skw=Borussia+Dortmund+Heimtrikot&hash=item3c08624cb5%3Ag%3AEj8AAeSwxFxq7ekL&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "BVB Borussia Dortmund Trikot 2014/15 Puma XL Heimtrikot NEUWERTIG 746880", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/Ej8AAeSwxFxq7ekL/s-l1600.jpg" },
     ],
   },
 {
@@ -6432,6 +6436,7 @@ const productsData = [
       { store: "eBay", price: 39.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/278165893806?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item40c3fab2ae%3Ag%3ALiEAAeSwWs1qTlmE&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGY9UffvNZUhR15rQjdFG40T6kFcNBgU7cwn%2Fjb%2FigZidpV%2BEqeE5QWs5uruZ2RXEawyYamo6NjRcvNYSpdGvnOSISc272a%2Fps52wGcwm1WcD9YlafigWf53eDiZspxRJFe%2FiPstQAiWEOOpIvSNPhrF5OcaqoyzH%2FqsomUdZjCM5Iksd2D93gIjKtoiNJOP4vPiXeMh0mB%2B%2BibkL7QBcyksMn8M0fOCB9YN6YvZewRv2l35K5bnvBr1yQbJRBZFMbS%2B9436d1zmQm5yK%2BveKxX1j9OoN0%2Bdx2TQmJmDDzT7JhmCfXYpdyl8zf9s0eHoacQ%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "ORIGINAL Borussia Dortmund 2023-24 HOME KIT JERSEY BY PUMA - DRYCELL, S - L - XL", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/LiEAAeSwWs1qTlmE/s-l1600.jpg" },
       { store: "eBay GB", price: 16.15, shipping: 2.96, currency: "GBP", url: "https://www.ebay.co.uk/itm/237082254226?_skw=Borussia+Dortmund+2023+home+shirt&hash=item3733341b92%3Ag%3AQ8gAAeSw6FJqYjQr&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Borussia Dortmund 2023-24 home shirt", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/Q8gAAeSw6FJqYjQr/s-l1600.jpg" },
       { store: "eBay ES", price: 70.2, shipping: 24.48, currency: "EUR", url: "https://www.ebay.es/itm/800772972454?_skw=Borussia+Dortmund+home+soccer+jersey&hash=itemba71c9dfa6%3Ag%3AjBgAAeSwaPtqx-q9&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local Puma Borussia Dortmund BVB 2023/24 para hombre L nueva con etiquetas 770604-01", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/jBgAAeSwaPtqx-q9/s-l1600.jpg" },
+      { store: "eBay DE", price: 152.39, shipping: 13.58, currency: "EUR", url: "https://www.ebay.de/itm/177862259753?_skw=Borussia+Dortmund+Heimtrikot&hash=item29696ab429%3Ag%3AKn8AAeSwYf1ow8sV&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nZMlz43sPwVR7LUt86H2Y8fEc8Q81FLKf6ZorM2joBVE%2BEcR4iI1TPI5IYQjduOROkOsLUYuU4NPh3j223aj6fgdwldxPyvIl1foji%2FvP6gviJbLZUiWpteH%2Bgva1OJOenXFDEcjTUUHH2MThll3HFG9QX0Vy%2FHHoe5aWXX70ajPmS4of6h5na2rLLTh%2F7ypif8gbauiyk6ne0ZvuMVNt7fuM0F%2FYdyM%2F2zb9KP0DSqTzinvCsLt4nE%2Bh2xR%2BquIQ4HTg%2B4IIxm6fn3nSGXwWSeaSMsi%2FdMVWObffcfmFYjOVN%2FELSiTNNfpV8vu5e2Ek%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Borussia Dortmund Trikot Heimtrikot 2023/24 Neu mit Etikett Größe L \"Reus11 B...", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/Kn8AAeSwYf1ow8sV/s-l1600.jpg" },
     ],
   },
 {
@@ -7764,6 +7769,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 72.9, shipping: 10.7, currency: "EUR", url: "https://www.ebay.es/itm/326946608642?_skw=SC+Freiburg+away+soccer+jersey&hash=item4c1f895602%3Ag%3A3ocAAeSwue9pX3nL&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol visitante negra para hombre SC Freiburg 2023/2024 talla M", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/3ocAAeSwue9pX3nL/s-l1600.jpg" },
+      { store: "eBay DE", price: 83.8, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/327471012915?_skw=SC+Freiburg+Ausw%C3%A4rtstrikot&hash=item4c3ecb1c33%3Ag%3A3ocAAeSwue9pX3nL&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "SC Freiburg Trikot 2023/2024 Auswärts Fußball Herren Shirt Schwarz Größe M", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/3ocAAeSwue9pX3nL/s-l1600.jpg" },
     ],
   },
 {
@@ -7777,6 +7783,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 69.99, shipping: 15.0, currency: "USD", url: "https://www.ebay.com/itm/298711736074?_skw=SC+Freiburg+home+soccer+jersey&hash=item458c9b5f0a%3Ag%3A4bMAAeSweTFquUdN&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7m2gW7qr50Ocaaxd9--YsW0I2%2FiTMmVdGo05tLluB6LVCbS4jF7PoC%2BbNLSuFXX4Wq%2BoPs26WYYUGFRNTJk2dFKyfjsRvZABxVR2XkFrZMWPCnzzb%2B97rOTZNkm1bSK0Y%2B9FOZnDoAN7%2BhbmmVeLnI1kmU89OpEkz0PLDSnXA3DQUK91rbA81Pqa2HDtAfiH8pNvJwxiPzUbV%2F9VIxSQa0%2FWekK6sxVacxT2Qc6%2B0zy096eTlKbkjZ7hcF%2F21YY2tY5Dh2M1bJQ%2B2KJBA9SV9tuq6LyhtegjeNL%2B1ym8TWz1wnJVCDjnB8%2F0b0BgCcXEbU%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Freiburg 2023 2024 Home Soccer Jersey Football Shirt size Men's L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/4bMAAeSweTFquUdN/s-l1600.jpg" },
       { store: "eBay IT", price: 81.29, shipping: 16.26, currency: "EUR", url: "https://www.ebay.it/itm/298711735621?_skw=SC+Freiburg+home+soccer+jersey&hash=item458c9b5d45%3Ag%3AjrkAAeSw8D1quUcy&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia calcio Freiburg #20 Adamu 2023 2024 home taglia uomo M", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/jrkAAeSw8D1quUcy/s-l1600.jpg" },
+      { store: "eBay DE", price: 94.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/336916537310?_skw=SC+Freiburg+Heimtrikot&hash=item4e71ca5fde%3Ag%3A2ycAAeSwoTZo63jv&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Original Nike SC Freiburg Heim Trikot 2023/2024 Gr.: XXL SCF Home Jersey rot NEU", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/2ycAAeSwoTZo63jv/s-l1600.jpg" },
     ],
   },
 {
@@ -8140,6 +8147,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay", price: 49.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/326935342055?_skw=Borussia+M%C3%B6nchengladbach+away+soccer+jersey&hash=item4c1edd6be7%3Ag%3ApIsAAOSwVbZexUqx&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Borussia Monchengladbach 13/14 Away kit/jersey youth XL - boys 2013/14", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/pIsAAOSwVbZexUqx/s-l1600.jpg" },
+      { store: "eBay DE", price: 33.0, shipping: 3.0, currency: "EUR", url: "https://www.ebay.de/itm/117344661529?_skw=Borussia+M%C3%B6nchengladbach+Ausw%C3%A4rtstrikot&hash=item1b52497019%3Ag%3AYFkAAOSwFFVeF7CW&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Borussia Mönchengladbach - Kappa Trikot - Auswärts - 2013/2014 Größe M - NEU ", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/YFkAAOSwFFVeF7CW/s-l1600.jpg" },
     ],
   },
 {
@@ -8178,6 +8186,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 44.99, shipping: 4.99, currency: "GBP", url: "https://www.ebay.co.uk/itm/227482524368?_skw=Borussia+M%C3%B6nchengladbach+2016+home+shirt&hash=item34f703dad0%3Ag%3AlNYAAeSwvDhqhaPK&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Borussia Monchengladbach 16-17 Home Shirt (M)", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/lNYAAeSwvDhqhaPK/s-l1600.jpg" },
       { store: "eBay ES", price: 48.73, shipping: 15.04, currency: "EUR", url: "https://www.ebay.es/itm/168322563893?_skw=Borussia+M%C3%B6nchengladbach+home+soccer+jersey&hash=item2730ce7f35%3Ag%3AzHUAAOSwIu1hKkb6&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FUTBOL LOCAL BORUSSIA MONCHENGLADBACH 2016/2017 13 STINDL TALLA S ADULTO", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/zHUAAOSwIu1hKkb6/s-l1600.jpg" },
+      { store: "eBay DE", price: 89.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/167567214285?_skw=Borussia+M%C3%B6nchengladbach+Heimtrikot&hash=item2703c8c6cd%3Ag%3AZ0oAAOSwx2lnYWSF&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "TRIKOT XXL  BORUSSIA MÖNCHENGLADBACH HEIM 2016 / 17", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/Z0oAAOSwx2lnYWSF/s-l1600.jpg" },
     ],
   },
 {
@@ -8233,6 +8242,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 50.0, shipping: 4.0, currency: "USD", url: "https://www.ebay.com/itm/236556375256?_skw=Borussia+M%C3%B6nchengladbach+third+soccer+jersey&hash=item3713dbd4d8%3Ag%3ATH4AAeSwH8tpVFdz&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2021-22 Puma Borussia Monchengladbach Men's Third Soccer Jersey XXL 2XL", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/TH4AAeSwH8tpVFdz/s-l1600.jpg" },
       { store: "eBay ES", price: 73.44, shipping: 24.18, currency: "EUR", url: "https://www.ebay.es/itm/227191590562?_skw=Borussia+M%C3%B6nchengladbach+third+soccer+jersey&hash=item34e5ac8ea2%3Ag%3AcJgAAeSwdP5peRQD&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7lf%2BT2CuTq7sejq1Rlaq18b1gOWmaKnzSAIngbP0JBhx2cBH1%2BqyJUNJhNXhyaQAn4wtermn4QJWkIgHmpLjcKD8g%2B%2BieYNa0%2BW55uAS%2BHEgDcwJrVf5c7zo0Yv5trJwZEyUz1jZM38eePBZuNU0rQ8HQVn7cLNdYOlt8RS%2BMwKScTv%2FyYcsfpqp%2BtXjQruTD6ymNPTH4swSP43sFyQ3fZ%2FpXJINrokoVSds7INlOAmNjJ8nj8yXEvCqzhAiv0GTvdjnGpldKzlMFa0391wiqgY91SIB%2FvqVZvEKGP%2BnxxNTJUb9EEb5XaOS%2F806UHeE5w8WhkzSqgZMoPL3%2FtPuq9Q&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol nueva con etiquetas Borussia Monchengladbach 2021/22 L Tercera Puma ", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/cJgAAeSwdP5peRQD/s-l1600.jpg" },
+      { store: "eBay DE", price: 59.95, shipping: 4.95, currency: "EUR", url: "https://www.ebay.de/itm/188618713366?_skw=Borussia+M%C3%B6nchengladbach+Ausweichtrikot&hash=item2bea8d2916%3Ag%3AKfEAAeSwxndqTtvI&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA Borussia Mönchengladbach BMG Ausweichtrikot 3rd Jersey 2021/22 [759148-03]", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/KfEAAeSwxndqTtvI/s-l1600.jpg" },
     ],
   },
 {
@@ -9944,6 +9954,7 @@ const productsData = [
       { store: "eBay GB", price: 35.0, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/117340585802?_skw=Bayer+Leverkusen+2022+home+shirt&hash=item1b520b3f4a%3Ag%3A2kkAAeSw8KNqchuH&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGaS3YpAMEpwMwf%2B9AJuYswsxw%2Bl785yc%2B7ZuGzAw5PjEQs7RKY0YisWrKvhSDo63tkzO7e7QQdr657X3cAnPOuUfSpuKUsnCX8liJC6GO420MkUzuYXyOipLSr0XEJpe54UVMfu7K6jFZnL1ykyW9NWYhGEFHeVG1Jq0yOE%2B3JnvJER%2F5uMWdM8Bz6Qja9hdpX0Q5fJf4XFREG7tXl%2F5bQ5RUA3J1xEjksSwjEGa%2BejnABeYVTqkOB8KjQsIY42%2FKbeZ1ZV3hS7IE5Ssoh8VL58%2B2aQYrKEfYjlx4IEjBOZYttPPkCPk6Kik8Wz3Jx8L5E%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Castore Bayer Leverkusen Home Shirt 2022/2023 Season Men’s 5XL Diaby 19", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/2kkAAeSw8KNqchuH/s-l1600.jpg" },
       { store: "eBay ES", price: 37.63, shipping: 27.04, currency: "EUR", url: "https://www.ebay.es/itm/267785890110?_skw=Bayer+Leverkusen+home+soccer+jersey&hash=item3e5948693e%3Ag%3AOIoAAeSwa15qqRUR&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta Bayer Leverkusen 2022/2023 local réplica EE. UU. mediana nueva con etiquetas", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/OIoAAeSwa15qqRUR/s-l1600.jpg" },
       { store: "eBay", price: 33.75, shipping: 9.0, currency: "USD", url: "https://www.ebay.com/itm/178367448733?_skw=Bayer+Leverkusen+home+soccer+jersey&hash=item298787469d%3Ag%3A07QAAeSwOk1qb4eJ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7loyoGrJ%2FfBc%2FI4qzZY3%2FOBRd4XxjcbpDk3jNv5liyafeyXMy8osWOJVA0H46gy%2F7CBwH0plGb81F51CQp39356s1TVnfov8SrI9Qjn6BLcfgb9Nw3Jm65uOp86YZcmNT1CWyErlPTiGC81euYr7c8YYMkU9OTg1ybf4a9eBO%2BMnNC1GtOpSmWtqoul136ArjLB1X93HJJjNh5b65d5Wul22DjdlTaKyiEljEKmddTVZpMCZ75qxA5ywC5ysx9WhL4XHUg0%2FUKeO9HKpnrEtygWROF7EJGynOeNHA3SjfH81eARlmFHUpHTzZKOqOHvPhg%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bayer Leverkusen 2022 2023 Home Football Shirt Jersey Castore MENS XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/07QAAeSwOk1qb4eJ/s-l1600.jpg" },
+      { store: "eBay DE", price: 57.04, shipping: 15.22, currency: "EUR", url: "https://www.ebay.de/itm/376961730871?_skw=Bayer+Leverkusen+Heimtrikot&hash=item57c4ab8937%3Ag%3Aj-kAAeSw%7ERBpWX0q&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bayer Leverkusen 2022/2023 Heimtrikot 2XL Barmenia Castore rot Fußball Trikot", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/j-kAAeSw~RBpWX0q/s-l1600.jpg" },
     ],
   },
 {
@@ -10637,6 +10648,7 @@ const productsData = [
       { store: "eBay ES", price: 95.68, shipping: 21.5, currency: "EUR", url: "https://www.ebay.es/itm/317371890949?_skw=Olympique+de+Marseille+home+soccer+jersey&hash=item49e4d6bd05%3Ag%3AbnAAAeSwJeFo4bBl&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta Adidas Marsella 09/10 local Valbuena #28 L Clima365 etiquetas raras defectuosa", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/bnAAAeSwJeFo4bBl/s-l1600.jpg" },
       { store: "eBay", price: 44.0, shipping: 20.0, currency: "USD", url: "https://www.ebay.com/itm/317371839640?_skw=Olympique+de+Marseille+home+soccer+jersey&hash=item49e4d5f498%3Ag%3AS2QAAeSweAVo4apc&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mfUVN0nqkxOMZpVX12%2Bk4hPfzTp%2BDgfhoPD7brekbIcUO82gCycE6mskiUmLXQic8P5q4r3E2uMpsk1RITb2uXKC7PCUHc%2BFoumXIrNXgqKTsagndG7oYHc%2BX9doYZqTtvezrlarb7N5S8as3ms3KYcn0rmG%2BRm%2BLzmu7NU3Vh0lp%2FDCrsq9ciTlOYw1X0EwF6m51HC3%2B9Q4Gk%2BSetCv1KcHeKN5jnN3UOps9n7koWu%2FaRkHY4Bnq2ZDr1MbOdZOgxdrzof5LTmv2eaWsXURZ6D5958p5MWC%2FSrNPrz6AQcL4iTwkr1TACRP%2Fgprvg8A0%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Marseille Home Jersey 2009/10 Clima365 L New No Tags Rare France", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/S2QAAeSweAVo4apc/s-l1600.jpg" },
       { store: "eBay ES", price: 241.94, shipping: 1.78, currency: "EUR", url: "https://www.ebay.es/itm/317016583505?_skw=Olympique+de+Marseille+home+soccer+jersey&hash=item49cfa92d51%3Ag%3AkysAAeSweJZoVTdC&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva Olympique MARSELLA Ben Arfa 2009 Home manga larga Adidas Formotion L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/kysAAeSweJZoVTdC/s-l1600.jpg" },
+      { store: "eBay FR", price: 47.5, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/366620387688?_skw=Olympique+de+Marseille+maillot+domicile&hash=item555c472968%3Ag%3AVwEAAeSw7DBqiDZi&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot OM Marseille Domicile 2009-2010 Vintage Adidas ⚪️🔵", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/VwEAAeSw7DBqiDZi/s-l1600.jpg" },
     ],
   },
 {
@@ -10688,6 +10700,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 59.0, shipping: 67.45, currency: "USD", url: "https://www.ebay.com/itm/820187821712?_skw=Olympique+de+Marseille+home+soccer+jersey&hash=itembef700f690%3Ag%3AP5UAAeSwt%7EtqvFJf&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma Olympique Marseille Home Jersey 18/19 White OM Ligue 1 Soccer Jersey Size XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/P5UAAeSwt~tqvFJf/s-l1600.jpg" },
       { store: "eBay GB", price: 16.15, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/188407032618?_skw=Olympique+de+Marseille+2018+home+shirt&hash=item2bddef2b2a%3Ag%3Aa0cAAeSwAaFp4QFI&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Genuine Rare BNWT Marseille 2018-19 Home Shirt Size Small", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/a0cAAeSwAaFp4QFI/s-l1600.jpg" },
+      { store: "eBay FR", price: 28.78, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/800321731463?_skw=Olympique+de+Marseille+maillot+domicile&hash=itemba56e47b87%3Ag%3AxBkAAeSwvqJqUVjy&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "MAILLOT OM neuf domicile saison 18/19 en taille S", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/xBkAAeSwvqJqUVjy/s-l1600.jpg" },
     ],
   },
 {
@@ -10748,6 +10761,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay", price: 80.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/256389855194?_skw=Olympique+de+Marseille+third+soccer+jersey&hash=item3bb206b7da%3Ag%3A4Y8AAOSw%7Ebpls16k&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Olympique Marseille 2010-2011 Third Jersey", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/4Y8AAOSw~bpls16k/s-l1600.jpg" },
+      { store: "eBay FR", price: 42.3, shipping: 5.0, currency: "EUR", url: "https://www.ebay.fr/itm/327369158785?_skw=Olympique+de+Marseille+maillot+third&hash=item4c38b8f081%3Ag%3AVsEAAeSwIoZqT9mI&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Olympique de Marseille 2010-2011 – Third / Extérieur – Adidas ClimaCool", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/VsEAAeSwIoZqT9mI/s-l1600.jpg" },
     ],
   },
 {
@@ -10864,6 +10878,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 89.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/287050447974?_skw=AS+Monaco+away+soccer+jersey&hash=item42d58a3c66%3Ag%3AFmEAAeSwkohpWQ83&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "(XL fits L) AS Monaco 2020-21 Away Shirt Volland #31 (NEW) Original Jersey kit", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/FmEAAeSwkohpWQ83/s-l1600.jpg" },
       { store: "eBay GB", price: 36.23, shipping: 10.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/364815266401?_skw=AS+Monaco+2020+away+shirt&hash=item54f0af3261%3Ag%3Aiz8AAOSwB0Jl-lN2&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "NWT - Kappa - AS Monaco 2020/2021 Away - Soccer Jersey Various Sizes", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/iz8AAOSwB0Jl-lN2/s-l1600.jpg" },
+      { store: "eBay FR", price: 73.5, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/168688928411?_skw=AS+Monaco+maillot+ext%C3%A9rieur&hash=item2746a4c69b%3Ag%3AM4UAAeSw25dqqE6y&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Mizuno AS Monaco Maillot Extérieur 2020-2021 L #8 Bleu Doré. Remis  Par Pogba", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/M4UAAeSw25dqqE6y/s-l1600.jpg" },
     ],
   },
 {
@@ -10974,6 +10989,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 89.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/225754657728?_skw=AS+Monaco+home+soccer+jersey&hash=item349006b3c0%3Ag%3AyIYAAOSwtEJj9lIq&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Kappa Kombat AS Monaco 2022/2023 Home Soccer Jersey 34185UW ASM C00 Men’s Size L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/yIYAAOSwtEJj9lIq/s-l1600.jpg" },
       { store: "eBay ES", price: 96.75, shipping: 18.66, currency: "EUR", url: "https://www.ebay.es/itm/225754658804?_skw=AS+Monaco+home+soccer+jersey&hash=item349006b7f4%3Ag%3AyIYAAOSwtEJj9lIq&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nueva camiseta de fútbol local Kappa Kombat AS Monaco 2022/2023 34185UW ASM C00 talla XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/yIYAAOSwtEJj9lIq/s-l1600.jpg" },
+      { store: "eBay FR", price: 63.1, shipping: 4.0, currency: "EUR", url: "https://www.ebay.fr/itm/156736038706?_skw=AS+Monaco+maillot+domicile&hash=item247e322732%3Ag%3AYjEAAeSw6L9nvfvr&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Monaco Home 2022-23", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/YjEAAeSw6L9nvfvr/s-l1600.jpg" },
     ],
   },
 {
@@ -11405,6 +11421,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 66.15, shipping: 26.62, currency: "USD", url: "https://www.ebay.com/itm/227451907356?_skw=OGC+Nice+third+soccer+jersey&hash=item34f530ad1c%3Ag%3ACLQAAeSw1qhorbSw&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "OGC Nice Pro 3rd Shirt 2024/25 Le Coq Sportif Match Third Jersey BNWT Men's 2XL", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/CLQAAeSw1qhorbSw/s-l1600.jpg" },
       { store: "eBay GB", price: 49.99, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/227451895562?_skw=OGC+Nice+2024+third+shirt&hash=item34f5307f0a%3Ag%3ACLQAAeSw1qhorbSw&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "OGC Nice Pro 3rd Shirt 2024/25 Le Coq Sportif Match Third Jersey BNWT Men's 2XL", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/CLQAAeSw1qhorbSw/s-l1600.jpg" },
+      { store: "eBay FR", price: 61.06, shipping: 19.66, currency: "EUR", url: "https://www.ebay.fr/itm/227451908544?_skw=OGC+Nice+maillot+third&hash=item34f530b1c0%3Ag%3ACLQAAeSw1qhorbSw&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot OGC Nice Pro 3ème 2024/25 Le Coq Sportif Match Third BNWT Homme 2XL", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/CLQAAeSw1qhorbSw/s-l1600.jpg" },
     ],
   },
 {
@@ -12477,6 +12494,7 @@ const productsData = [
       { store: "eBay IT", price: 32.14, shipping: 22.5, currency: "EUR", url: "https://www.ebay.it/itm/257604695386?_skw=Paris+Saint-Germain+away+soccer+jersey&hash=item3bfa6fb55a%3Ag%3AkEAAAOSw6y1hDpDJ&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Paris Saint-Germain 2020/21 Maglia Calcio Away Bianca CD4406-101, Donna L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/kEAAAOSw6y1hDpDJ/s-l1600.jpg" },
       { store: "eBay ES", price: 73.69, shipping: 28.64, currency: "EUR", url: "https://www.ebay.es/itm/317051101499?_skw=Paris+Saint-Germain+away+soccer+jersey&hash=item49d1b7e13b%3Ag%3AOSUAAeSwvploZktR&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGbwH7ljX0MlAOWH3t3Fv98qRb2fhlXn9WVWtMb5iAcXtdl79SL%2FwsqQsg9nwYrt90VYRb97ewx6%2Fp%2BpS3OwQD7B4ifXsHNtwbHYZa3Z5UQnhq%2Fz5Hzzy8OYUYoIgczkGKJsyqDAOBLFK%2FhTTxvzmx1C7tUZ1bbiLoKUDbYlicJ6GobYtO6EZnEMsUzZQa6beYh76JuJsXVEhdoIPFQBZHbzCwXlrfT8cSMWrHyOxwazpH6Er5CiD1K4jzkw6nQuYF%2BSzVZdOwOVvOgmuJf2tDXpIwhzWRT%2FI4Q0xqcsnYfaWaspCegb%2FDZrbQIbajpB3KI%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "NUEVA XXL RARA - Camiseta Nike Paris Saint-Germain Visitante 2020/21 Blanca Jugador Ver.", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/OSUAAeSwvploZktR/s-l1600.jpg" },
       { store: "eBay", price: 75.0, shipping: 6.95, currency: "USD", url: "https://www.ebay.com/itm/186947128567?_skw=Paris+Saint-Germain+away+soccer+jersey&hash=item2b86eaccf7%3Ag%3AdUEAAOSw1kBnrAW%7E&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGYXMN2ne%2BkvCaqsbmZe22Q2WBjYxxIi3jepjcPO9jm9SpPaDLV0gb23i%2B%2FcsT223zHtjiVb0PBJKXlnDOKbalmLutwHCVsW0KVejSoAzEozaCVm6xj5TPT5xXv8%2FubsLTcYix%2BAiZM0T7GGghFh1IPh%2BGvgpdpHX%2B4hRDlflMUhSh5pHa1iX63gHqNJa9QA3MHstZjSXTDLU8BGl21hEAHtvmwCwpikjFnWBH7pFfOt69UUmSZrrDGxJg6vKCID1Glxuz0VivhfgMkZxm1UhQf2iqBRNmx%2FB8Q5JV7O%2F7fJTE0lXM5V%2BHMDAvnVD6uR4To%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Paris Saint Germain Nike Jersey Mens Large Away 2020 2021 PSG", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/dUEAAOSw1kBnrAW~/s-l1600.jpg" },
+      { store: "eBay FR", price: 63.1, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/800901153140?_skw=Paris+Saint-Germain+maillot+ext%C3%A9rieur&hash=itemba796dc174%3Ag%3AklEAAeSwvAdq84Ip&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Maillot PSG extérieur 2020-2021 Neymar Jr 10 Homme M manches courtes", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/klEAAeSwvAdq84Ip/s-l1600.jpg" },
     ],
   },
 {
@@ -12491,6 +12509,7 @@ const productsData = [
       { store: "eBay GB", price: 40.76, shipping: 13.49, currency: "GBP", url: "https://www.ebay.co.uk/itm/206578290570?_skw=Paris+Saint-Germain+2021+away+shirt&hash=item3019068f8a%3Ag%3AEoQAAeSwRyJqtJzL&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Paris Saint-Germain 2021/2022 Away Soccer Shirt Messi #30 Size Large NWT", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/EoQAAeSwRyJqtJzL/s-l1600.jpg" },
       { store: "eBay ES", price: 30.86, shipping: 21.96, currency: "EUR", url: "https://www.ebay.es/itm/327215538490?_skw=Paris+Saint-Germain+away+soccer+jersey&hash=item4c2f90e13a%3Ag%3ANNgAAeSwag5qMKdW&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol Paris Saint-Germain 21/22 visitante blanca rosa 9 Icardi Era XL FIFA", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/NNgAAeSwag5qMKdW/s-l1600.jpg" },
       { store: "eBay", price: 30.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/398316614701?_skw=Paris+Saint-Germain+away+soccer+jersey&hash=item5cbd85342d%3Ag%3ANCsAAeSwFHNqi0dp&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Paris Saint-Germain (PSG) Soccer Jersey White/Pink/Black Stripe 21/22 away", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/NCsAAeSwFHNqi0dp/s-l1600.jpg" },
+      { store: "eBay FR", price: 70.38, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/407391401013?_skw=Paris+Saint-Germain+maillot+ext%C3%A9rieur&hash=item5eda6b7435%3Ag%3A124AAeSwC2RrCJA7&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Jordan Maillot PSG Extérieur 2021-2022 Homme S manches courtes noir/gris/rouge", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/124AAeSwC2RrCJA7/s-l1600.jpg" },
     ],
   },
 {
@@ -12507,6 +12526,7 @@ const productsData = [
       { store: "eBay GB", price: 20.0, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/267679137530?_skw=Paris+Saint-Germain+2022+away+shirt&hash=item3e52eb7efa%3Ag%3ATfMAAeSwGTpqErVz&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "PSG Messi #30 2022/23 CL Away Shirt Nike, Brand New With Tags Football Top Shirt", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/TfMAAeSwGTpqErVz/s-l1600.jpg" },
       { store: "eBay", price: 48.9, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/377489302081?_skw=Jordan+away+soccer+jersey&hash=item57e41da241%3Ag%3AussAAeSwH35pgjFB&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Jordan Paris Saint-Germain PSG 2022/23 Away Stadium Soccer Jersey Men L NWT Gray", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/ussAAeSwH35pgjFB/s-l1600.jpg" },
       { store: "eBay ES", price: 33.0, shipping: 19.42, currency: "EUR", url: "https://www.ebay.es/itm/227057191604?_skw=Paris+Saint-Germain+away+soccer+jersey&hash=item34dda9cab4%3Ag%3A3-YAAeSwf-hpCKuD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol Jordan PSG visitante 2022/23 Paris Saint Germain", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/3-YAAeSwf-hpCKuD/s-l1600.jpg" },
+      { store: "eBay FR", price: 16.15, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/398344167168?_skw=Paris+Saint-Germain+maillot+ext%C3%A9rieur&hash=item5cbf299f00%3Ag%3AnNAAAeSwcZxqlbE4&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Jordan Maillot PSG Paris Saint-Germain Extérieur Blanc Manches courtes 2022/2023", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/nNAAAeSwcZxqlbE4/s-l1600.jpg" },
     ],
   },
 {
@@ -12560,6 +12580,7 @@ const productsData = [
       { store: "eBay GB", price: 47.5, shipping: 2.7, currency: "GBP", url: "https://www.ebay.co.uk/itm/127994033344?_skw=Paris+Saint-Germain+2020+home+shirt&hash=item1dcd09f4c0%3Ag%3A0d4AAeSwrhNqZSpU&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Genuine BNWT New Nike PSG Paris 2020/21 Home Football Shirt Large Men CD4242-411", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/0d4AAeSwrhNqZSpU/s-l1600.jpg" },
       { store: "eBay ES", price: 96.11, shipping: 75.19, currency: "EUR", url: "https://www.ebay.es/itm/387989164870?_skw=Paris+Saint-Germain+home+soccer+jersey&hash=item5a55f4d346%3Ag%3A5eIAAOSwWdVnu5ku&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol para hombre Nike Paris Saint-Germain local 20/21", inStock: false, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/5eIAAOSwWdVnu5ku/s-l1600.jpg" },
       { store: "eBay IT", price: 44.27, shipping: 23.36, currency: "EUR", url: "https://www.ebay.it/itm/137771953568?_skw=Paris+Saint-Germain+home+soccer+jersey&hash=item2013d92da0%3Ag%3ATvMAAeSwvbhqtFEW&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lE9Jez5tGbsJg%2FWKU3untP%2FPQXZy23BXCb%2FJoJS1RARnkbZenUj7bY6D8Z%2BrXQCUIlRdymK5CKD0GMnmF2CKMnTxM6xV6rGPLza3JcEvTP5OSsarQ6et8VsDzMQNJgpdhxd7ya0G0uC4OAtCOmKlHJSw18xeO%2FWw9kMz5ZDZpm4k1yOdRtAKMht59f5HHEjH%2Fmq6jkQO9959kT3kkLGtJFK5R67k5A0nIf82IFDsuDcuJWiKesNe2vj84v7dLLkxH4BLhcRXFtZpjVdAssrmXq6E4y5th%2FeYxE8mc0%2BMXsdYPrk%2FyXBNWDD1DMBiSCFh4%3D&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia Home PSG Nike 2020/21 - Paris Saint-Germain - Taglia M - Nuova con etichette", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/TvMAAeSwvbhqtFEW/s-l1600.jpg" },
+      { store: "eBay FR", price: 26.7, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/137881948271?_skw=Paris+Saint-Germain+maillot+domicile&hash=item201a67906f%3Ag%3AqGoAAeSwCZlq4eDL&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Maillot domicile Paris Saint-Germain PSG 2020-2021 Marquinhos 5 Taille S", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/qGoAAeSwCZlq4eDL/s-l1600.jpg" },
     ],
   },
 {
@@ -12573,6 +12594,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 47.5, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/177987185306?_skw=Paris+Saint-Germain+2018+third+shirt&hash=item2970dcea9a%3Ag%3ABPcAAeSwq95pwfDX&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Paris Saint-Germain 2018-19 Third/Home Shirt Size M ", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/BPcAAeSwq95pwfDX/s-l1600.jpg" },
       { store: "eBay ES", price: 74.76, shipping: 24.16, currency: "EUR", url: "https://www.ebay.es/itm/327248899122?_skw=Paris+Saint-Germain+third+soccer+jersey&hash=item4c318dec32%3Ag%3A2t4AAeSw4qlqSymt&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Tercera camiseta Jordan x Paris Saint-Germain Vaporknit 2018/19", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/2t4AAeSw4qlqSymt/s-l1600.jpg" },
+      { store: "eBay FR", price: 104.7, shipping: 4.5, currency: "EUR", url: "https://www.ebay.fr/itm/266303023007?_skw=Paris+Saint-Germain+maillot+third&hash=item3e00e5a79f%3Ag%3AGK4AAOSw6JRkjtQE&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lzeraI6H696R63jPOG50ULxnfXK4hV2cI33R3Egd51a%2BqDj45D2BIMxOg0QK%2FbokScCguUMSkhupsxTv28%2F3ykRTyazxEcHBQEU98PLX0P7p5VDcCxxTyR%2BrSxdqLs26BFR3VtvLlzYDCuEVp6E%2BNOd9DjXEScqlFUGCSuvEfi8rBRzlhGL3Z4HY1A2l%2BtzIP3yXEXkzt2qI1SzxOV7STUtwuhACOVWlysSPbVr69tkxfj9ZccIGd3PLr92DljVgPnT6GJGIYN70Vo0n7BsnojVJP0qq031Gk11krx%2FO%2FBxTw9moO9ekXwvNs48mx%2FKgQ%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Nike PSG Beige Third Taille XXL Vaporknit saison 2018-19 homme neuf", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/GK4AAOSw6JRkjtQE/s-l1600.jpg" },
     ],
   },
 {
@@ -12586,6 +12608,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 21.5, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/157756139857?_skw=Paris+Saint-Germain+2021+third+shirt&hash=item24baffa951%3Ag%3AX%7EQAAeSw6HNptogE&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "PSG Paris Saint-Germain 2021/22 Third Shirt – Nike – Men’s Size Medium", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/X~QAAeSw6HNptogE/s-l1600.jpg" },
       { store: "eBay ES", price: 48.49, shipping: 24.25, currency: "EUR", url: "https://www.ebay.es/itm/178394010315?_skw=Paris+Saint-Germain+third+soccer+jersey&hash=item29891c92cb%3Ag%3AFcgAAeSwg4BqGkTh&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA NIKE PSG PARIS SAINT GERMAIN 2021 2022 TERCERA UCL (L) Marco Verratti", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/FcgAAeSwg4BqGkTh/s-l1600.jpg" },
+      { store: "eBay FR", price: 42.2, shipping: 0.0, currency: "EUR", url: "https://www.ebay.fr/itm/257095140277?_skw=Paris+Saint-Germain+maillot+third&hash=item3bdc1083b5%3Ag%3AbqQAAeSwA4houyZR&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kymI9GeTiI6u0FF2llc3SM9O4NKdx09dwaCeEOXiiqUA9THJp2xsbcvaM4Ksx%2BsR2LOa6DFi%2BlHF%2B1kZ6JJiraoMO298Ta3nWYezdVTDhFzqn%2FZMNvOJWBdjllyJ1ypbmWiAcVjN4pOzCXJ95Wq76lLIvu46sEkt0I3jvchL7WJ%2BRjayEdRpk2%2BDQeSRYs3uABsmSXDNiZOBisk7mF2MieJ2geG63aWhjF%2ByYCLlP6I19hTokXCMJGhOtYz7rnML%2BD2PFDw0QINv9LxAjuI9nfa8WJiL9YYS0%2BAQ%2BhgiPwAZUas2CKnD8NWTyBpCRcHKg%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Neymar PSG Third 21/22 Neuf Avec Étiquettes Football Shirt Taille L Pari", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/bqQAAeSwA4houyZR/s-l1600.jpg" },
     ],
   },
 {
@@ -12599,6 +12622,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 31.9, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/127712492114?_skw=Paris+Saint-Germain+2023+third+shirt&hash=item1dbc41fa52%3Ag%3ABAAAAeSw-V1ppHpO&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "paris saint germain 2023/2024 third jersey", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/BAAAAeSw-V1ppHpO/s-l1600.jpg" },
       { store: "eBay ES", price: 72.61, shipping: 29.45, currency: "EUR", url: "https://www.ebay.es/itm/206306926188?_skw=Paris+Saint-Germain+third+soccer+jersey&hash=item3008d9de6c%3Ag%3A3UsAAeSwnlJqBFa1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol Jordan Paris Saint-Germain Third para hombre M negra camuflada 23/24 nueva con etiquetas", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/3UsAAeSwnlJqBFa1/s-l1600.jpg" },
+      { store: "eBay FR", price: 130.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.fr/itm/900037261902?_skw=Paris+Saint-Germain+maillot+third&hash=itemd18e66ba4e%3Ag%3AWycAAeSwGY9q3Jth&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot PSG Paris Saint-Germain Third 2023-2024 Nike Vapor Player Issue Mbappé", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/WycAAeSwGY9q3Jth/s-l1600.jpg" },
     ],
   },
 {
@@ -12818,6 +12842,7 @@ const productsData = [
       { store: "eBay GB", price: 31.49, shipping: 3.75, currency: "GBP", url: "https://www.ebay.co.uk/itm/157241367577?_skw=RB+Leipzig+2023+away+shirt&hash=item249c50dc19%3Ag%3Au68AAeSwBftonKQ2&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Men's Red Football Shirt Red Bull Leipzig Away 2023-2024 Soccer Jersey T-Shirt", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/u68AAeSwBftonKQ2/s-l1600.jpg" },
       { store: "eBay ES", price: 64.4, shipping: 27.01, currency: "EUR", url: "https://www.ebay.es/itm/376442414259?_skw=RB+Leipzig+away+soccer+jersey&hash=item57a5b764b3%3Ag%3AM1UAAeSwIMloiYmK&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol RB Leipzig 2023/24 visitante Nike Red Bull talla M Dri-FIT", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/M1UAAeSwIMloiYmK/s-l1600.jpg" },
       { store: "eBay", price: 51.53, shipping: 44.81, currency: "USD", url: "https://www.ebay.com/itm/188593076423?_skw=RB+Leipzig+away+soccer+jersey&hash=item2be905f8c7%3Ag%3AY8AAAeSwzg1qR1fQ&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "NIKE RB LEIPZIG 2023/24 STADIUM AWAY SOCCER JERSEY MEN'S Size XXL FJ8246-421", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/Y8AAAeSwzg1qR1fQ/s-l1600.jpg" },
+      { store: "eBay DE", price: 59.99, shipping: 5.9, currency: "EUR", url: "https://www.ebay.de/itm/327254294245?_skw=RB+Leipzig+Ausw%C3%A4rtstrikot&hash=item4c31e03ee5%3Ag%3AVEYAAeSwTgZouuzO&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "RB Leipzig Auswärts Trikot Nike Rot Blau Herren Fußball FJ8246-421 23/24", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/VEYAAeSwTgZouuzO/s-l1600.jpg" },
     ],
   },
 {
@@ -12871,6 +12896,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 16.15, shipping: 2.96, currency: "GBP", url: "https://www.ebay.co.uk/itm/366558333739?_skw=RB+Leipzig+2021+home+shirt&hash=item5558944b2b%3Ag%3A9IQAAeSwYwRqYLCG&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "RB Leipzig 2021/22 Home Shirt Nike Dri-FIT Football Jersey Size S", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/9IQAAeSwYwRqYLCG/s-l1600.jpg" },
       { store: "eBay ES", price: 64.5, shipping: 28.34, currency: "EUR", url: "https://www.ebay.es/itm/156297161389?_skw=RB+Leipzig+home+soccer+jersey&hash=item2464096aad%3Ag%3AEGUAAOSwIrZmiyVc&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta local 2021/22 RB Leipzig 2XL Nike Fútbol Bundesliga NUEVA", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/EGUAAOSwIrZmiyVc/s-l1600.jpg" },
+      { store: "eBay DE", price: 45.0, shipping: 4.19, currency: "EUR", url: "https://www.ebay.de/itm/267837399291?_skw=RB+Leipzig+Heimtrikot&hash=item3e5c5a60fb%3Ag%3Af%7EYAAeSw-rZq8Frf&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike RB Leipzig Herren Trikot 21/22 CV7907-101 Fussball Stadium Heimtrikot 2XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/f~YAAeSw-rZq8Frf/s-l1600.jpg" },
     ],
   },
 {
@@ -14962,6 +14988,7 @@ const productsData = [
       { store: "eBay GB", price: 71.99, shipping: 9.6, currency: "GBP", url: "https://www.ebay.co.uk/itm/306360869979?_skw=Union+Berlin+2023+home+shirt&hash=item475487e45b%3Ag%3AbjYAAOSwrdhoVTXV&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "1. FC Union Berlin Jersey Home football shirt 2023 Adidas Men Size S", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/bjYAAOSwrdhoVTXV/s-l1600.jpg" },
       { store: "eBay IT", price: 52.84, shipping: 16.69, currency: "EUR", url: "https://www.ebay.it/itm/389660680516?_skw=Union+Berlin+home+soccer+jersey&hash=item5ab9962144%3Ag%3A0KAAAeSwqVVpm1r7&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas 1. Maglia FC Union Berlin Home 2023/24 Rossa IA7126 Uomo Taglia L Nuova con etichette Calcio", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/0KAAAeSwqVVpm1r7/s-l1600.jpg" },
       { store: "eBay ES", price: 58.58, shipping: 11.04, currency: "EUR", url: "https://www.ebay.es/itm/116400637822?_skw=Union+Berlin+home+soccer+jersey&hash=item1b1a04c77e%3Ag%3AyL0AAOSwIY9nQeDA&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local Union Berlin 2023 talla L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/yL0AAOSwIY9nQeDA/s-l1600.jpg" },
+      { store: "eBay DE", price: 59.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/377352828968?_skw=Union+Berlin+Heimtrikot&hash=item57dbfb3828%3Ag%3A4uYAAeSwKzZqW%7ElQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas 1. FC Union Berlin Trikot 2023/24 Heim Rot Gr. 2XL NEU OVP Home Jersey", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/4uYAAeSwKzZqW~lQ/s-l1600.jpg" },
     ],
   },
 {
@@ -15152,6 +15179,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 35.0, shipping: 3.38, currency: "GBP", url: "https://www.ebay.co.uk/itm/178094067071?_skw=Werder+Bremen+2020+away+shirt&hash=item29773bcd7f%3Ag%3AzOYAAeSwedNpNEC6&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Werder Bremen 2020/21 Away Shirt Umbro Large BNWT", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/zOYAAeSwedNpNEC6/s-l1600.jpg" },
       { store: "eBay ES", price: 48.37, shipping: 26.37, currency: "EUR", url: "https://www.ebay.es/itm/158071378306?_skw=Werder+Bremen+away+soccer+jersey&hash=item24cdc9d182%3Ag%3A42YAAeSw0LZqUDCy&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva de fútbol visitante Werder Bremen 2020/2021 para hombre talla mediana", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/42YAAeSw0LZqUDCy/s-l1600.jpg" },
+      { store: "eBay DE", price: 49.99, shipping: 4.99, currency: "EUR", url: "https://www.ebay.de/itm/305813600780?_skw=Werder+Bremen+Ausw%C3%A4rtstrikot&hash=item4733e93a0c%3Ag%3Az2QAAOSwcrxheSCi&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Werder Bremen Trikot Gr. S M L 2020-21 Away Shirt Umbro weiß Wiesenhof", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/z2QAAOSwcrxheSCi/s-l1600.jpg" },
     ],
   },
 {
@@ -15164,6 +15192,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay", price: 54.09, shipping: 13.99, currency: "USD", url: "https://www.ebay.com/itm/168220580786?_skw=Werder+Bremen+home+soccer+jersey&hash=item272aba5bb2%3Ag%3A0CMAAOSw9F9dgOia&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "WERDER BREMEN 2007/2008/2009 HOME FOOTBALL SHIRT SCHINDLER #28", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/0CMAAOSw9F9dgOia/s-l1600.jpg" },
+      { store: "eBay DE", price: 84.99, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/168617657023?_skw=Werder+Bremen+Heimtrikot&hash=item27426542bf%3Ag%3AD2IAAOSwBwtbrLGS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Werder Bremen Original Kappa Heim Trikot 2007/08 \"Citibank\" Gr.XXL- XXXL Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/D2IAAOSwBwtbrLGS/s-l1600.jpg" },
     ],
   },
 {
@@ -15176,6 +15205,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 44.71, shipping: 15.5, currency: "EUR", url: "https://www.ebay.es/itm/187179234003?_skw=Werder+Bremen+home+soccer+jersey&hash=item2b94c072d3%3Ag%3AEzcAAOSwRwhkDVRJ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nueva con etiquetas Camiseta de fútbol local Nike Werder Bremen 2011-2012 XXL nueva con etiquetas", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/EzcAAOSwRwhkDVRJ/s-l1600.jpg" },
+      { store: "eBay DE", price: 84.99, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/158194050490?_skw=Werder+Bremen+Heimtrikot&hash=item24d519a5ba%3Ag%3AgoYAAeSwGTpp5aZq&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Werder Bremen Original Nike Heim Trikot 2011/12 \"TARGOBANK\" Gr.XL Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/goYAAeSwGTpp5aZq/s-l1600.jpg" },
     ],
   },
 {
@@ -15189,6 +15219,7 @@ const productsData = [
     offers: [
       { store: "eBay IT", price: 71.87, shipping: 25.56, currency: "EUR", url: "https://www.ebay.it/itm/227292217341?_skw=Werder+Bremen+home+soccer+jersey&hash=item34ebabfffd%3Ag%3AnAYAAeSwpxRp1nSt&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7luSebGoL92Vpw4m53NxdgqOMHeBigGMXoACHQVZM%2FDn91ybtLznHMBfFUmIIInm95Ai0GYhw6pZ%2B5M%2FdMoSdSW0loES71NPz2QVksRNjR9xHO72Smz0TH37u2zTwJ%2BVMZKxuVkwc4Rfod6Gq0dpdr7eXJmZhmYzX6YdWlkipoUNLVcvlQn8UaOeZx%2FH%2FaX%2BDDFtk9FJ2SciWmdezM1%2FZYFVNHsiOCQLrNk6sYPZDUQgy8M62uHvcs%2BwurzgkM8EGZHJlCPM%2FHgEBlhXBBcnGdaU2rFlAgNpsxeQceRcqK6bwLhI5QkLq6iYXzCYuPTGGM%3D&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike WERDER BREMEN 2012/13 L Home Nike Football Shirt Soccer Jersey SVW Trikot ", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/nAYAAeSwpxRp1nSt/s-l1600.jpg" },
       { store: "eBay ES", price: 73.1, shipping: 24.05, currency: "EUR", url: "https://www.ebay.es/itm/227435518117?_skw=Werder+Bremen+home+soccer+jersey&hash=item34f43698a5%3Ag%3AbfYAAeSwgPtqWlum&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "NUEVO CON ETIQUETAS WERDER BREMEN 2012/13 M Home Nike Camiseta de Fútbol Camiseta SVW", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/bfYAAeSwgPtqWlum/s-l1600.jpg" },
+      { store: "eBay DE", price: 76.49, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/158194054672?_skw=Werder+Bremen+Heimtrikot&hash=item24d519b610%3Ag%3AwzkAAOSw5xZfWed0&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Werder Bremen Original Nike Heim Trikot 2012/13 \"ohne Hauptsponsor\" Gr.M Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/wzkAAOSw5xZfWed0/s-l1600.jpg" },
     ],
   },
 {
@@ -15214,6 +15245,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay", price: 36.03, shipping: 8.65, currency: "USD", url: "https://www.ebay.com/itm/235733408295?_skw=Werder+Bremen+home+soccer+jersey&hash=item36e2ce5a27%3Ag%3AVjoAAeSwuHtpoOrp&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "NWT AUTHENTIC Umbro Werder Bremen 2018-19 Home Jersey - Men (S)", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/VjoAAeSwuHtpoOrp/s-l1600.jpg" },
+      { store: "eBay DE", price: 39.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/335871744981?_skw=Werder+Bremen+Heimtrikot&hash=item4e33841bd5%3Ag%3Aq9sAAeSwgg5n3HJH&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Werder Bremen Trikot, Nr. 15, Größe S, Heimtrikot 2018/2019", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/q9sAAeSwgg5n3HJH/s-l1600.jpg" },
     ],
   },
 {
@@ -15416,6 +15448,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 39.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/306707794699?_skw=VfL+Wolfsburg+away+soccer+jersey&hash=item4769358b0b%3Ag%3AkF4AAeSwqPlo5thH&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2017-18 Vfl Wolfsburg Away Blue Nike Youth XL Soccer Jersey NWT Bundesliga", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/kF4AAeSwqPlo5thH/s-l1600.jpg" },
       { store: "eBay ES", price: 59.12, shipping: 27.04, currency: "EUR", url: "https://www.ebay.es/itm/175487363359?_skw=VfL+Wolfsburg+away+soccer+jersey&hash=item28dbdca91f%3Ag%3AQV4AAOSwZQ9jcBdK&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol visitante Nike 2017-2018 VFL Wolfsburg talla mediana", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/QV4AAOSwZQ9jcBdK/s-l1600.jpg" },
+      { store: "eBay DE", price: 40.0, shipping: 4.19, currency: "EUR", url: "https://www.ebay.de/itm/198262185376?_skw=VfL+Wolfsburg+Ausw%C3%A4rtstrikot&hash=item2e2958dda0%3Ag%3AkvkAAeSwfq9p1OkC&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "VfL Wolfsburg Trikot 2017/2018 Auswärts XXL Nike", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/kvkAAeSwfq9p1OkC/s-l1600.jpg" },
     ],
   },
 {
@@ -17062,6 +17095,7 @@ const productsData = [
       { store: "FootStoreFR", price: 49.0, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhm3345-101-maillot-d-entrainement-third-psg-strike-2025-26-white-white-hyper-royal-global-red", title: "Maillot d'entraînement Third PSG Strike 2025/26", inStock: true, sizes: ["S", "M", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/2/0/2025_08_nike_hm3345-101-phsfm001.webp" },
       { store: "Futbol Emotion", price: 31.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Fpsg-pre-match-2025-2026-hyper-royal-global-red-white", title: "Camiseta Nike PSG Pre-Match 2025-2026", inStock: false, sizes: ["XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/269597/750/camiseta-nike-psg-pre-match-2025-2026-hyper-royal-global-red-white-1.jpg" },
       { store: "Futbol Emotion", price: 74.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Fpsg-tercera-equipacion-authentic-2025-2026-global-red-sport-red-hyper-royal", title: "Camiseta Nike Authentic PSG Tercera Equipación 2025-2026", inStock: true, sizes: ["XS"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/269593/750/camiseta-nike-psg-tercera-equipacion-authentic-2025-2026-global-red-sport-red-hyper-royal-1.jpg" },
+      { store: "eBay FR", price: 155.66, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/237164712724?_skw=Paris+Saint-Germain+maillot+third&hash=item37381e5314%3Ag%3AyAoAAeSwsGpq7C4a&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7moMflO%2FEphzfTuXhl0h9p%2B8%2Fj5KxfeToMih%2BJ1CYtUXgtGQVMbs312QQ4kaf%2Bw%2FWVbKbvl4B33a5dWqhH3vpZrli7Hd1g4%2Fnzw8uSyAzVTnMGjZGtJQtCwJULJ6vLQATQ2CkMSXp%2BToxcojkI0iajKXicESfMVN%2Fi8siQ%2B5ax8q8MSDCYnrP1ahnAmlx1AOtsPW8l41GuOeVZI9XavCRVlBk4bXFgLj8JDGV4gcYlMeo50ywdRqzeNOk6Mb3IfQd8IlLG4dRtubYWIJMpYiDzHJsISlzzHeue8MHFzI2bCmmso1DkKf4kJ59vZGrCWmP4%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot third psg (player) saison 25/26 , en taille L+ flocage ligue 1 au choix", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/yAoAAeSwsGpq7C4a/s-l1600.jpg" },
     ],
   },
 {
@@ -18375,6 +18409,7 @@ const productsData = [
       { store: "eBay ES", price: 54.01, shipping: 23.8, currency: "EUR", url: "https://www.ebay.es/itm/327366921519?_skw=Borussia+Dortmund+away+soccer+jersey&hash=item4c3896cd2f%3Ag%3AbIAAAeSw2aZqsEGp&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta Puma Borussia Dortmund 2025/26 Auténtica Réplica Visitante Talla L Bundesliga", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/bIAAAeSw2aZqsEGp/s-l1600.jpg" },
       { store: "eBay IT", price: 76.24, shipping: 25.16, currency: "EUR", url: "https://www.ebay.it/itm/358711307807?_skw=Borussia+Dortmund+away+soccer+jersey&hash=item5384dc2e1f%3Ag%3AQ-IAAeSw9AZqOcBw&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma 2025/26 Borussia Dortmund maglia calcio away giallo fluo/bianco uomo taglia M", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/Q-IAAeSw9AZqOcBw/s-l1600.jpg" },
       { store: "eBay", price: 50.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/298675478149?_skw=Borussia+Dortmund+away+soccer+jersey&hash=item458a721e85%3Ag%3Awk0AAeSwj7pqqLHz&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma Borussia Dortmund 2025/26 Authentic Away Jersey Men's Large Silver $150", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/wk0AAeSwj7pqqLHz/s-l1600.jpg" },
+      { store: "eBay DE", price: 50.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/327268620740?_skw=Borussia+Dortmund+Ausw%C3%A4rtstrikot&hash=item4c32bad9c4%3Ag%3AWA8AAeSwsehqXP8V&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "BVB Borussia Dortmund Trikot 25/26 Abschied Julian Brandt 3XL Auswärts NEU", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/WA8AAeSwsehqXP8V/s-l1600.jpg" },
     ],
   },
 {
@@ -18399,6 +18434,7 @@ const productsData = [
       { store: "eBay", price: 68.95, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/227586629552?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item34fd385fb0%3Ag%3AKMgAAeSw%7Eopq4Y4G&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA 2026/2027 Borussia Dortmund BVB 09 Home Jersey Large", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/KMgAAeSw~opq4Y4G/s-l1600.jpg" },
       { store: "ForumSport", price: 61.55, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44760833869&a=3013769&m=23805", title: "Puma borussia dortmund 26/27 primera equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001101805-00-S-M-20260514133453.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODgxNHxpbWFnZS9qcGVnfGFHWTRMMmczWkM4eE16YzJORFE0TVRRNE1qYzRNaTl0WldScFlYTmZNVEF3TVRFd01UZ3dOVjh3TUY5VFgwMHRNakF5TmpBMU1UUXhNek0wTlRNdWFuQm58MTNjNmM0ODY1YzM1YThjNjExNTExYmMxMjk4Y2UxNmYxNmY0N2MxNWVhNGYzYjNlMDkzNWIwZTAxMmViMWU4NQ&feedId=58083&k=567eb11f5b7ed2dc553e15cea1c1ddd707f3e484" },
       { store: "Pro:Direct Soccer", price: 60.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/puma-borussia-dortmund-26-27-home-shirt-faster-yellow-puma-black-mens-replica-4000131", title: "Puma Borussia Dortmund 26/27 Home Shirt", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/4000131_main.jpg?v=1795901391" },
+      { store: "eBay DE", price: 50.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/137597280186?_skw=Borussia+Dortmund+Heimtrikot&hash=item20096fdfba%3Ag%3AOo0AAeSw3lhqdlb6&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "BVB Borussia Dortmund Heimtrikot PUMA Gr.XXL Trikot Saison 26/27 2026 - 2027", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/Oo0AAeSw3lhqdlb6/s-l1600.jpg" },
     ],
   },
 {
@@ -18708,6 +18744,7 @@ const productsData = [
       { store: "Pro:Direct Soccer", price: 25.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/puma-rb-leipzig-25-26-away-shirt-puma-royal-for-all-time-red-red-bull-blue-mens-replica-1034278", title: "Puma RB Leipzig 25/26 Away Shirt", inStock: false, sizes: ["M", "L"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/1034278_main.jpg?v=1785511042" },
       { store: "eBay ES", price: 39.0, shipping: 6.95, currency: "EUR", url: "https://www.ebay.es/itm/128150296205?_skw=RB+Leipzig+away+soccer+jersey&hash=item1dd65a568d%3Ag%3AApAAAeSwuW1q2f79&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camisa de visitante RB Leipzig 2025/26 Puma talla S nueva", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/ApAAAeSwuW1q2f79/s-l1600.jpg" },
       { store: "eBay IT", price: 76.23, shipping: 25.66, currency: "EUR", url: "https://www.ebay.it/itm/147500303939?_skw=RB+Leipzig+away+soccer+jersey&hash=item2257b40643%3Ag%3AaMgAAeSwYtBqfJ-n&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "RB Leipzig 2025/26 Puma Maglia Calcio Away Uomo XL NUOVA CON ETICHETTE Bu", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/aMgAAeSwYtBqfJ-n/s-l1600.jpg" },
+      { store: "eBay DE", price: 39.0, shipping: 6.95, currency: "EUR", url: "https://www.ebay.de/itm/128150289589?_skw=RB+Leipzig+Ausw%C3%A4rtstrikot&hash=item1dd65a3cb5%3Ag%3AqJYAAeSw7Uhq2f3M&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "RB Leipzig Away Shirt 2025/26 Puma Size XL New", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/qJYAAeSw7Uhq2f3M/s-l1600.jpg" },
     ],
   },
 {
@@ -18752,6 +18789,7 @@ const productsData = [
       { store: "PlanetFoot", price: 50.95, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fmaillot-redbull-leipzig-third-homme-2025-26-rouge%3Fvariant%3D51202043380053", title: "Maillot RedBull Leipzig Third Homme 2025/26 Rouge", inStock: true, sizes: ["S"], imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/maillot-third-rb-leipzig-25-26-homme-puma-planetfoot2.webp?v=1755959324" },
       { store: "Pro:Direct Soccer", price: 25.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/puma-rb-leipzig-25-26-third-shirt-puma-black-fast-red-mens-replica-1034279", title: "Puma RB Leipzig 25/26 Third Shirt", inStock: false, sizes: ["M"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/1034279_list.jpg?v=1790926610" },
       { store: "eBay ES", price: 63.73, shipping: 17.65, currency: "EUR", url: "https://www.ebay.es/itm/168575927035?_skw=RB+Leipzig+third+soccer+jersey&hash=item273fe882fb%3Ag%3AmUAAAeSwZB9qa6jm&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Tercera camiseta grande para hombre con licencia oficial PUMA 25/26 RB Leipzig nueva con etiquetas", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/mUAAAeSwZB9qa6jm/s-l1600.jpg" },
+      { store: "eBay DE", price: 39.0, shipping: 6.95, currency: "EUR", url: "https://www.ebay.de/itm/128150289584?_skw=RB+Leipzig+Ausweichtrikot&hash=item1dd65a3cb0%3Ag%3ApkUAAeSwkYBq2f3P&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "RB Leipzig Third Shirt 2025/26 Puma Size XL New", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/pkUAAeSwkYBq2f3P/s-l1600.jpg" },
     ],
   },
 {
@@ -19044,6 +19082,7 @@ const productsData = [
       { store: "eBay IT", price: 31.42, shipping: 5.42, currency: "EUR", url: "https://www.ebay.it/itm/336670827236?_skw=Olympique+Lyonnais+home+soccer+jersey&hash=item4e632522e4%3Ag%3A9uAAAeSwoZhqSLFr&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "MAGLIA Olympique Lyonnais Home 26-27", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/9uAAAeSwoZhqSLFr/s-l1600.jpg" },
       { store: "AdidasES", price: 100.0, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44980825985&a=3013769&m=77008", title: "Camiseta primera equipación Olympique de Lyon 26/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F4eb020633e694c7bae71a9f84057c81c_9366%2FCamiseta_primera_equipacion_Olympique_de_Lyon_26-27_Blanco_KX0705_21_model.jpg&feedId=92152&k=f0937d7cfedbd429e712791ce19e7cbe7c836616" },
       { store: "Pro:Direct Soccer", price: 85.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/adidas-olympique-lyon-26-27-home-shirt-white-mens-replica-1054169", title: "adidas Olympique Lyon 26/27 Home Shirt", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/1054169_list.jpg?v=1795880200" },
+      { store: "eBay FR", price: 94.3, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/800775353789?_skw=Olympique+Lyonnais+maillot+domicile&hash=itemba71ee35bd%3Ag%3Ayv4AAeSwNLtqyNf%7E&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas Olympique Lyonnais Maillot Domicile 2026/2027 NEUF Tolisso 8 L MC", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/yv4AAeSwNLtqyNf~/s-l1600.jpg" },
     ],
   },
 {
@@ -19170,6 +19209,7 @@ const productsData = [
       { store: "Amazon", price: 59.95, shipping: 0.0, currency: "EUR", url: "https://www.amazon.de/dp/B0FZQ9W7XR?tag=footballcul07-21", title: "adidas Eintracht Frankfurt Away Jersey 2025/2026", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://m.media-amazon.com/images/I/71TTXnPSVnL._AC_SL1500_.jpg" },
       { store: "AdidasES", price: 100.0, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44701246027&a=3013769&m=77008", title: "Eintracht Frankfurt 25/26 Away Jersey", inStock: false, sizes: ["S"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fd27b4f230d48453faf1fe227fbf5cd1b_9366%2FEintracht_Frankfurt_25-26_Away_Jersey_Blanco_KK6437_21_model.jpg&feedId=92152&k=1bf7e30d4484db141e1fa4ab8631c036bd3f3a4b" },
       { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Feintracht-frankfurt-away-soccer-jersey-2025-26%3Fvariant%3D42594271330409", title: "Eintracht Frankfurt Away Soccer Jersey 2025/26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Eintracht_Frankfurt_Away_Soccer_Jersey_202526_2.png?v=1759310462" },
+      { store: "eBay DE", price: 59.9, shipping: 5.19, currency: "EUR", url: "https://www.ebay.de/itm/128204764970?_skw=Eintracht+Frankfurt+Ausw%C3%A4rtstrikot&hash=item1dd999772a%3Ag%3AbRMAAeSw67lq%7Eukn&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Eintracht Frankfurt Auswärts Trikot BURKARDT #9 Adidas XL 2025/26 Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/bRMAAeSw67lq~ukn/s-l1600.jpg" },
     ],
   },
 {
@@ -20565,6 +20605,7 @@ const productsData = [
       { store: "ForumSport", price: 37.9, shipping: 5.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46258196680&a=3013769&m=23805", title: "Adidas bayern de munich 25/26 entrenamiento camiseta de fútbol oficiales", inStock: true, sizes: ["S"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001121355-00-S-M-20260408121617.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTE4MnxpbWFnZS9qcGVnfGFHVTNMMmhqTkM4eE16WTROVGMzTnpBd05qWXlNaTl0WldScFlYTmZNVEF3TVRFeU1UTTFOVjh3TUY5VFgwMHRNakF5TmpBME1EZ3hNakUyTVRjdWFuQm58OTJjNTY1NDdkZmNkYTk1YjcwZjEwYTRhYjJjMTEyYzhlNWY2M2VhODFkODY5YzY3YzMwZWEyMmIwODhlMmExYw&feedId=58083&k=414b6b4e929123f7638902a0eb6d380d91536f25" },
       { store: "Futbol Emotion", price: 29.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Ffc-bayern-training-2025-2026-red", title: "Camiseta adidas FC Bayern Training 2025-2026", inStock: false, sizes: ["M"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/291088/750/camiseta-adidas-fc-bayern-training-2025-2026-red-1.jpg" },
       { store: "SportIsGoodES", price: 44.0, shipping: 9.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46878113298&a=3013769&m=65906", title: "Camiseta de Entrenamiento Bayern Múnich 2025/26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jp1785_1_apparel_photography_front_center_view_white.webp&feedId=119546&k=4c75c35e4f5acd664a11ac2d610aadba88b3712c" },
+      { store: "eBay DE", price: 34.9, shipping: 16.65, currency: "EUR", url: "https://www.ebay.de/itm/840133881729?_skw=Bayern+Munich+Trainingsshirt&hash=itemc39be1af81%3Ag%3AwMAAAeSwH1RpqscA&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Bayern München Training Top 25/26 Shirt Trikot Größe L Large JN5609", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/wMAAAeSwH1RpqscA/s-l1600.jpg" },
     ],
   },
 {
@@ -20744,6 +20785,7 @@ const productsData = [
       { store: "SportIsGoodES", price: 44.32, shipping: 9.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46877442752&a=3013769&m=65906", title: "Maillot de entrenamiento Borussia Dortmund 2025/26", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fp%2Fu%2Fpuma_781665-18_1.jpg&feedId=89044&k=fd3a9971cced72a5ef53cf5344bb4e394ca34a94" },
       { store: "eBay", price: 29.99, shipping: 6.5, currency: "USD", url: "https://www.ebay.com/itm/389924380216?_skw=Borussia+Dortmund+training+soccer+jersey&hash=item5ac94dde38%3Ag%3AqlYAAeSwLqJp6PAz&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma Borussia Dortmund Training Jersey Men’s Small Football 2025-26 NWT", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/qlYAAeSwLqJp6PAz/s-l1600.jpg" },
       { store: "PlanetFoot", price: 29.95, shipping: 5.95, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fmaillot-borussia-dortmund-training-homme-2025-26-blanc-bvb%3Fvariant%3D51202039972181", title: "Maillot Borussia Dortmund Training Homme 2025/26 Blanc ( BVB )", inStock: false, sizes: ["S"], imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/maillot-entrainement-borussia-dortmund-25-26-homme-puma-planetfoot1.avif?v=1755954615" },
+      { store: "eBay DE", price: 38.0, shipping: 6.0, currency: "EUR", url: "https://www.ebay.de/itm/317635897347?_skw=Borussia+Dortmund+Trainingsshirt&hash=item49f4932803%3Ag%3AfqYAAeSwcABpNf%7Ed&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "BVB Borussia Dortmund * PUMA Training Jersey 25/26 Trikot T-Shirt * Gr. XXL* NEU", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/fqYAAeSwcABpNf~d/s-l1600.jpg" },
     ],
   },
 {
@@ -22511,6 +22553,7 @@ const productsData = [
       { store: "SportIsGoodFR", price: 40.71, shipping: 6.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F783063-01-maillot-domicile-fc-st-pauli-2025-26-brown", title: "Maillot Domicile FC St. Pauli 2025/26", inStock: false, sizes: ["XS", "M"], imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma_783063-01_1.webp" },
       { store: "PlanetFoot", price: 50.95, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fmaillot-fc-st-pauli-domicile-homme-2025-26-marron%3Fvariant%3D50897024975189", title: "Maillot FC St. Pauli Domicile Homme 2025/26 Marron", inStock: false, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/maillot-domicile-fc-st-pauli-2025-26-homme-puma2.webp?v=1752939497" },
       { store: "eBay ES", price: 99.17, shipping: 24.01, currency: "EUR", url: "https://www.ebay.es/itm/377062414718?_skw=FC+St.+Pauli+home+soccer+jersey&hash=item57caabd97e%3Ag%3Aj6cAAeSwgHhpxCDU&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local Puma FC St. Pauli 25/26 para hombre M marrón blanco nueva con etiquetas 783063-01", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/j6cAAeSwgHhpxCDU/s-l1600.jpg" },
+      { store: "eBay DE", price: 58.0, shipping: 1.8, currency: "EUR", url: "https://www.ebay.de/itm/237204467948?_skw=FC+St.+Pauli+Heimtrikot&hash=item373a7cf0ec%3Ag%3Acv4AAeSw7RNqjYFd&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: " FC St. Pauli Trikot Heim Saison 25/26 Größe S  mit Flock Jones 26", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/cv4AAeSw7RNqjYFd/s-l1600.jpg" },
     ],
   },
 {
@@ -23215,6 +23258,7 @@ const productsData = [
       { store: "SportIsGoodES", price: 56.4, shipping: 9.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46877388562&a=3013769&m=65906", title: "Camiseta Exterior del Werder de Bremen 2025/26", inStock: true, sizes: ["S", "M"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fh%2Fu%2Fhummel_231017-9540_snow-white_3.jpg&feedId=89044&k=b228884a8b86b10dc36a301ed2ca68092cbe101a" },
       { store: "FootStoreFR", price: 46.26, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F231017-9540-maillot-exterieur-werder-de-breme-2025-26-snow-white", title: "Maillot Extérieur Werder de Brême 2025/26", inStock: true, sizes: ["S", "M"], imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel_231017-9540_snow-white_3.webp" },
       { store: "SportIsGoodFR", price: 47.19, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F231017-9540-maillot-exterieur-werder-de-breme-2025-26-snow-white", title: "Maillot Extérieur Werder de Brême 2025/26", inStock: true, sizes: ["S", "M"], imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel_231017-9540_snow-white_3.webp" },
+      { store: "eBay DE", price: 44.99, shipping: 2.9, currency: "EUR", url: "https://www.ebay.de/itm/236772356694?_skw=Werder+Bremen+Ausw%C3%A4rtstrikot&hash=item3720bb7256%3Ag%3AjeAAAeSwwtlp6P6v&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "SV Werder Bremen Away Trikot 25/26 Gr. L NEU", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/jeAAAeSwwtlp6P6v/s-l1600.jpg" },
     ],
   },
 {
@@ -24859,6 +24903,7 @@ const productsData = [
       { store: "SportIsGoodFR", price: 90.57, shipping: 6.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fje8669-maillot-exterieur-authentique-bayern-munich-24-25-black-xs", title: "Maillot extérieur Authentique Bayern Munich 24/25", inStock: false, sizes: ["XS", "S", "M", "L"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_je8669_black_1.webp" },
       { store: "eBay IT", price: 56.28, shipping: 14.07, currency: "EUR", url: "https://www.ebay.it/itm/820135855372?_skw=Bayern+Munich+away+soccer+jersey&hash=itembef3e8050c%3Ag%3A56MAAeSw8g5qHKSF&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "(L) Maglia HARRY KANE 9 BAYERN MUNICH 24/25 CHAMPIONS LEAGUE nuova away kit beige", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/56MAAeSw8g5qHKSF/s-l1600.jpg" },
       { store: "eBay ES", price: 48.84, shipping: 28.21, currency: "EUR", url: "https://www.ebay.es/itm/157276557116?_skw=Bayern+Munich+away+soccer+jersey&hash=item249e69cf3c%3Ag%3AYZ0AAeSwHahor06W&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGZy7m0loAtNxGDtYV5x1yaV%2FaYMwX1TpTgGeBb3S1PpWx4XzjgJ7jpWKT2qSAE6I3McJex2hH4NmABH2Ti8JNS42xYO0hqjJun7fcfHUSct1TdjGCUucyYDyrip9SOHM3gAl5%2FuMmHs6SudjGd1SP%2B3PKtSlRRIcOGeoFVpk%2BsK3IBub8%2Bqmv5bGC%2FDnX082mxETtc7Z7NcpLtIBjcT9VTdhxigVMfJDzUSABBNqSQfkhXtniGlzWw%2FfMO8cUkY6hb0y2XOk3Gz50TZFF1zvSs7j%2BQrhveOIPrVNibmep6htd76Ezg48Mz%2Fe1d%2B75QZb40%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva Adidas talla 2XL Performance FC Bayern 24/25 réplica visitante it2246 $100 23”", inStock: false, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/YZ0AAeSwHahor06W/s-l1600.jpg" },
+      { store: "eBay DE", price: 96.96, shipping: 11.4, currency: "EUR", url: "https://www.ebay.de/itm/375978863148?_skw=Bayern+Munich+Ausw%C3%A4rtstrikot&hash=item578a162a2c%3Ag%3AKYoAAOSwddNnoL3n&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "BAYERN MÜNCHEN 2024 2025 AWAY FUSSBALLTRIKOT #42 MUSIALA ADIDAS TRIKOT GR. L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/KYoAAOSwddNnoL3n/s-l1600.jpg" },
     ],
   },
 {
@@ -24918,6 +24963,7 @@ const productsData = [
       { store: "FootStoreFR", price: 90.0, shipping: 6.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fh39900-maillot-domicile-fc-bayern-munich-2022-23-rouge", title: "Maillot Domicile FC Bayern Munich 2022/23", inStock: false, sizes: ["S"], imageUrl: "https://b2c.spacefoot.com/media/catalog/product/h/3/h39900_1_apparel_photography_front_view_white.jpg" },
       { store: "eBay", price: 74.17, shipping: 24.0, currency: "USD", url: "https://www.ebay.com/itm/198627225284?_skw=Bayern+Munich+home+soccer+jersey&hash=item2e3f1aeec4%3Ag%3A%7EnQAAeSwbWFqn%7EpU&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas 2022 2023 Bayern Munich Home Musiala Jersey", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/~nQAAeSwbWFqn~pU/s-l1600.jpg" },
       { store: "eBay ES", price: 69.39, shipping: 25.2, currency: "EUR", url: "https://www.ebay.es/itm/267795862136?_skw=Bayern+Munich+home+soccer+jersey&hash=item3e59e09278%3Ag%3A8F8AAeSwEvtqGcss&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol roja local Adidas Bayern Munich auténtica 22/23 para hombre nueva con etiquetas S $150", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/8F8AAeSwEvtqGcss/s-l1600.jpg" },
+      { store: "eBay DE", price: 57.03, shipping: 13.82, currency: "EUR", url: "https://www.ebay.de/itm/407128927116?_skw=Bayern+Munich+Heimtrikot&hash=item5ecac66b8c%3Ag%3A8jEAAeSwmiFqduqc&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bayern München Trikot Herren 2XL Rot Home 2022 2023 XXL Adidas Fußball Trikot", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/8jEAAeSwmiFqduqc/s-l1600.jpg" },
     ],
   },
 {
@@ -25681,6 +25727,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 35.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/205777098023?_skw=Borussia+Dortmund+away+soccer+jersey&hash=item2fe9455527%3Ag%3AT5gAAeSwYIJo6Ul8&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Borussia Dortmund 24-25 Away Jersey, #25 Sule,  Puma Size S, New with Tag and Ba", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/T5gAAeSwYIJo6Ul8/s-l1600.jpg" },
       { store: "eBay", price: 127.49, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/267577271702?_skw=Borussia+Dortmund+away+soccer+jersey&hash=item3e4cd92596%3Ag%3ANygAAeSwjFppkjCC&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGZMlz1UImbMXJ2cr538%2BGFgaH%2BTYBHMLF8Z%2BvTbg21MjQzk%2FMzoNrHzGeHtBYDWa4eNiUxVCjYKK2DwHoyZt9zUaaQjDoKlS2fe%2B3zfNw6w70OHVy32ow2kzDCQ2DRRio3BcaYkG8becKDEPrQ%2BTVqEk7PA7E7xQU2zllbCTjHC4ZYde3mYKdJSwXfBx3B5%2FqShvPke6--HuirBVrV1xMyORjjQsIic7ayC13cf2Z62tgfeVliPIS3Z5Pa0MZnqmhpQkGdw5F9LmZGFa5VFxF8sSxcrRlzZ2Lh5BD%2Bz7D4pIiLDDDkYHKlmBgiroWc%2Fpc0%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "BORUSSIA DORTMUND 2024 2025 AWAY FOOTBALL SHIRT SOCCER JERSEY NEW #7 REYNA", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/NygAAeSwjFppkjCC/s-l1600.jpg" },
+      { store: "eBay DE", price: 31.0, shipping: 6.19, currency: "EUR", url: "https://www.ebay.de/itm/168891615439?_skw=Borussia+Dortmund+Ausw%C3%A4rtstrikot&hash=item2752b988cf%3Ag%3AiPIAAeSwZNNrCnu4&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "NEU BVB Trikot Auswärts Trikot 2024/25 Borussia Dortmund Herren XL Puma original", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/iPIAAeSwZNNrCnu4/s-l1600.jpg" },
     ],
   },
 {
@@ -25709,6 +25756,7 @@ const productsData = [
       { store: "eBay GB", price: 17.99, shipping: 3.65, currency: "GBP", url: "https://www.ebay.co.uk/itm/318830081776?_skw=Borussia+Dortmund+2021+home+shirt&hash=item4a3bc0f6f0%3Ag%3AX9gAAeSwHQBp4N0O&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Borussia Dortmund 2021/2022 Cup Home Football Shirt Puma BNWT Size XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/X9gAAeSwHQBp4N0O/s-l1600.jpg" },
       { store: "eBay ES", price: 69.87, shipping: 26.38, currency: "EUR", url: "https://www.ebay.es/itm/257761513571?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item3c03c89063%3Ag%3ACUcAAeSwwHBqtEUw&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGbi0dXJPIq5QwkyKO0C22it373DOMTnGD5I%2FcLcLpm%2FK0qADAiZDAzVZ%2BzLfXVoAUsB5nK761IFI8y3Ol%2FcSpruMGyCQ203xhTorqvQDjKtaWW0DIyMFGEdpU3Nc0XQ80OZT%2BqU12PGG4PltG%2FEmpq7nO4ZUs6MUB6q5%2B4UEpsZpOEGOFB3U3pqeoLYNq07VzHr9EFGjgjbQDXjxLIuT%2BrhDGVmMA9pd%2Frp7pQ5wzDBZPyd1NEZhSLfUp%2FXVMP4QtpxvLdnpXy5FKFc4%2FZVBkexXrrhs1gmMOk%2F27ulckoRiLZNVf20FOzb%2F3RQTny6FhE%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva local auténtica Puma Borussia Dortmund BVB 2021/22 2x XXL $140 NUEVA CON ETIQUETAS", inStock: false, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/CUcAAeSwwHBqtEUw/s-l1600.jpg" },
       { store: "eBay IT", price: 83.37, shipping: 28.5, currency: "EUR", url: "https://www.ebay.it/itm/155428854157?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item243048198d%3Ag%3AiV4AAOSwvnBj-7Tn&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l7i%2FV7LTyoE9f91qDayzzV5%2FUi7o7Y%2FU9z5ZCz7jni4jJMHOzzFPn8%2FI%2B5fASbA5LWUAhDmyG1Aa%2BFeiwb8a7Wpskaqai1aySSxMwRl0fvapPdcEzfb33lRUph3N4%2BaZRQXVl94EEo1AvOrSrrS5a6CmwyAM1Wh4U%2B9xd53oGrDmxJXSZwopbqo0CKhi4XW9vYDa6ic3bnyMWy%2BGlgwAQy%2BArDQLySMR6wp2MCulbxU5OtX3TVstV%2FHMx8KHf4F0UpeD66%2FU14nCOB33%2BJJK9DDvy%2BwCWQqvkmppMaeUnhu%2B%2FL%2FsKonlqRHK0DU6y0Jz4%3D&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma Borussia Dortmund BVB 21/22 Home Jersey Ufficiale Autentica $140 Uomo ", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/iV4AAOSwvnBj-7Tn/s-l1600.jpg" },
+      { store: "eBay DE", price: 39.0, shipping: 6.19, currency: "EUR", url: "https://www.ebay.de/itm/168891839469?_skw=Borussia+Dortmund+Heimtrikot&hash=item2752bcf3ed%3Ag%3AjmoAAeSwvctrCqDY&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "NEU BVB Trikot AUTHENTIC PROMO BVB Cup Heimtrikot 2021/22 Player Issue Herren XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/jmoAAeSwvctrCqDY/s-l1600.jpg" },
     ],
   },
 {
@@ -25723,6 +25771,7 @@ const productsData = [
     brand: "puma",
     offers: [
       { store: "eBay", price: 50.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/318753568217?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item4a373175d9%3Ag%3Aj7MAAeSwdK5qhZ4q&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGb7a8wAeOjyHnFAcRnS1JseKfNM1q9wSuSlm9zBiY2dGnYx2VkVvsbLtUkf5gwim2xK1sSELjIvP2NG80xoU6Wc4dsmb2GVtXWdxxerRPU1frqRaoTEHZ4FWdGPU3XWuQgYyviQkV5RIzAU3C0SO9wi%2B%2F7QK9Js5v%2BpOvgI%2Fsc5RusWMrzsTeTbnLrJN8xqtsf8SMf6rS%2FectkyTZWxGvv0qChxOxkdVK72M%2B8eUiVlo%2BKGgLWlrAIXFU0PDVgA5cv3f9JBRl1Flvp06AbcObpCy65sSX2mSn135LnTrnIxcDXUvxEs9vcAxc2lnTmJHb4%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA Borussia Dortmund Home Jersey 2024/25 Yellow Black Men’s Size S New", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/j7MAAeSwdK5qhZ4q/s-l1600.jpg" },
+      { store: "eBay DE", price: 69.0, shipping: 4.5, currency: "EUR", url: "https://www.ebay.de/itm/168542790810?_skw=Borussia+Dortmund+Heimtrikot&hash=item273deee49a%3Ag%3AKGAAAeSwl-1qWlnl&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lO5Hp7IfMSVVpac4LwT0%2B03P3O%2FR2RvYQ3qTWRSiBamqooA%2FHuDIvHIJZEKZ8awU3iPw%2FOQRzeYw5G%2Bm3QzvU9LJ4b07q9q7iu0eAEDCAXMn9Pzi9oY%2Fv3JDhtUybCWL3tdgDqRm2ZxyetwUvovdx9OTrIGkgeExs3DLNc2s3sG1dIuEnvs%2B5a9q%2BCtYRXwY%2Bu0BoOv02bvy6zQ95b2QoLi%2FIKl%2FXSwYcYP435SZyYjYRUy%2FilegsNPJX%2B6hWhv5MxKOVqQwotkxsVb%2BmrQi6bCA6GJviVGk85pyN4yhqBuUCg9jlJB0NFMJm%2FisJau1E%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA Borussia Dortmund Heimtrikot 2024/2025 Trikot Shirt Jersey Gr. XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/KGAAAeSwl-1qWlnl/s-l1600.jpg" },
     ],
   },
 {
@@ -28500,6 +28549,7 @@ const productsData = [
       { store: "FootStoreES", price: 74.54, shipping: 9.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=41895786307&a=3013769&m=65912", title: "Camiseta primera equipación AS Monaco 2024/25", inStock: false, sizes: ["S", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fb%2Fub351p33wasma13_______1__1.webp&feedId=89032&k=c1fd5654740766ffb84118eaafd988f451d8009e" },
       { store: "FootStoreFR", price: 73.87, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F351p33w-a13-maillot-domicile-as-monaco-2024-25-white-red", title: "Maillot Domicile AS Monaco 2024/25", inStock: false, sizes: ["S", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/u/b/ub351p33wasma13_______1__1.webp" },
       { store: "eBay ES", price: 39.0, shipping: 6.95, currency: "EUR", url: "https://www.ebay.es/itm/128150289826?_skw=AS+Monaco+home+soccer+jersey&hash=item1dd65a3da2%3Ag%3A9qwAAeSwSnVq2f3a&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta AS Monaco Home 2024/25 Kappa Talla S Nueva", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/9qwAAeSwSnVq2f3a/s-l1600.jpg" },
+      { store: "eBay FR", price: 68.3, shipping: 4.0, currency: "EUR", url: "https://www.ebay.fr/itm/157231369208?_skw=AS+Monaco+maillot+domicile&hash=item249bb84bf8%3Ag%3AoPkAAeSwt7Nol07d&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Monaco Domicile 2024-25", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/oPkAAeSwt7Nol07d/s-l1600.jpg" },
     ],
   },
 {
@@ -29030,6 +29080,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 90.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/397002185950?_skw=Paris+Saint-Germain+away+soccer+jersey&hash=item5c6f2c9cde%3Ag%3A9bUAAeSwmdposDy%7E&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Paris Saint Germain PSG 2001/02 Away Retro Soccer Jersey Nike Football Shirt M", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/9bUAAeSwmdposDy~/s-l1600.jpg" },
       { store: "eBay GB", price: 30.34, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/147510470897?_skw=Paris+Saint-Germain+2001+away+shirt&hash=item22584f28f1%3Ag%3Ap5IAAeSwMk1qgts5&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "PSG 2001-02 Away Football Shirt Ronaldinho 21 Size L", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/p5IAAeSwMk1qgts5/s-l1600.jpg" },
+      { store: "eBay FR", price: 33.21, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/820397776297?_skw=Paris+Saint-Germain+maillot+ext%C3%A9rieur&hash=itembf03849da9%3Ag%3AZPgAAeSwisNrByxn&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike PSG Paris Saint-Germain Maillot Extérieur 2001-2002 S gris/blanc Opel", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/ZPgAAeSwisNrByxn/s-l1600.jpg" },
     ],
   },
 {
@@ -29046,6 +29097,7 @@ const productsData = [
       { store: "eBay GB", price: 26.7, shipping: 3.38, currency: "GBP", url: "https://www.ebay.co.uk/itm/267620166011?_skw=Paris+Saint-Germain+2023+away+shirt&hash=item3e4f67a97b%3Ag%3AYuUAAeSwPmNp4jQ7&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nPbFDUiHrhVzAciWPpDzqvvRtaXA9F76kUodcIFOlIYNJv5DbrxCb%2BOTdMt8sXsi6CK2WQdWXcUd7dK8vyqMsTfxK2Q5865%2F3jZT9uGBlqxguD8oy8B%2BfSArdWSoue1lpXK6MV%2FwaZ56sxDE1Ws8zM60J65wJ9YgGHT8ExKEIxz%2F9UQkqj%2FFSJwfUnppFDLnM6Pfn%2FrQfc0C0u9gj6cK5XvwKKNoKFZJ8%2Feo7J7423CsvqX4BnvDA0cLuQLyM3NEdNMoepBI%2FrFF7SawPoZwaO7vmLY69Sv17gvz6DCHsIEdtdKJ0IS55urqJgEw4Qbeg%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Brand New Medium Nike Paris Saint-Germain away football shirt 2023/24 season.", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/YuUAAeSwPmNp4jQ7/s-l1600.jpg" },
       { store: "eBay IT", price: 97.89, shipping: 26.54, currency: "EUR", url: "https://www.ebay.it/itm/158298073901?_skw=Paris+Saint-Germain+away+soccer+jersey&hash=item24db4ceb2d%3Ag%3AZvUAAeSwvwJquEqV&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia Nike 23/24 PSG Paris Saint-Germain calcio calcio autentica away kit M", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/ZvUAAeSwvwJquEqV/s-l1600.jpg" },
       { store: "eBay", price: 69.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/227614585976?_skw=Paris+Saint-Germain+away+soccer+jersey&hash=item34fee2f478%3Ag%3AnzAAAeSwxjZq-ObX&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Jordan PSG Paris Saint-Germain 2023/24 Away Jersey Men Large White New NWT", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/nzAAAeSwxjZq-ObX/s-l1600.jpg" },
+      { store: "eBay FR", price: 26.7, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/366708606216?_skw=Paris+Saint-Germain+maillot+ext%C3%A9rieur&hash=item5561894508%3Ag%3AUBUAAeSwSEpqwS8M&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7m4FOsp3V6ZKlgNMgipDaafiGg6DFySr%2BAQgVGqWpobqcy79pdL7vKhHhupfY92MqtDb0J0TU1oMJhA%2BOSCKQZNBn1frPZaos7mUhcbfDTOtePiyeFGADF%2BffsTU%2FaydfJfzeMe092MywJPMPmdh9e%2FBqvH6WSXGYe9eFEg%2FjWOaAxp7JBUtvKYTNfI3I2RHlup2aZmTGO2Z%2Ft6WlyIbI9p5h%2F5AX4BpmNWn5SZsqdW5NJURgzl9swYdo4Q0tORa7Q3yUUVcuWRO0NJwqElY3gzvbsCC0TxJWOXUmrG0LGOzP0738GmEc29kiyMlQK7ENkSU8lqdEiplIKIuMqAl5g%2B&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike PSG maillot extérieur 2023-2024 RATS KHELIA 7 xxl manches courtes", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/UBUAAeSwSEpqwS8M/s-l1600.jpg" },
     ],
   },
 {
@@ -29130,6 +29182,7 @@ const productsData = [
     offers: [
       { store: "eBay ES", price: 48.06, shipping: 24.38, currency: "EUR", url: "https://www.ebay.es/itm/377326536557?_skw=Paris+Saint-Germain+home+soccer+jersey&hash=item57da6a076d%3Ag%3AsGYAAeSwWbdqTXzP&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local Nike 2018/19 Paris Saint-Germain PSG para hombre XL nueva", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/sGYAAeSwWbdqTXzP/s-l1600.jpg" },
       { store: "eBay GB", price: 50.0, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/257550579347?_skw=Paris+Saint-Germain+2018+home+shirt&hash=item3bf735f693%3Ag%3AD6kAAeSwK6xqJGdx&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike PSG 2018/19 Home Vaporknit Jersey S 894419", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/D6kAAeSwK6xqJGdx/s-l1600.jpg" },
+      { store: "eBay FR", price: 16.15, shipping: 0.0, currency: "EUR", url: "https://www.ebay.fr/itm/137958996343?_skw=Paris+Saint-Germain+maillot+domicile&hash=item201eff3977%3Ag%3ACGAAAeSwNARrBabh&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Paris Saint-Germain x Jordan Maillot Stadium Domicile 18/19 pour Homme", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/CGAAAeSwNARrBabh/s-l1600.jpg" },
     ],
   },
 {
@@ -29160,6 +29213,7 @@ const productsData = [
       { store: "eBay", price: 40.97, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/176998516789?_skw=Paris+Saint-Germain+home+soccer+jersey&hash=item2935ef0835%3Ag%3AG5IAAeSwWw9n-D9A&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Paris Saint Germain 22/23 PSG Home Stadium Soccer Jersey Medium DM1844 411", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/G5IAAeSwWw9n-D9A/s-l1600.jpg" },
       { store: "eBay ES", price: 32.04, shipping: 72.77, currency: "EUR", url: "https://www.ebay.es/itm/318221623470?_skw=Paris+Saint-Germain+home+soccer+jersey&hash=item4a177ca0ae%3Ag%3AM6YAAeSwiJ5p8ZYP&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGZe9%2FAQToO25pMWpGJtmnaYIXl%2FasManxo%2F4uG35Yu%2BwxgqLh3J9cIqgZC2l5G8UMMrbsQSm9DALxoXaxqetSSekyJ5oWU4IjtrNETEh5wFfjmAL%2FHQV26fg9llnnB%2BJnOFcdaTNDHROV80Q%2F1OVrbE826xN906g8%2Bvp9jDTkNqppwbkXsD0IqdprWdVtyos%2BrTO81SMZJUhEhSk6oTj8aW%2BhM1sRtH382ih3rtuoEfeUwSk2Dacj3un%2FPO403CmW8IESaFVHLveWPb%2Bi7OyEJPxKTLfm0DVbL6DOHIxLrB4LmUVhOX8eCBiIRheceHD%2BE%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta para hombre talla XL - Nike Paris Saint-Germain Stadium local 22/23.", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/M6YAAeSwiJ5p8ZYP/s-l1600.jpg" },
       { store: "eBay IT", price: 39.15, shipping: 21.87, currency: "EUR", url: "https://www.ebay.it/itm/147611909445?_skw=Paris+Saint-Germain+home+soccer+jersey&hash=item225e5afd45%3Ag%3A2qsAAOSw3ipnqmVz&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia Uomo Nike 2022/23 Paris Saint-Germain PSG Calcio Stadio Home XL NUOVA CON ETICHETTE", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/2qsAAOSw3ipnqmVz/s-l1600.jpg" },
+      { store: "eBay FR", price: 24.62, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/147541519182?_skw=Paris+Saint-Germain+maillot+domicile&hash=item225a28eb4e%3Ag%3AnvoAAeSwHQBqln2u&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Paris Saint-Germain Maillot domicile 2022-2023 manches courtes n°26 bleu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/nvoAAeSwHQBqln2u/s-l1600.jpg" },
     ],
   },
 {
@@ -29192,6 +29246,7 @@ const productsData = [
       { store: "eBay", price: 90.51, shipping: 19.8, currency: "USD", url: "https://www.ebay.com/itm/128069486117?_skw=Paris+Saint-Germain+home+soccer+jersey&hash=item1dd1894625%3Ag%3ABtEAAeSw2FFqoJcf&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGYnXRv6Lcgb%2BT2kFs6T9Trd2p1hrIX%2Bd9hVIQC83ybvdak9qDjbnCCYVFkWLIbFxU935bfCkZ5qTOhiEgQ12x3hBKqqiUPpRU75DamySvNoUoDGvpAG46a4r82l%2BMGqXPooIH3RycL22MFusfEKme0MeYF4XurTwQOdcTpbVWI51gQ0b5CNilgqjvS46xbUUoT4kGE4BWPCm0HWMuWN293DvgMezn9Mf67BleYb%2FJiPTZygvuz6Iu0ewLNY2AP7dV9I2YGqLLVwJMHIhv%2BOfPNlZC6psuoGjm62syWtrbvToSZElQUivYFcXF4FdtQ3A1o%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Paris Saint-Germain O.Dembélé #10 2024-25 Home Jersey L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/BtEAAeSw2FFqoJcf/s-l1600.jpg" },
       { store: "eBay ES", price: 58.74, shipping: 23.7, currency: "EUR", url: "https://www.ebay.es/itm/187153180022?_skw=Paris+Saint-Germain+home+soccer+jersey&hash=item2b9332e576%3Ag%3AVakAAeSwliRoAef1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol para hombre Nike Paris Saint-Germain 2024/25 partido local M", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/VakAAeSwliRoAef1/s-l1600.jpg" },
       { store: "eBay IT", price: 182.62, shipping: 28.49, currency: "EUR", url: "https://www.ebay.it/itm/820263487797?_skw=Paris+Saint-Germain+home+soccer+jersey&hash=itembefb838935%3Ag%3A7hwAAeSw6oFq2Q%7E9&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia Home Nuova con etichette PSG Paris Saint Germain Taglia L Autentica Dri-FIT ADV 2024/25", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/7hwAAeSw6oFq2Q~9/s-l1600.jpg" },
+      { store: "eBay FR", price: 21.5, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/820238192423?_skw=Paris+Saint-Germain+maillot+domicile&hash=itembefa018f27%3Ag%3AYWwAAeSwxYpqz2gU&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Paris Saint-Germain Maillot Domicile 2024-2025 Dri-FIT M Bleu/Rouge/Blanc", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/YWwAAeSwxYpqz2gU/s-l1600.jpg" },
     ],
   },
 {
@@ -29208,6 +29263,7 @@ const productsData = [
       { store: "eBay GB", price: 21.5, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/357532618111?_skw=Paris+Saint-Germain+2022+third+shirt&hash=item533e9acd7f%3Ag%3AMn4AAeSw8NhosGki&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Paris saint-Germain 2022/2023 Third Football Shirt. Size Large", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/Mn4AAeSw8NhosGki/s-l1600.jpg" },
       { store: "eBay ES", price: 58.26, shipping: 27.54, currency: "EUR", url: "https://www.ebay.es/itm/168202555072?_skw=Paris+Saint-Germain+third+soccer+jersey&hash=item2729a74ec0%3Ag%3ARToAAeSwwyNomkOE&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nueva con etiquetas Licencia Oficial PSG Paris Saint-Germain Tercera Camiseta 22/23 Para Hombre - Grande", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/RToAAeSwwyNomkOE/s-l1600.jpg" },
       { store: "eBay IT", price: 88.53, shipping: 28.46, currency: "EUR", url: "https://www.ebay.it/itm/276202813220?_skw=Paris+Saint-Germain+third+soccer+jersey&hash=item404ef87724%3Ag%3AIgwAAOSw4utlaTgJ&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Paris Saint-Germain 2022-2023 Stadium Third Jersey - Uomo Taglia L DN2716-101", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/IgwAAOSw4utlaTgJ/s-l1600.jpg" },
+      { store: "eBay FR", price: 41.26, shipping: 3.95, currency: "EUR", url: "https://www.ebay.fr/itm/355111490389?_skw=Paris+Saint-Germain+maillot+third&hash=item52ae4b5355%3Ag%3AfuMAAOSwdxBlLV2w&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Paris Saint-Germain third saison 22-23 flocage Messi", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/fuMAAOSwdxBlLV2w/s-l1600.jpg" },
     ],
   },
 {
@@ -29222,6 +29278,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 66.28, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/358500962856?_skw=Paris+Saint-Germain+third+soccer+jersey&hash=item5378529228%3Ag%3AWywAAeSwPN5p8Q8I&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Jordan Paris Saint-Germain  2024/25 Men’s Third Jersey Pink Sz Small New", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/WywAAeSwPN5p8Q8I/s-l1600.jpg" },
       { store: "eBay ES", price: 175.64, shipping: 32.98, currency: "EUR", url: "https://www.ebay.es/itm/157955446181?_skw=Paris+Saint-Germain+third+soccer+jersey&hash=item24c6e0d5a5%3Ag%3A65cAAeSwFbNp4kSh&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Tercera camiseta 2024/25 PSG #10 O. Dembele mediana Jordan Paris Saint-Germain tercera", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/65cAAeSwFbNp4kSh/s-l1600.jpg" },
+      { store: "eBay FR", price: 52.7, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/137923130384?_skw=Paris+Saint-Germain+maillot+third&hash=item201cdbf410%3Ag%3AiKYAAeSwg9xq9P-z&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Maillot PSG Third 2024-2025 Homme M Dembélé 10 rouge/bleu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/iKYAAeSwg9xq9P-z/s-l1600.jpg" },
     ],
   },
 {
@@ -36828,6 +36885,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay", price: 49.4, shipping: 14.0, currency: "USD", url: "https://www.ebay.com/itm/146725736222?_skw=Union+Berlin+home+soccer+jersey&hash=item2229890f1e%3Ag%3AFUAAAOSwxLZmI%7E-G&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Rare FC Union Berlin 2021-2022 Home Football Jersey Size S Adidas Mens Red", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/FUAAAOSwxLZmI~-G/s-l1600.jpg" },
+      { store: "eBay DE", price: 42.77, shipping: 16.57, currency: "EUR", url: "https://www.ebay.de/itm/327421643847?_skw=Union+Berlin+Heimtrikot&hash=item4c3bd9cc47%3Ag%3ASDQAAeSw9Hpq3N%7ES&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Union Berlin Home 2021/22 Fußball Trikot XL Neu mit Etikett", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/SDQAAeSw9Hpq3N~S/s-l1600.jpg" },
     ],
   },
 {
@@ -39068,6 +39126,7 @@ const productsData = [
     offers: [
       { store: "FootStoreES", price: 73.9, shipping: 9.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44852075390&a=3013769&m=65912", title: "Camisa de visitante VfB Stuttgart 1987/89", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fc%2Fo%2Fcopa-football-576-005-red-6a1048838a284-1.webp&feedId=89032&k=fe27f2c21f99d61620afbc683489c3857bd1d397" },
       { store: "FootStoreFR", price: 73.23, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F576-005-maillot-exterieur-vfb-stuttgart-1987-89-red", title: "Maillot Extérieur VfB Stuttgart 1987/89", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/c/o/copa-football-576-005-red-6a1048838a284-1.webp" },
+      { store: "eBay DE", price: 79.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/206271303310?_skw=VfB+Stuttgart+Ausw%C3%A4rtstrikot&hash=item3006ba4e8e%3Ag%3Aq8kAAeSwXCBqBDcy&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "COPA Retro Trikot VFB Stuttgart Auswärtstrikot 1987/89 red", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/q8kAAeSwXCBqBDcy/s-l1600.jpg" },
     ],
   },
 {
@@ -40928,6 +40987,7 @@ const productsData = [
     offers: [
       { store: "eBay ES", price: 175.88, shipping: 31.41, currency: "EUR", url: "https://www.ebay.es/itm/236850953762?_skw=Bayern+Munich+home+soccer+jersey&hash=item37256abe22%3Ag%3A1rkAAeSwYSBqG1cc&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol Bayern Munich 06/07 local Adidas Climacool para hombre grande 093910", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/1rkAAeSwYSBqG1cc/s-l1600.jpg" },
       { store: "eBay", price: 299.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/206479028741?_skw=Bayern+Munich+home+soccer+jersey&hash=item30131bf205%3Ag%3A9uwAAeSw0KxqeUA9&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bayern Munich 2006 2007 Schweinsteiger Home Football Jersey Adidas Shirt Soccer", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/9uwAAeSw0KxqeUA9/s-l1600.jpg" },
+      { store: "eBay DE", price: 42.78, shipping: 14.72, currency: "EUR", url: "https://www.ebay.de/itm/358778875850?_skw=Bayern+Munich+Heimtrikot&hash=item5388e32fca%3Ag%3AgL4AAeSwHA1qULAl&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bayern München 2006/07 Home Large Retro Fußball Trikot Vintage Trikot", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/gL4AAeSwHA1qULAl/s-l1600.jpg" },
     ],
   },
 {
@@ -42957,6 +43017,7 @@ const productsData = [
       { store: "eBay ES", price: 172.01, shipping: 31.84, currency: "EUR", url: "https://www.ebay.es/itm/158177710835?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item24d42052f3%3Ag%3AbUIAAOSwSEdnExPk&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta local Dortmund 2013/14 #17 Aubameyang 2XL Puma Fútbol Bundesliga BVB kit", inStock: false, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/bUIAAOSwSEdnExPk/s-l1600.jpg" },
       { store: "eBay ES", price: 64.5, shipping: 15.05, currency: "EUR", url: "https://www.ebay.es/itm/128023306537?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item1dcec8a129%3Ag%3AtBAAAeSw5TlqfJrB&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva de fútbol Puma local Borussia Dortmund 2013 2014 nueva con etiquetas", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/tBAAAeSw5TlqfJrB/s-l1600.jpg" },
       { store: "eBay", price: 70.0, shipping: 10.95, currency: "USD", url: "https://www.ebay.com/itm/227375328610?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item34f0a02d62%3Ag%3AcrsAAeSwgglqI9XL&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "NWT New Men's Puma 2013 Borussia Dortmund BVB Home Soccer Jersey Size Large", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/crsAAeSwgglqI9XL/s-l1600.jpg" },
+      { store: "eBay DE", price: 49.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/307210488102?_skw=Borussia+Dortmund+Heimtrikot&hash=item47872c0926%3Ag%3AeHUAAeSwqcpqv9op&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Heim Trikot BVB Borussia Dortmund 2013/2014 - Puma - Größe XL - Neu mit Tag", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/eHUAAeSwqcpqv9op/s-l1600.jpg" },
     ],
   },
 {
@@ -44096,6 +44157,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 36.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/336586725349?_skw=Hannover+96+home+soccer+jersey&hash=item4e5e21d7e5%3Ag%3AzDMAAeSwDe5qCKIB&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2019-20 Macron Men's Hannover 96 Soccer Home Jersey XXL 2XL Germany HSV", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/zDMAAeSwDe5qCKIB/s-l1600.jpg" },
       { store: "eBay ES", price: 50.69, shipping: 15.85, currency: "EUR", url: "https://www.ebay.es/itm/800161125812?_skw=Hannover+96+home+soccer+jersey&hash=itemba4d51d5b4%3Ag%3AOkwAAeSw5oRqKsbd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local 2019/20 Hannover 96 Macron Bundesliga talla 4XL", inStock: true, sizes: ["4XL"], imageUrl: "https://i.ebayimg.com/images/g/OkwAAeSw5oRqKsbd/s-l1600.jpg" },
+      { store: "eBay DE", price: 79.96, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/336079913864?_skw=Hannover+96+Heimtrikot&hash=item4e3fec8388%3Ag%3AV1cAAeSwdbJofXuY&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hannover 96  - Trikot - 2019/2020 - Heim - 3XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/V1cAAeSwdbJofXuY/s-l1600.jpg" },
     ],
   },
 {
@@ -44108,6 +44170,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 97.23, shipping: 24.82, currency: "EUR", url: "https://www.ebay.es/itm/187374271655?_skw=Hannover+96+home+soccer+jersey&hash=item2ba0607ca7%3Ag%3AD1cAAeSw94xoYSrn&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local Hannover 96 para hombre 2021 - Macron - 3XL", inStock: true, sizes: ["3XL"], imageUrl: "https://i.ebayimg.com/images/g/D1cAAeSw94xoYSrn/s-l1600.jpg" },
+      { store: "eBay DE", price: 51.33, shipping: 15.02, currency: "EUR", url: "https://www.ebay.de/itm/227620381398?_skw=Hannover+96+Heimtrikot&hash=item34ff3b62d6%3Ag%3ANwMAAeSwSAdq%7EcH6&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Brandneu Hannover 96 Home Fußball Shirt Trikot Macron 2020 2021 Größe M", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/NwMAAeSwSAdq~cH6/s-l1600.jpg" },
     ],
   },
 {
@@ -44481,6 +44544,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 16.77, shipping: 4.65, currency: "GBP", url: "https://www.ebay.co.uk/itm/177362465464?_skw=Huddersfield+Town+2024+home+shirt&hash=item294ba072b8%3Ag%3AO2gAAeSwGRBoq2Fq&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Huddersfield Town Home Shirt Mens Large 2024/25 Umbro  Blue White Terriers", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/O2gAAeSwGRBoq2Fq/s-l1600.jpg" },
       { store: "eBay ES", price: 43.16, shipping: 23.06, currency: "EUR", url: "https://www.ebay.es/itm/820048634981?_skw=Huddersfield+Town+home+soccer+jersey&hash=itembeeeb52465%3Ag%3AZkMAAeSwcZxqjnR1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva de fútbol americano local Umbro Huddersfield Town 2024/25 para hombre talla L nueva con etiquetas", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/ZkMAAeSwcZxqjnR1/s-l1600.jpg" },
+      { store: "eBay DE", price: 35.01, shipping: 14.46, currency: "EUR", url: "https://www.ebay.de/itm/137815633207?_skw=Huddersfield+Town+Heimtrikot&hash=item201673ad37%3Ag%3Ae54AAeSwY5lqw%7EqI&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Huddersfield Town 2024-25 Home Shirt Large Herren Koroma 10 Umbro Fußball Trikot", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/e54AAeSwY5lqw~qI/s-l1600.jpg" },
     ],
   },
 {
@@ -46468,6 +46532,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 52.7, shipping: 2.7, currency: "GBP", url: "https://www.ebay.co.uk/itm/197679338469?_skw=Leicester+City+2016+away+shirt&hash=item2e069b53e5%3Ag%3ALhsAAOSwAyNfcgHY&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "LEICESTER CITY AWAY SHIRT 2016/17,OFFICIAL PUMA,MEDIUM,BNWT", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/LhsAAOSwAyNfcgHY/s-l1600.jpg" },
       { store: "eBay ES", price: 54.01, shipping: 29.33, currency: "EUR", url: "https://www.ebay.es/itm/174526983185?_skw=Leicester+City+away+soccer+jersey&hash=item28a29e6c11%3Ag%3A%7EEQAAOSwq1FfuAlu&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "LEICESTER CITY 2016/17 (XL,S) VISITANTE CAMISETA ROJA PUMA S/S DE FÚTBOL CAMISETA DE FÚTBOL NUEVA", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/~EQAAOSwq1FfuAlu/s-l1600.jpg" },
+      { store: "eBay FR", price: 30.86, shipping: 5.0, currency: "EUR", url: "https://www.ebay.fr/itm/133974764892?_skw=Leicester+City+maillot+ext%C3%A9rieur&hash=item1f3184ad5c%3Ag%3AEakAAOSwNyxhx4eA&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA Leicester City Maillot Exterieur 2016/2017  Homme", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/EakAAOSwNyxhx4eA/s-l1600.jpg" },
     ],
   },
 {
@@ -46507,6 +46572,7 @@ const productsData = [
       { store: "eBay GB", price: 24.5, shipping: 3.49, currency: "GBP", url: "https://www.ebay.co.uk/itm/168694005003?_skw=Leicester+City+2022+away+shirt&hash=item2746f23d0b%3Ag%3A8zEAAeSw3c5qqw1k&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Leicester City Football Shirt Black Away 2022/23 Mens Size M VGC Foxes", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/8zEAAeSw3c5qqw1k/s-l1600.jpg" },
       { store: "eBay ES", price: 48.65, shipping: 24.19, currency: "EUR", url: "https://www.ebay.es/itm/257480617902?_skw=Leicester+City+away+soccer+jersey&hash=item3bf30a6fae%3Ag%3A5foAAeSwx-Bp8Ww7&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol visitante Inglaterra Leicester City 2022/2023 talla M", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/5foAAeSwx-Bp8Ww7/s-l1600.jpg" },
       { store: "eBay", price: 55.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/257849483084?_skw=Leicester+City+away+soccer+jersey&hash=item3c0906df4c%3Ag%3AMTQAAeSw5-Nq9h1l&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Leicester City 2022/2023 England Away Soccer Jersey Size M", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/MTQAAeSw5-Nq9h1l/s-l1600.jpg" },
+      { store: "eBay DE", price: 49.04, shipping: 15.41, currency: "EUR", url: "https://www.ebay.de/itm/286832491099?_skw=Leicester+City+Ausw%C3%A4rtstrikot&hash=item42c88c7a5b%3Ag%3AjkAAAeSwqNloz9Zx&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Leicester City Away Shirt Herren - LCFC 22/23 Fußball Trikot - alle Größen", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/jkAAAeSwqNloz9Zx/s-l1600.jpg" },
     ],
   },
 {
@@ -46520,6 +46586,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 71.41, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/128061947493?_skw=Leicester+City+2024+away+shirt&hash=item1dd1163e65%3Ag%3A2C4AAeSwdK5qmvhU&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGY4fpdSKCbzLNxXX2lFSHrJFl4NtyK3Je75qQVktJjRZOdKpthwzWTV19lLCVgHjug7YTFbfus5fKExFHyjcu0e8JvQAwpbaszM%2Fxlp1zm9RC4wcfSA063M3ukdsb9OMa4L9pEn6UFrAjynmPrxIMikh2oVMKxuy4j%2FNPZ1b1%2BK4nJZX2WCxA%2BWJRz9BeolCkCf3vqOnE8qkEjg5R3U%2BdvGvCXD5oZBgG4CfChTorp7NVHHbg3BwwIn7LW%2BjTaD6D8v25hTPk40qeHcJk8bspy4oEOX%2BUZFXFH%2BfwSMnIEC5NQQJdACGDLKWJoEkLM98yU%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Leicester City 2024/25 Adidas Away Football Shirt Jamie Vardy 9 Mens Large BNWT", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/2C4AAeSwdK5qmvhU/s-l1600.jpg" },
       { store: "eBay ES", price: 64.83, shipping: 17.69, currency: "EUR", url: "https://www.ebay.es/itm/206042285068?_skw=Leicester+City+away+soccer+jersey&hash=item2ff913c40c%3Ag%3ABgcAAeSwW1Vpf5z1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva de fútbol visitante Leicester City Adidas EFL 2024-2025 para hombre talla extra grande", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/BgcAAeSwW1Vpf5z1/s-l1600.jpg" },
+      { store: "eBay DE", price: 40.16, shipping: 11.13, currency: "EUR", url: "https://www.ebay.de/itm/860089279248?_skw=Leicester+City+Ausw%C3%A4rtstrikot&hash=itemc84150e310%3Ag%3A3foAAeSwmOtq4MT5&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Leicester City Away Shirt 24/25 XXL Schwarz Fußball Trikot Neu mit Etikett", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/3foAAeSwmOtq4MT5/s-l1600.jpg" },
     ],
   },
 {
@@ -46621,6 +46688,7 @@ const productsData = [
       { store: "eBay GB", price: 42.3, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/406153380093?_skw=Leicester+City+2017+home+shirt&hash=item5e90a0c0fd%3Ag%3AXFMAAeSwZB1oqFoj&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "LEICESTER CITY 2017/2018 HOME FOOTBALL SHIRT - SMALL", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/XFMAAeSwZB1oqFoj/s-l1600.jpg" },
       { store: "eBay ES", price: 50.04, shipping: 15.11, currency: "EUR", url: "https://www.ebay.es/itm/168423717745?_skw=Leicester+City+home+soccer+jersey&hash=item2736d5fb71%3Ag%3Ail8AAOSwfYli7AMY&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FUTBOL LOCAL LEICESTER CITY 2017/2018 PUMA TALLA M ADULTO", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/il8AAOSwfYli7AMY/s-l1600.jpg" },
       { store: "eBay IT", price: 59.95, shipping: 26.67, currency: "EUR", url: "https://www.ebay.it/itm/257254118648?_skw=Leicester+City+home+soccer+jersey&hash=item3be58a54f8%3Ag%3AfFQAAeSwOkdpOlLZ&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia calcio Leicester City 2017/2018 Inghilterra Home taglia M", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/fFQAAeSwOkdpOlLZ/s-l1600.jpg" },
+      { store: "eBay DE", price: 42.73, shipping: 14.72, currency: "EUR", url: "https://www.ebay.de/itm/137857575829?_skw=Leicester+City+Heimtrikot&hash=item2018f3ab95%3Ag%3Aot0AAeSwHvBq1lCS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Leicester City 2017-18 Home Shirt MAGUIRE 15 2XL Herren Puma Fußball Trikot", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/ot0AAeSwHvBq1lCS/s-l1600.jpg" },
     ],
   },
 {
@@ -47915,6 +47983,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 25.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/166520183394?_skw=Norwich+City+home+soccer+jersey&hash=item26c5605a62%3Ag%3Aa0oAAOSwXINlifC0&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Norwich City Joma Soccer Jersey Home Kit 2021-22 English Premier League YM (10Y)", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/a0oAAOSwXINlifC0/s-l1600.jpg" },
       { store: "eBay GB", price: 24.98, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/377345196018?_skw=Norwich+City+2021+home+shirt&hash=item57db86bff2%3Ag%3ARMsAAeSwLQFqV8R9&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Joma Norwich City FC 2021/22 Home Shirt Top Football Jersey Size 5XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/RMsAAeSwLQFqV8R9/s-l1600.jpg" },
+      { store: "eBay DE", price: 26.52, shipping: 14.17, currency: "EUR", url: "https://www.ebay.de/itm/206734582255?_skw=Norwich+City+Heimtrikot&hash=item30225761ef%3Ag%3A220AAeSwKexq0jb6&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Joma Norwich City FC 2021-2022 Home Trikot Shirt Herren Gr. 5XL # B1", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/220AAeSwKexq0jb6/s-l1600.jpg" },
     ],
   },
 {
@@ -49036,6 +49105,7 @@ const productsData = [
       { store: "eBay", price: 199.0, shipping: 9.99, currency: "USD", url: "https://www.ebay.com/itm/157955446310?_skw=Paris+Saint-Germain+away+soccer+jersey&hash=item24c6e0d626%3Ag%3AXS0AAeSwe5tp4lyI&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2024/25 PSG Away Jersey #10 O. Dembele Medium Nike Paris Saint-Germain 3rd UCL", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/XS0AAeSwe5tp4lyI/s-l1600.jpg" },
       { store: "eBay GB", price: 83.9, shipping: 3.38, currency: "GBP", url: "https://www.ebay.co.uk/itm/168627745037?_skw=Paris+Saint-Germain+2024+away+shirt&hash=item2742ff310d%3Ag%3A1DAAAeSwv9NqhtSG&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "PSG Paris Saint-Germain 2024/25 Away Shirt O.Dembélé #10 Red/Blue Nike Size L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/1DAAAeSwv9NqhtSG/s-l1600.jpg" },
       { store: "eBay ES", price: 64.68, shipping: 24.72, currency: "EUR", url: "https://www.ebay.es/itm/820253748709?_skw=Paris+Saint-Germain+away+soccer+jersey&hash=itembefaeeede5%3Ag%3AHNgAAeSwsaNq1Xbo&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva para hombre Nike Paris Saint Germain PSG visitante 2024-25 Stadium XL NUEVA CON ETIQUETAS", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/HNgAAeSwsaNq1Xbo/s-l1600.jpg" },
+      { store: "eBay FR", price: 28.68, shipping: 0.0, currency: "EUR", url: "https://www.ebay.fr/itm/800916123492?_skw=Paris+Saint-Germain+maillot+ext%C3%A9rieur&hash=itemba7a522f64%3Ag%3A-toAAeSwm95q-GIs&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7mH3O%2Ba7b89%2FLppXqHILBR3asreH4ZBQhFkE24vA3msetecRoDmIkV%2BiqgIiWVVQlOfmGhsky8d%2FYvIZuB076ULquR%2BPe052S1FOkQnQMCkNiK3uN7G8dEPyouw%2BhwJBcwLwQOvzt0v3rM7oAwP7t3S27vrr4NNO6%2FgrN6CJzVy%2F1o1p0fwPa7rwV5eORDUhqkGybBS%2BezBTdmXgxSucO1cN6zpXfUhrfaGoK9G9%2FwLIddaYEkfNrH%2FItMwK3p3sFTlqjCGrTEgYfZzvs4lDZ%2FFA0wMEX9NxfujXzsi4JgV1hNjAnQKg3WN92NSWVgEIzkS4KgMye8YwsjrRUxJ9LkU&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot PSG Extérieur 2024-2025 x Nike Officiel Neuf avec Étiquette M L XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/-toAAeSwm95q-GIs/s-l1600.jpg" },
     ],
   },
 {
@@ -50607,6 +50677,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 59.99, shipping: 3.99, currency: "GBP", url: "https://www.ebay.co.uk/itm/168688511746?_skw=Southampton+2017+away+shirt&hash=item27469e6b02%3Ag%3Acg0AAeSw6LpqqA7u&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "SOUTHAMPTON 2017/18 Away Shirt #17 VIRGIL Medium Authentic Jersey", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/cg0AAeSw6LpqqA7u/s-l1600.jpg" },
       { store: "eBay ES", price: 75.62, shipping: 30.03, currency: "EUR", url: "https://www.ebay.es/itm/184494818794?_skw=Southampton+away+soccer+jersey&hash=item2af4bf85ea%3Ag%3Aq8cAAOSwOTZfjXQx&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FUTBOL SOUTHAMPTON 2017/18 (L) VISITANTE NEGRA/TURQUESA UNDER ARMOUR", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/q8cAAOSwOTZfjXQx/s-l1600.jpg" },
+      { store: "eBay FR", price: 73.5, shipping: 0.0, currency: "EUR", url: "https://www.ebay.fr/itm/206542241619?_skw=Southampton+maillot+ext%C3%A9rieur&hash=item3016e07f53%3Ag%3APUwAAeSw25hqnvfT&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "⚽ MAILLOT SOUTHAMPTON FC AWAY 2017 2018  LARGE GABBIADINI 🏴󠁧󠁢󠁥󠁮󠁧󠁿", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/PUwAAeSw25hqnvfT/s-l1600.jpg" },
     ],
   },
 {
@@ -50633,6 +50704,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 103.4, shipping: 16.2, currency: "EUR", url: "https://www.ebay.es/itm/297425940437?_skw=Southampton+away+soccer+jersey&hash=item453ff7afd5%3Ag%3AYDUAAeSwYHpoVK-%7E&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kb%2B8PQ5GGQiloMQgFuFRhnKIqRRqH0FwMpygiaBG7nRKZQwZSVhAPYxnScfflcuxoTGhkRPtxpXkE47%2F7b0ptM2DIwdqmKxpy1oj87Ydqs2uLNQ2Fepkl7kmctnL8ljQ7UiiNawyUccvU4INZ2tFJKMKyLVgGZ0%2BErJE0gyImtn6Zq%2F3iA%2FmKN%2BKYWsQ%2BFcWRUjoHQtZLzqWfqGzIg5kOjI%2BnYVshdwwpx2NYYulEBPM%2BW%2B4QZn9kFzYYMgfr3MkKEYuGu9RzHUkFk68Y2UHT8A8aiwgbxjjNOcgORhqjOjbNYiZH9xYTXU9MJUOIeFhM%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Southampton 20/21 Pro Away Jersey  [Large] [No Sponsor]", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/YDUAAeSwYHpoVK-~/s-l1600.jpg" },
+      { store: "eBay DE", price: 35.64, shipping: 10.98, currency: "EUR", url: "https://www.ebay.de/itm/117271949943?_skw=Southampton+Ausw%C3%A4rtstrikot&hash=item1b4df3f277%3Ag%3A6i8AAOSwGidjDgkP&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lZtJNyo8pE6q7W8eyp%2B8dW1vjOvdunUK%2BvPMYm54cMsIYk0pFRFntj5WkuMxpV%2FBGYTvyBfpKIJEJvDtrwQfyF3b0yV2RhnRl3mtne78rglQTceIbLQlX9Xl8CrSDT9ARi%2BxXwrwbLwTUdEYgsrx1ENKmAvGVXcJMQbpfppLFgZpXxAOSC9bvXaQi8nYMDUv9FTja45RbKVRw9tDe6jVWICWjpahD3vJg7%2BCYJRRnMOV9iNRf5OtquORQ0rBrEJeBLG4H%2FhKlKoCTIrpH4fjW1KSZrGhx3XtFsp6U1TUB2GW3fcSbkmxOHU6llAGWea3M%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Southampton Fußball Trikot Under Armour Medium Away Kit Trikot 2020 2021 V95", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/6i8AAOSwGidjDgkP/s-l1600.jpg" },
     ],
   },
 {
@@ -50647,6 +50719,7 @@ const productsData = [
       { store: "eBay GB", price: 31.89, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/147434514523?_skw=Southampton+2022+away+shirt&hash=item2253c8285b%3Ag%3AHswAAeSwEM5qVVz3&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "SOUTHAMPTON FC 2022-23 HUMMEL AWAY SHIRT size medium mens BNWOT rare retro", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/HswAAeSwEM5qVVz3/s-l1600.jpg" },
       { store: "eBay ES", price: 59.46, shipping: 23.63, currency: "EUR", url: "https://www.ebay.es/itm/800769312148?_skw=Southampton+away+soccer+jersey&hash=itemba71920594%3Ag%3A%7EBgAAeSwuhVp%7EPrJ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lo%2FmVOuYEnMBdm3aLiQlgl%2BQj34Jg%2FT5vCTFuxk3buyy9dALqhWVBOCUwzNxQUANezw8aSv%2FW5YBjTHqYgyFvdaLe34xPHsPIYy9wUMyQrRvyMwKdUELxrS%2FOfnDmBRhMSDmOLAWu%2BRsls7cbLPdljbB5mMJ4qoCIKM7%2FhGJPtSrYboo3y5Ene5FrVoWdfGC1Iq8Wjua8%2FwXlAK1tRgN4r5D3OxJLc%2FAizijy7I8fnP%2B3xIY%2FUoavMCobUvwIcO9nC4g35QN93zxZYUYYQ2JsCSE4BnblzYO06%2BIN%2BIYVkXJrmC0s9I%2BhIBL6Usv%2BDMwU%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol Southampton FC 2022-23 visitante Hummel para hombre verde azulado onda EE. UU. S", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/~BgAAeSwuhVp~PrJ/s-l1600.jpg" },
       { store: "eBay", price: 40.0, shipping: 7.0, currency: "USD", url: "https://www.ebay.com/itm/800889709262?_skw=Southampton+away+soccer+jersey&hash=itemba78bf22ce%3Ag%3AweIAAeSwcQxrBpMJ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mjSwc7HUvJufnV7ap75bdAWm6PTNfBHwx6ZisabTvvMwgsN9801HHNt%2B13VexyCpst91YBEwIpkrMya3PPEb2UFLYRVP93qYAzHaNH8Bdn8uokI3gtLn5VP6Z5SEa8F6bFPufsK0%2FGhoQixlWsZT3HRRrIFRxrCM1sBMjlVNjYGbYOw0T%2BKA1DQkZnOnjsvc5SFtrvIy8gH59qW7%2F%2Bqq2ynNKd2IERoI6TqG6FVjVBnS7wQ8R5K7%2F43PTq8Z5VHvzRNXbkWdnOUAFwLxx8y9YgqKucPakmGVnMSI7s4v91l6d7o95%2FxaOPZnN54n7Kq44%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Southampton FC 2022-23 Away Shirt Hummel Mens Teal Wave Soccer Jersey S", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/weIAAeSwcQxrBpMJ/s-l1600.jpg" },
+      { store: "eBay DE", price: 42.78, shipping: 11.23, currency: "EUR", url: "https://www.ebay.de/itm/175697843814?_skw=Southampton+Ausw%C3%A4rtstrikot&hash=item28e8685666%3Ag%3AFp0AAOSwL8ZkE18w&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "SOUTHAMPTON Fußballtrikot Größe 3XL 2022-23 Away Fußball Trikot", inStock: true, sizes: ["3XL"], imageUrl: "https://i.ebayimg.com/images/g/Fp0AAOSwL8ZkE18w/s-l1600.jpg" },
     ],
   },
 {
@@ -50724,6 +50797,7 @@ const productsData = [
       { store: "eBay", price: 54.14, shipping: 19.0, currency: "USD", url: "https://www.ebay.com/itm/188489268311?_skw=Southampton+home+soccer+jersey&hash=item2be2d5fc57%3Ag%3ARPkAAOSw5SphaqTX&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "5/5 Southampton adults XXL 2012 home MINT football shirt jersey trikot soccer", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/RPkAAOSw5SphaqTX/s-l1600.jpg" },
       { store: "eBay GB", price: 42.3, shipping: 2.7, currency: "GBP", url: "https://www.ebay.co.uk/itm/306022742164?_skw=Southampton+2012+home+shirt&hash=item4740607894%3Ag%3AvWsAAOSw1ZxmVVee&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Original Southampton Home Shirt 2012 / 2013 BNWT", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/vWsAAOSw1ZxmVVee/s-l1600.jpg" },
       { store: "eBay ES", price: 30.75, shipping: 11.83, currency: "EUR", url: "https://www.ebay.es/itm/168860877239?_skw=Southampton+home+soccer+jersey&hash=item2750e481b7%3Ag%3AuHUAAOSw8zNjfgRZ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lKRtBVMoItweHRBDZ96Vhp1W0r%2FE3chipfL0wwBP7FGaWRBs9iiaCYd4XhhtNqV76ed5BOHekodFcrNr4f%2FujwCd1H0kjZwPvvfMT8cIZOvXeo6YOAZjXbyYXco8Fsrz%2B--AIGHMHxrM735GnSbIYS%2BErfeznrT%2BXTZ2uWgaWPVjxyHGwgQU25HWFXmCu%2BXbr3KlTJGgEa90v3E5JjDg%2Bn%2FY2yFMbhnd6T7Z5mdp3ptIG%2FHSHwCQkU3j%2Bfx0JhZenGqmbq1xPJP3gAYF9q4KpEtcm1cpqVWNzcLZYZbDGsQAaQT%2FXWJR74%2Fti8NMcwZgE%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FUTBOL SOUTHAMPTON 2012/2013 LOCAL UMBRO TALLA XL ADULTO", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/uHUAAOSw8zNjfgRZ/s-l1600.jpg" },
+      { store: "eBay DE", price: 54.54, shipping: 11.64, currency: "EUR", url: "https://www.ebay.de/itm/227211830077?_skw=Southampton+Heimtrikot&hash=item34e6e1633d%3Ag%3AHyUAAeSwQ8xpi5IM&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Southampton Heimtrikot 2012/13 Lallana #20 Umbro PL Trikot neu mit Etikett Herren 2XL", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/HyUAAeSwQ8xpi5IM/s-l1600.jpg" },
     ],
   },
 {
@@ -50781,6 +50855,7 @@ const productsData = [
       { store: "eBay GB", price: 45.31, shipping: 13.6, currency: "GBP", url: "https://www.ebay.co.uk/itm/287266708074?_skw=Southampton+2018+home+shirt&hash=item42e26e1a6a%3Ag%3Ah0QAAeSwDWtp2qqk&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGZqWYuuOV44WL9nC8p2vsZsGMCvQ759HwfGD053q4OHu%2BAJlb9sS1Meyoj1r%2BwNUG61xNoH5xk8qM4GuCxcjzCVxgu4wN25Ov2pAtFITL85%2B9pcRx7T0SWH6jZvYDcNcTw9fYJszHmYHFXZyGNJMvG13A1BQTkbiY8AUe4i%2F7SMd1mIGvk6wsGnyZedmop3cSP8rruvVmkxYuUUq6JI8ysMMPFajYvA257AsrJW4R%2FRejW7ZfOwPAc7%2B6k9E8m5VsbFHXCnYwf6%2B2kGHJMOH9MQFq0IVu1Rjm1FivFDCTk%2FQPNeOoNc9PtFUEOfrjKewO0%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Southampton FC 2018 2019 Home Under Armour Football Jersey Soccer Shirt Size L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/h0QAAeSwDWtp2qqk/s-l1600.jpg" },
       { store: "eBay ES", price: 48.62, shipping: 23.38, currency: "EUR", url: "https://www.ebay.es/itm/146718130034?_skw=Southampton+home+soccer+jersey&hash=item222914ff72%3Ag%3AE7MAAeSwY79oeok1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA SOUTHAMPTON UNDER ARMOUR 2018/2019 LOCAL XL HOMBRE ", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/E7MAAeSwY79oeok1/s-l1600.jpg" },
       { store: "eBay", price: 27.79, shipping: 13.38, currency: "USD", url: "https://www.ebay.com/itm/168860873424?_skw=Southampton+home+soccer+jersey&hash=item2750e472d0%3Ag%3A368AAOSwAxZjalfq&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "SOUTHAMPTON 2018 2019 HOME FOOTBALL SHIRT UNDER ARMOUR SIZE XXL ADULT", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/368AAOSwAxZjalfq/s-l1600.jpg" },
+      { store: "eBay DE", price: 35.65, shipping: 10.98, currency: "EUR", url: "https://www.ebay.de/itm/186450319681?_skw=Southampton+Heimtrikot&hash=item2b694e1941%3Ag%3AV1YAAOSwpaxe6CJy&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Medium Southampton 2018-19 Fußball Trikot Home Football Shirt", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/V1YAAOSwpaxe6CJy/s-l1600.jpg" },
     ],
   },
 {
@@ -50794,6 +50869,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 37.1, shipping: 3.38, currency: "GBP", url: "https://www.ebay.co.uk/itm/377296622776?_skw=Southampton+2019+home+shirt&hash=item57d8a194b8%3Ag%3ARM0AAeSwfFdo1qTi&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGYN8if%2FsLPULC3m%2BTYLShQ815a%2Fhl4fdNEOyaRXfu6FQersMkMENJNx3ikF9LcPvcVNKRcQiHRNAgPwf8RbwPKA20NU1Bo4n7R1RkG6LP4kLirHS3sKOWKfHksrAHa00ZUV40wN%2BgWdFVsitW8NqK6JQKvkwqMuvu5vthTkrDiahqclXQq0Oegxd6%2BKo9M%2F70x%2BhcXI6yf4m%2FnewGc9nLQFvAOF0VAUF7NfrdTdQDpKXP0%2F28KWUWJnqq3AYSl8SavxlhMFhE93rhUaQKTyEt9mG6l9YlrRzsmPel%2Fbbak1G0W32p2PeQHSYTbiowMkV6c%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Southampton FC 2019/20 Home Shirt XXL Mens Under Armour Football Jersey", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/RM0AAeSwfFdo1qTi/s-l1600.jpg" },
       { store: "eBay ES", price: 46.91, shipping: 25.75, currency: "EUR", url: "https://www.ebay.es/itm/177398464179?_skw=Southampton+home+soccer+jersey&hash=item294dc5beb3%3Ag%3AOpkAAeSw9sFouKTE&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local FC Southampton 2019-2020 Under Armour para hombre M", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/OpkAAeSw9sFouKTE/s-l1600.jpg" },
+      { store: "eBay DE", price: 71.29, shipping: 15.7, currency: "EUR", url: "https://www.ebay.de/itm/257510614747?_skw=Southampton+Heimtrikot&hash=item3bf4d426db%3Ag%3ATmwAAeSwFd5qCa%7E2&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Brandneu mit Etikett Southampton Fußballtrikot Trikot 2019/20 Heim Large neu", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/TmwAAeSwFd5qCa~2/s-l1600.jpg" },
     ],
   },
 {
@@ -50807,6 +50883,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 65.0, shipping: 9.99, currency: "USD", url: "https://www.ebay.com/itm/158185202695?_skw=Southampton+home+soccer+jersey&hash=item24d492a407%3Ag%3Ap48AAOSwE-JmR3yZ&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2020/21 Southampton Home Jersey #19 Minamino 4XL Under Armour Soccer EPL kit", inStock: true, sizes: ["4XL"], imageUrl: "https://i.ebayimg.com/images/g/p48AAOSwE-JmR3yZ/s-l1600.jpg" },
       { store: "eBay GB", price: 42.3, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/397419207835?_skw=Southampton+2020+home+shirt&hash=item5c8807dc9b%3Ag%3ASLYAAeSwlitpST5Q&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Southampton FC Football Home Shirt 2020/21 Large  Rare Sponsor No Logo Edition", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/SLYAAeSwlitpST5Q/s-l1600.jpg" },
+      { store: "eBay DE", price: 31.43, shipping: 5.99, currency: "EUR", url: "https://www.ebay.de/itm/296001394334?_skw=Southampton+Heimtrikot&hash=item44eb0ed69e%3Ag%3As1YAAOSwd4plNV6%7E&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Under Armour Trikot Southampton FC, Home Heim rot weiß 2020 2021 Gr M NEU OVP", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/s1YAAOSwd4plNV6~/s-l1600.jpg" },
     ],
   },
 {
@@ -51416,6 +51493,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 97.06, shipping: 22.76, currency: "USD", url: "https://www.ebay.com/itm/187340263549?_skw=FC+St.+Pauli+home+soccer+jersey&hash=item2b9e59907d%3Ag%3A7FcAAeSwbqJoTvwK&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "St Pauli FC 2017-2018 Home Under Armour Bundesliga Germany football shirt", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/7FcAAeSwbqJoTvwK/s-l1600.jpg" },
       { store: "eBay GB", price: 37.83, shipping: 5.15, currency: "GBP", url: "https://www.ebay.co.uk/itm/146537051225?_skw=FC+St.+Pauli+2017+home+shirt&hash=item221e49f459%3Ag%3AkbAAAeSwKq1oBjSK&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Genuine Rare BNWT St Pauli 2017-18 Home Shirt Size Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/kbAAAeSwKq1oBjSK/s-l1600.jpg" },
+      { store: "eBay DE", price: 41.36, shipping: 14.26, currency: "EUR", url: "https://www.ebay.de/itm/237156033364?_skw=FC+St.+Pauli+Heimtrikot&hash=item373799e354%3Ag%3ASkoAAeSwY1hq52dh&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC St Pauli Under Armour selten neu mit Etikett St Pauli 2017-18 Heimtrikot Trikot Größe Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/SkoAAeSwY1hq52dh/s-l1600.jpg" },
     ],
   },
 {
@@ -52552,6 +52630,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 33.98, shipping: 3.38, currency: "GBP", url: "https://www.ebay.co.uk/itm/366568776290?_skw=Watford+2019+home+shirt&hash=item555933a262%3Ag%3AT9kAAeSw-jBpZSoC&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "WATFORD FC - 2019/2020  - HOME FOOTBALL SHIRT - XL - ADIDAS  - Ex ", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/T9kAAeSw-jBpZSoC/s-l1600.jpg" },
       { store: "eBay ES", price: 46.45, shipping: 22.11, currency: "EUR", url: "https://www.ebay.es/itm/227345483760?_skw=Watford+home+soccer+jersey&hash=item34eed8c7f0%3Ag%3AzXcAAeSweQNqB1uV&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "NUEVO CON ETIQUETAS WATFORD FC 2019/20 M Home Adidas Camiseta de Fútbol Camiseta de Fútbol Kit Hornets", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/zXcAAeSweQNqB1uV/s-l1600.jpg" },
+      { store: "eBay DE", price: 57.03, shipping: 11.72, currency: "EUR", url: "https://www.ebay.de/itm/117515990217?_skw=Watford+Heimtrikot&hash=item1b5c7fb4c9%3Ag%3Ai5EAAeSw5HJq9HJ8&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Watford Fußball Trikot Adidas XL Home Kit The Hornets Trikot 2019 2020 Y90", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/i5EAAeSw5HJq9HJ8/s-l1600.jpg" },
     ],
   },
 {
@@ -52567,6 +52646,8 @@ const productsData = [
       { store: "eBay GB", price: 21.5, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/206531710969?_skw=Watford+2020+home+shirt&hash=item30163fcff9%3Ag%3AtSMAAeSw%7EgJql83M&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Watford FC 2020/21 Home Shirt XL BNWT Fits a Medium Well ", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/tSMAAeSw~gJql83M/s-l1600.jpg" },
       { store: "eBay ES", price: 50.01, shipping: 15.11, currency: "EUR", url: "https://www.ebay.es/itm/158226640236?_skw=Watford+home+soccer+jersey&hash=item24d70aed6c%3Ag%3Au%7EwAAOSwqt9lKtFZ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n3v%2FglSJQ5cCmwmqhY2KpHnG3E76alIjBG2p10%2FpIatg081IT%2Bxjxjvn86uOcnCZVhHEoO6uj1T5h0U0PvPxbNy%2F81nhL67kSBPatKZXv6EjAJ1av4eATpOeeKfCr6HIO3jO8pnr2f09zHK83HMF6Vyl%2FFnOPSbhi0WEI4TJOhG1LbWFBdiaOH%2FJ%2F7G9qvx0HVNJAVFaBke0tl0a7yakS1UJNSY%2Bs0Ru9fl7Zx5xb12Hhr7m--HOwlGLUgNW%2FJgX9Jkw%2B8yLghJw5Jd0HoMiej%2FvOQIILhYC2rOjFKjj3ladpBvzCnF%2BlU5p5H%2FGia8Mc%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FUTBOL LOCAL WATFORD INGLATERRA 2020 2021 KELME TALLA S ADULTO P", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/u~wAAOSwqt9lKtFZ/s-l1600.jpg" },
       { store: "eBay IT", price: 63.21, shipping: 25.46, currency: "EUR", url: "https://www.ebay.it/itm/227331183709?_skw=Watford+home+soccer+jersey&hash=item34edfe945d%3Ag%3Ae2QAAeSw0ItpbnCB&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia calcio WATFORD FC 2020/21 M Home Kelme nuova con etichette kit Hornets", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/e2QAAeSw0ItpbnCB/s-l1600.jpg" },
+      { store: "eBay FR", price: 46.77, shipping: 5.68, currency: "EUR", url: "https://www.ebay.fr/itm/800310486906?_skw=Watford+maillot+domicile&hash=itemba5638e77a%3Ag%3AL18AAeSwRJVqTr4q&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Football neuf domicile de Watford Fc saison 20/21 en taille M", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/L18AAeSwRJVqTr4q/s-l1600.jpg" },
+      { store: "eBay DE", price: 21.38, shipping: 14.33, currency: "EUR", url: "https://www.ebay.de/itm/900132398101?_skw=Watford+Heimtrikot&hash=itemd194126415%3Ag%3AIs0AAeSw2ZVrDF9S&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Watford Fußball Trikot Größe Small 2020 2021 gelb Heimtrikot Kelme S", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/Is0AAeSw2ZVrDF9S/s-l1600.jpg" },
     ],
   },
 {
@@ -52592,6 +52673,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 37.1, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/267498613985?_skw=Watford+2021+home+shirt&hash=item3e4828ece1%3Ag%3AsIkAAeSwhftpLwwE&amdata=enc%3AAQALAAAA8ACCtXRWQnOEpyOqnQQ8KGamwDkCdSTO4LoX1jGkW8aj5AwZ1CkOJO7Ck3lreHWqqf1%2FK%2B546ZgnSZXQiOK2N2fdBNzGfqz8lineDHBoF%2FWGb%2BkIl932RDxu02u00IjAEkcvxo%2FzhJEeSrITf1394s%2FawajLkgU%2FJi%2BREyOmhELCMVT4wIQNanUSHdzamgaNKN1HvU0kPGkZKeRikJiQ3uu90%2B8mJeFijuxL4bQDF2m62M9aWIlBLCxWZYSHksEpShwpHS%2BUC71ySaJ1sEkvIIgULKwQFV570DgeMwfly3e4kFQer92ghHFFKI14%2BO0yAw%3D%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Watford Football Shirt Kelme Medium Home Kit Jersey The Hornets 2021 2022 Z88", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/sIkAAeSwhftpLwwE/s-l1600.jpg" },
       { store: "eBay ES", price: 54.01, shipping: 17.29, currency: "EUR", url: "https://www.ebay.es/itm/165808602095?_skw=Watford+home+soccer+jersey&hash=item269af67bef%3Ag%3ABrkAAOSwonpjiL3a&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta local Watford FC 21/22, nueva con etiquetas, camiseta 100 % original", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/BrkAAOSwonpjiL3a/s-l1600.jpg" },
+      { store: "eBay DE", price: 33.52, shipping: 10.91, currency: "EUR", url: "https://www.ebay.de/itm/175369135925?_skw=Watford+Heimtrikot&hash=item28d4d0a735%3Ag%3AZpoAAOSw67pi5vwq&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Watford Fußballtrikot Größe XXL Fußball Trikot 2021-22 Home Shirt Neu mit Etikett", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/ZpoAAOSw67pi5vwq/s-l1600.jpg" },
     ],
   },
 {
@@ -52693,6 +52775,7 @@ const productsData = [
       { store: "eBay", price: 57.03, shipping: 18.54, currency: "USD", url: "https://www.ebay.com/itm/227428970370?_skw=West+Bromwich+Albion+away+soccer+jersey&hash=item34f3d2af82%3Ag%3AVfgAAeSw46tqVG7n&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2024-25 EFL West Bromwich Albion Away Soccer Football Jersey Shirt New With Tags", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/VfgAAeSw46tqVG7n/s-l1600.jpg" },
       { store: "eBay", price: 65.0, shipping: 7.5, currency: "USD", url: "https://www.ebay.com/itm/236967338545?_skw=West+Bromwich+Albion+away+soccer+jersey&hash=item372c5aa231%3Ag%3AzOkAAeSwf4JqaAHB&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGZ0Wl4xAbcGuHlIjY4rwjE1SDqO0jZ2V7CZ0P%2FPwEI5xAl1Ug1eYTEG5r91kAZMs56Be7BCSRxVqIuJMbstrdfafXVS%2F2uSM%2Bpg4bkxvS3H6lS0kSkxtjU0b8iZ2zQAFFUGoypv9u%2Fm92aC6cmNBOyLyDOeBcAWO%2BibOsU4XQsuQ79Du2Ggf%2BxkNUFuUAJ16J6mIRJu4wfLcHL2sFAA4OuMalpg0KjtLPAbuLLmcnvSCITujaFCmQTdYJ6L1hOffgG9RagS%2BrPM20Ht8nzQJ80wOH7N5vPC78WSTc0ZP7RiV9VG3dlLovuHplqoZbzNClQ%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2024-25 West Brom Away Shirt futbol jersey ", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/zOkAAeSwf4JqaAHB/s-l1600.jpg" },
       { store: "eBay GB", price: 29.99, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/388921358670?_skw=West+Bromwich+Albion+2024+away+shirt&hash=item5a8d84f94e%3Ag%3A5KYAAeSwFopouD5G&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "WEST BROMWICH ALBION Macron Away Football Shirt 2024-2025 NEW Mens Sizes WBA", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/5KYAAeSwFopouD5G/s-l1600.jpg" },
+      { store: "eBay DE", price: 61.72, shipping: 16.9, currency: "EUR", url: "https://www.ebay.de/itm/366813702035?_skw=West+Bromwich+Albion+Ausw%C3%A4rtstrikot&hash=item5567cce793%3Ag%3Ao5kAAeSwbiZpsCHg&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "MACRON West Bromwich Albion Auswärts Trikot 24/25 Kurzarm 40001576 SM26", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/o5kAAeSwbiZpsCHg/s-l1600.jpg" },
     ],
   },
 {
@@ -53381,6 +53464,7 @@ const productsData = [
     ageGroup: "kids",
     offers: [
       { store: "eBay ES", price: 29.02, shipping: 21.37, currency: "EUR", url: "https://www.ebay.es/itm/117245933534?_skw=RB+Leipzig+away+soccer+jersey+kids+youth&hash=item1b4c66f7de%3Ag%3AgZQAAeSwt5BqLJ-1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol Nike RB Leipzig juvenil visitante blanca roja Dri-FIT talla mediana nueva con etiquetas", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/gZQAAeSwt5BqLJ-1/s-l1600.jpg" },
+      { store: "eBay DE", price: 59.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/407140881340?_skw=RB+Leipzig+Ausw%C3%A4rtstrikot+Kinder&hash=item5ecb7cd3bc%3Ag%3Ay7QAAeSwWXtqfYCm&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma RB Red Bull Leipzig Kinder Trikot Jersey Away Auswärts rot 2026 Gr. 140 164", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/y7QAAeSwWXtqfYCm/s-l1600.jpg" },
     ],
   },
 {
@@ -53816,6 +53900,7 @@ const productsData = [
       { store: "AdidasCO", price: 429950.0, shipping: 0.0, currency: "COP", url: "https://www.awin1.com/pclick.php?p=45353497375&a=3013769&m=79924", title: "Camiseta Visitante FC Bayern 26/27", inStock: true, sizes: ["S", "M", "L"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F51bd64b7e93246a4805fbff5f3cbfe10_9366%2FCamiseta_Visitante_FC_Bayern_26-27_Blanco_JZ3069_21_model.jpg&feedId=95017&k=c65028ed11d853a05beb7903db99eaffce2aa806" },
       { store: "FootStoreFR", price: 65.0, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjz3069-maillot-exterieur-bayern-munich-2026-27-blanc", title: "Maillot Extérieur Bayern Munich 2026/27", inStock: true, sizes: ["S", "L", "XL", "3XL"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-jz3069-blanc-6a79cdb386c31-1.webp" },
       { store: "SportIsGoodFR", price: 65.0, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjz3069-maillot-exterieur-bayern-munich-2026-27-blanc", title: "Maillot Extérieur Bayern Munich 2026/27", inStock: true, sizes: ["S", "L", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-jz3069-blanc-6a79cdb386c31-1.webp" },
+      { store: "eBay DE", price: 139.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/318638973586?_skw=Bayern+Munich+Ausw%C3%A4rtstrikot&hash=item4a305ce292%3Ag%3AnFsAAeSwErFqXrHx&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC BAYERN MÜNCHEN Auswärts-Trikot 2026/2027 Jersey Munich Away 26/27 XS-4XL NEU", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/nFsAAeSwErFqXrHx/s-l1600.jpg" },
     ],
   },
 {
@@ -53844,6 +53929,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 99.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Ffc-bayern-primera-equipacion-2026-2027-better-scarletwhite", title: "Camiseta adidas Fc Bayern Primera Equipación 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/327075/750/camiseta-adidas-fc-bayern-primera-equipacion-2026-2027-better-scarletwhite-1.jpg" },
       { store: "Futbol Emotion", price: 109.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Ffc-bayern-primera-equipacion-ml-2026-2027-better-scarletwhite", title: "Camiseta adidas FC Bayern Primera Equipación M/L 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/327077/750/camiseta-adidas-fc-bayern-primera-equipacion-ml-2026-2027-better-scarletwhite-1.jpg" },
       { store: "AdidasCO", price: 429950.0, shipping: 0.0, currency: "COP", url: "https://www.awin1.com/pclick.php?p=44773141252&a=3013769&m=79924", title: "Camiseta Local FC Bayern 26/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9ed01db78013461c8fe9c18647c23c6f_9366%2FCamiseta_Local_FC_Bayern_26-27_Rojo_KQ6513_21_model.jpg&feedId=95017&k=97e37ba358c3efa883cbc4791f3c268e4ac609cf" },
+      { store: "eBay DE", price: 70.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/800966558929?_skw=Bayern+Munich+Heimtrikot&hash=itemba7d53c4d1%3Ag%3AZPYAAeSwOxlqw7ic&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mwqc7D2qVDY5J3FTO8OWMRTZnU5EnAmBmpMVcrYb11xxS%2FAqcTG1AnzjdHbfrhf0pRO%2BJ%2BAi%2F5aOFYln5Z9XLv3RDvM%2B6nz%2FdGxHTAyrKhZr9sBfdgd34DpJQcbTg0AxV6ZLXR%2Bw9NLkfTVB4Wa5lpau13QTwCTT%2FtX%2B9ztGvifAHGOfSbthqdAezA2pan4%2BupaMt95lC%2BYHBtfRNNTeS4KT7vo9TekdoVzSou9MoGh6AQ4gEzBM660sSUG0l%2FHUmeHlLIwB1wOieROsQj5qUDAzba%2Bnr8%2B%2BzS9afonJDZ8jd7gLRzQ4Xrvuget5tCW%2Fw%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC Bayern München Heim Trikot Saison 26/27", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/ZPYAAeSwOxlqw7ic/s-l1600.jpg" },
     ],
   },
 {
@@ -54996,6 +55082,7 @@ const productsData = [
       { store: "eBay", price: 78.3, shipping: 28.01, currency: "USD", url: "https://www.ebay.com/itm/157392888695?_skw=Eintracht+Frankfurt+home+soccer+jersey&hash=item24a558e377%3Ag%3A23gAAeSwwaBqJWvB&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Eintracht Frankfurt Adidas Home Jersey 2025/26 Jersey Football Shirt Bundesliga", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/23gAAeSwwaBqJWvB/s-l1600.jpg" },
       { store: "AdidasPT", price: 50.0, shipping: 4.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=41841773346&a=3013769&m=77026", title: "Camisola principal 25/26 do Eintracht Frankfurt", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fe8e45ef4153641c6b982daa473c57938_9366%2FCamisola_principal_25-26_do_Eintracht_Frankfurt_Preto_JZ6359_21_model.jpg&feedId=92150&k=e78cf261f6f2cdfdd7ec156f946152e3af5a8853" },
       { store: "AdidasES", price: 100.0, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=41841784016&a=3013769&m=77008", title: "Camiseta primera equipación Eintracht Frankfurt 25/26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fe8e45ef4153641c6b982daa473c57938_9366%2FCamiseta_primera_equipacion_Eintracht_Frankfurt_25-26_Negro_JZ6359_21_model.jpg&feedId=92152&k=76e44a5e0e198fba130b7cfcfc727c5a2a64bfe1" },
+      { store: "eBay DE", price: 42.1, shipping: 2.9, currency: "EUR", url: "https://www.ebay.de/itm/237201751228?_skw=Eintracht+Frankfurt+Heimtrikot&hash=item373a537cbc%3Ag%3AI90AAeSwLqhrBHes&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Eintracht Frankfurt heim Trikot 25/26 XL Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/I90AAeSwLqhrBHes/s-l1600.jpg" },
     ],
   },
 {
@@ -55781,6 +55868,7 @@ const productsData = [
       { store: "eBay", price: 74.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/306998540304?_skw=Bayer+Leverkusen+home+soccer+jersey&hash=item477a89f810%3Ag%3A6qoAAeSwBO5qLEUE&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bayer 04 Leverkusen 2025/26 Home Jersey - Size M, New With Tags.", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/6qoAAeSwBO5qLEUE/s-l1600.jpg" },
       { store: "Pro:Direct ES", price: 40.0, shipping: 3.62, currency: "EUR", url: "https://www.prodirectsport.es/products/camiseta-new-balance-bayer-leverkusen-25-26-mc-primera-equipacion-impreso-patron-misc-equipaciones-oficiales-para-hombre-1027691", title: "Camiseta New Balance Bayer Leverkusen 25/26 MC Primera equipación", inStock: true, sizes: ["M"], imageUrl: "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/1027691_main.jpg?v=1791458123" },
       { store: "Pro:Direct Soccer", price: 40.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/new-balance-bayer-leverkusen-25-26-ss-home-shirt-print-pattern-misc-mens-replica-1027691", title: "New Balance Bayer Leverkusen 25/26 SS Home Shirt", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/1027691_main.jpg?v=1791458233" },
+      { store: "eBay DE", price: 44.99, shipping: 2.99, currency: "EUR", url: "https://www.ebay.de/itm/820388537828?_skw=Bayer+Leverkusen+Heimtrikot&hash=itembf02f7a5e4%3Ag%3AvI8AAeSw5YVqyTum&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bayer 04 Leverkusen Heimtrikot 2025/26 Adli 21 Gr. M Trikot NEU Bundesliga", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/vI8AAeSw5YVqyTum/s-l1600.jpg" },
     ],
   },
 {
@@ -57119,6 +57207,7 @@ const productsData = [
     ageGroup: "kids",
     offers: [
       { store: "DecathlonIE", price: 80.0, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=38571603832&a=3013769&m=37550", title: "Kids' Leipzig Home Shirt 24/25 Season", inStock: true, sizes: ["8-9", "9-10"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontents.mediadecathlon.com%2Fp2744615%2Fk%24d31f0c0401622b97373ef63060e6f640%2Fkids-leipzig-home-shirt-24-25-season.jpg%3Fformat%3Dauto%26quality%3D40%26f%3D800x800&feedId=80635&k=4fd0816e8bf66cf82fac966859fbc79c6e3c1e10" },
+      { store: "eBay DE", price: 59.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/407074431891?_skw=RB+Leipzig+Heimtrikot+Kinder&hash=item5ec786e393%3Ag%3AARwAAeSwxMpqV1Us&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma RB Red Bull Leipzig Kinder Trikot Jersey Home Heim weiß 2026 2027 140 164", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/ARwAAeSwxMpqV1Us/s-l1600.jpg" },
     ],
   },
 {
@@ -57160,6 +57249,7 @@ const productsData = [
     offers: [
       { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fstrasbourg-away-soccer-jersey-2026-27%3Fvariant%3D47975685750889", title: "Strasbourg Away Soccer Jersey 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/StrasbourgAway2026_27.webp?v=1788316397" },
       { store: "eBay", price: 28.98, shipping: 7.0, currency: "USD", url: "https://www.ebay.com/itm/227494940103?_skw=RC+Strasbourg+away+soccer+jersey&hash=item34f7c14dc7%3Ag%3AqPsAAeSw2npqkTiR&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "JERSEY Strasbourg Alsace Away Men 26-27", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/qPsAAeSw2npqkTiR/s-l1600.jpg" },
+      { store: "eBay FR", price: 94.3, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/287626850365?_skw=RC+Strasbourg+maillot+ext%C3%A9rieur&hash=item42f7e5703d%3Ag%3AElEAAeSwu1Jqws7%7E&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "RC Strasbourg Maillot extérieur 26/27 blanc manches courtes  Taille M,L,XL,XXL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/ElEAAeSwu1Jqws7~/s-l1600.jpg" },
     ],
   },
 {
@@ -60066,6 +60156,7 @@ const productsData = [
       { store: "eBay", price: 30.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/366645359914?_skw=Bayern+Munich+home+soccer+jersey&hash=item555dc4352a%3Ag%3AlHoAAeSwTtFqmMCh&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas Bayern Munich 2016/2017 Home Jersey size XL Red/White NEW WITHOUT TAGS", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/lHoAAeSwTtFqmMCh/s-l1600.jpg" },
       { store: "eBay GB", price: 21.5, shipping: 5.15, currency: "GBP", url: "https://www.ebay.co.uk/itm/168374989112?_skw=Bayern+Munich+2016+home+shirt&hash=item2733ee7138%3Ag%3AEqAAAeSwe69qBccq&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC Bayern Munich 2016-17 home jersey  Ladies New With Tags Uk12-14 M", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/EqAAAeSwe69qBccq/s-l1600.jpg" },
       { store: "eBay ES", price: 29.8, shipping: 15.96, currency: "EUR", url: "https://www.ebay.es/itm/158154538508?_skw=Bayern+Munich+home+soccer+jersey&hash=item24d2bebe0c%3Ag%3ATcoAAOSwzwRoRF74&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FUTBOL LOCAL BAYERN MUNICH 2016 2017 ADIDAS AI0049 TALLA 2XL", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/TcoAAOSwzwRoRF74/s-l1600.jpg" },
+      { store: "eBay DE", price: 121.21, shipping: 18.55, currency: "EUR", url: "https://www.ebay.de/itm/327181367817?_skw=Bayern+Munich+Heimtrikot&hash=item4c2d877a09%3Ag%3AEMEAAeSw%7EWhqFyAp&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Robert Lewandowski Bayern München 2016/17 Adidas Home Fußball Trikot #9 Print", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/EMEAAeSw~WhqFyAp/s-l1600.jpg" },
     ],
   },
 {
@@ -60987,6 +61078,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 53.75, shipping: 17.25, currency: "EUR", url: "https://www.ebay.es/itm/257715171542?_skw=Borussia+M%C3%B6nchengladbach+away+soccer+jersey&hash=item3c010570d6%3Ag%3Aq1kAAeSwbp5qlhU6&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta Borussia Monchengladbach Nueva con Etiquetas Rara 2012-13 Visitante Talla S - Kit - Bundesliga", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/q1kAAeSwbp5qlhU6/s-l1600.jpg" },
+      { store: "eBay DE", price: 129.0, shipping: 5.49, currency: "EUR", url: "https://www.ebay.de/itm/226283285967?_skw=Borussia+M%C3%B6nchengladbach+Ausw%C3%A4rtstrikot&hash=item34af88edcf%3Ag%3ALggAAOSwwepmtL3P&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Borussia Mönchengladbach Trikot Saison 2012/2013 Auswärts  kurzarm #7 Herrmann", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/LggAAOSwwepmtL3P/s-l1600.jpg" },
     ],
   },
 {
@@ -61370,6 +61462,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay", price: 150.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/307134000299?_skw=Bayer+Leverkusen+away+soccer+jersey&hash=item47829cecab%3Ag%3AsR8AAeSwvr5qhL8q&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bayer Leverkusen 2022/23 Player Issue Away Shirt - Florian Wirtz", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/sR8AAeSwvr5qhL8q/s-l1600.jpg" },
+      { store: "eBay DE", price: 22.82, shipping: 16.24, currency: "EUR", url: "https://www.ebay.de/itm/860111565577?_skw=Bayer+Leverkusen+Ausw%C3%A4rtstrikot&hash=itemc842a4f309%3Ag%3ANFgAAeSwMdhpjbC4&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "2022/23 Castore Bayer Leverkusen Away Fußball Trikot schwarz Jugend XL 14-15 Jahre", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/NFgAAeSwMdhpjbC4/s-l1600.jpg" },
     ],
   },
 {
@@ -61966,6 +62059,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay", price: 299.0, shipping: 9.99, currency: "USD", url: "https://www.ebay.com/itm/158160920689?_skw=Paris+Saint-Germain+third+soccer+jersey&hash=item24d3202071%3Ag%3A49IAAeSwgYVqdLTf&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2019/20 PSG Third Jersey #7 Mbappe 2XL Nike Paris Saint Germain 3rd Polo Kit", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/49IAAeSwgYVqdLTf/s-l1600.jpg" },
+      { store: "eBay FR", price: 125.5, shipping: 6.5, currency: "EUR", url: "https://www.ebay.fr/itm/266781816307?_skw=Paris+Saint-Germain+maillot+third&hash=item3e1d6f75f3%3Ag%3A8IMAAOSwRS5f8lUm&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l%2B6Zf1Dm4fRDP3Fj%2BZSkse2K9E%2Bz8ZZPPSzAI4D%2FwxsTPsGogexH5UigYBeAGbVkqECl32Rlti5uDQGDlnhlRBQvzXBGBUrmKvoWDVkwjmy1eXO8amrFlW8Y7eZD4F3da21zGsjEijBoNgDfZqfcOnuPNXQo3JlZTkoulPKOb5PV4%2FyWN63J1A0%2BUMWenrFYbyedC7AeQvkbgP99O7SRELela2t03HxFTEGZ4nMee60SXYqSMn2xliPMtAyMeQuDNk4fibieCI13gnyAU3hKZQUbmafgv%2Fl9vNwANRGhe4A4I%2Fc6A0Vs9Y77DgckWhLzQ%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Jordan X PSG Orange Third Taille M Vaporknit saison 2019-20 homme neuf..", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/8IMAAOSwRS5f8lUm/s-l1600.jpg" },
     ],
   },
 {
@@ -63611,6 +63705,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 53.37, shipping: 10.57, currency: "USD", url: "https://www.ebay.com/itm/237068276723?_skw=Anderlecht+away+soccer+jersey&hash=item37325ed3f3%3Ag%3AKjIAAeSwmHdpc%7EP2&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "RSC Anderlecht Away Football Shirt 2015-2016 (S) Adidas Jersey Vareuse", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/KjIAAeSwmHdpc~P2/s-l1600.jpg" },
       { store: "eBay GB", price: 47.99, shipping: 9.6, currency: "GBP", url: "https://www.ebay.co.uk/itm/236597666616?_skw=Anderlecht+2015+away+shirt&hash=item371651e338%3Ag%3AKjIAAeSwmHdpc%7EP2&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGZuGxV4%2BQLZRfUF818gAO%2FSWG4z1AYDiwajbOWM27E2HcOV199%2FcIJv%2FWoLn6yq8beg%2FVKLCL9lDdobFcsGuMXTu3f6iPjLJ4CufBGCsLXpKBXNEh2voaZwY85lBSv9tYMY0ELIVxi46o1V6VdbAt6qCeoJu7a4C7kEfWFQzumPUdrKjp78MXDygy9AYTGp4nRE2XNBYxxaPP3T6ZWZnK3SeYBaZ2uKETOaeGrL%2Fxia8RofQHOB6i4kRz22pfShq%2BsQUUeJNrImFqQdO4zchI1G6LgyVoaBpR4%2FNvQFZVRhfoFnlp7KY4kjc59WivXr168%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "RSC Anderlecht Away Football Shirt 2015-2016 (S) Adidas Jersey Vareuse", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/KjIAAeSwmHdpc~P2/s-l1600.jpg" },
+      { store: "eBay FR", price: 47.71, shipping: 9.24, currency: "EUR", url: "https://www.ebay.fr/itm/236616472733?_skw=Anderlecht+maillot+ext%C3%A9rieur&hash=item371770d89d%3Ag%3AKjIAAeSwmHdpc%7EP2&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kG%2FSsEaOtqI1Rl69mlUYa0DXnW8ufMKepDGNopJ3xPFi0NfarWTAXSlLzzNmYwzrtm81%2BiHv%2FVOgcT%2BdPnechXv9NlzWqle1giev%2FPGWrvMF7MPrBFGz%2FWXbN10qmH7Uv4rcXsbhOwytWzcnR%2BOSKI%2FGE9Pr%2BeQQONlN13tzwHe71Qk7ooAXLsWgKj7b93%2B9HwlIX9MEUs2myo3GBS3U7RBgZmK0rzJ%2FGaBUUJsat%2BUdSDB9O%2F7%2Fiu%2FYC2MpOssGYI7jhgDpQ3yvtgvfHkDyRBN2WXhazUvE7gLgiMXJHiqe%2FaEgj9sL8W94VHJgiHAKw%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot de football extérieur RSC Anderlecht 2015-2016 (S) Adidas Jersey Vareuse", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/KjIAAeSwmHdpc~P2/s-l1600.jpg" },
     ],
   },
 {
@@ -64090,6 +64185,7 @@ const productsData = [
     offers: [
       { store: "eBay ES", price: 170.25, shipping: 30.03, currency: "EUR", url: "https://www.ebay.es/itm/236904591342?_skw=Bayern+Munich+away+soccer+jersey&hash=item37289d2fee%3Ag%3ANYoAAeSwKxhqO1Dk&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol auténtica Adidas Climachill visitante Bayern 18/19 para hombre mediana CY8902", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/NYoAAeSwKxhqO1Dk/s-l1600.jpg" },
       { store: "eBay GB", price: 57.03, shipping: 3.38, currency: "GBP", url: "https://www.ebay.co.uk/itm/177375656071?_skw=Bayern+Munich+2018+away+shirt&hash=item294c69b887%3Ag%3A3skAAeSwa0doswEL&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bayern Munich Away Shirt 2018/19 Adidas CF5410 Medium BNWT", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/3skAAeSwa0doswEL/s-l1600.jpg" },
+      { store: "eBay DE", price: 49.91, shipping: 7.13, currency: "EUR", url: "https://www.ebay.de/itm/407290733084?_skw=Bayern+Munich+Ausw%C3%A4rtstrikot&hash=item5ed46b621c%3Ag%3A8qEAAeSwryZqz-Oh&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bayern München 2018/19 Auswärtstrikot 2XL Adidas mintgrün Fußball Trikot", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/8qEAAeSwryZqz-Oh/s-l1600.jpg" },
     ],
   },
 {
@@ -68701,6 +68797,7 @@ const productsData = [
     offers: [
       { store: "eBay ES", price: 45.7, shipping: 17.0, currency: "EUR", url: "https://www.ebay.es/itm/115669687364?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item1aee735c44%3Ag%3AgskAAOSw6yVdbXCv&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local amarilla Puma Borussia Dortmund 15/16 747991-01 para hombre talla: pequeña”", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/gskAAOSw6yVdbXCv/s-l1600.jpg" },
       { store: "eBay GB", price: 35.0, shipping: 3.6, currency: "GBP", url: "https://www.ebay.co.uk/itm/286203650077?_skw=Borussia+Dortmund+2015+home+shirt&hash=item42a311201d%3Ag%3AYV4AAOSwepdnVE5U&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Borussia Dortmund 2015/16 Home Shirt BNWT Men’s Small", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/YV4AAOSwepdnVE5U/s-l1600.jpg" },
+      { store: "eBay DE", price: 49.95, shipping: 6.79, currency: "EUR", url: "https://www.ebay.de/itm/377658789626?_skw=Borussia+Dortmund+Heimtrikot&hash=item57ee37cefa%3Ag%3AEssAAeSwJEdq%7EPOa&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "BORUSSIA DORTMUND BVB | 2015-16 Puma Trikot Heim | Größe XL | Neu mit Etikett", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/EssAAeSwJEdq~POa/s-l1600.jpg" },
     ],
   },
 {
@@ -69339,6 +69436,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay IT", price: 65.09, shipping: 15.98, currency: "EUR", url: "https://www.ebay.it/itm/205296329487?_skw=Borussia+Dortmund+away+soccer+jersey&hash=item2fcc9d630f%3Ag%3A4EQAAOSwYMdnsmJY&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma Borussia Dortmund Away 22-23 maglia stadio grande giovanile nero giallo", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/4EQAAOSwYMdnsmJY/s-l1600.jpg" },
+      { store: "eBay DE", price: 99.0, shipping: 7.99, currency: "EUR", url: "https://www.ebay.de/itm/117264615162?_skw=Borussia+Dortmund+Ausw%C3%A4rtstrikot&hash=item1b4d8406fa%3Ag%3AzmwAAeSw71NpmiAW&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Trikot PUMA Borussia Dortmund 2022-2023 Away Auswärts BVB Black Shirt NEU Gr.M", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/zmwAAeSw71NpmiAW/s-l1600.jpg" },
     ],
   },
 {
@@ -70839,6 +70937,7 @@ const productsData = [
     offers: [
       { store: "eBay ES", price: 51.74, shipping: 23.69, currency: "EUR", url: "https://www.ebay.es/itm/227551938224?_skw=Charlton+Athletic+away+soccer+jersey&hash=item34fb2706b0%3Ag%3A%7EmQAAeSwkNpqwnfQ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nueva con etiquetas Camiseta de Fútbol Charlton Athletic 2020/21 XL Visitante Hummel CAFC", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/~mQAAeSwkNpqwnfQ/s-l1600.jpg" },
       { store: "eBay IT", price: 50.1, shipping: 22.22, currency: "EUR", url: "https://www.ebay.it/itm/226781385603?_skw=Charlton+Athletic+away+soccer+jersey&hash=item34cd395383%3Ag%3A%7EIUAAOSwcnRoN1LO&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia calcio nuova con etichette Charlton Athletic 2020/21 M Away Hummel maglia calcio CAFC ", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/~IUAAOSwcnRoN1LO/s-l1600.jpg" },
+      { store: "eBay DE", price: 35.64, shipping: 10.98, currency: "EUR", url: "https://www.ebay.de/itm/354772513732?_skw=Charlton+Athletic+Ausw%C3%A4rtstrikot&hash=item529a16f3c4%3Ag%3AhHwAAOSw1fNkCdOM&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kU0zZlcMSL10MOXUO6kuPAaykv7YD20iCJuasVpFFUaQpSGjOCJ90si7ou%2FAIQgZHxUml%2F5hWKdVXYVg1mqE8w4C43pOdxctVF5TxHs34uzvP9qBGdVvuOr8Uv%2F4UCdxGewcyn5q83YOaWdngVLwwa1aQ03NUrTccxqCv4vbJfjfvmwhFuWQRsMxeOx0UnP1qGfwmN%2B7syk%2Ft6UlVgrsoSnyMWs0zn1XXJX6Er7OcZ8dKoZx5bV%2Fwa418fsrqsx1z%2BtV7z8wREANLFKaj176JLcf8wfNXkK6%2FF2TZzgoP5sdwqRFgi94opkF%2Bi%2BKAPf3A%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Charlton Athletic Away Shirt 2020-21 Junioren Fußball Fußball Trikot Gr. 14 Jahre", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/hHwAAOSw1fNkCdOM/s-l1600.jpg" },
     ],
   },
 {
@@ -71343,6 +71442,7 @@ const productsData = [
       { store: "FootStoreES", price: 70.0, shipping: 9.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44737979603&a=3013769&m=65912", title: "Camiseta Local RB Leipzig 2026/27", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fp%2Fu%2Fpuma-784042-01-white-for-all-time-red-6a1047a834113-1.jpg&feedId=89032&k=d0909021a1c566ce64aa98cea5272a9e7c392e54" },
       { store: "FootStoreFR", price: 70.0, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F784042-01-maillot-domicile-rb-leipzig-2026-27-white-for-all-time-red", title: "Maillot Domicile RB Leipzig 2026/27", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma-784042-01-white-for-all-time-red-6a1047a834113-1.webp" },
       { store: "Amazon", price: 44.35, shipping: 0.0, currency: "EUR", url: "https://www.amazon.es/dp/B0G1NCQBNN?tag=footballcult-21", title: "PUMA Men's RB Leipzig Replica 26/27 Jersey 784042", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://m.media-amazon.com/images/I/61HG4JNp9vL._AC_SL1500_.jpg" },
+      { store: "eBay DE", price: 62.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/168698828751?_skw=RB+Leipzig+Heimtrikot&hash=item27473bd7cf%3Ag%3AxPYAAeSwh4BqrbtJ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA RB Leipzig Trikot Heimtrikot 2026/2027 26/27 S-M-L-XL-2XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/xPYAAeSwh4BqrbtJ/s-l1600.jpg" },
     ],
   },
 {
@@ -72490,6 +72590,7 @@ const productsData = [
     offers: [
       { store: "Futbol Emotion", price: 63.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Ffc-bayern-segunda-equipacion-2026-2027-nino-white", title: "Camiseta adidas Fc Bayern Segunda Equipación 2026-2027 Niño", inStock: true, sizes: ["7-8", "9-10", "11-12", "13-14", "15-16"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332288/750/camiseta-adidas-fc-bayern-segunda-equipacion-2026-2027-nino-white-1.jpg" },
       { store: "AdidasCO", price: 319950.0, shipping: 0.0, currency: "COP", url: "https://www.awin1.com/pclick.php?p=45353497241&a=3013769&m=79924", title: "Camiseta Visitante FC Bayern 26/27 Niños", inStock: true, sizes: ["7-8", "9-10", "11-12", "13-14", "15-16"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fa2548c30fc9f4ffb82d371a49bd39c1c_9366%2FCamiseta_Visitante_FC_Bayern_26-27_Ninos_Blanco_JZ3097_20_01_model.jpg&feedId=95017&k=95c8410ba9865dd24a500ec4a9215908bcf033e4" },
+      { store: "eBay DE", price: 49.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/398346551050?_skw=Bayern+Munich+Ausw%C3%A4rtstrikot+Kinder&hash=item5cbf4dff0a%3Ag%3AUDUAAeSw2npqlowX&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nagxzP2IrJ9ysQBetIGJl5b40aDcDAJQwQpC%2Bmo9BoLRyQlab8DsmZTcfpokZc1VgzKdx3oVt4liGmi%2FVzjoGt%2BTTYniMRA84wYmcEqLcbEWdkqNf%2BfXvCj5zqiIqBF9UAmveEsahy7Uu84yUfiaB2z9EMArZymCj%2BCsJjgdV1ep9f%2BYVSQuLjbu%2B5m1DfhAlkBL6pFMkqAsR6OSMyshBs6W5OlGzzr8FBPlxoA2rWIP%2BIU%2F1cXHPsNnTpDmGVsWh7X0lToY2m0f3hMKrRrnftbAJtn90XJnLC7EVzN5K01qGGwPZgvY6Dj%2FIr7EIsb7o%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas FC Bayern München 26/27 Auswärts- Trikot + Hose Kinder Gr. 92 - 116", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/UDUAAeSw2npqlowX/s-l1600.jpg" },
     ],
   },
 {
@@ -72506,6 +72607,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 70.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Ffc-bayern-primera-equipacion-2026-2027-nino-better-scarletwhite", title: "Camiseta adidas Fc Bayern Primera Equipación 2026-2027 Niño", inStock: true, sizes: ["7-8", "9-10", "13-14"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/327074/750/camiseta-adidas-fc-bayern-primera-equipacion-2026-2027-nino-better-scarletwhite-1.jpg" },
       { store: "AdidasMX", price: 1699.0, shipping: 0.0, currency: "MXN", url: "https://www.awin1.com/pclick.php?p=44676815627&a=3013769&m=79918", title: "Jersey Local FC Bayern 26/27 Para Niños", inStock: true, sizes: ["7-8", "9-10", "11-12", "13-14", "15-16"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fa3d8247aec33406fa9a7c0d577b06bdc_9366%2FJersey_Local_FC_Bayern_26-27_para_Ninos_Rojo_JZ3098_20_01_model.jpg&feedId=95013&k=ed3c774ad254712f9e1900838ffbd0e1c3fcbef3" },
       { store: "AdidasCO", price: 319950.0, shipping: 0.0, currency: "COP", url: "https://www.awin1.com/pclick.php?p=44998966584&a=3013769&m=79924", title: "Camiseta Local FC Bayern 26/27 Niños", inStock: true, sizes: ["7-8", "9-10", "11-12", "13-14", "15-16"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fa3d8247aec33406fa9a7c0d577b06bdc_9366%2FCamiseta_Local_FC_Bayern_26-27_Ninos_Rojo_JZ3098_20_01_model.jpg&feedId=95017&k=4048273e74343f7db4c6204db89d8feb307d46c4" },
+      { store: "eBay DE", price: 99.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/318638977474?_skw=Bayern+Munich+Heimtrikot+Kinder&hash=item4a305cf1c2%3Ag%3A3icAAeSwqZVp-GJL&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC BAYERN MÜNCHEN Kinder-Heimtrikot 2026/2027 Jersey Munich Heim-Trikot 26/27", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/3icAAeSwqZVp-GJL/s-l1600.jpg" },
     ],
   },
 {
@@ -77683,6 +77785,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 53.57, shipping: 17.85, currency: "EUR", url: "https://www.ebay.es/itm/357709554589?_skw=Charlton+Athletic+home+soccer+jersey&hash=item534926a39d%3Ag%3ALIAAAOSwy2NntHWr&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "NUEVO 2022 2023 Charlton Athletic Castore Inglaterra Home Kit Camiseta Camiseta de Fútbol Camiseta", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/LIAAAOSwy2NntHWr/s-l1600.jpg" },
+      { store: "eBay DE", price: 21.32, shipping: 10.49, currency: "EUR", url: "https://www.ebay.de/itm/377368745854?_skw=Charlton+Athletic+Heimtrikot&hash=item57dcee177e%3Ag%3AZw0AAeSw0ttqZFWz&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Castore Charlton Athletic Home Shirt Trikot Oberteil 2022-2023 Größe 10-11 Jahre", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/Zw0AAeSw0ttqZFWz/s-l1600.jpg" },
     ],
   },
 {
@@ -77757,6 +77860,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 54.33, shipping: 15.11, currency: "EUR", url: "https://www.ebay.es/itm/158010279404?_skw=Swansea+City+away+soccer+jersey&hash=item24ca2585ec%3Ag%3A5WgAAOSwsIVjZkwm&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FUTBOL SWANSEA CITY 2013 2014 VISITANTE ADIDAS TALLA S ADULTO", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/5WgAAOSwsIVjZkwm/s-l1600.jpg" },
+      { store: "eBay DE", price: 71.29, shipping: 17.89, currency: "EUR", url: "https://www.ebay.de/itm/168857071069?_skw=Swansea+City+Ausw%C3%A4rtstrikot&hash=item2750aa6ddd%3Ag%3AX%7E4AAeSwMVVq9ZAj&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "SWANSEA CITY 2013/14 Away Shirt #9 MICHU Medium M Authentic Adidas Trikot", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/X~4AAeSwMVVq9ZAj/s-l1600.jpg" },
     ],
   },
 {
@@ -81163,6 +81267,7 @@ const productsData = [
     offers: [
       { store: "eBay ES", price: 108.01, shipping: 26.12, currency: "EUR", url: "https://www.ebay.es/itm/840004985814?_skw=Borussia+M%C3%B6nchengladbach+home+soccer+jersey&hash=itemc39432e3d6%3Ag%3A6TsAAeSw9g1qxFnp&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FUTBOL LOCAL BORUSSIA MONCHENGLADBACH 2015 2016 KAPPA talla XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/6TsAAeSw9g1qxFnp/s-l1600.jpg" },
       { store: "eBay IT", price: 111.15, shipping: 27.47, currency: "EUR", url: "https://www.ebay.it/itm/880100753730?_skw=Borussia+M%C3%B6nchengladbach+home+soccer+jersey&hash=itemccea17c142%3Ag%3A6TsAAeSw9g1qxFnp&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "BORUSSIA MONCHENGLADBACH 2015 2016 HOME FOOTBALL SHIRT MAGLIA CALCIO KAPPA tg XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/6TsAAeSw9g1qxFnp/s-l1600.jpg" },
+      { store: "eBay DE", price: 39.99, shipping: 6.19, currency: "EUR", url: "https://www.ebay.de/itm/147705068040?_skw=Borussia+M%C3%B6nchengladbach+Heimtrikot&hash=item2263e87a08%3Ag%3A6tUAAeSwRLRq0sEX&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Fußball  KAPPA Borussia Mönchengladbach Trikot 2015/16 Größe XL Heim Postbank", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/6tUAAeSwRLRq0sEX/s-l1600.jpg" },
     ],
   },
 {
@@ -81412,6 +81517,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 79.0, shipping: 14.0, currency: "EUR", url: "https://www.ebay.es/itm/287616805031?_skw=RB+Leipzig+away+soccer+jersey&hash=item42f74c28a7%3Ag%3A8kQAAeSw-1xqsFHd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta Red Bull Leipzig 2016-2017 Bundesliga Kit Jersey camiseta de visitante 854359-41", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/8kQAAeSw-1xqsFHd/s-l1600.jpg" },
+      { store: "eBay DE", price: 60.0, shipping: 6.5, currency: "EUR", url: "https://www.ebay.de/itm/326892546023?_skw=RB+Leipzig+Ausw%C3%A4rtstrikot&hash=item4c1c5067e7%3Ag%3AX6MAAeSwHtppLIA3&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l3%2BYEM7KCRGApzAImHIExhQKFKWIS2kbkxqzHLfonNB2GXDuEQS7EedOf4I3ZGkQQW7ckEul3qjVZXWUBhO1TJRPb6sC5xth5hqdR4pTUpNHu3jVmEIer9KF5Oa1WslIItOPu4XzQYeM8RNiBR%2FB%2FLBsrDKZFfQSCyEJcn%2B2DlAbuws8d4Rc%2BamKGbeqX6p3NhrOqotnWNqZuoIHlqBZYWXVFu2QGjLn7py5i8t646yguBAx%2BeuZ08c1zo82Lt7B9ARAhD%2FDpQPIMV4jh1YC%2BD9yH2s9gPv8B0WE4wsbrwyMp0YXOxcitPncQs8FFZnVo%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "RB Leipzig Away Auswärts Trikot  2016 / 2017 & 2018 / 2019 Gr. L Large Nike Org.", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/X6MAAeSwHtppLIA3/s-l1600.jpg" },
     ],
   },
 {
@@ -81425,6 +81531,7 @@ const productsData = [
     offers: [
       { store: "eBay ES", price: 60.0, shipping: 16.55, currency: "EUR", url: "https://www.ebay.es/itm/188563915697?_skw=Union+Berlin+away+soccer+jersey&hash=item2be74903b1%3Ag%3AaugAAeSwSHJqPp5H&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol 1.FC Union Berlin 2023/2024 Adidas BLANCA fuera de casa talla 2XL NUEVA EMBALAJE ORIGINAL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/augAAeSwSHJqPp5H/s-l1600.jpg" },
       { store: "eBay IT", price: 63.96, shipping: 14.95, currency: "EUR", url: "https://www.ebay.it/itm/188948587575?_skw=Union+Berlin+away+soccer+jersey&hash=item2bfe36a437%3Ag%3Ah3AAAeSwOZRqraOW&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas 1.FC Union Berlin maglia da trasferta away jersey 2023/2024 [IR3416]", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/h3AAAeSwOZRqraOW/s-l1600.jpg" },
+      { store: "eBay DE", price: 41.36, shipping: 14.39, currency: "EUR", url: "https://www.ebay.de/itm/358632816092?_skw=Union+Berlin+Ausw%C3%A4rtstrikot&hash=item53802e7ddc%3Ag%3AF9kAAeSwGjRp7ymQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "1.FC Union Berlin weiß Away Shirt Trikot 2023/24 Adidas neu mit Etikett XXL", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/F9kAAeSwGjRp7ymQ/s-l1600.jpg" },
     ],
   },
 {
@@ -82792,6 +82899,7 @@ const productsData = [
     ageGroup: "kids",
     offers: [
       { store: "eBay", price: 44.59, shipping: 67.1, currency: "USD", url: "https://www.ebay.com/itm/820218026321?_skw=FC+St.+Pauli+home+soccer+jersey+kids+youth&hash=itembef8cdd951%3Ag%3AsdMAAeSwLhRpYs9w&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l1QxV%2F416Ii7vbgsllpPUCyIyMWPi5duUPKFoYF42LZpwsk%2BQB8w3Ey6jscMxS7snLZU2MEOc1tUKWjZjePRilwvuZ9nBrYzcgieyGwKhQvB7W91zHDBhJgmhPmFkwb5RrilH79Gukhq%2FyTyTmKL0VDZFR57WMBhnqjGIFsNPcT6XDXsP4TVSYerFMoGOFGvgpPjMGNEaJUb%2BRWqk76y8XuEnGeyddbrGG3qjOyG4Znm9Jke6ZFKV1gWrFzXmnOcWjfC5cWtlSjylTuPhMoiC6IoHTmobMzYF0p09KN8hTtICpZIV2qzMId%2FRdc2%2FcA%2FQ%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA FC St. Pauli Home Kids Jersey Brown Kiezkicker Shirt Gr. 128", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/sdMAAeSwLhRpYs9w/s-l1600.jpg" },
+      { store: "eBay DE", price: 59.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/407035428517?_skw=FC+St.+Pauli+Heimtrikot+Kinder&hash=item5ec533bea5%3Ag%3ATOAAAeSwsyhqQlwm&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma FC St. Pauli FCSP Kinder Trikot Jersey Home Heim braun 2026 2027 Gr.128 152", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/TOAAAeSwsyhqQlwm/s-l1600.jpg" },
     ],
   },
 {
@@ -82909,6 +83017,7 @@ const productsData = [
     offers: [
       { store: "eBay ES", price: 54.05, shipping: 21.62, currency: "EUR", url: "https://www.ebay.es/itm/396963539531?_skw=MK+Dons+home+soccer+jersey&hash=item5c6cdeea4b%3Ag%3A1FkAAeSwcThonxfn&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7nqDBVMdIWYCIrSelvAOyL68FArHKlQ85ZGoEf1pG4ETtUBPWNNX4qmLcWZWwrX8qhtvbkiQcQl%2B9Pe56ai%2BqcKbpAWYpIXetmHOfez%2BUCA3ApRstNryUgx7P5AJf9t5pdabFyUF7xVq7eBb%2BJ7mgktH03HYWXcyp3R9NbuLCJviRkpE1pPivVjQF27EFKkaE88rU44IT9sdsB2xrYbb%2FQsvjT4GWiGo55G91P1SV%2FXdV7YX%2FIE8LVUNqLrnw70UCamXLBskx1u6iqYSvzvZ6QpoW6cDkeFc1jlzWb2FiR4vA%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local Errea MK Dons 2017 2018", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/1FkAAeSwcThonxfn/s-l1600.jpg" },
       { store: "eBay GB", price: 35.99, shipping: 9.6, currency: "GBP", url: "https://www.ebay.co.uk/itm/116051320199?_skw=MK+Dons+2017+home+shirt&hash=item1b05329d87%3Ag%3A9D0AAOSw8iJfSTeB&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "2017-18 MK Dons Home NEW S Shirt Jersey Trikot Camiseta Maglia Maillot Maglietta", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/9D0AAOSw8iJfSTeB/s-l1600.jpg" },
+      { store: "eBay FR", price: 48.88, shipping: 16.9, currency: "EUR", url: "https://www.ebay.fr/itm/940063520453?_skw=MK+Dons+maillot+domicile&hash=itemdae026f6c5%3Ag%3AgiMAAOSwVfxn5Aa-&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nczioXc1zjTBiltOSHuXCyB1jjfJVOrOGp%2BFK80eolBSMY9191YxwrHZAMZjobhAYl%2BjMz09MkBjvrrEHhtwNAcNBbfoo2zQhF74WYOBpr7YE7cf42GdA1Y4%2Fl0bD0dYkox%2F%2BRorqOtFZjOMsVuDSgmjM67d0Hf2KVWokly%2F7yMSgq7vICRQ4OmdMxRAt7SmlyMUYmqH9a90uWGqpjlG5YLOwX2sjQh5AzOChSgduaFtLk7I1eXIiyZCQ5l%2Bd0QAarrf9q6zTL5I1mMYH0zN%2B2b3ezD4YfX%2BZWErxTj0eeHL5n33rFdKWSdp%2FvAS1Aex0%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "MN187 ERREA MK DONS Première Maillot Homme Match Domicile 2017/18", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/giMAAOSwVfxn5Aa-/s-l1600.jpg" },
     ],
   },
 {
@@ -82975,6 +83084,7 @@ const productsData = [
     offers: [
       { store: "eBay ES", price: 24.33, shipping: 21.48, currency: "EUR", url: "https://www.ebay.es/itm/287556138300?_skw=Southampton+away+soccer+jersey&hash=item42f3ae753c%3Ag%3AA8UAAeSww45qlXXg&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lTzcrnFCkz3Gz2wegBgpE3VYwSAvZ%2BQKv%2BZ6A2ebVuQe0bpmYLBF4G8rkAxOo1gs9euc1MCzUKsEAyEt%2FhA7kf1ZnhygposgOpgnDHKj2zjTv%2B66j4NbEvfRFHr6%2FZxmcM14as%2BH6WuBiRDDUxjVZhAU3FJ3nebJlIWfgrOi285OmiQ4q%2BVorls5D7u5XRNIuLCGGCLhecumfmaccuIS0OYNCx0EW%2FkCeH0Cffr0EhZFDc%2BgOZT9iXGjCkFjuBecKTQ33kV3W1H979VxAaELf8QiLtiPIYmG945AoENTWQoKNAZVQyyPD7ifu6UzOw3Bk%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol visitante Southampton 2021 - 2022 Hummel hombre talla XS/S ig93", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/A8UAAeSww45qlXXg/s-l1600.jpg" },
       { store: "eBay GB", price: 33.5, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/398441234471?_skw=Southampton+2021+away+shirt&hash=item5cc4f2c027%3Ag%3Ag-oAAeSwSohquslR&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Southampton 2021 - 2022 Hummel Away Football Shirt | Men's 2XL BNWT", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/g-oAAeSwSohquslR/s-l1600.jpg" },
+      { store: "eBay DE", price: 35.58, shipping: 10.98, currency: "EUR", url: "https://www.ebay.de/itm/147592224474?_skw=Southampton+Ausw%C3%A4rtstrikot&hash=item225d2e9eda%3Ag%3App8AAeSw185qsxPp&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nhEaQEzkImHuVajTSZvH%2FF5i4pTMjpdZy2HTzk99icYD2wBJ4Goj6lXAN8mwG3rLqV8Ywm8YH48AlaT9hnuTchEju2qucdTa%2B9mLNLYAbkgsLCVkuKNFQwm6Gqv8a32iDazK4lpAvp60xqmwuMCfWN5aie0fG1ZU5riJj%2FpEVK8vnm0qZDllrPOyle1fOqgl3kyzU1x9LzsBpEB6SWxdrUg0YBW8O0hb1R6ud505YbIdfblDSxtclcFP%2B%2Bj%2B7RcHboZxX1dwlk5SQI3LwsQtO8kMKyJIDXNxfQRhmaRKshGTwq4M9HslDvSEpbc2XROqE%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "SOUTHAMPTON Fußball Trikot GR. MEDIUM Herren Away 2021-22 Fußball Trikot Oberteil Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/pp8AAeSw185qsxPp/s-l1600.jpg" },
     ],
   },
 {
@@ -84226,6 +84336,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 163.56, shipping: 21.15, currency: "EUR", url: "https://www.ebay.es/itm/227576132624?_skw=Paris+Saint-Germain+third+soccer+jersey&hash=item34fc983410%3Ag%3AhKQAAeSwld9q19ze&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva de fútbol Nike PSG Paris Saint Germain 2014/15 tercer jugador auténtico mediana", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/hKQAAeSwld9q19ze/s-l1600.jpg" },
+      { store: "eBay FR", price: 130.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.fr/itm/900037271535?_skw=Paris+Saint-Germain+maillot+third&hash=itemd18e66dfef%3Ag%3Abr0AAeSwfYdq3J5L&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot de football Paris Saint-Germain PSG Third 2014 2015 Thiago Silva", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/br0AAeSwfYdq3J5L/s-l1600.jpg" },
     ],
   },
 {
@@ -84824,6 +84935,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 51.18, shipping: 29.25, currency: "EUR", url: "https://www.ebay.es/itm/167942711990?_skw=Olympique+Lyonnais+home+soccer+jersey&hash=item271a2a6ab6%3Ag%3Ap28AAeSwdLRpHk2G&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "OLYMPIQUE LYONNAIS HOME FOOTBALL SHIRT 2019 2020 SOCCER JERSEY ADIDAS MENS XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/p28AAeSwdLRpHk2G/s-l1600.jpg" },
+      { store: "eBay FR", price: 30.86, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/800479094216?_skw=Olympique+Lyonnais+maillot+domicile&hash=itemba6045a5c8%3Ag%3A5PMAAeSwa4Fqd1WV&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "maillot de football domicile de l’OL Olympique Lyonnais 2019/2020 blanc XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/5PMAAeSwa4Fqd1WV/s-l1600.jpg" },
     ],
   },
 {
@@ -84860,6 +84972,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 62.77, shipping: 15.44, currency: "EUR", url: "https://www.ebay.es/itm/168424217811?_skw=Olympique+de+Marseille+third+soccer+jersey&hash=item2736dd9cd3%3Ag%3AElEAAOSwkq1ivVjy&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FUTBOL OLYMPIQUE DE MARSEILLE 2013 2014 TERCERA ADIDAS TALLA L ADULTO", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/ElEAAOSwkq1ivVjy/s-l1600.jpg" },
+      { store: "eBay FR", price: 51.66, shipping: 0.0, currency: "EUR", url: "https://www.ebay.fr/itm/266734280915?_skw=Olympique+de+Marseille+maillot+third&hash=item3e1a9a20d3%3Ag%3Ap1sAAOSwOTZl%7EuTv&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "++Maillot OM 2013-2014 third++", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/p1sAAOSwOTZl~uTv/s-l1600.jpg" },
     ],
   },
 {
@@ -84885,6 +84998,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay", price: 75.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/277360413204?_skw=Olympique+de+Marseille+third+soccer+jersey&hash=item4093f80a14%3Ag%3A2VcAAeSw8s9ot7is&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Olympique Marseille 2019 - 2020 third 3rd football shirt jersey Puma size XL,M,S", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/2VcAAeSw8s9ot7is/s-l1600.jpg" },
+      { store: "eBay FR", price: 17.0, shipping: 2.5, currency: "EUR", url: "https://www.ebay.fr/itm/134201434772?_skw=Olympique+de+Marseille+maillot+third&hash=item1f3f076294%3Ag%3AjooAAOSweNxi-9K5&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Flocage France OM 2019/20 Ligue 1 third 10 Payet officiel monblason maillot foot", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/jooAAOSweNxi-9K5/s-l1600.jpg" },
     ],
   },
 {
@@ -84947,6 +85061,7 @@ const productsData = [
       { store: "eBay", price: 62.9, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/376904260420?_skw=RB+Leipzig+home+soccer+jersey&hash=item57c13e9b44%3Ag%3ALPkAAeSwmHdpeCLK&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "RB Leipzig Home Jersey 2024/25 Puma White Red DryCELL Soccer Shirt Size L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/LPkAAeSwmHdpeCLK/s-l1600.jpg" },
       { store: "eBay GB", price: 38.99, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/365532721236?_skw=RB+Leipzig+2024+home+shirt&hash=item551b72b054%3Ag%3AZ3sAAeSwIhJpBIz%7E&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "RB Leipzig Home Shirt 2024/25", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/Z3sAAeSwIhJpBIz~/s-l1600.jpg" },
       { store: "eBay ES", price: 39.99, shipping: 15.78, currency: "EUR", url: "https://www.ebay.es/itm/407245484128?_skw=RB+Leipzig+home+soccer+jersey&hash=item5ed1b8f060%3Ag%3Alt8AAeSwGAhqtr0a&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nuevo: Puma, RB Leipzig camiseta local, temporada 2024/2025, blanco, talla M", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/lt8AAeSwGAhqtr0a/s-l1600.jpg" },
+      { store: "eBay DE", price: 65.0, shipping: 4.2, currency: "EUR", url: "https://www.ebay.de/itm/355872278865?_skw=RB+Leipzig+Heimtrikot&hash=item52dba40951%3Ag%3AchEAAOSwfd5mlOb3&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "RB Leipzig Home Jersey Replica Trikot 24/25 Erwachsene by Puma / Heimtrikot", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/chEAAOSwfd5mlOb3/s-l1600.jpg" },
     ],
   },
 {
@@ -86178,6 +86293,7 @@ const productsData = [
     offers: [
       { store: "eBay ES", price: 69.0, shipping: 13.83, currency: "EUR", url: "https://www.ebay.es/itm/336855731632?_skw=RB+Leipzig+away+soccer+jersey&hash=item4e6e2a8db0%3Ag%3ASAAAAeSw2Ilq2Mzq&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de visitante original Nike RB Leipzig 19/20 / talla S / azul oscuro rojo / NUEVO", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/SAAAAeSw2Ilq2Mzq/s-l1600.jpg" },
       { store: "eBay GB", price: 29.03, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/267292759768?_skw=RB+Leipzig+2019+away+shirt&hash=item3e3be3d6d8%3Ag%3AOksAAeSwqhNoUCJq&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "RB Leipzig Nike Away Shirt 2019/20 Men’s Size Large", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/OksAAeSwqhNoUCJq/s-l1600.jpg" },
+      { store: "eBay DE", price: 80.0, shipping: 2.9, currency: "EUR", url: "https://www.ebay.de/itm/147686499865?_skw=RB+Leipzig+Ausw%C3%A4rtstrikot&hash=item2262cd2619%3Ag%3ARL4AAeSw5QRq%7Eani&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "RB Leipzig Trikot 2019/20 Gr. XL Olmo 25 Auswärtstrikot Nike Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/RL4AAeSw5QRq~ani/s-l1600.jpg" },
     ],
   },
 {
@@ -86262,6 +86378,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 139.0, shipping: 14.49, currency: "EUR", url: "https://www.ebay.es/itm/407358697809?_skw=VfB+Stuttgart+home+soccer+jersey&hash=item5ed8787151%3Ag%3Am4MAAeSwSwlq9hJZ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta local VfB Stuttgart 2023/24 sin patrocinador limitada 5000 unidades talla M nueva", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/m4MAAeSwSwlq9hJZ/s-l1600.jpg" },
+      { store: "eBay DE", price: 85.0, shipping: 6.19, currency: "EUR", url: "https://www.ebay.de/itm/287300793953?_skw=VfB+Stuttgart+Heimtrikot&hash=item42e4763661%3Ag%3AKVEAAeSwFd5p8elf&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "VfB Stuttgart Trikot, Guirassy 9, Größe L, Heimtrikot 23/24, weiß, top Zustand", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/KVEAAeSwFd5p8elf/s-l1600.jpg" },
     ],
   },
 {
@@ -86323,6 +86440,7 @@ const productsData = [
     offers: [
       { store: "eBay ES", price: 75.0, shipping: 18.0, currency: "EUR", url: "https://www.ebay.es/itm/257838624260?_skw=Union+Berlin+third+soccer+jersey&hash=item3c08612e04%3Ag%3AIq0AAeSw9uxq7dzg&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "BNWT Union Berlin Tercera 3ª Camiseta de Fútbol 2024 - 2025 Adidas Adulto L", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/Iq0AAeSw9uxq7dzg/s-l1600.jpg" },
       { store: "eBay GB", price: 69.0, shipping: 9.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/287468371117?_skw=Union+Berlin+2024+third+shirt&hash=item42ee733cad%3Ag%3A0W8AAeSwwbZqWlhQ&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "1. FC Union Berlin third Football Soccer Shirt  2024-2025 BNWT adult SIZE L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/0W8AAeSwwbZqWlhQ/s-l1600.jpg" },
+      { store: "eBay DE", price: 79.95, shipping: 4.95, currency: "EUR", url: "https://www.ebay.de/itm/188939619124?_skw=Union+Berlin+Ausweichtrikot&hash=item2bfdadcb34%3Ag%3AFxsAAeSw4ptqqvk-&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas 1.FC Union Berlin Ausweichtrikot 3rd Third Jersey 2024/2025 [IP2175]", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/FxsAAeSw4ptqqvk-/s-l1600.jpg" },
     ],
   },
 {
@@ -88118,6 +88236,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 26.7, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/128199963049?_skw=Norwich+City+2017+home+shirt&hash=item1dd95031a9%3Ag%3AA%7EUAAeSwWZtqVKaZ&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Norwich City F.C. home shirt from the 2017-2018 size XXL Brand new With Tags", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/A~UAAeSwWZtqVKaZ/s-l1600.jpg" },
       { store: "eBay ES", price: 28.29, shipping: 14.98, currency: "EUR", url: "https://www.ebay.es/itm/960192955644?_skw=Norwich+City+home+soccer+jersey&hash=itemdf8ff5c4fc%3Ag%3AC3EAAOSwyNtlcGrD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FUTBOL LOCAL NORWICH CITY 2017/2018 ERREA TALLA M ADULTO", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/C3EAAOSwyNtlcGrD/s-l1600.jpg" },
+      { store: "eBay FR", price: 48.88, shipping: 16.9, currency: "EUR", url: "https://www.ebay.fr/itm/407358864510?_skw=Norwich+City+maillot+domicile&hash=item5ed87afc7e%3Ag%3A%7EqkAAOSwnpln4-S3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "MN179 ERREA NORWICH CITY FC Maillot De Match Domicile Homme 2017/18", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/~qkAAOSwnpln4-S3/s-l1600.jpg" },
     ],
   },
 {
@@ -88417,6 +88536,7 @@ const productsData = [
     brand: "macron",
     offers: [
       { store: "eBay ES", price: 53.4, shipping: 16.9, currency: "EUR", url: "https://www.ebay.es/itm/406753682167?_skw=Blackburn+Rovers+third+soccer+jersey&hash=item5eb468a2f7%3Ag%3AdMoAAeSwx0VpsEgQ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "10891 MACRON BLACKBURN ROVERS 3'MAGLIA TERCERA 24/25 MANGA CORTA 70007377 SM26", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/dMoAAeSwx0VpsEgQ/s-l1600.jpg" },
+      { store: "eBay FR", price: 62.24, shipping: 16.9, currency: "EUR", url: "https://www.ebay.fr/itm/940065088007?_skw=Blackburn+Rovers+maillot+third&hash=itemdae03ee207%3Ag%3AdMoAAeSwx0VpsEgQ&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mJoWpUbN1KkLgu8mkUE7HmuJ7V7Ccj6%2FX3TmFFyYz4jTbgTjoI6mSzfkk4DkMcVRpmznG1QfZYPQQWEj7fvBWstUMfPRaV84YJazr%2FjI8lKDm1b8IBGSoWPPRitH12jkvHdjpisphvAj45Am7AOutll6az60h09EH1fhLKDn86gOG7KXx3PsQLm8BDjaf6KuSYVbEICyf5NqWgG%2F0U8wR%2FRDdoS7pM1AeOFt1LpYftIBGqBrjFyeNC7yDKakKGKzj9jNvugAV9WZ%2B19I2zp1iTyGB5Rz6pFCpw48RZF%2BtcHIbA4U5Xi2867tMCj1v7yPg%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "10891 MACRON BLACKBURN ROVERS 3'MAGLIA THIRD 24/25 MANCHES COURTES 70007377 SM26", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/dMoAAeSwx0VpsEgQ/s-l1600.jpg" },
     ],
   },
 {
@@ -88699,6 +88819,1938 @@ const productsData = [
     offers: [
       { store: "eBay ES", price: 15.85, shipping: 14.81, currency: "EUR", url: "https://www.ebay.es/itm/167713823190?_skw=VfR+Aalen+home+soccer+jersey&hash=item270c85d9d6%3Ag%3AhaYAAeSwf5RonJkJ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol para hombre negra VFR Aalen Home 2019-2020 camiseta de fútbol camiseta superior", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/haYAAeSwf5RonJkJ/s-l1600.jpg" },
       { store: "eBay GB", price: 16.4, shipping: 3.75, currency: "GBP", url: "https://www.ebay.co.uk/itm/178482435774?_skw=VfR+Aalen+2019+home+shirt&hash=item298e61d6be%3Ag%3AW-IAAeSw3lJqoXW3&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Men's Football Shirt Black VFR Aalen Home 2019-2020 Soccer Jersey Top T-Shirt", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/W-IAAeSw3lJqoXW3/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "strasbourg-goalkeeper-202526",
+    teamKey: "strasbourg",
+    season: "2025/26",
+    typeKey: "goalkeeper",
+    colorHex: "#0072CE",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 78.7, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/287251393242?_skw=RC+Strasbourg+maillot+gardien&hash=item42e1846ada%3Ag%3A71UAAeSwgV5p0Ao3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Rc Strasbourg Maillot Gardien Orange Adulte 25/26 Taille XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/71UAAeSwgV5p0Ao3/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "dortmund-goalkeeper-202526",
+    teamKey: "dortmund",
+    season: "2025/26",
+    typeKey: "goalkeeper",
+    colorHex: "#FDE100",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 70.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/327409091731?_skw=Borussia+Dortmund+Torwarttrikot&hash=item4c3b1a4493%3Ag%3AGuAAAeSwTWpq0zRa&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "BVB Borussia Dortmund Torwart Trikot Kobel 1 XXXL Grün 25/26 NEU Puma", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/GuAAAeSwTWpq0zRa/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "fcmagdeburg-away-202627",
+    teamKey: "fcmagdeburg",
+    season: "2026/27",
+    typeKey: "away",
+    colorHex: "#008751",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 69.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/407074481136?_skw=1.+FC+Magdeburg+Ausw%C3%A4rtstrikot&hash=item5ec787a3f0%3Ag%3ANw4AAeSwZnFqV1xq&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hummel 1. FCM FC Magdeburg Herren Trikot Away Auswärts Chutney 2026 27 Gr. M XXL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/Nw4AAeSwZnFqV1xq/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "fcmagdeburg-home-202627",
+    teamKey: "fcmagdeburg",
+    season: "2026/27",
+    typeKey: "home",
+    colorHex: "#008751",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 69.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/407026336623?_skw=1.+FC+Magdeburg+Heimtrikot&hash=item5ec4a9036f%3Ag%3AZnkAAeSwogFqPQ9v&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hummel 1. FCM FC Magdeburg Herren Trikot Home Heim weiß blau 2026 2027 Gr. M XXL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/ZnkAAeSwogFqPQ9v/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "freiburg-home-202627",
+    teamKey: "freiburg",
+    season: "2026/27",
+    typeKey: "home",
+    colorHex: "#000000",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 149.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/860150270884?_skw=SC+Freiburg+Heimtrikot&hash=itemc844f38ba4%3Ag%3ALOMAAeSwZihq-4i8&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Derry Scherhant SC Freiburg Trikot 2026/2027 Heim-Jersey 7 Home 26/27 Heimtrikot", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/LOMAAeSwZihq-4i8/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "hamburg-away-202526",
+    teamKey: "hamburg",
+    season: "2025/26",
+    typeKey: "away",
+    colorHex: "#0D1A5C",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 71.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/168648965287?_skw=Hamburger+SV+Ausw%C3%A4rtstrikot&hash=item274442fca7%3Ag%3AX2UAAeSwmX1qk07p&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas HSV Hamburger SV Trikot Auswärtstrikot 2025/2026 25/26 S-M-L-XL-2XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/X2UAAeSwmX1qk07p/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "heidenheim-away-202627",
+    teamKey: "heidenheim",
+    season: "2026/27",
+    typeKey: "away",
+    colorHex: "#E2001A",
+    colorHexSecondary: "#002856",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 40.0, shipping: 2.9, currency: "EUR", url: "https://www.ebay.de/itm/407227239812?_skw=1.+FC+Heidenheim+Ausw%C3%A4rtstrikot&hash=item5ed0a28d84%3Ag%3AMOQAAeSweGhqrWVS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA 1. FC Heidenheim 1846 Trikot Blau 26/27 Auswärts Kurzarm XL Neu Original", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/MOQAAeSweGhqrWVS/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "heidenheim-home-202526",
+    teamKey: "heidenheim",
+    season: "2025/26",
+    typeKey: "home",
+    colorHex: "#E2001A",
+    colorHexSecondary: "#002856",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 35.0, shipping: 2.9, currency: "EUR", url: "https://www.ebay.de/itm/407227484164?_skw=1.+FC+Heidenheim+Heimtrikot&hash=item5ed0a64804%3Ag%3A9HIAAeSw7LZqrYWN&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA 1. FC Heidenheim 1846 Trikot Rot 25/26 Heim Gr. XXL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/9HIAAeSw7LZqrYWN/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "hoffenheim-away-202627",
+    teamKey: "hoffenheim",
+    season: "2026/27",
+    typeKey: "away",
+    colorHex: "#1961B5",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 70.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/178331441850?_skw=TSG+Hoffenheim+Ausw%C3%A4rtstrikot&hash=item298561daba%3Ag%3A-dEAAeSwhEBqX4cs&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nTs6d5%2Fl9fTPRd8zuG07h0OMaEoC8ixClqmUUWQmh3uxOX4fQPT0JiEOWrEZBFiQ9CKeQCgArwcHhchJIR9%2BLwIX7AdeDQXRX6DLBLDWO5yBd5qDIQioVI%2BK62xbAV2xHY3iKwyvYPYSzFap7oOE26hOXAhHh81FpNvUK2M6NHqzaBX80rCtMC69AerN9UT%2FxRE0uQMRKnqxH6GJPaSvTaJPz1eaMYF1cKiOI1DoLncH0l3V5tLk4jMoBxE6xOJ702MmldFahjfCpGiVLb7A%2BA28Q1SExSCLg9WdmhazIsGbzUVqolUMns0VgFJ4yso9o%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "TSG Hoffenheim Auswärtstrikot 26/27 | AWAY SHIRT | Macron | Sand/Navy | M ", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/-dEAAeSwhEBqX4cs/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "hoffenheim-home-202627",
+    teamKey: "hoffenheim",
+    season: "2026/27",
+    typeKey: "home",
+    colorHex: "#1961B5",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 70.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/178380242425?_skw=TSG+Hoffenheim+Heimtrikot&hash=item29884a7df9%3Ag%3APt0AAeSwEG1qdL6C&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "TSG Hoffenheim Heimtrikot 26/27 | HOME SHIRT | Macron | Blau | L", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/Pt0AAeSwEG1qdL6C/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "hoffenheim-third-202627",
+    teamKey: "hoffenheim",
+    season: "2026/27",
+    typeKey: "third",
+    colorHex: "#1961B5",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 75.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/880167952154?_skw=TSG+Hoffenheim+Ausweichtrikot&hash=itemccee191f1a%3Ag%3AoQMAAeSw6WBrDphf&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "TSG Hoffenheim Trikot 2026/27 | Macron | Ausweichtrikot l Flieder | XL | Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/oQMAAeSw6WBrDphf/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "huddersfield-home-202526",
+    teamKey: "huddersfield",
+    season: "2025/26",
+    typeKey: "home",
+    colorHex: "#0E63AD",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 50.29, shipping: 14.28, currency: "EUR", url: "https://www.ebay.de/itm/178208768634?_skw=Huddersfield+Town+Heimtrikot&hash=item297e12027a%3Ag%3A6sEAAeSwjiVqBINU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Huddersfield Town Castore Heim-Fußballtrikot 2025-26 Neu Herren Jersey", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/6sEAAeSwjiVqBINU/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "koln-prematch-202526",
+    teamKey: "koln",
+    season: "2025/26",
+    typeKey: "prematch",
+    colorHex: "#ED1C24",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 47.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/388895149706?_skw=1.+FC+K%C3%B6ln+Prematch+Trikot&hash=item5a8bf50e8a%3Ag%3AUGoAAeSwkoZoyH7V&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "1.FC Köln Gr. M L XL 2XL Pre Match Shirt 2025/26 3rd Aufwärm Trikot Ausweich Dom", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/UGoAAeSwkoZoyH7V/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "koln-third-202526",
+    teamKey: "koln",
+    season: "2025/26",
+    typeKey: "third",
+    colorHex: "#ED1C24",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 39.0, shipping: 6.95, currency: "EUR", url: "https://www.ebay.de/itm/128150292415?_skw=1.+FC+K%C3%B6ln+Ausweichtrikot&hash=item1dd65a47bf%3Ag%3AsBwAAeSwtbBq2f58&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "1. FC Köln Third Long Sleeve Shirt 2025/26 Hummel Size M New", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/sBwAAeSwtbBq2f58/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "rbleipzig-training-202526",
+    teamKey: "rbleipzig",
+    season: "2025/26",
+    typeKey: "training",
+    colorHex: "#DD0741",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 39.0, shipping: 5.25, currency: "EUR", url: "https://www.ebay.de/itm/357421500066?_skw=RB+Leipzig+Trainingsshirt&hash=item5337fb46a2%3Ag%3AbAMAAeSwxhNok19b&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "RB Leipzig Puma Training Shirt / Jersey Erwachsene 25/26 / 781787", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/bAMAAeSwxhNok19b/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "reading-home-202526",
+    teamKey: "reading",
+    season: "2025/26",
+    typeKey: "home",
+    colorHex: "#004494",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 49.0, shipping: 6.95, currency: "EUR", url: "https://www.ebay.de/itm/128150292072?_skw=Reading+Heimtrikot&hash=item1dd65a4668%3Ag%3A%7EvQAAeSwUb5q2f5t&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Reading Home Shirt 2025/26 Macron Size S New", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/~vQAAeSwUb5q2f5t/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "stuttgart-away-202526",
+    teamKey: "stuttgart",
+    season: "2025/26",
+    typeKey: "away",
+    colorHex: "#E32219",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 71.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/168698809790?_skw=VfB+Stuttgart+Ausw%C3%A4rtstrikot&hash=item27473b8dbe%3Ag%3AYRwAAeSwOZRqrbis&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "JAKO VfB Stuttgart Trikot Auswärtstrikot 2025/2026 25/26 - S/M/L/XL/2XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/YRwAAeSwOZRqrbis/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "stuttgart-goalkeeper-202627",
+    teamKey: "stuttgart",
+    season: "2026/27",
+    typeKey: "goalkeeper",
+    colorHex: "#E32219",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 118.93, shipping: 6.19, currency: "EUR", url: "https://www.ebay.de/itm/278429917726?_skw=VfB+Stuttgart+Torwarttrikot&hash=item40d3b7621e%3Ag%3AyfIAAeSwz5dqwFyy&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "VfB Stuttgart Torwart Trikot 2026/2027 - XXL NEU", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/yfIAAeSwz5dqwFyy/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "stuttgart-third-202627",
+    teamKey: "stuttgart",
+    season: "2026/27",
+    typeKey: "third",
+    colorHex: "#E32219",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 85.84, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/327331986312?_skw=VfB+Stuttgart+Ausweichtrikot&hash=item4c3681bb88%3Ag%3AbHEAAeSw94Nqkrb3&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "JAKO VfB Stuttgart Trikot Ausweich Ausweichtrikot 26/27 - ST4226I", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/bHEAAeSw94Nqkrb3/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "werderbremen-third-202526",
+    teamKey: "werderbremen",
+    season: "2025/26",
+    typeKey: "third",
+    colorHex: "#1D9053",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 71.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/168702275898?_skw=Werder+Bremen+Ausweichtrikot&hash=item274770713a%3Ag%3AJX8AAeSwBa1qr7Yn&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hummel SV Werder Bremen Trikot Ausweichtrikot 2025/2026 25/26 - 60 Jahre ", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/JX8AAeSwBa1qr7Yn/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "werderbremen-training-202627",
+    teamKey: "werderbremen",
+    season: "2026/27",
+    typeKey: "training",
+    colorHex: "#1D9053",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 39.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/407095078932?_skw=Werder+Bremen+Trainingsshirt&hash=item5ec8c1f014%3Ag%3AM%7EkAAeSwgblqYyrA&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hummel SV Werder Bremen Herren Trainingsshirt Pro Shirt grün 2026 2027 Gr. M XXL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/M~kAAeSwgblqYyrA/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "blackburn-away-202526",
+    teamKey: "blackburn",
+    season: "2025/26",
+    typeKey: "away",
+    colorHex: "#009EE0",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 49.0, shipping: 6.95, currency: "EUR", url: "https://www.ebay.de/itm/128150294160?_skw=Blackburn+Rovers+Ausw%C3%A4rtstrikot&hash=item1dd65a4e90%3Ag%3AIFYAAeSwxoNq2f6D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Blackburn Rovers Away Shirt 2025/26 Macron Size L New", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/IFYAAeSwxoNq2f6D/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "gladbach-away-202526",
+    teamKey: "gladbach",
+    season: "2025/26",
+    typeKey: "away",
+    colorHex: "#000000",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 90.95, shipping: 14.28, currency: "EUR", url: "https://www.ebay.de/itm/800734572786?_skw=Borussia+M%C3%B6nchengladbach+Ausw%C3%A4rtstrikot&hash=itemba6f7ff0f2%3Ag%3ALIMAAeSwkJlqu7hU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "BOR MONCHENGLADBACH PUMA Auswärts Trikot 2025-26 Neu Herren Größen BNWT", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/LIMAAeSwkJlqu7hU/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "gladbach-home-202526",
+    teamKey: "gladbach",
+    season: "2025/26",
+    typeKey: "home",
+    colorHex: "#000000",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 48.97, shipping: 4.95, currency: "EUR", url: "https://www.ebay.de/itm/840062988988?_skw=Borussia+M%C3%B6nchengladbach+Heimtrikot&hash=itemc397a7f2bc%3Ag%3AcqkAAeSw755q37Eh&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA Borussia Mönchengladbach BMG Heimtrikot Home Jersey 2025/26 XL [779757-01]", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/cqkAAeSw755q37Eh/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "hamburg-home-202526",
+    teamKey: "hamburg",
+    season: "2025/26",
+    typeKey: "home",
+    colorHex: "#0D1A5C",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 55.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/880106149061?_skw=Hamburger+SV+Heimtrikot&hash=itemccea6a14c5%3Ag%3AN%7EMAAeSwiw9q9KT%7E&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "HSV Hamburger SV Adidas Herren Fußball Trikot Grösse XL 2025/26 Heimtrikot", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/N~MAAeSwiw9q9KT~/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "hannover96-home-202627",
+    teamKey: "hannover96",
+    season: "2026/27",
+    typeKey: "home",
+    colorHex: "#78BE20",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 72.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/178337776474?_skw=Hannover+96+Heimtrikot&hash=item2985c2835a%3Ag%3AhMYAAeSwFdNqYi5m&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hannover 96 Trikot 2026/27 | Macron | Heimtrikot l Home-Shirt l Rot | M | Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/hMYAAeSwFdNqYi5m/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "watford-home-202526",
+    teamKey: "watford",
+    season: "2025/26",
+    typeKey: "home",
+    colorHex: "#FBEE23",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 38.5, shipping: 11.09, currency: "EUR", url: "https://www.ebay.de/itm/188295494763?_skw=Watford+Heimtrikot&hash=item2bd7493c6b%3Ag%3A378AAeSwYbhp5V45&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Watford FC Fußball Trikot Home Large, XL, XXL Fußball Trikot 2025/26 Football Top", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/378AAeSwYbhp5V45/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "parisfc-home-kids",
+    teamKey: "parisfc",
+    season: "2026",
+    typeKey: "home",
+    colorHex: "#001E62",
+    colorHexSecondary: "#ED1C24",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    offers: [
+      { store: "eBay FR", price: 52.89, shipping: 13.0, currency: "EUR", url: "https://www.ebay.fr/itm/366759092875?_skw=Paris+FC+maillot+domicile+enfant&hash=item55648ba28b%3Ag%3AyJEAAeSw03Nq3Opo&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Paris FC Maillot Enfant Domicile Bleu GR. 152 Neuf OVP Manches Courtes", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/yJEAAeSw03Nq3Opo/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "fcmagdeburg-away-kids",
+    teamKey: "fcmagdeburg",
+    season: "2026",
+    typeKey: "away",
+    colorHex: "#008751",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    offers: [
+      { store: "eBay DE", price: 59.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/407074478162?_skw=1.+FC+Magdeburg+Ausw%C3%A4rtstrikot+Kinder&hash=item5ec7879852%3Ag%3AYF8AAeSwS0BqV1vh&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hummel 1. FCM FC Magdeburg Kinder Trikot Auswärts Away Chutney 2026 Gr. 140 164", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/YF8AAeSwS0BqV1vh/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "fcmagdeburg-home-kids",
+    teamKey: "fcmagdeburg",
+    season: "2026",
+    typeKey: "home",
+    colorHex: "#008751",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    offers: [
+      { store: "eBay DE", price: 59.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/407026335033?_skw=1.+FC+Magdeburg+Heimtrikot+Kinder&hash=item5ec4a8fd39%3Ag%3AtCEAAeSwS95qPQ8S&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hummel 1. FCM FC Magdeburg Kinder Trikot Home Heim weiß blau 2026 27 Gr. 140 164", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/tCEAAeSwS95qPQ8S/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "gladbach-home-kids",
+    teamKey: "gladbach",
+    season: "2026",
+    typeKey: "home",
+    colorHex: "#000000",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    offers: [
+      { store: "eBay DE", price: 59.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/406952436450?_skw=Borussia+M%C3%B6nchengladbach+Heimtrikot+Kinder&hash=item5ec04162e2%3Ag%3AawoAAeSwTFBqFWch&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma BMG Mönchengladbach Kinder Trikot Jersey Home Heim weiß 2026 2027 140 152", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/awoAAeSwTFBqFWch/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hamburg-away-kids",
+    teamKey: "hamburg",
+    season: "2026",
+    typeKey: "away",
+    colorHex: "#0D1A5C",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    offers: [
+      { store: "eBay DE", price: 70.0, shipping: 6.19, currency: "EUR", url: "https://www.ebay.de/itm/389464274117?_skw=Hamburger+SV+Ausw%C3%A4rtstrikot+Kinder&hash=item5aade134c5%3Ag%3AN4kAAeSwWO9pXe5U&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hamburger SV Adidas Kinder Trikot Gr 140 Neu HSV Auswärts", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/N4kAAeSwWO9pXe5U/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hannover96-home-kids",
+    teamKey: "hannover96",
+    season: "2026",
+    typeKey: "home",
+    colorHex: "#78BE20",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    offers: [
+      { store: "eBay DE", price: 61.96, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/178439697981?_skw=Hannover+96+Heimtrikot+Kinder&hash=item298bd5b63d%3Ag%3AojoAAeSwMf5qja2u&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hannover 96 Trikot 2026/27 | Macron | Kinder Heimtrikot l Rot | JXL l 164  | Neu", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/ojoAAeSwMf5qja2u/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "stpauli-away-kids",
+    teamKey: "stpauli",
+    season: "2026",
+    typeKey: "away",
+    colorHex: "#6B4226",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    offers: [
+      { store: "eBay DE", price: 64.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/407037468771?_skw=FC+St.+Pauli+Ausw%C3%A4rtstrikot+Kinder&hash=item5ec552e063%3Ag%3A1AwAAeSwk4BqQ4hF&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma FCSP FC St. Pauli Kinder Trikot Away Auswärts weiß 2026 2027 140 164", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/1AwAAeSwk4BqQ4hF/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "stuttgart-away-kids",
+    teamKey: "stuttgart",
+    season: "2026",
+    typeKey: "away",
+    colorHex: "#E32219",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    offers: [
+      { store: "eBay DE", price: 68.44, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/227495568285?_skw=VfB+Stuttgart+Ausw%C3%A4rtstrikot+Kinder&hash=item34f7cae39d%3Ag%3AB98AAeSwdK5qkshJ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "JAKO VfB Stuttgart Trikot Away Auswärtstrikot 26/27 Kinder - ST4226AK", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/B98AAeSwdK5qkshJ/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "stuttgart-home-kids",
+    teamKey: "stuttgart",
+    season: "2026",
+    typeKey: "home",
+    colorHex: "#E32219",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    offers: [
+      { store: "eBay DE", price: 68.44, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/327330857064?_skw=VfB+Stuttgart+Heimtrikot+Kinder&hash=item4c36708068%3Ag%3AIuAAAeSwjhxqkbu1&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "JAKO VfB Stuttgart Trikot Home Heimtrikot 26/27 Kinder - ST4226HK", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/IuAAAeSwjhxqkbu1/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "stuttgart-third-kids",
+    teamKey: "stuttgart",
+    season: "2026",
+    typeKey: "third",
+    colorHex: "#E32219",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    offers: [
+      { store: "eBay DE", price: 68.44, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/327332005220?_skw=VfB+Stuttgart+Ausweichtrikot+Kinder&hash=item4c36820564%3Ag%3AqtgAAeSwXSZqkr2F&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "JAKO VfB Stuttgart Trikot Ausweich Ausweichtrikot 26/27 Kinder - ST4226IK", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/qtgAAeSwXSZqkr2F/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "werderbremen-home-kids",
+    teamKey: "werderbremen",
+    season: "2026",
+    typeKey: "home",
+    colorHex: "#1D9053",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    offers: [
+      { store: "eBay DE", price: 59.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/407093003152?_skw=Werder+Bremen+Heimtrikot+Kinder&hash=item5ec8a24390%3Ag%3AzaMAAeSwJaRqYfGR&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hummel SV Werder Bremen Kinder Trikot Home Heim weiß grün 2026 2027 Gr. 140 164", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/zaMAAeSwJaRqYfGR/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "anderlecht-retro-200102-home",
+    teamKey: "anderlecht",
+    season: "2001/02",
+    typeKey: "retro",
+    colorHex: "#5B2A86",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 145.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.fr/itm/197715645709?_skw=Anderlecht+maillot+domicile&hash=item2e08c5550d%3Ag%3A8%7EoAAeSw671oz-FR&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot domicile Adidas domicile Rsc Anderlecht 2001-2002 XXL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/8~oAAeSw671oz-FR/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "augsburg-retro-202122-home",
+    teamKey: "augsburg",
+    season: "2021/22",
+    typeKey: "retro",
+    colorHex: "#BA3733",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 47.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/800747842140?_skw=FC+Augsburg+Heimtrikot&hash=itemba704a6a5c%3Ag%3ACOkAAeSw8pNqv5cI&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC Augsburg Heimtrikot 2021/22 164 - Fußball Trikot Kindergröße", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/COkAAeSw8pNqv5cI/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "auxerre-retro-202324-away",
+    teamKey: "auxerre",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#FFFFFF",
+    colorHexSecondary: "#002F6C",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 62.94, shipping: 16.9, currency: "EUR", url: "https://www.ebay.fr/itm/940079978629?_skw=AJ+Auxerre+maillot+ext%C3%A9rieur&hash=itemdae1221885%3Ag%3AnsEAAeSwv5NptCAH&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "10966 Macron AJ Auxerre Maillot Extérieur 1' 1re 2023/2024 Manche Courte L", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/nsEAAeSwv5NptCAH/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "auxerre-retro-202324-third",
+    teamKey: "auxerre",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#FFFFFF",
+    colorHexSecondary: "#002F6C",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 62.94, shipping: 16.9, currency: "EUR", url: "https://www.ebay.fr/itm/407366663338?_skw=AJ+Auxerre+maillot+third&hash=item5ed8f1fcaa%3Ag%3AUegAAeSwAHNptCYb&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "10967 MACRON AUXERRE T-SHIRT 3' MATCH 23/24 THIRD MANCHES COURTES 40003616 SM26", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/UegAAeSwAHNptCYb/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "bayern-retro-199495-home",
+    teamKey: "bayern",
+    season: "1994/95",
+    typeKey: "retro",
+    colorHex: "#DC052D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 128.27, shipping: 14.26, currency: "EUR", url: "https://www.ebay.de/itm/960249690602?_skw=Bayern+Munich+Heimtrikot&hash=itemdf935779ea%3Ag%3A9jwAAeSwxT1o6Zs2&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bayern Munich 1994-1995 Heim Trikot für Fußball (Ausgezeichnet) XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/9jwAAeSwxT1o6Zs2/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "birminghamcity-retro-201213-home",
+    teamKey: "birminghamcity",
+    season: "2012/13",
+    typeKey: "retro",
+    colorHex: "#0053A0",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 19.2, shipping: 6.11, currency: "EUR", url: "https://www.ebay.de/itm/157859824458?_skw=Birmingham+City+Heimtrikot&hash=item24c12dc34a%3Ag%3AdQUAAOSwjjtl0lM5&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Birmingham City 2012/13 Heim Fußball Shirt Trikot DIADORA XLB 11-12 Jahre", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/dQUAAOSwjjtl0lM5/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "blackburn-retro-202324-home",
+    teamKey: "blackburn",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#009EE0",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 71.29, shipping: 12.21, currency: "EUR", url: "https://www.ebay.de/itm/117478968732?_skw=Blackburn+Rovers+Heimtrikot&hash=item1b5a4acd9c%3Ag%3AcnMAAeSw0%7Etqz4FK&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nLccH4y23kmbxsQRgtOg3VzqWHle9gRcr38J1%2BFWDDCUhgg7n4Ob1kaHvdofkZ6a0ke4ufghiduwWlKGv1rRrCor%2FyunckxG0F56pNHaT%2F0Q0NcFMgm%2BqQiJIznS2dllJyzOi0hA4Ai1Az0oMXcKMuGllozrcBePCugI0iSLUunj0XkgoVPALIJL4pWyYY48XQ4gg7iVS0ZxfKcwpY78TENxPHr8s8RsRht0c2AonE56A%2FvuwzC1MioU30Db600x9oBnHJER6KN2AQhUDWCQsO3wIG72zKsbQ3BA0AZeWF332CjzgCkCCcqQAnJPemIB0%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Blackburn Rovers Football Shirt Macron Large Home Kit Trikot 2023 2024 LL97", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/cnMAAeSw0~tqz4FK/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "charlton-retro-202122-away",
+    teamKey: "charlton",
+    season: "2021/22",
+    typeKey: "retro",
+    colorHex: "#D4021D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 56.94, shipping: 22.78, currency: "EUR", url: "https://www.ebay.de/itm/940052260498?_skw=Charlton+Athletic+Ausw%C3%A4rtstrikot&hash=itemdadf7b2692%3Ag%3Al44AAeSw9vNqyCCS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Charlton Athletic 2021/22 Auswärts Fußballtrikot 5XL Hummel Weiß Jersey BNWT", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/l44AAeSw9vNqyCCS/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "charlton-retro-202324-away",
+    teamKey: "charlton",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#D4021D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 18.54, shipping: 10.4, currency: "EUR", url: "https://www.ebay.de/itm/176821752371?_skw=Charlton+Athletic+Ausw%C3%A4rtstrikot&hash=item292b65d233%3Ag%3AvJAAAOSwWXdmVRt4&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Charlton Athletic Fußball Trikot Gr. XXXXL (4XL) Auswärts Grau Fußball Trikot 2023/24", inStock: true, sizes: ["4XL"], imageUrl: "https://i.ebayimg.com/images/g/vJAAAOSwWXdmVRt4/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "charlton-retro-200203-home",
+    teamKey: "charlton",
+    season: "2002/03",
+    typeKey: "retro",
+    colorHex: "#D4021D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 113.67, shipping: 14.21, currency: "EUR", url: "https://www.ebay.de/itm/960244564311?_skw=Charlton+Athletic+Heimtrikot&hash=itemdf93094157%3Ag%3AdqUAAeSwd9to3ws6&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Charlton Athletic 2002-2003 Heim Fußball Trikot (BNWT) XXL (46-48) XXL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/dqUAAeSwd9to3ws6/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "dortmund-retro-201112-home",
+    teamKey: "dortmund",
+    season: "2011/12",
+    typeKey: "retro",
+    colorHex: "#FDE100",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 49.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/257812920848?_skw=Borussia+Dortmund+Heimtrikot&hash=item3c06d8fa10%3Ag%3Au0AAAeSw2HNq2uTm&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "BVB Dortmund Trikot 2011/12 Kappa L Heimtrikot Meister Double 2012", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/u0AAAeSw2HNq2uTm/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "frankfurt-retro-202324-away",
+    teamKey: "frankfurt",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#E1000F",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 120.0, shipping: 7.0, currency: "EUR", url: "https://www.ebay.de/itm/287723761656?_skw=Eintracht+Frankfurt+Ausw%C3%A4rtstrikot&hash=item42fdac2ff8%3Ag%3AxwwAAeSwdqlqULRX&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Eintracht Frankfurt Auswärts Trikot 2023 2024 23/24 XL Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/xwwAAeSwdqlqULRX/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "frankfurt-retro-201617-home",
+    teamKey: "frankfurt",
+    season: "2016/17",
+    typeKey: "retro",
+    colorHex: "#E1000F",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 139.95, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/318877464837?_skw=Eintracht+Frankfurt+Heimtrikot&hash=item4a3e93f905%3Ag%3AB1kAAeSwJs5qqjyQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Eintracht Frankfurt Trikot 2016/17 Gacinovic SGE Heim Shirt Jersey Gr. S / M", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/B1kAAeSwJs5qqjyQ/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "frankfurt-retro-202425-home",
+    teamKey: "frankfurt",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#E1000F",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 95.0, shipping: 6.19, currency: "EUR", url: "https://www.ebay.de/itm/127412122676?_skw=Eintracht+Frankfurt+Heimtrikot&hash=item1daa5ab434%3Ag%3AENIAAeSwtM5o4O7I&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Eintracht Frankfurt Heim-Trikot 2024/2025, Herren, Größe M", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/ENIAAeSwtM5o4O7I/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "freiburg-retro-201920-home",
+    teamKey: "freiburg",
+    season: "2019/20",
+    typeKey: "retro",
+    colorHex: "#000000",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 63.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/800747792982?_skw=SC+Freiburg+Heimtrikot&hash=itemba7049aa56%3Ag%3ArRMAAeSwoPxqv5Zr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "SC Freiburg Heimtrikot 2019/20 S - Fußball Trikot", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/rRMAAeSwoPxqv5Zr/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "gladbach-retro-201314-home",
+    teamKey: "gladbach",
+    season: "2013/14",
+    typeKey: "retro",
+    colorHex: "#000000",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 33.0, shipping: 3.0, currency: "EUR", url: "https://www.ebay.de/itm/117290016529?_skw=Borussia+M%C3%B6nchengladbach+Heimtrikot&hash=item1b4f079f11%3Ag%3AnEkAAOSwOIpeF66F&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Borussia Mönchengladbach - Kappa Trikot - Heimtrikot - 2013/2014 Größe L - NEU", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/nEkAAOSwOIpeF66F/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "gladbach-retro-201415-home",
+    teamKey: "gladbach",
+    season: "2014/15",
+    typeKey: "retro",
+    colorHex: "#000000",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 39.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/306289257927?_skw=Borussia+M%C3%B6nchengladbach+Heimtrikot&hash=item4750432dc7%3Ag%3A9UwAAOSwI8hoGl-f&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kCsrlpMRCH2wA9zy%2BSXAtU3a1LvzLxXAswmZBmiVePjNDS3UfIxmdKREQXR6RWvHEaxM0BWKpbd0uvagwxCcFqWwHCpLRulDcsVKGgsOrDak2mYuvgo0dF7sCTB59p0yE6QH9Cfy%2FAQW%2FaDL0cebefBEul6Wjms3U2NxBMkpDHQewnpjx%2FQC%2FLCiUNwzQOcHoPVmEiDMJ9fD3yYtU6VNHh6E%2FOMof1LtDoSslud75AsnRZCOj8hzoYfeLzMYXruA%2Ffq7mkX9LkSe6aoyOibDgQTedaBz6O5jooC%2BRAnCWXnle82nmRuOB%2B9lsgZqSVg48%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Kappa Borussia Mönchengladbach BMG Gladbach Heim Trikot 2014/2015  NEU in OVP", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/9UwAAOSwI8hoGl-f/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "gladbach-retro-201718-home",
+    teamKey: "gladbach",
+    season: "2017/18",
+    typeKey: "retro",
+    colorHex: "#000000",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 29.95, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/182594429975?_skw=Borussia+M%C3%B6nchengladbach+Heimtrikot&hash=item2a8379e417%3Ag%3A8zAAAOSw42dZKVGs&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Borussia Mönchengladbach Heim Home Trikot 2017/2018 Kappa Gr. 128 bis 3XL weiß", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/8zAAAOSw42dZKVGs/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "gladbach-retro-202021-home",
+    teamKey: "gladbach",
+    season: "2020/21",
+    typeKey: "retro",
+    colorHex: "#000000",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 39.95, shipping: 2.9, currency: "EUR", url: "https://www.ebay.de/itm/377579407137?_skw=Borussia+M%C3%B6nchengladbach+Heimtrikot&hash=item57e97c8721%3Ag%3AvdEAAeSwdMZq8D7o&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Borussia Mönchengladbach Trikot Puma Heim 2020/21 Größe M 110 Jahre Gladbach", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/vdEAAeSwdMZq8D7o/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hamburg-retro-201718-away",
+    teamKey: "hamburg",
+    season: "2017/18",
+    typeKey: "retro",
+    colorHex: "#0D1A5C",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 45.0, shipping: 6.19, currency: "EUR", url: "https://www.ebay.de/itm/317715183980?_skw=Hamburger+SV+Ausw%C3%A4rtstrikot&hash=item49f94cf96c%3Ag%3AkDIAAeSwYfNpVDtD&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hamburger SV Trikot AuswärtsTrikot 2017/2018", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/kDIAAeSwYfNpVDtD/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hamburg-retro-201920-away",
+    teamKey: "hamburg",
+    season: "2019/20",
+    typeKey: "retro",
+    colorHex: "#0D1A5C",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 92.7, shipping: 16.44, currency: "EUR", url: "https://www.ebay.de/itm/286973377862?_skw=Hamburger+SV+Ausw%C3%A4rtstrikot&hash=item42d0f23d46%3Ag%3Avt4AAeSw0MhojzKM&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "HAMBURGER SV HAMBURG 2019/2020 AWAY FOOTBALL SHIRT TRIKOT GR XL ADIDAS NEU MIT ETIKETT", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/vt4AAeSw0MhojzKM/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hamburg-retro-202021-away",
+    teamKey: "hamburg",
+    season: "2020/21",
+    typeKey: "retro",
+    colorHex: "#0D1A5C",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 85.0, shipping: 5.19, currency: "EUR", url: "https://www.ebay.de/itm/860181624540?_skw=Hamburger+SV+Ausw%C3%A4rtstrikot&hash=itemc846d1f6dc%3Ag%3An%7EAAAeSwNDRrCUmg&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hamburger SV HSV Trikot(Auswärts) 2020/21,M/Medium,NEU mit Etikett", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/n~AAAeSwNDRrCUmg/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hamburg-retro-202223-away",
+    teamKey: "hamburg",
+    season: "2022/23",
+    typeKey: "retro",
+    colorHex: "#0D1A5C",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 50.0, shipping: 2.9, currency: "EUR", url: "https://www.ebay.de/itm/267789937317?_skw=Hamburger+SV+Ausw%C3%A4rtstrikot&hash=item3e59862aa5%3Ag%3Avq4AAeSwId5qroqx&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hamburger SV Trikot Auswärts 2022 2023 HSV Tikot 22/23", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/vq4AAeSwId5qroqx/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hamburg-retro-202021-third",
+    teamKey: "hamburg",
+    season: "2020/21",
+    typeKey: "retro",
+    colorHex: "#0D1A5C",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 40.0, shipping: 5.19, currency: "EUR", url: "https://www.ebay.de/itm/267833100155?_skw=Hamburger+SV+Ausweichtrikot&hash=item3e5c18c77b%3Ag%3AesoAAeSwaMJpxVDk&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "HSV Trikot/ HAMBURGER SV Ausweichtrikot Adidas Gr. S/140  Jahr 2020/21", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/esoAAeSwaMJpxVDk/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hannover96-retro-202223-away",
+    teamKey: "hannover96",
+    season: "2022/23",
+    typeKey: "retro",
+    colorHex: "#78BE20",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 35.65, shipping: 15.0, currency: "EUR", url: "https://www.ebay.de/itm/267848057022?_skw=Hannover+96+Ausw%C3%A4rtstrikot&hash=item3e5cfd00be%3Ag%3A%7EDcAAeSwTqlq%7EvAe&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Macron Hannover 96 2022/23 Away Fußball Trikot XL (fällt groß aus) Deutschland Original", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/~DcAAeSwTqlq~vAe/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hannover96-retro-202122-home",
+    teamKey: "hannover96",
+    season: "2021/22",
+    typeKey: "retro",
+    colorHex: "#78BE20",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 74.96, shipping: 5.49, currency: "EUR", url: "https://www.ebay.de/itm/296715516893?_skw=Hannover+96+Heimtrikot&hash=item45159f7bdd%3Ag%3AMacAAOSwPxRm9QQ9&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hannover 96 | Trikot | 2021/2022 | 21/22 | Macron | XL | Heim | Rot | Home | H96", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/MacAAOSwPxRm9QQ9/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hannover96-retro-201617-third",
+    teamKey: "hannover96",
+    season: "2016/17",
+    typeKey: "retro",
+    colorHex: "#78BE20",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 76.49, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/158245395031?_skw=Hannover+96+Ausweichtrikot&hash=item24d8291a57%3Ag%3ANwoAAOSwsmdeNATn&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hannover 96 Original Jako Ausweich Trikot 2016/17 \"Heinz von Heiden\" Gr.M Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/NwoAAOSwsmdeNATn/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hibernian-retro-199495-away",
+    teamKey: "hibernian",
+    season: "1994/95",
+    typeKey: "retro",
+    colorHex: "#00843D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 71.29, shipping: 12.21, currency: "EUR", url: "https://www.ebay.de/itm/117473241538?_skw=Hibernian+Ausw%C3%A4rtstrikot&hash=item1b59f369c2%3Ag%3AVxsAAeSwhNRqy47C&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nWCBJdaeYg0ZmHcJlb80AuKP9PSRPbLxPoJzr5FJXjhpfAya6jvi4VVHMFvHv4L7wX%2FVdh6xs7XDc6FUE463yNk5KdGwFr4ONcJFsRrK8X87tBO0k3Wx9Q3dm5B6Bbvv1nmh73RWfa6HIdz2y9Uf9j6jsyKQpoyLmFT7hZDF6MGfFCDYbKg2UluSEyM6WYMuk9lZq0EAsOb6vZP7jdRzv3f7Fjo1NYIFVSgErODCuQNkcAlvKm8x646blaiqY8YJDEbQ4fQ5qSrCIklZ7Rm0A1uBSc%2FX6IdHJXIMY0BtNn%2BEzuH8TDoIESIHqIeBtWi7c%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hibernian Football Shirt Score Draw XL Retro Away Kit Hibs Trikot 1994 1995 LL84", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/VxsAAeSwhNRqy47C/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hibernian-retro-200304-away",
+    teamKey: "hibernian",
+    season: "2003/04",
+    typeKey: "retro",
+    colorHex: "#00843D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 85.92, shipping: 14.33, currency: "EUR", url: "https://www.ebay.fr/itm/960126645693?_skw=Hibernian+maillot+ext%C3%A9rieur&hash=itemdf8c01f5bd%3Ag%3AEUIAAeSwTuBo4F-s&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot De Foot Extérieur Hibernian 2003-2004 Purple (Excellent) M", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/EUIAAeSwTuBo4F-s/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hibernian-retro-200910-home",
+    teamKey: "hibernian",
+    season: "2009/10",
+    typeKey: "retro",
+    colorHex: "#00843D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 74.16, shipping: 15.81, currency: "EUR", url: "https://www.ebay.de/itm/137192944783?_skw=Hibernian+Heimtrikot&hash=item1ff156348f%3Ag%3AFKMAAeSwLTxpz6KV&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Le Coq Sportif Hibernian FC Fußball Trikot grün Shirt 2009-10 Home XL neu mit Etikett", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/FKMAAeSwLTxpz6KV/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hibernian-retro-202122-home",
+    teamKey: "hibernian",
+    season: "2021/22",
+    typeKey: "retro",
+    colorHex: "#00843D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 54.19, shipping: 11.62, currency: "EUR", url: "https://www.ebay.de/itm/177184121041?_skw=Hibernian+Heimtrikot&hash=item2940ff20d1%3Ag%3AKNIAAOSwLtpoSidU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hibernian Football Shirt XXXXL Neu mit Etikett 2021-22 Home Soccer Jersey Hibs Edibburgh", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/KNIAAOSwLtpoSidU/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hibernian-retro-202324-home",
+    teamKey: "hibernian",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#00843D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 85.92, shipping: 14.33, currency: "EUR", url: "https://www.ebay.fr/itm/960127327131?_skw=Hibernian+maillot+domicile&hash=itemdf8c0c5b9b%3Ag%3Akv4AAeSwrido4F%7E7&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot De Football Domicile Hibernian 2023-2024 Violet Neuf Avec Étiquette 4XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/kv4AAeSwrido4F~7/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hibernian-retro-202425-third",
+    teamKey: "hibernian",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#00843D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 64.6, shipping: 22.97, currency: "EUR", url: "https://www.ebay.fr/itm/940052261872?_skw=Hibernian+maillot+third&hash=itemdadf7b2bf0%3Ag%3Aa1oAAeSwrZxqurG-&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hibernian FC 2024/25 Maillot Extérieur Third Joma 5XL Vert BNWT Hibs Edinburgh", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/a1oAAeSwrZxqurG-/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "hoffenheim-retro-201011-third",
+    teamKey: "hoffenheim",
+    season: "2010/11",
+    typeKey: "retro",
+    colorHex: "#1961B5",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 79.99, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/158245394381?_skw=TSG+Hoffenheim+Ausweichtrikot&hash=item24d82917cd%3Ag%3AJQ4AAOSwzJ5XcpO7&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "TSG 1899 Hoffenheim Original Puma Ausweich Trikot 10/11 \"tv digital\" Gr.XXL Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/JQ4AAOSwzJ5XcpO7/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "huddersfield-retro-202021-home",
+    teamKey: "huddersfield",
+    season: "2020/21",
+    typeKey: "retro",
+    colorHex: "#0E63AD",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 31.38, shipping: 5.68, currency: "EUR", url: "https://www.ebay.fr/itm/800299696788?_skw=Huddersfield+Town+maillot+domicile&hash=itemba55944294%3Ag%3AhkoAAeSwGTBqTB4O&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot neuf domicile Huddersfield Town saison 20/21 taille M", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/hkoAAeSwGTBqTB4O/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "koln-retro-201112-away",
+    teamKey: "koln",
+    season: "2011/12",
+    typeKey: "retro",
+    colorHex: "#ED1C24",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 84.99, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/168617663399?_skw=1.+FC+K%C3%B6ln+Ausw%C3%A4rtstrikot&hash=item2742655ba7%3Ag%3ANzgAAOSwevtcrziz&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "1.FC Köln Original Reebok Auswärts Trikot 2011/12 \"REWE\" Gr.XXXXL (4XL) Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/NzgAAOSwevtcrziz/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "koln-retro-201516-away",
+    teamKey: "koln",
+    season: "2015/16",
+    typeKey: "retro",
+    colorHex: "#ED1C24",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 84.99, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/158245388997?_skw=1.+FC+K%C3%B6ln+Ausw%C3%A4rtstrikot&hash=item24d82902c5%3Ag%3A1F4AAOSwwi9jyCSV&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "1.FC Köln Original erima Auswärts Trikot 2015/16 \"REWE\" Gr.L Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/1F4AAOSwwi9jyCSV/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "koln-retro-201718-away",
+    teamKey: "koln",
+    season: "2017/18",
+    typeKey: "retro",
+    colorHex: "#ED1C24",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 84.99, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/168654826560?_skw=1.+FC+K%C3%B6ln+Ausw%C3%A4rtstrikot&hash=item27449c6c40%3Ag%3AxQwAAOSwawRgybb5&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "1.FC Köln Original erima Auswärts Trikot 2017/18 \"REWE\" Gr.XXL Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/xQwAAOSwawRgybb5/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "koln-retro-202324-away",
+    teamKey: "koln",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#ED1C24",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 55.49, shipping: 5.45, currency: "EUR", url: "https://www.ebay.de/itm/318896688747?_skw=1.+FC+K%C3%B6ln+Ausw%C3%A4rtstrikot&hash=item4a3fb94e6b%3Ag%3AkQEAAeSwzU1qsFln&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "1.FC Köln - Auswärts Trikot 2023/2024 XL Neu+ Etikett", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/kQEAAeSwzU1qsFln/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "koln-retro-201213-home",
+    teamKey: "koln",
+    season: "2012/13",
+    typeKey: "retro",
+    colorHex: "#ED1C24",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 84.99, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/158245395004?_skw=1.+FC+K%C3%B6ln+Heimtrikot&hash=item24d8291a3c%3Ag%3AHScAAOSwAmdjyAbM&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "1.FC Köln Original erima Sample (Muster) Heim Trikot 2012/13 \"REWE\" Gr.M Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/HScAAOSwAmdjyAbM/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "koln-retro-201516-home",
+    teamKey: "koln",
+    season: "2015/16",
+    typeKey: "retro",
+    colorHex: "#ED1C24",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 35.99, shipping: 4.99, currency: "EUR", url: "https://www.ebay.de/itm/226873675119?_skw=1.+FC+K%C3%B6ln+Heimtrikot&hash=item34d2b98d6f%3Ag%3ARdkAAeSw4kloeq4e&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "NEU Erima 1.FC Köln 2015/2016 Heim Home Trikot weiß Sz. M", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/RdkAAeSw4kloeq4e/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "koln-retro-202223-home",
+    teamKey: "koln",
+    season: "2022/23",
+    typeKey: "retro",
+    colorHex: "#ED1C24",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 129.0, shipping: 6.19, currency: "EUR", url: "https://www.ebay.de/itm/227637092017?_skw=1.+FC+K%C3%B6ln+Heimtrikot&hash=item35003a5eb1%3Ag%3AzAwAAeSwNjNrCyl3&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "1. FC Köln Trikot Saison 2022/23 diversity Gr. S rot/weiß Heimtrikot Hummel", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/zAwAAeSwNjNrCyl3/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "koln-retro-201112-third",
+    teamKey: "koln",
+    season: "2011/12",
+    typeKey: "retro",
+    colorHex: "#ED1C24",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 84.99, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/168654826607?_skw=1.+FC+K%C3%B6ln+Ausweichtrikot&hash=item27449c6c6f%3Ag%3Aq70AAOSwonJbsxbf&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "1.FC Köln Original Reebok Ausweich Trikot 2011/12 \"REWE\" Gr.XXL Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/q70AAOSwonJbsxbf/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "koln-retro-201415-third",
+    teamKey: "koln",
+    season: "2014/15",
+    typeKey: "retro",
+    colorHex: "#ED1C24",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 84.99, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/158245385028?_skw=1.+FC+K%C3%B6ln+Ausweichtrikot&hash=item24d828f344%3Ag%3A%7EY4AAOSwrQFhDQ7B&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n6lI3tI0edcofTUJkRKVZK0kHj3K%2Fgn%2BH6OiElHwMwJL%2FKiWmiLv6IGpcE8gE%2F4u8BkiZzr9Ws1b%2BgqNt02%2FMdLa1ArhFo2ZhagIX4KjSxgjaR0M9FqID%2FHSSEzVFxeJ3WzRgHCxSDg1bpUrw96grPKHYOABfXT9tJhJ2COdWe1AX%2BIRVhEdZhl22Sxx6NiR6dwLtL%2B4VU%2Fs00zCNM6f8ZllkBjX07a172W%2BmEAx9QSo4jiUtQeLayyMQSYbY5iI7o9YL2QD7Si5lY03eUJFfhshk51N5gEqwCqycdmuF40FL1RS%2Faq4bCowQ6UzjYKos%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "1.FC Köln Original erima Ausweich Trikot 2014/15 \"REWE\" Gr.M Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/~Y4AAOSwrQFhDQ7B/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "koln-retro-202021-third",
+    teamKey: "koln",
+    season: "2020/21",
+    typeKey: "retro",
+    colorHex: "#ED1C24",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 60.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/303666620570?_skw=1.+FC+K%C3%B6ln+Ausweichtrikot&hash=item46b3f0e89a%3Ag%3AsgwAAOSwGVlmuc4d&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Uhlsport 1.FC Köln Ausweichtrikot Trikot Shirt 2020/2021 Herren Gelb", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/sgwAAOSwGVlmuc4d/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "leicester-retro-200506-away",
+    teamKey: "leicester",
+    season: "2005/06",
+    typeKey: "retro",
+    colorHex: "#003090",
+    colorHexSecondary: "#FDBE11",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 79.99, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/168617656975?_skw=Leicester+City+Ausw%C3%A4rtstrikot&hash=item274265428f%3Ag%3AyOAAAOSwh2xX%7ElWL&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Leicester City JJB Auswärts Trikot 2005/06 \"Alliance Leicester\" Gr.XL Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/yOAAAOSwh2xX~lWL/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "leicester-retro-201920-home",
+    teamKey: "leicester",
+    season: "2019/20",
+    typeKey: "retro",
+    colorHex: "#003090",
+    colorHexSecondary: "#FDBE11",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 39.18, shipping: 5.0, currency: "EUR", url: "https://www.ebay.fr/itm/387645507144?_skw=Leicester+City+maillot+domicile&hash=item5a41790648%3Ag%3A2TsAAOSwXk1nQ0tw&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Leicester City Domicile Taille M 2019-2020 NEUF", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/2TsAAOSwXk1nQ0tw/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "lens-retro-202324-away",
+    teamKey: "lens",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#FFED00",
+    colorHexSecondary: "#C8102E",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 80.78, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/227621485573?_skw=RC+Lens+maillot+ext%C3%A9rieur&hash=item34ff4c3c05%3Ag%3A5JsAAeSwWVZq%7Esb5&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma RC Lens Maillot extérieur 2023-2024 Homme 2XL Noir manches courtes", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/5JsAAeSwWVZq~sb5/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "lens-retro-200304-home",
+    teamKey: "lens",
+    season: "2003/04",
+    typeKey: "retro",
+    colorHex: "#FFED00",
+    colorHexSecondary: "#C8102E",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 115.09, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/398340940180?_skw=RC+Lens+maillot+domicile&hash=item5cbef86194%3Ag%3ApzUAAeSw5B5qlGxL&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike RC Lens Maillot Domicile 2003-2004 Homme XXL manches courtes jaune/rouge", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/pzUAAeSw5B5qlGxL/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "lens-retro-201415-home",
+    teamKey: "lens",
+    season: "2014/15",
+    typeKey: "retro",
+    colorHex: "#FFED00",
+    colorHexSecondary: "#C8102E",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 31.9, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/407340017058?_skw=RC+Lens+maillot+domicile&hash=item5ed75b65a2%3Ag%3AkHsAAeSwF3Bq61rF&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas Maillot RC Lens Domicile 2014-2015 Homme Manches Courtes Taille S", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/kHsAAeSwF3Bq61rF/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "leverkusen-retro-201011-away",
+    teamKey: "leverkusen",
+    season: "2010/11",
+    typeKey: "retro",
+    colorHex: "#E32221",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 76.49, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/158194030205?_skw=Bayer+Leverkusen+Ausw%C3%A4rtstrikot&hash=item24d519567d%3Ag%3AJnsAAOSwqfNXmdkq&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bayer 04 Leverkusen Adidas Auswärts Trikot 2010/11 \"Tel Da Fax\" Gr.XL- XXL Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/JnsAAOSwqfNXmdkq/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "leverkusen-retro-200506-home",
+    teamKey: "leverkusen",
+    season: "2005/06",
+    typeKey: "retro",
+    colorHex: "#E32221",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 135.48, shipping: 18.16, currency: "EUR", url: "https://www.ebay.de/itm/267394342707?_skw=Bayer+Leverkusen+Heimtrikot&hash=item3e41f1df33%3Ag%3A3WwAAeSw0VVovQ0n&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bayer Leverkusen Home Fußball Trikot 05/06 Adidas Trikot Herren Größe L Deutschland", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/3WwAAeSw0VVovQ0n/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "leverkusen-retro-200809-home",
+    teamKey: "leverkusen",
+    season: "2008/09",
+    typeKey: "retro",
+    colorHex: "#E32221",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 76.49, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/168654828964?_skw=Bayer+Leverkusen+Heimtrikot&hash=item27449c75a4%3Ag%3ANFgAAOSwYIxX%7E0Rh&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bayer 04 Leverkusen Original Adidas Heim Trikot 2008/09 \"Tel Da Fax\" Gr.XXL Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/NFgAAOSwYIxX~0Rh/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "lille-retro-202021-away",
+    teamKey: "lille",
+    season: "2020/21",
+    typeKey: "retro",
+    colorHex: "#E0122A",
+    colorHexSecondary: "#004A94",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 37.1, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/800324055641?_skw=LOSC+Lille+maillot+ext%C3%A9rieur&hash=itemba5707f259%3Ag%3AdbQAAeSwQw5qUiM4&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot neuf extérieur  de Lille Losc saison 20/21 taille L", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/dbQAAeSwQw5qUiM4/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "lille-retro-202425-away",
+    teamKey: "lille",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#E0122A",
+    colorHexSecondary: "#004A94",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 52.7, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/366827786010?_skw=LOSC+Lille+maillot+ext%C3%A9rieur&hash=item5568a3cf1a%3Ag%3ArGAAAeSwezVrAbMg&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "New Balance Maillot LOSC Lille Extérieur 2024-2025 L Noir/Jaune N°10", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/rGAAAeSwezVrAbMg/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "lille-retro-201213-home",
+    teamKey: "lille",
+    season: "2012/13",
+    typeKey: "retro",
+    colorHex: "#E0122A",
+    colorHexSecondary: "#004A94",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 52.99, shipping: 19.7, currency: "EUR", url: "https://www.ebay.fr/itm/185921303991?_skw=LOSC+Lille+maillot+domicile&hash=item2b49c5f5b7%3Ag%3A5LgAAOSw%7EBVkd1OG&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "LOSC Lille 2012-2013 Home Umbro Ligue 1 France football shirt maillot", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/5LgAAOSw~BVkd1OG/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "lille-retro-202021-home",
+    teamKey: "lille",
+    season: "2020/21",
+    typeKey: "retro",
+    colorHex: "#E0122A",
+    colorHexSecondary: "#004A94",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 39.99, shipping: 22.0, currency: "EUR", url: "https://www.ebay.fr/itm/188390168906?_skw=LOSC+Lille+maillot+domicile&hash=item2bdcedd94a%3Ag%3A1H8AAeSwYudqCJiS&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot de foot domicile LOSC Lille 2020/2021 - Large - New Balance", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/1H8AAeSwYudqCJiS/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "lorient-retro-202324-away",
+    teamKey: "lorient",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#F58025",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 187.9, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/298729443632?_skw=FC+Lorient+maillot+ext%C3%A9rieur&hash=item458da99130%3Ag%3AxUAAAeSwPjJqwPPe&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Umbro Maillot FC Lorient Extérieur 2023-2024 Homme S manches courtes blanc", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/xUAAAeSwPjJqwPPe/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "lorient-retro-202425-third",
+    teamKey: "lorient",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#F58025",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 68.3, shipping: 4.0, currency: "EUR", url: "https://www.ebay.fr/itm/157725501590?_skw=FC+Lorient+maillot+third&hash=item24b92c2896%3Ag%3ARywAAeSwZKdonER9&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Lorient Third 2024-25 ", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/RywAAeSwZKdonER9/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "lyon-retro-200506-away",
+    teamKey: "lyon",
+    season: "2005/06",
+    typeKey: "retro",
+    colorHex: "#DA1D27",
+    colorHexSecondary: "#00338D",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 63.1, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/227540309724?_skw=Olympique+Lyonnais+maillot+ext%C3%A9rieur&hash=item34fa7596dc%3Ag%3A9RwAAeSw%7EhNqt8nB&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Umbro Olympique Lyonnais Maillot Extérieur 2005-2006 L manches courtes Novotel", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/9RwAAeSw~hNqt8nB/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "lyon-retro-201011-away",
+    teamKey: "lyon",
+    season: "2010/11",
+    typeKey: "retro",
+    colorHex: "#DA1D27",
+    colorHexSecondary: "#00338D",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 120.0, shipping: 10.0, currency: "EUR", url: "https://www.ebay.fr/itm/168882127829?_skw=Olympique+Lyonnais+maillot+ext%C3%A9rieur&hash=item275228c3d5%3Ag%3AlOgAAeSwMv1rBB15&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot OL Lyon adidas 2010-11 Extérieur Everest Poker L NEUF avec étiquette", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/lOgAAeSwMv1rBB15/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "lyon-retro-202122-away",
+    teamKey: "lyon",
+    season: "2021/22",
+    typeKey: "retro",
+    colorHex: "#DA1D27",
+    colorHexSecondary: "#00338D",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 52.7, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/407324272036?_skw=Olympique+Lyonnais+maillot+ext%C3%A9rieur&hash=item5ed66b25a4%3Ag%3AzeEAAeSwMOlq4y3u&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas Maillot extérieur Olympique Lyonnais 2021-2022 Homme XL rouge bordeaux", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/zeEAAeSwMOlq4y3u/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "lyon-retro-201011-home",
+    teamKey: "lyon",
+    season: "2010/11",
+    typeKey: "retro",
+    colorHex: "#DA1D27",
+    colorHexSecondary: "#00338D",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 73.5, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/366743666990?_skw=Olympique+Lyonnais+maillot+domicile&hash=item5563a0412e%3Ag%3AaSEAAeSwmIVq1VJX&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Lyon OL Home Jersey 2010 2011 Kallstrom 6 Adidas 60th Anniversary Shirt Size", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/aSEAAeSwmIVq1VJX/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "lyon-retro-201213-home",
+    teamKey: "lyon",
+    season: "2012/13",
+    typeKey: "retro",
+    colorHex: "#DA1D27",
+    colorHexSecondary: "#00338D",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 42.3, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/137918491833?_skw=Olympique+Lyonnais+maillot+domicile&hash=item201c952cb9%3Ag%3A1fAAAeSwSk1q8wJ2&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Domicile Olympique Lyonnais 2012/13", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/1fAAAeSwSk1q8wJ2/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "mainz-retro-201718-home",
+    teamKey: "mainz",
+    season: "2017/18",
+    typeKey: "retro",
+    colorHex: "#C3141E",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 29.99, shipping: 1.9, currency: "EUR", url: "https://www.ebay.de/itm/293546947695?_skw=Mainz+05+Heimtrikot&hash=item4458c2f46f%3Ag%3Aj54AAeSwMbxoxcpt&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "KINDERF FUßBALL TRIKOT LEVIN NR. 8 MAINZ 05 HEIMTRIKOT 2017/18 Gr. M 140 - 152", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/j54AAeSwMbxoxcpt/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "mainz-retro-200809-third",
+    teamKey: "mainz",
+    season: "2008/09",
+    typeKey: "retro",
+    colorHex: "#C3141E",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 84.99, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/168617661381?_skw=Mainz+05+Ausweichtrikot&hash=item27426553c5%3Ag%3Ar6MAAOSwSXFdsaIV&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "FSV Mainz 05 Original Nike Ausweich Trikot 2008/09 \"DBV-winterthur\" Gr.M Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/r6MAAOSwSXFdsaIV/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "marseille-retro-200001-away",
+    teamKey: "marseille",
+    season: "2000/01",
+    typeKey: "retro",
+    colorHex: "#2FAEE0",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 52.7, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/860079347200?_skw=Olympique+de+Marseille+maillot+ext%C3%A9rieur&hash=itemc840b95600%3Ag%3AyjgAAeSwmOtq3MEw&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot OM 2000-2001 Away S Adidas", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/yjgAAeSwmOtq3MEw/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "marseille-retro-201920-away",
+    teamKey: "marseille",
+    season: "2019/20",
+    typeKey: "retro",
+    colorHex: "#2FAEE0",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 33.98, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/800324180542?_skw=Olympique+de+Marseille+maillot+ext%C3%A9rieur&hash=itemba5709da3e%3Ag%3AgPUAAeSwKs5qUitZ&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot OM neuf extérieur de l’olympique marseille saison 19/20 M/ L", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/gPUAAeSwKs5qUitZ/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "marseille-retro-202223-away",
+    teamKey: "marseille",
+    season: "2022/23",
+    typeKey: "retro",
+    colorHex: "#2FAEE0",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 19.14, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/407301542838?_skw=Olympique+de+Marseille+maillot+ext%C3%A9rieur&hash=item5ed51053b6%3Ag%3ArngAAeSw8LFq1P-y&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA Olympique de Marseille maillot extérieur 2022-2023 blanc bleu XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/rngAAeSw8LFq1P-y/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "marseille-retro-202425-away",
+    teamKey: "marseille",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#2FAEE0",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 31.9, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/398366258713?_skw=Olympique+de+Marseille+maillot+ext%C3%A9rieur&hash=item5cc07ab619%3Ag%3AMX8AAeSwxB9qnZne&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA Maillot OM Olympique de Marseille Extérieur 2024-2025 Homme S Blanc/Bleu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/MX8AAeSwxB9qnZne/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "marseille-retro-199091-home",
+    teamKey: "marseille",
+    season: "1990/91",
+    typeKey: "retro",
+    colorHex: "#2FAEE0",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 42.2, shipping: 0.0, currency: "EUR", url: "https://www.ebay.fr/itm/366845442439?_skw=Olympique+de+Marseille+maillot+domicile&hash=item5569b13987%3Ag%3AUsIAAeSwBHtrCwmp&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot OM Olympique de Marseille 1990/91 domicile Panasonic adulte", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/UsIAAeSwBHtrCwmp/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "marseille-retro-200304-home",
+    teamKey: "marseille",
+    season: "2003/04",
+    typeKey: "retro",
+    colorHex: "#2FAEE0",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 31.9, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/940129777905?_skw=Olympique+de+Marseille+maillot+domicile&hash=itemdae419f8f1%3Ag%3A9vwAAeSw7ldrCx1h&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lcVmKKarwdWWBrkRcb7hAtbhzmEGLE5wyw0v%2Fo4abJ43%2BIU0TI5SJyNKZ0TrC9LEZyEv2fDxK2SyIUSmUNB2xmbLWCCCpt1OguG6S8MSDZfd2ii%2FZTl5aJfZGcqh4u6VX%2Be4aa1tMBeolXXUHhvCMZLL6sCbWCqVevocrs5IBwujac7QyQ9ohZxoVqFq4DLC8s1iJ%2Fh6hmmfodawuj05YmcqyLGOxYswvBtstbzywW%2BOxVKqoINo4SJZtEquX0aVxJYmh99dDbExgZLMA1rCYr2ZyMtglahym5VQDGD6%2FuS4thJFYjsYhYw0lEe1Eyi7c%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot OM Domicile 2003/04", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/9vwAAeSw7ldrCx1h/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "marseille-retro-202223-third",
+    teamKey: "marseille",
+    season: "2022/23",
+    typeKey: "retro",
+    colorHex: "#2FAEE0",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 82.86, shipping: 10.0, currency: "EUR", url: "https://www.ebay.fr/itm/364694311299?_skw=Olympique+de+Marseille+maillot+third&hash=item54e9799183%3Ag%3AtOsAAOSwdDFlr3%7EB&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Marseille OM saison 2022/2023 22/23 3ème 3rd Third PUMA taille M", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/tOsAAOSwdDFlr3~B/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "millwall-retro-201718-away",
+    teamKey: "millwall",
+    season: "2017/18",
+    typeKey: "retro",
+    colorHex: "#001C58",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 48.48, shipping: 16.9, currency: "EUR", url: "https://www.ebay.de/itm/366789750288?_skw=Millwall+Ausw%C3%A4rtstrikot&hash=item55665f6e10%3Ag%3AqcIAAOSwWF9n68G5&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "MN206 ERREA Millwall FC Auswärtsspiel Trikot Herren 2017/18 XXL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/qcIAAOSwWF9n68G5/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "millwall-retro-202223-away",
+    teamKey: "millwall",
+    season: "2022/23",
+    typeKey: "retro",
+    colorHex: "#001C58",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 44.22, shipping: 10.59, currency: "EUR", url: "https://www.ebay.de/itm/175734095335?_skw=Millwall+Ausw%C3%A4rtstrikot&hash=item28ea917de7%3Ag%3AIDMAAOSwaZNkZnNB&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "MILLWALL FC Fußball Trikot Größe L Away 2022/23 Fußball Trikot Hummel", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/IDMAAOSwaZNkZnNB/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "millwall-retro-202425-away",
+    teamKey: "millwall",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#001C58",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 57.0, shipping: 22.8, currency: "EUR", url: "https://www.ebay.de/itm/940131492502?_skw=Millwall+Ausw%C3%A4rtstrikot&hash=itemdae4342296%3Ag%3Akl8AAeSwIdhq5MYA&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Millwall 2024/25 Auswärts Trikot Errea 3rd Größe XXL 2XL BNWT Grau", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/kl8AAeSwIdhq5MYA/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "millwall-retro-201819-home",
+    teamKey: "millwall",
+    season: "2018/19",
+    typeKey: "retro",
+    colorHex: "#001C58",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 42.78, shipping: 14.74, currency: "EUR", url: "https://www.ebay.de/itm/366755564310?_skw=Millwall+Heimtrikot&hash=item556455cb16%3Ag%3AgdsAAeSwiipqihpV&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7n2RmboflJxLiqzpcOqXKe4lrR1aXT8iElUwFSxo%2BR4GAiMON0GnXLQn3MxiUkCT1E4ki3m%2F8bs9rFmdBA%2FqKW5cMv8JrzsvSeBZnuMT%2BpKnQrhM%2BYQJcAjLHeUcQipzD50v%2B%2B2VMz8fWQMJwFm0%2BNxMRxz5KMGMOOeoodh4EI%2Bo2MJu3nhebo0Z%2BgxK%2BExpGdOVz3AcXToO6X9vjBt9wCU0aq0EzD%2BTwO9baBGlRa0WfYgnI5oYeqYj3MPis9bOoYq2FB03UjBpaNvSjCGkAQgA9nZaZ%2B%2BWQCrXvR7c4V%2BjQ%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Millwall FC Shirt Macron Heimtrikot 2018 2019 Herren XL The Den 25th", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/gdsAAeSwiipqihpV/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "millwall-retro-201920-home",
+    teamKey: "millwall",
+    season: "2019/20",
+    typeKey: "retro",
+    colorHex: "#001C58",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 42.77, shipping: 14.72, currency: "EUR", url: "https://www.ebay.de/itm/900101707115?_skw=Millwall+Heimtrikot&hash=itemd1923e156b%3Ag%3AvZYAAeSwL7hq%7Ecc7&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Macron Millwall FC Fußball Erwachsene Heimtrikot Trikot 2019/20 - Größe Herren M UVP 45£", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/vZYAAeSwL7hq~cc7/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "millwall-retro-202223-home",
+    teamKey: "millwall",
+    season: "2022/23",
+    typeKey: "retro",
+    colorHex: "#001C58",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 54.19, shipping: 11.62, currency: "EUR", url: "https://www.ebay.de/itm/186716348316?_skw=Millwall+Heimtrikot&hash=item2b79295f9c%3Ag%3AlAYAAOSwbk9nAIxQ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "MILLWALL FC Fußball Trikot Größe L Home 2022/23 Fußball Trikot Hummel", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/lAYAAOSwbk9nAIxQ/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "millwall-retro-202425-home",
+    teamKey: "millwall",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#001C58",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 57.03, shipping: 11.72, currency: "EUR", url: "https://www.ebay.de/itm/117107201367?_skw=Millwall+Heimtrikot&hash=item1b44221557%3Ag%3AtxIAAeSwk1ppuZTC&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Millwall Fußball Trikot Errea Medium Home Kit The Lions Trikot 2024 2025 HH61", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/txIAAeSwk1ppuZTC/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "monaco-retro-202425-away",
+    teamKey: "monaco",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#E51B22",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 42.3, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/820278782415?_skw=AS+Monaco+maillot+ext%C3%A9rieur&hash=itembefc6ce9cf%3Ag%3AGeMAAeSwX9Jq3veW&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Kappa AS Monaco Maillot Extérieur 2024-2025 Homme S Manches courtes Noir Doré", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/GeMAAeSwX9Jq3veW/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "monaco-retro-198587-home",
+    teamKey: "monaco",
+    season: "1985/87",
+    typeKey: "retro",
+    colorHex: "#E51B22",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 155.87, shipping: 9.24, currency: "EUR", url: "https://www.ebay.fr/itm/236616465567?_skw=AS+Monaco+maillot+domicile&hash=item371770bc9f%3Ag%3AAtgAAeSwtItpLcf9&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot de football domicile vintage original AS Monaco 1985-1987 (L) Adidas", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/AtgAAeSwtItpLcf9/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "monaco-retro-201920-home",
+    teamKey: "monaco",
+    season: "2019/20",
+    typeKey: "retro",
+    colorHex: "#E51B22",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 55.38, shipping: 4.3, currency: "EUR", url: "https://www.ebay.fr/itm/205115877851?_skw=AS+Monaco+maillot+domicile&hash=item2fc1dbe9db%3Ag%3AHl4AAOSwtcpnPQqF&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Domicile AS Monaco 2019/2020, Taille S, Kappa, Neuf sans étiquette ", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/Hl4AAOSwtcpnPQqF/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "monaco-retro-202425-third",
+    teamKey: "monaco",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#E51B22",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 68.3, shipping: 4.0, currency: "EUR", url: "https://www.ebay.fr/itm/157231372067?_skw=AS+Monaco+maillot+third&hash=item249bb85723%3Ag%3AmkYAAeSwm-Bol0-a&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Monaco Third 2024-25", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/mkYAAeSwm-Bol0-a/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "nantes-retro-202324-home",
+    teamKey: "nantes",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#FFDD00",
+    colorHexSecondary: "#1B7B3E",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 68.3, shipping: 4.0, currency: "EUR", url: "https://www.ebay.fr/itm/156744639720?_skw=FC+Nantes+maillot+domicile&hash=item247eb564e8%3Ag%3AS8QAAeSw0qhnwcY7&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot FC Nantes Domicile 2023-24", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/S8QAAeSw0qhnwcY7/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "nice-retro-202324-away",
+    teamKey: "nice",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#CC0000",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 63.1, shipping: 4.0, currency: "EUR", url: "https://www.ebay.fr/itm/157688899818?_skw=OGC+Nice+maillot+ext%C3%A9rieur&hash=item24b6fda8ea%3Ag%3Ap0QAAeSwCxBplLQP&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Nice Away 2023-24 Official", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/p0QAAeSwCxBplLQP/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "norwich-retro-201718-away",
+    teamKey: "norwich",
+    season: "2017/18",
+    typeKey: "retro",
+    colorHex: "#FFF200",
+    colorHexSecondary: "#00A650",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 48.48, shipping: 16.9, currency: "EUR", url: "https://www.ebay.de/itm/407371387828?_skw=Norwich+City+Ausw%C3%A4rtstrikot&hash=item5ed93a13b4%3Ag%3A5LQAAOSw-bxn4-RF&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "MN178 ERREA NORWICH CITY FC 2017/18 Auswärts Trikot Herren Kurzarm 3. Trikot", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/5LQAAOSw-bxn4-RF/s-l1600.jpg" },
+      { store: "eBay FR", price: 48.88, shipping: 16.9, currency: "EUR", url: "https://www.ebay.fr/itm/940068856389?_skw=Norwich+City+maillot+ext%C3%A9rieur&hash=itemdae0786245%3Ag%3AJXwAAOSwC7Zn4-bF&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mlIHngpPy6cX9ypc%2BLP64HWnEHGc2eXvZXDTkhegfHvGkhaV%2F71bjB%2Fz%2BIYzc8Wr%2F6UUrhgi5D7oSMtU3OAfk1mQJeHEd6Smdr6hZSwzyWXBOQls1pgz2cIE6l3HSExB%2FhWby5hkMX2bnQfGo%2Fe8ima7RNTzZvYUZZeDoDrHGy2t%2BM9YQQgbSxBnyEn2fw6ty3RvDEGm%2BKhWu0d2CevkJWG%2Fqq6COowgGcHZ8pP1o0i68Ffjq0Rmcb5RZI91Y2CPKjEJqexlY47bNj%2Fpj8po1%2FYpmmVyVcdsoup190pN1j9eG0wgtRFI5fmueFmMGZbCg%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "MN181 ERREA NORWICH CITY FC Maillot De Match Extérieur Homme 2017/18", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/JXwAAOSwC7Zn4-bF/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "norwich-retro-202223-away",
+    teamKey: "norwich",
+    season: "2022/23",
+    typeKey: "retro",
+    colorHex: "#FFF200",
+    colorHexSecondary: "#00A650",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 42.77, shipping: 16.14, currency: "EUR", url: "https://www.ebay.de/itm/287727115896?_skw=Norwich+City+Ausw%C3%A4rtstrikot&hash=item42fddf5e78%3Ag%3AZ28AAeSw6GVqy9vX&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Joma Norwich City FC 2022/23 Away Shirt Oberteil Fußball Trikot Größe 5XL Neu mit Etikett", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/Z28AAeSw6GVqy9vX/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "norwich-retro-202324-away",
+    teamKey: "norwich",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#FFF200",
+    colorHexSecondary: "#00A650",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 28.45, shipping: 10.74, currency: "EUR", url: "https://www.ebay.de/itm/377345171936?_skw=Norwich+City+Ausw%C3%A4rtstrikot&hash=item57db8661e0%3Ag%3ALxAAAeSwzM5qV8EE&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Joma Norwich City FC 2023/24 Away Shirt Oberteil Fußball Trikot Größe S", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/LxAAAeSwzM5qV8EE/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "norwich-retro-201112-home",
+    teamKey: "norwich",
+    season: "2011/12",
+    typeKey: "retro",
+    colorHex: "#FFF200",
+    colorHexSecondary: "#00A650",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 28.52, shipping: 14.24, currency: "EUR", url: "https://www.ebay.de/itm/278370468438?_skw=Norwich+City+Heimtrikot&hash=item40d02c4256%3Ag%3ABR8AAeSwBuBqpmEh&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Norwich City Fußball Trikot Herren L gelb Errea Heimtrikot 2011/2012", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/BR8AAeSwBuBqpmEh/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "norwich-retro-202223-home",
+    teamKey: "norwich",
+    season: "2022/23",
+    typeKey: "retro",
+    colorHex: "#FFF200",
+    colorHexSecondary: "#00A650",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 26.51, shipping: 14.17, currency: "EUR", url: "https://www.ebay.de/itm/206609851002?_skw=Norwich+City+Heimtrikot&hash=item301ae8227a%3Ag%3AIQsAAeSw779qQpQW&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Joma Norwich City Herren SS Heim Fußball Trikot Shirt 2022/23 Größe Small neu mit Etikett #G1", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/IQsAAeSw779qQpQW/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "norwich-retro-202324-home",
+    teamKey: "norwich",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#FFF200",
+    colorHexSecondary: "#00A650",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 35.58, shipping: 10.98, currency: "EUR", url: "https://www.ebay.de/itm/377341449470?_skw=Norwich+City+Heimtrikot&hash=item57db4d94fe%3Ag%3ALuYAAeSwgm9qVd87&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Joma Norwich City Football Club 2023/24 Home Shirt Oberteil Trikot Herren Neu mit Etikett", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/LuYAAeSwgm9qVd87/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "norwich-retro-201819-third",
+    teamKey: "norwich",
+    season: "2018/19",
+    typeKey: "retro",
+    colorHex: "#FFF200",
+    colorHexSecondary: "#00A650",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 48.25, shipping: 16.9, currency: "EUR", url: "https://www.ebay.fr/itm/940093381886?_skw=Norwich+City+maillot+third&hash=itemdae1ee9cfe%3Ag%3AsD4AAOSwHVxiH26Q&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "ERREA NORWICH CITY FC Maillot Third 2018/2019 Angleterre Taille M", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/sD4AAOSwHVxiH26Q/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "parisfc-retro-202425-home",
+    teamKey: "parisfc",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#001E62",
+    colorHexSecondary: "#ED1C24",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 47.5, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/168886935685?_skw=Paris+FC+maillot+domicile&hash=item2752722085%3Ag%3AO5AAAeSwKHFrB0W8&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas Maillot Paris FC domicile 2024-2025 Homme L manches courtes n°21", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/O5AAAeSwKHFrB0W8/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "reading-retro-202425-away",
+    teamKey: "reading",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#004494",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 61.72, shipping: 16.9, currency: "EUR", url: "https://www.ebay.de/itm/940116278150?_skw=Reading+Ausw%C3%A4rtstrikot&hash=itemdae34bfb86%3Ag%3AXGYAAeSwpZhpruRU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Macron Reading FC Auswärts Trikot Kurzarm 24/25 70001305 SM26", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/XGYAAeSwpZhpruRU/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "reading-retro-202324-home",
+    teamKey: "reading",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#004494",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 63.1, shipping: 0.0, currency: "EUR", url: "https://www.ebay.fr/itm/306069152217?_skw=Reading+maillot+domicile&hash=item474324a1d9%3Ag%3AQW8AAOSwx7RnmALh&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot de match domicile authentic adulte Reading FC 2023/24", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/QW8AAOSwx7RnmALh/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "southampton-retro-202324-away",
+    teamKey: "southampton",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#D71920",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 17.11, shipping: 10.34, currency: "EUR", url: "https://www.ebay.de/itm/176545019491?_skw=Southampton+Ausw%C3%A4rtstrikot&hash=item291ae73663%3Ag%3A1G8AAOSwaM9mzSU4&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Southampton Fußball Trikot Away Top Hummel weiß XXXL Fußball Trikot 2023/24 neu mit Etikett", inStock: true, sizes: ["3XL"], imageUrl: "https://i.ebayimg.com/images/g/1G8AAOSwaM9mzSU4/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "southampton-retro-200506-home",
+    teamKey: "southampton",
+    season: "2005/06",
+    typeKey: "retro",
+    colorHex: "#D71920",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 99.81, shipping: 16.68, currency: "EUR", url: "https://www.ebay.de/itm/128210504695?_skw=Southampton+Heimtrikot&hash=item1dd9f10bf7%3Ag%3A4msAAeSwmihq%7Eh44&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Southampton FC 2005/06 Heim Fußball Trikot Friends Provident Brandneu mit Etikett Large (L)", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/4msAAeSwmihq~h44/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "southampton-retro-202425-home",
+    teamKey: "southampton",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#D71920",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 35.65, shipping: 10.98, currency: "EUR", url: "https://www.ebay.de/itm/177134649882?_skw=Southampton+Heimtrikot&hash=item293e0c421a%3Ag%3AXYgAAOSwkM5oN7Cw&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "SOUTHAMPTON FOOTBALL SHIRT Gr. XXL Home 2024-2025 Fußball Trikot Official", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/XYgAAOSwkM5oN7Cw/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "stpauli-retro-199293-away",
+    teamKey: "stpauli",
+    season: "1992/93",
+    typeKey: "retro",
+    colorHex: "#6B4226",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 19.99, shipping: 10.5, currency: "EUR", url: "https://www.ebay.de/itm/366086627156?_skw=FC+St.+Pauli+Ausw%C3%A4rtstrikot&hash=item553c769f54%3Ag%3AEiEAAOSwcE1mp0d%7E&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC ST PAULI PATRICK AWAY SHIRT TEMPLATE Auswärtstrikot 1992 1993 Trikot XL ", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/EiEAAOSwcE1mp0d~/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "stpauli-retro-200708-away",
+    teamKey: "stpauli",
+    season: "2007/08",
+    typeKey: "retro",
+    colorHex: "#6B4226",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 84.99, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/168617668928?_skw=FC+St.+Pauli+Ausw%C3%A4rtstrikot&hash=item2742657140%3Ag%3A7rkAAOSwKGRfV7LY&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC St.Pauli Original DoYou Football Auswärts Trikot 2007/08 \"Congstar\" Gr.XL Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/7rkAAOSwKGRfV7LY/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "stpauli-retro-202122-away",
+    teamKey: "stpauli",
+    season: "2021/22",
+    typeKey: "retro",
+    colorHex: "#6B4226",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 39.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/168005807994?_skw=FC+St.+Pauli+Ausw%C3%A4rtstrikot&hash=item271ded2f7a%3Ag%3AnFcAAeSwAqJpQDbq&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC ST. PAULI Trikot Auswärts 2021/22 verschiedene Größen", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/nFcAAeSwAqJpQDbq/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "stpauli-retro-200607-home",
+    teamKey: "stpauli",
+    season: "2006/07",
+    typeKey: "retro",
+    colorHex: "#6B4226",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 110.49, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/158194030195?_skw=FC+St.+Pauli+Heimtrikot&hash=item24d5195673%3Ag%3AmLMAAOSw3D1hcB58&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC St.Pauli DoYou Football Heim Aufstieg Trikot 2006/07 \"Congster\" Gr.L Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/mLMAAOSw3D1hcB58/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "stpauli-retro-202223-home",
+    teamKey: "stpauli",
+    season: "2022/23",
+    typeKey: "retro",
+    colorHex: "#6B4226",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 30.0, shipping: 6.19, currency: "EUR", url: "https://www.ebay.de/itm/137908773425?_skw=FC+St.+Pauli+Heimtrikot&hash=item201c00e231%3Ag%3AtFUAAeSw429q7kAk&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC St. Pauli 1910 Heim Trikot 2022/2023 Astra Congstar Größe XL mit Preisschild", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/tFUAAeSw429q7kAk/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "stpauli-retro-202425-third",
+    teamKey: "stpauli",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#6B4226",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 42.9, shipping: 2.9, currency: "EUR", url: "https://www.ebay.de/itm/237194687637?_skw=FC+St.+Pauli+Ausweichtrikot&hash=item3739e7b495%3Ag%3AD0wAAeSwP6Zq5wVh&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC St. Pauli 3rd Trikot 2024/25 L Ausweichtrikot (Puma) – Neu mit Etikett", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/D0wAAeSwP6Zq5wVh/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "strasbourg-retro-201920-home",
+    teamKey: "strasbourg",
+    season: "2019/20",
+    typeKey: "retro",
+    colorHex: "#0072CE",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 29.82, shipping: 5.68, currency: "EUR", url: "https://www.ebay.fr/itm/800310524451?_skw=RC+Strasbourg+maillot+domicile&hash=itemba56397a23%3Ag%3AJVMAAeSwKjRqTr%7Ew&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot de football neuf domicile du RC Strasbourg saison 19/20 taille S", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/JVMAAeSwKjRqTr~w/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "toulouse-retro-202021-away",
+    teamKey: "toulouse",
+    season: "2020/21",
+    typeKey: "retro",
+    colorHex: "#5B2A86",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 47.5, shipping: 2.78, currency: "EUR", url: "https://www.ebay.fr/itm/198751465614?_skw=Toulouse+FC+maillot+ext%C3%A9rieur&hash=item2e4682b08e%3Ag%3AtEIAAeSwaH1qwh5s&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Maillot Toulouse FC Extérieur 2020-2021 L Y. Gboho 10 manches courtes", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/tEIAAeSwaH1qwh5s/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "toulouse-retro-202122-away",
+    teamKey: "toulouse",
+    season: "2021/22",
+    typeKey: "retro",
+    colorHex: "#5B2A86",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 99.5, shipping: 4.5, currency: "EUR", url: "https://www.ebay.fr/itm/404803325158?_skw=Toulouse+FC+maillot+ext%C3%A9rieur&hash=item5e40288ce6%3Ag%3Aa8cAAOSwy7xl0Hz7&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "TFC Toulouse FC Maillot Version Pro 2021-2022 Extérieur Neuf Tags", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/a8cAAOSwy7xl0Hz7/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "toulouse-retro-201920-home",
+    teamKey: "toulouse",
+    season: "2019/20",
+    typeKey: "retro",
+    colorHex: "#5B2A86",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 44.38, shipping: 5.68, currency: "EUR", url: "https://www.ebay.fr/itm/800310399132?_skw=Toulouse+FC+maillot+domicile&hash=itemba5637909c%3Ag%3A2LQAAeSw0PVqTrcJ&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot neuf domicile du Toulouse Fc saison 19/20 taille L", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/2LQAAeSw0PVqTrcJ/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "toulouse-retro-202122-home",
+    teamKey: "toulouse",
+    season: "2021/22",
+    typeKey: "retro",
+    colorHex: "#5B2A86",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 99.5, shipping: 4.99, currency: "EUR", url: "https://www.ebay.fr/itm/406930679820?_skw=Toulouse+FC+maillot+domicile&hash=item5ebef5680c%3Ag%3ApHEAAeSwBtJqCGN-&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "TFC Toulouse Maillot Version PRO 2021-2022 Domicile NEUF tags", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/pHEAAeSwBtJqCGN-/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "udechile-retro-202021-away",
+    teamKey: "udechile",
+    season: "2020/21",
+    typeKey: "retro",
+    colorHex: "#0B3C8C",
+    colorHexSecondary: "#D31E2B",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 85.2, shipping: 14.21, currency: "EUR", url: "https://www.ebay.de/itm/960127244434?_skw=Universidad+de+Chile+Ausw%C3%A4rtstrikot&hash=itemdf8c0b1892%3Ag%3AzEwAAeSwSHBo-m7%7E&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Universidad de Chile 2020-2021 Auswärts Fußball Trikot (BNWT) M", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/zEwAAeSwSHBo-m7~/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "unionberlin-retro-202223-home",
+    teamKey: "unionberlin",
+    season: "2022/23",
+    typeKey: "retro",
+    colorHex: "#EB1923",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 48.48, shipping: 14.25, currency: "EUR", url: "https://www.ebay.de/itm/168603226466?_skw=Union+Berlin+Heimtrikot&hash=item2741891162%3Ag%3AKf8AAOSw4VRnE9oz&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "*Neu mit Etikett* Union Berlin 2022 2023 Heim Fußball Trikot Größe XS ERWACHSENE", inStock: true, sizes: ["XS"], imageUrl: "https://i.ebayimg.com/images/g/Kf8AAOSw4VRnE9oz/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "unionberlin-retro-202425-home",
+    teamKey: "unionberlin",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#EB1923",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 29.99, shipping: 2.99, currency: "EUR", url: "https://www.ebay.de/itm/820189699944?_skw=Union+Berlin+Heimtrikot&hash=itembef71d9f68%3Ag%3AgFgAAeSwO9VqvQX2&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7miRJ08EVIKqAmkAbBfhq5FMcxBm1PHFWCFZJG%2FvvOpf7iV3Ph9%2B1EO4U8uu6QY2VHrmnsfhS4Jjd%2Fca19uqSZnUUt3C%2BTf7047m%2BQ6%2FpTsFQBiuCceoQakzYLfBpnHPDwYFAN%2B6xNFNUr1KszjA882WJC02HIxgjabSwB3WUDg7vYpaYL6Q7Rre2%2Fgfbtk2wU%2F8%2Faib%2F385sGtgzeEwM8%2FbpXIhUnfiC%2BkatDtLqhlAOK%2FLbmhwvdbRjdNDdMEbtJTI5HNVcQOnZM%2FRwwI9iHwkEtPwvtwNLi3Y%2BF2YN8XC1iAF4rbOHocM5yiQ0QmLpM%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC Union Berlin Trikot 24/25 Home adidas Herren Gr. S Rot NEU Fußball", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/gFgAAeSwO9VqvQX2/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "watford-retro-202324-away",
+    teamKey: "watford",
+    season: "2023/24",
+    typeKey: "retro",
+    colorHex: "#FBEE23",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 15.69, shipping: 10.29, currency: "EUR", url: "https://www.ebay.de/itm/176947909010?_skw=Watford+Ausw%C3%A4rtstrikot&hash=item2932ead192%3Ag%3Aqo0AAOSwyodnBdbz&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Watford FC Fußball Trikot Away weiß Größe M Fußball Trikot 2023/24 Football Top", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/qo0AAOSwyodnBdbz/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "watford-retro-198687-home",
+    teamKey: "watford",
+    season: "1986/87",
+    typeKey: "retro",
+    colorHex: "#FBEE23",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 92.7, shipping: 12.95, currency: "EUR", url: "https://www.ebay.de/itm/206602426219?_skw=Watford+Heimtrikot&hash=item301a76d76b%3Ag%3AH6cAAeSw61JpT5sA&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kcxTE2I0M3ipBUdBhP9jmzWKY2JAvqThljbIz4qstUKu4d5rHRoOf%2BSitzxAFlYCdQp29vgD2AOQcb8Dw9--GEtbC3MRsUTk7etfjT7ffahnwQ78n8TQ3pga6MEQeMPIRltsBeEGM5eVpWus72cNMMtGhSUMqYGUbo%2FuryBx%2BTvCUvXjb%2BSUg9Qn0bkhwrw%2FequRZnOm5i27ChioYo%2B%2Bb19lWaPEZ9QuXRsNYkzR%2FJOyiARyWUk1zvAlTceGj7uzKsORovGpTunir3z7nZcNGhBNofNy2WgH%2BYC6Sw%2Foi3Ag%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Watford FC Heim Fußball Trikot 1986-87 Retro Le Coq Sportif Herren Large", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/H6cAAeSw61JpT5sA/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "watford-retro-202425-home",
+    teamKey: "watford",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#FBEE23",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 42.78, shipping: 16.91, currency: "EUR", url: "https://www.ebay.de/itm/227202397458?_skw=Watford+Heimtrikot&hash=item34e6517512%3Ag%3AlN4AAeSwwC5pgxP2&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Watford Heim Fußball Trikot gelb 2024/25 neu mit Etikett Größe 2XL Herren S/S Kelme selten", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/lN4AAeSwwC5pgxP2/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "werderbremen-retro-200910-away",
+    teamKey: "werderbremen",
+    season: "2009/10",
+    typeKey: "retro",
+    colorHex: "#1D9053",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 84.99, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/168617663435?_skw=Werder+Bremen+Ausw%C3%A4rtstrikot&hash=item2742655bcb%3Ag%3AMhMAAOSwAx9cGNfn&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Werder Bremen Nike Auswärts Trikot 2009/10 \"SO GEHT BANK HEUTE\" Gr.S- M Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/MhMAAOSwAx9cGNfn/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "werderbremen-retro-202425-away",
+    teamKey: "werderbremen",
+    season: "2024/25",
+    typeKey: "retro",
+    colorHex: "#1D9053",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 49.99, shipping: 4.99, currency: "EUR", url: "https://www.ebay.de/itm/307253506608?_skw=Werder+Bremen+Ausw%C3%A4rtstrikot&hash=item4789bc7230%3Ag%3AHWUAAeSw2VxosWyr&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "SV Werder Bremen Trikot Gr. S 2024-2025 hummel Away Neu Creme", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/HWUAAeSw2VxosWyr/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "westbrom-retro-198284-away",
+    teamKey: "westbrom",
+    season: "1982/84",
+    typeKey: "retro",
+    colorHex: "#122F67",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 81.3, shipping: 12.55, currency: "EUR", url: "https://www.ebay.de/itm/900132627640?_skw=West+Bromwich+Albion+Ausw%C3%A4rtstrikot&hash=itemd19415e4b8%3Ag%3AWHkAAeSwNJ9rCKb-&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Rare BNWOT West Bromwich Albion Retro 1982/84 Away Shirt MEDIUM Vintage New WBA", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/WHkAAeSwNJ9rCKb-/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "wolfsburg-retro-202021-away",
+    teamKey: "wolfsburg",
+    season: "2020/21",
+    typeKey: "retro",
+    colorHex: "#65B32E",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 45.64, shipping: 14.81, currency: "EUR", url: "https://www.ebay.de/itm/407329529106?_skw=VfL+Wolfsburg+Ausw%C3%A4rtstrikot&hash=item5ed6bb5d12%3Ag%3AmbgAAeSwy1tqt36P&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Wolfsburg Fußball Trikot Away 2020/2021 (M)", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/mbgAAeSwy1tqt36P/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "wolfsburg-retro-201011-home",
+    teamKey: "wolfsburg",
+    season: "2010/11",
+    typeKey: "retro",
+    colorHex: "#65B32E",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 84.99, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/158225398787?_skw=VfL+Wolfsburg+Heimtrikot&hash=item24d6f7fc03%3Ag%3AD7gAAeSw%7EmVopBLV&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "VfL Wolfsburg Original Adidas Heim Trikot 2010/11 \"VW\" Gr.XL- XXL Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/D7gAAeSw~mVopBLV/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "wolfsburg-retro-201718-home",
+    teamKey: "wolfsburg",
+    season: "2017/18",
+    typeKey: "retro",
+    colorHex: "#65B32E",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 44.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/227179246861?_skw=VfL+Wolfsburg+Heimtrikot&hash=item34e4f0350d%3Ag%3AYqMAAeSwuIVn5-tN&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike VFL Wolfsburg Heimtrikot Trikot 2017/2018 Größe M", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/YqMAAeSwuIVn5-tN/s-l1600.jpg" },
     ],
   },
 ];

@@ -79,6 +79,9 @@ MARKETPLACE_CURRENCY = {
     # 2026-09-28: Reino Unido, solo para completar fichas retro que ya
     # existen (ver ebay_gb_retro.py), no para minar de cero.
     "EBAY_GB": "GBP",
+    # 2026-12-01: Francia y Alemania (FR/BE/DE son de los países que más nos visitan).
+    "EBAY_FR": "EUR",
+    "EBAY_DE": "EUR",
 }
 
 

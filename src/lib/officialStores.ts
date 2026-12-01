@@ -19,6 +19,8 @@ export const NON_COMPARABLE_STORES = new Set([
   "eBay ES",
   "eBay IT",
   "eBay GB",
+  "eBay FR",
+  "eBay DE",
   "eBay US",
   "Amazon",
   "FansJerseyHub",
@@ -37,7 +39,7 @@ export function isComparableStore(store: string): boolean {
 // "eBay GB" no es una tienda sino miles de vendedores. FansJerseyHub NO va
 // acá -- no es un marketplace sino una tienda de réplicas, y ya tiene su
 // propia chapa.
-const MARKETPLACE_STORES = new Set(["eBay", "eBay ES", "eBay IT", "eBay US", "eBay GB", "Amazon"]);
+const MARKETPLACE_STORES = new Set(["eBay", "eBay ES", "eBay IT", "eBay US", "eBay GB", "eBay FR", "eBay DE", "Amazon"]);
 
 export function isMarketplace(store: string): boolean {
   return MARKETPLACE_STORES.has(store);

@@ -33,6 +33,8 @@ const MARKETPLACES = new Set([
   "eBay ES",
   "eBay IT",
   "eBay GB",
+  "eBay FR",
+  "eBay DE",
   "eBay US",
   "Amazon",
   "FansJerseyHub",

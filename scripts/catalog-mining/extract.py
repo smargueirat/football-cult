@@ -474,14 +474,14 @@ TYPE_PATTERNS = {
     # training también se chequea antes que home/away/third: "Camiseta de
     # entrenamiento" no tiene un color titular/suplente definido, así que
     # si se la clasificara por esos patrones podría quedar mal etiquetada.
-    "training": r"entrenamiento|\btraining\b|treino|calentamiento|calenta|\btrainings?\b|trainings-|\bentreno\b",
+    "training": r"entrenamiento|\btraining\b|treino|calentamiento|calenta|\btrainings?\b|trainings-|\btrainings(?:shirt|trikot)|\bentreno\b|entra[iî]nement",
     # third va ANTES de home/away por el mismo motivo que goalkeeper va
     # primero, y es un bug que estuvo vivo hasta el 2026-09-28: FansJerseyHub
     # llama a la tercera equipación "Third Away" ("Leeds United Third Away
     # Soccer Jersey 2025/26"), y como away se evaluaba antes, 355 títulos de
     # ese feed entraban al catálogo como si fueran la suplente. Un título que
     # dice "third" es la tercera, aunque además diga "away".
-    "third": r"\btercer[ao]?\b|\bthird\b|troisi[eè]me|3[ºª]?\s*equipaci[oó]n|\bterceiro\b|\bdritte[sr]?\b",
+    "third": r"\btercer[ao]?\b|\bthird\b|troisi[eè]me|3[ºª]?\s*equipaci[oó]n|\bterceiro\b|\bdritte[sr]?\b|ausweich",
     # "Domicilio" y "de casa" (2026-10-02): FootStore/SportIsGood ES traducen
     # el "Domicile" del feed frances literal, y el patron solo conocia la
     # grafia francesa. ~37 titulos del feed (Liverpool, PSG, Atalanta,
@@ -518,7 +518,10 @@ EXCLUDE_RE = re.compile(
     # "Boy's" (Reebok UK, 2026-10-25) solo CON apóstrofo: un "boys" pelado
     # excluiría al BSC Young Boys entero (misma trampa que "Juniors").
     r"infantil|niñ|nino|bebé|bebe|baby|kids?|\bboy['’]s\b|\bchild\b|\bjunior\b|\byouth\b|\bjuvenil\b|mujer|women|\bwmns\b|dama|f[ée]minin|femenin|\bfemme\b|crian[çc]a|"
-    r"\benfant\b|bambin[oa]|ragazz[oi]|neonato|\bmini\b|"
+    r"\benfant\b|\bkinder|bambin[oa]|ragazz[oi]|neonato|\bmini\b|"
+    # eBay FR/DE (2026-12-01): firmadas/enmarcadas/de partido, percha decorativa
+    # y el dorsal suelto ("Flock für ... Trikot") salían como la camiseta actual.
+    r"signiert|gerahmt|\bsigned\b|d[ée]dicac[ée]|match ?worn|matchworn|porte-manteau|flock f[üu]r|"
     r"ciclismo|chandal|chándal|sudadera|hoodie|pantal|short|medias|calcetin|"
     r"retro|vintage|clásic|classic|hist[oó]ric|retr[oôò]|riedizione|años? \d0\b|"
     r"marvel|avengers|disney|maradona|"
@@ -547,6 +550,7 @@ EXCLUDE_RE = re.compile(
     # not an actual garment) found the same pass -- explicit task
     # instruction false-positive class, first real hits caught here.
     r"personali[sz]ed|\btowel\b|\bblanket\b|\bcushion\b|\bpillow\b|"
+    r"personnalis[ée]|personalisiert|handtuch|\bserviette\b|\btablier\b|sch[üu]rze|\bkissen\b|\bcoussin\b|1 achet[ée] ?= ?1 offert|"
     # Toulouse tiene club de fútbol Y de balonmano, y Sport is Good ES/FR
     # vende los dos: "Maillot Gardien Fenix Toulouse Handball 2026/27" entró
     # como producto nuevo `toulouse|goalkeeper` el 2026-09-25. "balonmano" ya
@@ -590,6 +594,7 @@ KIDS_EXCLUDE_RE = re.compile(
     # false positive needs a text rule here instead.
     r"sin mangas|sleeveless|sans manches|\bspyro\b|"
     r"personali[sz]ed|\btowel\b|\bblanket\b|\bcushion\b|\bpillow\b|"
+    r"personnalis[ée]|personalisiert|handtuch|\bserviette\b|\btablier\b|sch[üu]rze|\bkissen\b|\bcoussin\b|1 achet[ée] ?= ?1 offert|"
     r"\bhandball\b|\bh?andebol\b|pallamano|"
     r"\brugby\b|dkali|ruckfield|eden park|canterbury|\bkooga\b|xv de france|xv du coq|6 nations|\b6nt\b",
     re.I,
@@ -673,6 +678,7 @@ WOMEN_EXCLUDE_RE = re.compile(
     r"\bconcept\b|\bairo\b|\bjelex\b|"
     r"sin mangas|sleeveless|sans manches|\bspyro\b|"
     r"personali[sz]ed|\btowel\b|\bblanket\b|\bcushion\b|\bpillow\b|"
+    r"personnalis[ée]|personalisiert|handtuch|\bserviette\b|\btablier\b|sch[üu]rze|\bkissen\b|\bcoussin\b|1 achet[ée] ?= ?1 offert|"
     r"\bhandball\b|\bh?andebol\b|pallamano|"
     r"\brugby\b|dkali|ruckfield|eden park|canterbury|\bkooga\b|xv de france|xv du coq|6 nations|\b6nt\b",
     re.I,

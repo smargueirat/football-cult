@@ -60,6 +60,7 @@ RETRO_EXCLUDE_RE = re.compile(
     # Towel"/"Shaped Cushion"/"Fleece Blanket") both slipped through the
     # retro pass at real volume this time.
     r"personali[sz]ed|\btowel\b|\bblanket\b|\bcushion\b|\bpillow\b|"
+    r"personnalis[ée]|personalisiert|handtuch|\bserviette\b|\btablier\b|sch[üu]rze|\bkissen\b|\bcoussin\b|1 achet[ée] ?= ?1 offert|"
     r"\brugby\b|dkali|ruckfield|eden park|canterbury|\bkooga\b|xv de france|xv du coq|6 nations|\b6nt\b",
     re.I,
 )
