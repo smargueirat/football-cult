@@ -58,6 +58,8 @@
 "acmilan-retro-2024-home",
 "acmilan-retro-2024-third",
 "acmilan-retro-202425-home",
+"adodenhaag-retro-201718-away",
+"adodenhaag-retro-201718-home",
 "aekathens-retro-199394-home",
 "aekathens-retro-199495-home",
 "aekathens-retro-199798-home",
@@ -1390,6 +1392,7 @@
 "doradossinaloa-retro-2022-third",
 "doradossinaloa-retro-202223-away",
 "doradossinaloa-retro-202223-home",
+"doradossinaloa-retro-202223-third",
 "doradossinaloa-retro-202324-away",
 "doradossinaloa-retro-202425-home",
 "dortmund-retro-1995-home",
@@ -2102,6 +2105,7 @@
 "hellasverona-retro-202021-home",
 "hellasverona-retro-202021-third",
 "hellasverona-retro-202425-away",
+"hertaberlin-retro-200102-home",
 "hertaberlin-retro-200708-home",
 "hertaberlin-retro-201617-away",
 "hertaberlin-retro-201718-away",
@@ -2521,6 +2525,7 @@
 "japon-retro-202425-away",
 "japon-retro-202425-home",
 "jefunited-retro-1993-home",
+"jefunited-retro-2014-away",
 "jordania-retro-2010-away",
 "jordania-retro-201215-away",
 "jordania-retro-202021-away",
@@ -4612,6 +4617,7 @@
 "tailandia-retro-2022-away",
 "tampicomadero-retro-202021-home",
 "tampicomadero-retro-202122-away",
+"tampicomadero-retro-202223-home",
 "tenerife-retro-1992-home",
 "tenerife-retro-2002-away",
 "tigresuanl-retro-1980-away",
@@ -25054,6 +25060,18 @@
 "XL"
 ],
 "shipping": 2.94
+},
+"adodenhaag-retro-201718-home": {
+"title": "MN172 Erreà ADO DEN HAAG Home Match Shirt 2017/2018 EREDIVISIE",
+"price": 40.93,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/366830882774?_skw=ADO+Den+Haag+2017+home+shirt&hash=item5568d30fd6%3Ag%3Ap6IAAOSwGdpn4tYO&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|366830882774|636450660811",
+"image": "https://i.ebayimg.com/images/g/p6IAAOSwGdpn4tYO/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 13.92
 }
 }
 }

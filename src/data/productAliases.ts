@@ -265,7 +265,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "chivas-retro-202021-third": "chivas-retro-202122-third",
   "chelsea-retro-2011-away": "chelsea-retro-201213-away",
   "austria-retro-202223-away": "austria-retro-2022-away",
-  "burnley-home-202526": "burnley-retro-202324-home",
   "watford-retro-202324-third": "watford-retro-202122-third",
   "laspalmas-retro-201516-home": "laspalmas-retro-201718-home",
   "realbetis-away-202627": "realbetis-away-202526",
