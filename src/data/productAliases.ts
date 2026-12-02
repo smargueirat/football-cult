@@ -10,6 +10,18 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-02: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "getafe-third-202526": "getafe-retro-200809-third",
+  "fenerbahce-retro-201920-third": "fenerbahce-retro-202122-third",
+  "argelia-away-2025": "argelia-away-2026",
+  "brasil-retro-200809-home": "brasil-retro-2010-home",
+  "realmadrid-retro-200203-home": "realmadrid-retro-200405-home",
+  "schalke04-retro-2000-home": "schalke04-retro-1998-home",
+  "huesca-training-rosa-202526": "huesca-training-202526",
+  "burnley-retro-199395-away": "burnley-retro-1999-away",
+  "intermilan-retro-199798-third": "intermilan-retro-200405-third",
+  "anderlecht-retro-201314-away": "anderlecht-retro-201213-away",
   // 2026-12-02: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
   "koln-retro-2015-home": "koln-retro-201516-home",
@@ -593,7 +605,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "boca-third-2026": "boca-retro-202425-third",
   "elsalvador-retro-201920-home": "elsalvador-retro-202324-home",
   "tottenham-retro-2023-away": "tottenham-retro-202425-away",
-  "fenerbahce-retro-201819-third": "fenerbahce-retro-201920-third",
+  "fenerbahce-retro-201819-third": "fenerbahce-retro-202122-third",
   "brasil-retro-201415-home": "brasil-retro-2014-home",
   "argentina-retro-201920-away": "argentina-retro-2018-away",
   "uruguay-retro-1990-home": "uruguay-retro-2016-home",
