@@ -111,17 +111,61 @@ def load_cache(out_path):
     return cache
 
 
+def from_js(p):
+    """.js de un producto -> la forma de products.json, para reusar boot()."""
+    return {**p, "product_type": p.get("type"),
+            "variants": [{**v, "price": v["price"] / 100} for v in p.get("variants", [])],
+            "images": [{"src": s} for s in p.get("images") or []]}
+
+
+def known_boots(out_path, cache):
+    """Plan B (2026-12-02): desde el 2026-11-23 Cloudflare da 429 a products.json
+    (y a ratos 403 al sitemap), pero el .js de cada producto sigue respondiendo.
+    Se pide el de cada bota ya conocida (salida anterior + caché de EAN): precio,
+    stock y EAN al día. Las botas nuevas esperan a que products.json vuelva.
+    None si nos limitan o falla más de un 25 %: mejor el archivo viejo que uno mutilado."""
+    hs = set(cache)
+    try:
+        hs |= {b["handle"] for b in json.load(open(out_path))}
+    except (OSError, ValueError):
+        pass
+    res, failed = [], 0
+    for i, h in enumerate(sorted(hs), 1):
+        code, raw = shop.curl_get(f"https://{DOM}/products/{h}.js", tries=2)
+        time.sleep(2)
+        if code == 429:
+            print(f"  .js: nos limitan (429) en {i}/{len(hs)}", flush=True)
+            return None
+        if not raw:  # 404 = retirada
+            failed += 1
+            continue
+        p = json.loads(raw)
+        cache[h] = {**cache.get(h, {}), **{size_of(v): (v.get("barcode") or "").strip()
+                                           for v in p.get("variants", [])}}
+        b = boot(from_js(p))
+        if b:
+            res.append(b)
+        if i % 200 == 0:
+            print(f"  {i}/{len(hs)} .js, {len(res)} botas con stock", flush=True)
+    return None if failed > 0.25 * len(hs) else res
+
+
 def main(out_path, full):
+    cache = load_cache(out_path)
     products = shop.catalog(DOM, COLLECTION)
     if products is None:
-        sys.exit("products.json no respondió entero: no piso el archivo anterior")
-    res = [b for b in map(boot, products) if b]
-    print(f"{COLLECTION}: {len(products)} productos, {len(res)} botas de adulto con stock", flush=True)
-    # Medido el 2026-10-27: 11.060 productos (45 páginas), 1.079 botas de adulto con stock.
-    if len(products) < 5000 or len(res) < 50:
-        sys.exit(f"solo {len(products)} productos / {len(res)} botas: algo falló, no piso el archivo anterior")
-    cache = load_cache(out_path)
-    asked = fill_eans(res, cache, JS_CAP_ALL if full else JS_CAP)
+        print("products.json no respondió entero: plan B, el .js de cada bota conocida", flush=True)
+        res = known_boots(out_path, cache)
+        if not res or len(res) < 50:
+            sys.exit("plan B tampoco: no piso el archivo anterior")
+        asked = fill_eans(res, cache, 0)  # el EAN ya vino en cada .js
+    else:
+        res = [b for b in map(boot, products) if b]
+        print(f"{COLLECTION}: {len(products)} productos, {len(res)} botas de adulto con stock", flush=True)
+        # Medido el 2026-10-27: 11.060 productos (45 páginas), 1.079 botas de adulto con stock.
+        if len(products) < 5000 or len(res) < 50:
+            sys.exit(f"solo {len(products)} productos / {len(res)} botas: algo falló, no piso el archivo anterior")
+        asked = fill_eans(res, cache, JS_CAP_ALL if full else JS_CAP)
     os.makedirs(STATE_DIR, exist_ok=True)
     json.dump(cache, open(EAN_CACHE + ".tmp", "w"))
     os.replace(EAN_CACHE + ".tmp", EAN_CACHE)
