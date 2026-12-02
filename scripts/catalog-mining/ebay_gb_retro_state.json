@@ -169,6 +169,7 @@
 "alnassr-retro-202324-home",
 "alnassr-retro-202324-third",
 "alnassr-retro-202425-away",
+"anderlecht-retro-200102-home",
 "anderlecht-retro-201213-away",
 "anderlecht-retro-201314-away",
 "anderlecht-retro-201314-home",
@@ -176,6 +177,7 @@
 "anderlecht-retro-201920-home",
 "anderlecht-retro-202021-away",
 "anderlecht-retro-202021-home",
+"anderlecht-retro-202223-away",
 "anderlecht-retro-2024-away",
 "anderlecht-retro-2024-home",
 "arabiasaudita-retro-200607-home",
@@ -219,6 +221,7 @@
 "argentina-retro-202324-home",
 "argentina-retro-2024-away",
 "argentina-retro-202425-away-mens",
+"arminiabielefeld-retro-202021-away",
 "arsenal-retro-1985-away",
 "arsenal-retro-1988-away",
 "arsenal-retro-199193-away",
@@ -270,11 +273,15 @@
 "arsenal-retro-2024-away",
 "arsenal-retro-2024-third",
 "asse-retro-2000-away",
+"asse-retro-200001-home",
 "asse-retro-200910-away",
 "asse-retro-200910-home",
 "asse-retro-201516-away",
+"asse-retro-202021-third",
+"asse-retro-202324-away",
 "asse-retro-202324-home",
 "asse-retro-202425-home",
+"asse-retro-202425-third",
 "astonvilla-retro-1982-home",
 "astonvilla-retro-198485-home",
 "astonvilla-retro-1990-away",
@@ -377,6 +384,7 @@
 "augsburg-retro-201112-away",
 "augsburg-retro-2021-away",
 "augsburg-retro-202122-away",
+"augsburg-retro-202122-home",
 "augsburg-retro-202324-home",
 "augsburg-retro-202425-home",
 "australia-retro-2002-home",
@@ -423,6 +431,8 @@
 "austria-retro-202223-home",
 "austria-retro-2024-away",
 "austria-retro-2024-home",
+"auxerre-retro-202324-away",
+"auxerre-retro-202324-third",
 "bahia-retro-2021-home",
 "bahia-retro-2024-home",
 "barcelona-retro-198082-home",
@@ -489,6 +499,7 @@
 "bayern-retro-1991-home",
 "bayern-retro-199193-home",
 "bayern-retro-1993-home",
+"bayern-retro-199495-home",
 "bayern-retro-199597-home",
 "bayern-retro-199698-away",
 "bayern-retro-199799-home",
@@ -626,6 +637,7 @@
 "blackburn-retro-201819-home",
 "blackburn-retro-2019-home",
 "blackburn-retro-201920-home",
+"blackburn-retro-202324-home",
 "blackburn-retro-202324-third",
 "blackburn-retro-202425-away",
 "blackburn-retro-202425-third",
@@ -696,6 +708,7 @@
 "botafogo-retro-202425-away",
 "botswana-retro-2019-third",
 "botswana-retro-2021-third",
+"botswana-retro-202122-away",
 "botswana-retro-202122-third",
 "bournemouth-retro-201516-home",
 "bournemouth-retro-201617-away",
@@ -892,11 +905,14 @@
 "cerezoosaka-retro-2015-away",
 "cesena-retro-200708-home",
 "cesena-retro-201819-third",
+"charlton-retro-200203-home",
 "charlton-retro-200910-home",
 "charlton-retro-201819-home",
 "charlton-retro-202021-third",
+"charlton-retro-202122-away",
 "charlton-retro-202122-home",
 "charlton-retro-202223-home",
+"charlton-retro-202324-away",
 "charlton-retro-202324-home",
 "charlton-retro-202425-third",
 "chelsea-retro-198991-home",
@@ -951,6 +967,7 @@
 "chelsea-retro-202324-home",
 "chelsea-retro-202425-third",
 "cheltenhamtown-retro-201718-away",
+"cheltenhamtown-retro-201920-away",
 "chequia-retro-1996-home",
 "chequia-retro-1998-home",
 "chequia-retro-2004-home",
@@ -1122,6 +1139,7 @@
 "clubbrugge-retro-2003-away",
 "clubbrugge-retro-2008-away",
 "clubbrugge-retro-201011-home",
+"clubbrugge-retro-201213-away",
 "clubbrugge-retro-2021-away",
 "clubbrugge-retro-202122-away",
 "clubtijuana-retro-200910-home",
@@ -1402,6 +1420,7 @@
 "dortmund-retro-2004-third",
 "dortmund-retro-200405-away",
 "dortmund-retro-201112-away",
+"dortmund-retro-201112-home",
 "dortmund-retro-2012-third",
 "dortmund-retro-201213-home",
 "dortmund-retro-2013-home",
@@ -1835,16 +1854,20 @@
 "frankfurt-retro-201415-home",
 "frankfurt-retro-201415-third",
 "frankfurt-retro-201516-away",
+"frankfurt-retro-201617-home",
 "frankfurt-retro-201718-away",
 "frankfurt-retro-201920-home",
 "frankfurt-retro-2022-home",
+"frankfurt-retro-202324-away",
 "frankfurt-retro-202324-home",
 "frankfurt-retro-202324-third",
+"frankfurt-retro-202425-home",
 "frankfurt-retro-202425-third",
 "freiburg-retro-1994-away",
 "freiburg-retro-199495-away",
 "freiburg-retro-200001-home",
 "freiburg-retro-201819-home",
+"freiburg-retro-201920-home",
 "freiburg-retro-202324-away",
 "freiburg-retro-202324-home",
 "fulham-retro-199899-home",
@@ -1982,15 +2005,19 @@
 "gladbach-retro-2010-away",
 "gladbach-retro-201213-away",
 "gladbach-retro-201213-home",
+"gladbach-retro-201314-home",
+"gladbach-retro-201415-home",
 "gladbach-retro-201416-away",
 "gladbach-retro-201516-away",
 "gladbach-retro-201516-home",
 "gladbach-retro-201617-home",
 "gladbach-retro-2017-home",
+"gladbach-retro-201718-home",
 "gladbach-retro-201819-away",
 "gladbach-retro-201819-home",
 "gladbach-retro-201920-away",
 "gladbach-retro-201920-home",
+"gladbach-retro-202021-home",
 "gladbach-retro-2021-home",
 "gladbach-retro-202122-away",
 "gladbach-retro-202122-home",
@@ -2060,6 +2087,11 @@
 "hamburg-retro-2013-home",
 "hamburg-retro-201415-home",
 "hamburg-retro-201516-home",
+"hamburg-retro-201718-away",
+"hamburg-retro-201920-away",
+"hamburg-retro-202021-away",
+"hamburg-retro-202021-third",
+"hamburg-retro-202223-away",
 "hamburg-retro-202425-home",
 "hannover96-retro-201213-home",
 "hannover96-retro-201213-third",
@@ -2068,12 +2100,18 @@
 "hannover96-retro-2015-home",
 "hannover96-retro-201516-home",
 "hannover96-retro-201617-home",
+"hannover96-retro-201617-third",
 "hannover96-retro-201718-home",
 "hannover96-retro-2018-home",
 "hannover96-retro-201920-away",
 "hannover96-retro-202021-home",
+"hannover96-retro-202122-home",
+"hannover96-retro-202223-away",
 "hannover96-retro-202425-home",
 "hartlepool-retro-201819-away",
+"hartlepool-retro-202223-home",
+"hartlepool-retro-202324-away",
+"hartlepool-retro-202324-home",
 "hashtagunited-retro-202324-home",
 "hearts-retro-200809-home",
 "hearts-retro-201921-third",
@@ -2108,6 +2146,7 @@
 "hertaberlin-retro-200102-home",
 "hertaberlin-retro-200708-home",
 "hertaberlin-retro-201617-away",
+"hertaberlin-retro-201617-home",
 "hertaberlin-retro-201718-away",
 "hertaberlin-retro-201819-away",
 "hertaberlin-retro-201819-home",
@@ -2116,10 +2155,17 @@
 "hertaberlin-retro-202122-away",
 "hertaberlin-retro-202223-home",
 "hertaberlin-retro-202324-away",
+"hibernian-retro-199495-away",
+"hibernian-retro-200304-away",
 "hibernian-retro-200405-home",
+"hibernian-retro-200910-home",
+"hibernian-retro-202122-home",
+"hibernian-retro-202324-home",
+"hibernian-retro-202425-third",
 "hoffenheim-retro-200910-away",
 "hoffenheim-retro-200910-home",
 "hoffenheim-retro-200910-third",
+"hoffenheim-retro-201011-third",
 "hoffenheim-retro-201112-home",
 "hoffenheim-retro-201415-away",
 "hoffenheim-retro-201516-third",
@@ -2132,6 +2178,7 @@
 "hoffenheim-retro-202324-home",
 "hoffenheim-retro-202324-third",
 "holsteinkiel-retro-201819-away",
+"holsteinkiel-retro-202122-away",
 "holsteinkiel-retro-202223-away",
 "holsteinkiel-retro-202425-away",
 "honduras-retro-2008-home",
@@ -2622,12 +2669,21 @@
 "koln-retro-199596-away",
 "koln-retro-1996-home",
 "koln-retro-2005-home",
+"koln-retro-201112-away",
+"koln-retro-201112-third",
+"koln-retro-201213-home",
+"koln-retro-201415-third",
 "koln-retro-2015-home",
+"koln-retro-201516-away",
+"koln-retro-201516-home",
 "koln-retro-2016-home",
 "koln-retro-201617-home",
+"koln-retro-201718-away",
 "koln-retro-201819-home",
 "koln-retro-202021-third",
+"koln-retro-202223-home",
 "koln-retro-2023-home",
+"koln-retro-202324-away",
 "koln-retro-202324-home",
 "koln-retro-202425-away",
 "koln-retro-202425-home",
@@ -2786,6 +2842,7 @@
 "leicester-retro-2001-away",
 "leicester-retro-2003-home",
 "leicester-retro-2004-away",
+"leicester-retro-200506-away",
 "leicester-retro-200506-home",
 "leicester-retro-2007-home",
 "leicester-retro-200708-home",
@@ -2806,6 +2863,7 @@
 "leicester-retro-201718-home",
 "leicester-retro-201819-away",
 "leicester-retro-201819-home",
+"leicester-retro-201920-home",
 "leicester-retro-202021-away",
 "leicester-retro-202122-third",
 "leicester-retro-202223-away",
@@ -2817,11 +2875,14 @@
 "leicester-retro-202425-away",
 "leicester-retro-202425-third",
 "lens-retro-200102-home",
+"lens-retro-200304-home",
 "lens-retro-2004-home",
 "lens-retro-2009-home",
 "lens-retro-200910-away",
 "lens-retro-200910-home",
 "lens-retro-2010-third",
+"lens-retro-201415-home",
+"lens-retro-202324-away",
 "lens-retro-202425-home",
 "leon-retro-201314-home",
 "leon-retro-201516-away",
@@ -2844,6 +2905,9 @@
 "levante-retro-202122-home",
 "leverkusen-retro-199900-home",
 "leverkusen-retro-2004-home",
+"leverkusen-retro-200506-home",
+"leverkusen-retro-200809-home",
+"leverkusen-retro-201011-away",
 "leverkusen-retro-201112-home",
 "leverkusen-retro-201113-away",
 "leverkusen-retro-2012-home",
@@ -2864,8 +2928,11 @@
 "leverkusen-retro-202425-away",
 "leverkusen-retro-202425-third",
 "lille-retro-2000-home",
+"lille-retro-201213-home",
 "lille-retro-2014-home",
 "lille-retro-201819-away",
+"lille-retro-202021-away",
+"lille-retro-202021-home",
 "lille-retro-202021-third",
 "lille-retro-202122-away",
 "lille-retro-2022-third",
@@ -2874,6 +2941,7 @@
 "lille-retro-202223-third",
 "lille-retro-2023-away",
 "lille-retro-202324-away",
+"lille-retro-202425-away",
 "liverpool-retro-1978-away",
 "liverpool-retro-198991-away",
 "liverpool-retro-198991-home",
@@ -2919,25 +2987,34 @@
 "liverpool-retro-202425-third",
 "lorient-retro-202021-home",
 "lorient-retro-202122-third",
+"lorient-retro-202324-away",
+"lorient-retro-202425-third",
 "lyon-retro-1995-home",
 "lyon-retro-199596-home",
 "lyon-retro-200102-away",
 "lyon-retro-2003-home",
+"lyon-retro-200506-away",
 "lyon-retro-2006-home",
 "lyon-retro-2007-away",
 "lyon-retro-200809-home",
 "lyon-retro-200809-third",
+"lyon-retro-201011-away",
+"lyon-retro-201011-home",
+"lyon-retro-201213-home",
 "lyon-retro-201617-home",
 "lyon-retro-2019-home",
 "lyon-retro-201920-home",
 "lyon-retro-202021-away",
 "lyon-retro-202021-home",
+"lyon-retro-202122-away",
 "lyon-retro-202223-home",
 "lyon-retro-2023-away",
 "lyon-retro-202324-away",
 "lyon-retro-202324-home",
 "lyon-retro-202425-away",
+"mainz-retro-200809-third",
 "mainz-retro-201314-home",
+"mainz-retro-201718-home",
 "mainz-retro-202021-home",
 "mainz-retro-202425-home",
 "mainz-retro-202425-third",
@@ -3071,13 +3148,16 @@
 "marruecos-retro-2024-away",
 "marruecos-retro-202425-away",
 "marruecos-retro-202425-home",
+"marseille-retro-199091-home",
 "marseille-retro-1997-third",
 "marseille-retro-1998-third",
 "marseille-retro-199899-home",
 "marseille-retro-2000-away",
+"marseille-retro-200001-away",
 "marseille-retro-2001-third",
 "marseille-retro-2002-home",
 "marseille-retro-200203-home",
+"marseille-retro-200304-home",
 "marseille-retro-2004-away",
 "marseille-retro-2009-away",
 "marseille-retro-200910-home",
@@ -3102,15 +3182,19 @@
 "marseille-retro-201819-home",
 "marseille-retro-201819-third",
 "marseille-retro-2019-third",
+"marseille-retro-201920-away",
 "marseille-retro-201920-third",
 "marseille-retro-2020-away",
 "marseille-retro-202021-away",
 "marseille-retro-202021-home",
 "marseille-retro-202021-third",
 "marseille-retro-202122-third",
+"marseille-retro-202223-away",
 "marseille-retro-202223-home",
+"marseille-retro-202223-third",
 "marseille-retro-202324-away",
 "marseille-retro-202324-home",
+"marseille-retro-202425-away",
 "mexico-retro-1970-home",
 "mexico-retro-1984-home",
 "mexico-retro-1985-away",
@@ -3152,9 +3236,15 @@
 "millwall-retro-200708-away",
 "millwall-retro-201516-away",
 "millwall-retro-201516-third",
+"millwall-retro-201718-away",
+"millwall-retro-201819-home",
 "millwall-retro-201920-away",
+"millwall-retro-201920-home",
 "millwall-retro-2020-third",
 "millwall-retro-202223-away",
+"millwall-retro-202223-home",
+"millwall-retro-202425-away",
+"millwall-retro-202425-home",
 "minnesotaunited-retro-2015-home",
 "minnesotaunited-retro-201617-home",
 "minnesotaunited-retro-2017-away",
@@ -3179,6 +3269,7 @@
 "mkdons-retro-202324-home",
 "mkdons-retro-2024-third",
 "mkdons-retro-202425-home",
+"monaco-retro-198587-home",
 "monaco-retro-1996-home",
 "monaco-retro-199798-home",
 "monaco-retro-1999-home",
@@ -3190,6 +3281,7 @@
 "monaco-retro-2018-away",
 "monaco-retro-201819-away",
 "monaco-retro-201819-home",
+"monaco-retro-201920-home",
 "monaco-retro-202021-away",
 "monaco-retro-202021-home",
 "monaco-retro-202122-away",
@@ -3198,6 +3290,8 @@
 "monaco-retro-202324-away",
 "monaco-retro-202324-home",
 "monaco-retro-202324-third",
+"monaco-retro-202425-away",
+"monaco-retro-202425-third",
 "monterrey-retro-199900-away",
 "monterrey-retro-2002-home",
 "monterrey-retro-200506-third",
@@ -3233,6 +3327,7 @@
 "nacional-retro-2024-away",
 "nacional-retro-2024-home",
 "nantes-retro-200809-home",
+"nantes-retro-202324-home",
 "nantes-retro-202425-away",
 "napoli-retro-198182-home",
 "napoli-retro-198384-home",
@@ -3336,6 +3431,7 @@
 "nice-retro-201718-away",
 "nice-retro-201718-third",
 "nice-retro-202223-home",
+"nice-retro-202324-away",
 "nice-retro-202425-third",
 "nigeria-retro-1994-away",
 "nigeria-retro-1996-away",
@@ -3380,11 +3476,13 @@
 "norwich-retro-200506-home",
 "norwich-retro-2006-home",
 "norwich-retro-200810-home",
+"norwich-retro-201112-home",
 "norwich-retro-2013-home",
 "norwich-retro-201516-home",
 "norwich-retro-2017-third",
 "norwich-retro-201718-home",
 "norwich-retro-201718-third",
+"norwich-retro-201819-third",
 "norwich-retro-2019-away",
 "norwich-retro-2019-home",
 "norwich-retro-2019-third",
@@ -3393,6 +3491,10 @@
 "norwich-retro-201920-third",
 "norwich-retro-2020-home",
 "norwich-retro-202122-home",
+"norwich-retro-202223-away",
+"norwich-retro-202223-home",
+"norwich-retro-202324-away",
+"norwich-retro-202324-home",
 "nottinghamforest-retro-1970-third",
 "nottinghamforest-retro-1988-home",
 "nottinghamforest-retro-1997-home",
@@ -3427,10 +3529,20 @@
 "numancia-retro-1999-home",
 "numancia-retro-200607-home",
 "numancia-retro-200809-home",
+"numancia-retro-201718-away",
+"numancia-retro-201819-third",
 "numancia-retro-202425-away",
 "nurnberg-retro-2002-away",
+"nurnberg-retro-200809-home",
+"nurnberg-retro-200910-home",
+"nurnberg-retro-201718-away",
 "nurnberg-retro-202021-away",
 "nurnberg-retro-202021-home",
+"nurnberg-retro-202122-away",
+"nurnberg-retro-202122-home",
+"nurnberg-retro-202324-away",
+"nurnberg-retro-202324-third",
+"nurnberg-retro-202425-third",
 "nycfc-retro-2015-away",
 "nycfc-retro-2015-home",
 "nycfc-retro-201516-away",
@@ -3584,6 +3696,7 @@
 "paraguay-retro-2024-home",
 "paraguay-retro-202425-away",
 "paraguay-retro-202425-home",
+"parisfc-retro-202425-home",
 "parmacalcio-retro-1913-home",
 "parmacalcio-retro-1991-home",
 "parmacalcio-retro-1995-home",
@@ -3654,6 +3767,7 @@
 "perugia-retro-202223-away",
 "perugia-retro-202425-away",
 "perugia-retro-202425-home",
+"peterboroughunited-retro-202021-home",
 "polonia-retro-1978-away",
 "polonia-retro-1998-home",
 "polonia-retro-2001-away",
@@ -3962,6 +4076,7 @@
 "reading-retro-201617-home",
 "reading-retro-202223-home",
 "reading-retro-202324-home",
+"reading-retro-202425-away",
 "realbetis-retro-1970-away",
 "realbetis-retro-199596-home",
 "realbetis-retro-199597-home",
@@ -4070,6 +4185,7 @@
 "redstarbelgrade-retro-2024-home",
 "redstarbelgrade-retro-202425-away",
 "redstarbelgrade-retro-202425-home",
+"reims-retro-201920-away",
 "reims-retro-201920-home",
 "reims-retro-202425-home",
 "rennes-retro-201314-home",
@@ -4253,6 +4369,7 @@
 "schalke04-retro-201213-home",
 "schalke04-retro-2013-away",
 "schalke04-retro-201314-away",
+"schalke04-retro-201314-home",
 "schalke04-retro-201314-third",
 "schalke04-retro-2015-third",
 "schalke04-retro-201617-home",
@@ -4269,6 +4386,7 @@
 "schalke04-retro-2022-third",
 "schalke04-retro-202223-away",
 "schalke04-retro-202223-third",
+"schalke04-retro-202324-home",
 "schalke04-retro-202425-away",
 "seattlesounders-retro-2011-away",
 "seattlesounders-retro-2011-home",
@@ -4357,6 +4475,7 @@
 "southampton-retro-2002-third",
 "southampton-retro-2003-home",
 "southampton-retro-200305-home",
+"southampton-retro-200506-home",
 "southampton-retro-2008-away",
 "southampton-retro-2008-third",
 "southampton-retro-200809-away",
@@ -4386,8 +4505,10 @@
 "southampton-retro-202223-home",
 "southampton-retro-202223-third",
 "southampton-retro-2023-third",
+"southampton-retro-202324-away",
 "southampton-retro-202324-home",
 "southampton-retro-202425-away",
+"southampton-retro-202425-home",
 "spartaprague-retro-200203-away",
 "spartaprague-retro-2004-home",
 "spartaprague-retro-2006-away",
@@ -4410,8 +4531,11 @@
 "sportinggijon-retro-199495-home",
 "sportinggijon-retro-202223-home",
 "sportingkc-retro-2010-home",
+"sportingkc-retro-201112-home",
+"sportingkc-retro-201314-home",
 "sportingkc-retro-201415-away",
 "sportingkc-retro-201516-third",
+"sportingkc-retro-201718-home",
 "sportingkc-retro-2018-away",
 "sportingkc-retro-2019-home",
 "sportingkc-retro-201920-home",
@@ -4450,11 +4574,14 @@
 "stokecity-retro-202021-home",
 "stokecity-retro-202425-home",
 "stokecity-retro-202425-third",
+"stpauli-retro-199293-away",
 "stpauli-retro-1997-away",
 "stpauli-retro-1997-home",
 "stpauli-retro-199900-away",
 "stpauli-retro-2000-home",
+"stpauli-retro-200607-home",
 "stpauli-retro-2007-home",
+"stpauli-retro-200708-away",
 "stpauli-retro-200708-home",
 "stpauli-retro-201011-home",
 "stpauli-retro-201112-home",
@@ -4463,9 +4590,13 @@
 "stpauli-retro-2016-home",
 "stpauli-retro-201718-home",
 "stpauli-retro-201718-third",
+"stpauli-retro-202122-away",
+"stpauli-retro-202223-home",
 "stpauli-retro-2023-home",
 "stpauli-retro-202324-home",
+"stpauli-retro-202425-third",
 "strasbourg-retro-197879-home",
+"strasbourg-retro-201920-home",
 "strasbourg-retro-2023-third",
 "strasbourg-retro-2024-third",
 "stuttgart-retro-1997-away",
@@ -4712,7 +4843,11 @@
 "toulouse-retro-201516-away",
 "toulouse-retro-201516-third",
 "toulouse-retro-201920-away",
+"toulouse-retro-201920-home",
 "toulouse-retro-2020-away",
+"toulouse-retro-202021-away",
+"toulouse-retro-202122-away",
+"toulouse-retro-202122-home",
 "toulouse-retro-202324-home",
 "trinidadytobago-retro-202122-home",
 "tunez-retro-2002-away",
@@ -4779,6 +4914,7 @@
 "ucrania-retro-202425-away",
 "ucrania-retro-202425-home",
 "ucrania-retro-202425-third",
+"udechile-retro-202021-away",
 "udechile-retro-2022-away",
 "udinese-retro-1991-home",
 "udinese-retro-199899-home",
@@ -4794,6 +4930,7 @@
 "unionberlin-retro-2010-third",
 "unionberlin-retro-202021-home",
 "unionberlin-retro-202122-home",
+"unionberlin-retro-202223-home",
 "unionberlin-retro-2023-home",
 "unionberlin-retro-202324-home",
 "unionberlin-retro-202425-away",
@@ -4886,6 +5023,7 @@
 "venezuela-retro-202425-away",
 "venezuela-retro-202425-home",
 "vflbochum-retro-199799-away",
+"vflbochum-retro-201213-home",
 "vflbochum-retro-202223-home",
 "vflbochum-retro-202425-home",
 "vfraalen-retro-201920-home",
@@ -4894,6 +5032,7 @@
 "villarreal-retro-201011-home",
 "villarreal-retro-2023-home",
 "villarreal-retro-202324-home",
+"watford-retro-198687-home",
 "watford-retro-1996-away",
 "watford-retro-199697-home",
 "watford-retro-2001-home",
@@ -4912,8 +5051,10 @@
 "watford-retro-202122-home",
 "watford-retro-202122-third",
 "watford-retro-2022-home",
+"watford-retro-202324-away",
 "watford-retro-202324-home",
 "watford-retro-202324-third",
+"watford-retro-202425-home",
 "werderbremen-retro-198788-home",
 "werderbremen-retro-198889-away",
 "werderbremen-retro-1995-home",
@@ -4928,6 +5069,7 @@
 "werderbremen-retro-200708-home",
 "werderbremen-retro-200709-home",
 "werderbremen-retro-2009-away",
+"werderbremen-retro-200910-away",
 "werderbremen-retro-200910-home",
 "werderbremen-retro-2010-away",
 "werderbremen-retro-2011-away",
@@ -4957,6 +5099,7 @@
 "werderbremen-retro-2023-home",
 "werderbremen-retro-202324-home",
 "werderbremen-retro-202425-away",
+"westbrom-retro-198284-away",
 "westbrom-retro-1993-away",
 "westbrom-retro-1994-home",
 "westbrom-retro-199495-home",
@@ -5036,6 +5179,7 @@
 "wolfsburg-retro-2003-away",
 "wolfsburg-retro-2007-home",
 "wolfsburg-retro-200809-home",
+"wolfsburg-retro-201011-home",
 "wolfsburg-retro-2011-home",
 "wolfsburg-retro-2011-third",
 "wolfsburg-retro-201112-home",
@@ -5043,7 +5187,9 @@
 "wolfsburg-retro-201415-home",
 "wolfsburg-retro-2015-away",
 "wolfsburg-retro-201718-away",
+"wolfsburg-retro-201718-home",
 "wolfsburg-retro-201920-away",
+"wolfsburg-retro-202021-away",
 "wolfsburg-retro-202223-away",
 "wolfsburg-retro-202223-home",
 "wolfsburg-retro-202324-home",
@@ -25070,6 +25216,725 @@
 "image": "https://i.ebayimg.com/images/g/p6IAAOSwGdpn4tYO/s-l1600.jpg",
 "sizes": [
 "M"
+],
+"shipping": 13.92
+},
+"bayern-retro-199495-home": {
+"title": "Bayern Munich 1994-1995 Home Football Shirt 9* (Excellent) XL",
+"price": 70.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/157381434395?_skw=Bayern+Munich+1994+home+shirt&hash=item24a4aa1c1b%3Ag%3A2XkAAeSw-Z1o6Zti&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|157381434395|0",
+"image": "https://i.ebayimg.com/images/g/2XkAAeSw-Z1o6Zti/s-l1600.jpg",
+"sizes": [
+"XL"
+],
+"shipping": 0.0
+},
+"blackburn-retro-202324-home": {
+"title": "Blackburn Rovers Football Shirt Macron Large Home Kit Jersey 2023 2024 LL97",
+"price": 49.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/117478968732?_skw=Blackburn+Rovers+2023+home+shirt&hash=item1b5a4acd9c%3Ag%3AcnMAAeSw0%7Etqz4FK&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nLccH4y23kmbxsQRgtOg3VzqWHle9gRcr38J1%2BFWDDCUhgg7n4Ob1kaHvdofkZ6a0ke4ufghiduwWlKGv1rRrCor%2FyunckxG0F56pNHaT%2F0Q0NcFMgm%2BqQiJIznS2dllKRrTyMQigNaKbR%2BADrhqPpuNx9VwRdjIecH0ug8RMm9hQcuaBTlm0p8U3WKVxpORO2pJuq%2BZxqzZzvNjEcdtg0kIz7eUGtkPBzyhX2eWVwf5lCkoGFTL774b8JtL00n3ZVT0Ho1B0wP7ZUUa%2BzmbW1X9szfMS%2B06hhg8ZfelP3clrnNhwqIibSe4BxyB9rl58%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|117478968732|0",
+"image": "https://i.ebayimg.com/images/g/cnMAAeSw0~tqz4FK/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 0.0
+},
+"charlton-retro-202122-away": {
+"title": "Charlton Athletic 2021/22 Away Football Shirt 5XL Hummel White Jersey BNWT",
+"price": 39.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/940000250526?_skw=Charlton+Athletic+2021+away+shirt&hash=itemdadc618a9e%3Ag%3Al44AAeSw9vNqyCCS&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|940000250526|0",
+"image": "https://i.ebayimg.com/images/g/l44AAeSw9vNqyCCS/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 3.49
+},
+"charlton-retro-202324-away": {
+"title": "Charlton Athletic Ladies Away Shirt Castore Size 16 2023/24",
+"price": 16.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/377354728466?_skw=Charlton+Athletic+2023+away+shirt&hash=item57dc183412%3Ag%3A0KcAAeSwYelqXSIh&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|377354728466|0",
+"image": "https://i.ebayimg.com/images/g/0KcAAeSwYelqXSIh/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 2.94
+},
+"charlton-retro-200203-home": {
+"title": "Charlton Athletic 2002-2003 Home Football Shirt (BNWT) XXL (46-48)",
+"price": 80.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/157790752085?_skw=Charlton+Athletic+2002+home+shirt&hash=item24bd0fcd55%3Ag%3AdqUAAeSwd9to3ws6&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|157790752085|0",
+"image": "https://i.ebayimg.com/images/g/dqUAAeSwd9to3ws6/s-l1600.jpg",
+"sizes": [
+"XXL"
+],
+"shipping": 0.0
+},
+"frankfurt-retro-202425-home": {
+"title": "Eintracht Frankfurt Nike 2024/2025 Home Shirt Mens Size Large BNWT",
+"price": 34.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/880152083450?_skw=Eintracht+Frankfurt+2024+home+shirt&hash=itemcced26fbfa%3Ag%3AtSUAAeSwvctrBubJ&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|880152083450|0",
+"image": "https://i.ebayimg.com/images/g/tSUAAeSwvctrBubJ/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 3.5
+},
+"gladbach-retro-201718-home": {
+"title": "Borussia Mönchengladbach Home Home Jersey 2017/2018 Kappa Size 128 to 3XL White",
+"price": 25.19,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/182594429975?_skw=Borussia+M%C3%B6nchengladbach+2017+home+shirt&hash=item2a8379e417%3Ag%3A8zAAAOSw42dZKVGs&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|182594429975|485160685655",
+"image": "https://i.ebayimg.com/images/g/8zAAAOSw42dZKVGs/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 25.23
+},
+"hamburg-retro-201920-away": {
+"title": "HAMBURGER SV HAMBURG 2019/2020 AWAY FOOTBALL SHIRT JERSEY SIZE XL ADIDAS BNWT",
+"price": 68.3,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/286973377862?_skw=Hamburger+SV+2019+away+shirt&hash=item42d0f23d46%3Ag%3Avt4AAeSw0MhojzKM&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|286973377862|0",
+"image": "https://i.ebayimg.com/images/g/vt4AAeSw0MhojzKM/s-l1600.jpg",
+"sizes": [
+"XL"
+],
+"shipping": 2.94
+},
+"hannover96-retro-202223-away": {
+"title": "Macron Hannover 96 2022/23 Away Football Shirt XL (fits Large) Germany Genuine",
+"price": 26.7,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/267848057022?_skw=Hannover+96+2022+away+shirt&hash=item3e5cfd00be%3Ag%3A%7EDcAAeSwTqlq%7EvAe&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|267848057022|0",
+"image": "https://i.ebayimg.com/images/g/~DcAAeSwTqlq~vAe/s-l1600.jpg",
+"sizes": [
+"XL"
+],
+"shipping": 3.38
+},
+"hibernian-retro-199495-away": {
+"title": "Hibernian Football Shirt Score Draw XL Retro Away Kit Hibs Jersey 1994 1995 LL84",
+"price": 49.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/117473241538?_skw=Hibernian+1994+away+shirt&hash=item1b59f369c2%3Ag%3AVxsAAeSwhNRqy47C&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nWCBJdaeYg0ZmHcJlb80AuKP9PSRPbLxPoJzr5FJXjhpfAya6jvi4VVHMFvHv4L7wX%2FVdh6xs7XDc6FUE463yNk5KdGwFr4ONcJFsRrK8X87tBO0k3Wx9Q3dm5B6Bbvv2FQOcURrSbUonzhLR1fLOYfQg8OVQ0NPPLZoB3e0KKjSZZUjfyPhSJKE2L3I%2Be0VejCfStG4EN5ahlEUG9%2FhGrn0MyMLQ95OQeCWxfIcRtJiB57LTp%2BaoJLNrAVj0nfbDDNE%2Bw8bCewKRMgZkbOFlqxLpjmuxNqI9ZAQCWC4INNWLWWuVX3JvVP9FHqTR5%2FbY%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|117473241538|0",
+"image": "https://i.ebayimg.com/images/g/VxsAAeSwhNRqy47C/s-l1600.jpg",
+"sizes": [
+"XL"
+],
+"shipping": 0.0
+},
+"hibernian-retro-200304-away": {
+"title": "Hibernian 2003-2004 Away Football Shirt (Excellent) M",
+"price": 59.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/157364850425?_skw=Hibernian+2003+away+shirt&hash=item24a3ad0ef9%3Ag%3AEUIAAeSwTuBo4F-s&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|157364850425|0",
+"image": "https://i.ebayimg.com/images/g/EUIAAeSwTuBo4F-s/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 0.0
+},
+"hibernian-retro-200910-home": {
+"title": "Le Coq Sportif Hibernian FC Football Jersey Green Shirt 2009-10 Home XL BNWT",
+"price": 54.78,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/137192944783?_skw=Hibernian+2009+home+shirt&hash=item1ff156348f%3Ag%3AFKMAAeSwLTxpz6KV&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|137192944783|0",
+"image": "https://i.ebayimg.com/images/g/FKMAAeSwLTxpz6KV/s-l1600.jpg",
+"sizes": [
+"XL"
+],
+"shipping": 2.94
+},
+"hibernian-retro-202122-home": {
+"title": "Hibernian football shirt XXXXL BNWT 2021-22 Home Soccer Jersey Hibs Edibburgh",
+"price": 38.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/177184121041?_skw=Hibernian+2021+home+shirt&hash=item2940ff20d1%3Ag%3AKNIAAOSwLtpoSidU&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|177184121041|0",
+"image": "https://i.ebayimg.com/images/g/KNIAAOSwLtpoSidU/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 0.0
+},
+"hibernian-retro-202324-home": {
+"title": "Hibernian 2023-2024 Home Football Shirt (BNWT) 4XL",
+"price": 59.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/157364850919?_skw=Hibernian+2023+home+shirt&hash=item24a3ad10e7%3Ag%3Akv4AAeSwrido4F%7E7&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|157364850919|0",
+"image": "https://i.ebayimg.com/images/g/kv4AAeSwrido4F~7/s-l1600.jpg",
+"sizes": [
+"4XL"
+],
+"shipping": 0.0
+},
+"hibernian-retro-202425-third": {
+"title": "Hibernian FC 24/25 25/26 Home Away Third 15/16 Retro Metal Football Shirt",
+"price": 35.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/800875375925?_skw=Hibernian+2024+third+shirt&hash=itemba77e46d35%3Ag%3A0BgAAeSwS8Zq6whV&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|800875375925|0",
+"image": "https://i.ebayimg.com/images/g/0BgAAeSwS8Zq6whV/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 0.0
+},
+"leicester-retro-201920-home": {
+"title": "Leicester City FC 19/20 Home Shirt ‘Then Now Again’ Edition XL Superb Condition",
+"price": 37.1,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/168693713683?_skw=Leicester+City+2019+home+shirt&hash=item2746edcb13%3Ag%3A7KEAAeSwnsxqquNN&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|168693713683|0",
+"image": "https://i.ebayimg.com/images/g/7KEAAeSwnsxqquNN/s-l1600.jpg",
+"sizes": [
+"XL"
+],
+"shipping": 2.94
+},
+"lens-retro-200304-home": {
+"title": "RACING CLUB DE LENS 2003/04 HOME FOOTBALL SHIRT NIKE JERSEY SIZE L.",
+"price": 37.1,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/800990713086?_skw=RC+Lens+2003+home+shirt&hash=itemba7ec454fe%3Ag%3AgNYAAeSw6YZp%7E09j&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|800990713086|0",
+"image": "https://i.ebayimg.com/images/g/gNYAAeSw6YZp~09j/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 3.4
+},
+"lille-retro-202425-away": {
+"title": "Lille Away 2024/25 Football Shirt BNWT Small",
+"price": 39.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/327333157703?_skw=LOSC+Lille+2024+away+shirt&hash=item4c36939b47%3Ag%3AAHkAAeSwGBhoGQHZ&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|327333157703|0",
+"image": "https://i.ebayimg.com/images/g/AHkAAeSwGBhoGQHZ/s-l1600.jpg",
+"sizes": [
+"S"
+],
+"shipping": 3.75
+},
+"lille-retro-202021-home": {
+"title": "LOSC Lille 2020/2021 Home Football Shirt - Large - New Balance",
+"price": 40.03,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/188390161163?_skw=LOSC+Lille+2020+home+shirt&hash=item2bdcedbb0b%3Ag%3A1H8AAeSwYudqCJiS&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|188390161163|0",
+"image": "https://i.ebayimg.com/images/g/1H8AAeSwYudqCJiS/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 20.78
+},
+"lyon-retro-201213-home": {
+"title": "2012-13 Olympique Lyonnais Home Shirt (Medium) Good Condition",
+"price": 30.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/178101013608?_skw=Olympique+Lyonnais+2012+home+shirt&hash=item2977a5cc68%3Ag%3AGiMAAeSwhkpp9174&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kLE7SoYL%2FeQ0NyK6IbC5ZNe2VajpS3ZWddb2g8e9KAW2GCAzzy7BzPGFjO9HqGVbd67vxX%2Bk%2FQTzDUp%2FCqxPaEbB4J2UaNMb4GJGeUEbJCnoEX4aN%2BKN9VZRTprNU1vare5%2BBGJt9B6m%2FkUcp8A5W04LioiR0YN6O6oRcTUj16dOf7VQYHgACDsfsk96RTkEIcbBoRFYjQoMYBs3VRyNwuizoV5volW4WMqUXvDATWfAtTrvA3dVF2lPrE5hzNUs4RWrGJB7cI2m9PoeEIs5ZhSdkCro2IMEPnpU%2BKmcfm9vYtYPCbvZIdFYJRzGOuhLM%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|178101013608|0",
+"image": "https://i.ebayimg.com/images/g/GiMAAeSwhkpp9174/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 3.38
+},
+"marseille-retro-200001-away": {
+"title": "BNWT Original Adidas Olympique Marseille 2000/2001 Away Shirt Mens XL",
+"price": 150.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/398196596285?_skw=Olympique+de+Marseille+2000+away+shirt&hash=item5cb65dde3d%3Ag%3AIcoAAeSwhZ9qXoVZ&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|398196596285|0",
+"image": "https://i.ebayimg.com/images/g/IcoAAeSwhZ9qXoVZ/s-l1600.jpg",
+"sizes": [
+"XL"
+],
+"shipping": 3.99
+},
+"marseille-retro-201920-away": {
+"title": "MARSEILLE PUMA AWAY 120TH YEAR ANNIVERSARY SHIRT 2019 /2020 SIZE XL NWT.",
+"price": 39.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/358338613705?_skw=Olympique+de+Marseille+2019+away+shirt&hash=item536ea551c9%3Ag%3Ao2MAAeSwjfBpOrr-&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|358338613705|0",
+"image": "https://i.ebayimg.com/images/g/o2MAAeSwjfBpOrr-/s-l1600.jpg",
+"sizes": [
+"XL"
+],
+"shipping": 3.99
+},
+"millwall-retro-202425-away": {
+"title": "Millwall FC 2024-25 Away Green Shirt ONLY CHOOSE EVRI",
+"price": 15.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/376921566288?_skw=Millwall+2024+away+shirt&hash=item57c246ac50%3Ag%3ANYoAAeSwx5lpf0%7EY&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|376921566288|0",
+"image": "https://i.ebayimg.com/images/g/NYoAAeSwx5lpf0~Y/s-l1600.jpg",
+"sizes": [
+"XS"
+],
+"shipping": 2.96
+},
+"millwall-retro-201819-home": {
+"title": "Millwall FC  Shirt Macron Home Jersey 2018 2019 Mens XL  The Den 25th",
+"price": 31.9,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/366755564310?_skw=Millwall+2018+home+shirt&hash=item556455cb16%3Ag%3AgdsAAeSwiipqihpV&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|366755564310|0",
+"image": "https://i.ebayimg.com/images/g/gdsAAeSwiipqihpV/s-l1600.jpg",
+"sizes": [
+"XL"
+],
+"shipping": 2.96
+},
+"millwall-retro-201920-home": {
+"title": "Macron MILLWALL FC Football Adult Home Shirt Jersey 2019/20-Size Mens M RRP £45",
+"price": 31.89,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/900101707115?_skw=Millwall+2019+home+shirt&hash=itemd1923e156b%3Ag%3AvZYAAeSwL7hq%7Ecc7&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|900101707115|0",
+"image": "https://i.ebayimg.com/images/g/vZYAAeSwL7hq~cc7/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 2.94
+},
+"millwall-retro-202223-home": {
+"title": "MILLWALL FC football shirt SIZE large Home 2022/23 Soccer Jersey  Hummel",
+"price": 38.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/186716348316?_skw=Millwall+2022+home+shirt&hash=item2b79295f9c%3Ag%3AlAYAAOSwbk9nAIxQ&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|186716348316|0",
+"image": "https://i.ebayimg.com/images/g/lAYAAOSwbk9nAIxQ/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 0.0
+},
+"millwall-retro-202425-home": {
+"title": "Millwall FC 2024-25 Home Shirt Brand New ONLY CHOOSE EVRI",
+"price": 15.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/376921502023?_skw=Millwall+2024+home+shirt&hash=item57c245b147%3Ag%3A9iMAAeSwC7lpf0xG&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|376921502023|0",
+"image": "https://i.ebayimg.com/images/g/9iMAAeSwC7lpf0xG/s-l1600.jpg",
+"sizes": [
+"XS"
+],
+"shipping": 2.96
+},
+"monaco-retro-198587-home": {
+"title": "Vintage Original AS Monaco 1985-1987 Home Football Shirt (L) Maillot Adidas",
+"price": 140.39,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/236501819928?_skw=AS+Monaco+1985+home+shirt&hash=item37109b6218%3Ag%3AAtgAAeSwtItpLcf9&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mUk5j2W7Hk2gvLayEJcQ4SMpx25w8q3HJ1DyLUsVy6v4T1L20ckvDTsXDr7Ygvv4Zr4l%2Bjb%2FchYuHRMVDVPzZhkYaHhR7SeZylh%2BD1BwGoKGu8t1lewD%2FccurJZdgbletvv5NehE0SPlj9TQonGob8h24YHDb2gVPGoThs0CzZtiCuJYK3c6tkH6Bt0li43gllW%2F4iWlsxkl6UZbHCcrZiTCfeoPcHT6OcZg%2BzUp6zbOje8bvXBstrXG36%2BXiSnBU%2FRh5m5KIv6ORd05eIDCDlPfAucYhRHaUlgl5w5i2oxuSkpdh20WP1bKZOsInGcBk%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|236501819928|0",
+"image": "https://i.ebayimg.com/images/g/AtgAAeSwtItpLcf9/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 9.6
+},
+"monaco-retro-201920-home": {
+"title": "AS Monaco Football Shirt 2019/2020 Home Mens Small BNWT Genuine",
+"price": 79.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/880111905574?_skw=AS+Monaco+2019+home+shirt&hash=itemcceac1eb26%3Ag%3AcXsAAeSwXCBp5fUk&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|880111905574|0",
+"image": "https://i.ebayimg.com/images/g/cXsAAeSwXCBp5fUk/s-l1600.jpg",
+"sizes": [
+"S"
+],
+"shipping": 0.0
+},
+"nice-retro-202324-away": {
+"title": "Le Coq Sportif OGC Nice 2023/24 away jersey Size Xxl",
+"price": 29.82,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/178155719199?_skw=OGC+Nice+2023+away+shirt&hash=item297ae88a1f%3Ag%3AXuEAAeSw5AhqEDvQ&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|178155719199|0",
+"image": "https://i.ebayimg.com/images/g/XuEAAeSw5AhqEDvQ/s-l1600.jpg",
+"sizes": [
+"XXL"
+],
+"shipping": 2.94
+},
+"norwich-retro-202223-away": {
+"title": "Norwich City FC Away Shirt 2022/23 Men's XXXXL Long Sleeve Burgundy Joma - New",
+"price": 25.95,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/800670971428?_skw=Norwich+City+2022+away+shirt&hash=itemba6bb57624%3Ag%3AIA4AAeSwollqqpAm&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|800670971428|0",
+"image": "https://i.ebayimg.com/images/g/IA4AAeSwollqqpAm/s-l1600.jpg",
+"sizes": [
+"4XL"
+],
+"shipping": 3.98
+},
+"norwich-retro-202324-away": {
+"title": "Norwich City 2023/24  Away Shirt Brand New Mens Small",
+"price": 19.95,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/237199801332?_skw=Norwich+City+2023+away+shirt&hash=item373a35bbf4%3Ag%3AEsYAAeSwbg9qTo3E&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|237199801332|0",
+"image": "https://i.ebayimg.com/images/g/EsYAAeSwbg9qTo3E/s-l1600.jpg",
+"sizes": [
+"S"
+],
+"shipping": 3.2
+},
+"norwich-retro-201112-home": {
+"title": "Norwich City Football Shirt Mens L Yellow Errea Home Jersey 2011/2012",
+"price": 21.5,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/278370468438?_skw=Norwich+City+2011+home+shirt&hash=item40d02c4256%3Ag%3ABR8AAeSwBuBqpmEh&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|278370468438|0",
+"image": "https://i.ebayimg.com/images/g/BR8AAeSwBuBqpmEh/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 2.94
+},
+"norwich-retro-202223-home": {
+"title": "Norwich City 2022 / 2023 Home Football Shirt - 4XL - BNWT",
+"price": 16.15,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/287530594066?_skw=Norwich+City+2022+home+shirt&hash=item42f228af12%3Ag%3AnFkAAeSwqn9qgxLC&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|287530594066|0",
+"image": "https://i.ebayimg.com/images/g/nFkAAeSwqn9qgxLC/s-l1600.jpg",
+"sizes": [
+"4XL"
+],
+"shipping": 2.94
+},
+"norwich-retro-202324-home": {
+"title": "Norwich City 2023/24 Home Shirt Womans Size 2XL Brand New With Tags BNWTs",
+"price": 19.95,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/800328513337?_skw=Norwich+City+2023+home+shirt&hash=itemba574bf739%3Ag%3AtCEAAeSwogFqU3xG&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nDCgn7f%2Bdcw1soWtHjlQB0gosMeLUTYZF1uX9StLPbDLFU9vzZCPEcScRkprOFHm3UaWV45E3uT8IL8MOweR5V%2BtNjqpZEi9RVvBj8knq2RPGT6Zqh%2F2qCf70JCHcUTQhaDhg8vql8Cr3CVbLKO6lRMk9UV1Jzu%2FVvVjlzLMBlcIw2Ua1q1zYYozh4tSETt84sezeikTnpFQSr7zRBhmIajzojxXFKUpGN2tWnD%2BMe7tNhOf6p7nqj0RXvENLtKGIaNWxFUU9kcWVdy7H47Dp2ShbytTkbZT3y6MeHQ%2FAmu4rTIYvkTtqYoa%2FpyMMLrpI%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|800328513337|0",
+"image": "https://i.ebayimg.com/images/g/tCEAAeSwogFqU3xG/s-l1600.jpg",
+"sizes": [
+"XXL"
+],
+"shipping": 0.0
+},
+"norwich-retro-201819-third": {
+"title": "Norwich City Shirt - 2018/19 - Third - Medium - Long Sleeve - BNWT - Player Fit",
+"price": 63.5,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/335991909076?_skw=Norwich+City+2018+third+shirt&hash=item4e3aadaad4%3Ag%3A8vUAAeSwFbNp8KDH&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|335991909076|0",
+"image": "https://i.ebayimg.com/images/g/8vUAAeSwFbNp8KDH/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 0.0
+},
+"reading-retro-202425-away": {
+"title": "Reading FC 2024/25 Away Shirt, Medium, BNWT",
+"price": 34.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/800855211553?_skw=Reading+2024+away+shirt&hash=itemba76b0be21%3Ag%3Ab0kAAeSwcaxq5Hav&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|800855211553|0",
+"image": "https://i.ebayimg.com/images/g/b0kAAeSwcaxq5Hav/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 2.99
+},
+"southampton-retro-202324-away": {
+"title": "Southampton away Football Shirt BNWT 9/10 YL 2023/2024 New Hummel",
+"price": 21.49,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/920036743597?_skw=Southampton+2023+away+shirt&hash=itemd6367699ad%3Ag%3AeoUAAeSwetBqzob9&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|920036743597|0",
+"image": "https://i.ebayimg.com/images/g/eoUAAeSwetBqzob9/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 2.94
+},
+"southampton-retro-202425-home": {
+"title": "SOUTHAMPTON FOOTBALL SHIRT size XXL Home  2024-2025 soccer JERSEY Official",
+"price": 25.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/177134649882?_skw=Southampton+2024+home+shirt&hash=item293e0c421a%3Ag%3AXYgAAOSwkM5oN7Cw&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|177134649882|0",
+"image": "https://i.ebayimg.com/images/g/XYgAAOSwkM5oN7Cw/s-l1600.jpg",
+"sizes": [
+"XXL"
+],
+"shipping": 0.0
+},
+"stpauli-retro-199293-away": {
+"title": "FC ST PAULI PATRICK AWAY SHIRT TEMPLATE Away Jersey 1992 1993 Jersey XL ",
+"price": 20.01,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/366086627156?_skw=FC+St.+Pauli+1992+away+shirt&hash=item553c769f54%3Ag%3AEiEAAOSwcE1mp0d%7E&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|366086627156|0",
+"image": "https://i.ebayimg.com/images/g/EiEAAOSwcE1mp0d~/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 14.0
+},
+"toulouse-retro-202122-away": {
+"title": "Toulouse FC 2021-22 Away Shirt Size Medium ",
+"price": 26.7,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/267813777821?_skw=Toulouse+FC+2021+away+shirt&hash=item3e5af1f19d%3Ag%3ALowAAeSwnYNqz8w4&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|267813777821|0",
+"image": "https://i.ebayimg.com/images/g/LowAAeSwnYNqz8w4/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 2.94
+},
+"udechile-retro-202021-away": {
+"title": "Universidad de Chile 2020-2021 Away Football Shirt (BNWT) M",
+"price": 59.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/960105803254?_skw=Universidad+de+Chile+2020+away+shirt&hash=itemdf8ac3edf6%3Ag%3AzEwAAeSwSHBo-m7%7E&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|960105803254|0",
+"image": "https://i.ebayimg.com/images/g/zEwAAeSwSHBo-m7~/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 0.0
+},
+"unionberlin-retro-202223-home": {
+"title": "*BNWT* UNION BERLIN 2022 2023 HOME FOOTBALL SHIRT SIZE XS ADULT",
+"price": 40.79,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/168603226466?_skw=Union+Berlin+2022+home+shirt&hash=item2741891162%3Ag%3AKf8AAOSw4VRnE9oz&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mWEGmSIRowbRXrK9BeXNiyXFVprU6%2FalxEKXX26VJPkwxuGnZUxnBhrQD2sOGgwcDKJ4kNsPyj9s%2BIYmQGj9iFfN631Fv6zRKyQOAOO9c7UHxQMau74RhWf2RPp53K1kSzu8ZbA1qUuks2Rnz13Im6iPF74%2FsG52oukFp6Uwkesfo2M3bbn8Y5116rVpIMSJm93EPw09BhV4GBvhtoXg17YhcHc5Z03nJUoSD0CUiQdEA5QESbrNfWK0CC69jmwaWgrT6JiS8YBiRu3r4nwdU91W7BaGhwVzNuQLl3oCeb8UwUjvXj0x7eihvWM8%2B891o%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|168603226466|0",
+"image": "https://i.ebayimg.com/images/g/Kf8AAOSw4VRnE9oz/s-l1600.jpg",
+"sizes": [
+"XS"
+],
+"shipping": 9.59
+},
+"watford-retro-202324-away": {
+"title": "Watford FC Football shirt Away White Size 40\" Soccer Jersey 2023/24 Football Top",
+"price": 16.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/840159482150?_skw=Watford+2023+away+shirt&hash=itemc39d685126%3Ag%3Aqo0AAOSwyodnBdbz&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|840159482150|0",
+"image": "https://i.ebayimg.com/images/g/qo0AAOSwyodnBdbz/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 0.0
+},
+"watford-retro-198687-home": {
+"title": "Watford FC Home Football Shirt 1986-87 Retro Le Coq Sportif Mens Large",
+"price": 68.3,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/206602426219?_skw=Watford+1986+home+shirt&hash=item301a76d76b%3Ag%3AH6cAAeSw61JpT5sA&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7kcxTE2I0M3ipBUdBhP9jmzWKY2JAvqThljbIz4qstUKu4d5rHRoOf%2BSitzxAFlYCdQp29vgD2AOQcb8Dw9--GEtbC3MRsUTk7etfjT7ffahnwQ78n8TQ3pga6MEQeMPITT%2FY4Ja4TNJDn3hO0z1TElfErWmqvmIaHP2Nmn2Vvg9NfGj899vZAV0PXv2%2BZJl23Cv6A1Eqj9JJkWFbMJL3sv%2FT71ImM4V6Sp0kEqpYhs3i6uc%2F5VGFcoKj%2FxvbdM%2Bobsf2fyGxqPPIsCB6oNknZUEfbJY9j54g3WDNoGEkfx6g%3D%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|206602426219|0",
+"image": "https://i.ebayimg.com/images/g/H6cAAeSw61JpT5sA/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 0.0
+},
+"watford-retro-202425-home": {
+"title": "Watford FC 2024-25 Kelme Home Shirt. Men's 2XL.  NWT",
+"price": 17.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/168774000163?_skw=Watford+2024+home+shirt&hash=item274bb6de23%3Ag%3ARnMAAeSwU7xqVf2Q&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|168774000163|0",
+"image": "https://i.ebayimg.com/images/g/RnMAAeSwU7xqVf2Q/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 3.65
+},
+"werderbremen-retro-200910-away": {
+"title": "Werder Bremen 2009 - 2010 Nike Player Issue Away Football Shirt | Men's Large",
+"price": 75.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/397352151223?_skw=Werder+Bremen+2009+away+shirt&hash=item5c8408a8b7%3Ag%3AnEAAAeSw2f9o0--%7E&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|397352151223|0",
+"image": "https://i.ebayimg.com/images/g/nEAAAeSw2f9o0--~/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 0.0
+},
+"westbrom-retro-198284-away": {
+"title": "Rare BNWOT West Bromwich Albion Retro 1982/84 Away Shirt MEDIUM Vintage New WBA",
+"price": 59.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/900132627640?_skw=West+Bromwich+Albion+1982+away+shirt&hash=itemd19415e4b8%3Ag%3APPcAAeSwca1rCIX3&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|900132627640|0",
+"image": "https://i.ebayimg.com/images/g/PPcAAeSwca1rCIX3/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 0.0
+},
+"wolfsburg-retro-202021-away": {
+"title": "Wolfsburg Football Shirt Away 2020/2021 (M)",
+"price": 33.98,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/407329529106?_skw=VfL+Wolfsburg+2020+away+shirt&hash=item5ed6bb5d12%3Ag%3AmbgAAeSwy1tqt36P&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|407329529106|0",
+"image": "https://i.ebayimg.com/images/g/mbgAAeSwy1tqt36P/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 2.94
+},
+"anderlecht-retro-202223-away": {
+"title": "RSC Anderlecht - Joma 2022/23 Away Football Jersey Kit Size L",
+"price": 65.88,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/236167892396?_skw=Anderlecht+2022+away+shirt&hash=item36fcb40dac%3Ag%3AI24AAOSwWd1oXSAR&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|236167892396|0",
+"image": "https://i.ebayimg.com/images/g/I24AAOSwWd1oXSAR/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 15.0
+},
+"botswana-retro-202122-away": {
+"title": "New Botswana 2021-2022 Away Football Shirt (BNWT) Size Large",
+"price": 59.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/178545883868?_skw=Botswana+2021+away+shirt&hash=item299229fadc%3Ag%3APxAAAeSwhpxqvqd5&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n%2FuFrEZuJVxVlF7oc8BgvYloSueM4BWNQnVSkBxTncP7byvF%2Fo%2B8pVmHlBGkqK9OKaVswqdwCkbs3jy%2BOfxjrJ6Twxod75IVf6M0a0PRq%2Bqow3Gg9DKDmVPFcSFEiuOEnesSUhh3WfoajcUuSRYbBrIYPUUzB1eH5BrWLYEjALVuWYAw%2Fq%2FoN8771d7IJfNu2UlhX9VcblcqBpDscx1zcKEK7y3E%2FZdDv83vF2Ii7VhTT89SlP2RF73GRldzXGMnkcyuydDWbfSgulWE2hdrz1gLwsVedqD6AhmOdNSrkzuM%2BEuRtgTsW13OhyF%2B71%2Bqo%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|178545883868|0",
+"image": "https://i.ebayimg.com/images/g/PxAAAeSwhpxqvqd5/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 0.0
+},
+"cheltenhamtown-retro-201920-away": {
+"title": "2560/4 Errea Shirt Away 2019/20 Cheltenham Town Marchants League Two",
+"price": 40.93,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/407365464502?_skw=Cheltenham+Town+2019+away+shirt&hash=item5ed8dfb1b6%3Ag%3AArgAAOSwjcVknouu&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|407365464502|677549711729",
+"image": "https://i.ebayimg.com/images/g/ArgAAOSwjcVknouu/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 13.92
+},
+"clubbrugge-retro-201213-away": {
+"title": "Club Brugge away jersey shirt Puma BNWT 2012-2013 Blauw en Zwart adult SIZE L",
+"price": 79.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/285109996466?_skw=Club+Brugge+2012+away+shirt&hash=item4261e14bb2%3Ag%3Aq6sAAOSwxjFjw8mi&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|285109996466|0",
+"image": "https://i.ebayimg.com/images/g/q6sAAOSwxjFjw8mi/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 7.0
+},
+"hartlepool-retro-202324-away": {
+"title": "Hartlepool United 2023/24 Away Shirt - BNWT",
+"price": 39.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/405495099069?_skw=Hartlepool+United+2023+away+shirt&hash=item5e69642ebd%3Ag%3AT80AAOSwwkpnkOXl&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|405495099069|675778797184",
+"image": "https://i.ebayimg.com/images/g/T80AAOSwwkpnkOXl/s-l1600.jpg",
+"sizes": [
+"S"
+],
+"shipping": 3.0
+},
+"hartlepool-retro-202223-home": {
+"title": "4800/407 Errea Hartlepool United FC Shirt Home 2022-2023 League Two",
+"price": 40.82,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/940090881388?_skw=Hartlepool+United+2022+home+shirt&hash=itemdae1c8756c%3Ag%3A9nUAAOSwEw1k8GJe&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|940090881388|2561066706793",
+"image": "https://i.ebayimg.com/images/g/9nUAAOSwEw1k8GJe/s-l1600.jpg",
+"sizes": [
+"XXL"
+],
+"shipping": 13.88
+},
+"hartlepool-retro-202324-home": {
+"title": "Hartlepool United 2023/24 Home Shirt - BNWT",
+"price": 39.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/405495070155?_skw=Hartlepool+United+2023+home+shirt&hash=item5e6963bdcb%3Ag%3Ag6AAAOSw-GZnkOHW&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|405495070155|675778598635",
+"image": "https://i.ebayimg.com/images/g/g6AAAOSw-GZnkOHW/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 3.95
+},
+"holsteinkiel-retro-202122-away": {
+"title": "HOLSTEIN KIEL 2021/2022 AWAY FOOTBALL SHIRT JERSEY 2XL PUMA BNWT 2. BUNDESLIGA",
+"price": 44.38,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/287392220190?_skw=Holstein+Kiel+2021+away+shirt&hash=item42e9e9441e%3Ag%3A3KoAAeSw1fdqLSYp&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|287392220190|0",
+"image": "https://i.ebayimg.com/images/g/3KoAAeSw1fdqLSYp/s-l1600.jpg",
+"sizes": [
+"XXL"
+],
+"shipping": 2.94
+},
+"numancia-retro-201718-away": {
+"title": "2560/165 Errea C.D.Numancia de Soria Match Shirt Away 2017/18 T-Shirt",
+"price": 40.93,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/940063520492?_skw=Numancia+2017+away+shirt&hash=itemdae026f6ec%3Ag%3AW8wAAOSwuqViH2kT&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|940063520492|2561056464756",
+"image": "https://i.ebayimg.com/images/g/W8wAAOSwuqViH2kT/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 13.92
+},
+"numancia-retro-201819-third": {
+"title": "4800/523 Errea Numancia De Soria Cd Third Jersey T-Shirt 2018-2019",
+"price": 40.93,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/940085572554?_skw=Numancia+2018+third+shirt&hash=itemdae17773ca%3Ag%3AEV4AAOSwLAtf3i31&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|940085572554|2561065097783",
+"image": "https://i.ebayimg.com/images/g/EV4AAOSwLAtf3i31/s-l1600.jpg",
+"sizes": [
+"XXL"
 ],
 "shipping": 13.92
 }

@@ -912,7 +912,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "gales-retro-2022-away": "gales-retro-202021-away",
   "alnassr-retro-202324-away": "alnassr-retro-202223-away",
   "nurnberg-retro-202021-away": "nurnberg-retro-2002-away",
-  "nurnberg-home-202526": "nurnberg-retro-202021-home",
   "manutd-retro-199092-home": "manutd-retro-199294-home",
   "udinese-retro-1991-home": "udinese-retro-202425-home",
   "turquia-retro-1996-home": "turquia-retro-2006-home",
