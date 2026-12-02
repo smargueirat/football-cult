@@ -165,7 +165,7 @@ TEAM_PATTERNS = {
     "guatemala": r"\bguatemala\b",
     "trinidadytobago": r"trinidad (y|and|e) tobago",
     "romania": r"\brumania\b|\bromania\b|\brom[eê]nia\b",
-    "chequia": r"\bchequia\b|czech republic|rep[uú]blica tcheca|rep[uú]blica checa|\bczechia\b",
+    "chequia": r"\bchequia\b|czech republic|rep[uú]blica tcheca|rep[uú]blica checa|\bczechia\b|^(?!.*\brepublic\b).*\bczech\b",
     "eslovaquia": r"\beslovaquia\b|\bslovakia\b|\beslov[aá]quia\b",
     "eslovenia": r"\beslovenia\b|\bslovenia\b|\beslov[eê]nia\b",
     "finlandia": r"\bfinlandia\b|\bfinland\b|\bfinl[aâ]ndia\b",
@@ -189,26 +189,26 @@ TEAM_PATTERNS = {
     "gabon": r"\bgab[oó]n\b|\bgabon\b|\bgab[aã]o\b",
     "argentina": r"argentina|\bargentine\b|la albiceleste",
     "brasil": r"\bbrasil\b|\bbrazil\b|\bbr[ée]sil\b",
-    "espana": r"\bespaña\b|\bespana\b|\bespanha\b|\bspain\b|\bespagne\b",
-    "francia": r"\bfrancia\b|\bfrance\b|\bfrança\b",
+    "espana": r"\bespaña\b|\bespana\b|\bespanha\b|\bspain\b|\bespagne\b|^(?!.*\bchile\b).*\bla roja\b",
+    "francia": r"\bfrancia\b|\bfrance\b|\bfrança\b|\bles bleus\b",
     "alemania": r"\balemania\b|\bgermany\b|\ballemagne\b|\balemanha\b|\bdeutschland\b",
     "italia": r"\bitalia\b|\bitaly\b|\bitalie\b|\bit[aá]lia\b",
-    "inglaterra": r"\binglaterra\b|\bengland\b|\bangleterre\b",
+    "inglaterra": r"\binglaterra\b|\bengland\b|\bangleterre\b|\bthree lions\b",
     "portugal": r"(?<!sporting )(?<!clube de )\bportugal\b",
-    "uruguay": r"\buruguay\b",
+    "uruguay": r"\buruguay\b|\bla celeste\b",
     "colombia": r"\bcolombia\b|\bcolômbia\b|\bcolombie\b",
     "paisesbajos": r"países bajos|paises bajos|países baixos|paises baixos|\bnetherlands\b|\bholanda\b|\bholland\b|pays-bas",
     "croacia": r"\bcroacia\b|\bcroatia\b|\bcroatie\b|\bcro[aá]cia\b",
     "realmadrid": r"real madrid|los blancos",
     "boca": r"boca juniors|\bboca\b",
     "manutd": r"manchester united|man utd|man\. utd|red devils",
-    "barcelona": r"\bbarcelona\b|\bbarça\b|\bbarca\b|\bfc barcelona\b|\bbarcelone\b",
+    "barcelona": r"\bbarcelona\b|\bbarça\b|\bbarca\b|\bfc barcelona\b|\bbarcelone\b|\bblaugrana\b",
     "liverpool": r"\bliverpool\b",
     "bayern": r"bayern(?! leverkusen)",
-    "psg": r"\bpsg\b|paris saint-germain|paris saint germain",
+    "psg": r"\bpsg\b|paris saint-germain|paris saint germain|\bparisians\b",
     "juventus": r"juventus|turin black",
     "riverplate": r"river plate",
-    "chelsea": r"\bchelsea\b",
+    "chelsea": r"\bchelsea\b|\bwest london blue\b",
     # "Independiente" alone is Club Atlético Independiente (Avellaneda,
     # Argentina) -- but several other real clubs across Latam share the
     # exact same name/prefix (found by hand via a batch of eBay retro
@@ -275,7 +275,7 @@ TEAM_PATTERNS = {
     "bologna": r"\bbologna\b|\bbologne\b|\bbolonia\b",
     "torino": r"\btorino\b",
     "udinese": r"\budinese\b",
-    "dortmund": r"borussia dortmund|\bbvb\b",
+    "dortmund": r"borussia dortmund|\bbvb\b|\byellow wall\b",
     "rbleipzig": r"rb\s?leipzig|red\s?bull leipzig",
     "leverkusen": r"bayer (04 )?leverkusen|bayern leverkusen",
     "frankfurt": r"eintracht frankfurt|eintracht francfort|eintracht fr[aá]ncfort",
@@ -309,7 +309,7 @@ TEAM_PATTERNS = {
     "gales": r"\bgales\b|\bwales\b|\bpays de galles\b",
     "escocia": r"\bescocia\b|\bscotland\b|\b[eé]cosse\b|\besc[oó]cia\b",
     "suecia": r"\bsuecia\b|\bsweden\b|\bsu[eè]de\b|\bsu[eé]cia\b|\bblagult\b",
-    "noruega": r"\bnoruega\b|\bnorway\b|\bnorv[eè]ge\b",
+    "noruega": r"\bnoruega\b|\bnorway\b|\bnorv[eè]ge\b|\bl[øo]vene\b",
     "turquia": r"\bturqu[ií]a\b|\bturkey\b|\bturquie\b",
     "ecuador": r"\becuador\b|\b[eé]quateur\b",
     # El club va ANTES que la seleccion: "Universidad de Chile" contiene \bchile\b y
@@ -317,9 +317,9 @@ TEAM_PATTERNS = {
     "chile": r"\bchile\b|\bchili\b|\bchilena\b",
     "peru": r"\bper[uú]\b|\bp[ée]rou\b|\bperuana\b",
     "mexico": r"\bm[eé]xico\b|\bmexico\b|\bmexique\b|\bel tri\b",
-    "estadosunidos": r"\bestados unidos\b|\busa\b|\bunited states\b|\b[eé]tats-unis\b|\buswnt\b|\busmnt\b",
-    "japon": r"\bjap[oó]n\b|\bjapan\b|\bjap[aã]o\b",
-    "coreadelsur": r"corea del sur|\bsouth korea\b|cor[eé]e du sud",
+    "estadosunidos": r"\bestados unidos\b|\busa\b|\bunited states\b|\b[eé]tats-unis\b|\buswnt\b|\busmnt\b|\bstars and stripes\b",
+    "japon": r"\bjap[oó]n\b|\bjapan\b|\bjap[aã]o\b|\bsamurai blue\b",
+    "coreadelsur": r"corea del sur|\bsouth korea\b|cor[eé]e du sud|\btaegeuk warriors\b",
     "marruecos": r"\bmarruecos\b|\bmorocco\b|\bmaroc\b",
     "senegal": r"\bsenegal\b|\bs[eé]n[eé]gal\b",
     "nigeria": r"\bnigeria\b|\bnig[eé]ria\b",
@@ -336,7 +336,7 @@ TEAM_PATTERNS = {
     "penarol": r"pe[nñ]arol",
     "nacional": r"club nacional de football|nacional de montevideo",
     "colocolo": r"colo-?colo",
-    "ajax": r"\bajax\b",
+    "ajax": r"\bajax\b|\bgodenzonen\b",
     "psveindhoven": r"\bpsv\b",
     "feyenoord": r"\bfeyenoord\b",
     "porto": r"\bfc porto\b|\bporto\b",
@@ -387,16 +387,16 @@ TEAM_PATTERNS = {
     "costarica": r"costa rica",
     "jamaica": r"\bjamaica\b|\bjama[iï]que\b",
     "panama": r"\bpanam[aá]\b",
-    "sudafrica": r"\bsud[aá]frica\b|\bsouth africa\b|afrique du sud|[aá]frica do sul",
+    "sudafrica": r"\bsud[aá]frica\b|\bsouth africa\b|afrique du sud|[aá]frica do sul|\bbafana bafana\b",
     "grecia": r"\bgrecia\b|\bgreece\b|\bgr[eè]ce\b|\bgr[eé]cia\b",
     "haiti": r"\bhait[ií]\b|\bhaiti\b|\bha[iï]ti\b",
     "hungria": r"\bhungr[ií]a\b|\bhungary\b|\bhongrie\b|\bhungria\b",
     "rdcongo": r"\brd congo\b|\bdr congo\b|\bcongo rd\b",
-    "venezuela": r"\bvenezuela\b",
+    "venezuela": r"\bvenezuela\b|\bvinotinto\b",
     "fenerbahce": r"fenerbah[çc]e|fenerbache",
     "galatasaray": r"galatasaray",
     "besiktas": r"be[sş]ikta[sş]",
-    "alnassr": r"al-nassr|al nassr|al nassar",
+    "alnassr": r"al-nassr|al nassr|al nassar|\bknights of najd\b",
     "youngboys": r"young boys",
     "fccopenhagen": r"fc copenhag(ue|en|a)|f\.c\. copenhagen",
     "realvalladolid": r"real valladolid",
@@ -549,7 +549,7 @@ EXCLUDE_RE = re.compile(
     # (beach towel/cushion/blanket with a jersey design printed on them,
     # not an actual garment) found the same pass -- explicit task
     # instruction false-positive class, first real hits caught here.
-    r"personali[sz]ed|\btowel\b|\bblanket\b|\bcushion\b|\bpillow\b|"
+    r"without logo|personali[sz]ed|\btowel\b|\bblanket\b|\bcushion\b|\bpillow\b|"
     r"personnalis[ée]|personalisiert|handtuch|\bserviette\b|\btablier\b|sch[üu]rze|\bkissen\b|\bcoussin\b|1 achet[ée] ?= ?1 offert|"
     # Toulouse tiene club de fútbol Y de balonmano, y Sport is Good ES/FR
     # vende los dos: "Maillot Gardien Fenix Toulouse Handball 2026/27" entró
@@ -593,7 +593,7 @@ KIDS_EXCLUDE_RE = re.compile(
     # works fine for eBay, whose item ids are permanent). A recurring feed
     # false positive needs a text rule here instead.
     r"sin mangas|sleeveless|sans manches|\bspyro\b|"
-    r"personali[sz]ed|\btowel\b|\bblanket\b|\bcushion\b|\bpillow\b|"
+    r"without logo|personali[sz]ed|\btowel\b|\bblanket\b|\bcushion\b|\bpillow\b|"
     r"personnalis[ée]|personalisiert|handtuch|\bserviette\b|\btablier\b|sch[üu]rze|\bkissen\b|\bcoussin\b|1 achet[ée] ?= ?1 offert|"
     r"\bhandball\b|\bh?andebol\b|pallamano|"
     r"\brugby\b|dkali|ruckfield|eden park|canterbury|\bkooga\b|xv de france|xv du coq|6 nations|\b6nt\b",
@@ -677,7 +677,7 @@ WOMEN_EXCLUDE_RE = re.compile(
     r"\bminishirts?\b|"
     r"\bconcept\b|\bairo\b|\bjelex\b|"
     r"sin mangas|sleeveless|sans manches|\bspyro\b|"
-    r"personali[sz]ed|\btowel\b|\bblanket\b|\bcushion\b|\bpillow\b|"
+    r"without logo|personali[sz]ed|\btowel\b|\bblanket\b|\bcushion\b|\bpillow\b|"
     r"personnalis[ée]|personalisiert|handtuch|\bserviette\b|\btablier\b|sch[üu]rze|\bkissen\b|\bcoussin\b|1 achet[ée] ?= ?1 offert|"
     r"\bhandball\b|\bh?andebol\b|pallamano|"
     r"\brugby\b|dkali|ruckfield|eden park|canterbury|\bkooga\b|xv de france|xv du coq|6 nations|\b6nt\b",
