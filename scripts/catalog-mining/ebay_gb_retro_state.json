@@ -60,6 +60,8 @@
 "acmilan-retro-202425-home",
 "adodenhaag-retro-201718-away",
 "adodenhaag-retro-201718-home",
+"adodenhaag-retro-202021-away",
+"adodenhaag-retro-202021-home",
 "aekathens-retro-199394-home",
 "aekathens-retro-199495-home",
 "aekathens-retro-199798-home",
@@ -380,6 +382,7 @@
 "atleticomineiro-retro-2024-third",
 "atleticonacional-retro-200910-home",
 "atleticonacional-retro-2024-away",
+"atleticonacional-retro-2024-home",
 "atleticonacional-retro-2024-third",
 "augsburg-retro-201112-away",
 "augsburg-retro-2021-away",
@@ -1365,6 +1368,7 @@
 "cuba-retro-201315-away",
 "cuba-retro-201315-home",
 "cuba-retro-201315-third",
+"cuba-retro-2019-away",
 "deportivo-retro-2003-home",
 "deportivo-retro-200304-home",
 "deportivo-retro-2004-away",
@@ -1402,6 +1406,7 @@
 "dinamozagreb-retro-200708-home",
 "dinamozagreb-retro-201314-home",
 "dinamozagreb-retro-2022-home",
+"dinamozagreb-retro-202425-away",
 "dinamozagreb-retro-202425-home",
 "doradossinaloa-retro-201718-away",
 "doradossinaloa-retro-2019-away",
@@ -2112,6 +2117,7 @@
 "hartlepool-retro-202223-home",
 "hartlepool-retro-202324-away",
 "hartlepool-retro-202324-home",
+"hashtagunited-retro-202223-away",
 "hashtagunited-retro-202324-home",
 "hearts-retro-200809-home",
 "hearts-retro-201921-third",
@@ -2640,6 +2646,7 @@
 "juventus-retro-2024-home",
 "kaizerchiefs-retro-2004-away",
 "kaizerchiefs-retro-2010-home",
+"kaizerchiefs-retro-201314-home",
 "kaizerchiefs-retro-2014-home",
 "kaizerchiefs-retro-2016-home",
 "kaizerchiefs-retro-2016-third",
@@ -2653,6 +2660,7 @@
 "kashimaantlers-retro-2002-away",
 "kashimaantlers-retro-2011-home",
 "kashimaantlers-retro-2018-home",
+"kashimaantlers-retro-2022-home",
 "kawasakifrontale-retro-2019-home",
 "kawasakifrontale-retro-2019-third",
 "kawasakifrontale-retro-2023-home",
@@ -3529,6 +3537,7 @@
 "numancia-retro-1999-home",
 "numancia-retro-200607-home",
 "numancia-retro-200809-home",
+"numancia-retro-201617-away",
 "numancia-retro-201718-away",
 "numancia-retro-201819-third",
 "numancia-retro-202425-away",
@@ -4185,6 +4194,7 @@
 "redstarbelgrade-retro-2024-home",
 "redstarbelgrade-retro-202425-away",
 "redstarbelgrade-retro-202425-home",
+"reggina-retro-200203-home",
 "reims-retro-201920-away",
 "reims-retro-201920-home",
 "reims-retro-202425-home",
@@ -4995,6 +5005,7 @@
 "venezia-retro-199293-home",
 "venezia-retro-199900-home",
 "venezia-retro-200506-away",
+"venezia-retro-201617-home",
 "venezia-retro-201920-home",
 "venezia-retro-202021-away",
 "venezia-retro-202122-away",
@@ -25937,6 +25948,90 @@
 "XXL"
 ],
 "shipping": 13.92
+},
+"cuba-retro-2019-away": {
+"title": "Cuba National Team Joma 2019 Gold Cup Away Football Shirt Jersey Soccer",
+"price": 35.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/860148020246?_skw=Cuba+2019+away+shirt&hash=itemc844d13416%3Ag%3Ar2oAAeSwyuJq-qey&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|860148020246|617304707678",
+"image": "https://i.ebayimg.com/images/g/r2oAAeSwyuJq-qey/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 15.59
+},
+"adodenhaag-retro-202021-away": {
+"title": "7120 ERREA ADO DEN HAAG Away Jersey 2020/2021 EREDIVISIE Shirt",
+"price": 40.84,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/366817806873?_skw=ADO+Den+Haag+2020+away+shirt&hash=item55680b8a19%3Ag%3AnNMAAOSw4ddhVxuL&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|366817806873|636442437430",
+"image": "https://i.ebayimg.com/images/g/nNMAAOSw4ddhVxuL/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 13.88
+},
+"adodenhaag-retro-202021-home": {
+"title": "7119 ERREA ADO DEN HAAG Home Jersey 2020/2021 EREDIVISIE Shirt",
+"price": 40.82,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/940070362000?_skw=ADO+Den+Haag+2020+home+shirt&hash=itemdae08f5b90%3Ag%3ALbcAAOSwaShhVxpJ&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|940070362000|2561059178154",
+"image": "https://i.ebayimg.com/images/g/LbcAAOSwaShhVxpJ/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 13.88
+},
+"dinamozagreb-retro-202425-away": {
+"title": "Dinamo Zagreb 2024-2025 Away Football Shirt (BNWT) 5XL",
+"price": 59.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/157968944766?_skw=Dinamo+Zagreb+2024+away+shirt&hash=item24c7aece7e%3Ag%3AOj4AAeSwuYdqIUB8&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|157968944766|0",
+"image": "https://i.ebayimg.com/images/g/Oj4AAeSwuYdqIUB8/s-l1600.jpg",
+"sizes": [
+"4XL"
+],
+"shipping": 0.0
+},
+"kaizerchiefs-retro-201314-home": {
+"title": "Kaizer Chiefs FC - official Nike 2013/14 Home Football Jersey Kit size L",
+"price": 65.88,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/236241046767?_skw=Kaizer+Chiefs+2013+home+shirt&hash=item3701104cef%3Ag%3APYoAAeSwvNtojPbE&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|236241046767|0",
+"image": "https://i.ebayimg.com/images/g/PYoAAeSwvNtojPbE/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 15.0
+},
+"kashimaantlers-retro-2022-home": {
+"title": "Nike Kashima Antlers J League 2022 Home Jersey New with Tags Size 2XL XXL ",
+"price": 104.7,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/178080763298?_skw=Kashima+Antlers+2022+home+shirt&hash=item297670cda2%3Ag%3AfO4AAeSw7kpp7g-j&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|178080763298|0",
+"image": "https://i.ebayimg.com/images/g/fO4AAeSw7kpp7g-j/s-l1600.jpg",
+"sizes": [
+"XXL"
+],
+"shipping": 3.89
+},
+"reggina-retro-200203-home": {
+"title": "Original Reggina 2002-2003 Asics Home Football Shirt Jersey BNWT",
+"price": 99.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/287750476039?_skw=Reggina+2002+home+shirt&hash=item42ff43d107%3Ag%3AehAAAeSwCE1rA2ML&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|287750476039|0",
+"image": "https://i.ebayimg.com/images/g/ehAAAeSwCE1rA2ML/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 2.0
 }
 }
 }

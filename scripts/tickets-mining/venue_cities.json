@@ -55,6 +55,7 @@
  },
  "Anton Malatinsky Stadium": null,
  "Apostolos Nikolaidis Stadium": null,
+ "Ashton Gate Stadium": null,
  "Aspmyra Stadion": {
   "city": "Bodø",
   "desc": "associaiton football stadium in Bodø, Norway",
@@ -163,7 +164,11 @@
   "desc": "football stadium in Kaunas, Lithuania",
   "qid": "Q1583616"
  },
- "De Grolsch Veste": null,
+ "De Grolsch Veste": {
+  "city": "Enschede",
+  "desc": "football stadium in Enschede, Netherlands",
+  "qid": "Q727389"
+ },
  "De Kuip": {
   "city": "Rotterdam",
   "desc": "stadium in Rotterdam, Netherlands",
