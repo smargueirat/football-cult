@@ -47,6 +47,7 @@ export function llmsTxt(full = false): string {
     "",
     "## Studies and open data",
     li("Same shirt, different store: price gap study", u("/estudios/precios-camisetas"), "compares only offers with the same manufacturer code"),
+    li("Black Friday 2026: which shops really cut shirt prices", u("/estudios/black-friday-2026"), "7,466 offers compared, CSV included"),
     li("Football shirt price index", u("/estudios/indice-precios"), "CC BY 4.0"),
     li("Price index data (CSV)", u("/estudios/indice-precios/datos.csv")),
     li("Price index data (JSON)", u("/estudios/indice-precios/datos.json")),

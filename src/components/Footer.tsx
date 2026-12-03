@@ -139,9 +139,6 @@ export default function Footer() {
         <Link href="/guia/cuando-bajan-de-precio-las-camisetas" className="transition-colors hover:text-[#F3E9C9]">
           {GUIDE_UI[locale].whenDrop}
         </Link>
-        <Link href="/black-friday" className="transition-colors hover:text-[#F3E9C9]">
-          {DEALS_NAV[locale].bf}
-        </Link>
         <Link href="/regalos-futbol" className="transition-colors hover:text-[#F3E9C9]">
           {DEALS_NAV[locale].gifts}
         </Link>

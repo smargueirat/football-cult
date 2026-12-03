@@ -126,7 +126,7 @@ function lastModOf(item: Tierable): string | undefined {
 // volviendo esta constante a LOCALES.
 const SITEMAP_LOCALES = [DEFAULT_LOCALE];
 
-const DAILY_PAGES = ["/bajadas-de-precio", "/ofertas-de-la-semana", "/minimos-historicos", "/black-friday", "/regalos-futbol"];
+const DAILY_PAGES = ["/bajadas-de-precio", "/ofertas-de-la-semana", "/minimos-historicos", "/regalos-futbol"];
 /** Cambian con cada corrida del scan: lastmod = última corrida del archivo. */
 const DATED = new Set(["/ofertas", "/novedades", ...DAILY_PAGES, "/guia/camisetas-mundial-2026", "/guia/cuando-bajan-de-precio-las-camisetas"]);
 
@@ -201,6 +201,7 @@ function buildGroups(): { groups: MetadataRoute.Sitemap[]; counts: Record<Tier, 
     // desincronizar al agregar una guía nueva.
     ...GUIDE_SLUGS.map((g) => `/guia/${g}`),
     "/estudios/precios-camisetas",
+    "/estudios/black-friday-2026",
     "/estudios/indice-precios",
     // Índice rastreable del catálogo: 445 URLs que le dan a 8.680 fichas
     // su primer enlace interno real (ver src/lib/catalogIndex.ts).

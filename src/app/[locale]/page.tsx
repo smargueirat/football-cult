@@ -307,7 +307,6 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
                 { href: `/${locale}/ofertas-de-la-semana`, label: DEALS_NAV[locale].week },
                 { href: `/${locale}/bajadas-de-precio`, label: DEALS_NAV[locale].drops },
                 { href: `/${locale}/minimos-historicos`, label: DEALS_NAV[locale].lows },
-                { href: `/${locale}/black-friday`, label: DEALS_NAV[locale].bf },
                 { href: `/${locale}/regalos-futbol`, label: DEALS_NAV[locale].gifts },
                 { href: `/${locale}/clasicas`, label: CLASSIC[locale].allH1 },
                 { href: `/${locale}/guia`, label: GUIDE_UI[locale].index },

@@ -52,6 +52,15 @@ const nextConfig: NextConfig = {
         destination: "https://football-cult.com/:path*",
         statusCode: 301,
       },
+      // Black Friday terminó (2026-12-03): la página se retira hasta el próximo
+      // noviembre y manda a Regalos de Navidad y Reyes. Temporal (307) a
+      // propósito: la URL vuelve a usarse en 2027 y un 308 queda cacheado.
+      // Al reactivar la sección en noviembre, borrar este bloque.
+      {
+        source: "/:locale(es|en|pt|fr|it)/black-friday",
+        destination: "/:locale/regalos-futbol",
+        permanent: false,
+      },
       // Guía renombrada a "talla" (español de España, 2026-10-09). El slug es
       // el mismo en los cinco idiomas, así que redirigen los cinco.
       {

@@ -115,7 +115,6 @@ export function DealsRelated({ locale, current }: { locale: HubLocale; current: 
     { href: "/ofertas-de-la-semana", label: n.week },
     { href: "/bajadas-de-precio", label: n.drops },
     { href: "/minimos-historicos", label: n.lows },
-    { href: "/black-friday", label: n.bf },
     { href: "/regalos-futbol", label: n.gifts },
     { href: "/ofertas", label: SEASON_UI[locale].offersH1 },
     { href: "/guia/cuando-bajan-de-precio-las-camisetas", label: GUIDES["cuando-bajan-de-precio-las-camisetas"][locale].title },
