@@ -153,6 +153,7 @@ export const TEAM_LEAGUE: Record<string, string> = {
   brescia: "serie-b",
   palermo: "serie-b",
   perugia: "serie-b",
+  reggina: "serie-b",
   salernitana: "serie-b",
   speziacalcio: "serie-b",
   venezia: "serie-b",
