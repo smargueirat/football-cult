@@ -108,6 +108,8 @@ const RATES: Record<string, number> = {
   "Reebok UK": 0.08,
   // Umbro UK (impact.com, programa 60189): "Online Sale 8%" en el marketplace, 2026-11-18.
   "Umbro UK": 0.08,
+  // Subside Sports (Awin 130968, aprobado 2026-12-03): 2,00 % publicado en Commission Rates.
+  "Subside Sports": 0.02,
   // Sportsafe UK (Awin 118941, aprobado 2026-10-27): PROVISIONAL, sin tarifa
   // publicada ni EPC medido todavía; la de por defecto. Revisar en Awin.
   "Sportsafe UK": 0.03,

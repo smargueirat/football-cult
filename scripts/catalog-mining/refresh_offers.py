@@ -74,6 +74,7 @@ FEEDS = {
     "Reebok DE": ("REEBOK_DE", "awin"),
     "Reebok UK": ("REEBOK_UK", "awin"),
     "Umbro UK": ("UMBRO_UK", "google"),
+    "Subside Sports": ("SUBSIDE_DE", "awin"),
     "DecathlonIE": ("DECATHLONIE", "awin"),
     "FootStoreFR": ("FOOTSTORE_FR", "google"),
     "SportIsGoodFR": ("SPORTISGOOD_FR", "google"),
@@ -93,14 +94,16 @@ SIZE_COL = {"FOOTSTORE_ES": "custom_1", "SPORTISGOOD_ES": "custom_1", "DEPORTEOU
 # la presencia en el feed es lo único que vale.
 IGNORE_AVAILABILITY = {"FansJerseyHub"}
 # Futbol Factory no trae columna de tallas (rango fijo validado a mano).
-KEEP_SIZES = {"Futbol Factory"}
+KEEP_SIZES = {"Futbol Factory", "Subside Sports"}  # Subside: una fila por producto, sin talla
 PRODIRECT = {"Pro:Direct ES", "Pro:Direct Soccer"}
 # Envío real medido en la tienda cuando el delivery_cost del feed es falso:
 # reebok.eu cobra 5,99 por debajo de 50 y nada desde 50 (EUR en la UE, GBP en
 # Reino Unido), pero su feed DE dice siempre 0 y el UK siempre 5.99.
 # PlanetFoot (Francia): Mondial Relay gratis desde 30; debajo, domicilio 5,95 (carrito, 2026-11-17).
 # Umbro UK: Evri 3,99 GBP, gratis desde 60 (umbro.co.uk, 2026-11-18).
-FREE_FROM = {"Reebok DE": (50, 5.99), "Reebok UK": (50, 5.99), "PlanetFoot": (30, 5.95), "Umbro UK": (60, 3.99)}
+FREE_FROM = {"Reebok DE": (50, 5.99), "Reebok UK": (50, 5.99), "PlanetFoot": (30, 5.95), "Umbro UK": (60, 3.99),
+             # Subside: UE 10 EUR fijo, sin umbral de envío gratis fuera de Alemania (subsidesports.de/de/versand, 2026-12-03).
+             "Subside Sports": (float("inf"), 10.0)}
 
 LINE_RE = re.compile(
     r'^(      \{ store: "(?P<store>[^"]+)", price: )(?P<price>[\d.]+)(, shipping: )(?P<ship>[\d.]+)'

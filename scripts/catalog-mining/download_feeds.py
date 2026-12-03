@@ -43,6 +43,9 @@ GOOGLE_COLS = ["advertiser_id", "advertiser_name", "id", "title", "description",
 # ADIDAS_MX / ADIDAS_CO (Awin 79918 / 79924, aprobados 2026-10-28): esquema distinto al de adidas CL; se
 # traducen al de CL al bajarlos para que toda la minería los lea con el mismo código (adidas_latam_feed.py).
 ADIDAS_LATAM = {"ADIDAS_MX", "ADIDAS_CO"}
+# Subside Sports DE: feed en alemán con su marca propia (Retake) y dorsales; subside_feed.py deja
+# solo camisetas oficiales con títulos en inglés (2026-12-03).
+SUBSIDE = {"SUBSIDE_DE"}
 # impact.com (FTP de catálogos, usuario creado 2026-11-18): Umbro UK, programa 60189,
 # catálogo 39004 en formato Google Merchant TXT (tabulado). Se traduce al esquema Google
 # de GOOGLE_COLS. Su availability viene vacía en todas las filas: el feed solo lista lo
@@ -182,6 +185,11 @@ def download(name, url):
             sys.path.insert(0, HERE)
             from adidas_latam_feed import translate
             translate(tmp, tmp + ".raw")
+            os.replace(tmp + ".raw", tmp)
+        if name in SUBSIDE and "merchant_category" in head:
+            sys.path.insert(0, HERE)
+            from subside_feed import translate as subside_translate
+            subside_translate(tmp, tmp + ".raw")
             os.replace(tmp + ".raw", tmp)
         n, prev = lines(tmp), (lines(dst) if os.path.exists(dst) else 0)
         if len(re.split(r"[,;]", head)) < 5:
