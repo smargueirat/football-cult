@@ -10,6 +10,21 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-03: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "nottinghamforest-away-202627": "nottinghamforest-away-202526",
+  "valencia-retro-202324-away": "valencia-retro-202223-away",
+  "irlanda-retro-199899-home": "irlanda-retro-2000-home",
+  "atalanta-prematch-202526": "atalanta-prematch-azul-202526",
+  "tottenham-retro-201617-home": "tottenham-retro-201516-home",
+  "acmilan-retro-201617-home": "acmilan-retro-201718-home",
+  "intermilan-retro-201819-away": "intermilan-retro-202021-away",
+  "psg-retro-201213-home": "psg-retro-201112-home",
+  "atleticomadrid-away-azul-oscuro-202526-kids": "atleticomadrid-away-kids",
+  "koln-retro-198586-home": "koln-retro-2005-home",
+  "getafe-retro-202425-away": "getafe-away-202526",
+  "jamaica-retro-201516-home": "jamaica-retro-201617-home",
+  "santos-retro-2012-third": "santos-retro-201213-third",
   // 2026-12-03: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
   "kaizerchiefs-retro-2014-home": "kaizerchiefs-retro-201314-home",
@@ -985,7 +1000,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "tailandia-home-2026": "tailandia-retro-2010-home",
   "frankfurt-third-202526": "frankfurt-third-202627",
   "osasuna-third-202526": "osasuna-third-202627",
-  "intermilan-retro-2017-away": "intermilan-retro-201819-away",
+  "intermilan-retro-2017-away": "intermilan-retro-202021-away",
   "mancity-retro-2016-home": "mancity-retro-201617-home",
   "honduras-retro-201920-home": "honduras-retro-2023-home",
   "realmadrid-retro-202425-prematch": "realmadrid-prematch-202526",
@@ -2023,7 +2038,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "everton-retro-2023-third": "everton-retro-202324-third",
   "intermilan-retro-2011-home": "intermilan-retro-201112-home",
   "strasbourg-retro-2024-third": "strasbourg-retro-202425-third",
-  "irlanda-retro-1998-home": "irlanda-retro-199899-home",
+  "irlanda-retro-1998-home": "irlanda-retro-2000-home",
   "chelsea-retro-2016-home": "chelsea-home-kids",
   "everton-retro-2017-home": "everton-retro-201718-home",
   "francia-retro-2022-home": "francia-retro-202223-home",
