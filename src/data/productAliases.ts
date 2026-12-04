@@ -51,7 +51,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "marseille-retro-2020-away": "marseille-retro-201920-away",
   // 2026-12-01: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
-  "burnley-home-202526": "burnley-retro-202324-home",
   // 2026-11-30: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "lyon-retro-2003-home": "lyon-retro-2006-home",

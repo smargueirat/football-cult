@@ -1157,10 +1157,12 @@
 "clubtijuana-retro-201920-away",
 "clubtijuana-retro-201920-home",
 "clubtijuana-retro-2020-home",
+"clubtijuana-retro-202021-home",
 "clubtijuana-retro-202122-home",
 "clubtijuana-retro-202223-away",
 "clubtijuana-retro-2023-home",
 "clubtijuana-retro-2024-home",
+"clubtijuana-retro-202425-away",
 "clubtijuana-retro-202425-home",
 "colocolo-retro-1991-away",
 "colocolo-retro-1998-away",
@@ -2655,6 +2657,7 @@
 "kaizerchiefs-retro-2018-home",
 "kaizerchiefs-retro-201819-away",
 "kaizerchiefs-retro-2021-home",
+"kaizerchiefs-retro-202425-away",
 "kaizerchiefs-retro-202425-home",
 "kallithea-retro-202425-third",
 "kashimaantlers-retro-2002-away",
@@ -3261,6 +3264,7 @@
 "minnesotaunited-retro-2019-home",
 "minnesotaunited-retro-202021-home",
 "minnesotaunited-retro-202223-away",
+"minnesotaunited-retro-202324-away",
 "minnesotaunited-retro-2024-home",
 "minnesotaunited-retro-202425-home",
 "minnesotaunited-retro-202425-third",
@@ -3547,6 +3551,7 @@
 "nurnberg-retro-201718-away",
 "nurnberg-retro-202021-away",
 "nurnberg-retro-202021-home",
+"nurnberg-retro-202021-third",
 "nurnberg-retro-202122-away",
 "nurnberg-retro-202122-home",
 "nurnberg-retro-202324-away",
@@ -3721,6 +3726,7 @@
 "parmacalcio-retro-2006-home",
 "parmacalcio-retro-201213-home",
 "parmacalcio-retro-201819-home",
+"parmacalcio-retro-202021-away",
 "parmacalcio-retro-202021-third",
 "parmacalcio-retro-202122-away",
 "parmacalcio-retro-202122-home",
@@ -26032,6 +26038,54 @@
 "L"
 ],
 "shipping": 2.0
+},
+"clubtijuana-retro-202425-away": {
+"title": "Charly Club Tijuana Away Shirt Jersey Top White 2024-2025 Season Size Small",
+"price": 24.95,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/377414707604?_skw=Club+Tijuana+2024+away+shirt&hash=item57dfab6994%3Ag%3A3TAAAeSwzY5qYxc7&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|377414707604|0",
+"image": "https://i.ebayimg.com/images/g/3TAAAeSwzY5qYxc7/s-l1600.jpg",
+"sizes": [
+"S"
+],
+"shipping": 0.0
+},
+"clubtijuana-retro-202021-home": {
+"title": "CLUB TIJUANA (MEXICO) 2020-21 HOME  FOOTBALL SHIRT LARGE ADULT (V GOOD)",
+"price": 30.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/168875796588?_skw=Club+Tijuana+2020+home+shirt&hash=item2751c8286c%3Ag%3AYswAAeSwxxppYRM1&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|168875796588|0",
+"image": "https://i.ebayimg.com/images/g/YswAAeSwxxppYRM1/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 3.75
+},
+"kaizerchiefs-retro-202425-away": {
+"title": "Kaizer Chiefs 2024/25 Away Large BNWT kappa Shirt",
+"price": 63.1,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/377331833227?_skw=Kaizer+Chiefs+2024+away+shirt&hash=item57dabad98b%3Ag%3A4nIAAeSwiKdqT9Pm&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|377331833227|0",
+"image": "https://i.ebayimg.com/images/g/4nIAAeSwiKdqT9Pm/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 2.94
+},
+"parmacalcio-retro-202021-away": {
+"title": "Parma Calcio Football Shirt Errea XXL 2XL Away Kit Maglia Jersey 2020 2021 MM63",
+"price": 49.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/117524644509?_skw=Parma+Calcio+2020+away+shirt&hash=item1b5d03c29d%3Ag%3AC7YAAeSwlIBq8blp&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|117524644509|0",
+"image": "https://i.ebayimg.com/images/g/C7YAAeSwlIBq8blp/s-l1600.jpg",
+"sizes": [
+"XXL"
+],
+"shipping": 0.0
 }
 }
 }
