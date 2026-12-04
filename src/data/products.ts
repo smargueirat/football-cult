@@ -39758,7 +39758,6 @@ const productsData = [
     offers: [
       { store: "eBay ES", price: 80.93, shipping: 35.97, currency: "EUR", url: "https://www.ebay.es/itm/358408576849?_skw=Minnesota+United+away+soccer+jersey&hash=item5372d0df51%3Ag%3Aiq0AAeSw3Gdp0Gs%7E&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol visitante Adidas 2025-26 Minnesota United Stadium para hombre", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/iq0AAeSw3Gdp0Gs~/s-l1600.jpg" },
       { store: "eBay IT", price: 150.08, shipping: 28.23, currency: "EUR", url: "https://www.ebay.it/itm/227585159754?_skw=Minnesota+United+away+soccer+jersey&hash=item34fd21f24a%3Ag%3AIIEAAeSwmOJq4Di1&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas 2025-26 Minnesota United Maglia Calcio Uomo Stadium Away ProSoccer", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/IIEAAeSwmOJq4Di1/s-l1600.jpg" },
-      { store: "eBay", price: 75.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/358408576849?_skw=Minnesota+United+away+soccer+jersey&hash=item5372d0df51%3Ag%3Aiq0AAeSw3Gdp0Gs%7E&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas 2025-26 Minnesota United Men's Stadium Away Soccer Jersey", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/iq0AAeSw3Gdp0Gs~/s-l1600.jpg" },
     ],
   },
 {
@@ -56044,7 +56043,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 40.9, shipping: 15.4, currency: "EUR", url: "https://www.ebay.es/itm/227567587898?_skw=Pumas+UNAM+pre-match+soccer+jersey&hash=item34fc15d23a%3Ag%3Af78AAeSwSQRqEjxs&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva Nike Pumas UNAM para hombre azul medio Dri-FIT Academy Pro prepartido 2025-26 ", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/f78AAeSwSQRqEjxs/s-l1600.jpg" },
-      { store: "eBay", price: 37.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/227638952309?_skw=Pumas+UNAM+pre-match+soccer+jersey&hash=item350056c175%3Ag%3Af78AAeSwSQRqEjxs&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Pumas UNAM Jersey Mens Medium Blue Dri-FIT Academy Pro Pre-Match 2025-26 ", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/f78AAeSwSQRqEjxs/s-l1600.jpg" },
       { store: "eBay IT", price: 42.85, shipping: 16.03, currency: "EUR", url: "https://www.ebay.it/itm/227638952309?_skw=Pumas+UNAM+pre-match+soccer+jersey&hash=item350056c175%3Ag%3Af78AAeSwSQRqEjxs&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kp93TXitL5yVFznyzjEt%2BtmiyVvvkbLHCwnnYSAEfLjUe4zcHyf0MPNp%2FJpjIvVS5tqi2WiwhWmI9ojqVzy57O0VMOQZEiXL1p55in2A4dzSg8ZouPnO%2FVPBMlyVK4UEHlneyniKw4GXk7XwJOeMHSZAQ0eLXW%2Fj051%2Fzp2E4DgEU9tVI4VeZT6RnXmyfTlJOF2z8i%2FcQz6%2FNfS145tynMh1%2BpZdR2LAfhwt6YyHvW5SGI35TPIqJvOTQkBeZKBZy3AlHBj6pWIkOqqmX8PThu5r78uXB9oO7IQzyzbz6DxEmkq87SRYP86wtUE0AdcVw%3D&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Pumas UNAM Jersey Mens Medium Blue Dri-FIT Academy Pro Pre-Match 2025-26 ", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/f78AAeSwSQRqEjxs/s-l1600.jpg" },
     ],
   },
@@ -83754,7 +83752,6 @@ const productsData = [
     brand: "hummel",
     offers: [
       { store: "eBay ES", price: 86.36, shipping: 18.6, currency: "EUR", url: "https://www.ebay.es/itm/900035918172?_skw=Le+Havre+AC+away+soccer+jersey&hash=itemd18e52395c%3Ag%3AS3UAAeSwDAJq29tj&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol visitante Le Havre AC HAC 2026-27 Hummel NUEVA XL Francia Ligue 1", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/S3UAAeSwDAJq29tj/s-l1600.jpg" },
-      { store: "eBay", price: 78.9, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/900035918172?_skw=Le+Havre+AC+away+soccer+jersey&hash=itemd18e52395c%3Ag%3AS3UAAeSwDAJq29tj&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2026-27 Le Havre AC HAC Soccer Football Away Jersey Hummel NEW XL France Ligue 1", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/S3UAAeSwDAJq29tj/s-l1600.jpg" },
     ],
   },
 {
@@ -83768,7 +83765,6 @@ const productsData = [
     brand: "adidas",
     offers: [
       { store: "eBay ES", price: 60.42, shipping: 25.0, currency: "EUR", url: "https://www.ebay.es/itm/920122325573?_skw=Minnesota+United+training+soccer+jersey&hash=itemd63b907a45%3Ag%3AqUkAAeSwx89q8f7T&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de entrenamiento para hombre Adidas plateada Minnesota United FC 2026 calce ajustado talla pequeña", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/qUkAAeSwx89q8f7T/s-l1600.jpg" },
-      { store: "eBay", price: 48.3, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/920122325573?_skw=Minnesota+United+training+soccer+jersey&hash=itemd63b907a45%3Ag%3AqUkAAeSwx89q8f7T&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Men Adidas Silver Minnesota United FC 2026 Training Jersey Slim Fit Size Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/qUkAAeSwx89q8f7T/s-l1600.jpg" },
     ],
   },
 {
@@ -91627,7 +91623,6 @@ const productsData = [
     colorHexSecondary: "#000000",
     jerseyPattern: "solid",
     offers: [
-      { store: "eBay DE", price: 35.6, shipping: 10.98, currency: "EUR", url: "https://www.ebay.de/itm/377414707604?_skw=Club+Tijuana+Ausw%C3%A4rtstrikot&hash=item57dfab6994%3Ag%3A3TAAAeSwzY5qYxc7&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Charly Club Tijuana Away Shirt Trikot Oberteil weiß Saison 2024-2025 Größe Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/3TAAAeSwzY5qYxc7/s-l1600.jpg" },
       { store: "eBay GB", price: 24.95, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/377414707604?_skw=Club+Tijuana+2024+away+shirt&hash=item57dfab6994%3Ag%3A3TAAAeSwzY5qYxc7&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Charly Club Tijuana Away Shirt Jersey Top White 2024-2025 Season Size Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/3TAAAeSwzY5qYxc7/s-l1600.jpg" },
     ],
   },
@@ -91690,7 +91685,6 @@ const productsData = [
     colorHexSecondary: "#002F6C",
     jerseyPattern: "solid",
     offers: [
-      { store: "eBay", price: 64.85, shipping: 14.85, currency: "USD", url: "https://www.ebay.com/itm/117524644509?_skw=Parma+Calcio+away+soccer+jersey&hash=item1b5d03c29d%3Ag%3AC7YAAeSwlIBq8blp&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7muvS33ICsU5rgMyrz%2FuRZShkqTOTUYEWAZFHg8uUWUiSqqrksKfTJ9fFtnAIi71rl7Y0PyTXeWU%2FLNTo5dMi6BJVniWTIw%2FJ%2FfeqMqCGUvFwRwtN92fv59RjOdXd05X54wwqGtUwS%2Fcsbuc%2Ftr1Eu9S8lGX5MKjbilHEEBnUS6rZAIcVNasS3Tm2F%2Fhrdb59PFYCD6md%2FS8lCQAgFN0t%2FKrqzF%2BKOa0lDR4Ot6BFNtddyjVeRX6MzfvKF5tIhWG6mGoBll4EEVkmFr%2FhQp2mR9Fxsjt47v4A%2B%2BZ7bJABqxlFF%2Bmjk4gXaVFeIBbqhzL1g%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Parma Calcio Football Shirt Errea XXL 2XL Away Kit Maglia Jersey 2020 2021 MM63", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/C7YAAeSwlIBq8blp/s-l1600.jpg" },
       { store: "eBay GB", price: 49.99, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/117524644509?_skw=Parma+Calcio+2020+away+shirt&hash=item1b5d03c29d%3Ag%3AC7YAAeSwlIBq8blp&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Parma Calcio Football Shirt Errea XXL 2XL Away Kit Maglia Jersey 2020 2021 MM63", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/C7YAAeSwlIBq8blp/s-l1600.jpg" },
     ],
   },
