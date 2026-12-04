@@ -6276,18 +6276,6 @@ const productsData = [
     ],
   },
 {
-    id: "dinamarca-retro-2003-home",
-    teamKey: "dinamarca",
-    season: "2003",
-    typeKey: "retro",
-    colorHex: "#C60C30",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay GB", price: 40.0, shipping: 2.7, currency: "GBP", url: "https://www.ebay.co.uk/itm/178181672496?_skw=Denmark+2003+home+shirt&hash=item297c748e30%3Ag%3ARNUAAeSwbGpqHLoW&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "DENMARK NATIONAL TEAM 2003 HOME FOOTBALL SHIRT HUMMEL SIZE M/L ADULT", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/RNUAAeSwbGpqHLoW/s-l1600.jpg" },
-    ],
-  },
-{
     id: "dinamarca-retro-201516-home",
     teamKey: "dinamarca",
     season: "2015/16",
@@ -36706,18 +36694,6 @@ const productsData = [
     ],
   },
 {
-    id: "suiza-retro-2006-home",
-    teamKey: "suiza",
-    season: "2006",
-    typeKey: "retro",
-    colorHex: "#FF0000",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay ES", price: 108.29, shipping: 28.5, currency: "EUR", url: "https://www.ebay.es/itm/318428498643?_skw=Switzerland+home+soccer+jersey&hash=item4a23d14ad3%3Ag%3AjsgAAeSw3YRqJzYP&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta local vintage de la selección suiza de PUMA 2006 - M - nueva con etiquetas", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/jsgAAeSw3YRqJzYP/s-l1600.jpg" },
-    ],
-  },
-{
     id: "sunderland-retro-199192-away",
     teamKey: "sunderland",
     season: "1991/92",
@@ -47465,18 +47441,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 54.03, shipping: 23.75, currency: "EUR", url: "https://www.ebay.es/itm/327289067414?_skw=CF+Monterrey+third+soccer+jersey&hash=item4c33f2d796%3Ag%3A09YAAeSw8EFqbR6-&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta Puma CF Monterrey 2021/22 Auténtica Réplica Tercera Talla Liga MX", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/09YAAeSw8EFqbR6-/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "monterrey-retro-2022-third",
-    teamKey: "monterrey",
-    season: "2022",
-    typeKey: "retro",
-    colorHex: "#003DA5",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "Amazon", price: 129.95, shipping: 11.37, currency: "EUR", url: "https://www.amazon.es/dp/B09R35XZXB?tag=footballcult-21", title: "PUMA Monterrey 2022 Alternate (Third) Jersey", inStock: false, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://m.media-amazon.com/images/I/51Tvx4XZINL._AC_SL1000_.jpg" },
     ],
   },
 {
@@ -73381,33 +73345,6 @@ const productsData = [
     ],
   },
 {
-    id: "gimnastic-away-202526",
-    teamKey: "gimnastic",
-    season: "2025/26",
-    typeKey: "away",
-    colorHex: "#D2002E",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    brand: "adidas",
-    offers: [
-      { store: "Futbol Emotion", price: 48.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fgimnstic-de-tarragona-segunda-equipacion-2025-2026-team-yellow-black", title: "Camiseta adidas Gimnàstic de Tarragona Segunda Equipación 2025-2026", inStock: false, sizes: ["S", "XL", "XXL", "3XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/285874/750/camiseta-adidas-gimnstic-de-tarragona-segunda-equipacion-2025-2026-team-yellow-black-1.jpg" },
-    ],
-  },
-{
-    id: "gimnastic-away-kids",
-    teamKey: "gimnastic",
-    season: "2025/26",
-    typeKey: "away",
-    colorHex: "#D2002E",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    ageGroup: "kids",
-    brand: "adidas",
-    offers: [
-      { store: "Futbol Emotion", price: 44.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fgimnstic-de-tarragona-segunda-equipacion-2025-2026-nino-team-yellow-black", title: "Camiseta adidas Gimnàstic de Tarragona Segunda Equipación 2025-2026 Niño", inStock: false, sizes: ["5-6", "7-8"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/285875/750/camiseta-adidas-gimnstic-de-tarragona-segunda-equipacion-2025-2026-nino-team-yellow-black-1.jpg" },
-    ],
-  },
-{
     id: "gimnastic-goalkeeper-202526",
     teamKey: "gimnastic",
     season: "2025/26",
@@ -73418,34 +73355,6 @@ const productsData = [
     brand: "adidas",
     offers: [
       { store: "Futbol Emotion", price: 48.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fgimnstic-de-tarragona-primera-equipacion-portero-2025-2026-grey-five", title: "Camiseta adidas Gimnàstic de Tarragona Primera Equipación Portero 2025-2026", inStock: false, sizes: ["XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/302610/750/camiseta-adidas-gimnstic-de-tarragona-primera-equipacion-portero-2025-2026-grey-five-1.jpg" },
-    ],
-  },
-{
-    id: "gimnastic-goalkeeper-kids",
-    teamKey: "gimnastic",
-    season: "2025/26",
-    typeKey: "goalkeeper",
-    colorHex: "#D2002E",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    ageGroup: "kids",
-    brand: "adidas",
-    offers: [
-      { store: "Futbol Emotion", price: 44.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fgimnstic-de-tarragona-segunda-equipacion-portero-2025-2026-nino-glory-mint", title: "Camiseta adidas Gimnàstic de Tarragona Segunda Equipación Portero 2025-2026 Niño", inStock: false, sizes: ["9-10"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/302644/750/camiseta-adidas-gimnstic-de-tarragona-segunda-equipacion-portero-2025-2026-nino-glory-mint-1.jpg" },
-    ],
-  },
-{
-    id: "gimnastic-home-kids",
-    teamKey: "gimnastic",
-    season: "2025/26",
-    typeKey: "home",
-    colorHex: "#D2002E",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    ageGroup: "kids",
-    brand: "adidas",
-    offers: [
-      { store: "Futbol Emotion", price: 48.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fgimnstic-de-tarragona-primera-equipacion-2025-2026-nino-team-collegiate-red-white", title: "Camiseta adidas Gimnàstic de Tarragona Primera Equipación 2025-2026 Niño", inStock: false, sizes: ["5-6", "7-8"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/285873/750/camiseta-adidas-gimnstic-de-tarragona-primera-equipacion-2025-2026-nino-team-collegiate-red-white-1.jpg" },
     ],
   },
 {
@@ -73690,18 +73599,6 @@ const productsData = [
     ],
   },
 {
-    id: "huesca-home-202526",
-    teamKey: "huesca",
-    season: "2025/26",
-    typeKey: "home",
-    colorHex: "#0B2B8A",
-    colorHexSecondary: "#B5121B",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "Futbol Emotion", price: 44.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fsoka%2Fsociedad-deportiva-huesca-primera-equipacion-2025-2026-sdh-blue-sdh-red", title: "Camiseta Soka Sociedad Deportiva Huesca Primera Equipación 2025-2026", inStock: false, sizes: ["S"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/271721/750/camiseta-soka-sociedad-deportiva-huesca-primera-equipacion-2025-2026-sdh-blue-sdh-red-1.jpg" },
-    ],
-  },
-{
     id: "huesca-home-kids",
     teamKey: "huesca",
     season: "2025/26",
@@ -73712,31 +73609,6 @@ const productsData = [
     ageGroup: "kids",
     offers: [
       { store: "Futbol Emotion", price: 19.5, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fsoka%2Fsociedad-deportiva-huesca-primera-equipacion-2025-2026-nino-sdh-blue-sdh-red", title: "Camiseta Soka Sociedad Deportiva Huesca Primera Equipación 2025-2026 Niño", inStock: false, sizes: ["7-8"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/271708/750/camiseta-soka-sociedad-deportiva-huesca-primera-equipacion-2025-2026-nino-sdh-blue-sdh-red-1.jpg" },
-    ],
-  },
-{
-    id: "huesca-third-202526",
-    teamKey: "huesca",
-    season: "2025/26",
-    typeKey: "third",
-    colorHex: "#0B2B8A",
-    colorHexSecondary: "#B5121B",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "Futbol Emotion", price: 34.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fsoka%2Fsociedad-deportiva-huesca-tercera-equipacion-2025-2026-deep-green-basil-green-silver", title: "Camiseta Soka Sociedad Deportiva Huesca Tercera Equipación 2025-2026", inStock: false, sizes: ["S", "XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/271726/750/camiseta-soka-sociedad-deportiva-huesca-tercera-equipacion-2025-2026-deep-green-basil-green-silver-1.jpg" },
-    ],
-  },
-{
-    id: "huesca-third-kids",
-    teamKey: "huesca",
-    season: "2025/26",
-    typeKey: "third",
-    colorHex: "#0B2B8A",
-    colorHexSecondary: "#B5121B",
-    jerseyPattern: "solid",
-    ageGroup: "kids",
-    offers: [
-      { store: "Futbol Emotion", price: 31.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fsoka%2Fsociedad-deportiva-huesca-tercera-equipacion-2025-2026-nino-deep-green-basil-green-silver", title: "Camiseta Soka Sociedad Deportiva Huesca Tercera Equipación 2025-2026 Niño", inStock: false, sizes: ["5-6", "7-8"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/271712/750/camiseta-soka-sociedad-deportiva-huesca-tercera-equipacion-2025-2026-nino-deep-green-basil-green-silver-1.jpg" },
     ],
   },
 {
@@ -74900,20 +74772,6 @@ const productsData = [
     brand: "puma",
     offers: [
       { store: "Futbol Emotion", price: 67.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fmanchester-city-tercera-equipacion-2026-2027-nino-white-blazing-blue", title: "Camiseta Puma Manchester City Tercera Equipación 2026-2027 Niño", inStock: true, sizes: ["7-8", "9-10", "11-12", "13-14", "15-16"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332059/750/camiseta-puma-manchester-city-tercera-equipacion-2026-2027-nino-white-blazing-blue-1.jpg" },
-    ],
-  },
-{
-    id: "mancity-training-kids",
-    teamKey: "mancity",
-    season: "2025/26",
-    typeKey: "training",
-    colorHex: "#6CABDD",
-    colorHexSecondary: "#1C2C5B",
-    jerseyPattern: "solid",
-    ageGroup: "kids",
-    brand: "puma",
-    offers: [
-      { store: "Futbol Emotion", price: 21.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fmanchester-city-training-2025-2026-nino-fizzy-apple-blue-violet", title: "Camiseta Puma Manchester City Training 2025-2026 Niño", inStock: false, sizes: ["15-16"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/264059/750/camiseta-puma-manchester-city-training-2025-2026-nino-fizzy-apple-blue-violet-1.jpg" },
     ],
   },
 {
@@ -78732,60 +78590,6 @@ const productsData = [
     ],
   },
 {
-    id: "gimnastic-goalkeeper-away-202526",
-    teamKey: "gimnastic",
-    season: "2025/26",
-    typeKey: "goalkeeper",
-    colorHex: "#D2002E",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    brand: "adidas",
-    offers: [
-      { store: "Futbol Emotion", price: 48.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fgimnstic-de-tarragona-segunda-equipacion-portero-2025-2026-glory-mint", title: "Camiseta adidas Gimnàstic de Tarragona Segunda Equipación Portero 2025-2026", inStock: false, sizes: ["S", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/302613/750/camiseta-adidas-gimnstic-de-tarragona-segunda-equipacion-portero-2025-2026-glory-mint-1.jpg" },
-    ],
-  },
-{
-    id: "gimnastic-goalkeeper-third-202526",
-    teamKey: "gimnastic",
-    season: "2025/26",
-    typeKey: "goalkeeper",
-    colorHex: "#D2002E",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    brand: "adidas",
-    offers: [
-      { store: "Futbol Emotion", price: 48.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fgimnstic-de-tarragona-tercera-equipacion-portero-2025-2026-true-pink", title: "Camiseta adidas Gimnàstic de Tarragona Tercera Equipación Portero 2025-2026", inStock: false, sizes: ["XL", "XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/302616/750/camiseta-adidas-gimnstic-de-tarragona-tercera-equipacion-portero-2025-2026-true-pink-1.jpg" },
-    ],
-  },
-{
-    id: "gimnastic-goalkeeper-home-202526-kids",
-    teamKey: "gimnastic",
-    season: "2025/26",
-    typeKey: "goalkeeper",
-    colorHex: "#D2002E",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    ageGroup: "kids",
-    brand: "adidas",
-    offers: [
-      { store: "Futbol Emotion", price: 44.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fgimnstic-de-tarragona-primera-equipacion-portero-2025-2026-nino-grey-five", title: "Camiseta adidas Gimnàstic de Tarragona Primera Equipación Portero 2025-2026 Niño", inStock: false, sizes: ["9-10", "11-12"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/302643/750/camiseta-adidas-gimnstic-de-tarragona-primera-equipacion-portero-2025-2026-nino-grey-five-1.jpg" },
-    ],
-  },
-{
-    id: "gimnastic-goalkeeper-third-202526-kids",
-    teamKey: "gimnastic",
-    season: "2025/26",
-    typeKey: "goalkeeper",
-    colorHex: "#D2002E",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    ageGroup: "kids",
-    brand: "adidas",
-    offers: [
-      { store: "Futbol Emotion", price: 44.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fgimnstic-de-tarragona-tercera-equipacion-portero-2025-2026-nino-true-pink", title: "Camiseta adidas Gimnàstic de Tarragona Tercera Equipación Portero 2025-2026 Niño", inStock: false, sizes: ["9-10", "11-12"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/302645/750/camiseta-adidas-gimnstic-de-tarragona-tercera-equipacion-portero-2025-2026-nino-true-pink-1.jpg" },
-    ],
-  },
-{
     id: "gimnastic-training-rojo-202526",
     teamKey: "gimnastic",
     season: "2025/26",
@@ -78835,18 +78639,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "Futbol Emotion", price: 44.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fsoka%2Fsociedad-deportiva-huesca-segunda-equipacion-portero-2025-2026-banana-yellow-black", title: "Camiseta Soka Sociedad Deportiva Huesca Segunda Equipación Portero 2025-2026", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/271690/750/camiseta-soka-sociedad-deportiva-huesca-segunda-equipacion-portero-2025-2026-banana-yellow-black-1.jpg" },
-    ],
-  },
-{
-    id: "huesca-goalkeeper-third-202526",
-    teamKey: "huesca",
-    season: "2025/26",
-    typeKey: "goalkeeper",
-    colorHex: "#0B2B8A",
-    colorHexSecondary: "#B5121B",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "Futbol Emotion", price: 44.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fsoka%2Fsociedad-deportiva-huesca-tercera-equipacion-portero-2025-2026-dutch-orange-black", title: "Camiseta Soka Sociedad Deportiva Huesca Tercera Equipación Portero 2025-2026", inStock: false, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/271692/750/camiseta-soka-sociedad-deportiva-huesca-tercera-equipacion-portero-2025-2026-dutch-orange-black-1.jpg" },
     ],
   },
 {
@@ -79059,19 +78851,6 @@ const productsData = [
     brand: "adidas",
     offers: [
       { store: "Futbol Emotion", price: 58.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fmanchester-united-pre-match-away-2026-2027-whiteteam-royal-blue", title: "Camiseta adidas Manchester United Pre-Match Away 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332388/750/camiseta-adidas-manchester-united-pre-match-away-2026-2027-whiteteam-royal-blue-1.jpg" },
-    ],
-  },
-{
-    id: "porto-prematch-azul-oscuro-202526",
-    teamKey: "porto",
-    season: "2025/26",
-    typeKey: "prematch",
-    colorHex: "#003C7D",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    brand: "newbalance",
-    offers: [
-      { store: "Futbol Emotion", price: 26.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnew-balance%2Ffc-porto-pre-match-2025-2026-tbc", title: "Camiseta New Balance Fc Porto Pre-Match 2025-2026", inStock: false, sizes: ["M"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/273736/750/camiseta-new-balance-fc-porto-pre-match-2025-2026-tbc-1.jpg" },
     ],
   },
 {
@@ -85096,18 +84875,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 158.86, shipping: 11.02, currency: "EUR", url: "https://www.ebay.es/itm/307166821522?_skw=Denmark+home+soccer+jersey&hash=item478491bc92%3Ag%3AVM4AAeSwvB9qnjxo&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kElJRnSz3K9RS4DD0%2BUNyWjx9Jl57ciY30jRb8%2FYv2sjaDU%2BW3yNL8P030mpP%2FCTHPwbsKF1OyDEDjMCt4d4yI5WGB6%2B3b1xa7hndHunCUxAAdXwIy6Qj1Mh1G4llhU%2BOoA8WR4VWBcoCIe01EvgFACPMC2N38zF9IOo6vDOmCMnqzNH%2BtFlF5FeBUL2B7ja2wOCS5DBZBpp2cU6%2FewZjIq%2FFcHtxCd%2BPfqHAs4BOLGkBbcdUDGPjjENxKyqXHAfmfWMNFIW5Y5AbZ1RBNQsW1%2B%2F%2BsRp%2BH5jPZjBqJsurTjzZ6HgK9gQNhrM61YWoCc0k%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva local oficial Dinamarca 2003 2004 - US M - con etiquetas", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/VM4AAeSwvB9qnjxo/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "dinamarca-retro-2012-home",
-    teamKey: "dinamarca",
-    season: "2012",
-    typeKey: "retro",
-    colorHex: "#C60C30",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay ES", price: 77.22, shipping: 30.15, currency: "EUR", url: "https://www.ebay.es/itm/184486754951?_skw=Denmark+home+soccer+jersey&hash=item2af4447a87%3Ag%3ASVAAAOSwiCRUjFNc&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FUTBOL DINAMARCA 2012 LOCAL (XL,L) ADIDAS ROJA/BLANCA MANGA S/CAMISETA DE FUTBOL", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/SVAAAOSwiCRUjFNc/s-l1600.jpg" },
     ],
   },
 {
