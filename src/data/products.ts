@@ -47591,6 +47591,7 @@ const productsData = [
     offers: [
       { store: "eBay IT", price: 62.13, shipping: 15.75, currency: "EUR", url: "https://www.ebay.it/itm/156957071377?_skw=Nashville+SC+home+soccer+jersey&hash=item248b5ed811%3Ag%3AqYgAAOSwvYlieB%7E-&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia Home Nashville SC MLS Calcio Adidas 20-21 Uomo XL NUOVA CON ETICHETTE Giallo Nuova", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/qYgAAOSwvYlieB~-/s-l1600.jpg" },
       { store: "eBay ES", price: 65.34, shipping: 26.64, currency: "EUR", url: "https://www.ebay.es/itm/287218565878?_skw=Nashville+SC+home+soccer+jersey&hash=item42df8f82f6%3Ag%3ABU8AAeSwzadpvLDE&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta Adidas Nashville SC 20/21 Home Auténtica GJ6082 Hombre Talla XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/BU8AAeSwzadpvLDE/s-l1600.jpg" },
+      { store: "eBay IT", price: 78.87, shipping: 25.44, currency: "EUR", url: "https://www.ebay.it/itm/257844705375?_skw=Nashville+SC+home+soccer+jersey&hash=item3c08bdf85f%3Ag%3AM%7EMAAeSwXmpq8m30&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Nashville SC 2021 Home Maglia Calcio Uomo 2XL XXL Giallo MLS NUOVA CON ETICHETTE", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/M~MAAeSwXmpq8m30/s-l1600.jpg" },
     ],
   },
 {
@@ -91779,19 +91780,6 @@ const productsData = [
     brand: "adidas",
     offers: [
       { store: "eBay IT", price: 109.29, shipping: 27.77, currency: "EUR", url: "https://www.ebay.it/itm/227585562739?_skw=Nashville+SC+away+soccer+jersey&hash=item34fd281873%3Ag%3AjOIAAeSw1BFq4I2-&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas 2024-25 Nashville SC Maglia Uomo Stadium Away Abbigliamento ProSoccer", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/jOIAAeSw1BFq4I2-/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "nashvillesc-retro-2021-home",
-    teamKey: "nashvillesc",
-    season: "2021",
-    typeKey: "retro",
-    colorHex: "#ECE83A",
-    colorHexSecondary: "#1D3557",
-    jerseyPattern: "solid",
-    brand: "adidas",
-    offers: [
-      { store: "eBay IT", price: 78.87, shipping: 25.44, currency: "EUR", url: "https://www.ebay.it/itm/257844705375?_skw=Nashville+SC+home+soccer+jersey&hash=item3c08bdf85f%3Ag%3AM%7EMAAeSwXmpq8m30&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Nashville SC 2021 Home Maglia Calcio Uomo 2XL XXL Giallo MLS NUOVA CON ETICHETTE", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/M~MAAeSwXmpq8m30/s-l1600.jpg" },
     ],
   },
 {

@@ -84,7 +84,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 69.0, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008391975&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 89.5, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228839&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 97.44, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592953561&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 111.57, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592953561&a=3013769&m=102705" },
     ],
   },
   {
@@ -350,7 +350,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 25.03, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008391982&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 32.47, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228846&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 35.05, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592954724&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 29.2, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592954724&a=3013769&m=102705" },
     ],
   },
   {
@@ -438,7 +438,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 112.69, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008391973&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 146.18, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228837&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 158.89, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592953797&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 147.13, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592953797&a=3013769&m=102705" },
     ],
   },
   {
@@ -495,7 +495,6 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 50.09, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392036&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 64.97, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228900&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 73.26, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592963571&a=3013769&m=102705" },
     ],
   },
   {
@@ -510,7 +509,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 125.22, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008391968&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 162.42, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228832&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 176.55, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592952757&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 198.37, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592952757&a=3013769&m=102705" },
     ],
   },
   {
@@ -731,7 +730,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 125.0, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008391970&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 162.14, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228834&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 165.57, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592953777&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 188.27, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592953777&a=3013769&m=102705" },
     ],
   },
   {
@@ -849,7 +848,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 183.65, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392039&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 238.22, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228903&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 187.87, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592963675&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 232.65, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592963675&a=3013769&m=102705" },
     ],
   },
   {
@@ -864,7 +863,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 159.86, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008391974&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 207.36, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228838&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 176.86, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592953665&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 225.4, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592953665&a=3013769&m=102705" },
     ],
   },
   {
@@ -924,7 +923,6 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 31.72, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392044&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 41.15, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228908&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 47.37, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45640660542&a=3013769&m=102705" },
     ],
   },
   {
@@ -969,7 +967,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 16.7, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392005&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 21.66, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228869&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 27.6, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592958608&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 22.04, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592958608&a=3013769&m=102705" },
     ],
   },
   {
@@ -984,7 +982,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 55.93, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392037&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 72.55, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228901&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 62.72, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592963786&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 81.25, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592963786&a=3013769&m=102705" },
     ],
   },
   {
@@ -1029,7 +1027,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 28.37, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392021&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 36.81, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228885&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 42.67, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592964689&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 42.65, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592964689&a=3013769&m=102705" },
     ],
   },
   {
@@ -1103,7 +1101,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 49.47, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392045&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 64.17, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228909&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 58.04, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592953369&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 58.06, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592953369&a=3013769&m=102705" },
     ],
   },
   {
@@ -1358,7 +1356,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 400.0, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392061&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 518.86, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228925&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 564.9, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45939540738&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 516.89, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45939540738&a=3013769&m=102705" },
     ],
   },
   {
@@ -1403,7 +1401,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 56.76, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392062&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 73.63, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228926&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 82.64, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45939540741&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 82.68, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45939540741&a=3013769&m=102705" },
     ],
   },
   {
@@ -1717,7 +1715,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 116.87, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392134&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 151.6, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228935&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 164.05, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45939540759&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 164.07, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45939540759&a=3013769&m=102705" },
     ],
   },
   {
@@ -1880,7 +1878,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 29.22, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=47023570634&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 37.9, currency: "USD", url: "https://www.awin1.com/pclick.php?p=47023570653&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 43.84, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=47023582173&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 36.77, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=47023582173&a=3013769&m=102705" },
     ],
   },
   {
@@ -2143,7 +2141,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 166.96, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392201&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 216.56, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014226725&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 238.04, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592957695&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 119.16, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592957695&a=3013769&m=102705" },
     ],
   },
   {
@@ -2532,7 +2530,7 @@ const minedTicketProductsChunk1: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 32.56, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392218&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 42.23, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014226742&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 42.98, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45672929990&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 43.04, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45672929990&a=3013769&m=102705" },
     ],
   },
   {
@@ -2941,7 +2939,7 @@ const minedTicketProductsChunk2: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 21.65, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392194&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 28.09, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014226718&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 28.61, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956390&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 28.64, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956390&a=3013769&m=102705" },
     ],
   },
   {
@@ -3205,7 +3203,7 @@ const minedTicketProductsChunk2: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 41.74, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392206&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 54.14, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014226730&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 60.31, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592957851&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 59.14, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592957851&a=3013769&m=102705" },
     ],
   },
   {
@@ -3220,7 +3218,7 @@ const minedTicketProductsChunk2: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 76.79, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392208&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 99.61, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014226732&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 110.92, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592963807&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 110.91, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592963807&a=3013769&m=102705" },
     ],
   },
   {
@@ -3279,7 +3277,7 @@ const minedTicketProductsChunk2: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 31.72, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392192&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 41.15, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014226716&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 47.11, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956426&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 47.19, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956426&a=3013769&m=102705" },
     ],
   },
   {
@@ -4119,7 +4117,7 @@ const minedTicketProductsChunk2: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 21.7, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392272&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 28.15, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014226796&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 33.26, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956303&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 33.24, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956303&a=3013769&m=102705" },
     ],
   },
   {
@@ -5458,7 +5456,7 @@ const minedTicketProductsChunk3: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 163.62, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392318&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 212.23, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227033&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 232.96, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956424&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 233.33, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956424&a=3013769&m=102705" },
     ],
   },
   {
@@ -6230,7 +6228,7 @@ const minedTicketProductsChunk3: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 66.78, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392320&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 86.63, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227035&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 96.86, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956402&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 96.8, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956402&a=3013769&m=102705" },
     ],
   },
   {
@@ -7059,7 +7057,7 @@ const minedTicketProductsChunk3: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 28.37, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392430&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 36.81, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227145&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 42.67, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956248&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 42.65, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956248&a=3013769&m=102705" },
     ],
   },
   {
@@ -7074,7 +7072,7 @@ const minedTicketProductsChunk3: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 78.89, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392420&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 102.34, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227135&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 103.96, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592954706&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 97.89, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592954706&a=3013769&m=102705" },
     ],
   },
   {
@@ -7313,7 +7311,7 @@ const minedTicketProductsChunk3: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 29.68, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392431&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 38.49, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227146&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 44.41, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956256&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 44.48, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956256&a=3013769&m=102705" },
     ],
   },
   {
@@ -7622,7 +7620,7 @@ const minedTicketProductsChunk3: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 66.78, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392508&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 86.63, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227476&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 96.86, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956235&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 96.8, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956235&a=3013769&m=102705" },
     ],
   },
   {
@@ -8558,7 +8556,7 @@ const minedTicketProductsChunk4: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 70.12, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46304275521&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 90.96, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46304275436&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 67.93, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46307570499&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 68.04, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46307570499&a=3013769&m=102705" },
     ],
   },
   {
@@ -8573,7 +8571,7 @@ const minedTicketProductsChunk4: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 57.37, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392505&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 74.41, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227473&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 83.57, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956347&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 83.52, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956347&a=3013769&m=102705" },
     ],
   },
   {
@@ -8857,7 +8855,7 @@ const minedTicketProductsChunk4: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 29.22, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392543&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 37.9, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227511&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 18.7, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45939542941&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 28.34, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45939542941&a=3013769&m=102705" },
     ],
   },
   {
@@ -10130,7 +10128,7 @@ const minedTicketProductsChunk4: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 29.21, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392612&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 37.89, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227580&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 43.75, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956275&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 43.82, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956275&a=3013769&m=102705" },
     ],
   },
   {
@@ -10160,7 +10158,7 @@ const minedTicketProductsChunk4: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 29.22, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392605&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 37.9, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227573&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 42.7, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956353&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 42.77, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956353&a=3013769&m=102705" },
     ],
   },
   {
@@ -10205,7 +10203,7 @@ const minedTicketProductsChunk4: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 25.04, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392608&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 32.48, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227576&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 34.45, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956392&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 33.06, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956392&a=3013769&m=102705" },
     ],
   },
   {
@@ -11955,7 +11953,7 @@ const minedTicketProductsChunk5: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 36.73, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392761&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 47.64, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228741&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 54.34, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956247&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 54.43, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956247&a=3013769&m=102705" },
     ],
   },
   {
@@ -12000,7 +11998,7 @@ const minedTicketProductsChunk5: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 16.56, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392760&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 21.48, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228740&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 26.01, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956315&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 25.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956315&a=3013769&m=102705" },
     ],
   },
   {
@@ -12209,7 +12207,7 @@ const minedTicketProductsChunk5: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 300.52, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392783&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 389.82, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228770&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 283.51, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592947093&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 264.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592947093&a=3013769&m=102705" },
     ],
   },
   {
@@ -13276,7 +13274,7 @@ const minedTicketProductsChunk5: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 22.54, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392837&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 29.24, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228216&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 32.77, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956413&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 32.76, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956413&a=3013769&m=102705" },
     ],
   },
   {
@@ -13622,6 +13620,7 @@ const minedTicketProductsChunk6: TicketProduct[] = [
     id: "bristol-city-vs-southampton-2027-02-13",
     event: "Bristol City vs Southampton",
     venue: "Ashton Gate Stadium",
+    city: "Bristol",
     date: "2027-02-13",
     time: "12:30:00",
     competition: "EFL Championship",
@@ -14264,7 +14263,7 @@ const minedTicketProductsChunk6: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 114.36, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392933&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 148.35, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228312&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 163.89, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592957793&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 163.88, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592957793&a=3013769&m=102705" },
     ],
   },
   {
@@ -14458,7 +14457,7 @@ const minedTicketProductsChunk6: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 36.73, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392928&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 47.64, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228307&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 54.46, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956238&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 54.43, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956238&a=3013769&m=102705" },
     ],
   },
   {
@@ -14563,7 +14562,7 @@ const minedTicketProductsChunk6: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 47.98, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392922&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 62.24, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228301&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 34.04, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45640660480&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 34.02, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45640660480&a=3013769&m=102705" },
     ],
   },
   {
@@ -14578,7 +14577,7 @@ const minedTicketProductsChunk6: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 30.89, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008392921&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 40.06, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228300&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 32.84, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956439&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 32.89, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956439&a=3013769&m=102705" },
     ],
   },
   {
@@ -15913,7 +15912,7 @@ const minedTicketProductsChunk6: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 28.37, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008393011&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 36.81, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014226904&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 42.58, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956245&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 42.65, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956245&a=3013769&m=102705" },
     ],
   },
   {
@@ -15928,7 +15927,7 @@ const minedTicketProductsChunk6: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 33.39, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008393006&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 43.31, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014226899&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 48.57, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956357&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 48.66, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956357&a=3013769&m=102705" },
     ],
   },
   {
@@ -15958,7 +15957,7 @@ const minedTicketProductsChunk6: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 88.65, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008393008&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 115.0, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014226901&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 127.43, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956314&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 127.63, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956314&a=3013769&m=102705" },
     ],
   },
   {
@@ -17677,7 +17676,7 @@ const minedTicketProductsChunk7: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 55.26, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008393116&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 71.68, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227009&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 82.95, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592953696&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 82.27, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592953696&a=3013769&m=102705" },
     ],
   },
   {
@@ -19810,7 +19809,7 @@ const minedTicketProductsChunk8: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 48.41, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008393293&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 62.79, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227685&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 70.94, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956481&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 70.9, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956481&a=3013769&m=102705" },
     ],
   },
   {
@@ -20876,7 +20875,7 @@ const minedTicketProductsChunk8: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 30.57, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008393372&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 39.65, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228437&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 44.18, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592957788&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 44.16, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592957788&a=3013769&m=102705" },
     ],
   },
   {
@@ -21084,7 +21083,7 @@ const minedTicketProductsChunk8: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 45.07, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46304275479&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 58.46, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46304275394&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 66.23, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46304314855&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 66.19, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46304314855&a=3013769&m=102705" },
     ],
   },
   {
@@ -21099,7 +21098,7 @@ const minedTicketProductsChunk8: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 24.41, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008393368&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 31.66, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228433&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 37.08, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956265&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 37.06, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956265&a=3013769&m=102705" },
     ],
   },
   {
@@ -21158,7 +21157,7 @@ const minedTicketProductsChunk8: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 24.42, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008393366&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 31.67, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228431&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 37.09, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956274&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 37.07, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956274&a=3013769&m=102705" },
     ],
   },
   {
@@ -22345,7 +22344,7 @@ const minedTicketProductsChunk9: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 33.39, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008390519&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 43.31, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227964&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 49.64, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956351&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 49.72, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956351&a=3013769&m=102705" },
     ],
   },
   {
@@ -22375,7 +22374,7 @@ const minedTicketProductsChunk9: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 83.47, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008390523&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 108.27, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227968&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 120.13, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956388&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 120.33, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956388&a=3013769&m=102705" },
     ],
   },
   {
@@ -23623,7 +23622,7 @@ const minedTicketProductsChunk9: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 36.73, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008390598&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 47.64, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228043&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 54.46, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956249&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 54.43, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956249&a=3013769&m=102705" },
     ],
   },
   {
@@ -23653,7 +23652,7 @@ const minedTicketProductsChunk9: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 28.79, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008390597&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 37.35, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228042&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 43.25, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956425&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 43.23, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956425&a=3013769&m=102705" },
     ],
   },
   {
@@ -24739,7 +24738,7 @@ const minedTicketProductsChunk10: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 70.96, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008390656&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 92.04, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228101&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 102.52, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956436&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 102.68, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956436&a=3013769&m=102705" },
     ],
   },
   {
@@ -25929,7 +25928,7 @@ const minedTicketProductsChunk10: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 36.72, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008390739&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 47.63, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014228184&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 54.45, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956242&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 54.42, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956242&a=3013769&m=102705" },
     ],
   },
   {
@@ -26754,7 +26753,7 @@ const minedTicketProductsChunk11: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 70.12, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46304275488&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 90.96, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46304275407&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 67.93, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46307570971&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 68.04, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46307570971&a=3013769&m=102705" },
     ],
   },
   {
@@ -26859,7 +26858,7 @@ const minedTicketProductsChunk11: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 73.46, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008390780&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 95.29, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227842&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 56.61, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956434&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 56.71, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956434&a=3013769&m=102705" },
     ],
   },
   {
@@ -28567,7 +28566,7 @@ const minedTicketProductsChunk11: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 36.7, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008390884&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 47.6, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227946&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 48.63, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956396&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 48.43, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956396&a=3013769&m=102705" },
     ],
   },
   {
@@ -28582,7 +28581,7 @@ const minedTicketProductsChunk11: TicketProduct[] = [
     offers: [
       { store: "FootballTicketNetUK", price: 98.5, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=46008390882&a=3013769&m=109002" },
       { store: "FootballTicketNetUS", price: 127.77, currency: "USD", url: "https://www.awin1.com/pclick.php?p=46014227944&a=3013769&m=109004" },
-      { store: "Gigsberg", price: 141.31, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956430&a=3013769&m=102705" },
+      { store: "Gigsberg", price: 141.53, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45592956430&a=3013769&m=102705" },
     ],
   },
   {
