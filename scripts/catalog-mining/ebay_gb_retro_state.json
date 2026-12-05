@@ -779,6 +779,8 @@
 "brescia-retro-199697-home",
 "brescia-retro-2001-home",
 "brescia-retro-200304-home",
+"brescia-retro-202425-home",
+"brescia-retro-202425-third",
 "brighton-retro-201314-away",
 "bulgaria-retro-1994-away",
 "bulgaria-retro-2020-home",
@@ -847,6 +849,7 @@
 "canada-retro-2019-home",
 "canada-retro-201920-home",
 "canada-retro-202022-home",
+"canada-retro-2021-home",
 "canada-retro-2022-third",
 "canada-retro-202223-third",
 "canada-retro-2023-home",
@@ -1680,6 +1683,7 @@
 "everton-retro-202425-away",
 "everton-retro-202425-home",
 "fcbasel-retro-200405-away",
+"fcbasel-retro-201920-home",
 "fccopenhagen-retro-2023-home",
 "fccopenhagen-retro-202324-home",
 "fccopenhagen-retro-202425-away",
@@ -1959,6 +1963,8 @@
 "gales-retro-202425-home",
 "gales-retro-202426-home",
 "gambia-retro-201920-away",
+"gambia-retro-202324-away",
+"gambia-retro-202324-home",
 "genoa-retro-199900-away",
 "genoa-retro-199900-home",
 "genoa-retro-200405-away",
@@ -2075,6 +2081,8 @@
 "gremio-retro-2024-home",
 "gremio-retro-202425-home",
 "grullamorioka-retro-2024-away",
+"guadeloupe-retro-202425-home",
+"guadeloupe-retro-202425-third",
 "guatemala-retro-200506-away",
 "guatemala-retro-201718-away",
 "guatemala-retro-201920-away",
@@ -2200,6 +2208,7 @@
 "honduras-retro-201920-away",
 "honduras-retro-201920-home",
 "honduras-retro-202122-away",
+"honduras-retro-202122-home",
 "honduras-retro-2023-away",
 "honduras-retro-2023-home",
 "honduras-retro-2024-away",
@@ -2418,6 +2427,7 @@
 "ipswichtown-retro-2017-away",
 "ipswichtown-retro-201718-home",
 "ipswichtown-retro-201920-home",
+"ipswichtown-retro-202324-away",
 "ipswichtown-retro-202324-home",
 "ipswichtown-retro-2024-away",
 "ipswichtown-retro-202425-home",
@@ -3000,6 +3010,7 @@
 "lorient-retro-202122-third",
 "lorient-retro-202324-away",
 "lorient-retro-202425-third",
+"luxembourg-retro-2018-home",
 "lyon-retro-1995-home",
 "lyon-retro-199596-home",
 "lyon-retro-200102-away",
@@ -3332,6 +3343,7 @@
 "munich1860-retro-1995-home",
 "munich1860-retro-200001-home",
 "munich1860-retro-202223-away",
+"myanmar-retro-2018-away",
 "myanmar-retro-201819-home",
 "myanmar-retro-2019-home",
 "nacional-retro-2022-away",
@@ -3394,6 +3406,7 @@
 "napoli-retro-202425-home",
 "nashvillesc-retro-2020-away",
 "nashvillesc-retro-202021-away",
+"nashvillesc-retro-2021-home",
 "nashvillesc-retro-2022-home",
 "nashvillesc-retro-202324-away",
 "nashvillesc-retro-202324-home",
@@ -3979,6 +3992,7 @@
 "psveindhoven-retro-202425-away",
 "psveindhoven-retro-202425-home",
 "pumasunam-retro-199899-away",
+"pumasunam-retro-199900-home",
 "pumasunam-retro-200001-away",
 "pumasunam-retro-200001-home",
 "pumasunam-retro-2004-away",
@@ -4588,6 +4602,7 @@
 "stokecity-retro-201920-home",
 "stokecity-retro-2020-away",
 "stokecity-retro-202021-home",
+"stokecity-retro-202324-third",
 "stokecity-retro-202425-home",
 "stokecity-retro-202425-third",
 "stpauli-retro-199293-away",
@@ -26086,6 +26101,107 @@
 "XXL"
 ],
 "shipping": 0.0
+},
+"ipswichtown-retro-202324-away": {
+"title": "Ipswich Town FC Away Shirt 23/24 Immaculate Condition Medium Umbro ",
+"price": 41.26,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/167841810762?_skw=Ipswich+Town+2023+away+shirt&hash=item271426c94a%3Ag%3A-wAAAeSwdmVodTbd&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|167841810762|0",
+"image": "https://i.ebayimg.com/images/g/-wAAAeSwdmVodTbd/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 2.94
+},
+"brescia-retro-202425-third": {
+"title": "Brescia Calcio Third Shirt 2024/25 Kappa Size M New",
+"price": 39.01,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/128150295104?_skw=Brescia+2024+third+shirt&hash=item1dd65a5240%3Ag%3A-IsAAeSwkgpq2f7g&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|128150295104|0",
+"image": "https://i.ebayimg.com/images/g/-IsAAeSwkgpq2f7g/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 6.95
+},
+"fcbasel-retro-201920-home": {
+"title": "2019-2020 FC Basel Home Shirt Macron",
+"price": 29.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/960269045610?_skw=FC+Basel+2019+home+shirt&hash=itemdf947ecf6a%3Ag%3AZTgAAeSwsuxrEW8U&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|960269045610|459538099780",
+"image": "https://i.ebayimg.com/images/g/ZTgAAeSwsuxrEW8U/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 3.75
+},
+"gambia-retro-202324-away": {
+"title": "Gambia Away Shirt 2023/24 Saller Size M New",
+"price": 29.01,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/128150290131?_skw=Gambia+2023+away+shirt&hash=item1dd65a3ed3%3Ag%3ADbEAAeSwzANq2f30&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|128150290131|0",
+"image": "https://i.ebayimg.com/images/g/DbEAAeSwzANq2f30/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 6.95
+},
+"gambia-retro-202324-home": {
+"title": "Gambia Home Shirt 2023/24 Saller Size S New",
+"price": 29.01,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/128150293639?_skw=Gambia+2023+home+shirt&hash=item1dd65a4c87%3Ag%3AAf0AAeSwUb5q2f6r&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|128150293639|0",
+"image": "https://i.ebayimg.com/images/g/Af0AAeSwUb5q2f6r/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 6.95
+},
+"guadeloupe-retro-202425-home": {
+"title": "Genuine Guadeloupe 2024/25 Home Football Shirt - Tempo, Small",
+"price": 19.99,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/377044780903?_skw=Guadeloupe+2024+home+shirt&hash=item57c99ec767%3Ag%3AoGIAAeSwpvJpuslp&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|377044780903|0",
+"image": "https://i.ebayimg.com/images/g/oGIAAeSwpvJpuslp/s-l1600.jpg",
+"sizes": [
+"S"
+],
+"shipping": 0.0
+},
+"guadeloupe-retro-202425-third": {
+"title": "Guadeloupe Third Shirt 2024/25 Tempo Size S New",
+"price": 39.01,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/128150295678?_skw=Guadeloupe+2024+third+shirt&hash=item1dd65a547e%3Ag%3As6cAAeSwGj9q2f7r&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|128150295678|0",
+"image": "https://i.ebayimg.com/images/g/s6cAAeSwGj9q2f7r/s-l1600.jpg",
+"sizes": [
+"M",
+"L"
+],
+"shipping": 6.95
+},
+"myanmar-retro-2018-away": {
+"title": "Warrix Myanmar National Team Football Jersey White Away Kit 2018 UK Large BNWT",
+"price": 27.74,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/137724868504?_skw=Myanmar+2018+away+shirt&hash=item20110ab798%3Ag%3A1bMAAeSw32NqpAgX&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|137724868504|0",
+"image": "https://i.ebayimg.com/images/g/1bMAAeSw32NqpAgX/s-l1600.jpg",
+"sizes": [
+"XL"
+],
+"shipping": 2.94
 }
 }
 }
