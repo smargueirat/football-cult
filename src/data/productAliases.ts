@@ -10,13 +10,38 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-06: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "flamengo-retro-2022-home": "flamengo-retro-202223-home",
+  "guingamp-retro-202425-away": "guingamp-away-202627",
+  "acmilan-retro-199900-third": "acmilan-retro-199899-third",
+  "bologna-retro-2015-third": "bologna-retro-202425-third",
+  "honduras-retro-202122-away": "honduras-retro-2023-away",
+  "mexico-retro-2002-away": "mexico-retro-1998-away",
+  "inglaterra-retro-199798-away": "inglaterra-retro-1996-away",
+  "redstarfc-home-202526": "redstarfc-home-202627",
+  "corinthians-retro-202425-away": "corinthians-away-202526",
+  "australia-retro-201920-home": "australia-retro-2018-home",
+  "tigresuanl-retro-2017-home": "tigresuanl-retro-202021-home",
+  "suecia-retro-202324-away": "suecia-retro-202425-away",
+  "tigresuanl-retro-2024-third": "tigresuanl-retro-202425-third",
+  "asse-retro-2000-away": "asse-retro-200910-away",
+  "gales-retro-2018-away": "gales-retro-201819-away",
+  "porto-training-202526": "porto-training-202627",
+  "honduras-retro-2017-home": "honduras-retro-202122-home",
+  "girona-retro-202122-home": "girona-retro-202425-home",
+  "honduras-retro-2024-home": "honduras-retro-2023-home",
+  "acmilan-retro-201011-home": "acmilan-retro-201112-home",
+  "ucrania-retro-202425-away": "ucrania-retro-2024-away",
+  "lazio-retro-2010-third": "lazio-retro-201314-third",
+  "atleticomadrid-training-202526-kids": "atleticomadrid-training-kids",
   // 2026-12-05: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "inglaterra-retro-2004-away": "inglaterra-retro-2006-away",
   "turquia-retro-202425-home": "turquia-retro-2024-home",
   "nashvillesc-retro-2024-third": "nashvillesc-third-2025",
   "frankfurt-retro-2022-home": "frankfurt-retro-202324-home",
-  "honduras-retro-201920-home": "honduras-retro-2017-home",
+  "honduras-retro-201920-home": "honduras-retro-202122-home",
   "escocia-retro-2016-home": "escocia-retro-202021-home",
   "athleticbilbao-prematch-azul-202526": "athleticbilbao-prematch-202526",
   "celtavigo-training-202526": "celtavigo-training-202627",
@@ -296,7 +321,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "mexico-retro-202425-home": "mexico-retro-2024-home",
   "arsenal-retro-200102-away": "arsenal-retro-199901-away",
   "belgica-retro-2018-home": "belgica-retro-2017-home",
-  "tigresuanl-retro-201819-home": "tigresuanl-retro-2017-home",
+  "tigresuanl-retro-201819-home": "tigresuanl-retro-202021-home",
   "corinthians-goalkeeper-2025": "corinthians-goalkeeper-202627",
   "everton-retro-201415-third": "everton-retro-201213-third",
   "barcelona-training-202627": "barcelona-training-granate-202627",
@@ -670,7 +695,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "inglaterra-retro-2002-home": "inglaterra-retro-2000-home",
   "realmadrid-retro-199900-away": "realmadrid-retro-199697-away",
   "inglaterra-retro-2013-away": "inglaterra-retro-201415-away",
-  "monaco-retro-201819-home": "monaco-retro-201617-home",
+  "monaco-retro-201819-home": "monaco-retro-201920-home",
   "alemania-retro-202223-away": "alemania-retro-2022-away",
   "barcelona-retro-199899-away": "barcelona-retro-200203-away",
   "realmadrid-retro-200910-away": "realmadrid-retro-200809-away",
@@ -1982,7 +2007,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // que el de tiendas con doble grafía (2026-09-16), pero a nivel equipo.
   // Todo quedó bajo "asse"; "stetienne" se eliminó de TEAM_PATTERNS.
   "stetienne-home-202526": "asse-home-202627",
-  "stetienne-retro-2000-away": "asse-retro-2000-away",
+  "stetienne-retro-2000-away": "asse-retro-200910-away",
   "stetienne-retro-200910-home": "asse-retro-200910-home",
   "stetienne-retro-202223-home": "asse-retro-202223-home",
   "stetienne-retro-200910-away": "asse-retro-200910-away",
