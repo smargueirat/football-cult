@@ -1842,6 +1842,7 @@
 "francia-retro-2012-home",
 "francia-retro-201314-away",
 "francia-retro-2015-away",
+"francia-retro-201516-away",
 "francia-retro-2016-home",
 "francia-retro-201617-home",
 "francia-retro-2018-away",
@@ -2141,6 +2142,7 @@
 "heerenveen-retro-2006-away",
 "heidenheim-retro-2018-home",
 "heidenheim-retro-201819-home",
+"heidenheim-retro-202021-away",
 "heidenheim-retro-202223-home",
 "heidenheim-retro-202324-home",
 "heidenheim-retro-2024-home",
@@ -2158,6 +2160,7 @@
 "hellasverona-retro-2020-third",
 "hellasverona-retro-202021-home",
 "hellasverona-retro-202021-third",
+"hellasverona-retro-202223-home",
 "hellasverona-retro-202425-away",
 "hertaberlin-retro-200102-home",
 "hertaberlin-retro-200708-home",
@@ -2310,6 +2313,7 @@
 "inglaterra-retro-2016-home",
 "inglaterra-retro-201617-third",
 "inglaterra-retro-2018-away",
+"inglaterra-retro-201819-away",
 "inglaterra-retro-201819-home",
 "inglaterra-retro-201819-third",
 "inglaterra-retro-2019-away",
@@ -2527,6 +2531,7 @@
 "italia-retro-2016-home",
 "italia-retro-201617-away",
 "italia-retro-201718-third",
+"italia-retro-201920-third",
 "italia-retro-202021-away",
 "italia-retro-202021-home",
 "italia-retro-202122-away",
@@ -3342,6 +3347,7 @@
 "monterrey-retro-202425-home",
 "munich1860-retro-1995-home",
 "munich1860-retro-200001-home",
+"munich1860-retro-200708-home",
 "munich1860-retro-202223-away",
 "myanmar-retro-2018-away",
 "myanmar-retro-201819-home",
@@ -3482,6 +3488,7 @@
 "nigeria-retro-202425-away",
 "nigeria-retro-202425-home",
 "northeastunited-retro-202223-third",
+"northerncyprus-retro-2022-away",
 "noruega-retro-1988-away",
 "noruega-retro-1994-home",
 "noruega-retro-199495-home",
@@ -3732,6 +3739,7 @@
 "parmacalcio-retro-1996-home",
 "parmacalcio-retro-199900-away",
 "parmacalcio-retro-199900-home",
+"parmacalcio-retro-200102-away",
 "parmacalcio-retro-2002-home",
 "parmacalcio-retro-200203-away",
 "parmacalcio-retro-2004-home",
@@ -3739,6 +3747,8 @@
 "parmacalcio-retro-2006-home",
 "parmacalcio-retro-201213-home",
 "parmacalcio-retro-201819-home",
+"parmacalcio-retro-201920-home",
+"parmacalcio-retro-201920-third",
 "parmacalcio-retro-202021-away",
 "parmacalcio-retro-202021-third",
 "parmacalcio-retro-202122-away",
@@ -4978,7 +4988,9 @@
 "uruguay-retro-2016-home",
 "uruguay-retro-2019-home",
 "uruguay-retro-2021-away",
+"uruguay-retro-2021-home",
 "uruguay-retro-2022-away",
+"uruguay-retro-2022-home",
 "uruguay-retro-202223-away",
 "uruguay-retro-202324-home",
 "uruguay-retro-2024-away",
@@ -5029,6 +5041,7 @@
 "venezia-retro-201617-home",
 "venezia-retro-201920-home",
 "venezia-retro-202021-away",
+"venezia-retro-202021-home",
 "venezia-retro-202122-away",
 "venezia-retro-202122-home",
 "venezia-retro-202122-third",
@@ -5276,6 +5289,7 @@
 "youngboys-retro-2020-home",
 "youngboys-retro-202021-away",
 "youngboys-retro-202324-home",
+"zambia-retro-201819-away",
 "zambia-retro-202021-home"
 ],
 "picks": {
@@ -26202,6 +26216,66 @@
 "XL"
 ],
 "shipping": 2.94
+},
+"inglaterra-retro-201819-away": {
+"title": "Nike England 2018-2019 Away Football Shirt Red, Size Large",
+"price": 21.92,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/398080807362?_skw=England+2018+away+shirt&hash=item5caf7711c2%3Ag%3AFBwAAeSwrkdqNEzv&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|398080807362|0",
+"image": "https://i.ebayimg.com/images/g/FBwAAeSwrkdqNEzv/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 2.94
+},
+"northerncyprus-retro-2022-away": {
+"title": "Puma Northern Cyprus 2022 Away Football Shirt Jersey Size Large New & Authentic",
+"price": 31.9,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/377510555935?_skw=Northern+Cyprus+2022+away+shirt&hash=item57e561f11f%3Ag%3ADWIAAeSwXYxqr-k7&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|377510555935|0",
+"image": "https://i.ebayimg.com/images/g/DWIAAeSwXYxqr-k7/s-l1600.jpg",
+"sizes": [
+"L"
+],
+"shipping": 2.94
+},
+"parmacalcio-retro-201920-home": {
+"title": "Parma Calcio 2019/20 Home Shirt Errrea Medium BNWT",
+"price": 44.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/178079725330?_skw=Parma+Calcio+2019+home+shirt&hash=item297660f712%3Ag%3AHb4AAeSwbNFpNuIs&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|178079725330|0",
+"image": "https://i.ebayimg.com/images/g/Hb4AAeSwbNFpNuIs/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 2.94
+},
+"uruguay-retro-2022-home": {
+"title": "Uruguay 2022 Home Football Shirt Puma BNWT Medium M Mens 770284",
+"price": 35.0,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/188723603671?_skw=Uruguay+2022+home+shirt&hash=item2bf0cda8d7%3Ag%3AppwAAeSwU6VqbREl&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|188723603671|0",
+"image": "https://i.ebayimg.com/images/g/ppwAAeSwU6VqbREl/s-l1600.jpg",
+"sizes": [
+"M"
+],
+"shipping": 2.72
+},
+"venezia-retro-202021-home": {
+"title": "BNWT Venezia Home Football Shirt 2020/21. Mens XL.",
+"price": 92.22,
+"currency": "GBP",
+"link": "https://www.ebay.co.uk/itm/358879540334?_skw=Venezia+FC+2020+home+shirt&hash=item538ee3346e%3Ag%3AQ4sAAeSwZnFqY72h&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049",
+"item_id": "v1|358879540334|0",
+"image": "https://i.ebayimg.com/images/g/Q4sAAeSwZnFqY72h/s-l1600.jpg",
+"sizes": [
+"XL"
+],
+"shipping": 3.89
 }
 }
 }
