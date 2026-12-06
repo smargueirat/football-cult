@@ -16520,7 +16520,6 @@ const productsData = [
       { store: "FootStoreES", price: 91.39, shipping: 11.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46318026221&a=3013769&m=65912", title: "Camiseta de Portero Brasil Copa del Mundo 2026", inStock: true, sizes: ["M", "XL", "3XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fi%2Fq%2Fiq3335-369.jpg&feedId=89032&k=5f92dd35934abf9ba087034f0acca9f9e7abb475" },
       { store: "FootStoreFR", price: 90.12, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq3335-369-maillot-de-gardien-bresil-coupe-du-monde-2026-light-menta-black", title: "Maillot de gardien Brésil Coupe du Monde 2026", inStock: true, sizes: ["M", "XL", "3XL"], imageUrl: "https://cdn.blazimg.com/1800/product/i/q/iq3335-369.webp" },
       { store: "Subside Sports", price: 109.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46920769168&a=3013769&m=130968", title: "Nike Brazil Home Goalkeeper Shirt 2026", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/BrazilHGKSS2627_a.jpg?height=8000" },
-      { store: "eBay", price: 70.26, shipping: 10.54, currency: "USD", url: "https://www.ebay.com/itm/377360910402?_skw=Brazil+goalkeeper+soccer+jersey&hash=item57dc768842%3Ag%3A5GEAAeSw7EhqYDsp&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lJTvYXp%2FX3PPZJH%2FMFja5K39KjxO03hd4aEbpAXzaNzhAgVxiPqO1L1Tit4RhSJsRxGiRQAtoIH1D1xRmtm0cMondoyCjQPC1dyjz4VOJSfTmAyoKqjU3nGwHHa5Xgf%2FDWuYZDe2C2nWJhQCC07wx8OarT30Zf6BCV7tu78qk3Wga%2F495iktO%2BrGjBC80Zi6xyY3pjiRlKwYbxeJxmXoUyUwTZ8KGtuRaeHjoK45Qwy1VY%2B88K6DhNMeLXS3uJeG4xd25XClG2wKqsXGjqMPaE6VguNWUR9pdoPnNdpjs6dxATY5UPJM6ltM5oMHHu6WU%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Brazil CBF 2026 Goalkeeper Jersey Green Dri-FIT Men’s XL IB5267-302 BNWT", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/5GEAAeSw7EhqYDsp/s-l1600.jpg" },
     ],
   },
 {
@@ -17677,7 +17676,6 @@ const productsData = [
       { store: "FootStoreES", price: 55.24, shipping: 11.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44301926328&a=3013769&m=65912", title: "Camiseta de visitante para niño Inglaterra Coupe du monde 2026", inStock: true, sizes: ["8-10", "10-12", "12-13", "13-15"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_ib5197-624_01.webp&feedId=89032&k=93e21f4ddcbc8cee58456cbcf4d229ba2f69775c" },
       { store: "eBay ES", price: 70.02, shipping: 16.35, currency: "EUR", url: "https://www.ebay.es/itm/114736256136?_skw=England+away+soccer+jersey+kids+youth&hash=item1ab6d05488%3Ag%3AZSEAAOSwC2BgWAzd&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol visitante Nike juvenil unisex de la selección nacional de Inglaterra. Talla juvenil: grande", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/ZSEAAOSwC2BgWAzd/s-l1600.jpg" },
       { store: "Futbol Emotion", price: 46.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Finglaterra-segunda-equipacion-mundial-2026-nino-red", title: "Camiseta Nike Inglaterra Segunda Equipación Mundial 2026 Niño", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/323341/750/camiseta-nike-inglaterra-segunda-equipacion-mundial-2026-nino-red-1.jpg" },
-      { store: "eBay", price: 42.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/900138622847?_skw=England+away+soccer+jersey+kids+youth&hash=itemd194715f7f%3Ag%3AgAMAAeSw98prD5R0&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Youth Small England 2026 Aero Fit Match Away Soccer Jersey Red NWOT", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/gAMAAeSw98prD5R0/s-l1600.jpg" },
     ],
   },
 {
@@ -92083,6 +92081,34 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay", price: 44.44, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/237161992382?_skw=Zambia+away+soccer+jersey&hash=item3737f4d0be%3Ag%3AQG4AAeSwSqJq6qZ3&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2018/19 Zambia Away Jersey  Size Large Cu Brand African Copper Bullets NEW", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/QG4AAeSwSqJq6qZ3/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "uruguay-away-kids",
+    teamKey: "uruguay",
+    season: "2026",
+    typeKey: "away",
+    colorHex: "#75C6E8",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    brand: "nike",
+    offers: [
+      { store: "eBay", price: 83.99, shipping: 9.03, currency: "USD", url: "https://www.ebay.com/itm/227584502650?_skw=Uruguay+away+soccer+jersey+kids+youth&hash=item34fd17eb7a%3Ag%3A%7ENEAAeSwlHlq34z0&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike 2026 Uruguay Youth Stadium Away Soccer Jersey ProSoccer Apparel", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/~NEAAeSwlHlq34z0/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "uruguay-home-kids",
+    teamKey: "uruguay",
+    season: "2026",
+    typeKey: "home",
+    colorHex: "#75C6E8",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    brand: "nike",
+    offers: [
+      { store: "eBay", price: 83.99, shipping: 9.03, currency: "USD", url: "https://www.ebay.com/itm/227584241572?_skw=Uruguay+home+soccer+jersey+kids+youth&hash=item34fd13efa4%3Ag%3A5xgAAeSwfYdq30eF&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike 2026 Uruguay Youth Stadium Home Soccer Jersey ProSoccer Apparel", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/5xgAAeSwfYdq30eF/s-l1600.jpg" },
     ],
   },
 ];
