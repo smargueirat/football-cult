@@ -63,6 +63,7 @@ const SELLER_NOISE: RegExp[] = [
   /\bnew\s+with\s+tags?\b/gi,
   /\bwith\s+tags\s+on\b/gi,
   /\bcon\s+etiquetas\b/gi,
+  /\bnuov[ao]\s+con\s+(?:etichett[ae]|cartellino)\b/gi,
   /\b(?:fast|free|quick|express)\s+(?:domestic\s+)?shipping\b!*/gi,
   /\benv[ií]o\s+gratis\b/gi,
   /\b100\s*%\s*(?:original|authentic|genuine)\b/gi,

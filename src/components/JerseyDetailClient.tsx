@@ -123,11 +123,14 @@ export default function JerseyDetailClient({
   const [liveEbayCosts, setLiveEbayCosts] = useState<
     Record<string, { shipping: number; currency: string; importCharges: number | null } | null>
   >({});
+  // Anuncios de eBay que ya no existen (la API devuelve 404): se ocultan.
+  const [goneEbay, setGoneEbay] = useState<ReadonlySet<string>>(new Set());
   useEffect(() => {
     const ebayOffers = product.offers.filter((o) => isEbayStore(o.store));
     if (ebayOffers.length === 0) return;
     let cancelled = false;
     setLiveEbayCosts({});
+    setGoneEbay(new Set());
     ebayOffers.forEach(async (offer) => {
       try {
         const res = await fetch(
@@ -135,6 +138,7 @@ export default function JerseyDetailClient({
         );
         const data = await res.json();
         if (cancelled) return;
+        if (data.gone) setGoneEbay((prev) => new Set(prev).add(offer.url));
         setLiveEbayCosts((prev) => ({
           ...prev,
           // null = eBay no pudo calcularlo: el envío sigue desconocido.
@@ -170,8 +174,9 @@ export default function JerseyDetailClient({
     }
     // Las que envían al país van primero; dentro, precio total y, solo en
     // empate (±1 %), comisión (offerOrder.ts).
-    return { sortedOffers: rankOffers(product.offers, totalInEUR, (o) => offerShipsTo(o.store, countryCode), (o) => !shippingNotMeasured(o, countryCode)), totalInEUR };
-  }, [product.offers, liveEbayCosts, countryCode]);
+    const visible = goneEbay.size ? product.offers.filter((o) => !goneEbay.has(o.url)) : product.offers;
+    return { sortedOffers: rankOffers(visible, totalInEUR, (o) => offerShipsTo(o.store, countryCode), (o) => !shippingNotMeasured(o, countryCode)), totalInEUR };
+  }, [product.offers, liveEbayCosts, goneEbay, countryCode]);
 
   useEffect(() => {
     addRecentlyViewed(product.id);
@@ -431,7 +436,7 @@ export default function JerseyDetailClient({
     const noShipping = liveTotal == null && shippingUnknown(offer, countryCode);
     return (
       <div
-        key={offer.store}
+        key={offer.url}
         className={`vintage-card relative overflow-hidden rounded-2xl transition-opacity duration-300 ${
           isBest ? "border-[#B8923F]/70 ring-1 ring-[#C9A24B]/30" : ""
         }`}

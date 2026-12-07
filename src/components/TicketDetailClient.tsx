@@ -88,7 +88,7 @@ export default function TicketDetailClient({ ticket }: { ticket: TicketProduct }
           <div className="mt-3 flex flex-col gap-3">
             {sortedOffers.map((offer: TicketOffer, i) => (
               <div
-                key={offer.store}
+                key={offer.url}
                 className="glass-panel flex w-full items-center justify-between gap-3 rounded-xl border border-[#C9A24B]/25 p-4 text-left"
               >
                 <div>

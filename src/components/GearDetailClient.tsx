@@ -99,7 +99,7 @@ export default function GearDetailClient({
     const rowPrice = sp ? sp.price : offer.price;
     return (
       <div
-        key={offer.store}
+        key={offer.url}
         onClick={() => setSelectedOffer(offer)}
         className={`glass-panel relative flex w-full items-center justify-between gap-3 rounded-xl border p-4 text-left transition-colors ${
           hasDistinctPhotos ? "cursor-pointer" : ""

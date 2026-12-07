@@ -150,7 +150,12 @@ export async function GET(req: NextRequest) {
       // reales); esta además sobrevive a un reinicio del servidor.
       next: { revalidate: 86400 },
     });
-    if (!res.ok) {
+    if (res.status === 404) {
+      // Anuncio terminado o borrado: la ficha lo oculta en el momento, sin
+      // esperar a que la rotación nocturna (ebay_check_stale.py) llegue a él.
+      ttl = OK_TTL;
+      result = { status: 200, body: { shipping: null, importCharges: null, currency: null, gone: true } };
+    } else if (!res.ok) {
       result = { status: 502, body: { error: "ebay_error" } };
     } else {
       const data = await res.json();

@@ -20,6 +20,8 @@ const CASOS: [string, string][] = [
   ["New York City FC Home Jersey 2025/26", "New York City FC Home Jersey 2025/26"],
   // NO toca la temporada con guion ni la talla
   ["Napoli 2008 - 2009 Away Diadora size S/M", "Napoli 2008 - 2009 Away Diadora size S/M"],
+  // saca el "nuova con etichette" de eBay IT
+  ["Maglia calcio Inter 2026/27 nuova con etichette uomo XXL", "Maglia calcio Inter 2026/27 uomo XXL"],
   // si la limpieza se comería el título entero, se devuelve el original
   ["BNWT NWT", "BNWT NWT"],
 ];

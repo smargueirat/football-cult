@@ -36,9 +36,9 @@ const ENTRIES: GlossaryEntry[] = [
 
   // Tipo de camiseta (mismo vocabulario que TYPE_PATTERNS en extract.py).
   { pattern: /\bportero\b|\bgardien\b|\bgoalkeeper\b|\bgoleiro\b|\bportiere\b/gi, es: "Portero", en: "Goalkeeper", pt: "Goleiro", fr: "Gardien", it: "Portiere" },
-  { pattern: /\bentrenamiento\b|\btraining\b|\btreino\b/gi, es: "Entrenamiento", en: "Training", pt: "Treino", fr: "Entraînement", it: "Allenamento" },
+  { pattern: /\bentrenamiento\b|\btraining\b|\btreino\b|\ballenamento\b/gi, es: "Entrenamiento", en: "Training", pt: "Treino", fr: "Entraînement", it: "Allenamento" },
   { pattern: /\bdomicile\b|\btitular\b|\bhome\b/gi, es: "Primera Equipación", en: "Home", pt: "Titular", fr: "Domicile", it: "Casa" },
-  { pattern: /\bext[ée]rieur\b|\bvisitante\b|\baway\b/gi, es: "Segunda Equipación", en: "Away", pt: "Reserva", fr: "Extérieur", it: "Trasferta" },
+  { pattern: /\bext[ée]rieur\b|\bvisitante\b|\baway\b|\btrasferta\b/gi, es: "Segunda Equipación", en: "Away", pt: "Reserva", fr: "Extérieur", it: "Trasferta" },
   { pattern: /\btercer[ao]?\b(?! equipaci)|\bthird\b|\btroisi[eè]me\b|\bterceir[ao]\b/gi, es: "Tercera Equipación", en: "Third", pt: "Terceira", fr: "Troisième", it: "Terza" },
 
   // Jersey/camiseta como palabra en sí (JERSEY_RE). "camiseta" (ES) faltaba
@@ -48,12 +48,15 @@ const ENTRIES: GlossaryEntry[] = [
   { pattern: /\bmaillot\b|\bjersey\b|\bcamiseta\b|\bcamisola\b|\btrikot\b|\bshirt\b|\bmaglia\b|\bcamisa\b/gi, es: "Camiseta", en: "Jersey", pt: "Camisa", fr: "Maillot", it: "Maglia" },
 
   // Género.
-  { pattern: /\bhomme\b|\bhombre\b|\bmen'?s\b|\bmasculin[ao]\b/gi, es: "Hombre", en: "Men's", pt: "Masculina", fr: "Homme", it: "Uomo" },
-  { pattern: /\bfemme\b|\bmujer\b|\bwomen'?s\b|\bwoman'?s\b|\bfeminin[ao]\b|\bf[ée]minin\b|\bladies\b|\bdama\b/gi, es: "Mujer", en: "Women's", pt: "Feminina", fr: "Femme", it: "Donna" },
-  { pattern: /\bni[ñn][oa]s?\b|\bkids?\b|\bjunior\b|\benfant\b|\binfantil\b/gi, es: "Niño/a", en: "Kids", pt: "Infantil", fr: "Enfant", it: "Bambino" },
+  { pattern: /\bhomme\b|\bhombre\b|\bmen'?s\b|\bmasculin[ao]\b|\buomo\b/gi, es: "Hombre", en: "Men's", pt: "Masculina", fr: "Homme", it: "Uomo" },
+  { pattern: /\bfemme\b|\bmujer\b|\bwomen'?s\b|\bwoman'?s\b|\bfeminin[ao]\b|\bf[ée]minin\b|\bladies\b|\bdama\b|\bdonna\b/gi, es: "Mujer", en: "Women's", pt: "Feminina", fr: "Femme", it: "Donna" },
+  { pattern: /\bni[ñn][oa]s?\b|\bkids?\b|\bjunior\b|\benfant\b|\binfantil\b|\bbambin[oa]\b/gi, es: "Niño/a", en: "Kids", pt: "Infantil", fr: "Enfant", it: "Bambino" },
 
   // Otros términos comunes.
   { pattern: /\br[ée]plica\b|\breplique\b/gi, es: "Réplica", en: "Replica", pt: "Réplica", fr: "Réplique", it: "Replica" },
+  // Italiano de las tiendas de club (Como, Inter) y de eBay IT: quedaba suelto en títulos ya traducidos.
+  { pattern: /\bufficiale\b/gi, es: "Oficial", en: "Official", pt: "Oficial", fr: "Officiel", it: "Ufficiale" },
+  { pattern: /\bstagione\b/gi, es: "Temporada", en: "Season", pt: "Temporada", fr: "Saison", it: "Stagione" },
   { pattern: /\baut[ée]ntic[ao]\b|\bauthentic\b/gi, es: "Auténtica", en: "Authentic", pt: "Autêntica", fr: "Authentique", it: "Autentica" },
 ];
 
