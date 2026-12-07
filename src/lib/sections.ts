@@ -64,18 +64,15 @@ export const SECTION_PHOTOS: string[] = [
 // de la sesión "family photo" del lanzamiento 2023/24 (reemplazo
 // pedido explícitamente, la foto de Son Heung-Min no gustó)
 // (news.adidas.com/football/adidas-and-real-madrid-unveil-new-home-jersey-for-2023-24-season)
-// Botas: F50 SPARKFUSION (bota de fútbol femenino real), sin persona
-// -- foto de producto puro sobre un fondo de cielo/atardecer real en
-// gradiente (naranja/rosa/celeste), reflejo incluido. Se probaron 2
-// fotos CON persona (Messi, Bellingham) y las dos tenían el mismo
-// problema real: el jugador queda centrado en la foto original, casi
-// sin margen para sacarlo del degradé del texto -- lo poco que se veía
-// era cara tapada/opaca y fondo vacío, reportado dos veces por el
-// usuario con captura. Esta foto no tiene ese riesgo porque no depende
-// de dónde cae una persona: el fondo en sí ya es rico en color en todo
-// el ancho, y con object-position "50% 50%" la suela de la bota (con
-// sus colores) queda justo en el borde de la zona visible.
-// (news.adidas.com/football/adidas-launches-f50-sparkfusion---a-boot-built-by-and-for-women-s-football-players)
+// Botas: Lamine Yamal corriendo con las F50 Elite amarillas puestas,
+// campaña real "Choose a Side" (Predator vs F50, SS26), cuerpo entero
+// sobre fondo de estadio -- reemplaza a la F50 SPARKFUSION sin persona
+// en la rotación quincenal (2026-12-07). Messi y Bellingham se habían
+// rechazado acá porque el degradé del texto los tapaba (la foto iba
+// debajo del texto); desde 2026-10-26 la foto va al costado y no se
+// usaron fotos de ellos dos. Probado cover a 972x460 y 358x202: cabeza
+// con aire arriba y las dos botas enteras en las dos medidas
+// (news.adidas.com/football/adidas-challenges-players-to-choose-a-side--as-lamine-yamal-and-jude-bellingham-front-latest-predato/s/27064bd7-62bd-45b6-b1ed-82474fc69cdc)
 //
 // Todas las candidatas se probaron con un overlay que reproduce el
 // degradé real (mismo gradient CSS que el slide) sobre las dos medidas
@@ -90,7 +87,7 @@ export const HERO_PHOTOS: string[] = [
   "https://preview.thenewsmarket.com/Previews/ADID/StillAssets/1920x1080/705622_v2.jpg",
   "https://preview.thenewsmarket.com/Previews/ADID/StillAssets/1920x1080/647944_v2.jpg",
   "https://preview.thenewsmarket.com/Previews/ADID/StillAssets/1920x1080/644816.jpg",
-  "https://preview.thenewsmarket.com/Previews/ADID/StillAssets/1920x1080/696580.jpg",
+  "https://preview.thenewsmarket.com/Previews/ADID/StillAssets/1920x1080/711087_v2.jpg",
   SECTION_PHOTOS[6],
   SECTION_PHOTOS[7],
   SECTION_PHOTOS[8],
@@ -129,9 +126,9 @@ export const SECTION_HERO_FIT: ("cover" | "contain")[] = ["cover", "cover", "cov
 //   "50% 40%" baja la ventana visible lo suficiente para que se lea
 //   "Emirates Fly Better" y el escudo en el pecho, sin perder la
 //   cabeza del cuadro (probado a 0/10/20/30/40/50%).
-// - Botas: con "top" sólo entraba cielo, la bota quedaba fuera del
-//   recuadro por arriba -- "50% 50%" trae la suela de la bota justo al
-//   borde de la zona visible (probado top/30%/50%/70%/bottom).
+// - Botas (Yamal, 2026-12-07): "50% 50%" -- el jugador ocupa casi todo
+//   el alto; 55% ya le corta el pelo y con menos de 50% se pierden las
+//   suelas (probado 50/55/60% a 972x460 y 358x202).
 // Guantes/pelotas: sin efecto real con fit "contain" (object-position
 // sólo importa con "cover"), queda "center" como valor sin uso.
 // - Selecciones: "50% 10%" -- con "top" en escritorio sólo entraba
