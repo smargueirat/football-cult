@@ -16714,7 +16714,6 @@ const productsData = [
       { store: "AdidasMX", price: 999.0, shipping: 0.0, currency: "MXN", url: "https://www.awin1.com/pclick.php?p=44267889322&a=3013769&m=79918", title: "Jersey Visitante Italia 26", inStock: true, sizes: ["S"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F946cf4b72eb24d3ba83fbddcfe4ec3f0_9366%2FJersey_Visitante_Italia_26_Azul_KC8704_21_model.jpg&feedId=95013&k=59b29b4ecaad18682e000fc652d1afccc44d8e69" },
       { store: "AdidasCO", price: 189975.0, shipping: 0.0, currency: "COP", url: "https://www.awin1.com/pclick.php?p=44267882846&a=3013769&m=79924", title: "Camiseta Visitante Italia 26", inStock: false, sizes: ["XS", "S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F946cf4b72eb24d3ba83fbddcfe4ec3f0_9366%2FCamiseta_Visitante_Italia_26_Azul_KC8704_21_model.jpg&feedId=95017&k=60df42c605235d3dad5668091cada9a245e38222" },
       { store: "Subside Sports", price: 99.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46920769510&a=3013769&m=130968", title: "adidas Italy Away Shirt 2026", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/ItalyASS2627_a.jpg?height=8000" },
-      { store: "eBay IT", price: 60.01, shipping: 27.63, currency: "EUR", url: "https://www.ebay.it/itm/237180321110?_skw=Italy+away+soccer+jersey&hash=item37390c7d56%3Ag%3AovwAAeSwvnRq9reV&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Italia 26 Maglia Away Uomo Calcio KC8704 Taglia XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/ovwAAeSwvnRq9reV/s-l1600.jpg" },
     ],
   },
 {
@@ -68723,7 +68722,6 @@ const productsData = [
       { store: "eBay", price: 44.95, shipping: 9.95, currency: "USD", url: "https://www.ebay.com/itm/880114964125?_skw=Chelsea+home+soccer+jersey&hash=itemcceaf0969d%3Ag%3AG1kAAeSwXRNq9-Ry&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Chelsea 2026/27 home shirt in blue with yellow accents number 10 Palmer on", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/G1kAAeSwXRNq9-Ry/s-l1600.jpg" },
       { store: "ForumSport", price: 98.99, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44812897183&a=3013769&m=23805", title: "Nike chelsea 26/27 primera equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001091656-00-P-X-20260528114120.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODI2N3xpbWFnZS9qcGVnfGFEVXpMMmhqWXk4eE16YzVOREk0TmpneU9UVTVPQzl0WldScFlYTmZNVEF3TVRBNU1UWTFObDh3TUY5UVgxZ3RNakF5TmpBMU1qZ3hNVFF4TWpBdWFuQm58Y2Y5NWY2MTAwNjQzN2IyZTIzNTU1ZDVjY2ZlNWEyNTY1N2Q2ODE2ZmM0OTM1YTE4NzM0YWIyMzNkNGFhMmExYQ&feedId=58083&k=287e98bb8e54623a7febb14c115bf7418f99dd8d" },
       { store: "Subside Sports", price: 109.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46920769331&a=3013769&m=130968", title: "Nike Chelsea Home Shirt 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/ChelseaHSS2627_Spon_a.jpg?height=8000" },
-      { store: "eBay GB", price: 50.1, shipping: 2.96, currency: "GBP", url: "https://www.ebay.co.uk/itm/237227792628?_skw=Chelsea+home+soccer+jersey&hash=item373be0d8f4%3Ag%3AHD4AAeSwgqVq%7Ezg2&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kaypRZIhiIKFDkKqY1HqDoHBiSsyfd%2FMZIcxCr6olZC02H%2BZU%2BYNtgMY%2BRv3N%2FJe0jzzQ8Bonv1vMTGzRRQwhBCc5bp9lor6REzkJORHTFI9rNiXMXAzOG2hdVRmCBpy2SAWA%2BAKGQbs4WFIvAf1FhVRdhLZjB6NMhO2l7usFMOtbfJW2Ln4W%2BS28n2nVesRFCAE0zqPTzGI5ibyO8XP0s5%2BSAApyF%2FyUomEnhcf8WLZggZR533pNoFXChRCYLMsQUKBwCIZIxFXQ6jQmIR711Fu%2BeP%2FRW7RwH9%2Bx%2FHgZqA%2Bbf%2BydV%2FilNLjlVT7zGS0A%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Genuine Chelsea Home Shirt 26-27  Mens Large Brand New Authentic", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/HD4AAeSwgqVq~zg2/s-l1600.jpg" },
     ],
   },
 {
@@ -72347,7 +72345,6 @@ const productsData = [
       { store: "AdidasMX", price: 1699.0, shipping: 0.0, currency: "MXN", url: "https://www.awin1.com/pclick.php?p=44676815627&a=3013769&m=79918", title: "Jersey Local FC Bayern 26/27 Para Niños", inStock: true, sizes: ["7-8", "9-10", "11-12", "13-14", "15-16"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fa3d8247aec33406fa9a7c0d577b06bdc_9366%2FJersey_Local_FC_Bayern_26-27_para_Ninos_Rojo_JZ3098_20_01_model.jpg&feedId=95013&k=ed3c774ad254712f9e1900838ffbd0e1c3fcbef3" },
       { store: "AdidasCO", price: 319950.0, shipping: 0.0, currency: "COP", url: "https://www.awin1.com/pclick.php?p=44998966584&a=3013769&m=79924", title: "Camiseta Local FC Bayern 26/27 Niños", inStock: true, sizes: ["7-8", "9-10", "11-12", "13-14", "15-16"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fa3d8247aec33406fa9a7c0d577b06bdc_9366%2FCamiseta_Local_FC_Bayern_26-27_Ninos_Rojo_JZ3098_20_01_model.jpg&feedId=95017&k=4048273e74343f7db4c6204db89d8feb307d46c4" },
       { store: "eBay DE", price: 99.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/318638977474?_skw=Bayern+Munich+Heimtrikot+Kinder&hash=item4a305cf1c2%3Ag%3A3icAAeSwqZVp-GJL&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC BAYERN MÜNCHEN Kinder-Heimtrikot 2026/2027 Jersey Munich Heim-Trikot 26/27", inStock: false, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/3icAAeSwqZVp-GJL/s-l1600.jpg" },
-      { store: "eBay", price: 79.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/800429424902?_skw=Bayern+Munich+home+soccer+jersey+kids+youth&hash=itemba5d4fc106%3Ag%3AvgwAAeSwqNVqan5K&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas Bayern Munich 2026/27 Youth Home Jersey", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/vgwAAeSwqNVqan5K/s-l1600.jpg" },
     ],
   },
 {
@@ -75526,7 +75523,6 @@ const productsData = [
     offers: [
       { store: "Futbol Emotion", price: 63.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Freal-madrid-tercera-equipacion-2026-2027-nino-wild-pink", title: "Camiseta adidas Real Madrid Tercera Equipación 2026-2027 Niño", inStock: true, sizes: ["7-8", "9-10", "11-12", "13-14", "15-16"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332432/750/camiseta-adidas-real-madrid-tercera-equipacion-2026-2027-nino-wild-pink-1.jpg" },
       { store: "Futbol Emotion", price: 84.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Freal-madrid-tercera-equipacion-ml-2026-2027-nino-wild-pink", title: "Camiseta adidas Real Madrid Tercera Equipación M/L 2026-2027 Niño", inStock: true, sizes: ["7-8", "9-10", "11-12", "13-14", "15-16"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332433/750/camiseta-adidas-real-madrid-tercera-equipacion-ml-2026-2027-nino-wild-pink-1.jpg" },
-      { store: "eBay", price: 65.0, shipping: 15.0, currency: "USD", url: "https://www.ebay.com/itm/227545343933?_skw=Real+Madrid+third+soccer+jersey+kids+youth&hash=item34fac267bd%3Ag%3A1VIAAeSw-UZqvHPb&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7n1Z5DMN0naxo80cJrxNBAUjJuGgRAwrEnkC0z3V4oAeJk%2BBC49DtKdA8DwZzAlyofluWA%2Fdi61itIXvE4X2lRNNNQ9yEkdRyosFAq5s62jxDUI%2F3vsvwTjcMO51oOgeGLfeYH1HzVE5Yzkeww%2FG%2BwXLvRSgI0mao62VeiGqy3mbxcZqGwdLizqrFjvUOgvvwL93dNvxZ%2BjxSsKX%2FH2txB%2BIKykjzv2TKJGVFzJamBzuap1mm62IEO%2Bbl%2BLcq67NIh1bl5I60TAM%2FaN4Gm4HrYgXl5LVruwSFZMkdJPRpyCS2QkENfvD6oLJwaZyqCnIFy2V2N0Rayte9IZwV1VZ8T9&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Real Madrid CF 2026/27 Youth Third Jersey Pink Replica size 26 and 28", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/1VIAAeSw-UZqvHPb/s-l1600.jpg" },
     ],
   },
 {
@@ -91711,18 +91707,6 @@ const productsData = [
     ],
   },
 {
-    id: "chequia-retro-202324-home",
-    teamKey: "chequia",
-    season: "2023/24",
-    typeKey: "retro",
-    colorHex: "#D7141A",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay ES", price: 111.75, shipping: 12.29, currency: "EUR", url: "https://www.ebay.es/itm/860143069218?_skw=Czech+Republic+home+soccer+jersey&hash=itemc84485a822%3Ag%3A9L8AAeSw6xhq-Ene&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mXtiyGSZkMMnvpWZWmmtIF4c50M3T8X3TvcvpYuYFb7YlTZD784%2BBWiKB1Q6im9m6n%2Bzs6a%2B%2FYCgNindnxwHekV%2FQJgjP0e2%2BJF6KBosYy5jLI1tppcbnwxpOHu6bN%2BT8xy63UeMwwAXmmOTfo26rya5na4apROXUGdehT8rB03tp61%2B%2BO2HADbK%2FTTyaW2Bwmp2Op0qr3GGuH2f%2FHInfl1F6bkIOoN6CRxmbuC4MnKBzrHMg1p7SmzPXI5jBV3I3lCKD6LrGB57zoAHvNeyCw03qnNQ0idKwPhH7k2BYRRnykIlKZBJ4R--ZsbJen0e0%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta República Checa local camiseta de fútbol 2023 - 2024 roja Puma hombre talla M ig93", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/9L8AAeSw6xhq-Ene/s-l1600.jpg" },
-    ],
-  },
-{
     id: "arsenal-retro-201011-away",
     teamKey: "arsenal",
     season: "2010/11",
@@ -91909,18 +91893,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay DE", price: 64.23, shipping: 16.0, currency: "EUR", url: "https://www.ebay.de/itm/305080609885?_skw=Stoke+City+Ausw%C3%A4rtstrikot&hash=item470838ac5d%3Ag%3AYqsAAOSw1WZk4TFh&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Stoke City Adidas 2011-2012 Away Shirt Trikot - XXL - Brandneu!", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/YqsAAOSw1WZk4TFh/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "astonvilla-goalkeeper-202627",
-    teamKey: "astonvilla",
-    season: "2026/27",
-    typeKey: "goalkeeper",
-    colorHex: "#95BFE5",
-    colorHexSecondary: "#670E36",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay GB", price: 85.0, shipping: 2.95, currency: "GBP", url: "https://www.ebay.co.uk/itm/327359319127?_skw=Aston+Villa+goalkeeper+soccer+jersey&hash=item4c3822cc57%3Ag%3A0w0AAeSw50dq%7EJ04&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Aston Villa Football Shirt adidas Goalkeeper 2026-27 Mens Premier League", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/0w0AAeSw50dq~J04/s-l1600.jpg" },
     ],
   },
 {
