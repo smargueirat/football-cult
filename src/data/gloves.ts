@@ -133,15 +133,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["8", "8.5"],
       },
       {
-        store: "SportIsGoodFR",
-        price: 31.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjn5356-gants-de-gardien-adidas-predator-glove-luclem-white-black",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jn5356_luclem-white-black_1.webp",
-        sizes: ["8", "8.5"],
-      },
-      {
         store: "DeporteOutlet",
         price: 11.99,
         shipping: 8.0,
@@ -159,6 +150,51 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fcb20e186331e4f4f971fa26d4582130e_9366%2FGuantes_de_portero_Predator_Training_Verde_JN5356_21_model.jpg&feedId=92152&k=f6807b4d417d3626904b5f3a6125a01d25951f35",
         sizes: ["9", "10"],
       },
+      {
+        store: "SportIsGoodFR",
+        price: 31.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjn5356-gants-de-gardien-adidas-predator-glove-luclem-white-black",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jn5356_luclem-white-black_1.webp",
+        sizes: ["8", "8.5"],
+      },
+    ],
+  },
+  {
+    id: "adidas-guantes-de-portero-adidas-predator-league-blanco",
+    brand: "Adidas",
+    model: "Gants de gardien adidas Predator League - Blanc",
+    colour: "Blanc",
+    offers: [
+      {
+        store: "FootStoreFR",
+        price: 59.0,
+        priceMax: 64.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3820-gants-de-gardien-adidas-predator-league-white",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-jh3820-white-6aff6cc13d227-1.webp",
+        sizes: ["9", "10.5"],
+        sizePrices: [
+          { size: "9", price: 64.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3820-gants-de-gardien-adidas-predator-league-white" },
+          { size: "10.5", price: 59.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3820-gants-de-gardien-adidas-predator-league-white" },
+        ],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 59.0,
+        priceMax: 67.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3820-gants-de-gardien-adidas-predator-league-white",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-jh3820-white-6aff6cc13d227-1.webp",
+        sizes: ["9", "10.5"],
+        sizePrices: [
+          { size: "9", price: 67.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3820-gants-de-gardien-adidas-predator-league-white" },
+          { size: "10.5", price: 59.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3820-gants-de-gardien-adidas-predator-league-white" },
+        ],
+      },
     ],
   },
   {
@@ -174,7 +210,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq4027-gants-de-gardien-adidas-predator-trn-black-solred-syello",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_iq4027_1_hardware_photography_front_center_view_white.webp",
-        sizes: ["11"],
+        sizes: ["11", "12"],
       },
       {
         store: "SportIsGoodFR",
@@ -204,21 +240,12 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "AdidasMX",
-        price: 559.0,
+        price: 314.0,
         shipping: 0,
         currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=40357933198&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Ffa387625369146a691ba7d8c84784be0_9366%2FGuantes_de_Arquero_Copa_Club_Blanco_JH3789_01_00_standard_hover.jpg&feedId=95013&k=822353ec24ccef713d52d160daaf54b11e12ba16",
-        sizes: ["7.5", "8", "8.5", "9", "10", "10.5", "11"],
-      },
-      {
-        store: "AdidasCO",
-        price: 74975.0,
-        shipping: 0,
-        currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=45301496655&a=3013769&m=79924",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fbdb72d2ffa344089afab6e8c246fd944_9366%2FGuantes_de_Arquero_Copa_Club_Blanco_KE9731_21_model.jpg&feedId=95017&k=d721b177e40a1243478313f6dc36e637913b486a",
-        sizes: ["7", "8", "9", "10", "11"],
+        url: "https://www.awin1.com/pclick.php?p=45301501365&a=3013769&m=79918",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fbdb72d2ffa344089afab6e8c246fd944_9366%2FGuantes_de_Portero_COPA_Club_Blanco_KE9731_21_model.jpg&feedId=95013&k=92bded08ada7c16163e57fdd450d05e1cd8c02bf",
+        sizes: ["8", "9"],
       },
     ],
   },
@@ -252,7 +279,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44914391447&a=3013769&m=77008",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F601e287315aa403d91a12d890b113141_9366%2FGuante_de_portero_Predator_Pro_Beige_KV6524_21_model.jpg&feedId=92152&k=ef7d22d24200f7a1666a9789b243aa22a33040ad",
-        sizes: ["5", "5 1/2", "6", "7 1/2", "10 1/2", "11"],
+        sizes: ["5", "5 1/2", "7 1/2", "10 1/2", "11"],
       },
     ],
   },
@@ -392,12 +419,38 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F731b1621bbb64ede80a4f8b7a3e3117a_9366%2FGuantes_de_Arquero_Copa_Club_Blanco_IX3834_01_standard.jpg&feedId=95013&k=ea8fa42b590f07bb6900e02538e6218ecb4cb05c",
         sizes: ["5"],
       },
+      {
+        store: "AdidasCO",
+        price: 47985.0,
+        shipping: 0,
+        currency: "COP",
+        url: "https://www.awin1.com/pclick.php?p=47008544186&a=3013769&m=79924",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Ffa387625369146a691ba7d8c84784be0_9366%2FGuantes_de_Arquero_Copa_Club_Blanco_JH3789_01_00_standard_hover.jpg&feedId=95017&k=822353ec24ccef713d52d160daaf54b11e12ba16",
+        sizes: ["8", "9", "10", "11"],
+      },
+    ],
+  },
+  {
+    id: "adidas-guantes-de-arquero-adidas-copa-club-blanco-2",
+    brand: "Adidas",
+    model: "Guantes de Arquero adidas Copa Club - Blanco (KWA37)",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "AdidasMX",
+        price: 559.0,
+        shipping: 0,
+        currency: "MXN",
+        url: "https://www.awin1.com/pclick.php?p=40357933197&a=3013769&m=79918",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Ffa387625369146a691ba7d8c84784be0_9366%2FGuantes_de_Arquero_Copa_Club_Blanco_JH3789_01_00_standard_hover.jpg&feedId=95013&k=822353ec24ccef713d52d160daaf54b11e12ba16",
+        sizes: ["7", "7.5", "8", "9", "9.5", "10", "10.5", "11.5"],
+      },
     ],
   },
   {
     id: "adidas-gants-de-gardien-adidas-copa-club-blanc",
     brand: "Adidas",
-    model: "Guantes de Arquero adidas Copa Club - Blanco (KSZ21)",
+    model: "Guantes de Arquero adidas Copa Club - Blanco (E4932)",
     colour: "Blanco",
     offers: [
       {
@@ -411,12 +464,12 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "AdidasCO",
-        price: 47985.0,
+        price: 74975.0,
         shipping: 0,
         currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=47008544186&a=3013769&m=79924",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Ffa387625369146a691ba7d8c84784be0_9366%2FGuantes_de_Arquero_Copa_Club_Blanco_JH3789_01_00_standard_hover.jpg&feedId=95017&k=822353ec24ccef713d52d160daaf54b11e12ba16",
-        sizes: ["8", "9", "10", "11"],
+        url: "https://www.awin1.com/pclick.php?p=45301496655&a=3013769&m=79924",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fbdb72d2ffa344089afab6e8c246fd944_9366%2FGuantes_de_Arquero_Copa_Club_Blanco_KE9731_21_model.jpg&feedId=95017&k=d721b177e40a1243478313f6dc36e637913b486a",
+        sizes: ["7", "8", "9", "10", "11"],
       },
     ],
   },
@@ -525,7 +578,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 30.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877376280&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46890042154&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jn5355_1_hardware_photography_front_center_view_white.webp&feedId=119546&k=e920db3adb8e45a1a7ae4472bc91a76bd38d2b61",
         sizes: ["Talla 10", "Talla 9"],
       },
@@ -570,9 +623,9 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 130.0,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47038601191&a=3013769&m=77008",
+        url: "https://www.awin1.com/pclick.php?p=47038601192&a=3013769&m=77008",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F412082285b0343e18610ea912b782058_9366%2FGuantes_de_portero_adiPure_Pro_Blanco_IA7634_21_model.jpg&feedId=92152&k=34a3d6cfa01616996b396f229bd389009a12e66f",
-        sizes: ["5", "6", "7", "7 1/2", "8", "8 1/2", "9", "9 1/2", "10", "10 1/2", "11"],
+        sizes: ["6", "7", "7 1/2", "8", "8 1/2", "9", "9 1/2", "10", "10 1/2", "11"],
       },
     ],
   },
@@ -620,11 +673,26 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       {
         store: "FootStoreFR",
         price: 21.0,
+        priceMax: 23.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq4016-gants-de-gardien-adidas-copa-club-ivory-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/2/0/2025_09_adidas_iq4016_1_hardware_photography_front_center_view_white.webp",
-        sizes: ["8"],
+        sizes: ["8", "9", "10"],
+        sizePrices: [
+          { size: "8", price: 21.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq4016-gants-de-gardien-adidas-copa-club-ivory-black" },
+          { size: "9", price: 22.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq4016-gants-de-gardien-adidas-copa-club-ivory-black" },
+          { size: "10", price: 23.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq4016-gants-de-gardien-adidas-copa-club-ivory-black" },
+        ],
+      },
+      {
+        store: "AdidasMX",
+        price: 374.0,
+        shipping: 0,
+        currency: "MXN",
+        url: "https://www.awin1.com/pclick.php?p=43275496194&a=3013769&m=79918",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F39cf6b0606bf449daec6373bf71a3493_9366%2FGuantes_de_Arquero_Copa_Club_Beige_IQ4016_01_standard_hover.jpg&feedId=95013&k=b988dafde54233e9ca9a3bcd855c732e25157ad6",
+        sizes: ["7", "8", "9", "10"],
       },
       {
         store: "SportIsGoodFR",
@@ -634,15 +702,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fiq4016-gants-de-gardien-adidas-copa-club-ivory-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/2/0/2025_09_adidas_iq4016_1_hardware_photography_front_center_view_white.webp",
         sizes: ["8"],
-      },
-      {
-        store: "AdidasMX",
-        price: 374.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=38263309171&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F39cf6b0606bf449daec6373bf71a3493_9366%2FGuantes_de_Arquero_Copa_Club_Beige_IQ4016_01_standard_hover.jpg&feedId=95013&k=b988dafde54233e9ca9a3bcd855c732e25157ad6",
-        sizes: ["8", "9", "10"],
       },
     ],
   },
@@ -666,7 +725,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 23.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46878034827&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46890463502&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F2%2F0%2F2025_12_adidas_ka7804_1_hardware_photography_front_center_view_white.webp&feedId=119546&k=c05ba2afbb824dc7ca6bf70c06947b67f471f33b",
         sizes: ["Talla 11", "Talla 9"],
       },
@@ -680,15 +739,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["9", "11"],
       },
       {
-        store: "SportIsGoodFR",
-        price: 23.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fka7804-gants-de-gardien-adidas-copa-club-zeromt-black-lucred",
-        imageUrl: "https://cdn.blazimg.com/1800/product/2/0/2025_12_adidas_ka7804_1_hardware_photography_front_center_view_white.webp",
-        sizes: ["9", "11"],
-      },
-      {
         store: "AdidasCL",
         price: 13990.0,
         shipping: 0,
@@ -697,48 +747,41 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F5af2e5307ea542beb8cf7b9c091d0dcf_9366%2FGUANTES_DE_ARQUERO_COPA_CLUB_Blanco_KA7804_21_model.jpg&feedId=95016&k=ca76a01b95c5652c0976c14e027f2e6c8c7a3baf",
         sizes: ["8", "8.5", "9", "10", "11"],
       },
-    ],
-  },
-  {
-    id: "adidas-guantes-de-portero-adidas-copa-club-blanco-2",
-    brand: "Adidas",
-    model: "Guantes de Portero adidas Copa Club - Blanco",
-    colour: "Blanco",
-    offers: [
       {
-        store: "AdidasMX",
-        price: 314.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=45301501365&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fbdb72d2ffa344089afab6e8c246fd944_9366%2FGuantes_de_Portero_COPA_Club_Blanco_KE9731_21_model.jpg&feedId=95013&k=92bded08ada7c16163e57fdd450d05e1cd8c02bf",
-        sizes: ["8", "9"],
-      },
-    ],
-  },
-  {
-    id: "adidas-gants-de-gardien-adidas-copa-club-noir",
-    brand: "Adidas",
-    model: "Guantes DE Portero adidas Copa Club - Negro (UP061)",
-    colour: "Negro",
-    offers: [
-      {
-        store: "AdidasMX",
-        price: 314.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=44903088906&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9ec6c5c7a40044e99ce0b917a90c50b6_9366%2FGUANTES_DE_PORTERO_COPA_CLUB_Negro_KA7805_21_model.jpg&feedId=95013&k=4572fadbc74966a7d31c9ac09b54ef3ca4dc5c59",
-        sizes: ["8"],
+        store: "SportIsGoodFR",
+        price: 23.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fka7804-gants-de-gardien-adidas-copa-club-zeromt-black-lucred",
+        imageUrl: "https://cdn.blazimg.com/1800/product/2/0/2025_12_adidas_ka7804_1_hardware_photography_front_center_view_white.webp",
+        sizes: ["9", "11"],
       },
     ],
   },
   {
     id: "adidas-guantes-de-portero-adidas-copa-club-negro",
     brand: "Adidas",
-    model: "Guantes De Portero adidas Copa Club - Negro (KSZ21)",
+    model: "Guantes de portero adidas Copa Club - Negro",
     colour: "Negro",
     offers: [
+      {
+        store: "FootStoreES",
+        price: 20.0,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=44212475212&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F2%2F0%2F2025_09_adidas_iw6282_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=0dde9b7b1ab3790d535595bba5538eda4faa7157",
+        sizes: ["Talla 8"],
+      },
+      {
+        store: "SportIsGoodES",
+        price: 20.0,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46889978298&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F2%2F0%2F2025_09_adidas_iw6282_1_hardware_photography_front_center_view_white.webp&feedId=119546&k=0dde9b7b1ab3790d535595bba5538eda4faa7157",
+        sizes: ["Talla 8"],
+      },
       {
         store: "AdidasES",
         price: 23.0,
@@ -762,9 +805,9 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 83970.0,
         shipping: 0,
         currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=46343279921&a=3013769&m=79924",
+        url: "https://www.awin1.com/pclick.php?p=43650433436&a=3013769&m=79924",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fa3093371753c4a0b81746d8c78bf8768_9366%2FGuantes_de_portero_Copa_Club_Negro_JY0626_21_model.jpg&feedId=95017&k=779a68cc906944227517e3203e48781d09deee8d",
-        sizes: ["4", "6", "7"],
+        sizes: ["3", "6", "7"],
       },
     ],
   },
@@ -846,15 +889,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["7"],
       },
       {
-        store: "SportIsGoodFR",
-        price: 55.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fka7810-gants-de-gardien-adidas-copa-league-white-lucred-black",
-        imageUrl: "https://cdn.blazimg.com/1800/product/k/a/ka7810.webp",
-        sizes: ["7"],
-      },
-      {
         store: "AdidasMX",
         price: 999.0,
         shipping: 0,
@@ -862,6 +896,15 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=46390570342&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F2227933eb8e942d4a8c0b50051b51dc2_9366%2FGuantes_de_portero_COPA_LEAGUE_Blanco_KA7810_21_model.jpg&feedId=95013&k=afd2904ab6ccfa8784ba4662ac1db669e39ea199",
         sizes: ["7", "8", "9", "10", "11", "12"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 55.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fka7810-gants-de-gardien-adidas-copa-league-white-lucred-black",
+        imageUrl: "https://cdn.blazimg.com/1800/product/k/a/ka7810.webp",
+        sizes: ["7"],
       },
     ],
   },
@@ -894,7 +937,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 42.87,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376136&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376177&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112137-00-P-X-20260505160309.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODEyMXxpbWFnZS9qcGVnfGFEUTRMMmczWWk4eE16YzBORE0wTlRnME1UWTVOQzl0WldScFlYTmZNVEF3TVRFeE1qRXpOMTh3TUY5UVgxZ3RNakF5TmpBMU1EVXhOakF6TURrdWFuQm58ZGQ4YmNjN2M5MGRiM2MxMGNjZGNhNTVlZWFjN2IyZTQzYzAwYjFhNDY3MTUyMTExZDc4NzgyOWRiMjY5ZWJmMQ&feedId=58083&k=5aa31376478cd6a9184ffd73104667a23310bf4d",
         sizes: ["7", "9", "10", "11"],
       },
@@ -964,7 +1007,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
           { size: "7", price: 65.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7811-gants-de-gardien-adidas-copa-league-black-lucred-white" },
           { size: "7.5", price: 63.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7811-gants-de-gardien-adidas-copa-league-black-lucred-white" },
           { size: "8", price: 65.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7811-gants-de-gardien-adidas-copa-league-black-lucred-white" },
-          { size: "8.5", price: 65.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7811-gants-de-gardien-adidas-copa-league-black-lucred-white" },
+          { size: "8.5", price: 63.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7811-gants-de-gardien-adidas-copa-league-black-lucred-white" },
         ],
       },
       {
@@ -994,7 +1037,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 107.0,
-        priceMax: 112.0,
+        priceMax: 113.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529885413&a=3013769&m=65912",
@@ -1002,9 +1045,9 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["Talla 11", "Talla 7", "Talla 7.5", "Talla 8", "Talla 9", "Talla 9.5"],
         sizePrices: [
           { size: "Talla 11", price: 107.0, url: "https://www.awin1.com/pclick.php?p=42529885413&a=3013769&m=65912" },
-          { size: "Talla 7", price: 112.0, url: "https://www.awin1.com/pclick.php?p=42529885405&a=3013769&m=65912" },
+          { size: "Talla 7", price: 113.0, url: "https://www.awin1.com/pclick.php?p=42529885405&a=3013769&m=65912" },
           { size: "Talla 7.5", price: 112.0, url: "https://www.awin1.com/pclick.php?p=42529885406&a=3013769&m=65912" },
-          { size: "Talla 8", price: 112.0, url: "https://www.awin1.com/pclick.php?p=42529885407&a=3013769&m=65912" },
+          { size: "Talla 8", price: 113.0, url: "https://www.awin1.com/pclick.php?p=42529885407&a=3013769&m=65912" },
           { size: "Talla 9", price: 112.0, url: "https://www.awin1.com/pclick.php?p=42529885409&a=3013769&m=65912" },
           { size: "Talla 9.5", price: 112.0, url: "https://www.awin1.com/pclick.php?p=42529885410&a=3013769&m=65912" },
         ],
@@ -1012,7 +1055,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       {
         store: "SportIsGoodES",
         price: 107.0,
-        priceMax: 112.0,
+        priceMax: 113.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46889895353&a=3013769&m=65906",
@@ -1020,9 +1063,9 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["Talla 11", "Talla 7", "Talla 7.5", "Talla 8", "Talla 9", "Talla 9.5"],
         sizePrices: [
           { size: "Talla 11", price: 107.0, url: "https://www.awin1.com/pclick.php?p=46889895353&a=3013769&m=65906" },
-          { size: "Talla 7", price: 112.0, url: "https://www.awin1.com/pclick.php?p=46890371953&a=3013769&m=65906" },
+          { size: "Talla 7", price: 113.0, url: "https://www.awin1.com/pclick.php?p=46890371953&a=3013769&m=65906" },
           { size: "Talla 7.5", price: 112.0, url: "https://www.awin1.com/pclick.php?p=46890187950&a=3013769&m=65906" },
-          { size: "Talla 8", price: 112.0, url: "https://www.awin1.com/pclick.php?p=46890389030&a=3013769&m=65906" },
+          { size: "Talla 8", price: 113.0, url: "https://www.awin1.com/pclick.php?p=46890389030&a=3013769&m=65906" },
           { size: "Talla 9", price: 112.0, url: "https://www.awin1.com/pclick.php?p=46889900528&a=3013769&m=65906" },
           { size: "Talla 9.5", price: 112.0, url: "https://www.awin1.com/pclick.php?p=46890371952&a=3013769&m=65906" },
         ],
@@ -1085,7 +1128,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 120.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47011478825&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=47011469619&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F2%2F0%2F2025_09_adidas_iq4013_1_hardware_photography_front_center_view_white.webp&feedId=119546&k=eac4b5e38b03235d5cba6324df9b6119ebfa5c47",
         sizes: ["Talla 7", "Talla 9"],
       },
@@ -1317,7 +1360,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         priceMax: 118.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47011514291&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46878020082&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ka7802_1_hardware_photography_front_center_view_white.webp&feedId=119546&k=ff1b60ff909839ad43d23881dc34c8ba2cca98db",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 11.5", "Talla 7", "Talla 7.5", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
@@ -1336,22 +1379,22 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       {
         store: "FootStoreFR",
         price: 102.0,
-        priceMax: 111.0,
+        priceMax: 110.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7802-gants-de-gardien-adidas-copa-pro-black-lucred-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_ka7802_1_hardware_photography_front_center_view_white.webp",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11", "11.5"],
         sizePrices: [
-          { size: "7", price: 109.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7802-gants-de-gardien-adidas-copa-pro-black-lucred-white" },
+          { size: "7", price: 110.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7802-gants-de-gardien-adidas-copa-pro-black-lucred-white" },
           { size: "7.5", price: 110.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7802-gants-de-gardien-adidas-copa-pro-black-lucred-white" },
           { size: "8", price: 102.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7802-gants-de-gardien-adidas-copa-pro-black-lucred-white" },
           { size: "8.5", price: 102.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7802-gants-de-gardien-adidas-copa-pro-black-lucred-white" },
           { size: "9", price: 102.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7802-gants-de-gardien-adidas-copa-pro-black-lucred-white" },
           { size: "9.5", price: 102.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7802-gants-de-gardien-adidas-copa-pro-black-lucred-white" },
-          { size: "10", price: 109.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7802-gants-de-gardien-adidas-copa-pro-black-lucred-white" },
-          { size: "10.5", price: 109.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7802-gants-de-gardien-adidas-copa-pro-black-lucred-white" },
-          { size: "11", price: 111.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7802-gants-de-gardien-adidas-copa-pro-black-lucred-white" },
+          { size: "10", price: 110.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7802-gants-de-gardien-adidas-copa-pro-black-lucred-white" },
+          { size: "10.5", price: 110.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7802-gants-de-gardien-adidas-copa-pro-black-lucred-white" },
+          { size: "11", price: 110.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7802-gants-de-gardien-adidas-copa-pro-black-lucred-white" },
           { size: "11.5", price: 110.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka7802-gants-de-gardien-adidas-copa-pro-black-lucred-white" },
         ],
       },
@@ -1405,7 +1448,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 91.0,
+        price: 92.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjd8169-gants-de-gardien-adidas-copa-pro-better-scarlet-bright-red-silver-metallic",
@@ -1443,7 +1486,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 122.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46890005977&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46890005976&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fk%2Fu%2Fku7658.webp&feedId=119546&k=2123e48d698700cc15b3cc094547071041d78f48",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 7", "Talla 7.5", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
       },
@@ -1659,7 +1702,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 63.07,
+        price: 64.07,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46163925012&a=3013769&m=65912",
@@ -1668,7 +1711,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 63.07,
+        price: 64.07,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877211438&a=3013769&m=65906",
@@ -1677,19 +1720,10 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 62.57,
+        price: 64.07,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9718-gants-de-gardien-adidas-predator-blanc-noir-tursol",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-ke9718-blanc-noir-tursol-6aff643b86c06-1.webp",
-        sizes: ["8"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 62.57,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fke9718-gants-de-gardien-adidas-predator-blanc-noir-tursol",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-ke9718-blanc-noir-tursol-6aff643b86c06-1.webp",
         sizes: ["8"],
       },
@@ -1701,6 +1735,15 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=46317406566&a=3013769&m=77008",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F390ce83f21e9409196725c0afe970ed5_9366%2FGuante_de_portero_Predator_Competition_Blanco_KE9718_21_model.jpg&feedId=92152&k=2d8b846fd6134f58bc77b59843c48578feff12e9",
         sizes: ["8", "9", "10", "11"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 62.57,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fke9718-gants-de-gardien-adidas-predator-blanc-noir-tursol",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-ke9718-blanc-noir-tursol-6aff643b86c06-1.webp",
+        sizes: ["8"],
       },
     ],
   },
@@ -1733,7 +1776,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 29.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46367227258&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46367227241&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112610-00-P-X-20260331113936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODYxNXxpbWFnZS9qcGVnfGFEQXlMMmhsTmk4eE16WTNNVEU1TXpnM01ETTJOaTl0WldScFlYTmZNVEF3TVRFeE1qWXhNRjh3TUY5UVgxZ3RNakF5TmpBek16RXhNVE01TXpZdWFuQm58MTM2YWE1MTMxMjVhYmEzMzk2MWMzZDZhNThjZTkxNTA1MjQ0OWYyZjQ4ZGFhYWQyNTFlNjE2ZWEzMWQ4MTFjYQ&feedId=58083&k=09d3f6c04cab764694aa7831d439d2e1b82e979b",
         sizes: ["8", "9", "9.5", "10", "11"],
       },
@@ -1755,23 +1798,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         ],
       },
       {
-        store: "SportIsGoodFR",
-        price: 23.0,
-        priceMax: 30.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3806-gants-de-gardien-adidas-predator-white-white-luclem",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jh3806_1_hardware_photography_front_center_view_white.webp",
-        sizes: ["7", "8", "8.5", "9.5", "10.5"],
-        sizePrices: [
-          { size: "7", price: 30.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3806-gants-de-gardien-adidas-predator-white-white-luclem" },
-          { size: "8", price: 23.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3806-gants-de-gardien-adidas-predator-white-white-luclem" },
-          { size: "8.5", price: 30.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3806-gants-de-gardien-adidas-predator-white-white-luclem" },
-          { size: "9.5", price: 23.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3806-gants-de-gardien-adidas-predator-white-white-luclem" },
-          { size: "10.5", price: 23.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3806-gants-de-gardien-adidas-predator-white-white-luclem" },
-        ],
-      },
-      {
         store: "AdidasES",
         price: 35.0,
         shipping: 4.99,
@@ -1788,6 +1814,23 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=43947712033&a=3013769&m=79924",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F065892f221ea490d9c157e41e9eabfa6_9366%2FGUANTES_DE_ENTRENAMIENTO_PARA_PORTERO_PREDATOR_Blanco_JY6311_21_model.jpg&feedId=95017&k=e4d38b60f2501609213748084cae19d592daf43b",
         sizes: ["7", "8", "9", "10", "11"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 23.0,
+        priceMax: 30.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3806-gants-de-gardien-adidas-predator-white-white-luclem",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jh3806_1_hardware_photography_front_center_view_white.webp",
+        sizes: ["7", "8", "8.5", "9.5", "10.5"],
+        sizePrices: [
+          { size: "7", price: 30.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3806-gants-de-gardien-adidas-predator-white-white-luclem" },
+          { size: "8", price: 23.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3806-gants-de-gardien-adidas-predator-white-white-luclem" },
+          { size: "8.5", price: 30.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3806-gants-de-gardien-adidas-predator-white-white-luclem" },
+          { size: "9.5", price: 23.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3806-gants-de-gardien-adidas-predator-white-white-luclem" },
+          { size: "10.5", price: 23.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3806-gants-de-gardien-adidas-predator-white-white-luclem" },
+        ],
       },
     ],
   },
@@ -1914,7 +1957,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     ],
   },
   {
-    id: "adidas-guantes-de-portero-adidas-predator-league-blanco",
+    id: "adidas-guantes-de-portero-adidas-predator-league-blanco-2",
     brand: "Adidas",
     model: "Guantes de portero adidas Predator League - Blanco",
     colour: "Blanco",
@@ -1922,58 +1965,41 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 66.0,
-        priceMax: 70.0,
+        priceMax: 75.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529796805&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-jh3820-white-6aff6cc13d227-1.webp&feedId=89032&k=d7583b14db8d24b3856a4f94313c2c818b6e4cc0",
-        sizes: ["Talla 10.5", "Talla 9"],
+        sizes: ["Talla 10.5", "Talla 11.5", "Talla 9"],
         sizePrices: [
           { size: "Talla 10.5", price: 66.0, url: "https://www.awin1.com/pclick.php?p=42529796805&a=3013769&m=65912" },
+          { size: "Talla 11.5", price: 75.0, url: "https://www.awin1.com/pclick.php?p=45906301902&a=3013769&m=65912" },
           { size: "Talla 9", price: 70.0, url: "https://www.awin1.com/pclick.php?p=41840083974&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
         price: 66.0,
-        priceMax: 70.0,
+        priceMax: 75.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877299184&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-jh3820-white-6aff6cc13d227-1.webp&feedId=119546&k=d7583b14db8d24b3856a4f94313c2c818b6e4cc0",
-        sizes: ["Talla 10.5", "Talla 9"],
+        sizes: ["Talla 10.5", "Talla 11.5", "Talla 9"],
         sizePrices: [
           { size: "Talla 10.5", price: 66.0, url: "https://www.awin1.com/pclick.php?p=46877299184&a=3013769&m=65906" },
+          { size: "Talla 11.5", price: 75.0, url: "https://www.awin1.com/pclick.php?p=46877198987&a=3013769&m=65906" },
           { size: "Talla 9", price: 70.0, url: "https://www.awin1.com/pclick.php?p=46878050340&a=3013769&m=65906" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 59.0,
-        priceMax: 67.0,
+        price: 75.0,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3820-gants-de-gardien-adidas-predator-league-white",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-jh3820-white-6aff6cc13d227-1.webp",
-        sizes: ["9", "10.5"],
-        sizePrices: [
-          { size: "9", price: 67.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3820-gants-de-gardien-adidas-predator-league-white" },
-          { size: "10.5", price: 59.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3820-gants-de-gardien-adidas-predator-league-white" },
-        ],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 59.0,
-        priceMax: 67.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3820-gants-de-gardien-adidas-predator-league-white",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-jh3820-white-6aff6cc13d227-1.webp",
-        sizes: ["9", "10.5"],
-        sizePrices: [
-          { size: "9", price: 67.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3820-gants-de-gardien-adidas-predator-league-white" },
-          { size: "10.5", price: 59.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjh3820-gants-de-gardien-adidas-predator-league-white" },
-        ],
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fia0879-gants-de-gardien-adidas-predator-league-white",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_ia0879_1_hardware_photography_front_center_view_white-nw0324.webp",
+        sizes: ["11.5"],
       },
     ],
   },
@@ -1985,7 +2011,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.24,
+        price: 36.24,
         priceMax: 66.0,
         shipping: 11.99,
         currency: "EUR",
@@ -1997,18 +2023,18 @@ const minedGloveProductsChunk1: GloveProduct[] = [
           { size: "Talla 10.5", price: 66.0, url: "https://www.awin1.com/pclick.php?p=42529796796&a=3013769&m=65912" },
           { size: "Talla 11.5", price: 66.0, url: "https://www.awin1.com/pclick.php?p=42529796794&a=3013769&m=65912" },
           { size: "Talla 7", price: 55.0, url: "https://www.awin1.com/pclick.php?p=44914972107&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 35.24, url: "https://www.awin1.com/pclick.php?p=46391423025&a=3013769&m=65912" },
-          { size: "Talla 9", price: 35.24, url: "https://www.awin1.com/pclick.php?p=44914972109&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 35.24, url: "https://www.awin1.com/pclick.php?p=46391424075&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 36.24, url: "https://www.awin1.com/pclick.php?p=46391423025&a=3013769&m=65912" },
+          { size: "Talla 9", price: 36.24, url: "https://www.awin1.com/pclick.php?p=44914972109&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 36.24, url: "https://www.awin1.com/pclick.php?p=46391424075&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 36.15,
+        price: 37.15,
         priceMax: 66.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877961515&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46877333740&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jh3819_1_hardware_photography_front_center_view_white.webp&feedId=119546&k=7ac8bae3a7563466a16972cae5db7ce03b64f769",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11.5", "Talla 7", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
@@ -2016,14 +2042,14 @@ const minedGloveProductsChunk1: GloveProduct[] = [
           { size: "Talla 10.5", price: 66.0, url: "https://www.awin1.com/pclick.php?p=46878087676&a=3013769&m=65906" },
           { size: "Talla 11.5", price: 66.0, url: "https://www.awin1.com/pclick.php?p=46877850356&a=3013769&m=65906" },
           { size: "Talla 7", price: 55.0, url: "https://www.awin1.com/pclick.php?p=46878067906&a=3013769&m=65906" },
-          { size: "Talla 8.5", price: 36.15, url: "https://www.awin1.com/pclick.php?p=46877333740&a=3013769&m=65906" },
-          { size: "Talla 9", price: 36.15, url: "https://www.awin1.com/pclick.php?p=46877961515&a=3013769&m=65906" },
-          { size: "Talla 9.5", price: 36.15, url: "https://www.awin1.com/pclick.php?p=46877718783&a=3013769&m=65906" },
+          { size: "Talla 8.5", price: 37.15, url: "https://www.awin1.com/pclick.php?p=46877333740&a=3013769&m=65906" },
+          { size: "Talla 9", price: 37.15, url: "https://www.awin1.com/pclick.php?p=46877961515&a=3013769&m=65906" },
+          { size: "Talla 9.5", price: 37.15, url: "https://www.awin1.com/pclick.php?p=46877718783&a=3013769&m=65906" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 34.47,
+        price: 35.97,
         priceMax: 55.0,
         shipping: 7.99,
         currency: "EUR",
@@ -2032,9 +2058,9 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["7", "8.5", "9", "9.5", "10", "10.5", "11.5"],
         sizePrices: [
           { size: "7", price: 55.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3819-gants-de-gardien-adidas-predator-league-lucid-red" },
-          { size: "8.5", price: 34.47, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3819-gants-de-gardien-adidas-predator-league-lucid-red" },
-          { size: "9", price: 34.47, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3819-gants-de-gardien-adidas-predator-league-lucid-red" },
-          { size: "9.5", price: 34.47, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3819-gants-de-gardien-adidas-predator-league-lucid-red" },
+          { size: "8.5", price: 35.97, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3819-gants-de-gardien-adidas-predator-league-lucid-red" },
+          { size: "9", price: 35.97, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3819-gants-de-gardien-adidas-predator-league-lucid-red" },
+          { size: "9.5", price: 35.97, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3819-gants-de-gardien-adidas-predator-league-lucid-red" },
           { size: "10", price: 49.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3819-gants-de-gardien-adidas-predator-league-lucid-red" },
           { size: "10.5", price: 54.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3819-gants-de-gardien-adidas-predator-league-lucid-red" },
           { size: "11.5", price: 54.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjh3819-gants-de-gardien-adidas-predator-league-lucid-red" },
@@ -2070,7 +2096,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 52.0,
-        priceMax: 59.0,
+        priceMax: 57.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46163893812&a=3013769&m=65912",
@@ -2078,13 +2104,13 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["Talla 8.5", "Talla 9"],
         sizePrices: [
           { size: "Talla 8.5", price: 52.0, url: "https://www.awin1.com/pclick.php?p=46163893812&a=3013769&m=65912" },
-          { size: "Talla 9", price: 59.0, url: "https://www.awin1.com/pclick.php?p=46163928917&a=3013769&m=65912" },
+          { size: "Talla 9", price: 57.0, url: "https://www.awin1.com/pclick.php?p=46163928917&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
         price: 52.0,
-        priceMax: 59.0,
+        priceMax: 57.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47011488604&a=3013769&m=65906",
@@ -2092,7 +2118,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["Talla 8.5", "Talla 9"],
         sizePrices: [
           { size: "Talla 8.5", price: 52.0, url: "https://www.awin1.com/pclick.php?p=47011488604&a=3013769&m=65906" },
-          { size: "Talla 9", price: 59.0, url: "https://www.awin1.com/pclick.php?p=47011471374&a=3013769&m=65906" },
+          { size: "Talla 9", price: 57.0, url: "https://www.awin1.com/pclick.php?p=47011471374&a=3013769&m=65906" },
         ],
       },
       {
@@ -2110,6 +2136,15 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         ],
       },
       {
+        store: "AdidasES",
+        price: 65.0,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45304053931&a=3013769&m=77008",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fdead57e37a6045698793a8a7029714e8_9366%2FGuante_de_portero_Predator_Match_Fingersave_Blanco_KE9702_21_model.jpg&feedId=92152&k=52ffcba8d27c8daaa9905ef640b3c78d8155daf7",
+        sizes: ["7", "7 1/2", "8", "8 1/2", "9", "9 1/2", "10", "10 1/2", "11"],
+      },
+      {
         store: "SportIsGoodFR",
         price: 51.0,
         priceMax: 53.0,
@@ -2122,15 +2157,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
           { size: "8.5", price: 51.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fke9702-gants-de-gardien-adidas-predator-match-white-black-soltur" },
           { size: "9", price: 53.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fke9702-gants-de-gardien-adidas-predator-match-white-black-soltur" },
         ],
-      },
-      {
-        store: "AdidasES",
-        price: 65.0,
-        shipping: 0,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45304053931&a=3013769&m=77008",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fdead57e37a6045698793a8a7029714e8_9366%2FGuante_de_portero_Predator_Match_Fingersave_Blanco_KE9702_21_model.jpg&feedId=92152&k=52ffcba8d27c8daaa9905ef640b3c78d8155daf7",
-        sizes: ["7", "7 1/2", "8", "8 1/2", "9", "9 1/2", "10", "10 1/2", "11"],
       },
     ],
   },
@@ -2203,7 +2229,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 57.0,
+        price: 58.0,
         priceMax: 60.0,
         shipping: 11.99,
         currency: "EUR",
@@ -2212,23 +2238,23 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["Talla 10.5", "Talla 11.5", "Talla 9.5"],
         sizePrices: [
           { size: "Talla 10.5", price: 60.0, url: "https://www.awin1.com/pclick.php?p=42529885434&a=3013769&m=65912" },
-          { size: "Talla 11.5", price: 57.0, url: "https://www.awin1.com/pclick.php?p=42529885436&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 57.0, url: "https://www.awin1.com/pclick.php?p=42529885432&a=3013769&m=65912" },
+          { size: "Talla 11.5", price: 58.0, url: "https://www.awin1.com/pclick.php?p=42529885436&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 58.0, url: "https://www.awin1.com/pclick.php?p=42529885432&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 57.0,
+        price: 58.0,
         priceMax: 60.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46890397912&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46890026977&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jh3803_1_hardware_photography_front_center_view_white.webp&feedId=119546&k=93befd6f44ac6017d8b532a4d4b9bd42bbeb38a0",
         sizes: ["Talla 10.5", "Talla 11.5", "Talla 9.5"],
         sizePrices: [
           { size: "Talla 10.5", price: 60.0, url: "https://www.awin1.com/pclick.php?p=46890247001&a=3013769&m=65906" },
-          { size: "Talla 11.5", price: 57.0, url: "https://www.awin1.com/pclick.php?p=46890026977&a=3013769&m=65906" },
-          { size: "Talla 9.5", price: 57.0, url: "https://www.awin1.com/pclick.php?p=46890397912&a=3013769&m=65906" },
+          { size: "Talla 11.5", price: 58.0, url: "https://www.awin1.com/pclick.php?p=46890026977&a=3013769&m=65906" },
+          { size: "Talla 9.5", price: 58.0, url: "https://www.awin1.com/pclick.php?p=46890397912&a=3013769&m=65906" },
         ],
       },
       {
@@ -2413,7 +2439,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 105.0,
+        price: 102.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44200095085&a=3013769&m=65912",
@@ -2422,7 +2448,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 105.0,
+        price: 102.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877422489&a=3013769&m=65906",
@@ -2431,7 +2457,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 100.0,
+        price: 98.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjy6295-gants-de-gardien-adidas-predator-pro-white",
@@ -2457,7 +2483,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 118.0,
+        price: 119.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43984919585&a=3013769&m=65912",
@@ -2466,7 +2492,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 118.0,
+        price: 119.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877662880&a=3013769&m=65906",
@@ -2519,7 +2545,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 102.0,
+        price: 103.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjy6296-gants-de-gardien-adidas-predator-pro-ray-blue",
@@ -2628,16 +2654,16 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46089289871&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ke9697_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=156a6b1ac63335c26a2eff4280be5a4e5c1a30df",
-        sizes: ["Talla 10", "Talla 9", "Talla 9.5"],
+        sizes: ["Talla 9", "Talla 9.5"],
       },
       {
         store: "SportIsGoodES",
         price: 96.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877745687&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46877745686&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ke9697_1_hardware_photography_front_center_view_white.webp&feedId=119546&k=156a6b1ac63335c26a2eff4280be5a4e5c1a30df",
-        sizes: ["Talla 10", "Talla 9", "Talla 9.5"],
+        sizes: ["Talla 9", "Talla 9.5"],
       },
       {
         store: "FootStoreFR",
@@ -2646,7 +2672,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9697-gants-de-gardien-adidas-predator-pro-black-pulmin-silvmt",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_ke9697_1_hardware_photography_front_center_view_white.webp",
-        sizes: ["9", "9.5", "10"],
+        sizes: ["9", "9.5"],
       },
       {
         store: "SportIsGoodFR",
@@ -2667,8 +2693,8 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.74,
-        priceMax: 126.0,
+        price: 36.74,
+        priceMax: 127.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41843982319&a=3013769&m=65912",
@@ -2676,17 +2702,17 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["Talla 10", "Talla 11", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
           { size: "Talla 10", price: 116.0, url: "https://www.awin1.com/pclick.php?p=42529796812&a=3013769&m=65912" },
-          { size: "Talla 11", price: 116.0, url: "https://www.awin1.com/pclick.php?p=42529796810&a=3013769&m=65912" },
-          { size: "Talla 8", price: 121.0, url: "https://www.awin1.com/pclick.php?p=41843982320&a=3013769&m=65912" },
+          { size: "Talla 11", price: 117.0, url: "https://www.awin1.com/pclick.php?p=42529796810&a=3013769&m=65912" },
+          { size: "Talla 8", price: 123.0, url: "https://www.awin1.com/pclick.php?p=41843982320&a=3013769&m=65912" },
           { size: "Talla 8.5", price: 122.0, url: "https://www.awin1.com/pclick.php?p=42529796815&a=3013769&m=65912" },
-          { size: "Talla 9", price: 35.74, url: "https://www.awin1.com/pclick.php?p=41843982319&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 126.0, url: "https://www.awin1.com/pclick.php?p=42529796814&a=3013769&m=65912" },
+          { size: "Talla 9", price: 36.74, url: "https://www.awin1.com/pclick.php?p=41843982319&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 127.0, url: "https://www.awin1.com/pclick.php?p=42529796814&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 36.3,
-        priceMax: 126.0,
+        price: 37.3,
+        priceMax: 127.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877817654&a=3013769&m=65906",
@@ -2694,17 +2720,17 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["Talla 10", "Talla 11", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
           { size: "Talla 10", price: 116.0, url: "https://www.awin1.com/pclick.php?p=46889876199&a=3013769&m=65906" },
-          { size: "Talla 11", price: 116.0, url: "https://www.awin1.com/pclick.php?p=46890068020&a=3013769&m=65906" },
-          { size: "Talla 8", price: 121.0, url: "https://www.awin1.com/pclick.php?p=46890067193&a=3013769&m=65906" },
+          { size: "Talla 11", price: 117.0, url: "https://www.awin1.com/pclick.php?p=46890068020&a=3013769&m=65906" },
+          { size: "Talla 8", price: 123.0, url: "https://www.awin1.com/pclick.php?p=46890067193&a=3013769&m=65906" },
           { size: "Talla 8.5", price: 122.0, url: "https://www.awin1.com/pclick.php?p=46890151648&a=3013769&m=65906" },
-          { size: "Talla 9", price: 36.3, url: "https://www.awin1.com/pclick.php?p=46877817654&a=3013769&m=65906" },
-          { size: "Talla 9.5", price: 126.0, url: "https://www.awin1.com/pclick.php?p=46890026572&a=3013769&m=65906" },
+          { size: "Talla 9", price: 37.3, url: "https://www.awin1.com/pclick.php?p=46877817654&a=3013769&m=65906" },
+          { size: "Talla 9.5", price: 127.0, url: "https://www.awin1.com/pclick.php?p=46890026572&a=3013769&m=65906" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 35.34,
-        priceMax: 105.0,
+        price: 36.84,
+        priceMax: 103.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiw6276-gants-de-gardien-adidas-predator-pro-lucid-red",
@@ -2713,8 +2739,8 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizePrices: [
           { size: "8", price: 78.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiw6276-gants-de-gardien-adidas-predator-pro-lucid-red" },
           { size: "8.5", price: 78.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiw6276-gants-de-gardien-adidas-predator-pro-lucid-red" },
-          { size: "9", price: 35.34, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiw6276-gants-de-gardien-adidas-predator-pro-lucid-red" },
-          { size: "9.5", price: 105.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiw6276-gants-de-gardien-adidas-predator-pro-lucid-red" },
+          { size: "9", price: 36.84, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiw6276-gants-de-gardien-adidas-predator-pro-lucid-red" },
+          { size: "9.5", price: 103.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiw6276-gants-de-gardien-adidas-predator-pro-lucid-red" },
           { size: "10", price: 92.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiw6276-gants-de-gardien-adidas-predator-pro-lucid-red" },
           { size: "11", price: 78.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiw6276-gants-de-gardien-adidas-predator-pro-lucid-red" },
         ],
@@ -2776,7 +2802,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       {
         store: "FootStoreFR",
         price: 94.0,
-        priceMax: 138.0,
+        priceMax: 139.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9698-gants-de-gardien-adidas-predator-pro-soltur-black-white",
@@ -2784,8 +2810,17 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["10.5", "11"],
         sizePrices: [
           { size: "10.5", price: 94.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9698-gants-de-gardien-adidas-predator-pro-soltur-black-white" },
-          { size: "11", price: 138.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9698-gants-de-gardien-adidas-predator-pro-soltur-black-white" },
+          { size: "11", price: 139.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fke9698-gants-de-gardien-adidas-predator-pro-soltur-black-white" },
         ],
+      },
+      {
+        store: "AdidasES",
+        price: 140.0,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45241854484&a=3013769&m=77008",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3f890d4bb66c4feea2c700776b02c0f7_9366%2FGuantes_de_portero_Predator_Pro_Rosa_KE9698_21_model.jpg&feedId=92152&k=f8c78a03c39662841ec7f11fee41b3f6b8d26b92",
+        sizes: ["5", "5 1/2", "6", "7", "7 1/2", "8", "8 1/2", "9", "9 1/2", "10", "10 1/2"],
       },
       {
         store: "SportIsGoodFR",
@@ -2800,15 +2835,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
           { size: "10.5", price: 94.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fke9698-gants-de-gardien-adidas-predator-pro-soltur-black-white" },
           { size: "11", price: 138.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fke9698-gants-de-gardien-adidas-predator-pro-soltur-black-white" },
         ],
-      },
-      {
-        store: "AdidasES",
-        price: 140.0,
-        shipping: 0,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45241854484&a=3013769&m=77008",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3f890d4bb66c4feea2c700776b02c0f7_9366%2FGuantes_de_portero_Predator_Pro_Rosa_KE9698_21_model.jpg&feedId=92152&k=f8c78a03c39662841ec7f11fee41b3f6b8d26b92",
-        sizes: ["5", "5 1/2", "6", "7", "7 1/2", "8", "8 1/2", "9", "9 1/2", "10", "10 1/2"],
       },
     ],
   },
@@ -2832,7 +2858,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 32.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877713196&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46877455682&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jy6311_1_hardware_photography_front_center_view_white.webp&feedId=119546&k=b1980d18ad92d7b02a3d4eb5e723b2b64fda52a0",
         sizes: ["Talla 10", "Talla 8", "Talla 9"],
       },
@@ -2847,20 +2873,32 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 25.0,
+        priceMax: 27.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45906301903&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ia0874_1_hardware_photography_front_center_view_white-nw0324.webp&feedId=89032&k=6cd48a2f81bd02ef654c3aefe48dc6af5065fc78",
-        sizes: ["Talla 10.5", "Talla 11"],
+        sizes: ["Talla 10.5", "Talla 11", "Talla 9"],
+        sizePrices: [
+          { size: "Talla 10.5", price: 25.0, url: "https://www.awin1.com/pclick.php?p=45906301903&a=3013769&m=65912" },
+          { size: "Talla 11", price: 25.0, url: "https://www.awin1.com/pclick.php?p=46163921205&a=3013769&m=65912" },
+          { size: "Talla 9", price: 27.0, url: "https://www.awin1.com/pclick.php?p=46584823751&a=3013769&m=65912" },
+        ],
       },
       {
         store: "SportIsGoodES",
         price: 25.0,
+        priceMax: 27.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46878144843&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46878124038&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ia0874_1_hardware_photography_front_center_view_white-nw0324.webp&feedId=119546&k=6cd48a2f81bd02ef654c3aefe48dc6af5065fc78",
-        sizes: ["Talla 10.5", "Talla 11"],
+        sizes: ["Talla 10.5", "Talla 11", "Talla 9"],
+        sizePrices: [
+          { size: "Talla 10.5", price: 25.0, url: "https://www.awin1.com/pclick.php?p=46878144843&a=3013769&m=65906" },
+          { size: "Talla 11", price: 25.0, url: "https://www.awin1.com/pclick.php?p=46878124038&a=3013769&m=65906" },
+          { size: "Talla 9", price: 27.0, url: "https://www.awin1.com/pclick.php?p=46877346057&a=3013769&m=65906" },
+        ],
       },
       {
         store: "FootStoreFR",
@@ -2891,20 +2929,30 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 26.0,
+        priceMax: 27.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41332002453&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_iq4026_6_hardware_on_model_front_view_white.webp&feedId=89032&k=5cb5265cdbbaced23bd8371e61dcb60812c5a66c",
         sizes: ["Talla 8.5", "Talla 9.5"],
+        sizePrices: [
+          { size: "Talla 8.5", price: 26.0, url: "https://www.awin1.com/pclick.php?p=41332002453&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 27.0, url: "https://www.awin1.com/pclick.php?p=41332002455&a=3013769&m=65912" },
+        ],
       },
       {
         store: "SportIsGoodES",
         price: 26.0,
+        priceMax: 27.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877970606&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_iq4026_6_hardware_on_model_front_view_white.webp&feedId=119546&k=5cb5265cdbbaced23bd8371e61dcb60812c5a66c",
         sizes: ["Talla 8.5", "Talla 9.5"],
+        sizePrices: [
+          { size: "Talla 8.5", price: 26.0, url: "https://www.awin1.com/pclick.php?p=46877970606&a=3013769&m=65906" },
+          { size: "Talla 9.5", price: 27.0, url: "https://www.awin1.com/pclick.php?p=46878133625&a=3013769&m=65906" },
+        ],
       },
       {
         store: "FootStoreFR",
@@ -2990,7 +3038,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 33.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46905556407&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46877662474&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_hn5609_1_hardware_photography_standard_view_white.webp&feedId=119546&k=337270220e6110eed686ffcead10aa999b896a62",
         sizes: ["Talla 10", "Talla 4", "Talla 4.5", "Talla 5", "Talla 6", "Talla 9.5"],
       },
@@ -3022,7 +3070,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 54.0,
+        price: 53.0,
         priceMax: 60.0,
         shipping: 11.99,
         currency: "EUR",
@@ -3030,18 +3078,18 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_hn5612_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=b70b8ecd5f8453984a335acbfb4a70ea06c18c2d",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 7", "Talla 8", "Talla 9", "Talla 9.5"],
         sizePrices: [
-          { size: "Talla 10", price: 54.0, url: "https://www.awin1.com/pclick.php?p=44645282355&a=3013769&m=65912" },
-          { size: "Talla 10.5", price: 54.0, url: "https://www.awin1.com/pclick.php?p=42529356995&a=3013769&m=65912" },
+          { size: "Talla 10", price: 53.0, url: "https://www.awin1.com/pclick.php?p=44645282355&a=3013769&m=65912" },
+          { size: "Talla 10.5", price: 53.0, url: "https://www.awin1.com/pclick.php?p=42529356995&a=3013769&m=65912" },
           { size: "Talla 11", price: 60.0, url: "https://www.awin1.com/pclick.php?p=44992207148&a=3013769&m=65912" },
           { size: "Talla 7", price: 60.0, url: "https://www.awin1.com/pclick.php?p=45184717499&a=3013769&m=65912" },
           { size: "Talla 8", price: 60.0, url: "https://www.awin1.com/pclick.php?p=45184717500&a=3013769&m=65912" },
-          { size: "Talla 9", price: 54.0, url: "https://www.awin1.com/pclick.php?p=44645282354&a=3013769&m=65912" },
+          { size: "Talla 9", price: 53.0, url: "https://www.awin1.com/pclick.php?p=44645282354&a=3013769&m=65912" },
           { size: "Talla 9.5", price: 55.0, url: "https://www.awin1.com/pclick.php?p=41104840335&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 54.0,
+        price: 53.0,
         priceMax: 60.0,
         shipping: 11.99,
         currency: "EUR",
@@ -3049,12 +3097,12 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_hn5612_1_hardware_photography_front_center_view_white.webp&feedId=119546&k=b70b8ecd5f8453984a335acbfb4a70ea06c18c2d",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 7", "Talla 8", "Talla 9", "Talla 9.5"],
         sizePrices: [
-          { size: "Talla 10", price: 54.0, url: "https://www.awin1.com/pclick.php?p=46878162225&a=3013769&m=65906" },
-          { size: "Talla 10.5", price: 54.0, url: "https://www.awin1.com/pclick.php?p=46878144841&a=3013769&m=65906" },
+          { size: "Talla 10", price: 53.0, url: "https://www.awin1.com/pclick.php?p=46878162225&a=3013769&m=65906" },
+          { size: "Talla 10.5", price: 53.0, url: "https://www.awin1.com/pclick.php?p=46878144841&a=3013769&m=65906" },
           { size: "Talla 11", price: 60.0, url: "https://www.awin1.com/pclick.php?p=46877693201&a=3013769&m=65906" },
           { size: "Talla 7", price: 60.0, url: "https://www.awin1.com/pclick.php?p=46877505112&a=3013769&m=65906" },
           { size: "Talla 8", price: 60.0, url: "https://www.awin1.com/pclick.php?p=46877508466&a=3013769&m=65906" },
-          { size: "Talla 9", price: 54.0, url: "https://www.awin1.com/pclick.php?p=46878070280&a=3013769&m=65906" },
+          { size: "Talla 9", price: 53.0, url: "https://www.awin1.com/pclick.php?p=46878070280&a=3013769&m=65906" },
           { size: "Talla 9.5", price: 55.0, url: "https://www.awin1.com/pclick.php?p=46878170478&a=3013769&m=65906" },
         ],
       },
@@ -3107,7 +3155,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 49.0,
-        priceMax: 82.0,
+        priceMax: 79.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40255216159&a=3013769&m=65912",
@@ -3116,9 +3164,9 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizePrices: [
           { size: "Talla 10", price: 60.0, url: "https://www.awin1.com/pclick.php?p=41104838852&a=3013769&m=65912" },
           { size: "Talla 10.5", price: 60.0, url: "https://www.awin1.com/pclick.php?p=44645281997&a=3013769&m=65912" },
-          { size: "Talla 7.5", price: 82.0, url: "https://www.awin1.com/pclick.php?p=41104838848&a=3013769&m=65912" },
+          { size: "Talla 7.5", price: 79.0, url: "https://www.awin1.com/pclick.php?p=41104838848&a=3013769&m=65912" },
           { size: "Talla 8", price: 49.0, url: "https://www.awin1.com/pclick.php?p=40255216159&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 62.0, url: "https://www.awin1.com/pclick.php?p=41104838849&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 61.0, url: "https://www.awin1.com/pclick.php?p=41104838849&a=3013769&m=65912" },
           { size: "Talla 9", price: 60.0, url: "https://www.awin1.com/pclick.php?p=41104838850&a=3013769&m=65912" },
           { size: "Talla 9.5", price: 62.0, url: "https://www.awin1.com/pclick.php?p=41104838851&a=3013769&m=65912" },
         ],
@@ -3126,7 +3174,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       {
         store: "SportIsGoodES",
         price: 49.0,
-        priceMax: 82.0,
+        priceMax: 79.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46878043878&a=3013769&m=65906",
@@ -3135,9 +3183,9 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizePrices: [
           { size: "Talla 10", price: 60.0, url: "https://www.awin1.com/pclick.php?p=46878087800&a=3013769&m=65906" },
           { size: "Talla 10.5", price: 60.0, url: "https://www.awin1.com/pclick.php?p=46878153895&a=3013769&m=65906" },
-          { size: "Talla 7.5", price: 82.0, url: "https://www.awin1.com/pclick.php?p=46877656810&a=3013769&m=65906" },
+          { size: "Talla 7.5", price: 79.0, url: "https://www.awin1.com/pclick.php?p=46877656810&a=3013769&m=65906" },
           { size: "Talla 8", price: 49.0, url: "https://www.awin1.com/pclick.php?p=46878043878&a=3013769&m=65906" },
-          { size: "Talla 8.5", price: 62.0, url: "https://www.awin1.com/pclick.php?p=46878104233&a=3013769&m=65906" },
+          { size: "Talla 8.5", price: 61.0, url: "https://www.awin1.com/pclick.php?p=46878104233&a=3013769&m=65906" },
           { size: "Talla 9", price: 60.0, url: "https://www.awin1.com/pclick.php?p=46878089373&a=3013769&m=65906" },
           { size: "Talla 9.5", price: 62.0, url: "https://www.awin1.com/pclick.php?p=46878132468&a=3013769&m=65906" },
         ],
@@ -3147,13 +3195,13 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 60.89,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=36105045265&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=36105045266&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000920382-00-P-X-20230606105327.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzQ4OXxpbWFnZS9qcGVnfGFEUXdMMmhoT0M4eE1UUTFPRE0yTmpNM016a3hPQzl0WldScFlYTmZNVEF3TURreU1ETTRNbDh3TUY5UVgxZ3RNakF5TXpBMk1EWXhNRFV6TWpjdWFuQm58YTZmYWJiZTdmYjUzODBmOTc5ZWRlNGFmOTIzNGIxMDQxYWQyYzdjZTE5NzIyNThjYWZiZGQyYTMzODFmM2QyYw&feedId=58083&k=856e951a59d144587c0ead5fed6b62566cf6a6a4",
         sizes: ["8", "10"],
       },
       {
         store: "FootStoreFR",
-        price: 48.0,
+        price: 49.0,
         priceMax: 77.0,
         shipping: 7.99,
         currency: "EUR",
@@ -3162,7 +3210,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["7.5", "8", "8.5", "9", "9.5", "10", "10.5"],
         sizePrices: [
           { size: "7.5", price: 77.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhn5611-gants-de-gardien-adidas-tiro-pro-noir-blanc-iron" },
-          { size: "8", price: 48.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhn5611-gants-de-gardien-adidas-tiro-pro-noir-blanc-iron" },
+          { size: "8", price: 49.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhn5611-gants-de-gardien-adidas-tiro-pro-noir-blanc-iron" },
           { size: "8.5", price: 62.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhn5611-gants-de-gardien-adidas-tiro-pro-noir-blanc-iron" },
           { size: "9", price: 60.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhn5611-gants-de-gardien-adidas-tiro-pro-noir-blanc-iron" },
           { size: "9.5", price: 63.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhn5611-gants-de-gardien-adidas-tiro-pro-noir-blanc-iron" },
@@ -3298,20 +3346,34 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 30.0,
+        priceMax: 32.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44216759372&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ix3870_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=18a69f79e21bf8ec09fa620b494afce4c593474c",
-        sizes: ["Talla 10", "Talla 9", "Talla 9.5"],
+        sizes: ["Talla 10", "Talla 8", "Talla 9", "Talla 9.5"],
+        sizePrices: [
+          { size: "Talla 10", price: 30.0, url: "https://www.awin1.com/pclick.php?p=46391437769&a=3013769&m=65912" },
+          { size: "Talla 8", price: 32.0, url: "https://www.awin1.com/pclick.php?p=44212468383&a=3013769&m=65912" },
+          { size: "Talla 9", price: 30.0, url: "https://www.awin1.com/pclick.php?p=44216759372&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 30.0, url: "https://www.awin1.com/pclick.php?p=46391436771&a=3013769&m=65912" },
+        ],
       },
       {
         store: "SportIsGoodES",
         price: 30.0,
+        priceMax: 32.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877848210&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ix3870_1_hardware_photography_front_center_view_white.webp&feedId=119546&k=18a69f79e21bf8ec09fa620b494afce4c593474c",
-        sizes: ["Talla 10", "Talla 9", "Talla 9.5"],
+        sizes: ["Talla 10", "Talla 8", "Talla 9", "Talla 9.5"],
+        sizePrices: [
+          { size: "Talla 10", price: 30.0, url: "https://www.awin1.com/pclick.php?p=46878151904&a=3013769&m=65906" },
+          { size: "Talla 8", price: 32.0, url: "https://www.awin1.com/pclick.php?p=46877541826&a=3013769&m=65906" },
+          { size: "Talla 9", price: 30.0, url: "https://www.awin1.com/pclick.php?p=46877848210&a=3013769&m=65906" },
+          { size: "Talla 9.5", price: 30.0, url: "https://www.awin1.com/pclick.php?p=46878043856&a=3013769&m=65906" },
+        ],
       },
       {
         store: "FootStoreFR",
@@ -3334,58 +3396,11 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     ],
   },
   {
-    id: "adidas-guantes-de-portero-de-entrenamiento-predator-negro",
+    id: "adidas-guantes-de-entrenamiento-para-portero-adidas-predator-negro",
     brand: "Adidas",
     model: "Guantes de portero de entrenamiento adidas Predator - Negro",
     colour: "Negro",
     offers: [
-      {
-        store: "FootStoreES",
-        price: 28.0,
-        priceMax: 30.0,
-        shipping: 11.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42529796824&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fm%2Fjm6827.webp&feedId=89032&k=3c75a30e2f408953028153e162160a14cff91307",
-        sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 11.5", "Talla 8", "Talla 8.5", "Talla 9.5"],
-        sizePrices: [
-          { size: "Talla 10", price: 28.0, url: "https://www.awin1.com/pclick.php?p=42529796824&a=3013769&m=65912" },
-          { size: "Talla 10.5", price: 28.0, url: "https://www.awin1.com/pclick.php?p=42529796833&a=3013769&m=65912" },
-          { size: "Talla 11", price: 28.0, url: "https://www.awin1.com/pclick.php?p=42529796831&a=3013769&m=65912" },
-          { size: "Talla 11.5", price: 29.0, url: "https://www.awin1.com/pclick.php?p=42529796832&a=3013769&m=65912" },
-          { size: "Talla 8", price: 28.0, url: "https://www.awin1.com/pclick.php?p=41840083980&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 28.0, url: "https://www.awin1.com/pclick.php?p=42529796827&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 30.0, url: "https://www.awin1.com/pclick.php?p=42529796826&a=3013769&m=65912" },
-        ],
-      },
-      {
-        store: "SportIsGoodES",
-        price: 28.0,
-        priceMax: 30.0,
-        shipping: 11.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46890462906&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fm%2Fjm6827.webp&feedId=119546&k=3c75a30e2f408953028153e162160a14cff91307",
-        sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 11.5", "Talla 8", "Talla 8.5", "Talla 9.5"],
-        sizePrices: [
-          { size: "Talla 10", price: 28.0, url: "https://www.awin1.com/pclick.php?p=46890462906&a=3013769&m=65906" },
-          { size: "Talla 10.5", price: 28.0, url: "https://www.awin1.com/pclick.php?p=46889914649&a=3013769&m=65906" },
-          { size: "Talla 11", price: 28.0, url: "https://www.awin1.com/pclick.php?p=46890245318&a=3013769&m=65906" },
-          { size: "Talla 11.5", price: 29.0, url: "https://www.awin1.com/pclick.php?p=46890440104&a=3013769&m=65906" },
-          { size: "Talla 8", price: 28.0, url: "https://www.awin1.com/pclick.php?p=46890322248&a=3013769&m=65906" },
-          { size: "Talla 8.5", price: 28.0, url: "https://www.awin1.com/pclick.php?p=46890140325&a=3013769&m=65906" },
-          { size: "Talla 9.5", price: 30.0, url: "https://www.awin1.com/pclick.php?p=46890227244&a=3013769&m=65906" },
-        ],
-      },
-      {
-        store: "AdidasES",
-        price: 30.0,
-        shipping: 4.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44701250418&a=3013769&m=77008",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F78f6f79596424947b9dfb2aaed1275a5_9366%2FGUANTES_DE_PORTERO_DE_ENTRENAMIENTO_PREDATOR_Negro_KA7787_21_model.jpg&feedId=92152&k=b37da049c8dd1c4d2b388aa06a44b7b7921b975b",
-        sizes: ["7", "7 1/2", "8", "8 1/2", "9", "10", "10 1/2", "11 1/2", "12"],
-      },
       {
         store: "FootStoreFR",
         price: 21.0,
@@ -3424,6 +3439,62 @@ const minedGloveProductsChunk1: GloveProduct[] = [
           { size: "11.5", price: 25.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjm6827-gants-de-gardien-d-entrainement-adidas-predator-black" },
         ],
       },
+      {
+        store: "FootStoreES",
+        price: 29.0,
+        priceMax: 30.0,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=42529796824&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fm%2Fjm6827.webp&feedId=89032&k=3c75a30e2f408953028153e162160a14cff91307",
+        sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 11.5", "Talla 8", "Talla 8.5", "Talla 9.5"],
+        sizePrices: [
+          { size: "Talla 10", price: 29.0, url: "https://www.awin1.com/pclick.php?p=42529796824&a=3013769&m=65912" },
+          { size: "Talla 10.5", price: 29.0, url: "https://www.awin1.com/pclick.php?p=42529796833&a=3013769&m=65912" },
+          { size: "Talla 11", price: 29.0, url: "https://www.awin1.com/pclick.php?p=42529796831&a=3013769&m=65912" },
+          { size: "Talla 11.5", price: 29.0, url: "https://www.awin1.com/pclick.php?p=42529796832&a=3013769&m=65912" },
+          { size: "Talla 8", price: 29.0, url: "https://www.awin1.com/pclick.php?p=41840083980&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 29.0, url: "https://www.awin1.com/pclick.php?p=42529796827&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 30.0, url: "https://www.awin1.com/pclick.php?p=42529796826&a=3013769&m=65912" },
+        ],
+      },
+      {
+        store: "SportIsGoodES",
+        price: 29.0,
+        priceMax: 30.0,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46890440104&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fm%2Fjm6827.webp&feedId=119546&k=3c75a30e2f408953028153e162160a14cff91307",
+        sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 11.5", "Talla 8", "Talla 8.5", "Talla 9.5"],
+        sizePrices: [
+          { size: "Talla 10", price: 29.0, url: "https://www.awin1.com/pclick.php?p=46890462906&a=3013769&m=65906" },
+          { size: "Talla 10.5", price: 29.0, url: "https://www.awin1.com/pclick.php?p=46889914649&a=3013769&m=65906" },
+          { size: "Talla 11", price: 29.0, url: "https://www.awin1.com/pclick.php?p=46890245318&a=3013769&m=65906" },
+          { size: "Talla 11.5", price: 29.0, url: "https://www.awin1.com/pclick.php?p=46890440104&a=3013769&m=65906" },
+          { size: "Talla 8", price: 29.0, url: "https://www.awin1.com/pclick.php?p=46890322248&a=3013769&m=65906" },
+          { size: "Talla 8.5", price: 29.0, url: "https://www.awin1.com/pclick.php?p=46890140325&a=3013769&m=65906" },
+          { size: "Talla 9.5", price: 30.0, url: "https://www.awin1.com/pclick.php?p=46890227244&a=3013769&m=65906" },
+        ],
+      },
+      {
+        store: "AdidasES",
+        price: 30.0,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=44701250418&a=3013769&m=77008",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F78f6f79596424947b9dfb2aaed1275a5_9366%2FGUANTES_DE_PORTERO_DE_ENTRENAMIENTO_PREDATOR_Negro_KA7787_21_model.jpg&feedId=92152&k=b37da049c8dd1c4d2b388aa06a44b7b7921b975b",
+        sizes: ["7", "7 1/2", "8", "8 1/2", "9", "10", "10 1/2", "11 1/2", "12"],
+      },
+      {
+        store: "AdidasCO",
+        price: 107970.0,
+        shipping: 0,
+        currency: "COP",
+        url: "https://www.awin1.com/pclick.php?p=46356424980&a=3013769&m=79924",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F78f6f79596424947b9dfb2aaed1275a5_9366%2FGUANTES_DE_ENTRENAMIENTO_PARA_PORTERO_PREDATOR_Negro_KA7787_21_model.jpg&feedId=95017&k=83fbce8ee1ee58744ff7180dc5633e7f09aa6efb",
+        sizes: ["8", "10"],
+      },
     ],
   },
   {
@@ -3434,21 +3505,21 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.23,
-        priceMax: 21.94,
+        price: 22.23,
+        priceMax: 22.94,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46163928923&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_kr4600_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=619043cec3a7dbd2ee3780895efd0429221ce774",
         sizes: ["S", "L"],
         sizePrices: [
-          { size: "S", price: 21.94, url: "https://www.awin1.com/pclick.php?p=46163958029&a=3013769&m=65912" },
-          { size: "L", price: 21.23, url: "https://www.awin1.com/pclick.php?p=46163928923&a=3013769&m=65912" },
+          { size: "S", price: 22.94, url: "https://www.awin1.com/pclick.php?p=46163958029&a=3013769&m=65912" },
+          { size: "L", price: 22.23, url: "https://www.awin1.com/pclick.php?p=46163928923&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 21.94,
+        price: 22.94,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47011517740&a=3013769&m=65906",
@@ -3457,16 +3528,16 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 21.42,
-        priceMax: 21.77,
+        price: 22.92,
+        priceMax: 23.27,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fkr4600-gants-de-gardien-domicile-juventus-turin-fieldplayer-black-white-drfogo",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_kr4600_1_hardware_photography_front_center_view_white.webp",
         sizes: ["S", "L"],
         sizePrices: [
-          { size: "S", price: 21.77, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fkr4600-gants-de-gardien-domicile-juventus-turin-fieldplayer-black-white-drfogo" },
-          { size: "L", price: 21.42, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fkr4600-gants-de-gardien-domicile-juventus-turin-fieldplayer-black-white-drfogo" },
+          { size: "S", price: 23.27, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fkr4600-gants-de-gardien-domicile-juventus-turin-fieldplayer-black-white-drfogo" },
+          { size: "L", price: 22.92, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fkr4600-gants-de-gardien-domicile-juventus-turin-fieldplayer-black-white-drfogo" },
         ],
       },
       {
@@ -3493,7 +3564,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.94,
+        price: 22.94,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46163946295&a=3013769&m=65912",
@@ -3502,7 +3573,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 21.77,
+        price: 23.27,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjv5901-gants-de-gardien-manchester-united-2025-26-black-mufred",
@@ -3593,7 +3664,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         priceMax: 70.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46890238203&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46889945296&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-jn5369-sigcor-white-lucblu-6aff6117d707f-1.webp&feedId=119546&k=117c4a0c18cc7bc8f7888f3ffc1202402198878d",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 11.5", "Talla 9.5"],
         sizePrices: [
@@ -3607,7 +3678,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       {
         store: "FootStoreFR",
         price: 43.0,
-        priceMax: 67.0,
+        priceMax: 64.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjn5369-gants-de-gardien-de-but-sans-protege-doigts-adidas-predator-lge-sigcor-white-lucblu",
@@ -3615,7 +3686,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["9.5", "10", "10.5", "11", "11.5"],
         sizePrices: [
           { size: "9.5", price: 56.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjn5369-gants-de-gardien-de-but-sans-protege-doigts-adidas-predator-lge-sigcor-white-lucblu" },
-          { size: "10", price: 67.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjn5369-gants-de-gardien-de-but-sans-protege-doigts-adidas-predator-lge-sigcor-white-lucblu" },
+          { size: "10", price: 64.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjn5369-gants-de-gardien-de-but-sans-protege-doigts-adidas-predator-lge-sigcor-white-lucblu" },
           { size: "10.5", price: 56.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjn5369-gants-de-gardien-de-but-sans-protege-doigts-adidas-predator-lge-sigcor-white-lucblu" },
           { size: "11", price: 56.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjn5369-gants-de-gardien-de-but-sans-protege-doigts-adidas-predator-lge-sigcor-white-lucblu" },
           { size: "11.5", price: 43.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjn5369-gants-de-gardien-de-but-sans-protege-doigts-adidas-predator-lge-sigcor-white-lucblu" },
@@ -3806,7 +3877,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.22,
+        price: 16.22,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44507730020&a=3013769&m=65912",
@@ -3815,7 +3886,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 15.1,
+        price: 16.6,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F45kh-ybl-gants-de-gardien-avento-pro-ultimate-fluorescent-yellow-black",
@@ -3841,7 +3912,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.22,
+        price: 16.22,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44507730024&a=3013769&m=65912",
@@ -3850,7 +3921,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 15.1,
+        price: 16.6,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F45kh-rbw-gants-de-gardien-avento-pro-ultimate-red-black",
@@ -3876,7 +3947,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 36.7,
+        price: 37.7,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44719157569&a=3013769&m=65912",
@@ -3885,7 +3956,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 36.42,
+        price: 37.92,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff20493-gants-de-gardien-derbystar-mamba-gris-blanc-orange",
@@ -3911,32 +3982,32 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 30.85,
-        priceMax: 33.99,
+        price: 31.85,
+        priceMax: 34.99,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529857861&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fd%2Fe%2Fderbystar_f20390_black-green_1.webp&feedId=89032&k=5507512554974fcc77add1fc253531ef0b4f2bec",
         sizes: ["Talla 11", "Talla 12", "Talla 7"],
         sizePrices: [
-          { size: "Talla 11", price: 33.99, url: "https://www.awin1.com/pclick.php?p=46255332046&a=3013769&m=65912" },
-          { size: "Talla 12", price: 33.99, url: "https://www.awin1.com/pclick.php?p=45242362936&a=3013769&m=65912" },
-          { size: "Talla 7", price: 30.85, url: "https://www.awin1.com/pclick.php?p=42529857861&a=3013769&m=65912" },
+          { size: "Talla 11", price: 34.99, url: "https://www.awin1.com/pclick.php?p=46255332046&a=3013769&m=65912" },
+          { size: "Talla 12", price: 34.99, url: "https://www.awin1.com/pclick.php?p=45242362936&a=3013769&m=65912" },
+          { size: "Talla 7", price: 31.85, url: "https://www.awin1.com/pclick.php?p=42529857861&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 30.12,
-        priceMax: 33.23,
+        price: 31.62,
+        priceMax: 34.73,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff20390-gants-de-gardien-derbystar-optimus-black-green",
         imageUrl: "https://cdn.blazimg.com/1800/product/d/e/derbystar_f20390_black-green_1.webp",
         sizes: ["7", "11", "12"],
         sizePrices: [
-          { size: "7", price: 30.12, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff20390-gants-de-gardien-derbystar-optimus-black-green" },
-          { size: "11", price: 33.23, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff20390-gants-de-gardien-derbystar-optimus-black-green" },
-          { size: "12", price: 33.23, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff20390-gants-de-gardien-derbystar-optimus-black-green" },
+          { size: "7", price: 31.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff20390-gants-de-gardien-derbystar-optimus-black-green" },
+          { size: "11", price: 34.73, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff20390-gants-de-gardien-derbystar-optimus-black-green" },
+          { size: "12", price: 34.73, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff20390-gants-de-gardien-derbystar-optimus-black-green" },
         ],
       },
       {
@@ -3964,7 +4035,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 30.85,
+        price: 31.85,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46353988652&a=3013769&m=65912",
@@ -3973,7 +4044,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 30.12,
+        price: 31.62,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff20360-gants-de-gardien-derbystar-optimus-black",
@@ -3999,7 +4070,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 69.15,
+        price: 70.15,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45356588318&a=3013769&m=65912",
@@ -4008,7 +4079,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 68.06,
+        price: 69.56,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000840-gants-de-gardien-elite-sport-aztlan-black-mat",
@@ -4034,7 +4105,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 73.48,
+        price: 74.48,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42530112981&a=3013769&m=65912",
@@ -4043,7 +4114,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 72.36,
+        price: 73.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4004740-gants-de-gardien-elite-sport-combat-n-black-white",
@@ -4069,47 +4140,47 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 87.08,
-        priceMax: 90.81,
+        price: 88.08,
+        priceMax: 91.81,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45356588326&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport-el5000780-bleu-marine-blanc-6a5ddfdd2c340-1.webp&feedId=89032&k=b6126626d2f6feb974dc4b204d35063eee6145bb",
         sizes: ["Talla 10", "Talla 11", "Talla 6", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 87.08, url: "https://www.awin1.com/pclick.php?p=45356588329&a=3013769&m=65912" },
-          { size: "Talla 11", price: 87.08, url: "https://www.awin1.com/pclick.php?p=45356588330&a=3013769&m=65912" },
-          { size: "Talla 6", price: 90.81, url: "https://www.awin1.com/pclick.php?p=45356588325&a=3013769&m=65912" },
-          { size: "Talla 7", price: 87.08, url: "https://www.awin1.com/pclick.php?p=45356588326&a=3013769&m=65912" },
-          { size: "Talla 8", price: 87.08, url: "https://www.awin1.com/pclick.php?p=45356588327&a=3013769&m=65912" },
-          { size: "Talla 9", price: 90.81, url: "https://www.awin1.com/pclick.php?p=45356588328&a=3013769&m=65912" },
+          { size: "Talla 10", price: 88.08, url: "https://www.awin1.com/pclick.php?p=45356588329&a=3013769&m=65912" },
+          { size: "Talla 11", price: 88.08, url: "https://www.awin1.com/pclick.php?p=45356588330&a=3013769&m=65912" },
+          { size: "Talla 6", price: 91.81, url: "https://www.awin1.com/pclick.php?p=45356588325&a=3013769&m=65912" },
+          { size: "Talla 7", price: 88.08, url: "https://www.awin1.com/pclick.php?p=45356588326&a=3013769&m=65912" },
+          { size: "Talla 8", price: 88.08, url: "https://www.awin1.com/pclick.php?p=45356588327&a=3013769&m=65912" },
+          { size: "Talla 9", price: 91.81, url: "https://www.awin1.com/pclick.php?p=45356588328&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 87.99,
+        price: 88.99,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877898035&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46877299252&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport-el5000780-bleu-marine-blanc-6a5ddfdd2c340-1.webp&feedId=119546&k=b6126626d2f6feb974dc4b204d35063eee6145bb",
         sizes: ["Talla 10", "Talla 11", "Talla 7", "Talla 8"],
       },
       {
         store: "FootStoreFR",
-        price: 85.88,
-        priceMax: 89.55,
+        price: 87.38,
+        priceMax: 91.05,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000780-gants-de-gardien-elite-sport-energy-bleu-marine-blanc",
         imageUrl: "https://cdn.blazimg.com/1800/product/e/l/elite-sport-el5000780-bleu-marine-blanc-6a5ddfdd2c340-1.webp",
         sizes: ["6", "7", "8", "9", "10", "11"],
         sizePrices: [
-          { size: "6", price: 89.55, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000780-gants-de-gardien-elite-sport-energy-bleu-marine-blanc" },
-          { size: "7", price: 85.88, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000780-gants-de-gardien-elite-sport-energy-bleu-marine-blanc" },
-          { size: "8", price: 85.88, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000780-gants-de-gardien-elite-sport-energy-bleu-marine-blanc" },
-          { size: "9", price: 89.55, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000780-gants-de-gardien-elite-sport-energy-bleu-marine-blanc" },
-          { size: "10", price: 85.88, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000780-gants-de-gardien-elite-sport-energy-bleu-marine-blanc" },
-          { size: "11", price: 85.88, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000780-gants-de-gardien-elite-sport-energy-bleu-marine-blanc" },
+          { size: "6", price: 91.05, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000780-gants-de-gardien-elite-sport-energy-bleu-marine-blanc" },
+          { size: "7", price: 87.38, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000780-gants-de-gardien-elite-sport-energy-bleu-marine-blanc" },
+          { size: "8", price: 87.38, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000780-gants-de-gardien-elite-sport-energy-bleu-marine-blanc" },
+          { size: "9", price: 91.05, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000780-gants-de-gardien-elite-sport-energy-bleu-marine-blanc" },
+          { size: "10", price: 87.38, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000780-gants-de-gardien-elite-sport-energy-bleu-marine-blanc" },
+          { size: "11", price: 87.38, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000780-gants-de-gardien-elite-sport-energy-bleu-marine-blanc" },
         ],
       },
       {
@@ -4140,7 +4211,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 82.15,
+        price: 83.15,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41013650827&a=3013769&m=65912",
@@ -4149,7 +4220,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 80.95,
+        price: 82.45,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4002790-gants-de-gardien-elite-sport-nebula-nebula",
@@ -4175,7 +4246,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 105.55,
+        price: 106.55,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41013650837&a=3013769&m=65912",
@@ -4184,7 +4255,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 106.49,
+        price: 107.49,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877555732&a=3013769&m=65906",
@@ -4193,7 +4264,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 104.16,
+        price: 105.66,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4002460-gants-de-gardien-elite-sport-neo-revolution-turquoise",
@@ -4219,7 +4290,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 116.81,
+        price: 117.81,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42530113006&a=3013769&m=65912",
@@ -4228,7 +4299,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 115.33,
+        price: 116.83,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003600-gants-de-gardien-elite-sport-neo-revolution-white",
@@ -4254,7 +4325,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 116.81,
+        price: 117.81,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42530113012&a=3013769&m=65912",
@@ -4263,7 +4334,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 115.33,
+        price: 116.83,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003720-gants-de-gardien-elite-sport-neo-revolution-white-black",
@@ -4289,55 +4360,55 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 91.93,
-        priceMax: 116.81,
+        price: 92.93,
+        priceMax: 117.81,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42530112989&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport_el4003660_black_1.webp&feedId=89032&k=4f95d50390a4b0f28182962dd81c345eeb780fff",
         sizes: ["Talla 10", "Talla 11", "Talla 6", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 91.93, url: "https://www.awin1.com/pclick.php?p=42530112992&a=3013769&m=65912" },
-          { size: "Talla 11", price: 91.93, url: "https://www.awin1.com/pclick.php?p=42530112993&a=3013769&m=65912" },
-          { size: "Talla 6", price: 116.81, url: "https://www.awin1.com/pclick.php?p=42530112988&a=3013769&m=65912" },
-          { size: "Talla 7", price: 91.93, url: "https://www.awin1.com/pclick.php?p=42530112989&a=3013769&m=65912" },
-          { size: "Talla 8", price: 91.93, url: "https://www.awin1.com/pclick.php?p=42530112990&a=3013769&m=65912" },
-          { size: "Talla 9", price: 112.07, url: "https://www.awin1.com/pclick.php?p=42530112991&a=3013769&m=65912" },
+          { size: "Talla 10", price: 92.93, url: "https://www.awin1.com/pclick.php?p=42530112992&a=3013769&m=65912" },
+          { size: "Talla 11", price: 92.93, url: "https://www.awin1.com/pclick.php?p=42530112993&a=3013769&m=65912" },
+          { size: "Talla 6", price: 117.81, url: "https://www.awin1.com/pclick.php?p=42530112988&a=3013769&m=65912" },
+          { size: "Talla 7", price: 92.93, url: "https://www.awin1.com/pclick.php?p=42530112989&a=3013769&m=65912" },
+          { size: "Talla 8", price: 92.93, url: "https://www.awin1.com/pclick.php?p=42530112990&a=3013769&m=65912" },
+          { size: "Talla 9", price: 113.07, url: "https://www.awin1.com/pclick.php?p=42530112991&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 92.68,
-        priceMax: 112.98,
+        price: 93.68,
+        priceMax: 113.98,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877900567&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46877265588&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport_el4003660_black_1.webp&feedId=119546&k=4f95d50390a4b0f28182962dd81c345eeb780fff",
         sizes: ["Talla 10", "Talla 11", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 92.68, url: "https://www.awin1.com/pclick.php?p=46877265588&a=3013769&m=65906" },
-          { size: "Talla 11", price: 92.68, url: "https://www.awin1.com/pclick.php?p=46877265589&a=3013769&m=65906" },
-          { size: "Talla 7", price: 92.68, url: "https://www.awin1.com/pclick.php?p=46877900567&a=3013769&m=65906" },
-          { size: "Talla 8", price: 92.68, url: "https://www.awin1.com/pclick.php?p=46877900569&a=3013769&m=65906" },
-          { size: "Talla 9", price: 112.98, url: "https://www.awin1.com/pclick.php?p=46877265586&a=3013769&m=65906" },
+          { size: "Talla 10", price: 93.68, url: "https://www.awin1.com/pclick.php?p=46877265588&a=3013769&m=65906" },
+          { size: "Talla 11", price: 93.68, url: "https://www.awin1.com/pclick.php?p=46877265589&a=3013769&m=65906" },
+          { size: "Talla 7", price: 93.68, url: "https://www.awin1.com/pclick.php?p=46877900567&a=3013769&m=65906" },
+          { size: "Talla 8", price: 93.68, url: "https://www.awin1.com/pclick.php?p=46877900569&a=3013769&m=65906" },
+          { size: "Talla 9", price: 113.98, url: "https://www.awin1.com/pclick.php?p=46877265586&a=3013769&m=65906" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 90.85,
-        priceMax: 115.33,
+        price: 92.35,
+        priceMax: 116.83,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003660-gants-de-gardien-elite-sport-neo-revolution-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/e/l/elite-sport_el4003660_black_1.webp",
         sizes: ["6", "7", "8", "9", "10", "11"],
         sizePrices: [
-          { size: "6", price: 115.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003660-gants-de-gardien-elite-sport-neo-revolution-black" },
-          { size: "7", price: 90.85, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003660-gants-de-gardien-elite-sport-neo-revolution-black" },
-          { size: "8", price: 90.85, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003660-gants-de-gardien-elite-sport-neo-revolution-black" },
-          { size: "9", price: 110.66, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003660-gants-de-gardien-elite-sport-neo-revolution-black" },
-          { size: "10", price: 90.85, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003660-gants-de-gardien-elite-sport-neo-revolution-black" },
-          { size: "11", price: 90.85, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003660-gants-de-gardien-elite-sport-neo-revolution-black" },
+          { size: "6", price: 116.83, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003660-gants-de-gardien-elite-sport-neo-revolution-black" },
+          { size: "7", price: 92.35, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003660-gants-de-gardien-elite-sport-neo-revolution-black" },
+          { size: "8", price: 92.35, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003660-gants-de-gardien-elite-sport-neo-revolution-black" },
+          { size: "9", price: 112.16, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003660-gants-de-gardien-elite-sport-neo-revolution-black" },
+          { size: "10", price: 92.35, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003660-gants-de-gardien-elite-sport-neo-revolution-black" },
+          { size: "11", price: 92.35, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003660-gants-de-gardien-elite-sport-neo-revolution-black" },
         ],
       },
       {
@@ -4368,7 +4439,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 116.81,
+        price: 117.81,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42530112994&a=3013769&m=65912",
@@ -4377,7 +4448,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 115.33,
+        price: 116.83,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003840-gants-de-gardien-elite-sport-neo-revolution-black-aqua",
@@ -4403,7 +4474,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 116.81,
+        price: 117.81,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42530113000&a=3013769&m=65912",
@@ -4412,7 +4483,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 115.33,
+        price: 116.83,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003780-gants-de-gardien-elite-sport-neo-revolution-black-white",
@@ -4438,7 +4509,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 112.07,
+        price: 113.07,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45725059070&a=3013769&m=65912",
@@ -4447,16 +4518,16 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 112.98,
+        price: 113.98,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877786437&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46877353525&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport-el5000240-blanc-6a882bfe4cdc4-1.webp&feedId=119546&k=f8b52d7b0153a79fe8e46895968b240c53926555",
         sizes: ["Talla 10", "Talla 11", "Talla 6", "Talla 7", "Talla 8", "Talla 9"],
       },
       {
         store: "FootStoreFR",
-        price: 110.66,
+        price: 112.16,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000240-gants-de-gardien-elite-sport-neo-revolution-x-ar-blanc",
@@ -4482,7 +4553,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 116.81,
+        price: 117.81,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45725059076&a=3013769&m=65912",
@@ -4491,7 +4562,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 115.33,
+        price: 116.83,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000420-gants-de-gardien-elite-sport-neo-revolution-x-gp-noir",
@@ -4517,7 +4588,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 116.81,
+        price: 117.81,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45356588331&a=3013769&m=65912",
@@ -4526,7 +4597,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 115.33,
+        price: 116.83,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000180-gants-de-gardien-elite-sport-neo-revolution-x-new-aqua-bleu-marine-bleu-ciel",
@@ -4552,25 +4623,25 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 112.07,
-        priceMax: 116.81,
+        price: 113.07,
+        priceMax: 117.81,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45725059083&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport-el5000300-noir-6a882f676cf10-1.webp&feedId=89032&k=c673ff9603e1f89d86825443946da0db43b82ff7",
         sizes: ["Talla 10", "Talla 11", "Talla 6", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 112.07, url: "https://www.awin1.com/pclick.php?p=45725059086&a=3013769&m=65912" },
-          { size: "Talla 11", price: 112.07, url: "https://www.awin1.com/pclick.php?p=45725059087&a=3013769&m=65912" },
-          { size: "Talla 6", price: 116.81, url: "https://www.awin1.com/pclick.php?p=45725059082&a=3013769&m=65912" },
-          { size: "Talla 7", price: 112.07, url: "https://www.awin1.com/pclick.php?p=45725059083&a=3013769&m=65912" },
-          { size: "Talla 8", price: 112.07, url: "https://www.awin1.com/pclick.php?p=45725059084&a=3013769&m=65912" },
-          { size: "Talla 9", price: 112.07, url: "https://www.awin1.com/pclick.php?p=45725059085&a=3013769&m=65912" },
+          { size: "Talla 10", price: 113.07, url: "https://www.awin1.com/pclick.php?p=45725059086&a=3013769&m=65912" },
+          { size: "Talla 11", price: 113.07, url: "https://www.awin1.com/pclick.php?p=45725059087&a=3013769&m=65912" },
+          { size: "Talla 6", price: 117.81, url: "https://www.awin1.com/pclick.php?p=45725059082&a=3013769&m=65912" },
+          { size: "Talla 7", price: 113.07, url: "https://www.awin1.com/pclick.php?p=45725059083&a=3013769&m=65912" },
+          { size: "Talla 8", price: 113.07, url: "https://www.awin1.com/pclick.php?p=45725059084&a=3013769&m=65912" },
+          { size: "Talla 9", price: 113.07, url: "https://www.awin1.com/pclick.php?p=45725059085&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 112.98,
+        price: 113.98,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877398254&a=3013769&m=65906",
@@ -4579,20 +4650,20 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 110.66,
-        priceMax: 115.33,
+        price: 112.16,
+        priceMax: 116.83,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000300-gants-de-gardien-elite-sport-neo-revolution-x-rio-noir",
         imageUrl: "https://cdn.blazimg.com/1800/product/e/l/elite-sport-el5000300-noir-6a882f676cf10-1.webp",
         sizes: ["6", "7", "8", "9", "10", "11"],
         sizePrices: [
-          { size: "6", price: 115.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000300-gants-de-gardien-elite-sport-neo-revolution-x-rio-noir" },
-          { size: "7", price: 110.66, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000300-gants-de-gardien-elite-sport-neo-revolution-x-rio-noir" },
-          { size: "8", price: 110.66, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000300-gants-de-gardien-elite-sport-neo-revolution-x-rio-noir" },
-          { size: "9", price: 110.66, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000300-gants-de-gardien-elite-sport-neo-revolution-x-rio-noir" },
-          { size: "10", price: 110.66, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000300-gants-de-gardien-elite-sport-neo-revolution-x-rio-noir" },
-          { size: "11", price: 110.66, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000300-gants-de-gardien-elite-sport-neo-revolution-x-rio-noir" },
+          { size: "6", price: 116.83, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000300-gants-de-gardien-elite-sport-neo-revolution-x-rio-noir" },
+          { size: "7", price: 112.16, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000300-gants-de-gardien-elite-sport-neo-revolution-x-rio-noir" },
+          { size: "8", price: 112.16, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000300-gants-de-gardien-elite-sport-neo-revolution-x-rio-noir" },
+          { size: "9", price: 112.16, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000300-gants-de-gardien-elite-sport-neo-revolution-x-rio-noir" },
+          { size: "10", price: 112.16, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000300-gants-de-gardien-elite-sport-neo-revolution-x-rio-noir" },
+          { size: "11", price: 112.16, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000300-gants-de-gardien-elite-sport-neo-revolution-x-rio-noir" },
         ],
       },
       {
@@ -4623,7 +4694,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 116.81,
+        price: 117.81,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45725059088&a=3013769&m=65912",
@@ -4632,7 +4703,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 115.33,
+        price: 116.83,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000120-gants-de-gardien-elite-sport-neo-revolution-x-wg1-blanc",
@@ -4658,7 +4729,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 82.15,
+        price: 83.15,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42530113024&a=3013769&m=65912",
@@ -4667,7 +4738,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 80.95,
+        price: 82.45,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4004570-gants-de-gardien-elite-sport-nobre-white-gold",
@@ -4693,7 +4764,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 82.15,
+        price: 83.15,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42530113018&a=3013769&m=65912",
@@ -4702,7 +4773,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 80.95,
+        price: 82.45,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4004500-gants-de-gardien-elite-sport-nobre-black-gold",
@@ -4721,6 +4792,58 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     ],
   },
   {
+    id: "elite-sport-guantes-de-portero-elite-sport-nobre-real-blanc",
+    brand: "Elite Sport",
+    model: "Guantes de portero Elite Sport Nobre Real - Blanc",
+    colour: "Blanc",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 40.95,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47059949845&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport-el4004560-blanc-6b117444ed865-1.webp&feedId=89032&k=02243cdeb7f7196c9fe32d556a22010845cbac3f",
+        sizes: ["Talla 6"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 40.6,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4004560-gants-de-gardien-elite-sport-nobre-real-blanc-taille-6",
+        imageUrl: "https://cdn.blazimg.com/1800/product/e/l/elite-sport-el4004560-blanc-6b117444ed865-1.webp",
+        sizes: ["6"],
+      },
+    ],
+  },
+  {
+    id: "elite-sport-guantes-de-portero-elite-sport-nobre-white-blanc",
+    brand: "Elite Sport",
+    model: "Guantes de portero Elite Sport Nobre White - Blanc",
+    colour: "Blanc",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 40.95,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47059949842&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport-el4004440-blanc-6b117445c0d85-1.webp&feedId=89032&k=04ddbceb2e2254c6425aa0e1cd80b72403775aff",
+        sizes: ["Talla 6"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 40.6,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4004440-gants-de-gardien-elite-sport-nobre-white-blanc-taille-6",
+        imageUrl: "https://cdn.blazimg.com/1800/product/e/l/elite-sport-el4004440-blanc-6b117445c0d85-1.webp",
+        sizes: ["6"],
+      },
+    ],
+  },
+  {
     id: "elite-sport-guantes-de-portero-elite-sport-orca-blanco",
     brand: "Elite Sport",
     model: "Guantes de portero Elite Sport Orca - Blanco",
@@ -4728,25 +4851,25 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 50.32,
-        priceMax: 51.82,
+        price: 51.32,
+        priceMax: 52.82,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42530113035&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport_el4003260_white_1.webp&feedId=89032&k=99db00d8522ec26d7575b4f48951dfbe737a89e4",
         sizes: ["Talla 10", "Talla 11", "Talla 5", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 51.82, url: "https://www.awin1.com/pclick.php?p=42530113034&a=3013769&m=65912" },
-          { size: "Talla 11", price: 50.32, url: "https://www.awin1.com/pclick.php?p=42530113035&a=3013769&m=65912" },
-          { size: "Talla 5", price: 51.82, url: "https://www.awin1.com/pclick.php?p=42530113029&a=3013769&m=65912" },
-          { size: "Talla 7", price: 51.82, url: "https://www.awin1.com/pclick.php?p=42530113031&a=3013769&m=65912" },
-          { size: "Talla 8", price: 51.82, url: "https://www.awin1.com/pclick.php?p=42530113032&a=3013769&m=65912" },
-          { size: "Talla 9", price: 51.82, url: "https://www.awin1.com/pclick.php?p=42530113033&a=3013769&m=65912" },
+          { size: "Talla 10", price: 52.82, url: "https://www.awin1.com/pclick.php?p=42530113034&a=3013769&m=65912" },
+          { size: "Talla 11", price: 51.32, url: "https://www.awin1.com/pclick.php?p=42530113035&a=3013769&m=65912" },
+          { size: "Talla 5", price: 52.82, url: "https://www.awin1.com/pclick.php?p=42530113029&a=3013769&m=65912" },
+          { size: "Talla 7", price: 52.82, url: "https://www.awin1.com/pclick.php?p=42530113031&a=3013769&m=65912" },
+          { size: "Talla 8", price: 52.82, url: "https://www.awin1.com/pclick.php?p=42530113032&a=3013769&m=65912" },
+          { size: "Talla 9", price: 52.82, url: "https://www.awin1.com/pclick.php?p=42530113033&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 52.76,
+        price: 53.76,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47022007394&a=3013769&m=65906",
@@ -4755,20 +4878,20 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 49.42,
-        priceMax: 50.87,
+        price: 50.92,
+        priceMax: 52.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003260-gants-de-gardien-elite-sport-orca-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/e/l/elite-sport_el4003260_white_1.webp",
         sizes: ["5", "7", "8", "9", "10", "11"],
         sizePrices: [
-          { size: "5", price: 50.87, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003260-gants-de-gardien-elite-sport-orca-white" },
-          { size: "7", price: 50.87, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003260-gants-de-gardien-elite-sport-orca-white" },
-          { size: "8", price: 50.87, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003260-gants-de-gardien-elite-sport-orca-white" },
-          { size: "9", price: 50.87, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003260-gants-de-gardien-elite-sport-orca-white" },
-          { size: "10", price: 50.87, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003260-gants-de-gardien-elite-sport-orca-white" },
-          { size: "11", price: 49.42, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003260-gants-de-gardien-elite-sport-orca-white" },
+          { size: "5", price: 52.37, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003260-gants-de-gardien-elite-sport-orca-white" },
+          { size: "7", price: 52.37, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003260-gants-de-gardien-elite-sport-orca-white" },
+          { size: "8", price: 52.37, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003260-gants-de-gardien-elite-sport-orca-white" },
+          { size: "9", price: 52.37, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003260-gants-de-gardien-elite-sport-orca-white" },
+          { size: "10", price: 52.37, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003260-gants-de-gardien-elite-sport-orca-white" },
+          { size: "11", price: 50.92, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003260-gants-de-gardien-elite-sport-orca-white" },
         ],
       },
       {
@@ -4836,6 +4959,32 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     ],
   },
   {
+    id: "elite-sport-guantes-de-portero-elite-sport-quantum-noir",
+    brand: "Elite Sport",
+    model: "Guantes de portero Elite Sport Quantum - Noir",
+    colour: "Noir",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 44.92,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47059949849&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport-el5000720-noir-bleu-6b117446f3789-1.webp&feedId=89032&k=1bfaf9f6119f2b864a353cd9368d25bb35fe63d0",
+        sizes: ["Talla 6"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 44.54,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000720-gants-de-gardien-elite-sport-quantum-noir-bleu-taille-6",
+        imageUrl: "https://cdn.blazimg.com/1800/product/e/l/elite-sport-el5000720-noir-bleu-6b117446f3789-1.webp",
+        sizes: ["6"],
+      },
+    ],
+  },
+  {
     id: "elite-sport-guantes-de-portero-elite-sport-quartz-azul",
     brand: "Elite Sport",
     model: "Guantes de portero Elite Sport Quartz - Azul",
@@ -4843,7 +4992,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 90.81,
+        price: 91.81,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42530113036&a=3013769&m=65912",
@@ -4852,7 +5001,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 89.55,
+        price: 91.05,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4004260-gants-de-gardien-elite-sport-quartz-blue-red-white",
@@ -4871,6 +5020,32 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     ],
   },
   {
+    id: "elite-sport-guantes-de-portero-elite-sport-real-noir",
+    brand: "Elite Sport",
+    model: "Guantes de portero Elite Sport Real - Noir",
+    colour: "Noir",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 48.89,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47059949841&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport-el4002580-noir-dore-6b11744895f54-1.webp&feedId=89032&k=f33c5181c583ac3b0324575c05d650db48fc0cb2",
+        sizes: ["Talla 7"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 48.48,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4002580-gants-de-gardien-elite-sport-real-noir-dore-taille-7",
+        imageUrl: "https://cdn.blazimg.com/1800/product/e/l/elite-sport-el4002580-noir-dore-6b11744895f54-1.webp",
+        sizes: ["7"],
+      },
+    ],
+  },
+  {
     id: "elite-sport-guantes-de-portero-elite-sport-real-white-blanco",
     brand: "Elite Sport",
     model: "Guantes de portero Elite Sport Real White - Blanco",
@@ -4878,7 +5053,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 89.95,
+        price: 90.95,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41013650840&a=3013769&m=65912",
@@ -4887,7 +5062,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 88.69,
+        price: 90.19,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003510-gants-de-gardien-elite-sport-real-white-real-white",
@@ -5001,7 +5176,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 90.81,
+        price: 91.81,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45873901780&a=3013769&m=65912",
@@ -5010,7 +5185,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 89.55,
+        price: 91.05,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4004200-gants-de-gardien-elite-sport-spin-blue-red-black",
@@ -5029,6 +5204,32 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     ],
   },
   {
+    id: "elite-sport-guantes-de-portero-elite-sport-supreme-b1-noir",
+    brand: "Elite Sport",
+    model: "Guantes de portero Elite Sport Supreme B1 - Noir",
+    colour: "Noir",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 44.92,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47059949844&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport-el4004920-noir-bleu-blanc-6b1174490ad23-1.webp&feedId=89032&k=5d0ba8e62a21ced910662154e9530e38a2669610",
+        sizes: ["Talla 6"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 44.54,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4004920-gants-de-gardien-elite-sport-supreme-b1-noir-bleu-blanc-taille-6",
+        imageUrl: "https://cdn.blazimg.com/1800/product/e/l/elite-sport-el4004920-noir-bleu-blanc-6b1174490ad23-1.webp",
+        sizes: ["6"],
+      },
+    ],
+  },
+  {
     id: "elite-sport-guantes-de-portero-elite-sport-supreme-blanco",
     brand: "Elite Sport",
     model: "Guantes de portero Elite Sport Supreme - Blanco",
@@ -5036,7 +5237,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 90.81,
+        price: 91.81,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42530113052&a=3013769&m=65912",
@@ -5045,7 +5246,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 89.55,
+        price: 91.05,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4002630-gants-de-gardien-elite-sport-supreme-white",
@@ -5071,7 +5272,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 90.81,
+        price: 91.81,
         priceMax: 99.0,
         shipping: 11.99,
         currency: "EUR",
@@ -5079,10 +5280,10 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport_el4002680_white_1.webp&feedId=89032&k=31c8147e849ed5da48003575d36db53d3c38f2fc",
         sizes: ["Talla 10", "Talla 11", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 90.81, url: "https://www.awin1.com/pclick.php?p=42530113057&a=3013769&m=65912" },
-          { size: "Talla 11", price: 90.81, url: "https://www.awin1.com/pclick.php?p=42530113058&a=3013769&m=65912" },
-          { size: "Talla 7", price: 90.81, url: "https://www.awin1.com/pclick.php?p=42530113059&a=3013769&m=65912" },
-          { size: "Talla 8", price: 90.81, url: "https://www.awin1.com/pclick.php?p=42530113060&a=3013769&m=65912" },
+          { size: "Talla 10", price: 91.81, url: "https://www.awin1.com/pclick.php?p=42530113057&a=3013769&m=65912" },
+          { size: "Talla 11", price: 91.81, url: "https://www.awin1.com/pclick.php?p=42530113058&a=3013769&m=65912" },
+          { size: "Talla 7", price: 91.81, url: "https://www.awin1.com/pclick.php?p=42530113059&a=3013769&m=65912" },
+          { size: "Talla 8", price: 91.81, url: "https://www.awin1.com/pclick.php?p=42530113060&a=3013769&m=65912" },
           { size: "Talla 9", price: 99.0, url: "https://www.awin1.com/pclick.php?p=46660172388&a=3013769&m=65912" },
         ],
       },
@@ -5097,7 +5298,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 89.55,
+        price: 91.05,
         priceMax: 99.0,
         shipping: 7.99,
         currency: "EUR",
@@ -5105,11 +5306,11 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/e/l/elite-sport_el4002680_white_1.webp",
         sizes: ["7", "8", "9", "10", "11"],
         sizePrices: [
-          { size: "7", price: 89.55, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4002710-gants-de-gardien-elite-sport-supreme-fn-white" },
-          { size: "8", price: 89.55, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4002710-gants-de-gardien-elite-sport-supreme-fn-white" },
+          { size: "7", price: 91.05, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4002710-gants-de-gardien-elite-sport-supreme-fn-white" },
+          { size: "8", price: 91.05, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4002710-gants-de-gardien-elite-sport-supreme-fn-white" },
           { size: "9", price: 99.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4002710-gants-de-gardien-elite-sport-supreme-fn-white" },
-          { size: "10", price: 89.55, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4002710-gants-de-gardien-elite-sport-supreme-fn-white" },
-          { size: "11", price: 89.55, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4002710-gants-de-gardien-elite-sport-supreme-fn-white" },
+          { size: "10", price: 91.05, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4002710-gants-de-gardien-elite-sport-supreme-fn-white" },
+          { size: "11", price: 91.05, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4002710-gants-de-gardien-elite-sport-supreme-fn-white" },
         ],
       },
       {
@@ -5132,6 +5333,84 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     ],
   },
   {
+    id: "elite-sport-guantes-de-portero-elite-sport-supreme-m-aqua-bleu",
+    brand: "Elite Sport",
+    model: "Guantes de portero Elite Sport Supreme M Aqua - Bleu",
+    colour: "Bleu",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 48.89,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47059949848&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport-el5000660-bleu-blanc-6b11744a491ce-1.webp&feedId=89032&k=67be45107e489845907b3e35b1af001fbbf53aee",
+        sizes: ["Talla 6"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 48.48,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000660-gants-de-gardien-elite-sport-supreme-m-aqua-bleu-blanc-taille-6",
+        imageUrl: "https://cdn.blazimg.com/1800/product/e/l/elite-sport-el5000660-bleu-blanc-6b11744a491ce-1.webp",
+        sizes: ["6"],
+      },
+    ],
+  },
+  {
+    id: "elite-sport-guantes-de-portero-elite-sport-supreme-m-hm-blanc",
+    brand: "Elite Sport",
+    model: "Guantes de portero Elite Sport Supreme M HM - Blanc",
+    colour: "Blanc",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 44.92,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47059949846&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport-el5000540-blanc-6b11744c64518-1.webp&feedId=89032&k=0b14decad100c14617e80567e5d907dc4d84d7b1",
+        sizes: ["Talla 6"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 44.54,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000540-gants-de-gardien-elite-sport-supreme-m-hm-blanc-taille-6",
+        imageUrl: "https://cdn.blazimg.com/1800/product/e/l/elite-sport-el5000540-blanc-6b11744c64518-1.webp",
+        sizes: ["6"],
+      },
+    ],
+  },
+  {
+    id: "elite-sport-guantes-de-portero-elite-sport-supreme-m-nrm-noir",
+    brand: "Elite Sport",
+    model: "Guantes de portero Elite Sport Supreme M NRM - Noir",
+    colour: "Noir",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 44.92,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47059949847&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport-el5000600-noir-gris-6b11744e7575a-1.webp&feedId=89032&k=a3f874f05b06afce602f2437508fcaa336f43fc5",
+        sizes: ["Talla 6"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 44.54,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000600-gants-de-gardien-elite-sport-supreme-m-nrm-noir-gris-taille-6",
+        imageUrl: "https://cdn.blazimg.com/1800/product/e/l/elite-sport-el5000600-noir-gris-6b11744e7575a-1.webp",
+        sizes: ["6"],
+      },
+    ],
+  },
+  {
     id: "elite-sport-guantes-de-portero-elite-sport-supreme-negro",
     brand: "Elite Sport",
     model: "Guantes de portero Elite Sport Supreme - Negro",
@@ -5139,7 +5418,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 82.15,
+        price: 83.15,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43362486134&a=3013769&m=65912",
@@ -5148,7 +5427,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 80.95,
+        price: 82.45,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003460-gants-de-gardien-elite-sport-supreme-black",
@@ -5174,7 +5453,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 108.15,
+        price: 109.15,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43573623407&a=3013769&m=65912",
@@ -5183,7 +5462,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 106.74,
+        price: 108.24,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel40049-gants-de-gardien-elite-sport-supreme-yassine-bounou-black-blue-bleu",
@@ -5209,7 +5488,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 125.48,
+        price: 126.48,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45356588337&a=3013769&m=65912",
@@ -5218,7 +5497,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 123.93,
+        price: 125.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000000-gants-de-gardien-elite-sport-t1b-knit-black",
@@ -5237,6 +5516,32 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     ],
   },
   {
+    id: "elite-sport-guantes-de-portero-elite-sport-t1w-knit-blanc",
+    brand: "Elite Sport",
+    model: "Guantes de portero Elite Sport T1W Knit - Blanc",
+    colour: "Blanc",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 60.83,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47059949843&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport-el5000060-blanc-gris-6b1174509541a-1.webp&feedId=89032&k=0b90f1026b78204f0b0716210cd56e96fb05a689",
+        sizes: ["Talla 6"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 60.32,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel5000060-gants-de-gardien-elite-sport-t1w-knit-blanc-gris-taille-6",
+        imageUrl: "https://cdn.blazimg.com/1800/product/e/l/elite-sport-el5000060-blanc-gris-6b1174509541a-1.webp",
+        sizes: ["6"],
+      },
+    ],
+  },
+  {
     id: "elite-sport-guantes-de-portero-elite-sport-vibora-negro",
     brand: "Elite Sport",
     model: "Guantes de portero Elite Sport Vibora - Negro",
@@ -5244,54 +5549,54 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 40.21,
-        priceMax: 51.82,
+        price: 41.21,
+        priceMax: 52.82,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529806099&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport_el4003190_noir_1.webp&feedId=89032&k=9de844bc98ac5746f6463cab055a9679b047fcc7",
         sizes: ["Talla 10", "Talla 11", "Talla 5", "Talla 6", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 40.21, url: "https://www.awin1.com/pclick.php?p=40815967330&a=3013769&m=65912" },
-          { size: "Talla 11", price: 40.21, url: "https://www.awin1.com/pclick.php?p=42529806101&a=3013769&m=65912" },
-          { size: "Talla 5", price: 50.32, url: "https://www.awin1.com/pclick.php?p=42529806097&a=3013769&m=65912" },
-          { size: "Talla 6", price: 51.82, url: "https://www.awin1.com/pclick.php?p=41701520904&a=3013769&m=65912" },
-          { size: "Talla 8", price: 40.21, url: "https://www.awin1.com/pclick.php?p=42529806099&a=3013769&m=65912" },
-          { size: "Talla 9", price: 51.82, url: "https://www.awin1.com/pclick.php?p=42529806100&a=3013769&m=65912" },
+          { size: "Talla 10", price: 41.21, url: "https://www.awin1.com/pclick.php?p=40815967330&a=3013769&m=65912" },
+          { size: "Talla 11", price: 41.21, url: "https://www.awin1.com/pclick.php?p=42529806101&a=3013769&m=65912" },
+          { size: "Talla 5", price: 51.32, url: "https://www.awin1.com/pclick.php?p=42529806097&a=3013769&m=65912" },
+          { size: "Talla 6", price: 52.82, url: "https://www.awin1.com/pclick.php?p=41701520904&a=3013769&m=65912" },
+          { size: "Talla 8", price: 41.21, url: "https://www.awin1.com/pclick.php?p=42529806099&a=3013769&m=65912" },
+          { size: "Talla 9", price: 52.82, url: "https://www.awin1.com/pclick.php?p=42529806100&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 40.96,
-        priceMax: 52.76,
+        price: 41.96,
+        priceMax: 53.76,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877970785&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46877299426&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fl%2Felite-sport_el4003190_noir_1.webp&feedId=119546&k=9de844bc98ac5746f6463cab055a9679b047fcc7",
         sizes: ["Talla 10", "Talla 11", "Talla 5", "Talla 8"],
         sizePrices: [
-          { size: "Talla 10", price: 40.96, url: "https://www.awin1.com/pclick.php?p=46877299426&a=3013769&m=65906" },
-          { size: "Talla 11", price: 40.96, url: "https://www.awin1.com/pclick.php?p=46877299428&a=3013769&m=65906" },
-          { size: "Talla 5", price: 52.76, url: "https://www.awin1.com/pclick.php?p=46890489522&a=3013769&m=65906" },
-          { size: "Talla 8", price: 40.96, url: "https://www.awin1.com/pclick.php?p=46877970785&a=3013769&m=65906" },
+          { size: "Talla 10", price: 41.96, url: "https://www.awin1.com/pclick.php?p=46877299426&a=3013769&m=65906" },
+          { size: "Talla 11", price: 41.96, url: "https://www.awin1.com/pclick.php?p=46877299428&a=3013769&m=65906" },
+          { size: "Talla 5", price: 53.76, url: "https://www.awin1.com/pclick.php?p=46890489522&a=3013769&m=65906" },
+          { size: "Talla 8", price: 41.96, url: "https://www.awin1.com/pclick.php?p=46877970785&a=3013769&m=65906" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 39.56,
-        priceMax: 50.87,
+        price: 41.06,
+        priceMax: 52.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003190-gants-de-gardien-elite-sport-vibora-noir",
         imageUrl: "https://cdn.blazimg.com/1800/product/e/l/elite-sport_el4003190_noir_1.webp",
         sizes: ["5", "6", "8", "9", "10", "11"],
         sizePrices: [
-          { size: "5", price: 49.42, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003190-gants-de-gardien-elite-sport-vibora-noir" },
-          { size: "6", price: 50.87, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003190-gants-de-gardien-elite-sport-vibora-noir" },
-          { size: "8", price: 39.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003190-gants-de-gardien-elite-sport-vibora-noir" },
-          { size: "9", price: 50.87, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003190-gants-de-gardien-elite-sport-vibora-noir" },
-          { size: "10", price: 39.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003190-gants-de-gardien-elite-sport-vibora-noir" },
-          { size: "11", price: 39.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003190-gants-de-gardien-elite-sport-vibora-noir" },
+          { size: "5", price: 50.92, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003190-gants-de-gardien-elite-sport-vibora-noir" },
+          { size: "6", price: 52.37, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003190-gants-de-gardien-elite-sport-vibora-noir" },
+          { size: "8", price: 41.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003190-gants-de-gardien-elite-sport-vibora-noir" },
+          { size: "9", price: 52.37, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003190-gants-de-gardien-elite-sport-vibora-noir" },
+          { size: "10", price: 41.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003190-gants-de-gardien-elite-sport-vibora-noir" },
+          { size: "11", price: 41.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fel4003190-gants-de-gardien-elite-sport-vibora-noir" },
         ],
       },
       {
@@ -5542,64 +5847,64 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 11.23,
-        priceMax: 21.8,
+        price: 12.23,
+        priceMax: 22.78,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42075916194&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fg%2Fi%2Fgisix_g155blk_black-gold_1.webp&feedId=89032&k=7ca7d6c07eb3c78595221ed99678edec414c2df9",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 4", "Talla 5", "Talla 6", "Talla 7", "Talla 7.5", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
-          { size: "Talla 10", price: 21.8, url: "https://www.awin1.com/pclick.php?p=46889809024&a=3013769&m=65912" },
-          { size: "Talla 10.5", price: 21.8, url: "https://www.awin1.com/pclick.php?p=46889810554&a=3013769&m=65912" },
-          { size: "Talla 11", price: 21.8, url: "https://www.awin1.com/pclick.php?p=46889812786&a=3013769&m=65912" },
-          { size: "Talla 4", price: 21.8, url: "https://www.awin1.com/pclick.php?p=46889813051&a=3013769&m=65912" },
-          { size: "Talla 5", price: 21.8, url: "https://www.awin1.com/pclick.php?p=46889819253&a=3013769&m=65912" },
-          { size: "Talla 6", price: 11.23, url: "https://www.awin1.com/pclick.php?p=42075916194&a=3013769&m=65912" },
-          { size: "Talla 7", price: 14.64, url: "https://www.awin1.com/pclick.php?p=42075916195&a=3013769&m=65912" },
-          { size: "Talla 7.5", price: 21.8, url: "https://www.awin1.com/pclick.php?p=46889809022&a=3013769&m=65912" },
-          { size: "Talla 8", price: 21.8, url: "https://www.awin1.com/pclick.php?p=46889817631&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 21.8, url: "https://www.awin1.com/pclick.php?p=46889817686&a=3013769&m=65912" },
-          { size: "Talla 9", price: 21.8, url: "https://www.awin1.com/pclick.php?p=46889816979&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 21.8, url: "https://www.awin1.com/pclick.php?p=46889809023&a=3013769&m=65912" },
+          { size: "Talla 10", price: 22.78, url: "https://www.awin1.com/pclick.php?p=46889809024&a=3013769&m=65912" },
+          { size: "Talla 10.5", price: 22.78, url: "https://www.awin1.com/pclick.php?p=46889810554&a=3013769&m=65912" },
+          { size: "Talla 11", price: 22.78, url: "https://www.awin1.com/pclick.php?p=46889812786&a=3013769&m=65912" },
+          { size: "Talla 4", price: 22.78, url: "https://www.awin1.com/pclick.php?p=46889813051&a=3013769&m=65912" },
+          { size: "Talla 5", price: 22.78, url: "https://www.awin1.com/pclick.php?p=46889819253&a=3013769&m=65912" },
+          { size: "Talla 6", price: 12.23, url: "https://www.awin1.com/pclick.php?p=42075916194&a=3013769&m=65912" },
+          { size: "Talla 7", price: 15.64, url: "https://www.awin1.com/pclick.php?p=42075916195&a=3013769&m=65912" },
+          { size: "Talla 7.5", price: 22.78, url: "https://www.awin1.com/pclick.php?p=46889809022&a=3013769&m=65912" },
+          { size: "Talla 8", price: 22.78, url: "https://www.awin1.com/pclick.php?p=46889817631&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 22.78, url: "https://www.awin1.com/pclick.php?p=46889817686&a=3013769&m=65912" },
+          { size: "Talla 9", price: 22.78, url: "https://www.awin1.com/pclick.php?p=46889816979&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 22.78, url: "https://www.awin1.com/pclick.php?p=46889809023&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 11.79,
-        priceMax: 15.31,
+        price: 12.79,
+        priceMax: 16.31,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877237164&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fg%2Fi%2Fgisix_g155blk_black-gold_1.webp&feedId=119546&k=7ca7d6c07eb3c78595221ed99678edec414c2df9",
         sizes: ["Talla 6", "Talla 7"],
         sizePrices: [
-          { size: "Talla 6", price: 11.79, url: "https://www.awin1.com/pclick.php?p=46877237164&a=3013769&m=65906" },
-          { size: "Talla 7", price: 15.31, url: "https://www.awin1.com/pclick.php?p=46877592606&a=3013769&m=65906" },
+          { size: "Talla 6", price: 12.79, url: "https://www.awin1.com/pclick.php?p=46877237164&a=3013769&m=65906" },
+          { size: "Talla 7", price: 16.31, url: "https://www.awin1.com/pclick.php?p=46877592606&a=3013769&m=65906" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 11.03,
-        priceMax: 21.8,
+        price: 12.53,
+        priceMax: 22.62,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold",
         imageUrl: "https://cdn.blazimg.com/1800/product/g/i/gisix_g155blk_black-gold_1.webp",
         sizes: ["4", "5", "6", "7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
         sizePrices: [
-          { size: "4", price: 21.8, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
-          { size: "5", price: 21.8, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
-          { size: "6", price: 11.03, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
-          { size: "7", price: 14.29, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
-          { size: "7.5", price: 21.8, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
-          { size: "8", price: 21.8, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
-          { size: "8.5", price: 21.8, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
-          { size: "9", price: 21.8, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
-          { size: "9.5", price: 21.8, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
-          { size: "10", price: 21.8, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
-          { size: "10.5", price: 21.8, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
-          { size: "11", price: 21.8, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
+          { size: "4", price: 22.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
+          { size: "5", price: 22.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
+          { size: "6", price: 12.53, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
+          { size: "7", price: 15.79, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
+          { size: "7.5", price: 22.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
+          { size: "8", price: 22.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
+          { size: "8.5", price: 22.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
+          { size: "9", price: 22.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
+          { size: "9.5", price: 22.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
+          { size: "10", price: 22.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
+          { size: "10.5", price: 22.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
+          { size: "11", price: 22.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg155blk-gants-de-gardien-gisix-effect-25-base-model-black-gold" },
         ],
       },
       {
@@ -5636,28 +5941,28 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.24,
-        priceMax: 38.32,
+        price: 21.24,
+        priceMax: 39.32,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42075916199&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fg%2Fi%2Fgisix_g154blk_black_1.webp&feedId=89032&k=1f560a948dfff9ea62e35fb27ce0d0ffbc39fd74",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 7", "Talla 7.5", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
-          { size: "Talla 10", price: 38.32, url: "https://www.awin1.com/pclick.php?p=46889817685&a=3013769&m=65912" },
-          { size: "Talla 10.5", price: 38.32, url: "https://www.awin1.com/pclick.php?p=46889819323&a=3013769&m=65912" },
-          { size: "Talla 11", price: 38.32, url: "https://www.awin1.com/pclick.php?p=46889797598&a=3013769&m=65912" },
-          { size: "Talla 7", price: 38.32, url: "https://www.awin1.com/pclick.php?p=46889809025&a=3013769&m=65912" },
-          { size: "Talla 7.5", price: 38.32, url: "https://www.awin1.com/pclick.php?p=46889819254&a=3013769&m=65912" },
-          { size: "Talla 8", price: 38.32, url: "https://www.awin1.com/pclick.php?p=46889797762&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 20.24, url: "https://www.awin1.com/pclick.php?p=42075916199&a=3013769&m=65912" },
-          { size: "Talla 9", price: 20.24, url: "https://www.awin1.com/pclick.php?p=42075916200&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 20.24, url: "https://www.awin1.com/pclick.php?p=42075916201&a=3013769&m=65912" },
+          { size: "Talla 10", price: 39.32, url: "https://www.awin1.com/pclick.php?p=46889817685&a=3013769&m=65912" },
+          { size: "Talla 10.5", price: 39.32, url: "https://www.awin1.com/pclick.php?p=46889819323&a=3013769&m=65912" },
+          { size: "Talla 11", price: 39.32, url: "https://www.awin1.com/pclick.php?p=46889797598&a=3013769&m=65912" },
+          { size: "Talla 7", price: 39.32, url: "https://www.awin1.com/pclick.php?p=46889809025&a=3013769&m=65912" },
+          { size: "Talla 7.5", price: 39.32, url: "https://www.awin1.com/pclick.php?p=46889819254&a=3013769&m=65912" },
+          { size: "Talla 8", price: 39.32, url: "https://www.awin1.com/pclick.php?p=46889797762&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 21.24, url: "https://www.awin1.com/pclick.php?p=42075916199&a=3013769&m=65912" },
+          { size: "Talla 9", price: 21.24, url: "https://www.awin1.com/pclick.php?p=42075916200&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 21.24, url: "https://www.awin1.com/pclick.php?p=42075916201&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 20.79,
+        price: 21.79,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877339716&a=3013769&m=65906",
@@ -5666,23 +5971,23 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.96,
-        priceMax: 37.49,
+        price: 21.46,
+        priceMax: 38.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/g/i/gisix_g154blk_black_1.webp",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
         sizePrices: [
-          { size: "7", price: 37.49, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
-          { size: "7.5", price: 37.49, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
-          { size: "8", price: 37.49, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
-          { size: "8.5", price: 19.96, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
-          { size: "9", price: 19.96, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
-          { size: "9.5", price: 19.96, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
-          { size: "10", price: 37.49, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
-          { size: "10.5", price: 37.49, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
-          { size: "11", price: 37.49, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
+          { size: "7", price: 38.99, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
+          { size: "7.5", price: 38.99, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
+          { size: "8", price: 38.99, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
+          { size: "8.5", price: 21.46, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
+          { size: "9", price: 21.46, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
+          { size: "9.5", price: 21.46, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
+          { size: "10", price: 38.99, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
+          { size: "10.5", price: 38.99, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
+          { size: "11", price: 38.99, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg154blk-gants-de-gardien-gisix-effect-25-medium-quality-black" },
         ],
       },
       {
@@ -5716,7 +6021,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 28.77,
+        price: 29.77,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42164864471&a=3013769&m=65912",
@@ -5725,7 +6030,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 29.33,
+        price: 30.33,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46876998750&a=3013769&m=65906",
@@ -5734,7 +6039,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 28.42,
+        price: 29.92,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg145blk-gants-de-gardien-gisix-tecno-25-black",
@@ -5878,7 +6183,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 51.29,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45971531416&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45971531418&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001091001-00-P-X-20250911170542.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzc3NHxpbWFnZS9qcGVnfGFHTTJMMmhrTVM4eE16RTNPREl6TlRFeU5UYzVNQzl0WldScFlYTmZNVEF3TVRBNU1UQXdNVjh3TUY5UVgxZ3RNakF5TlRBNU1URXhOekExTkRJdWFuQm58OGI1ZjlhY2E4MWZhNmE0MDE5OWQ1Y2EzOWI0MmE2N2M0NzA3M2JhNzJlNDcxZTVmNzU3YWU4MzZjYTBiNTY3Nw&feedId=58083&k=3f42ec1a5f1eeb5e199dfa601176dd41d611e152",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -5929,7 +6234,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 34.19,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44916175758&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44916175879&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122145-00-P-X-20260601110239.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzM2MnxpbWFnZS9qcGVnfGFEUmlMMmhsTmk4eE16Z3dNVFE1TkRNME56Z3dOaTl0WldScFlYTmZNVEF3TVRFeU1qRTBOVjh3TUY5UVgxZ3RNakF5TmpBMk1ERXhNVEF5TXprdWFuQm58N2M5MDhjMjdmMGYzYzQ4ZDVkMzAzNmJmNjVlNmY2YjhlMzU5Mjg5NjQxOGZlMWVjMDMzYjI3ZjRhZTRlNTYwNA&feedId=58083&k=2d5ce3a2f4ad1d9dd7860f8f507add778185fc55",
         sizes: ["3", "3.5", "4", "5", "7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -5946,7 +6251,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 29.39,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=36240860319&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45121861309&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000904520-00-P-X-20230816141640.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTc2OXxpbWFnZS9qcGVnfGFEVTFMMmhsTnk4eE1UVTRNakkxTlRZeU9ETXhPQzl0WldScFlYTmZNVEF3TURrd05EVXlNRjh3TUY5UVgxZ3RNakF5TXpBNE1UWXhOREUyTkRBdWFuQm58YmY2M2JlM2Q3YzdiNjZmZWM3MDZlMWY5MzBhYjQyZDUyOWE3Yjg1M2I5NWQ3ZjcyMGRlMTZiNDQ2NjE1ZTk3MQ&feedId=58083&k=965e45d9afd617157ce2ad3a42fa5a983c5e3aba",
         sizes: ["9", "9.5", "10"],
       },
@@ -6014,7 +6319,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 62.69,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44557756300&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45767057764&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122134-00-P-X-20260420121243.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzUyM3xpbWFnZS9qcGVnfGFEY3lMMmhsTUM4eE16Y3dPVE0yTURRNU5qWTNNQzl0WldScFlYTmZNVEF3TVRFeU1qRXpORjh3TUY5UVgxZ3RNakF5TmpBME1qQXhNakV5TkRNdWFuQm58NmQzYmMzNzE5OGY3NmQxZjY2MDcxZGZkNmIxNWRiYTJiYmNmOWI5YzFjNTNiODFjNDE4ZjJlZmZiOTM1ZTk5Yw&feedId=58083&k=b6884b549f785ae0c9181c395f1437c155f787eb",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6031,7 +6336,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 47.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46276726944&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46276726943&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148522-00-P-X-20261008150638.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTk2MnxpbWFnZS9qcGVnfGFETTVMMmd3WXk4eE5EQTJOVGs1TnpVeE1qY3pOQzl0WldScFlYTmZNVEF3TVRFME9EVXlNbDh3TUY5UVgxZ3RNakF5TmpFd01EZ3hOVEEyTXpndWFuQm58Y2YyZmE1NTZhOGRjYmQ2ZmY4MmU0M2NmMTg5MjE2YTgxODQ5ZTRmNmRkODJlZjM0ZTMwMmQ4Yjg0ZmZlYmQ4NQ&feedId=58083&k=73394c3f7e3c91aadf23e4a36361464f223816d5",
         sizes: ["3", "3.5", "7.5", "8.5", "9.5", "10.5"],
       },
@@ -6082,7 +6387,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 55.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=40923858736&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=40923858706&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069716-00-P-X-20250402161451.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTkzOHxpbWFnZS9qcGVnfGFHRTRMMmcyTnk4eE1qZ3pPVGt6TmpjeU1Ea3lOaTl0WldScFlYTmZNVEF3TVRBMk9UY3hObDh3TUY5UVgxZ3RNakF5TlRBME1ESXhOakUwTlRFdWFuQm58YmIzODkyYjRlNmM0NDg5OWYzZjE4OTQ5ZGEwZDU1MTFmZDZiZGM1Yjc3YjJiZTY1NjJkNWJlMjdiMjYzY2Y0ZA&feedId=58083&k=51d8d78efbba64e6e3b6cfa5239d2a99d3dfe4c1",
         sizes: ["7", "7.5", "8", "9.5", "10", "10.5", "11"],
       },
@@ -6099,7 +6404,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 53.34,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44916175889&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44916175886&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122146-00-P-X-20260601110239.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTk4MHxpbWFnZS9qcGVnfGFHSmtMMmd4WXk4eE16Z3dNVFE1TnpFek16QTROaTl0WldScFlYTmZNVEF3TVRFeU1qRTBObDh3TUY5UVgxZ3RNakF5TmpBMk1ERXhNVEF5TXprdWFuQm58OTc5ZmY2MzMwNGI0ODQ2ZmUwNGNhYjdiNjZlNjI2NTE4Yjg1NWU1ODRiMTc3YTNjNzg2MDk1ZTQwYzExMTJiYQ&feedId=58083&k=51724944b49e550390437b94ccdec586574462ff",
         sizes: ["7", "7.5", "8.5", "10.5", "11"],
       },
@@ -6116,7 +6421,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 44.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45701356011&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45701356043&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122160-00-P-X-20260820110939.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTI5MHxpbWFnZS9qcGVnfGFEVXlMMmhtWVM4eE16azJORGsxTVRjeE5UZzNNQzl0WldScFlYTmZNVEF3TVRFeU1qRTJNRjh3TUY5UVgxZ3RNakF5TmpBNE1qQXhNVEE1TXprdWFuQm58ZjRiNzYzNWU3OTAxZDNkOWQ3NzNjZjQ4ZjdmYWI5MGM3NzY0M2M5N2M3NDZjZDc2MjI1ZGNlMjc4MTk1ZjNkOQ&feedId=58083&k=1828e4ea3ded914684563921c2c3023e15240c39",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6133,7 +6438,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 44.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45701355870&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45701356020&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122154-00-P-X-20260820110939.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODY4OHxpbWFnZS9qcGVnfGFHSTJMMmc0WVM4eE16azJORGsxTURJd09EVTBNaTl0WldScFlYTmZNVEF3TVRFeU1qRTFORjh3TUY5UVgxZ3RNakF5TmpBNE1qQXhNVEE1TXprdWFuQm58ZGJiYTc5MzYwMWI1MDI2MWI5ZjlmMjA4NzE5ZjQ4OTI1ZDc0M2RkYzVhZjZkZjI3YjNiN2FiMTk1NTQ2YmUwMA&feedId=58083&k=3be8e5fef3a943c833b1aad62a41805a0bf5cdf5",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6150,7 +6455,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 44.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45701355865&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45701356022&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122158-00-P-X-20260820110939.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODE3OXxpbWFnZS9qcGVnfGFERXhMMmhtTWk4eE16azJORGsxTVRFNU1UVTRNaTl0WldScFlYTmZNVEF3TVRFeU1qRTFPRjh3TUY5UVgxZ3RNakF5TmpBNE1qQXhNVEE1TXprdWFuQm58MDljMzQ3Mzc4MTc3MDgyYmRjMDg2NTEyZmUwMDlmMTUzYmFlZGM4ZWQwY2MxN2JhMmFiMzkxYTYzOGRkMWE5MQ&feedId=58083&k=43cc324f278c0ad426672dd532e65c7cca5d32bc",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6167,7 +6472,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 44.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45701355990&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45701355965&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122155-00-P-X-20260820110939.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODA4M3xpbWFnZS9qcGVnfGFEUTJMMmc1TlM4eE16azJORGsxTURVek5qSXlNaTl0WldScFlYTmZNVEF3TVRFeU1qRTFOVjh3TUY5UVgxZ3RNakF5TmpBNE1qQXhNVEE1TXprdWFuQm58ZjAwODY3YjQ2ODlkOTk2NDE5N2JhNjY3MDkxZGVmOTUwMzExZmY3MTI1MjhiZThkN2Y3YTBlMGE2NGNjNzE0Yg&feedId=58083&k=a48b163e7e91fab21f9337617a9317f98d762539",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6184,7 +6489,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 44.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45701355885&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45701356015&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122156-00-P-X-20260820110939.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzM0MHxpbWFnZS9qcGVnfGFERTJMMmc1WXk4eE16azJORGsxTURjek1qZ3pNQzl0WldScFlYTmZNVEF3TVRFeU1qRTFObDh3TUY5UVgxZ3RNakF5TmpBNE1qQXhNVEE1TXprdWFuQm58N2YwZWZlZDAyNmI0MzU2YzBlZWNjZmIxODE1Y2VlZTExNjA2OTY2ZDEwMDEzMTdlMWMyODVhMjQxOGY2ODk3Mg&feedId=58083&k=647d46f7e34eeb2214ba3b8e4af1913583b46cce",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6201,7 +6506,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 44.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45701355982&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45701355974&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122151-00-P-X-20260820110939.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjIwNHxpbWFnZS9qcGVnfGFHUTFMMmc0TlM4eE16azJORGswT1RReU1qRXhNQzl0WldScFlYTmZNVEF3TVRFeU1qRTFNVjh3TUY5UVgxZ3RNakF5TmpBNE1qQXhNVEE1TXprdWFuQm58YmVhNmYwYTc2MWE3OGE0ZTdiYmM2ZjRmYzc5MzQyNTJkZDBjYzdlNWFhMDcyOWQ5YzdlNThkNGZmOTI2YWQ5NQ&feedId=58083&k=4ea6e3e6ab1d4283919b540d539653e7ffe6a5b7",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6218,7 +6523,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 44.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45701355876&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45701355958&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122152-00-P-X-20260820110939.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzkwMHxpbWFnZS9qcGVnfGFEVTJMMmczWlM4eE16azJORGswT1RZNE5ESTFOQzl0WldScFlYTmZNVEF3TVRFeU1qRTFNbDh3TUY5UVgxZ3RNakF5TmpBNE1qQXhNVEE1TXprdWFuQm58ZWRiYjBkYjQ2OTdlYzNlZmUzNDNkOWYxMWEyNzRlM2E3NDBmYzMyNTJkZmJkNzk0NTBhZmQ0YjY0ZTNmZGMwOQ&feedId=58083&k=30d525377789c39ce19389291a158690394ca390",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6235,7 +6540,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 44.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45701355969&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45701355989&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122153-00-P-X-20260820110939.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODQ0MnxpbWFnZS9qcGVnfGFEZzJMMmczTnk4eE16azJORGswT1RnNE1EZzJNaTl0WldScFlYTmZNVEF3TVRFeU1qRTFNMTh3TUY5UVgxZ3RNakF5TmpBNE1qQXhNVEE1TXprdWFuQm58ZjNkNGZjNWFkMTNiMmViNjkyODdhNzQ4NzM1MzU0OGM4MzQ0YTRmZmMwMjg5OGY3MTdhMTkzZWI1ZWMzOGVhZQ&feedId=58083&k=b58f50d742331d1fb53f53cb546929b021c6133f",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6252,7 +6557,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 44.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45701355986&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45701355972&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122159-00-P-X-20260820110939.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzYzNnxpbWFnZS9qcGVnfGFHUmtMMmhtWlM4eE16azJORGsxTVRVeE9USTJNaTl0WldScFlYTmZNVEF3TVRFeU1qRTFPVjh3TUY5UVgxZ3RNakF5TmpBNE1qQXhNVEE1TXprdWFuQm58ZjlkZWEyYTZiMzM1ZDE4NzdhMmMzZjg5ZmVmYzZkMTE2OTIyOTk4N2IwNWY2NTQ5Y2YyOTMwZWRmYzRjZjIxMw&feedId=58083&k=7010f9b70370deedd078258b786c1d55a7535d9c",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6269,7 +6574,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 44.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45701355979&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45701355971&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122157-00-P-X-20260820110939.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODk5N3xpbWFnZS9qcGVnfGFEazBMMmhoTXk4eE16azJORGsxTURrNU5EazNOQzl0WldScFlYTmZNVEF3TVRFeU1qRTFOMTh3TUY5UVgxZ3RNakF5TmpBNE1qQXhNVEE1TXprdWFuQm58ZGM4OWEzMWU4ZTYwYTA4MThmZDQ1MjljOTBjNDQ0NDQ2NmVjMmI2OGI2MWIzM2I0ZjgzNTRhNGEwNGU3ZGY4OA&feedId=58083&k=5c2a14292d0d6927b41a0b323e17b4b25bf0a700",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6286,7 +6591,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 44.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45701355957&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45701355875&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122150-00-P-X-20260820110939.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjMxMXxpbWFnZS9qcGVnfGFHSTJMMmc0Wmk4eE16azJORGswT1RFMU9UazJOaTl0WldScFlYTmZNVEF3TVRFeU1qRTFNRjh3TUY5UVgxZ3RNakF5TmpBNE1qQXhNVEE1TXprdWFuQm58ZGZhMGIzNTFiNDEwMDI0YjkwZDhlNzQyYTEwZDI0OTg3N2UzZTYwYjBhMTViMWRjNGJjNTZlYTI5M2ZkNTcyZQ&feedId=58083&k=c524c5b4fd8c14c144a3f1f22a77348983889636",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6320,7 +6625,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 79.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42943328718&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=42943328720&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001091003-00-P-X-20251021155025.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Njc3NnxpbWFnZS9qcGVnfGFEQTRMMmd3WWk4eE16STJNVEl3T1RreU56Y3hNQzl0WldScFlYTmZNVEF3TVRBNU1UQXdNMTh3TUY5UVgxZ3RNakF5TlRFd01qRXhOVFV3TWpVdWFuQm58NzZkMWE2MWNjNWZhOGVhN2ZiODM1ZjZkNWJkMmY5Njc4M2I4YWM2NzJjMTY1MThlZWY2ZWU2ZGQ1YjgxYzJiYw&feedId=58083&k=598a61dd5753ad4a221029d6b37a14e233684089",
         sizes: ["9.5", "10", "10.5", "11"],
       },
@@ -6405,7 +6710,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 31.89,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46276726942&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46276726922&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148520-00-P-X-20261008150638.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQyOHxpbWFnZS9qcGVnfGFEQTNMMmhsWkM4eE5EQTJOVGs1TlRFMU16UXpPQzl0WldScFlYTmZNVEF3TVRFME9EVXlNRjh3TUY5UVgxZ3RNakF5TmpFd01EZ3hOVEEyTXpndWFuQm58NDAyMjQ3ZWVmYzI2MjE0YzUwYjQ3ZmM1MTAzYzYwMzRjOGY3ZTZjZmNlMzVjMzJkOTVkZTM1MGIyNTdhODliMQ&feedId=58083&k=29a936cbb9df00faf7a76cef6eb20c11bea45999",
         sizes: ["5", "6", "7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6422,7 +6727,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 64.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44928807775&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44928807772&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122143-00-P-X-20260601110239.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODM4MHxpbWFnZS9qcGVnfGFEZGlMMmcxTXk4eE16Z3dNVFE1TVRRMk5ESXlNaTl0WldScFlYTmZNVEF3TVRFeU1qRTBNMTh3TUY5UVgxZ3RNakF5TmpBMk1ERXhNVEF5TXprdWFuQm58OTM0OTIwM2Y4NzhkZjk1NDYyNjQxZjU2Zjk3NGRhYmE3ZWRhYzY4YTMwNTY1M2Y4Yzg2NjFhZWZmY2FiZjY2Mg&feedId=58083&k=74ce5146347646acf61d9c6d4b9af114c486c65b",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6439,7 +6744,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         price: 44.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44916175878&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44916175756&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122144-00-P-X-20260601110239.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQ2MHxpbWFnZS9qcGVnfGFHVTVMMmd4Wmk4eE16Z3dNVFE1TWpjd09UUXdOaTl0WldScFlYTmZNVEF3TVRFeU1qRTBORjh3TUY5UVgxZ3RNakF5TmpBMk1ERXhNVEF5TXprdWFuQm58ODAwNDMxMjM4MGE0YzFlODE4NDZjODc0MGZkYjE3MzRkMGQwNThkYzc5NjNjMWIzMmIyNmIyMzJjMWU2NzljZQ&feedId=58083&k=7be2b3609bd0242e2544c7e7603401b222e04e3d",
         sizes: ["5", "6", "7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6479,6 +6784,9 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
     ],
   },
+];
+
+const minedGloveProductsChunk2: GloveProduct[] = [
   {
     id: "ho-soccer-legend-iv-ng-verde",
     brand: "Ho Soccer",
@@ -6632,9 +6940,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
     ],
   },
-];
-
-const minedGloveProductsChunk2: GloveProduct[] = [
   {
     id: "ho-soccer-primary-protek-flat-race",
     brand: "Ho Soccer",
@@ -6680,7 +6985,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         price: 72.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42943329783&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=42943329802&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095759-00-P-X-20251021155025.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQyOHxpbWFnZS9qcGVnfGFHSXpMMmc1Tnk4eE16STJNVFF6TVRNd09ETXhPQzl0WldScFlYTmZNVEF3TVRBNU5UYzFPVjh3TUY5UVgxZ3RNakF5TlRFd01qRXhOVFV3TWpVdWFuQm58YTJjNjBhNmRhZTVmZDM0ZTdiM2Y2ZjY3ODk1YzU4MDY4ZmRkMzFjZDlkMmQ2NTZlNmRlYmQwZWU5MzQ1ZTlmOA&feedId=58083&k=6f5174f5bc74c84d3f30ad033c79b90332357b68",
         sizes: ["7.5", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6697,7 +7002,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         price: 72.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45841256078&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45841256081&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095760-00-P-X-20251021155025.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjMxNHxpbWFnZS9qcGVnfGFHRTFMMmc0TlM4eE16STJNVFF6TVRnNU9ERTBNaTl0WldScFlYTmZNVEF3TVRBNU5UYzJNRjh3TUY5UVgxZ3RNakF5TlRFd01qRXhOVFV3TWpVdWFuQm58NTMxY2JhZjg3ODVhMmQwNTJhNjJjN2ZiNDgzZWQ3N2UyNzRkZTk1MTAyZjg1ZjhmOGJmZjBmNWZkNmFjZGRiOA&feedId=58083&k=0b1395b0c458a78ba32a65a5b4311d26790c139b",
         sizes: ["9.5", "10", "10.5", "11"],
       },
@@ -6714,7 +7019,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         price: 72.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42943329807&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=42943329793&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095757-00-P-X-20251021155025.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODM5N3xpbWFnZS9qcGVnfGFERTVMMmd3WWk4eE16STJNVFF5T1Rjek5UUTFOQzl0WldScFlYTmZNVEF3TVRBNU5UYzFOMTh3TUY5UVgxZ3RNakF5TlRFd01qRXhOVFV3TWpVdWFuQm58YTRkNDliZjczYTYxMzg1YTNlMTNjNzJkNmUwOGVhOGJlZDM3NTc5MzNjNDYwMzVjZTg4NzBiYTg1ODgxZWRkYw&feedId=58083&k=a0f3f98ac4741d448e0795b30d00315a15afba6f",
         sizes: ["9.5", "10", "10.5", "11"],
       },
@@ -6748,7 +7053,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         price: 66.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42630015517&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=42630015516&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069721-00-P-X-20250402161451.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQ4MXxpbWFnZS9qcGVnfGFEUXpMMmcwT1M4eE1qZ3pPVGswTVRNd09EUTBOaTl0WldScFlYTmZNVEF3TVRBMk9UY3lNVjh3TUY5UVgxZ3RNakF5TlRBME1ESXhOakUwTlRFdWFuQm58ZWU3MmEyYjk0MmZhNzhmMTZmNGVhZGYwNjAyMGQwNzJkYjA4NDJlNWY2ZTk5YjI1YTkyN2ZjMDhjNGQ3NTUxNg&feedId=58083&k=b0ecf8eb7929bb9f9db414712d2539534302fd18",
         sizes: ["9.5", "10", "10.5", "11"],
       },
@@ -6765,7 +7070,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         price: 45.98,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44557756409&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44557756395&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122138-00-P-X-20260420121243.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTkyMHxpbWFnZS9qcGVnfGFESTNMMmc1TkM4eE16Y3dPVE0yTmprMU1UazJOaTl0WldScFlYTmZNVEF3TVRFeU1qRXpPRjh3TUY5UVgxZ3RNakF5TmpBME1qQXhNakV5TkRNdWFuQm58N2FlMjBlNTM1YTZjN2Y1OWQ5YmI1ZjIwNDQ4MTVjOWFmNzQ0NjI1OGRhMjljNjA5YmUyNDYxOTg3OGJlMWQ5Nw&feedId=58083&k=3bce3670beece0c7a34e9d31163be99cb368bcb3",
         sizes: ["10", "10.5", "11"],
       },
@@ -6782,7 +7087,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         price: 69.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44557756396&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44557756272&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122140-00-P-X-20260420121243.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzE1M3xpbWFnZS9qcGVnfGFEZ3lMMmc0WkM4eE16Y3dPVE0yT1RFeE5EWTFOQzl0WldScFlYTmZNVEF3TVRFeU1qRTBNRjh3TUY5UVgxZ3RNakF5TmpBME1qQXhNakV5TkRNdWFuQm58ZTA2ZjExYTg1MDg0YWIyNTYzNjU3YjJhNTE4MWVmYTg0YjhiMmYwMzBjY2Q5YTEwN2Y0ZGNjYmQ4MjQwNmZhMA&feedId=58083&k=8107bba6fd7e2cf1c99178415551364cc4139244",
         sizes: ["6", "7", "7.5", "8", "8.5", "9.5", "10", "10.5", "11"],
       },
@@ -6884,7 +7189,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         price: 50.39,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44916175877&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44916175751&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122147-00-P-X-20260601110239.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTY5MHxpbWFnZS9qcGVnfGFHSXpMMmc1Tnk4eE16Z3dNVFE1T0RZME1EUXhOQzl0WldScFlYTmZNVEF3TVRFeU1qRTBOMTh3TUY5UVgxZ3RNakF5TmpBMk1ERXhNVEF5TXprdWFuQm58ZmNmYWExMjg4NGNkMjlhYTg5ZjQ0OTNkZTA4MjRlOWM4NDA3Zjg0MzQ2NTkzMjlhYjNhOTgyY2ViZjE5ZmY1Ng&feedId=58083&k=5e0ab843c14284093b9abbb426ae507485d68953",
         sizes: ["7.5", "8", "8.5", "9.5", "10.5", "11"],
       },
@@ -6901,7 +7206,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         price: 50.39,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44916175887&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44916175988&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122148-00-P-X-20260601110239.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTc3NnxpbWFnZS9qcGVnfGFHSTFMMmhtWlM4eE16Z3dNVFE1T1RZeU16UTFOQzl0WldScFlYTmZNVEF3TVRFeU1qRTBPRjh3TUY5UVgxZ3RNakF5TmpBMk1ERXhNVEF5TXprdWFuQm58YTkxMmU4MmMzM2EwNWM0YjFkOWVjYjYyZWYzNTRkNzkzNjIyYzdkZTEzZTRiZTU3OTdjYzIwY2U5NzRiMWVkNw&feedId=58083&k=6e55e666d5ddd7011ed68c5da99b079c0e4e936f",
         sizes: ["7.5", "8", "8.5", "9.5", "10.5"],
       },
@@ -6918,7 +7223,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         price: 139.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45995457267&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45995457257&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122133-00-P-X-20260420121243.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODQ3N3xpbWFnZS9qcGVnfGFEVTJMMmd4T0M4eE16Y3dPVE15TmpNMU1qUXhOQzl0WldScFlYTmZNVEF3TVRFeU1qRXpNMTh3TUY5UVgxZ3RNakF5TmpBME1qQXhNakV5TkRNdWFuQm58ZDExNDI0ZjRkOWQ1YmY3MWY2MTExYzRhZTU3MWRiNmYwNGEwZGVjYjUyZGUxZWMwNzM3MzBmMDM3MmY2MDZlYw&feedId=58083&k=782a70c9af92ce5dbec46cb12e556bc44eb26d6f",
         sizes: ["8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -6932,7 +7237,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 14.07,
+        price: 15.07,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44761062739&a=3013769&m=65912",
@@ -6941,7 +7246,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 13.48,
+        price: 14.98,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fm000254039-gants-de-gardien-huari-higino-white-blue-pink",
@@ -6967,7 +7272,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.9,
+        price: 16.9,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47021917205&a=3013769&m=65912",
@@ -6976,7 +7281,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 15.29,
+        price: 16.79,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F71629-gants-de-gardien-hudora-grey",
@@ -7002,24 +7307,24 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 13.66,
-        priceMax: 27.03,
+        price: 14.66,
+        priceMax: 28.03,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37580380319&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fu%2Fhummel_224976-9031_0.webp&feedId=89032&k=88abdcf1ea25c5707ba6c5d0765c0e7715fe9f8e",
         sizes: ["Talla 10", "Talla 11", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 27.03, url: "https://www.awin1.com/pclick.php?p=43945445286&a=3013769&m=65912" },
-          { size: "Talla 11", price: 13.66, url: "https://www.awin1.com/pclick.php?p=37580380319&a=3013769&m=65912" },
-          { size: "Talla 7", price: 27.03, url: "https://www.awin1.com/pclick.php?p=43945445284&a=3013769&m=65912" },
-          { size: "Talla 8", price: 27.03, url: "https://www.awin1.com/pclick.php?p=41104843134&a=3013769&m=65912" },
-          { size: "Talla 9", price: 27.03, url: "https://www.awin1.com/pclick.php?p=43945445285&a=3013769&m=65912" },
+          { size: "Talla 10", price: 28.03, url: "https://www.awin1.com/pclick.php?p=43945445286&a=3013769&m=65912" },
+          { size: "Talla 11", price: 14.66, url: "https://www.awin1.com/pclick.php?p=37580380319&a=3013769&m=65912" },
+          { size: "Talla 7", price: 28.03, url: "https://www.awin1.com/pclick.php?p=43945445284&a=3013769&m=65912" },
+          { size: "Talla 8", price: 28.03, url: "https://www.awin1.com/pclick.php?p=41104843134&a=3013769&m=65912" },
+          { size: "Talla 9", price: 28.03, url: "https://www.awin1.com/pclick.php?p=43945445285&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 14.21,
+        price: 15.21,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877574095&a=3013769&m=65906",
@@ -7028,19 +7333,19 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 13.44,
-        priceMax: 26.29,
+        price: 14.94,
+        priceMax: 27.79,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224976-9031-gants-de-gardien-hummel-allround-grip-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel_224976-9031_0.webp",
         sizes: ["7", "8", "9", "10", "11"],
         sizePrices: [
-          { size: "7", price: 26.29, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224976-9031-gants-de-gardien-hummel-allround-grip-white" },
-          { size: "8", price: 26.29, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224976-9031-gants-de-gardien-hummel-allround-grip-white" },
-          { size: "9", price: 26.29, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224976-9031-gants-de-gardien-hummel-allround-grip-white" },
-          { size: "10", price: 26.29, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224976-9031-gants-de-gardien-hummel-allround-grip-white" },
-          { size: "11", price: 13.44, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224976-9031-gants-de-gardien-hummel-allround-grip-white" },
+          { size: "7", price: 27.79, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224976-9031-gants-de-gardien-hummel-allround-grip-white" },
+          { size: "8", price: 27.79, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224976-9031-gants-de-gardien-hummel-allround-grip-white" },
+          { size: "9", price: 27.79, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224976-9031-gants-de-gardien-hummel-allround-grip-white" },
+          { size: "10", price: 27.79, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224976-9031-gants-de-gardien-hummel-allround-grip-white" },
+          { size: "11", price: 14.94, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224976-9031-gants-de-gardien-hummel-allround-grip-white" },
         ],
       },
       {
@@ -7070,32 +7375,32 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 17.95,
-        priceMax: 20.11,
+        price: 18.95,
+        priceMax: 21.11,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46246415652&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fu%2Fhummel-236349-2934-black-yellow-69bbe89159f44-1.webp&feedId=89032&k=bdb542388abcb26e401b8b399e63ba570138b38a",
         sizes: ["Talla 10", "Talla 11", "Talla 5"],
         sizePrices: [
-          { size: "Talla 10", price: 17.95, url: "https://www.awin1.com/pclick.php?p=46246409454&a=3013769&m=65912" },
-          { size: "Talla 11", price: 20.11, url: "https://www.awin1.com/pclick.php?p=46339469012&a=3013769&m=65912" },
-          { size: "Talla 5", price: 17.95, url: "https://www.awin1.com/pclick.php?p=46246415652&a=3013769&m=65912" },
+          { size: "Talla 10", price: 18.95, url: "https://www.awin1.com/pclick.php?p=46246409454&a=3013769&m=65912" },
+          { size: "Talla 11", price: 21.11, url: "https://www.awin1.com/pclick.php?p=46339469012&a=3013769&m=65912" },
+          { size: "Talla 5", price: 18.95, url: "https://www.awin1.com/pclick.php?p=46246415652&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 17.81,
-        priceMax: 19.43,
+        price: 19.31,
+        priceMax: 20.93,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F236349-2934-gants-de-gardien-hummel-blaze-26-black-yellow",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-236349-2934-black-yellow-69bbe89159f44-1.webp",
         sizes: ["5", "10", "11"],
         sizePrices: [
-          { size: "5", price: 17.81, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F236349-2934-gants-de-gardien-hummel-blaze-26-black-yellow" },
-          { size: "10", price: 17.81, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F236349-2934-gants-de-gardien-hummel-blaze-26-black-yellow" },
-          { size: "11", price: 19.43, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F236349-2934-gants-de-gardien-hummel-blaze-26-black-yellow" },
+          { size: "5", price: 19.31, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F236349-2934-gants-de-gardien-hummel-blaze-26-black-yellow" },
+          { size: "10", price: 19.31, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F236349-2934-gants-de-gardien-hummel-blaze-26-black-yellow" },
+          { size: "11", price: 20.93, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F236349-2934-gants-de-gardien-hummel-blaze-26-black-yellow" },
         ],
       },
       {
@@ -7123,24 +7428,24 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 7.99,
-        priceMax: 17.3,
+        price: 8.99,
+        priceMax: 18.3,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37580380323&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fu%2Fhummel_224975-9210_0.webp&feedId=89032&k=be85ae710f1356011e65ef8485cb443d3fb45a20",
         sizes: ["Talla 10", "Talla 11", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 17.3, url: "https://www.awin1.com/pclick.php?p=43945445290&a=3013769&m=65912" },
-          { size: "Talla 11", price: 7.99, url: "https://www.awin1.com/pclick.php?p=37580380323&a=3013769&m=65912" },
-          { size: "Talla 7", price: 17.3, url: "https://www.awin1.com/pclick.php?p=43945445287&a=3013769&m=65912" },
-          { size: "Talla 8", price: 17.3, url: "https://www.awin1.com/pclick.php?p=43945445288&a=3013769&m=65912" },
-          { size: "Talla 9", price: 17.3, url: "https://www.awin1.com/pclick.php?p=43945445289&a=3013769&m=65912" },
+          { size: "Talla 10", price: 18.3, url: "https://www.awin1.com/pclick.php?p=43945445290&a=3013769&m=65912" },
+          { size: "Talla 11", price: 8.99, url: "https://www.awin1.com/pclick.php?p=37580380323&a=3013769&m=65912" },
+          { size: "Talla 7", price: 18.3, url: "https://www.awin1.com/pclick.php?p=43945445287&a=3013769&m=65912" },
+          { size: "Talla 8", price: 18.3, url: "https://www.awin1.com/pclick.php?p=43945445288&a=3013769&m=65912" },
+          { size: "Talla 9", price: 18.3, url: "https://www.awin1.com/pclick.php?p=43945445289&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 8.54,
+        price: 9.54,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877574094&a=3013769&m=65906",
@@ -7149,19 +7454,19 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 7.82,
-        priceMax: 16.64,
+        price: 9.32,
+        priceMax: 18.14,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224975-9210-gants-de-gardien-hummel-core-grip-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel_224975-9210_0.webp",
         sizes: ["7", "8", "9", "10", "11"],
         sizePrices: [
-          { size: "7", price: 16.64, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224975-9210-gants-de-gardien-hummel-core-grip-white" },
-          { size: "8", price: 16.64, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224975-9210-gants-de-gardien-hummel-core-grip-white" },
-          { size: "9", price: 16.64, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224975-9210-gants-de-gardien-hummel-core-grip-white" },
-          { size: "10", price: 16.64, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224975-9210-gants-de-gardien-hummel-core-grip-white" },
-          { size: "11", price: 7.82, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224975-9210-gants-de-gardien-hummel-core-grip-white" },
+          { size: "7", price: 18.14, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224975-9210-gants-de-gardien-hummel-core-grip-white" },
+          { size: "8", price: 18.14, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224975-9210-gants-de-gardien-hummel-core-grip-white" },
+          { size: "9", price: 18.14, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224975-9210-gants-de-gardien-hummel-core-grip-white" },
+          { size: "10", price: 18.14, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224975-9210-gants-de-gardien-hummel-core-grip-white" },
+          { size: "11", price: 9.32, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F224975-9210-gants-de-gardien-hummel-core-grip-white" },
         ],
       },
       {
@@ -7248,7 +7553,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       {
         store: "FootStoreFR",
         price: 60.0,
-        priceMax: 80.0,
+        priceMax: 81.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2592-u-014-gants-de-gardien-jako-animal-giga-nc-blanc-noir-vert-fluo",
@@ -7257,7 +7562,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         sizePrices: [
           { size: "7.5", price: 60.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2592-u-014-gants-de-gardien-jako-animal-giga-nc-blanc-noir-vert-fluo" },
           { size: "11.5", price: 80.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2592-u-014-gants-de-gardien-jako-animal-giga-nc-blanc-noir-vert-fluo" },
-          { size: "12", price: 80.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2592-u-014-gants-de-gardien-jako-animal-giga-nc-blanc-noir-vert-fluo" },
+          { size: "12", price: 81.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2592-u-014-gants-de-gardien-jako-animal-giga-nc-blanc-noir-vert-fluo" },
         ],
       },
       {
@@ -7285,35 +7590,37 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.0,
+        price: 39.0,
         priceMax: 59.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42630379222&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fa%2Fjako_2594-u-806_noir-vert-fluo_1.webp&feedId=89032&k=95f51cef7970f672650630a1e199827fa4147bd9",
-        sizes: ["Talla 11.5", "Talla 9.5"],
+        sizes: ["Talla 11.5", "Talla 12", "Talla 9.5"],
         sizePrices: [
           { size: "Talla 11.5", price: 59.0, url: "https://www.awin1.com/pclick.php?p=42630379226&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 38.0, url: "https://www.awin1.com/pclick.php?p=42630379222&a=3013769&m=65912" },
+          { size: "Talla 12", price: 59.0, url: "https://www.awin1.com/pclick.php?p=42630379227&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 39.0, url: "https://www.awin1.com/pclick.php?p=42630379222&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 38.0,
+        price: 39.0,
         priceMax: 59.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877226845&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fa%2Fjako_2594-u-806_noir-vert-fluo_1.webp&feedId=119546&k=95f51cef7970f672650630a1e199827fa4147bd9",
-        sizes: ["Talla 11.5", "Talla 9.5"],
+        sizes: ["Talla 11.5", "Talla 12", "Talla 9.5"],
         sizePrices: [
           { size: "Talla 11.5", price: 59.0, url: "https://www.awin1.com/pclick.php?p=46878185196&a=3013769&m=65906" },
-          { size: "Talla 9.5", price: 38.0, url: "https://www.awin1.com/pclick.php?p=46877226845&a=3013769&m=65906" },
+          { size: "Talla 12", price: 59.0, url: "https://www.awin1.com/pclick.php?p=46878189324&a=3013769&m=65906" },
+          { size: "Talla 9.5", price: 39.0, url: "https://www.awin1.com/pclick.php?p=46877226845&a=3013769&m=65906" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 37.0,
+        price: 38.0,
         priceMax: 59.0,
         shipping: 7.99,
         currency: "EUR",
@@ -7321,7 +7628,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/j/a/jako_2594-u-806_noir-vert-fluo_1.webp",
         sizes: ["9.5", "11.5", "12"],
         sizePrices: [
-          { size: "9.5", price: 37.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2594-u-806-gants-de-gardien-jako-animal-supersoft-nc-noir-vert-fluo" },
+          { size: "9.5", price: 38.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2594-u-806-gants-de-gardien-jako-animal-supersoft-nc-noir-vert-fluo" },
           { size: "11.5", price: 59.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2594-u-806-gants-de-gardien-jako-animal-supersoft-nc-noir-vert-fluo" },
           { size: "12", price: 59.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2594-u-806-gants-de-gardien-jako-animal-supersoft-nc-noir-vert-fluo" },
         ],
@@ -7363,7 +7670,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         price: 59.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877049107&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46876956161&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fa%2Fjako_2593-u-806_noir-vert-fluo_1.webp&feedId=119546&k=fe3b96f06b00f3ead59abfebae41bb02cc42c364",
         sizes: ["Talla 11", "Talla 11.5", "Talla 12"],
       },
@@ -7395,37 +7702,25 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 98.0,
-        priceMax: 99.0,
+        price: 99.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42630379247&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=42630379239&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fa%2Fjako_2591-u-014_blanc-noir-vert-fluo_1.webp&feedId=89032&k=f38c3426b0a0147c1c045b99617d0fc8f68205aa",
         sizes: ["Talla 11.5", "Talla 12", "Talla 7.5"],
-        sizePrices: [
-          { size: "Talla 11.5", price: 98.0, url: "https://www.awin1.com/pclick.php?p=42630379247&a=3013769&m=65912" },
-          { size: "Talla 12", price: 98.0, url: "https://www.awin1.com/pclick.php?p=42630379248&a=3013769&m=65912" },
-          { size: "Talla 7.5", price: 99.0, url: "https://www.awin1.com/pclick.php?p=42630379239&a=3013769&m=65912" },
-        ],
       },
       {
         store: "SportIsGoodES",
-        price: 98.0,
-        priceMax: 99.0,
+        price: 99.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46878107610&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46877353730&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fa%2Fjako_2591-u-014_blanc-noir-vert-fluo_1.webp&feedId=119546&k=f38c3426b0a0147c1c045b99617d0fc8f68205aa",
         sizes: ["Talla 11.5", "Talla 12", "Talla 7.5"],
-        sizePrices: [
-          { size: "Talla 11.5", price: 98.0, url: "https://www.awin1.com/pclick.php?p=46878107610&a=3013769&m=65906" },
-          { size: "Talla 12", price: 98.0, url: "https://www.awin1.com/pclick.php?p=46878181570&a=3013769&m=65906" },
-          { size: "Talla 7.5", price: 99.0, url: "https://www.awin1.com/pclick.php?p=46877353730&a=3013769&m=65906" },
-        ],
       },
       {
         store: "FootStoreFR",
-        price: 88.0,
+        price: 89.0,
         priceMax: 99.0,
         shipping: 7.99,
         currency: "EUR",
@@ -7434,8 +7729,8 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         sizes: ["7.5", "11.5", "12"],
         sizePrices: [
           { size: "7.5", price: 99.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2591-u-014-gants-de-gardien-jako-animal-wrc-protection-blanc-noir-vert-fluo" },
-          { size: "11.5", price: 88.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2591-u-014-gants-de-gardien-jako-animal-wrc-protection-blanc-noir-vert-fluo" },
-          { size: "12", price: 88.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2591-u-014-gants-de-gardien-jako-animal-wrc-protection-blanc-noir-vert-fluo" },
+          { size: "11.5", price: 89.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2591-u-014-gants-de-gardien-jako-animal-wrc-protection-blanc-noir-vert-fluo" },
+          { size: "12", price: 89.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2591-u-014-gants-de-gardien-jako-animal-wrc-protection-blanc-noir-vert-fluo" },
         ],
       },
       {
@@ -7481,7 +7776,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 127.0,
+        price: 128.0,
         priceMax: 129.0,
         shipping: 7.99,
         currency: "EUR",
@@ -7489,14 +7784,14 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/j/a/jako-2546-u-667-blanc-rhodamine-rouge-bleu-69b14a24ea7d4-1.webp",
         sizes: ["7", "8", "9", "9.5", "10", "10.5", "11", "12"],
         sizePrices: [
-          { size: "7", price: 127.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu" },
-          { size: "8", price: 127.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu" },
+          { size: "7", price: 128.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu" },
+          { size: "8", price: 128.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu" },
           { size: "9", price: 129.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu" },
-          { size: "9.5", price: 127.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu" },
-          { size: "10", price: 127.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu" },
-          { size: "10.5", price: 127.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu" },
-          { size: "11", price: 127.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu" },
-          { size: "12", price: 127.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu" },
+          { size: "9.5", price: 128.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu" },
+          { size: "10", price: 128.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu" },
+          { size: "10.5", price: 128.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu" },
+          { size: "11", price: 128.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu" },
+          { size: "12", price: 128.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2546-u-667-gants-de-gardien-jako-rs89-elite-blanc-rhodamine-rouge-bleu" },
         ],
       },
       {
@@ -7541,7 +7836,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         price: 89.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46878195349&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46878182674&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fa%2Fjako-2548-u-667-blanc-rhodamine-rouge-bleu-69b14a32c717d-1.webp&feedId=119546&k=c74b17b303299a920cb9b7d4ff656dedcf23f991",
         sizes: ["Talla 10.5", "Talla 11", "Talla 12", "Talla 8", "Talla 9", "Talla 9.5"],
       },
@@ -7585,7 +7880,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         price: 79.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46878195344&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46877123266&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fa%2Fjako-2547-u-667-blanc-rhodamine-rouge-bleu-69b14a33390f9-1.webp&feedId=119546&k=b7f9a985bf232a15f105607fded32ff7257d022b",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 12", "Talla 7", "Talla 8", "Talla 9", "Talla 9.5"],
       },
@@ -7678,7 +7973,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 53.19,
+        price: 54.19,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443426&a=3013769&m=65912",
@@ -7687,7 +7982,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 52.24,
+        price: 53.74,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401711-201-gants-de-gardien-joma-area-19-white-black",
@@ -7713,7 +8008,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 76.51,
+        price: 77.51,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44323037061&a=3013769&m=65912",
@@ -7722,7 +8017,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 75.36,
+        price: 76.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fgants-de-gardien-joma-area-19-blanc-noir",
@@ -7748,7 +8043,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 90.41,
+        price: 91.41,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44338943070&a=3013769&m=65912",
@@ -7757,7 +8052,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 89.14,
+        price: 90.64,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401362-013-gants-de-gardien-joma-area-24-turquesa-fluor",
@@ -7783,7 +8078,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 90.41,
+        price: 91.41,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44338943063&a=3013769&m=65912",
@@ -7792,7 +8087,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 89.14,
+        price: 90.64,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401362-603-gants-de-gardien-joma-area-24-rojo-marino",
@@ -7818,25 +8113,25 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 44.64,
-        priceMax: 46.65,
+        price: 45.64,
+        priceMax: 47.65,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443433&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma-401713-201-white-black-6a91abad2354d-1.webp&feedId=89032&k=458536cea79c31d3e9497c285a3cee192717aeb8",
         sizes: ["Talla 10", "Talla 11", "Talla 12", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 46.65, url: "https://www.awin1.com/pclick.php?p=45860443435&a=3013769&m=65912" },
-          { size: "Talla 11", price: 46.65, url: "https://www.awin1.com/pclick.php?p=45860443436&a=3013769&m=65912" },
-          { size: "Talla 12", price: 46.65, url: "https://www.awin1.com/pclick.php?p=45860443437&a=3013769&m=65912" },
-          { size: "Talla 7", price: 46.65, url: "https://www.awin1.com/pclick.php?p=45860443432&a=3013769&m=65912" },
-          { size: "Talla 8", price: 44.64, url: "https://www.awin1.com/pclick.php?p=45860443433&a=3013769&m=65912" },
-          { size: "Talla 9", price: 46.65, url: "https://www.awin1.com/pclick.php?p=45860443434&a=3013769&m=65912" },
+          { size: "Talla 10", price: 47.65, url: "https://www.awin1.com/pclick.php?p=45860443435&a=3013769&m=65912" },
+          { size: "Talla 11", price: 47.65, url: "https://www.awin1.com/pclick.php?p=45860443436&a=3013769&m=65912" },
+          { size: "Talla 12", price: 47.65, url: "https://www.awin1.com/pclick.php?p=45860443437&a=3013769&m=65912" },
+          { size: "Talla 7", price: 47.65, url: "https://www.awin1.com/pclick.php?p=45860443432&a=3013769&m=65912" },
+          { size: "Talla 8", price: 45.64, url: "https://www.awin1.com/pclick.php?p=45860443433&a=3013769&m=65912" },
+          { size: "Talla 9", price: 47.65, url: "https://www.awin1.com/pclick.php?p=45860443434&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 45.55,
+        price: 46.55,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877329921&a=3013769&m=65906",
@@ -7845,20 +8140,20 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 43.79,
-        priceMax: 45.75,
+        price: 45.29,
+        priceMax: 47.25,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401713-201-gants-de-gardien-joma-area-25-white-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/j/o/joma-401713-201-white-black-6a91abad2354d-1.webp",
         sizes: ["7", "8", "9", "10", "11", "12"],
         sizePrices: [
-          { size: "7", price: 45.75, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401713-201-gants-de-gardien-joma-area-25-white-black" },
-          { size: "8", price: 43.79, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401713-201-gants-de-gardien-joma-area-25-white-black" },
-          { size: "9", price: 45.75, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401713-201-gants-de-gardien-joma-area-25-white-black" },
-          { size: "10", price: 45.75, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401713-201-gants-de-gardien-joma-area-25-white-black" },
-          { size: "11", price: 45.75, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401713-201-gants-de-gardien-joma-area-25-white-black" },
-          { size: "12", price: 45.75, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401713-201-gants-de-gardien-joma-area-25-white-black" },
+          { size: "7", price: 47.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401713-201-gants-de-gardien-joma-area-25-white-black" },
+          { size: "8", price: 45.29, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401713-201-gants-de-gardien-joma-area-25-white-black" },
+          { size: "9", price: 47.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401713-201-gants-de-gardien-joma-area-25-white-black" },
+          { size: "10", price: 47.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401713-201-gants-de-gardien-joma-area-25-white-black" },
+          { size: "11", price: 47.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401713-201-gants-de-gardien-joma-area-25-white-black" },
+          { size: "12", price: 47.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401713-201-gants-de-gardien-joma-area-25-white-black" },
         ],
       },
       {
@@ -7889,7 +8184,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 96.13,
+        price: 97.13,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443440&a=3013769&m=65912",
@@ -7898,7 +8193,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 94.82,
+        price: 96.32,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401943-201-gants-de-gardien-joma-area-360-white-black",
@@ -7924,7 +8219,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 96.13,
+        price: 97.13,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529441700&a=3013769&m=65912",
@@ -7933,7 +8228,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 94.82,
+        price: 96.32,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401181-108-gants-de-gardien-joma-area-360-negro-naranja",
@@ -7960,19 +8255,19 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 54.0,
-        priceMax: 96.13,
+        priceMax: 97.13,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529441706&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401181.121_0.webp&feedId=89032&k=608abd8ce1404eef7212cc1434d26d4b3fac0413",
         sizes: ["Talla 10", "Talla 11", "Talla 12", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 96.13, url: "https://www.awin1.com/pclick.php?p=42529441708&a=3013769&m=65912" },
-          { size: "Talla 11", price: 96.13, url: "https://www.awin1.com/pclick.php?p=42529441709&a=3013769&m=65912" },
-          { size: "Talla 12", price: 96.13, url: "https://www.awin1.com/pclick.php?p=42529441710&a=3013769&m=65912" },
+          { size: "Talla 10", price: 97.13, url: "https://www.awin1.com/pclick.php?p=42529441708&a=3013769&m=65912" },
+          { size: "Talla 11", price: 97.13, url: "https://www.awin1.com/pclick.php?p=42529441709&a=3013769&m=65912" },
+          { size: "Talla 12", price: 97.13, url: "https://www.awin1.com/pclick.php?p=42529441710&a=3013769&m=65912" },
           { size: "Talla 7", price: 54.0, url: "https://www.awin1.com/pclick.php?p=42529441706&a=3013769&m=65912" },
-          { size: "Talla 8", price: 96.13, url: "https://www.awin1.com/pclick.php?p=42529441707&a=3013769&m=65912" },
-          { size: "Talla 9", price: 96.13, url: "https://www.awin1.com/pclick.php?p=37923975939&a=3013769&m=65912" },
+          { size: "Talla 8", price: 97.13, url: "https://www.awin1.com/pclick.php?p=42529441707&a=3013769&m=65912" },
+          { size: "Talla 9", price: 97.13, url: "https://www.awin1.com/pclick.php?p=37923975939&a=3013769&m=65912" },
         ],
       },
       {
@@ -7987,7 +8282,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       {
         store: "FootStoreFR",
         price: 55.0,
-        priceMax: 94.82,
+        priceMax: 96.32,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401181-121-gants-de-gardien-joma-area-360-noir-jaune-fluor",
@@ -7995,11 +8290,11 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         sizes: ["7", "8", "9", "10", "11", "12"],
         sizePrices: [
           { size: "7", price: 55.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401181-121-gants-de-gardien-joma-area-360-noir-jaune-fluor" },
-          { size: "8", price: 94.82, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401181-121-gants-de-gardien-joma-area-360-noir-jaune-fluor" },
-          { size: "9", price: 94.82, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401181-121-gants-de-gardien-joma-area-360-noir-jaune-fluor" },
-          { size: "10", price: 94.82, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401181-121-gants-de-gardien-joma-area-360-noir-jaune-fluor" },
-          { size: "11", price: 94.82, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401181-121-gants-de-gardien-joma-area-360-noir-jaune-fluor" },
-          { size: "12", price: 94.82, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401181-121-gants-de-gardien-joma-area-360-noir-jaune-fluor" },
+          { size: "8", price: 96.32, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401181-121-gants-de-gardien-joma-area-360-noir-jaune-fluor" },
+          { size: "9", price: 96.32, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401181-121-gants-de-gardien-joma-area-360-noir-jaune-fluor" },
+          { size: "10", price: 96.32, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401181-121-gants-de-gardien-joma-area-360-noir-jaune-fluor" },
+          { size: "11", price: 96.32, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401181-121-gants-de-gardien-joma-area-360-noir-jaune-fluor" },
+          { size: "12", price: 96.32, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401181-121-gants-de-gardien-joma-area-360-noir-jaune-fluor" },
         ],
       },
       {
@@ -8030,7 +8325,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 45.01,
+        price: 46.01,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529498535&a=3013769&m=65912",
@@ -8039,7 +8334,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 44.13,
+        price: 45.63,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400911-105-gants-de-gardien-joma-area-360-negro-fucsia",
@@ -8065,7 +8360,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 46.65,
+        price: 47.65,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443438&a=3013769&m=65912",
@@ -8074,7 +8369,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 45.75,
+        price: 47.25,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401712-117-gants-de-gardien-joma-area-360-negro-verde-fluor",
@@ -8100,7 +8395,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 46.65,
+        price: 47.65,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443420&a=3013769&m=65912",
@@ -8109,7 +8404,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 45.75,
+        price: 47.25,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401712-207-gants-de-gardien-joma-area-white-royal",
@@ -8135,7 +8430,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 84.68,
+        price: 85.68,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443408&a=3013769&m=65912",
@@ -8144,7 +8439,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 83.47,
+        price: 84.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401942-701-gants-de-gardien-joma-area-royal-black",
@@ -8170,7 +8465,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 46.65,
+        price: 47.65,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443378&a=3013769&m=65912",
@@ -8179,7 +8474,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 45.75,
+        price: 47.25,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401713-119-gants-de-gardien-joma-area-black",
@@ -8205,7 +8500,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 46.65,
+        price: 47.65,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443385&a=3013769&m=65912",
@@ -8214,7 +8509,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 45.75,
+        price: 47.25,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401712-106-gants-de-gardien-joma-area-black-red",
@@ -8240,7 +8535,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 53.19,
+        price: 54.19,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443396&a=3013769&m=65912",
@@ -8249,7 +8544,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 52.24,
+        price: 53.74,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401711-117-gants-de-gardien-joma-area-negro-verde-fluor",
@@ -8275,7 +8570,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 96.13,
+        price: 97.13,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443390&a=3013769&m=65912",
@@ -8284,7 +8579,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 94.82,
+        price: 96.32,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401943-051-gants-de-gardien-joma-area-naranja-fluor",
@@ -8310,23 +8605,23 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 30.3,
-        priceMax: 65.0,
+        price: 31.3,
+        priceMax: 66.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38942325959&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_400422.501_0.webp&feedId=89032&k=be1da73d53a5709470e1713d2706911366e86034",
         sizes: ["Talla 10", "Talla 11", "Talla 12", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 30.3, url: "https://www.awin1.com/pclick.php?p=38942325960&a=3013769&m=65912" },
-          { size: "Talla 11", price: 65.0, url: "https://www.awin1.com/pclick.php?p=38942325961&a=3013769&m=65912" },
-          { size: "Talla 12", price: 30.3, url: "https://www.awin1.com/pclick.php?p=44338937040&a=3013769&m=65912" },
-          { size: "Talla 9", price: 30.3, url: "https://www.awin1.com/pclick.php?p=38942325959&a=3013769&m=65912" },
+          { size: "Talla 10", price: 31.3, url: "https://www.awin1.com/pclick.php?p=38942325960&a=3013769&m=65912" },
+          { size: "Talla 11", price: 66.0, url: "https://www.awin1.com/pclick.php?p=38942325961&a=3013769&m=65912" },
+          { size: "Talla 12", price: 31.3, url: "https://www.awin1.com/pclick.php?p=44338937040&a=3013769&m=65912" },
+          { size: "Talla 9", price: 31.3, url: "https://www.awin1.com/pclick.php?p=38942325959&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 65.0,
+        price: 66.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877966686&a=3013769&m=65906",
@@ -8335,7 +8630,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.53,
+        price: 31.03,
         priceMax: 56.0,
         shipping: 7.99,
         currency: "EUR",
@@ -8343,10 +8638,10 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/j/o/joma_400422.501_0.webp",
         sizes: ["9", "10", "11", "12"],
         sizePrices: [
-          { size: "9", price: 29.53, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400422-501-gants-de-gardien-joma-area-fuschia-noir" },
-          { size: "10", price: 29.53, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400422-501-gants-de-gardien-joma-area-fuschia-noir" },
+          { size: "9", price: 31.03, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400422-501-gants-de-gardien-joma-area-fuschia-noir" },
+          { size: "10", price: 31.03, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400422-501-gants-de-gardien-joma-area-fuschia-noir" },
           { size: "11", price: 56.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400422-501-gants-de-gardien-joma-area-fuschia-noir" },
-          { size: "12", price: 29.53, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400422-501-gants-de-gardien-joma-area-fuschia-noir" },
+          { size: "12", price: 31.03, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400422-501-gants-de-gardien-joma-area-fuschia-noir" },
         ],
       },
       {
@@ -8375,7 +8670,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 84.68,
+        price: 85.68,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443402&a=3013769&m=65912",
@@ -8384,7 +8679,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 83.47,
+        price: 84.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401942-530-gants-de-gardien-joma-area-pink",
@@ -8410,7 +8705,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 107.57,
+        price: 108.57,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443452&a=3013769&m=65912",
@@ -8419,7 +8714,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 106.17,
+        price: 107.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401944-201-gants-de-gardien-joma-area-tech-white-black",
@@ -8445,7 +8740,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 107.57,
+        price: 108.57,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443446&a=3013769&m=65912",
@@ -8454,7 +8749,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 106.17,
+        price: 107.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401944-116-gants-de-gardien-joma-area-tech-black-turquoise",
@@ -8480,7 +8775,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 96.13,
+        price: 97.13,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443414&a=3013769&m=65912",
@@ -8489,7 +8784,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 94.82,
+        price: 96.32,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401943-021-gants-de-gardien-joma-area-verde-fluor-negro",
@@ -8515,7 +8810,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 56.88,
+        price: 57.88,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529622818&a=3013769&m=65912",
@@ -8524,7 +8819,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 55.9,
+        price: 57.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401366-721-gants-de-gardien-joma-brave-royal-amarillo-fluor",
@@ -8550,7 +8845,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 30.3,
+        price: 31.3,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443485&a=3013769&m=65912",
@@ -8559,7 +8854,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.53,
+        price: 31.03,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401709-700-gants-de-gardien-joma-brave-royal",
@@ -8585,7 +8880,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 52.39,
+        price: 53.39,
         priceMax: 58.0,
         shipping: 11.99,
         currency: "EUR",
@@ -8593,7 +8888,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401183.220_0.webp&feedId=89032&k=17538421eab473ea1a3217753d252b8b2a7aa910",
         sizes: ["Talla 12", "Talla 9"],
         sizePrices: [
-          { size: "Talla 12", price: 52.39, url: "https://www.awin1.com/pclick.php?p=44338937041&a=3013769&m=65912" },
+          { size: "Talla 12", price: 53.39, url: "https://www.awin1.com/pclick.php?p=44338937041&a=3013769&m=65912" },
           { size: "Talla 9", price: 58.0, url: "https://www.awin1.com/pclick.php?p=42529441711&a=3013769&m=65912" },
         ],
       },
@@ -8608,7 +8903,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 51.44,
+        price: 52.94,
         priceMax: 54.0,
         shipping: 7.99,
         currency: "EUR",
@@ -8617,7 +8912,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         sizes: ["9", "12"],
         sizePrices: [
           { size: "9", price: 54.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401183-220-gants-de-gardien-joma-brave-multicolore" },
-          { size: "12", price: 51.44, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401183-220-gants-de-gardien-joma-brave-multicolore" },
+          { size: "12", price: 52.94, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401183-220-gants-de-gardien-joma-brave-multicolore" },
         ],
       },
       {
@@ -8644,7 +8939,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 47.0,
+        price: 48.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529441714&a=3013769&m=65912",
@@ -8653,7 +8948,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 47.0,
+        price: 48.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46890352053&a=3013769&m=65906",
@@ -8688,7 +8983,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 56.88,
+        price: 57.88,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529622813&a=3013769&m=65912",
@@ -8697,7 +8992,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 55.9,
+        price: 57.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401366-105-gants-de-gardien-joma-brave-negro-rosa",
@@ -8723,7 +9018,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 50.34,
+        price: 51.34,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443458&a=3013769&m=65912",
@@ -8732,7 +9027,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 49.41,
+        price: 50.91,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401947-118-gants-de-gardien-joma-brave-black",
@@ -8758,7 +9053,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 50.34,
+        price: 51.34,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443464&a=3013769&m=65912",
@@ -8767,7 +9062,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 49.41,
+        price: 50.91,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401947-111-gants-de-gardien-joma-brave-black-grey",
@@ -8793,7 +9088,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 50.34,
+        price: 51.34,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443477&a=3013769&m=65912",
@@ -8802,7 +9097,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 49.41,
+        price: 50.91,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401947-117-gants-de-gardien-joma-brave-negro-verde-fluor",
@@ -8828,7 +9123,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 30.3,
+        price: 31.3,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443479&a=3013769&m=65912",
@@ -8837,7 +9132,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.53,
+        price: 31.03,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401709-600-gants-de-gardien-joma-brave-red",
@@ -8863,7 +9158,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.58,
+        price: 16.58,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44338937043&a=3013769&m=65912",
@@ -8872,7 +9167,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 14.94,
+        price: 16.44,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401272-601-gants-de-gardien-joma-calcio-23-rojo-negro-taille-8",
@@ -8898,7 +9193,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.58,
+        price: 16.58,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44338937042&a=3013769&m=65912",
@@ -8907,7 +9202,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 14.94,
+        price: 16.44,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401272-054-gants-de-gardien-joma-calcio-23-naranja-fluor-lima-taille-8",
@@ -8933,7 +9228,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 23.76,
+        price: 23.98,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443505&a=3013769&m=65912",
@@ -8942,7 +9237,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.05,
+        price: 23.98,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401950-701-gants-de-gardien-joma-calcio-royal",
@@ -8968,7 +9263,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.58,
+        price: 16.58,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443510&a=3013769&m=65912",
@@ -8977,7 +9272,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 14.94,
+        price: 16.44,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401707-717-gants-de-gardien-joma-calcio-royal-verde-fluor",
@@ -9003,7 +9298,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.58,
+        price: 16.58,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443490&a=3013769&m=65912",
@@ -9012,7 +9307,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 14.94,
+        price: 16.44,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401707-041-gants-de-gardien-joma-calcio-coral-fluor-negro",
@@ -9038,7 +9333,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.58,
+        price: 16.58,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443495&a=3013769&m=65912",
@@ -9047,7 +9342,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 14.94,
+        price: 16.44,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401707-607-gants-de-gardien-joma-calcio-red",
@@ -9073,7 +9368,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 23.76,
+        price: 23.98,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443500&a=3013769&m=65912",
@@ -9082,7 +9377,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.05,
+        price: 23.98,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401950-601-gants-de-gardien-joma-calcio-red-black",
@@ -9108,7 +9403,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 23.76,
+        price: 23.98,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443515&a=3013769&m=65912",
@@ -9117,7 +9412,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.05,
+        price: 23.98,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401950-021-gants-de-gardien-joma-calcio-verde-fluor-negro",
@@ -9138,57 +9433,48 @@ const minedGloveProductsChunk2: GloveProduct[] = [
   {
     id: "joma-guantes-de-portero-joma-gk-panther-azul",
     brand: "Joma",
-    model: "Guantes de portero Joma GK Panther - Azul (401182.317)",
+    model: "Guantes de portero Joma GK Panther - Azul (401182.308)",
     colour: "Azul",
     offers: [
       {
         store: "FootStoreES",
-        price: 54.0,
-        priceMax: 59.0,
+        price: 59.0,
+        priceMax: 59.52,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42553066808&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401182.317_0.webp&feedId=89032&k=664a6ddc236f878358dba03b4f1f49e676d23f0e",
-        sizes: ["Talla 10", "Talla 11", "Talla 12", "Talla 7", "Talla 8", "Talla 9"],
+        url: "https://www.awin1.com/pclick.php?p=42529441718&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401182.308_0.webp&feedId=89032&k=a305a2d72288b14fbb0bc2975641f53d234c03ad",
+        sizes: ["Talla 10", "Talla 11", "Talla 12", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 58.52, url: "https://www.awin1.com/pclick.php?p=42529441721&a=3013769&m=65912" },
-          { size: "Talla 11", price: 58.52, url: "https://www.awin1.com/pclick.php?p=42529441722&a=3013769&m=65912" },
-          { size: "Talla 12", price: 58.52, url: "https://www.awin1.com/pclick.php?p=42529441723&a=3013769&m=65912" },
-          { size: "Talla 7", price: 54.0, url: "https://www.awin1.com/pclick.php?p=42553066808&a=3013769&m=65912" },
-          { size: "Talla 8", price: 59.0, url: "https://www.awin1.com/pclick.php?p=42553066809&a=3013769&m=65912" },
-          { size: "Talla 9", price: 58.52, url: "https://www.awin1.com/pclick.php?p=44338937046&a=3013769&m=65912" },
+          { size: "Talla 10", price: 59.52, url: "https://www.awin1.com/pclick.php?p=44338937045&a=3013769&m=65912" },
+          { size: "Talla 11", price: 59.0, url: "https://www.awin1.com/pclick.php?p=42529441718&a=3013769&m=65912" },
+          { size: "Talla 12", price: 59.52, url: "https://www.awin1.com/pclick.php?p=42529441719&a=3013769&m=65912" },
+          { size: "Talla 9", price: 59.52, url: "https://www.awin1.com/pclick.php?p=44338937044&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 54.0,
-        priceMax: 59.0,
+        price: 59.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46890142260&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401182.317_0.webp&feedId=119546&k=664a6ddc236f878358dba03b4f1f49e676d23f0e",
-        sizes: ["Talla 7", "Talla 8"],
-        sizePrices: [
-          { size: "Talla 7", price: 54.0, url: "https://www.awin1.com/pclick.php?p=46890142260&a=3013769&m=65906" },
-          { size: "Talla 8", price: 59.0, url: "https://www.awin1.com/pclick.php?p=46890315111&a=3013769&m=65906" },
-        ],
+        url: "https://www.awin1.com/pclick.php?p=46890533717&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401182.308_0.webp&feedId=119546&k=a305a2d72288b14fbb0bc2975641f53d234c03ad",
+        sizes: ["Talla 11"],
       },
       {
         store: "FootStoreFR",
-        price: 54.0,
-        priceMax: 59.0,
+        price: 59.02,
+        priceMax: 60.0,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-317-gants-de-gardien-joma-gk-panther-bleu-vert-jaune",
-        imageUrl: "https://cdn.blazimg.com/1800/product/j/o/joma_401182.317_0.webp",
-        sizes: ["7", "8", "9", "10", "11", "12"],
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-308-gants-de-gardien-joma-gk-panther-bleu-orange",
+        imageUrl: "https://cdn.blazimg.com/1800/product/j/o/joma_401182.308_0.webp",
+        sizes: ["9", "10", "11", "12"],
         sizePrices: [
-          { size: "7", price: 54.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-317-gants-de-gardien-joma-gk-panther-bleu-vert-jaune" },
-          { size: "8", price: 59.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-317-gants-de-gardien-joma-gk-panther-bleu-vert-jaune" },
-          { size: "9", price: 57.52, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-317-gants-de-gardien-joma-gk-panther-bleu-vert-jaune" },
-          { size: "10", price: 57.52, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-317-gants-de-gardien-joma-gk-panther-bleu-vert-jaune" },
-          { size: "11", price: 57.52, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-317-gants-de-gardien-joma-gk-panther-bleu-vert-jaune" },
-          { size: "12", price: 57.52, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-317-gants-de-gardien-joma-gk-panther-bleu-vert-jaune" },
+          { size: "9", price: 59.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-308-gants-de-gardien-joma-gk-panther-bleu-orange" },
+          { size: "10", price: 59.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-308-gants-de-gardien-joma-gk-panther-bleu-orange" },
+          { size: "11", price: 60.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-308-gants-de-gardien-joma-gk-panther-bleu-orange" },
+          { size: "12", price: 59.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-308-gants-de-gardien-joma-gk-panther-bleu-orange" },
         ],
       },
       {
@@ -9214,48 +9500,57 @@ const minedGloveProductsChunk2: GloveProduct[] = [
   {
     id: "joma-guantes-de-portero-joma-gk-panther-azul-2",
     brand: "Joma",
-    model: "Guantes de portero Joma GK Panther - Azul (401182.308)",
+    model: "Guantes de portero Joma GK Panther - Azul (401182.317)",
     colour: "Azul",
     offers: [
       {
         store: "FootStoreES",
-        price: 58.52,
-        priceMax: 59.0,
+        price: 54.0,
+        priceMax: 60.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44338937044&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401182.308_0.webp&feedId=89032&k=a305a2d72288b14fbb0bc2975641f53d234c03ad",
-        sizes: ["Talla 10", "Talla 11", "Talla 12", "Talla 9"],
+        url: "https://www.awin1.com/pclick.php?p=42553066808&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401182.317_0.webp&feedId=89032&k=664a6ddc236f878358dba03b4f1f49e676d23f0e",
+        sizes: ["Talla 10", "Talla 11", "Talla 12", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 58.52, url: "https://www.awin1.com/pclick.php?p=44338937045&a=3013769&m=65912" },
-          { size: "Talla 11", price: 59.0, url: "https://www.awin1.com/pclick.php?p=42529441718&a=3013769&m=65912" },
-          { size: "Talla 12", price: 58.52, url: "https://www.awin1.com/pclick.php?p=42529441719&a=3013769&m=65912" },
-          { size: "Talla 9", price: 58.52, url: "https://www.awin1.com/pclick.php?p=44338937044&a=3013769&m=65912" },
+          { size: "Talla 10", price: 59.52, url: "https://www.awin1.com/pclick.php?p=42529441721&a=3013769&m=65912" },
+          { size: "Talla 11", price: 59.52, url: "https://www.awin1.com/pclick.php?p=42529441722&a=3013769&m=65912" },
+          { size: "Talla 12", price: 59.52, url: "https://www.awin1.com/pclick.php?p=42529441723&a=3013769&m=65912" },
+          { size: "Talla 7", price: 54.0, url: "https://www.awin1.com/pclick.php?p=42553066808&a=3013769&m=65912" },
+          { size: "Talla 8", price: 60.0, url: "https://www.awin1.com/pclick.php?p=42553066809&a=3013769&m=65912" },
+          { size: "Talla 9", price: 59.52, url: "https://www.awin1.com/pclick.php?p=44338937046&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 59.0,
+        price: 54.0,
+        priceMax: 60.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46890533717&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401182.308_0.webp&feedId=119546&k=a305a2d72288b14fbb0bc2975641f53d234c03ad",
-        sizes: ["Talla 11"],
+        url: "https://www.awin1.com/pclick.php?p=46890142260&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401182.317_0.webp&feedId=119546&k=664a6ddc236f878358dba03b4f1f49e676d23f0e",
+        sizes: ["Talla 7", "Talla 8"],
+        sizePrices: [
+          { size: "Talla 7", price: 54.0, url: "https://www.awin1.com/pclick.php?p=46890142260&a=3013769&m=65906" },
+          { size: "Talla 8", price: 60.0, url: "https://www.awin1.com/pclick.php?p=46890315111&a=3013769&m=65906" },
+        ],
       },
       {
         store: "FootStoreFR",
-        price: 57.52,
-        priceMax: 60.0,
+        price: 55.0,
+        priceMax: 59.02,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-308-gants-de-gardien-joma-gk-panther-bleu-orange",
-        imageUrl: "https://cdn.blazimg.com/1800/product/j/o/joma_401182.308_0.webp",
-        sizes: ["9", "10", "11", "12"],
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-317-gants-de-gardien-joma-gk-panther-bleu-vert-jaune",
+        imageUrl: "https://cdn.blazimg.com/1800/product/j/o/joma_401182.317_0.webp",
+        sizes: ["7", "8", "9", "10", "11", "12"],
         sizePrices: [
-          { size: "9", price: 57.52, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-308-gants-de-gardien-joma-gk-panther-bleu-orange" },
-          { size: "10", price: 57.52, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-308-gants-de-gardien-joma-gk-panther-bleu-orange" },
-          { size: "11", price: 60.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-308-gants-de-gardien-joma-gk-panther-bleu-orange" },
-          { size: "12", price: 57.52, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-308-gants-de-gardien-joma-gk-panther-bleu-orange" },
+          { size: "7", price: 55.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-317-gants-de-gardien-joma-gk-panther-bleu-vert-jaune" },
+          { size: "8", price: 59.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-317-gants-de-gardien-joma-gk-panther-bleu-vert-jaune" },
+          { size: "9", price: 59.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-317-gants-de-gardien-joma-gk-panther-bleu-vert-jaune" },
+          { size: "10", price: 59.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-317-gants-de-gardien-joma-gk-panther-bleu-vert-jaune" },
+          { size: "11", price: 59.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-317-gants-de-gardien-joma-gk-panther-bleu-vert-jaune" },
+          { size: "12", price: 59.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401182-317-gants-de-gardien-joma-gk-panther-bleu-vert-jaune" },
         ],
       },
       {
@@ -9284,7 +9579,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.9,
+        price: 39.9,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443532&a=3013769&m=65912",
@@ -9293,7 +9588,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 38.06,
+        price: 39.56,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401945-208-gants-de-gardien-joma-gk-pro-white-orange",
@@ -9319,7 +9614,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.03,
+        price: 28.03,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44338943074&a=3013769&m=65912",
@@ -9328,7 +9623,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.29,
+        price: 27.79,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400908-216-gants-de-gardien-joma-gk-pro-blanco-turquesa",
@@ -9354,7 +9649,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.03,
+        price: 28.03,
         priceMax: 59.0,
         shipping: 11.99,
         currency: "EUR",
@@ -9362,7 +9657,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_400908.106_negro-rojo_1.webp&feedId=89032&k=da84cd9bbb2c63fa9352e19bcb6de822ef1af338",
         sizes: ["Talla 11", "Talla 9"],
         sizePrices: [
-          { size: "Talla 11", price: 27.03, url: "https://www.awin1.com/pclick.php?p=44338943078&a=3013769&m=65912" },
+          { size: "Talla 11", price: 28.03, url: "https://www.awin1.com/pclick.php?p=44338943078&a=3013769&m=65912" },
           { size: "Talla 9", price: 59.0, url: "https://www.awin1.com/pclick.php?p=42529622829&a=3013769&m=65912" },
         ],
       },
@@ -9377,7 +9672,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.29,
+        price: 27.79,
         priceMax: 59.0,
         shipping: 7.99,
         currency: "EUR",
@@ -9386,7 +9681,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         sizes: ["9", "11"],
         sizePrices: [
           { size: "9", price: 59.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400908-106-gants-de-gardien-joma-gk-pro-negro-rojo" },
-          { size: "11", price: 26.29, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400908-106-gants-de-gardien-joma-gk-pro-negro-rojo" },
+          { size: "11", price: 27.79, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400908-106-gants-de-gardien-joma-gk-pro-negro-rojo" },
         ],
       },
       {
@@ -9413,7 +9708,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.9,
+        price: 39.9,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443520&a=3013769&m=65912",
@@ -9422,7 +9717,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 38.06,
+        price: 39.56,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401945-122-gants-de-gardien-joma-gk-pro-black-gold",
@@ -9448,7 +9743,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.9,
+        price: 39.9,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443526&a=3013769&m=65912",
@@ -9457,7 +9752,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 38.06,
+        price: 39.56,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401945-106-gants-de-gardien-joma-gk-pro-black-red",
@@ -9483,7 +9778,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.45,
+        price: 28.45,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443548&a=3013769&m=65912",
@@ -9492,7 +9787,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.71,
+        price: 28.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401949-316-gants-de-gardien-joma-hunter-dark-navy-turquesa",
@@ -9536,7 +9831,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 28.0,
+        price: 29.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400909-042-gants-de-gardien-joma-hunter-coral-blanco",
@@ -9562,7 +9857,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.45,
+        price: 28.45,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443539&a=3013769&m=65912",
@@ -9571,7 +9866,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.71,
+        price: 28.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401949-116-gants-de-gardien-joma-hunter-black-turquoise",
@@ -9597,7 +9892,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.45,
+        price: 28.45,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443557&a=3013769&m=65912",
@@ -9606,7 +9901,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.71,
+        price: 28.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401949-809-gants-de-gardien-joma-hunter-naranja-amarillo",
@@ -9632,7 +9927,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.58,
+        price: 16.58,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443566&a=3013769&m=65912",
@@ -9641,7 +9936,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 14.94,
+        price: 16.44,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401708-880-gants-de-gardien-joma-hunter-orange",
@@ -9672,7 +9967,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44212468252&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401477.601_rojo-negro_1.webp&feedId=89032&k=48b8d21210733da81ffe0ceb38e8a02b5f2ec739",
-        sizes: ["Talla 7"],
+        sizes: ["Talla 12", "Talla 7"],
       },
       {
         store: "SportIsGoodES",
@@ -9681,60 +9976,16 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877291738&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401477.601_rojo-negro_1.webp&feedId=119546&k=48b8d21210733da81ffe0ceb38e8a02b5f2ec739",
-        sizes: ["Talla 7"],
-      },
-    ],
-  },
-  {
-    id: "joma-guantes-de-portero-joma-hunter-verde",
-    brand: "Joma",
-    model: "Guantes de portero Joma Hunter - Verde (400909.417)",
-    colour: "Verde",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 37.0,
-        shipping: 11.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42529441724&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_400909.417_0.webp&feedId=89032&k=fd98f714b8014d3fc94ad5a206a1e442a142366f",
-        sizes: ["Talla 7", "Talla 8"],
-      },
-      {
-        store: "SportIsGoodES",
-        price: 37.0,
-        shipping: 11.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877980743&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_400909.417_0.webp&feedId=119546&k=fd98f714b8014d3fc94ad5a206a1e442a142366f",
-        sizes: ["Talla 7", "Talla 8"],
+        sizes: ["Talla 12", "Talla 7"],
       },
     ],
   },
   {
     id: "joma-gants-de-gardien-joma-hunter-vert",
     brand: "Joma",
-    model: "Guantes de portero Joma Hunter - Verde (401477.021)",
+    model: "Guantes de portero Joma Hunter - Verde",
     colour: "Verde",
     offers: [
-      {
-        store: "FootStoreES",
-        price: 27.45,
-        shipping: 11.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44338943094&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401477.021_verde-fluor-negro_1.webp&feedId=89032&k=6c19a5e13574f2964a1c339be46c32b88072574e",
-        sizes: ["Talla 5"],
-      },
-      {
-        store: "FootStoreFR",
-        price: 26.71,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401477-021-gants-de-gardien-joma-hunter-verde-fluor-negro",
-        imageUrl: "https://cdn.blazimg.com/1800/product/j/o/joma_401477.021_verde-fluor-negro_1.webp",
-        sizes: ["5"],
-      },
       {
         store: "SportIsGoodFR",
         price: 28.19,
@@ -9743,6 +9994,44 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F401477-021-gants-de-gardien-joma-hunter-verde-fluor-negro",
         imageUrl: "https://cdn.blazimg.com/1800/product/j/o/joma_401477.021_verde-fluor-negro_1.webp",
         sizes: ["5"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 28.21,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401477-021-gants-de-gardien-joma-hunter-verde-fluor-negro",
+        imageUrl: "https://cdn.blazimg.com/1800/product/j/o/joma_401477.021_verde-fluor-negro_1.webp",
+        sizes: ["5"],
+      },
+      {
+        store: "FootStoreES",
+        price: 28.45,
+        priceMax: 37.0,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=44338943094&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401477.021_verde-fluor-negro_1.webp&feedId=89032&k=6c19a5e13574f2964a1c339be46c32b88072574e",
+        sizes: ["Talla 5", "Talla 7", "Talla 8"],
+        sizePrices: [
+          { size: "Talla 5", price: 28.45, url: "https://www.awin1.com/pclick.php?p=44338943094&a=3013769&m=65912" },
+          { size: "Talla 7", price: 30.0, url: "https://www.awin1.com/pclick.php?p=44212468254&a=3013769&m=65912" },
+          { size: "Talla 8", price: 37.0, url: "https://www.awin1.com/pclick.php?p=42529441724&a=3013769&m=65912" },
+        ],
+      },
+      {
+        store: "SportIsGoodES",
+        price: 30.0,
+        priceMax: 37.0,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46877662698&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401477.021_verde-fluor-negro_1.webp&feedId=119546&k=6c19a5e13574f2964a1c339be46c32b88072574e",
+        sizes: ["Talla 7", "Talla 8"],
+        sizePrices: [
+          { size: "Talla 7", price: 30.0, url: "https://www.awin1.com/pclick.php?p=46877662698&a=3013769&m=65906" },
+          { size: "Talla 8", price: 37.0, url: "https://www.awin1.com/pclick.php?p=46877980743&a=3013769&m=65906" },
+        ],
       },
     ],
   },
@@ -9754,7 +10043,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 41.74,
+        price: 42.74,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443590&a=3013769&m=65912",
@@ -9763,7 +10052,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 40.88,
+        price: 42.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401714-204-gants-de-gardien-joma-panther-white-green",
@@ -9789,7 +10078,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 41.74,
+        price: 42.74,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443596&a=3013769&m=65912",
@@ -9798,7 +10087,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 40.88,
+        price: 42.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401714-203-gants-de-gardien-joma-panther-white-navy",
@@ -9824,7 +10113,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 73.24,
+        price: 74.24,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44338943095&a=3013769&m=65912",
@@ -9833,7 +10122,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 72.12,
+        price: 73.62,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401361-801-gants-de-gardien-joma-panther-naranja-negro",
@@ -9859,7 +10148,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 73.24,
+        price: 74.24,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44338943101&a=3013769&m=65912",
@@ -9868,7 +10157,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 72.12,
+        price: 73.62,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401361-108-gants-de-gardien-joma-panther-negro-naranja",
@@ -9894,7 +10183,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 73.24,
+        price: 74.24,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443572&a=3013769&m=65912",
@@ -9903,7 +10192,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 72.12,
+        price: 73.62,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401946-116-gants-de-gardien-joma-panther-black",
@@ -9929,7 +10218,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 73.24,
+        price: 74.24,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443578&a=3013769&m=65912",
@@ -9938,7 +10227,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 72.12,
+        price: 73.62,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401946-114-gants-de-gardien-joma-panther-black-violet",
@@ -9964,7 +10253,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 73.24,
+        price: 74.24,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443584&a=3013769&m=65912",
@@ -9973,7 +10262,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 72.12,
+        price: 73.62,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401946-117-gants-de-gardien-joma-panther-negro-verde-fluor",
@@ -10000,18 +10289,18 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 54.0,
-        priceMax: 62.2,
+        priceMax: 63.2,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42553066814&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_401195.301_0.webp&feedId=89032&k=64ee49d53a4ddb0549451633ac073bbf40d9a954",
         sizes: ["Talla 10", "Talla 11", "Talla 12", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 62.2, url: "https://www.awin1.com/pclick.php?p=42529441727&a=3013769&m=65912" },
+          { size: "Talla 10", price: 63.2, url: "https://www.awin1.com/pclick.php?p=42529441727&a=3013769&m=65912" },
           { size: "Talla 11", price: 54.0, url: "https://www.awin1.com/pclick.php?p=42553066815&a=3013769&m=65912" },
-          { size: "Talla 12", price: 62.2, url: "https://www.awin1.com/pclick.php?p=44338937047&a=3013769&m=65912" },
+          { size: "Talla 12", price: 63.2, url: "https://www.awin1.com/pclick.php?p=44338937047&a=3013769&m=65912" },
           { size: "Talla 8", price: 54.0, url: "https://www.awin1.com/pclick.php?p=42553066814&a=3013769&m=65912" },
-          { size: "Talla 9", price: 62.2, url: "https://www.awin1.com/pclick.php?p=42529441726&a=3013769&m=65912" },
+          { size: "Talla 9", price: 63.2, url: "https://www.awin1.com/pclick.php?p=42529441726&a=3013769&m=65912" },
         ],
       },
       {
@@ -10026,7 +10315,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       {
         store: "FootStoreFR",
         price: 55.0,
-        priceMax: 61.17,
+        priceMax: 62.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401195-301-gants-de-gardien-joma-premier-bleu-noir-jaune-fluo",
@@ -10034,10 +10323,10 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         sizes: ["8", "9", "10", "11", "12"],
         sizePrices: [
           { size: "8", price: 55.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401195-301-gants-de-gardien-joma-premier-bleu-noir-jaune-fluo" },
-          { size: "9", price: 61.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401195-301-gants-de-gardien-joma-premier-bleu-noir-jaune-fluo" },
-          { size: "10", price: 61.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401195-301-gants-de-gardien-joma-premier-bleu-noir-jaune-fluo" },
+          { size: "9", price: 62.67, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401195-301-gants-de-gardien-joma-premier-bleu-noir-jaune-fluo" },
+          { size: "10", price: 62.67, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401195-301-gants-de-gardien-joma-premier-bleu-noir-jaune-fluo" },
           { size: "11", price: 55.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401195-301-gants-de-gardien-joma-premier-bleu-noir-jaune-fluo" },
-          { size: "12", price: 61.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401195-301-gants-de-gardien-joma-premier-bleu-noir-jaune-fluo" },
+          { size: "12", price: 62.67, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401195-301-gants-de-gardien-joma-premier-bleu-noir-jaune-fluo" },
         ],
       },
       {
@@ -10111,7 +10400,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 61.38,
+        price: 62.38,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443626&a=3013769&m=65912",
@@ -10120,7 +10409,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 60.36,
+        price: 61.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401948-717-gants-de-gardien-joma-premier-royal",
@@ -10146,7 +10435,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 33.57,
+        price: 34.57,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443602&a=3013769&m=65912",
@@ -10155,7 +10444,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 32.78,
+        price: 34.28,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401710-061-gants-de-gardien-joma-premier-amarillo-fluor-negro",
@@ -10181,7 +10470,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 61.38,
+        price: 62.38,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529622859&a=3013769&m=65912",
@@ -10190,7 +10479,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 60.36,
+        price: 61.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401364-170-gants-de-gardien-joma-premier-antracita-amarillo-fluor",
@@ -10216,7 +10505,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 61.38,
+        price: 62.38,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44338943108&a=3013769&m=65912",
@@ -10225,7 +10514,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 60.36,
+        price: 61.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401364-119-gants-de-gardien-joma-premier-negro-coral-fluor",
@@ -10251,7 +10540,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 61.38,
+        price: 62.38,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443608&a=3013769&m=65912",
@@ -10260,7 +10549,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 60.36,
+        price: 61.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401948-881-gants-de-gardien-joma-premier-orange-black",
@@ -10286,7 +10575,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 33.57,
+        price: 34.57,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443625&a=3013769&m=65912",
@@ -10295,7 +10584,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 32.78,
+        price: 34.28,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401710-031-gants-de-gardien-joma-premier-rosa-fluor-negro",
@@ -10321,7 +10610,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 61.38,
+        price: 62.38,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45860443614&a=3013769&m=65912",
@@ -10330,7 +10619,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 60.36,
+        price: 61.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F401948-601-gants-de-gardien-joma-premier-red-black",
@@ -10356,7 +10645,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.03,
+        price: 28.03,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46980334318&a=3013769&m=65912",
@@ -10379,7 +10668,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.29,
+        price: 27.79,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400908-105-gants-de-gardien-femme-joma-gk-pro-noir-rose-fuchsia",
@@ -10405,36 +10694,38 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.03,
+        price: 28.03,
         priceMax: 39.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46980334320&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=47059917879&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fo%2Fjoma_400908.109_0.webp&feedId=89032&k=3dd812a7cb8b5686cc49b09e4434a52eee27d990",
-        sizes: ["Talla 10", "Talla 11", "Talla 12", "Talla 8", "Talla 9"],
+        sizes: ["Talla 10", "Talla 11", "Talla 12", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
           { size: "Talla 10", price: 39.0, url: "https://www.awin1.com/pclick.php?p=46980334322&a=3013769&m=65912" },
-          { size: "Talla 11", price: 27.03, url: "https://www.awin1.com/pclick.php?p=46980334323&a=3013769&m=65912" },
-          { size: "Talla 12", price: 27.03, url: "https://www.awin1.com/pclick.php?p=46980334324&a=3013769&m=65912" },
-          { size: "Talla 8", price: 27.03, url: "https://www.awin1.com/pclick.php?p=46980334320&a=3013769&m=65912" },
+          { size: "Talla 11", price: 28.03, url: "https://www.awin1.com/pclick.php?p=46980334323&a=3013769&m=65912" },
+          { size: "Talla 12", price: 28.03, url: "https://www.awin1.com/pclick.php?p=46980334324&a=3013769&m=65912" },
+          { size: "Talla 7", price: 28.03, url: "https://www.awin1.com/pclick.php?p=47059917879&a=3013769&m=65912" },
+          { size: "Talla 8", price: 28.03, url: "https://www.awin1.com/pclick.php?p=46980334320&a=3013769&m=65912" },
           { size: "Talla 9", price: 36.0, url: "https://www.awin1.com/pclick.php?p=46980334321&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 26.29,
+        price: 27.79,
         priceMax: 38.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400908-109-gants-de-gardien-femme-joma-gk-pro-noir",
         imageUrl: "https://cdn.blazimg.com/1800/product/j/o/joma_400908.109_0.webp",
-        sizes: ["8", "9", "10", "11", "12"],
+        sizes: ["7", "8", "9", "10", "11", "12"],
         sizePrices: [
-          { size: "8", price: 26.29, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400908-109-gants-de-gardien-femme-joma-gk-pro-noir" },
+          { size: "7", price: 27.79, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400908-109-gants-de-gardien-femme-joma-gk-pro-noir" },
+          { size: "8", price: 27.79, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400908-109-gants-de-gardien-femme-joma-gk-pro-noir" },
           { size: "9", price: 38.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400908-109-gants-de-gardien-femme-joma-gk-pro-noir" },
           { size: "10", price: 38.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400908-109-gants-de-gardien-femme-joma-gk-pro-noir" },
-          { size: "11", price: 26.29, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400908-109-gants-de-gardien-femme-joma-gk-pro-noir" },
-          { size: "12", price: 26.29, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400908-109-gants-de-gardien-femme-joma-gk-pro-noir" },
+          { size: "11", price: 27.79, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400908-109-gants-de-gardien-femme-joma-gk-pro-noir" },
+          { size: "12", price: 27.79, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F400908-109-gants-de-gardien-femme-joma-gk-pro-noir" },
         ],
       },
       {
@@ -10464,7 +10755,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.11,
+        price: 26.11,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44291088686&a=3013769&m=65912",
@@ -10473,7 +10764,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.91,
+        price: 26.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F382986w-005-gants-de-gardien-fc-metz-black",
@@ -10499,7 +10790,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.11,
+        price: 26.11,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44291088687&a=3013769&m=65912",
@@ -10508,7 +10799,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.91,
+        price: 26.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F34225mw-005-gants-de-gardien-ogc-nice-black",
@@ -10534,7 +10825,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 36.29,
+        price: 37.29,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46255292939&a=3013769&m=65912",
@@ -10543,7 +10834,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 36.01,
+        price: 37.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faclm22021009-10-gants-de-gardien-avec-renforts-legea-fabien-black",
@@ -10569,7 +10860,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 36.29,
+        price: 37.29,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46255295272&a=3013769&m=65912",
@@ -10578,7 +10869,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 36.01,
+        price: 37.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faclm22024002-10-gants-de-gardien-avec-renforts-legea-fabien-fluo-neon-yellow",
@@ -10604,7 +10895,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.9,
+        price: 25.35,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46255320794&a=3013769&m=65912",
@@ -10613,7 +10904,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.9,
+        price: 25.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faclm22011006-10-gants-de-gardien-legea-edwin-black",
@@ -10639,7 +10930,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 29.22,
+        price: 30.22,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46255331994&a=3013769&m=65912",
@@ -10648,7 +10939,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.0,
+        price: 30.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faclm22030310-10-gants-de-gardien-legea-keylor-white",
@@ -10674,7 +10965,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 29.22,
+        price: 30.22,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46255305092&a=3013769&m=65912",
@@ -10683,7 +10974,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.0,
+        price: 30.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faclm22036104-10-gants-de-gardien-legea-keylor-light-blue",
@@ -10709,7 +11000,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 65.48,
+        price: 66.98,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F50390928-gants-de-gardien-macron-alligator-noir-gris",
@@ -10735,7 +11026,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 31.56,
+        price: 33.06,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F50351628-gants-de-gardien-macron-hawk-vert-fluo-gris",
@@ -10761,7 +11052,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 17.26,
+        price: 18.76,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F50301509-gants-de-gardien-macron-leopard-jaune-fluo-noir",
@@ -10787,7 +11078,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 17.26,
+        price: 18.76,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F50301628-gants-de-gardien-macron-leopard-vert-fluo-gris",
@@ -10813,7 +11104,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 15.46,
+        price: 16.96,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5026079-gants-de-gardien-macron-lion-rouge-blanc",
@@ -10839,7 +11130,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 54.39,
+        price: 55.89,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5026078-gants-gardien-de-but-macron-shark-xfs-noir-jaune",
@@ -10882,7 +11173,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 99.32,
+        price: 100.32,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46956722555&a=3013769&m=65912",
@@ -10891,7 +11182,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 97.98,
+        price: 99.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhq0304-100-gants-de-gardien-nike-vapor-grip3-white-dusty-cactus-dusty-cactus",
@@ -10917,7 +11208,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.03,
+        price: 25.03,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=36485368025&a=3013769&m=65912",
@@ -10926,7 +11217,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.71,
+        price: 25.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcn5651-660-gants-de-football-nike-grip3-rouge-rouge-bordeaux-bleu",
@@ -10943,36 +11234,36 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 14.5,
-        priceMax: 18.22,
+        price: 15.5,
+        priceMax: 19.22,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=36830047576&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fj4862-011-phslh000_s23.webp&feedId=89032&k=3fca8259acd964f5703372f7c9c5064b29091a98",
         sizes: ["Talla 10", "Talla 11", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 14.5, url: "https://www.awin1.com/pclick.php?p=36830047576&a=3013769&m=65912" },
-          { size: "Talla 11", price: 14.5, url: "https://www.awin1.com/pclick.php?p=36830047577&a=3013769&m=65912" },
-          { size: "Talla 7", price: 18.22, url: "https://www.awin1.com/pclick.php?p=36823588869&a=3013769&m=65912" },
-          { size: "Talla 8", price: 14.5, url: "https://www.awin1.com/pclick.php?p=36823588868&a=3013769&m=65912" },
-          { size: "Talla 9", price: 18.22, url: "https://www.awin1.com/pclick.php?p=36823588867&a=3013769&m=65912" },
+          { size: "Talla 10", price: 15.5, url: "https://www.awin1.com/pclick.php?p=36830047576&a=3013769&m=65912" },
+          { size: "Talla 11", price: 15.5, url: "https://www.awin1.com/pclick.php?p=36830047577&a=3013769&m=65912" },
+          { size: "Talla 7", price: 19.22, url: "https://www.awin1.com/pclick.php?p=36823588869&a=3013769&m=65912" },
+          { size: "Talla 8", price: 15.5, url: "https://www.awin1.com/pclick.php?p=36823588868&a=3013769&m=65912" },
+          { size: "Talla 9", price: 19.22, url: "https://www.awin1.com/pclick.php?p=36823588867&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 14.26,
-        priceMax: 17.84,
+        price: 15.76,
+        priceMax: 19.34,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-011-gants-de-gardien-match-nike-noir-gris-fonce-blanc",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_fj4862-011-phslh000_s23.webp",
         sizes: ["7", "8", "9", "10", "11"],
         sizePrices: [
-          { size: "7", price: 17.84, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-011-gants-de-gardien-match-nike-noir-gris-fonce-blanc" },
-          { size: "8", price: 14.26, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-011-gants-de-gardien-match-nike-noir-gris-fonce-blanc" },
-          { size: "9", price: 17.84, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-011-gants-de-gardien-match-nike-noir-gris-fonce-blanc" },
-          { size: "10", price: 14.26, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-011-gants-de-gardien-match-nike-noir-gris-fonce-blanc" },
-          { size: "11", price: 14.26, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-011-gants-de-gardien-match-nike-noir-gris-fonce-blanc" },
+          { size: "7", price: 19.34, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-011-gants-de-gardien-match-nike-noir-gris-fonce-blanc" },
+          { size: "8", price: 15.76, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-011-gants-de-gardien-match-nike-noir-gris-fonce-blanc" },
+          { size: "9", price: 19.34, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-011-gants-de-gardien-match-nike-noir-gris-fonce-blanc" },
+          { size: "10", price: 15.76, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-011-gants-de-gardien-match-nike-noir-gris-fonce-blanc" },
+          { size: "11", price: 15.76, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-011-gants-de-gardien-match-nike-noir-gris-fonce-blanc" },
         ],
       },
     ],
@@ -10985,7 +11276,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 16.86,
+        price: 17.86,
         priceMax: 29.0,
         shipping: 11.99,
         currency: "EUR",
@@ -10993,14 +11284,14 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_hf0546-013-phslh001-ss25.webp&feedId=89032&k=4f0dbc46812eee38af8f5aa524de4a5329cfa30a",
         sizes: ["S", "M", "L"],
         sizePrices: [
-          { size: "S", price: 16.86, url: "https://www.awin1.com/pclick.php?p=39603007648&a=3013769&m=65912" },
-          { size: "M", price: 16.86, url: "https://www.awin1.com/pclick.php?p=39603007649&a=3013769&m=65912" },
+          { size: "S", price: 17.86, url: "https://www.awin1.com/pclick.php?p=39603007648&a=3013769&m=65912" },
+          { size: "M", price: 17.86, url: "https://www.awin1.com/pclick.php?p=39603007649&a=3013769&m=65912" },
           { size: "L", price: 29.0, url: "https://www.awin1.com/pclick.php?p=39603007650&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 16.55,
+        price: 18.05,
         priceMax: 29.0,
         shipping: 7.99,
         currency: "EUR",
@@ -11008,8 +11299,8 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_hf0546-013-phslh001-ss25.webp",
         sizes: ["S", "M", "L"],
         sizePrices: [
-          { size: "S", price: 16.55, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhf0546-013-gants-de-gardien-nike-academy-black-black-volt" },
-          { size: "M", price: 16.55, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhf0546-013-gants-de-gardien-nike-academy-black-black-volt" },
+          { size: "S", price: 18.05, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhf0546-013-gants-de-gardien-nike-academy-black-black-volt" },
+          { size: "M", price: 18.05, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhf0546-013-gants-de-gardien-nike-academy-black-black-volt" },
           { size: "L", price: 29.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhf0546-013-gants-de-gardien-nike-academy-black-black-volt" },
         ],
       },
@@ -11023,7 +11314,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 19.9,
+        price: 20.9,
         priceMax: 32.0,
         shipping: 11.99,
         currency: "EUR",
@@ -11031,7 +11322,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hf0546-011-black-black-white-6aff35d41b3a4-1.webp&feedId=89032&k=5cad2f193ddacb0fa0ee658a65331a8071c2f4b7",
         sizes: ["S", "M", "L", "XL"],
         sizePrices: [
-          { size: "S", price: 19.9, url: "https://www.awin1.com/pclick.php?p=39656024983&a=3013769&m=65912" },
+          { size: "S", price: 20.9, url: "https://www.awin1.com/pclick.php?p=39656024983&a=3013769&m=65912" },
           { size: "M", price: 32.0, url: "https://www.awin1.com/pclick.php?p=39656024986&a=3013769&m=65912" },
           { size: "L", price: 32.0, url: "https://www.awin1.com/pclick.php?p=39656024984&a=3013769&m=65912" },
           { size: "XL", price: 32.0, url: "https://www.awin1.com/pclick.php?p=39656024985&a=3013769&m=65912" },
@@ -11039,7 +11330,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.51,
+        price: 21.01,
         priceMax: 32.0,
         shipping: 7.99,
         currency: "EUR",
@@ -11047,7 +11338,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-hf0546-011-black-black-white-6aff35d41b3a4-1.webp",
         sizes: ["S", "M", "L", "XL"],
         sizePrices: [
-          { size: "S", price: 19.51, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhf0546-011-gants-de-gardien-nike-academy-black-black-white" },
+          { size: "S", price: 21.01, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhf0546-011-gants-de-gardien-nike-academy-black-black-white" },
           { size: "M", price: 32.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhf0546-011-gants-de-gardien-nike-academy-black-black-white" },
           { size: "L", price: 32.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhf0546-011-gants-de-gardien-nike-academy-black-black-white" },
           { size: "XL", price: 32.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhf0546-011-gants-de-gardien-nike-academy-black-black-white" },
@@ -11094,7 +11385,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.78,
+        price: 26.78,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45348248650&a=3013769&m=65912",
@@ -11103,7 +11394,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 25.58,
+        price: 27.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq0662-013-gants-de-gardien-nike-academy-black-anthracite-anthracite",
@@ -11120,21 +11411,21 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.78,
+        price: 26.78,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45348248654&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-iq0662-011-black-off-white-off-white-6a5a5b33b7290-1.webp&feedId=89032&k=97ee0df16825cda2ecfc1a561935ed8c9bdf0957",
-        sizes: ["S", "M", "L", "XL"],
+        sizes: ["S", "M", "L"],
       },
       {
         store: "FootStoreFR",
-        price: 25.58,
+        price: 27.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq0662-011-gants-de-gardien-nike-academy-black-off-white-off-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-iq0662-011-black-off-white-off-white-6a5a5b33b7290-1.webp",
-        sizes: ["S", "M", "L", "XL"],
+        sizes: ["S", "M", "L"],
       },
     ],
   },
@@ -11146,7 +11437,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 31.9,
+        price: 32.9,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46318095774&a=3013769&m=65912",
@@ -11155,7 +11446,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.12,
+        price: 32.62,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhv6409-010-gants-de-gardien-nike-academy-noir-noir-noir",
@@ -11172,7 +11463,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 14.5,
+        price: 15.5,
         priceMax: 31.0,
         shipping: 11.99,
         currency: "EUR",
@@ -11180,15 +11471,15 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fj4862-420-phsfz001.webp&feedId=89032&k=8dee9f9f34898527bfad14315f7b0eb543068837",
         sizes: ["Talla 10", "Talla 11", "Talla 7", "Talla 8"],
         sizePrices: [
-          { size: "Talla 10", price: 14.5, url: "https://www.awin1.com/pclick.php?p=38388346113&a=3013769&m=65912" },
-          { size: "Talla 11", price: 14.5, url: "https://www.awin1.com/pclick.php?p=38388346114&a=3013769&m=65912" },
+          { size: "Talla 10", price: 15.5, url: "https://www.awin1.com/pclick.php?p=38388346113&a=3013769&m=65912" },
+          { size: "Talla 11", price: 15.5, url: "https://www.awin1.com/pclick.php?p=38388346114&a=3013769&m=65912" },
           { size: "Talla 7", price: 31.0, url: "https://www.awin1.com/pclick.php?p=41104848263&a=3013769&m=65912" },
           { size: "Talla 8", price: 29.0, url: "https://www.awin1.com/pclick.php?p=38388346111&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 14.26,
+        price: 15.76,
         priceMax: 29.0,
         shipping: 7.99,
         currency: "EUR",
@@ -11197,8 +11488,8 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         sizes: ["8", "10", "11"],
         sizePrices: [
           { size: "8", price: 29.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-420-gants-de-gardien-nike-blue-fury-blackened-blue-glacier-blue" },
-          { size: "10", price: 14.26, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-420-gants-de-gardien-nike-blue-fury-blackened-blue-glacier-blue" },
-          { size: "11", price: 14.26, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-420-gants-de-gardien-nike-blue-fury-blackened-blue-glacier-blue" },
+          { size: "10", price: 15.76, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-420-gants-de-gardien-nike-blue-fury-blackened-blue-glacier-blue" },
+          { size: "11", price: 15.76, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-420-gants-de-gardien-nike-blue-fury-blackened-blue-glacier-blue" },
         ],
       },
     ],
@@ -11237,21 +11528,21 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 30.33,
+        price: 31.33,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46353989254&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=46318093562&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hq0257-101-white-dusty-cactus-dusty-cactus-6acf7d4d6c3b8-1.webp&feedId=89032&k=f1c54682e88e69251a907f220e7339c5a5c6a8d6",
-        sizes: ["Talla 10", "Talla 11", "Talla 6", "Talla 7", "Talla 8", "Talla 9"],
+        sizes: ["Talla 11"],
       },
       {
         store: "FootStoreFR",
-        price: 29.57,
+        price: 31.07,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhq0257-101-gants-de-gardien-nike-white-dusty-cactus-dusty-cactus",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-hq0257-101-white-dusty-cactus-dusty-cactus-6acf7d4d6c3b8-1.webp",
-        sizes: ["6", "7", "8", "9", "10", "11"],
+        sizes: ["11"],
       },
     ],
   },
@@ -11289,7 +11580,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 13.88,
+        price: 14.88,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=36485372599&a=3013769&m=65912",
@@ -11298,7 +11589,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 13.59,
+        price: 15.09,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcq7799-445-gants-de-gardien-nike-goalkeeper-match-racer-blue-racer-blue-photo-blue",
@@ -11332,7 +11623,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.68,
+        price: 33.68,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38553234401&a=3013769&m=65912",
@@ -11341,7 +11632,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 32.3,
+        price: 33.8,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2998-420-gants-de-gardien-nike-grip3-blue-fury-glacier-blue-blackened-blue",
@@ -11358,21 +11649,21 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 59.66,
+        price: 60.66,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46353987711&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hq0256-100-white-dusty-cactus-dusty-cactus-6acf7d50f29a3-1.webp&feedId=89032&k=069c8622ef523a6ba05293f56a27f2ed66affda1",
-        sizes: ["Talla 10", "Talla 6", "Talla 8"],
+        sizes: ["Talla 6"],
       },
       {
         store: "FootStoreFR",
-        price: 58.66,
+        price: 60.16,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhq0256-100-gants-de-gardien-nike-grip3-white-dusty-cactus-dusty-cactus",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-hq0256-100-white-dusty-cactus-dusty-cactus-6acf7d50f29a3-1.webp",
-        sizes: ["6", "8", "10"],
+        sizes: ["6"],
       },
     ],
   },
@@ -11410,7 +11701,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 28.21,
+        price: 29.21,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37731061063&a=3013769&m=65912",
@@ -11419,7 +11710,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 27.87,
+        price: 29.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcn5651-015-gants-de-gardien-nike-grip3-gris-volt-blanc",
@@ -11436,34 +11727,34 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 33.68,
-        priceMax: 41.78,
+        price: 34.68,
+        priceMax: 42.78,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37067489009&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-fb2998-011-6b085b924b709-1.webp&feedId=89032&k=0f5d5cc5dd758b0af491550076419e7f65b4e534",
         sizes: ["Talla 10", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 33.68, url: "https://www.awin1.com/pclick.php?p=37067489011&a=3013769&m=65912" },
-          { size: "Talla 7", price: 33.68, url: "https://www.awin1.com/pclick.php?p=37067489012&a=3013769&m=65912" },
-          { size: "Talla 8", price: 33.68, url: "https://www.awin1.com/pclick.php?p=37067489009&a=3013769&m=65912" },
-          { size: "Talla 9", price: 41.78, url: "https://www.awin1.com/pclick.php?p=37067489010&a=3013769&m=65912" },
+          { size: "Talla 10", price: 34.68, url: "https://www.awin1.com/pclick.php?p=37067489011&a=3013769&m=65912" },
+          { size: "Talla 7", price: 34.68, url: "https://www.awin1.com/pclick.php?p=37067489012&a=3013769&m=65912" },
+          { size: "Talla 8", price: 34.68, url: "https://www.awin1.com/pclick.php?p=37067489009&a=3013769&m=65912" },
+          { size: "Talla 9", price: 42.78, url: "https://www.awin1.com/pclick.php?p=37067489010&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 33.29,
-        priceMax: 41.21,
+        price: 34.79,
+        priceMax: 42.71,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2998-011-gants-de-gardien-nike-grip3-black-white-mtlc-gold-coin",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-fb2998-011-6b085b924b709-1.webp",
         sizes: ["7", "8", "9", "10"],
         sizePrices: [
-          { size: "7", price: 33.29, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2998-011-gants-de-gardien-nike-grip3-black-white-mtlc-gold-coin" },
-          { size: "8", price: 33.29, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2998-011-gants-de-gardien-nike-grip3-black-white-mtlc-gold-coin" },
-          { size: "9", price: 41.21, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2998-011-gants-de-gardien-nike-grip3-black-white-mtlc-gold-coin" },
-          { size: "10", price: 33.29, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2998-011-gants-de-gardien-nike-grip3-black-white-mtlc-gold-coin" },
+          { size: "7", price: 34.79, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2998-011-gants-de-gardien-nike-grip3-black-white-mtlc-gold-coin" },
+          { size: "8", price: 34.79, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2998-011-gants-de-gardien-nike-grip3-black-white-mtlc-gold-coin" },
+          { size: "9", price: 42.71, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2998-011-gants-de-gardien-nike-grip3-black-white-mtlc-gold-coin" },
+          { size: "10", price: 34.79, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2998-011-gants-de-gardien-nike-grip3-black-white-mtlc-gold-coin" },
         ],
       },
     ],
@@ -11476,57 +11767,31 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 29.46,
-        priceMax: 36.02,
+        price: 30.46,
+        priceMax: 37.02,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40334421482&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_cn5651-636-phslh001-ss25.webp&feedId=89032&k=843d1a2fb682682d502cce2031799b085fe4d8f5",
         sizes: ["Talla 11", "Talla 8"],
         sizePrices: [
-          { size: "Talla 11", price: 29.46, url: "https://www.awin1.com/pclick.php?p=40334421482&a=3013769&m=65912" },
-          { size: "Talla 8", price: 36.02, url: "https://www.awin1.com/pclick.php?p=37891492798&a=3013769&m=65912" },
+          { size: "Talla 11", price: 30.46, url: "https://www.awin1.com/pclick.php?p=40334421482&a=3013769&m=65912" },
+          { size: "Talla 8", price: 37.02, url: "https://www.awin1.com/pclick.php?p=37891492798&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 29.1,
-        priceMax: 35.5,
+        price: 30.6,
+        priceMax: 37.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcn5651-636-gants-de-gardien-nike-grip3-red",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_cn5651-636-phslh001-ss25.webp",
         sizes: ["8", "11"],
         sizePrices: [
-          { size: "8", price: 35.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcn5651-636-gants-de-gardien-nike-grip3-red" },
-          { size: "11", price: 29.1, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcn5651-636-gants-de-gardien-nike-grip3-red" },
+          { size: "8", price: 37.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcn5651-636-gants-de-gardien-nike-grip3-red" },
+          { size: "11", price: 30.6, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcn5651-636-gants-de-gardien-nike-grip3-red" },
         ],
-      },
-    ],
-  },
-  {
-    id: "nike-guantes-de-portero-nike-match-blanco",
-    brand: "Nike",
-    model: "Guantes de portero Nike Match - Blanco",
-    colour: "Blanco",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 30.33,
-        shipping: 11.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43745917917&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hq0257-100-white-black-black-6aff2e5a00640-1.webp&feedId=89032&k=58133f853e548124fb6bd950a8c2da5f53be0d06",
-        sizes: ["Talla 10", "Talla 6", "Talla 7", "Talla 8", "Talla 9"],
-      },
-      {
-        store: "FootStoreFR",
-        price: 29.57,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhq0257-100-gants-de-gardien-nike-match-white-black-black",
-        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-hq0257-100-white-black-black-6aff2e5a00640-1.webp",
-        sizes: ["6", "7", "8", "9", "10"],
       },
     ],
   },
@@ -11538,7 +11803,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 12.22,
+        price: 13.22,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=36485373791&a=3013769&m=65912",
@@ -11547,7 +11812,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 12.0,
+        price: 13.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcq7799-016-gants-de-gardien-nike-match-gris-volt-blanc",
@@ -11564,7 +11829,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 17.1,
+        price: 18.1,
         priceMax: 27.0,
         shipping: 11.99,
         currency: "EUR",
@@ -11573,7 +11838,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         sizes: ["Talla 8", "Talla 9"],
         sizePrices: [
           { size: "Talla 8", price: 27.0, url: "https://www.awin1.com/pclick.php?p=36501568770&a=3013769&m=65912" },
-          { size: "Talla 9", price: 17.1, url: "https://www.awin1.com/pclick.php?p=36501568771&a=3013769&m=65912" },
+          { size: "Talla 9", price: 18.1, url: "https://www.awin1.com/pclick.php?p=36501568771&a=3013769&m=65912" },
         ],
       },
       {
@@ -11581,13 +11846,13 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         price: 32.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43782450052&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=43782450079&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001055569-00-P-X-20241219111210.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTE3MHxpbWFnZS9qcGVnfGFETXhMMmhsTnk4eE1qWXdNakUyTkRJNE1UTTNOQzl0WldScFlYTmZNVEF3TVRBMU5UVTJPVjh3TUY5UVgxZ3RNakF5TkRFeU1Ua3hNVEV5TVRBdWFuQm58MjJiYWEzMmUyZGFlZTNlMTA3YjI4ODFmNWRjZmMyMTA5ZmM4YTIxZWJjMjRjMDUxNGM5NjUxOTQxODk5ZWIyYg&feedId=58083&k=565900f2a432dc146762ce3c0a559c0dc355930e",
-        sizes: ["6", "7", "8", "9", "10"],
+        sizes: ["8", "9", "10"],
       },
       {
         store: "FootStoreFR",
-        price: 16.73,
+        price: 18.23,
         priceMax: 27.0,
         shipping: 7.99,
         currency: "EUR",
@@ -11596,7 +11861,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         sizes: ["8", "9"],
         sizePrices: [
           { size: "8", price: 27.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-010-gants-de-gardien-nike-match-black-hyper-turq-rush-fuchsia-white" },
-          { size: "9", price: 16.73, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-010-gants-de-gardien-nike-match-black-hyper-turq-rush-fuchsia-white" },
+          { size: "9", price: 18.23, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-010-gants-de-gardien-nike-match-black-hyper-turq-rush-fuchsia-white" },
         ],
       },
     ],
@@ -11609,7 +11874,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 14.94,
+        price: 15.94,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38047250215&a=3013769&m=65912",
@@ -11618,7 +11883,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 14.7,
+        price: 16.2,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-014-gants-de-gardien-nike-match-black-sunset-pulse-black",
@@ -11635,7 +11900,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 30.33,
+        price: 31.33,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43745910849&a=3013769&m=65912",
@@ -11644,7 +11909,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.57,
+        price: 31.07,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhq0257-010-gants-de-gardien-nike-match-black-white-white",
@@ -11661,22 +11926,23 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 12.52,
+        price: 13.52,
         priceMax: 24.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=36485378013&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-cq7799-637-rouge-6aff336e1c195-1.webp&feedId=89032&k=f76f90c7ec3d6d27362b888b88c9ad7a2e359c7f",
-        sizes: ["Talla 7", "Talla 8", "Talla 9"],
+        sizes: ["Talla 10", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
+          { size: "Talla 10", price: 24.0, url: "https://www.awin1.com/pclick.php?p=46696884982&a=3013769&m=65912" },
           { size: "Talla 7", price: 24.0, url: "https://www.awin1.com/pclick.php?p=41104843127&a=3013769&m=65912" },
           { size: "Talla 8", price: 24.0, url: "https://www.awin1.com/pclick.php?p=41104843128&a=3013769&m=65912" },
-          { size: "Talla 9", price: 12.52, url: "https://www.awin1.com/pclick.php?p=36485378013&a=3013769&m=65912" },
+          { size: "Talla 9", price: 13.52, url: "https://www.awin1.com/pclick.php?p=36485378013&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 12.3,
+        price: 13.8,
         priceMax: 24.0,
         shipping: 7.99,
         currency: "EUR",
@@ -11686,7 +11952,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         sizePrices: [
           { size: "7", price: 24.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcq7799-637-gants-de-gardien-nike-match-rouge" },
           { size: "8", price: 24.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcq7799-637-gants-de-gardien-nike-match-rouge" },
-          { size: "9", price: 12.3, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcq7799-637-gants-de-gardien-nike-match-rouge" },
+          { size: "9", price: 13.8, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcq7799-637-gants-de-gardien-nike-match-rouge" },
         ],
       },
     ],
@@ -11751,7 +12017,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 14.94,
+        price: 15.94,
         priceMax: 29.0,
         shipping: 11.99,
         currency: "EUR",
@@ -11761,12 +12027,12 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         sizePrices: [
           { size: "Talla 6", price: 29.0, url: "https://www.awin1.com/pclick.php?p=46696877306&a=3013769&m=65912" },
           { size: "Talla 7", price: 29.0, url: "https://www.awin1.com/pclick.php?p=46696888495&a=3013769&m=65912" },
-          { size: "Talla 9", price: 14.94, url: "https://www.awin1.com/pclick.php?p=37146361025&a=3013769&m=65912" },
+          { size: "Talla 9", price: 15.94, url: "https://www.awin1.com/pclick.php?p=37146361025&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 14.7,
+        price: 16.2,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj4862-013-gants-de-gardien-nike-black-white-mtlc-gold-coin",
@@ -11783,7 +12049,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 131.04,
+        price: 132.04,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46647279114&a=3013769&m=65912",
@@ -11792,20 +12058,11 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 129.44,
+        price: 130.94,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fif8190-100-gants-de-gardien-nike-phantom-white-dusty-cactus-dusty-cactus",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-if8190-100-white-dusty-cactus-dusty-cactus-6ae8a0a6e0057-1.webp",
-        sizes: ["6"],
-      },
-      {
-        store: "ForumSport",
-        price: 116.79,
-        shipping: 3.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46453433955&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001127143-00-P-X-20261022114705.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzI4MnxpbWFnZS9qcGVnfGFHSXdMMmc0Tmk4eE5EQTVOamN6T0RFMU5qVTNOQzl0WldScFlYTmZNVEF3TVRFeU56RTBNMTh3TUY5UVgxZ3RNakF5TmpFd01qSXhNVFEzTURVdWFuQm58MWVhNTZmMTA5ZWFhZDdmZjE1ODMzYmEyMTAwZjg4OTk4MGRmNjM2ZjczYjk2MDRkMjA0MDhiZGZiZTM4ZDc0ZQ&feedId=58083&k=8b0a43c53b081ad9fea395aaddd1510be598efbf",
         sizes: ["6"],
       },
     ],
@@ -11835,21 +12092,31 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 52.06,
+        price: 53.06,
+        priceMax: 109.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=36501568773&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fb2999-010-phslh001-ss25.webp&feedId=89032&k=fc488582dffe3b7730577a2e17d592d168ccf665",
-        sizes: ["Talla 7"],
+        sizes: ["Talla 7", "Talla 8.5"],
+        sizePrices: [
+          { size: "Talla 7", price: 53.06, url: "https://www.awin1.com/pclick.php?p=36501568773&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 109.0, url: "https://www.awin1.com/pclick.php?p=47059920707&a=3013769&m=65912" },
+        ],
       },
       {
         store: "FootStoreFR",
-        price: 51.51,
+        price: 53.01,
+        priceMax: 109.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2999-010-gants-de-gardien-nike-vapor-grip3-black-hyper-turq-rush-fuchsia-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_fb2999-010-phslh001-ss25.webp",
-        sizes: ["7"],
+        sizes: ["7", "8.5"],
+        sizePrices: [
+          { size: "7", price: 53.01, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2999-010-gants-de-gardien-nike-vapor-grip3-black-hyper-turq-rush-fuchsia-white" },
+          { size: "8.5", price: 109.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2999-010-gants-de-gardien-nike-vapor-grip3-black-hyper-turq-rush-fuchsia-white" },
+        ],
       },
     ],
   },
@@ -11861,30 +12128,30 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 77.86,
-        priceMax: 93.64,
+        price: 78.86,
+        priceMax: 94.64,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37146361031&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-fd5766-011-black-blanc-mtlc-gold-coin-6aff345c2de79-1.webp&feedId=89032&k=8daee14e08f293d6aed04d0fa79f2b02acec60cc",
         sizes: ["Talla 8", "Talla 8.5"],
         sizePrices: [
-          { size: "Talla 8", price: 93.64, url: "https://www.awin1.com/pclick.php?p=37146361028&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 77.86, url: "https://www.awin1.com/pclick.php?p=37146361031&a=3013769&m=65912" },
+          { size: "Talla 8", price: 94.64, url: "https://www.awin1.com/pclick.php?p=37146361028&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 78.86, url: "https://www.awin1.com/pclick.php?p=37146361031&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 77.09,
-        priceMax: 92.64,
+        price: 78.59,
+        priceMax: 94.14,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffd5766-011-gants-de-gardien-nike-vapor-grip3-black-blanc-mtlc-gold-coin",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-fd5766-011-black-blanc-mtlc-gold-coin-6aff345c2de79-1.webp",
         sizes: ["8", "8.5"],
         sizePrices: [
-          { size: "8", price: 92.64, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffd5766-011-gants-de-gardien-nike-vapor-grip3-black-blanc-mtlc-gold-coin" },
-          { size: "8.5", price: 77.09, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffd5766-011-gants-de-gardien-nike-vapor-grip3-black-blanc-mtlc-gold-coin" },
+          { size: "8", price: 94.14, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffd5766-011-gants-de-gardien-nike-vapor-grip3-black-blanc-mtlc-gold-coin" },
+          { size: "8.5", price: 78.59, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffd5766-011-gants-de-gardien-nike-vapor-grip3-black-blanc-mtlc-gold-coin" },
         ],
       },
     ],
@@ -11897,7 +12164,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 58.5,
+        price: 59.5,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37146361032&a=3013769&m=65912",
@@ -11906,7 +12173,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 57.9,
+        price: 59.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb2999-011-gants-de-gardien-nike-vapor-grip3-black-white-mtlc-gold-coin",
@@ -11923,7 +12190,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 50.12,
+        price: 51.12,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=36485370898&a=3013769&m=65912",
@@ -11932,7 +12199,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 49.54,
+        price: 51.04,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fdv3094-810-gants-de-gardien-nike-vapor-grip3-rouge-noir-noir-blanc",
@@ -11949,7 +12216,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.03,
+        price: 25.03,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40334420776&a=3013769&m=65912",
@@ -11958,7 +12225,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.71,
+        price: 25.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcn5651-548-gants-nike-goalkeeper-grip3-bleu-ciel",
@@ -11975,7 +12242,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.05,
+        price: 25.05,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529643601&a=3013769&m=65912",
@@ -11984,7 +12251,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.0,
+        price: 24.87,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg15811-gants-de-gardien-protection-des-doigts-precision-fusion-x-black-fluo-yellow-taille-11",
@@ -12010,7 +12277,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 17.45,
+        price: 18.45,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529646161&a=3013769&m=65912",
@@ -12027,7 +12294,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 17.45,
+        price: 18.45,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44552703290&a=3013769&m=65912",
@@ -12036,7 +12303,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 16.83,
+        price: 18.33,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16008-gants-de-gardien-a-coupe-plate-precision-fusion-x-essential-fluo-yellow-blk-taille-8",
@@ -12062,7 +12329,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 17.45,
+        price: 18.45,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45145688512&a=3013769&m=65912",
@@ -12079,7 +12346,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 17.45,
+        price: 18.45,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45145688513&a=3013769&m=65912",
@@ -12096,7 +12363,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 71.72,
+        price: 72.72,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529646163&a=3013769&m=65912",
@@ -12105,7 +12372,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 70.62,
+        price: 72.12,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg14808-gants-de-gardien-en-quartz-precision-fusion-x-pro-surround-black-fluo-orange",
@@ -12131,7 +12398,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 67.75,
+        price: 68.75,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44078833933&a=3013769&m=65912",
@@ -12140,7 +12407,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 66.68,
+        price: 68.18,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg85110-gants-de-gardien-precision-elite-3-0-blackout-contact-noir",
@@ -12166,7 +12433,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 64.81,
+        price: 65.81,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43318507498&a=3013769&m=65912",
@@ -12175,7 +12442,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 63.76,
+        price: 65.26,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84308-gants-de-gardien-precision-elite-3-0-contact-blanc-noir",
@@ -12201,7 +12468,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 55.03,
+        price: 56.03,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43318507504&a=3013769&m=65912",
@@ -12210,7 +12477,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 54.06,
+        price: 55.56,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84708-gants-de-gardien-precision-elite-3-0-giga-blanc-bleu",
@@ -12236,26 +12503,26 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 48.92,
-        priceMax: 51.11,
+        price: 49.92,
+        priceMax: 52.11,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43318507511&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2Fr%2Fprecision-prg84806-bleu-noir-1.webp&feedId=89032&k=23d102116a820216b1ccf6fa354880a39060d2e1",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
-          { size: "Talla 10", price: 51.11, url: "https://www.awin1.com/pclick.php?p=43318507515&a=3013769&m=65912" },
-          { size: "Talla 10.5", price: 51.11, url: "https://www.awin1.com/pclick.php?p=43318507516&a=3013769&m=65912" },
-          { size: "Talla 11", price: 51.11, url: "https://www.awin1.com/pclick.php?p=43318507517&a=3013769&m=65912" },
-          { size: "Talla 8", price: 48.92, url: "https://www.awin1.com/pclick.php?p=43318507511&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 51.11, url: "https://www.awin1.com/pclick.php?p=43318507512&a=3013769&m=65912" },
-          { size: "Talla 9", price: 51.11, url: "https://www.awin1.com/pclick.php?p=43318507513&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 51.11, url: "https://www.awin1.com/pclick.php?p=43318507514&a=3013769&m=65912" },
+          { size: "Talla 10", price: 52.11, url: "https://www.awin1.com/pclick.php?p=43318507515&a=3013769&m=65912" },
+          { size: "Talla 10.5", price: 52.11, url: "https://www.awin1.com/pclick.php?p=43318507516&a=3013769&m=65912" },
+          { size: "Talla 11", price: 52.11, url: "https://www.awin1.com/pclick.php?p=43318507517&a=3013769&m=65912" },
+          { size: "Talla 8", price: 49.92, url: "https://www.awin1.com/pclick.php?p=43318507511&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 52.11, url: "https://www.awin1.com/pclick.php?p=43318507512&a=3013769&m=65912" },
+          { size: "Talla 9", price: 52.11, url: "https://www.awin1.com/pclick.php?p=43318507513&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 52.11, url: "https://www.awin1.com/pclick.php?p=43318507514&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 49.83,
+        price: 50.83,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877457915&a=3013769&m=65906",
@@ -12264,21 +12531,21 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 48.04,
-        priceMax: 50.17,
+        price: 49.54,
+        priceMax: 51.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84908-gants-de-gardien-precision-elite-3-0-grip-bleu-noir",
         imageUrl: "https://cdn.blazimg.com/1800/product/p/r/precision-prg84806-bleu-noir-1.webp",
         sizes: ["8", "8.5", "9", "9.5", "10", "10.5", "11"],
         sizePrices: [
-          { size: "8", price: 48.04, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84908-gants-de-gardien-precision-elite-3-0-grip-bleu-noir" },
-          { size: "8.5", price: 50.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84908-gants-de-gardien-precision-elite-3-0-grip-bleu-noir" },
-          { size: "9", price: 50.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84908-gants-de-gardien-precision-elite-3-0-grip-bleu-noir" },
-          { size: "9.5", price: 50.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84908-gants-de-gardien-precision-elite-3-0-grip-bleu-noir" },
-          { size: "10", price: 50.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84908-gants-de-gardien-precision-elite-3-0-grip-bleu-noir" },
-          { size: "10.5", price: 50.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84908-gants-de-gardien-precision-elite-3-0-grip-bleu-noir" },
-          { size: "11", price: 50.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84908-gants-de-gardien-precision-elite-3-0-grip-bleu-noir" },
+          { size: "8", price: 49.54, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84908-gants-de-gardien-precision-elite-3-0-grip-bleu-noir" },
+          { size: "8.5", price: 51.67, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84908-gants-de-gardien-precision-elite-3-0-grip-bleu-noir" },
+          { size: "9", price: 51.67, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84908-gants-de-gardien-precision-elite-3-0-grip-bleu-noir" },
+          { size: "9.5", price: 51.67, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84908-gants-de-gardien-precision-elite-3-0-grip-bleu-noir" },
+          { size: "10", price: 51.67, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84908-gants-de-gardien-precision-elite-3-0-grip-bleu-noir" },
+          { size: "10.5", price: 51.67, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84908-gants-de-gardien-precision-elite-3-0-grip-bleu-noir" },
+          { size: "11", price: 51.67, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84908-gants-de-gardien-precision-elite-3-0-grip-bleu-noir" },
         ],
       },
       {
@@ -12310,7 +12577,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 59.91,
+        price: 60.91,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43318507518&a=3013769&m=65912",
@@ -12319,7 +12586,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 58.9,
+        price: 60.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg84508-gants-de-gardien-precision-elite-3-0-quartz-noir-blanc-bleu",
@@ -12362,7 +12629,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 16.0,
+        price: 16.83,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44078833938&a=3013769&m=65912",
@@ -12371,7 +12638,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 16.0,
+        price: 16.72,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16610-gants-de-gardien-precision-fusion-x-flat-cut-essential-fluo-orange-black",
@@ -12397,7 +12664,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.0,
+        price: 34.06,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38347284589&a=3013769&m=65912",
@@ -12406,7 +12673,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 33.81,
+        price: 34.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg15608-gants-de-gardien-precision-fusion-x-negative-replica-white-fluo-orange-black",
@@ -12441,7 +12708,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 40.41,
+        price: 41.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg15408-gants-de-gardien-precision-fusion-x-black-fluo-orange-white",
@@ -12467,25 +12734,25 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.5,
-        priceMax: 69.66,
+        price: 39.5,
+        priceMax: 70.66,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38879724239&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2Fr%2Fprecision_prg16306_white-classic-black_1.webp&feedId=89032&k=188277c6d63792c11db38e52e7f4b0bdb3c4a2a2",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 8", "Talla 9", "Talla 9.5"],
         sizePrices: [
-          { size: "Talla 10", price: 69.66, url: "https://www.awin1.com/pclick.php?p=38879724240&a=3013769&m=65912" },
-          { size: "Talla 10.5", price: 69.66, url: "https://www.awin1.com/pclick.php?p=46508605623&a=3013769&m=65912" },
-          { size: "Talla 11", price: 69.66, url: "https://www.awin1.com/pclick.php?p=38584955940&a=3013769&m=65912" },
-          { size: "Talla 8", price: 69.66, url: "https://www.awin1.com/pclick.php?p=38879724236&a=3013769&m=65912" },
-          { size: "Talla 9", price: 69.66, url: "https://www.awin1.com/pclick.php?p=38879724238&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 38.5, url: "https://www.awin1.com/pclick.php?p=38879724239&a=3013769&m=65912" },
+          { size: "Talla 10", price: 70.66, url: "https://www.awin1.com/pclick.php?p=38879724240&a=3013769&m=65912" },
+          { size: "Talla 10.5", price: 70.66, url: "https://www.awin1.com/pclick.php?p=46508605623&a=3013769&m=65912" },
+          { size: "Talla 11", price: 70.66, url: "https://www.awin1.com/pclick.php?p=38584955940&a=3013769&m=65912" },
+          { size: "Talla 8", price: 70.66, url: "https://www.awin1.com/pclick.php?p=38879724236&a=3013769&m=65912" },
+          { size: "Talla 9", price: 70.66, url: "https://www.awin1.com/pclick.php?p=38879724238&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 39.5, url: "https://www.awin1.com/pclick.php?p=38879724239&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 39.05,
+        price: 40.05,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877638065&a=3013769&m=65906",
@@ -12494,20 +12761,20 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 38.07,
-        priceMax: 68.57,
+        price: 39.57,
+        priceMax: 70.07,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16408-gants-de-gardien-precision-fusion-x-pro-hybrid-giga-blanc",
         imageUrl: "https://cdn.blazimg.com/1800/product/p/r/precision_prg16306_white-classic-black_1.webp",
         sizes: ["8", "9", "9.5", "10", "10.5", "11"],
         sizePrices: [
-          { size: "8", price: 68.57, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16408-gants-de-gardien-precision-fusion-x-pro-hybrid-giga-blanc" },
-          { size: "9", price: 68.57, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16408-gants-de-gardien-precision-fusion-x-pro-hybrid-giga-blanc" },
-          { size: "9.5", price: 38.07, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16408-gants-de-gardien-precision-fusion-x-pro-hybrid-giga-blanc" },
-          { size: "10", price: 68.57, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16408-gants-de-gardien-precision-fusion-x-pro-hybrid-giga-blanc" },
-          { size: "10.5", price: 68.57, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16408-gants-de-gardien-precision-fusion-x-pro-hybrid-giga-blanc" },
-          { size: "11", price: 68.57, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16408-gants-de-gardien-precision-fusion-x-pro-hybrid-giga-blanc" },
+          { size: "8", price: 70.07, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16408-gants-de-gardien-precision-fusion-x-pro-hybrid-giga-blanc" },
+          { size: "9", price: 70.07, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16408-gants-de-gardien-precision-fusion-x-pro-hybrid-giga-blanc" },
+          { size: "9.5", price: 39.57, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16408-gants-de-gardien-precision-fusion-x-pro-hybrid-giga-blanc" },
+          { size: "10", price: 70.07, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16408-gants-de-gardien-precision-fusion-x-pro-hybrid-giga-blanc" },
+          { size: "10.5", price: 70.07, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16408-gants-de-gardien-precision-fusion-x-pro-hybrid-giga-blanc" },
+          { size: "11", price: 70.07, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16408-gants-de-gardien-precision-fusion-x-pro-hybrid-giga-blanc" },
         ],
       },
       {
@@ -12538,7 +12805,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 45.59,
+        price: 46.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529646209&a=3013769&m=65912",
@@ -12555,7 +12822,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 45.59,
+        price: 46.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529646210&a=3013769&m=65912",
@@ -12572,7 +12839,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 45.59,
+        price: 46.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529646211&a=3013769&m=65912",
@@ -12581,6 +12848,9 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
     ],
   },
+];
+
+const minedGloveProductsChunk3: GloveProduct[] = [
   {
     id: "precision-guantes-de-portero-precision-fusion-x-pro-lite-giga-blanco-4",
     brand: "Precision",
@@ -12589,7 +12859,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 45.59,
+        price: 46.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529646212&a=3013769&m=65912",
@@ -12606,7 +12876,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 45.59,
+        price: 46.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43219400798&a=3013769&m=65912",
@@ -12623,7 +12893,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 45.59,
+        price: 46.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46508625982&a=3013769&m=65912",
@@ -12632,7 +12902,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 44.7,
+        price: 46.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg16208h-gants-de-gardien-precision-fusion-x-pro-lite-giga-blanc-fluo-orange-taille-8-5",
@@ -12658,7 +12928,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 45.59,
+        price: 46.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46508621264&a=3013769&m=65912",
@@ -12667,7 +12937,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 44.7,
+        price: 46.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg15208-gants-de-gardien-precision-fusion-x-pro-lite-giga-black-white",
@@ -12693,7 +12963,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 75.14,
+        price: 76.14,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46508606044&a=3013769&m=65912",
@@ -12702,7 +12972,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 74.0,
+        price: 75.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg14608-gants-de-gardien-precision-fusion-x-pro-negative-contact-duo-white-fluo-orange-black",
@@ -12728,7 +12998,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 69.66,
+        price: 70.66,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529643594&a=3013769&m=65912",
@@ -12737,7 +13007,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 68.57,
+        price: 70.07,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprg15008-gants-de-gardien-precision-fusion-x-pro-roll-finger-giga-black-fluo-yellow",
@@ -12763,7 +13033,7 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 84.27,
+        price: 85.27,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45698877261&a=3013769&m=65912",
@@ -12772,12 +13042,21 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 83.06,
+        price: 84.56,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F042121-11-gants-de-gardien-puma-future-beige",
         imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma-042121-11-beige-6a842305729e2-1.webp",
         sizes: ["7"],
+      },
+      {
+        store: "ForumSport",
+        price: 79.79,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45295252804&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001140380-00-P-X-20260713105313.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzU5MHxpbWFnZS9qcGVnfGFHWmtMMmc0Tnk4eE16ZzRPVFEwTkRjME1URTFNQzl0WldScFlYTmZNVEF3TVRFME1ETTRNRjh3TUY5UVgxZ3RNakF5TmpBM01UTXhNRFV6TVRNdWFuQm58ZjQ1YjdlMjE0NGZjN2YwOWRhOGQ5ZDY1ZGJmYzZiMzIzYjNjZDJiNDk3ZDljNzZkOTI4MmNhNTNmYzhmZjYyNQ&feedId=58083&k=63b418c02f76435d81a08356dbacf1a849a28433",
+        sizes: ["7", "8", "9", "9.5", "10", "10.5", "11"],
       },
       {
         store: "SportIsGoodFR",
@@ -12788,20 +13067,8 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma-042121-11-beige-6a842305729e2-1.webp",
         sizes: ["7"],
       },
-      {
-        store: "ForumSport",
-        price: 79.79,
-        shipping: 3.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45295252864&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001140380-00-P-X-20260713105313.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzU5MHxpbWFnZS9qcGVnfGFHWmtMMmc0Tnk4eE16ZzRPVFEwTkRjME1URTFNQzl0WldScFlYTmZNVEF3TVRFME1ETTRNRjh3TUY5UVgxZ3RNakF5TmpBM01UTXhNRFV6TVRNdWFuQm58ZjQ1YjdlMjE0NGZjN2YwOWRhOGQ5ZDY1ZGJmYzZiMzIzYjNjZDJiNDk3ZDljNzZkOTI4MmNhNTNmYzhmZjYyNQ&feedId=58083&k=63b418c02f76435d81a08356dbacf1a849a28433",
-        sizes: ["7", "8", "9", "9.5", "10", "10.5", "11"],
-      },
     ],
   },
-];
-
-const minedGloveProductsChunk3: GloveProduct[] = [
   {
     id: "puma-future-match-nc-azul",
     brand: "Puma",
@@ -12813,7 +13080,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 27.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39265361073&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=39265361084&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000977466-00-S-M-20240724122801.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjUxOXxpbWFnZS9qcGVnfGFHVTNMMmhrWkM4eE1qSTNORFF3T0RFMk1UTXhNQzl0WldScFlYTmZNVEF3TURrM056UTJObDh3TUY5VFgwMHRNakF5TkRBM01qUXhNakk0TURFdWFuQm58ZjUzOTZhNGIxMDMyNDUxMDU3MmRmNjRkYTQwMTI5Y2Q3NDJlMTc5MTYzZmQzODdlZWUyODkxMGQxZGU1NDM0MQ&feedId=58083&k=0e258b4974b07221872c2cf22720fd7d6048c088",
         sizes: ["9", "10"],
       },
@@ -12864,7 +13131,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 31.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45854596023&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45854596018&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001048015-00-P-X-20250618113716.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTUzMnxpbWFnZS9qcGVnfGFEVmtMMmcwTnk4eE1qazVOemM0T1RFNE9ERXlOaTl0WldScFlYTmZNVEF3TVRBME9EQXhOVjh3TUY5UVgxZ3RNakF5TlRBMk1UZ3hNVE0zTVRZdWFuQm58NTUwYzc4YWI5MzZmYThhMGEyNmQwMDVkZTlkYTA0MDNlYmU2M2IxY2QzOTZhOTVlYTFkYTU1YjQxNjY2YTQ5MA&feedId=58083&k=94aa80abde078cda1a29ace07d974faaeca9ad79",
         sizes: ["5", "6", "7", "8", "9", "10"],
       },
@@ -12966,7 +13233,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 97.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45849130643&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45849130645&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001140381-00-P-X-20260831150118.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzQ2MXxpbWFnZS9qcGVnfGFETTFMMmc1Wmk4eE16azROVFU1TURFME9URTFNQzl0WldScFlYTmZNVEF3TVRFME1ETTRNVjh3TUY5UVgxZ3RNakF5TmpBNE16RXhOVEF4TVRndWFuQm58MTRiOTc1NTI4ZjUxYzkxODM4NzJhOGVjMWY3NjkzMDc2OTFhZThiZDkyMzc0NTRkM2FiMTY5MWZkMGRhYjIzMw&feedId=58083&k=5c608d3b8f3804bc504fd0e1832f461ea1a2a63d",
         sizes: ["7", "8", "9", "10"],
       },
@@ -13099,7 +13366,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 16.74,
+        price: 17.74,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45663298190&a=3013769&m=65912",
@@ -13108,7 +13375,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 16.09,
+        price: 17.59,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F042145-01-gants-de-gardien-puma-king-play-rc-beige",
@@ -13154,7 +13421,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 62.69,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45295252855&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45295252866&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001140384-00-P-X-20260713105313.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MjQwN3xpbWFnZS9qcGVnfGFEbGtMMmd5WWk4eE16ZzRPVFEwTlRNMk16YzBNaTl0WldScFlYTmZNVEF3TVRFME1ETTRORjh3TUY5UVgxZ3RNakF5TmpBM01UTXhNRFV6TVRNdWFuQm58Njk3MDAyMTE4YmZmNTVmYjg2NWE2MWU2YmMxZDJjOTMwMWY0MmNiYzViMWZkYzNmMzI2NzBhOTc3YTBlMzhjZg&feedId=58083&k=b9339e864cf1e37757245e5c78a9a43151076153",
         sizes: ["7", "8", "9", "10", "11"],
       },
@@ -13171,7 +13438,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 62.69,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45295252872&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45295252808&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001140386-00-P-X-20260713105313.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Njg0MHxpbWFnZS9qcGVnfGFHWmlMMmd6WVM4eE16ZzRPVFEwTmpJNE1USTBOaTl0WldScFlYTmZNVEF3TVRFME1ETTRObDh3TUY5UVgxZ3RNakF5TmpBM01UTXhNRFV6TVRNdWFuQm58OWZiNjY1NjYwNDgyZTNmNzVlYzU1MGMyMmVjMDAwNzYxZmU2Yzc5N2FjZjI3NDhjMmQyYTcwNjBiODA3Y2Y5YQ&feedId=58083&k=115c71b4e069819d7baa4f492d0431dc9faf0e73",
         sizes: ["7", "8", "9", "10"],
       },
@@ -13205,7 +13472,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 41.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=38437524737&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=38532306607&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000977467-00-P-X-20240724122801.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODgxOXxpbWFnZS9qcGVnfGFEZ3hMMmhpT0M4eE1qSTNORFF3T1RFME5ETTFNQzl0WldScFlYTmZNVEF3TURrM056UTJOMTh3TUY5UVgxZ3RNakF5TkRBM01qUXhNakk0TURFdWFuQm58NmZhNDRlMGUwMWEzNDA5NzcwYWJjMWUyMmFmMDFkMTFkYjNmYzA2YzQ2NzEwNWQzZTMxYTE0ZGYxM2MyMGYyYg&feedId=58083&k=b7ef4e22e91bea2f0fef62ae2e6c682038044e33",
         sizes: ["8", "8.5", "9", "9.5", "10.5"],
       },
@@ -13355,7 +13622,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 94.08,
+        price: 95.08,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339514210&a=3013769&m=65912",
@@ -13364,7 +13631,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 93.5,
+        price: 94.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5370908-1100-gants-de-gardien-reusch-arrow-gold-x-white",
@@ -13390,7 +13657,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.77,
+        price: 33.77,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339454167&a=3013769&m=65912",
@@ -13399,7 +13666,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.98,
+        price: 33.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470815-4410-gants-de-gardien-reusch-attrak-grip-premium-blue-gold",
@@ -13425,7 +13692,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 36.85,
+        price: 37.85,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46647275372&a=3013769&m=65912",
@@ -13434,7 +13701,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 36.04,
+        price: 37.54,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670215-4126-gants-de-gardien-reusch-attrakt-advance-sharp-blu-wht-shock-orng",
@@ -13460,7 +13727,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 61.38,
+        price: 62.38,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46647275365&a=3013769&m=65912",
@@ -13469,7 +13736,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 60.36,
+        price: 61.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670163-7090-gants-de-gardien-reusch-attrakt-advance-evolution-glueprint-blck-aqua-blu-shock-orng",
@@ -13495,42 +13762,42 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.05,
-        priceMax: 53.21,
+        price: 52.05,
+        priceMax: 54.21,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46004649082&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fe%2Freusch-5670210-7783-black-shocking-orange-1.webp&feedId=89032&k=cee510134952e8d4a4ceb3e9898e2419ea0f83fd",
         sizes: ["Talla 10", "Talla 10.5", "Talla 7", "Talla 7.5", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
-          { size: "Talla 10", price: 53.21, url: "https://www.awin1.com/pclick.php?p=45010084704&a=3013769&m=65912" },
-          { size: "Talla 10.5", price: 51.05, url: "https://www.awin1.com/pclick.php?p=45995961479&a=3013769&m=65912" },
-          { size: "Talla 7", price: 51.05, url: "https://www.awin1.com/pclick.php?p=46004649082&a=3013769&m=65912" },
-          { size: "Talla 7.5", price: 53.21, url: "https://www.awin1.com/pclick.php?p=45398895311&a=3013769&m=65912" },
-          { size: "Talla 8", price: 53.21, url: "https://www.awin1.com/pclick.php?p=45010084702&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 53.21, url: "https://www.awin1.com/pclick.php?p=45395588538&a=3013769&m=65912" },
-          { size: "Talla 9", price: 53.21, url: "https://www.awin1.com/pclick.php?p=45010084703&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 53.21, url: "https://www.awin1.com/pclick.php?p=45398895312&a=3013769&m=65912" },
+          { size: "Talla 10", price: 54.21, url: "https://www.awin1.com/pclick.php?p=45010084704&a=3013769&m=65912" },
+          { size: "Talla 10.5", price: 52.05, url: "https://www.awin1.com/pclick.php?p=45995961479&a=3013769&m=65912" },
+          { size: "Talla 7", price: 52.05, url: "https://www.awin1.com/pclick.php?p=46004649082&a=3013769&m=65912" },
+          { size: "Talla 7.5", price: 54.21, url: "https://www.awin1.com/pclick.php?p=45398895311&a=3013769&m=65912" },
+          { size: "Talla 8", price: 54.21, url: "https://www.awin1.com/pclick.php?p=45010084702&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 54.21, url: "https://www.awin1.com/pclick.php?p=45395588538&a=3013769&m=65912" },
+          { size: "Talla 9", price: 54.21, url: "https://www.awin1.com/pclick.php?p=45010084703&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 54.21, url: "https://www.awin1.com/pclick.php?p=45398895312&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 51.0,
-        priceMax: 52.25,
+        price: 52.13,
+        priceMax: 53.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/e/reusch-5670210-7783-black-shocking-orange-1.webp",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5"],
         sizePrices: [
-          { size: "7", price: 51.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
-          { size: "7.5", price: 52.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
-          { size: "8", price: 52.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
-          { size: "8.5", price: 52.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
-          { size: "9", price: 52.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
-          { size: "9.5", price: 52.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
-          { size: "10", price: 52.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
-          { size: "10.5", price: 51.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
+          { size: "7", price: 52.13, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
+          { size: "7.5", price: 53.75, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
+          { size: "8", price: 53.75, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
+          { size: "8.5", price: 53.75, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
+          { size: "9", price: 53.75, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
+          { size: "9.5", price: 53.75, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
+          { size: "10", price: 53.75, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
+          { size: "10.5", price: 52.13, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670210-7783-gants-de-gardien-reusch-attrakt-advance-finger-support-black-shocking-orange" },
         ],
       },
       {
@@ -13563,7 +13830,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 36.85,
+        price: 37.85,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46305668289&a=3013769&m=65912",
@@ -13572,7 +13839,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 36.04,
+        price: 37.54,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670215-7090-gants-de-gardien-reusch-attrakt-advance-blck-aqua-blu-shock-orng",
@@ -13598,21 +13865,21 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.17,
-        priceMax: 34.7,
+        price: 35.17,
+        priceMax: 35.7,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46089290077&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fe%2Freusch-5670214-2290-shocking-orange-blue-6a2c12aebfe22-1.webp&feedId=89032&k=24e68131b658a77e8be7023462b60306825d8c26",
         sizes: ["Talla 7.5", "Talla 9.5"],
         sizePrices: [
-          { size: "Talla 7.5", price: 34.17, url: "https://www.awin1.com/pclick.php?p=46089290077&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 34.7, url: "https://www.awin1.com/pclick.php?p=46246411736&a=3013769&m=65912" },
+          { size: "Talla 7.5", price: 35.17, url: "https://www.awin1.com/pclick.php?p=46089290077&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 35.7, url: "https://www.awin1.com/pclick.php?p=46246411736&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 34.17,
+        price: 35.17,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877210570&a=3013769&m=65906",
@@ -13621,16 +13888,16 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 33.9,
-        priceMax: 34.41,
+        price: 35.4,
+        priceMax: 35.91,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670214-2290-gants-de-gardien-reusch-attrakt-advance-shocking-orange-blue",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/e/reusch-5670214-2290-shocking-orange-blue-6a2c12aebfe22-1.webp",
         sizes: ["7.5", "9.5"],
         sizePrices: [
-          { size: "7.5", price: 33.9, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670214-2290-gants-de-gardien-reusch-attrakt-advance-shocking-orange-blue" },
-          { size: "9.5", price: 34.41, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670214-2290-gants-de-gardien-reusch-attrakt-advance-shocking-orange-blue" },
+          { size: "7.5", price: 35.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670214-2290-gants-de-gardien-reusch-attrakt-advance-shocking-orange-blue" },
+          { size: "9.5", price: 35.91, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670214-2290-gants-de-gardien-reusch-attrakt-advance-shocking-orange-blue" },
         ],
       },
       {
@@ -13657,7 +13924,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 106.35,
+        price: 107.35,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38902242331&a=3013769&m=65912",
@@ -13666,7 +13933,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 106.25,
+        price: 106.45,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470455-7410-gants-de-gardien-reusch-attrakt-aqua-evolution-black-fluo-lime-aqua",
@@ -13692,7 +13959,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 73.65,
+        price: 74.65,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529690729&a=3013769&m=65912",
@@ -13701,7 +13968,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 72.52,
+        price: 74.02,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470439-7410-gants-de-gardien-reusch-attrakt-aqua-black-fluo-lime-aqua",
@@ -13727,7 +13994,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 110.5,
+        price: 111.44,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339520947&a=3013769&m=65912",
@@ -13736,7 +14003,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 110.5,
+        price: 110.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5370055-5555-gants-de-gardien-reusch-attrakt-duo-evolution-adaptiveflex-desert-green-shocking-orange-black",
@@ -13762,7 +14029,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 114.75,
+        price: 115.52,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529567449&a=3013769&m=65912",
@@ -13797,7 +14064,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 85.91,
+        price: 86.91,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529567441&a=3013769&m=65912",
@@ -13806,7 +14073,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 85.0,
+        price: 86.18,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470025-2211-gants-de-gardien-reusch-attrakt-duo-hyper-orng-elec-blue-blck",
@@ -13832,7 +14099,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 77.73,
+        price: 78.73,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529427036&a=3013769&m=65912",
@@ -13841,7 +14108,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 76.58,
+        price: 78.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5370025-3333-gants-de-gardien-reusch-attrakt-duo-brig-red-futr-blu-blck",
@@ -13867,7 +14134,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 53.21,
+        price: 54.21,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46647275217&a=3013769&m=65912",
@@ -13876,7 +14143,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 52.25,
+        price: 53.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670235-4129-gants-de-gardien-reusch-attrakt-freegel-advance-blu-shock-orang",
@@ -13902,7 +14169,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 50.3,
+        price: 36.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45018629036&a=3013769&m=65912",
@@ -13911,16 +14178,16 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 50.3,
+        price: 36.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46878030431&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46877213322&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fe%2Freusch-5670035-2290-orange-blue-6a2bf755b79cc-1.webp&feedId=119546&k=ee768587677debd642b78f69920b73d60c7f3705",
         sizes: ["Talla 10", "Talla 9", "Talla 9.5"],
       },
       {
         store: "FootStoreFR",
-        price: 49.9,
+        price: 36.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670035-2290-gants-de-gardien-reusch-attrakt-freegel-advance-coupe-du-monde-2026-orange-blue",
@@ -13946,7 +14213,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 127.5,
+        price: 127.79,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339463623&a=3013769&m=65912",
@@ -13981,7 +14248,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 110.5,
+        price: 111.44,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46450300218&a=3013769&m=65912",
@@ -13990,7 +14257,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 110.5,
+        price: 110.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670995-4129-gants-de-gardien-reusch-attrakt-freegel-fusion-goaliator-blu-shock-orang",
@@ -14016,7 +14283,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 119.0,
+        price: 119.61,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339497776&a=3013769&m=65912",
@@ -14051,7 +14318,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 149.23,
+        price: 108.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43468487553&a=3013769&m=65912",
@@ -14060,7 +14327,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 150.17,
+        price: 108.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877280786&a=3013769&m=65906",
@@ -14069,7 +14336,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 147.5,
+        price: 108.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670990-4414-gants-de-gardien-reusch-attrakt-freegel-fusion-ortho-tec-blue-white",
@@ -14095,7 +14362,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 125.03,
+        price: 126.03,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46318090680&a=3013769&m=65912",
@@ -14104,16 +14371,16 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 125.97,
+        price: 126.97,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46878134465&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46878116393&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fe%2Freusch-5660015-1130-blanc-multicolore-6ac90c9123b7d-1.webp&feedId=119546&k=65ccb3aaffac7a2f75e6e67bac96c9bb822cf50a",
         sizes: ["Talla 10", "Talla 8", "Talla 9"],
       },
       {
         store: "FootStoreFR",
-        price: 123.5,
+        price: 125.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5660015-1130-gants-de-gardien-reusch-attrakt-freegel-fusion-unai-simon-coupe-du-monde-2026-blanc-multicolore",
@@ -14139,7 +14406,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 65.47,
+        price: 66.47,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44552699705&a=3013769&m=65912",
@@ -14148,7 +14415,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 64.41,
+        price: 65.91,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5270135-6006-gants-de-gardien-reusch-attrakt-freegel-gold-bleu",
@@ -14174,7 +14441,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 77.73,
+        price: 78.73,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923983735&a=3013769&m=65912",
@@ -14183,7 +14450,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 76.58,
+        price: 78.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5370130-3333-gants-de-gardien-reusch-attrakt-freegel-gold-brig-red-futr-blu-blck",
@@ -14209,7 +14476,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 110.5,
+        price: 111.44,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41709825484&a=3013769&m=65912",
@@ -14218,7 +14485,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 110.5,
+        price: 110.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470065-1101-gants-de-gardien-reusch-attrakt-freegel-gold-x-evolution-white-black",
@@ -14244,7 +14511,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 69.56,
+        price: 70.56,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43468487564&a=3013769&m=65912",
@@ -14253,7 +14520,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 68.47,
+        price: 69.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670730-7700-gants-de-gardien-reusch-attrakt-freegel-infinity-finger-support-black",
@@ -14279,7 +14546,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 53.21,
+        price: 54.21,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42084752976&a=3013769&m=65912",
@@ -14288,7 +14555,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 52.25,
+        price: 53.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5370735-7700-gants-de-gardien-reusch-attrakt-freegel-infinity-black",
@@ -14314,7 +14581,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 53.21,
+        price: 54.21,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46414683099&a=3013769&m=65912",
@@ -14323,7 +14590,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 52.25,
+        price: 53.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670735-7700-gants-de-gardien-reusch-attrakt-freegel-infinity-black",
@@ -14349,7 +14616,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 53.21,
+        price: 54.21,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45010071388&a=3013769&m=65912",
@@ -14358,7 +14625,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 52.25,
+        price: 53.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470235-4411-gants-de-gardien-reusch-attrakt-freegel-silver-premium-blue-gold-black",
@@ -14384,7 +14651,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 49.12,
+        price: 50.12,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339514267&a=3013769&m=65912",
@@ -14393,7 +14660,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 48.2,
+        price: 49.7,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5370235-1011-gants-de-gardien-reusch-attrakt-freegel-silver-white-gold-fiery-red",
@@ -14419,7 +14686,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 53.21,
+        price: 54.21,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40947910532&a=3013769&m=65912",
@@ -14428,7 +14695,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 52.25,
+        price: 53.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470235-2210-gants-de-gardien-reusch-attrakt-freegel-silver-hyper-orng-elec-blue",
@@ -14454,7 +14721,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 102.26,
+        price: 103.26,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339452094&a=3013769&m=65912",
@@ -14463,7 +14730,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 102.0,
+        price: 102.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5270985-6006-gants-de-gardien-reusch-attrakt-fusion-gris-bleu-jaune-fluo",
@@ -14489,7 +14756,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 114.75,
+        price: 115.52,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339453684&a=3013769&m=65912",
@@ -14524,7 +14791,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 85.91,
+        price: 86.91,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46660180435&a=3013769&m=65912",
@@ -14533,7 +14800,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 85.0,
+        price: 86.18,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670905-4126-gants-de-gardien-reusch-attrakt-fusion-nc-bleu-orange",
@@ -14559,7 +14826,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 84.7,
+        price: 85.7,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45018629047&a=3013769&m=65912",
@@ -14568,7 +14835,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 85.63,
+        price: 86.63,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877999094&a=3013769&m=65906",
@@ -14577,7 +14844,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 83.5,
+        price: 85.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670005-2290-gants-de-gardien-reusch-attrakt-fusion-nc-coupe-du-monde-2026-orange-blue",
@@ -14603,7 +14870,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 110.5,
+        price: 111.44,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41680557200&a=3013769&m=65912",
@@ -14612,7 +14879,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 110.5,
+        price: 110.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470979-7052-gants-de-gardien-reusch-attrakt-fusion-strapless-black-safety-yellow-blck",
@@ -14638,7 +14905,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 77.73,
+        price: 78.73,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38680783303&a=3013769&m=65912",
@@ -14647,7 +14914,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 76.58,
+        price: 78.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470150-7700-gants-de-gardien-reusch-attrakt-gold-nc-finger-support-black",
@@ -14673,7 +14940,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 61.38,
+        price: 62.38,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339452452&a=3013769&m=65912",
@@ -14682,7 +14949,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 60.36,
+        price: 61.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5370137-3333-gants-de-gardien-reusch-attrakt-gold-roll-brig-red-futr-blu-blck",
@@ -14708,7 +14975,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 73.65,
+        price: 74.65,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339502462&a=3013769&m=65912",
@@ -14717,7 +14984,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 72.52,
+        price: 74.02,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470945-4411-gants-de-gardien-reusch-attrakt-gold-x-premium-blue-gold-black",
@@ -14743,7 +15010,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 94.08,
+        price: 95.08,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339478234&a=3013769&m=65912",
@@ -14752,7 +15019,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 93.5,
+        price: 94.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470964-4411-gants-de-gardien-reusch-attrakt-gold-x-evolution-premium-blue-gold-black",
@@ -14778,7 +15045,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 102.26,
+        price: 103.26,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529570173&a=3013769&m=65912",
@@ -14787,7 +15054,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 102.0,
+        price: 102.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470975-2211-gants-de-gardien-reusch-attrakt-gold-x-evolution-glueprint-hyper-orng-elec-blue-blck",
@@ -14813,7 +15080,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 81.82,
+        price: 82.82,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38992010464&a=3013769&m=65912",
@@ -14822,7 +15089,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 80.75,
+        price: 82.13,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470974-4410-gants-de-gardien-reusch-attrakt-gold-x-glueprint-premium-blue-gold",
@@ -14848,7 +15115,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 110.5,
+        price: 111.44,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923969045&a=3013769&m=65912",
@@ -14857,7 +15124,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 110.5,
+        price: 110.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5370975-1011-gants-de-gardien-reusch-attrakt-gold-x-glueprint-blanc-rouge",
@@ -14883,7 +15150,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 102.26,
+        price: 103.26,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339517789&a=3013769&m=65912",
@@ -14892,7 +15159,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 102.0,
+        price: 102.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5270975-7707-gants-de-gardien-reusch-attrakt-gold-x-glueprint-black-gold",
@@ -14918,7 +15185,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 69.56,
+        price: 70.56,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46660167225&a=3013769&m=65912",
@@ -14927,7 +15194,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 68.47,
+        price: 69.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670955-4126-gants-de-gardien-reusch-attrakt-gold-x-nc-bleu-orange",
@@ -14953,30 +15220,48 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 66.43,
+        price: 48.0,
+        priceMax: 67.43,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44809662426&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=44809662427&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fe%2Freusch-5670056-2290-orange-blue-6a2bf75997703-1.webp&feedId=89032&k=5587166fda133de122bd8374e72c1a3bdd94b281",
         sizes: ["Talla 11", "Talla 9", "Talla 9.5"],
+        sizePrices: [
+          { size: "Talla 11", price: 48.0, url: "https://www.awin1.com/pclick.php?p=44809662430&a=3013769&m=65912" },
+          { size: "Talla 9", price: 67.43, url: "https://www.awin1.com/pclick.php?p=44809662426&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 48.0, url: "https://www.awin1.com/pclick.php?p=44809662427&a=3013769&m=65912" },
+        ],
       },
       {
         store: "SportIsGoodES",
-        price: 66.43,
+        price: 48.0,
+        priceMax: 67.43,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877715686&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46877204349&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fe%2Freusch-5670056-2290-orange-blue-6a2bf75997703-1.webp&feedId=119546&k=5587166fda133de122bd8374e72c1a3bdd94b281",
         sizes: ["Talla 11", "Talla 9", "Talla 9.5"],
+        sizePrices: [
+          { size: "Talla 11", price: 48.0, url: "https://www.awin1.com/pclick.php?p=46877204349&a=3013769&m=65906" },
+          { size: "Talla 9", price: 67.43, url: "https://www.awin1.com/pclick.php?p=46877715686&a=3013769&m=65906" },
+          { size: "Talla 9.5", price: 48.0, url: "https://www.awin1.com/pclick.php?p=46963466918&a=3013769&m=65906" },
+        ],
       },
       {
         store: "FootStoreFR",
-        price: 65.9,
+        price: 48.0,
+        priceMax: 67.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670056-2290-gants-de-gardien-reusch-attrakt-gold-x-nc-coupe-du-monde-2026-orange-blue",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/e/reusch-5670056-2290-orange-blue-6a2bf75997703-1.webp",
         sizes: ["9", "9.5", "11"],
+        sizePrices: [
+          { size: "9", price: 67.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670056-2290-gants-de-gardien-reusch-attrakt-gold-x-nc-coupe-du-monde-2026-orange-blue" },
+          { size: "9.5", price: 48.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670056-2290-gants-de-gardien-reusch-attrakt-gold-x-nc-coupe-du-monde-2026-orange-blue" },
+          { size: "11", price: 48.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670056-2290-gants-de-gardien-reusch-attrakt-gold-x-nc-coupe-du-monde-2026-orange-blue" },
+        ],
       },
       {
         store: "SportIsGoodFR",
@@ -14997,7 +15282,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 102.26,
+        price: 103.26,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46402714943&a=3013769&m=65912",
@@ -15006,7 +15291,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 102.0,
+        price: 102.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670960-7701-gants-de-gardien-reusch-attrakt-gold-x-nc-finger-support-noir-blanc",
@@ -15032,7 +15317,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 102.26,
+        price: 103.26,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43970833087&a=3013769&m=65912",
@@ -15041,7 +15326,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 102.0,
+        price: 102.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670975-4126-gants-de-gardien-reusch-attrakt-gold-x-nc-gravity-sharp-blu-wht-shock-orng",
@@ -15067,7 +15352,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 28.68,
+        price: 29.68,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46163811430&a=3013769&m=65912",
@@ -15076,7 +15361,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 27.93,
+        price: 29.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5570815-2014-gants-de-gardien-reusch-attrakt-grip-safe-yellow-silver",
@@ -15102,26 +15387,26 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 28.23,
-        priceMax: 28.68,
+        price: 18.0,
+        priceMax: 29.68,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43468487574&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fe%2Freusch-5670815-4126-sharpblu-wht-shock-orng-1.webp&feedId=89032&k=f3fbdb2529ba02ea46f1d442cd2e49513d8523b4",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
-          { size: "Talla 10", price: 28.68, url: "https://www.awin1.com/pclick.php?p=43468487573&a=3013769&m=65912" },
-          { size: "Talla 10.5", price: 28.23, url: "https://www.awin1.com/pclick.php?p=43468487574&a=3013769&m=65912" },
-          { size: "Talla 11", price: 28.68, url: "https://www.awin1.com/pclick.php?p=45010084530&a=3013769&m=65912" },
-          { size: "Talla 8", price: 28.68, url: "https://www.awin1.com/pclick.php?p=43468487569&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 28.68, url: "https://www.awin1.com/pclick.php?p=43468487570&a=3013769&m=65912" },
-          { size: "Talla 9", price: 28.68, url: "https://www.awin1.com/pclick.php?p=43468487571&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 28.68, url: "https://www.awin1.com/pclick.php?p=43468487572&a=3013769&m=65912" },
+          { size: "Talla 10", price: 29.68, url: "https://www.awin1.com/pclick.php?p=43468487573&a=3013769&m=65912" },
+          { size: "Talla 10.5", price: 18.0, url: "https://www.awin1.com/pclick.php?p=43468487574&a=3013769&m=65912" },
+          { size: "Talla 11", price: 29.68, url: "https://www.awin1.com/pclick.php?p=45010084530&a=3013769&m=65912" },
+          { size: "Talla 8", price: 29.68, url: "https://www.awin1.com/pclick.php?p=43468487569&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 29.68, url: "https://www.awin1.com/pclick.php?p=43468487570&a=3013769&m=65912" },
+          { size: "Talla 9", price: 29.68, url: "https://www.awin1.com/pclick.php?p=43468487571&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 29.68, url: "https://www.awin1.com/pclick.php?p=43468487572&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 29.17,
+        price: 18.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877772689&a=3013769&m=65906",
@@ -15130,21 +15415,21 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 27.5,
-        priceMax: 27.93,
+        price: 18.0,
+        priceMax: 29.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670815-4126-gants-de-gardien-reusch-attrakt-grip-sharpblu-wht-shock-orng",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/e/reusch-5670815-4126-sharpblu-wht-shock-orng-1.webp",
         sizes: ["8", "8.5", "9", "9.5", "10", "10.5", "11"],
         sizePrices: [
-          { size: "8", price: 27.93, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670815-4126-gants-de-gardien-reusch-attrakt-grip-sharpblu-wht-shock-orng" },
-          { size: "8.5", price: 27.93, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670815-4126-gants-de-gardien-reusch-attrakt-grip-sharpblu-wht-shock-orng" },
-          { size: "9", price: 27.93, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670815-4126-gants-de-gardien-reusch-attrakt-grip-sharpblu-wht-shock-orng" },
-          { size: "9.5", price: 27.93, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670815-4126-gants-de-gardien-reusch-attrakt-grip-sharpblu-wht-shock-orng" },
-          { size: "10", price: 27.93, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670815-4126-gants-de-gardien-reusch-attrakt-grip-sharpblu-wht-shock-orng" },
-          { size: "10.5", price: 27.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670815-4126-gants-de-gardien-reusch-attrakt-grip-sharpblu-wht-shock-orng" },
-          { size: "11", price: 27.93, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670815-4126-gants-de-gardien-reusch-attrakt-grip-sharpblu-wht-shock-orng" },
+          { size: "8", price: 29.43, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670815-4126-gants-de-gardien-reusch-attrakt-grip-sharpblu-wht-shock-orng" },
+          { size: "8.5", price: 29.43, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670815-4126-gants-de-gardien-reusch-attrakt-grip-sharpblu-wht-shock-orng" },
+          { size: "9", price: 29.43, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670815-4126-gants-de-gardien-reusch-attrakt-grip-sharpblu-wht-shock-orng" },
+          { size: "9.5", price: 29.43, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670815-4126-gants-de-gardien-reusch-attrakt-grip-sharpblu-wht-shock-orng" },
+          { size: "10", price: 29.43, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670815-4126-gants-de-gardien-reusch-attrakt-grip-sharpblu-wht-shock-orng" },
+          { size: "10.5", price: 18.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670815-4126-gants-de-gardien-reusch-attrakt-grip-sharpblu-wht-shock-orng" },
+          { size: "11", price: 29.43, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670815-4126-gants-de-gardien-reusch-attrakt-grip-sharpblu-wht-shock-orng" },
         ],
       },
       {
@@ -15176,7 +15461,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 45.03,
+        price: 46.03,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339458061&a=3013769&m=65912",
@@ -15185,7 +15470,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 44.14,
+        price: 45.64,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5270820-6006-gants-de-gardien-reusch-attrakt-grip-evolution-finger-support-bleu",
@@ -15211,7 +15496,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 45.03,
+        price: 46.03,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46660174726&a=3013769&m=65912",
@@ -15220,7 +15505,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 44.14,
+        price: 45.64,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670725-4127-gants-de-gardien-reusch-attrakt-infinity-evolution-nc-sharp-blu-shock-orng-blck",
@@ -15246,7 +15531,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 40.94,
+        price: 41.94,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46647275376&a=3013769&m=65912",
@@ -15255,7 +15540,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 40.09,
+        price: 41.59,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670710-4127-gants-de-gardien-reusch-attrakt-infinity-finger-support-sharp-blu-shock-orng-blck",
@@ -15316,7 +15601,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 85.91,
+        price: 86.91,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339518703&a=3013769&m=65912",
@@ -15325,7 +15610,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 85.0,
+        price: 86.18,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5370745-7700-gants-de-gardien-reusch-attrakt-infinity-resistor-adaptiveflex-black",
@@ -15351,7 +15636,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 85.91,
+        price: 86.91,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43573623588&a=3013769&m=65912",
@@ -15360,7 +15645,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 85.0,
+        price: 86.18,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670745-7700-gants-de-gardien-reusch-attrakt-infinity-resistor-black",
@@ -15386,7 +15671,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 110.5,
+        price: 111.44,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529690745&a=3013769&m=65912",
@@ -15395,7 +15680,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 110.5,
+        price: 110.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470555-7737-gants-de-gardien-reusch-attrakt-re-black-electric-blue",
@@ -15421,49 +15706,56 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.26,
-        priceMax: 32.77,
+        price: 21.0,
+        priceMax: 33.77,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45395587824&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=43573623412&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fe%2Freusch-5670615-7700-black-1.webp&feedId=89032&k=462277bca2e03b0de95ebd1b7ee0967daba07b09",
-        sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
+        sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 7.5", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
-          { size: "Talla 10", price: 32.77, url: "https://www.awin1.com/pclick.php?p=43573623414&a=3013769&m=65912" },
-          { size: "Talla 10.5", price: 32.77, url: "https://www.awin1.com/pclick.php?p=43573623415&a=3013769&m=65912" },
-          { size: "Talla 11", price: 32.77, url: "https://www.awin1.com/pclick.php?p=43573623416&a=3013769&m=65912" },
-          { size: "Talla 8", price: 32.77, url: "https://www.awin1.com/pclick.php?p=43573623410&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 32.26, url: "https://www.awin1.com/pclick.php?p=45395587824&a=3013769&m=65912" },
-          { size: "Talla 9", price: 32.26, url: "https://www.awin1.com/pclick.php?p=43573623412&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 32.77, url: "https://www.awin1.com/pclick.php?p=43573623413&a=3013769&m=65912" },
+          { size: "Talla 10", price: 33.77, url: "https://www.awin1.com/pclick.php?p=43573623414&a=3013769&m=65912" },
+          { size: "Talla 10.5", price: 33.77, url: "https://www.awin1.com/pclick.php?p=43573623415&a=3013769&m=65912" },
+          { size: "Talla 11", price: 33.77, url: "https://www.awin1.com/pclick.php?p=43573623416&a=3013769&m=65912" },
+          { size: "Talla 7.5", price: 33.77, url: "https://www.awin1.com/pclick.php?p=47059933398&a=3013769&m=65912" },
+          { size: "Talla 8", price: 33.77, url: "https://www.awin1.com/pclick.php?p=43573623410&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 33.26, url: "https://www.awin1.com/pclick.php?p=45395587824&a=3013769&m=65912" },
+          { size: "Talla 9", price: 21.0, url: "https://www.awin1.com/pclick.php?p=43573623412&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 33.77, url: "https://www.awin1.com/pclick.php?p=43573623413&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 33.2,
+        price: 21.0,
+        priceMax: 34.2,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877280670&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46917591785&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fe%2Freusch-5670615-7700-black-1.webp&feedId=119546&k=462277bca2e03b0de95ebd1b7ee0967daba07b09",
         sizes: ["Talla 8.5", "Talla 9"],
+        sizePrices: [
+          { size: "Talla 8.5", price: 34.2, url: "https://www.awin1.com/pclick.php?p=46877280670&a=3013769&m=65906" },
+          { size: "Talla 9", price: 21.0, url: "https://www.awin1.com/pclick.php?p=46917591785&a=3013769&m=65906" },
+        ],
       },
       {
         store: "FootStoreFR",
-        price: 31.5,
-        priceMax: 31.98,
+        price: 21.0,
+        priceMax: 33.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/e/reusch-5670615-7700-black-1.webp",
-        sizes: ["8", "8.5", "9", "9.5", "10", "10.5", "11"],
+        sizes: ["7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
         sizePrices: [
-          { size: "8", price: 31.98, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black" },
-          { size: "8.5", price: 31.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black" },
-          { size: "9", price: 31.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black" },
-          { size: "9.5", price: 31.98, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black" },
-          { size: "10", price: 31.98, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black" },
-          { size: "10.5", price: 31.98, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black" },
-          { size: "11", price: 31.98, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black" },
+          { size: "7.5", price: 33.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black" },
+          { size: "8", price: 33.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black" },
+          { size: "8.5", price: 33.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black" },
+          { size: "9", price: 21.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black" },
+          { size: "9.5", price: 33.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black" },
+          { size: "10", price: 33.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black" },
+          { size: "10.5", price: 33.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black" },
+          { size: "11", price: 33.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670615-7700-gants-de-gardien-reusch-attrakt-resist-black" },
         ],
       },
       {
@@ -15495,7 +15787,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.0,
+        price: 20.51,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45010071399&a=3013769&m=65912",
@@ -15504,7 +15796,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.82,
+        price: 20.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470515-4410-gants-de-gardien-reusch-attrakt-solid-premium-blue-gold",
@@ -15530,7 +15822,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.59,
+        price: 25.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43413518485&a=3013769&m=65912",
@@ -15539,7 +15831,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.87,
+        price: 25.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470016-1101-gants-de-gardien-reusch-attrakt-solid-white-black",
@@ -15565,7 +15857,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.0,
+        price: 20.51,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43468487711&a=3013769&m=65912",
@@ -15574,16 +15866,16 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 20.0,
+        price: 12.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877772687&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46877280616&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fe%2Freusch-5670515-4129-blu-shock-orang-1.webp&feedId=119546&k=6efe071e4f696f2f990da22c41324e068b966b19",
         sizes: ["Talla 11", "Talla 8"],
       },
       {
         store: "FootStoreFR",
-        price: 19.82,
+        price: 20.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4126-gants-de-gardien-reusch-attrakt-solid-sharpblu-wht-shock-orng",
@@ -15609,30 +15901,40 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.0,
+        price: 12.0,
+        priceMax: 20.51,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44033377400&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fe%2Freusch-5670515-4129-blu-shock-orang-1.webp&feedId=89032&k=6efe071e4f696f2f990da22c41324e068b966b19",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
+        sizePrices: [
+          { size: "Talla 10", price: 20.51, url: "https://www.awin1.com/pclick.php?p=44729493538&a=3013769&m=65912" },
+          { size: "Talla 10.5", price: 20.51, url: "https://www.awin1.com/pclick.php?p=44033377405&a=3013769&m=65912" },
+          { size: "Talla 11", price: 12.0, url: "https://www.awin1.com/pclick.php?p=44033377406&a=3013769&m=65912" },
+          { size: "Talla 8", price: 12.0, url: "https://www.awin1.com/pclick.php?p=44033377400&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 20.51, url: "https://www.awin1.com/pclick.php?p=44033377401&a=3013769&m=65912" },
+          { size: "Talla 9", price: 20.51, url: "https://www.awin1.com/pclick.php?p=44033377402&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 20.51, url: "https://www.awin1.com/pclick.php?p=44033377403&a=3013769&m=65912" },
+        ],
       },
       {
         store: "FootStoreFR",
-        price: 19.5,
-        priceMax: 19.82,
+        price: 12.0,
+        priceMax: 20.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4129-gants-de-gardien-reusch-attrakt-solid-blu-shock-orang",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/e/reusch-5670515-4129-blu-shock-orang-1.webp",
         sizes: ["8", "8.5", "9", "9.5", "10", "10.5", "11"],
         sizePrices: [
-          { size: "8", price: 19.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4129-gants-de-gardien-reusch-attrakt-solid-blu-shock-orang" },
-          { size: "8.5", price: 19.82, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4129-gants-de-gardien-reusch-attrakt-solid-blu-shock-orang" },
-          { size: "9", price: 19.82, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4129-gants-de-gardien-reusch-attrakt-solid-blu-shock-orang" },
-          { size: "9.5", price: 19.82, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4129-gants-de-gardien-reusch-attrakt-solid-blu-shock-orang" },
-          { size: "10", price: 19.82, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4129-gants-de-gardien-reusch-attrakt-solid-blu-shock-orang" },
-          { size: "10.5", price: 19.82, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4129-gants-de-gardien-reusch-attrakt-solid-blu-shock-orang" },
-          { size: "11", price: 19.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4129-gants-de-gardien-reusch-attrakt-solid-blu-shock-orang" },
+          { size: "8", price: 12.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4129-gants-de-gardien-reusch-attrakt-solid-blu-shock-orang" },
+          { size: "8.5", price: 20.37, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4129-gants-de-gardien-reusch-attrakt-solid-blu-shock-orang" },
+          { size: "9", price: 20.37, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4129-gants-de-gardien-reusch-attrakt-solid-blu-shock-orang" },
+          { size: "9.5", price: 20.37, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4129-gants-de-gardien-reusch-attrakt-solid-blu-shock-orang" },
+          { size: "10", price: 20.37, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4129-gants-de-gardien-reusch-attrakt-solid-blu-shock-orang" },
+          { size: "10.5", price: 20.37, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4129-gants-de-gardien-reusch-attrakt-solid-blu-shock-orang" },
+          { size: "11", price: 12.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-4129-gants-de-gardien-reusch-attrakt-solid-blu-shock-orang" },
         ],
       },
       {
@@ -15664,7 +15966,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.0,
+        price: 20.51,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339468092&a=3013769&m=65912",
@@ -15673,7 +15975,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.82,
+        price: 20.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470515-2210-gants-de-gardien-reusch-attrakt-solid-hyper-orng-elec-blue",
@@ -15699,7 +16001,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.0,
+        price: 20.51,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43413518613&a=3013769&m=65912",
@@ -15708,7 +16010,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.82,
+        price: 20.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5570515-2290-gants-de-gardien-reusch-attrakt-solid-black",
@@ -15734,7 +16036,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.0,
+        price: 20.51,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45010072913&a=3013769&m=65912",
@@ -15743,7 +16045,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.82,
+        price: 20.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5570515-7752-gants-de-gardien-reusch-attrakt-solid-black-safety-yellow",
@@ -15769,7 +16071,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.0,
+        price: 20.51,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45010072985&a=3013769&m=65912",
@@ -15778,7 +16080,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.82,
+        price: 20.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5570515-4467-gants-de-gardien-reusch-attrakt-solid-noir-bleu",
@@ -15804,7 +16106,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.0,
+        price: 20.51,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43573623417&a=3013769&m=65912",
@@ -15813,7 +16115,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.82,
+        price: 20.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670515-7090-gants-de-gardien-reusch-attrakt-solid-blck-aquablu-shock-orng",
@@ -15839,7 +16141,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 18.34,
+        price: 19.34,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46391429323&a=3013769&m=65912",
@@ -15848,7 +16150,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 18.2,
+        price: 19.7,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670516-2290-gants-de-gardien-reusch-attrakt-solid-shocking-orange-blue",
@@ -15874,47 +16176,47 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 114.83,
-        priceMax: 116.96,
+        price: 84.0,
+        priceMax: 117.96,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45018629048&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fe%2Freusch-5670085-2290-orange-blue-6a2bf751dea11-1.webp&feedId=89032&k=4c9fbd45d11a631ac6e5a1f6805fee40272a8963",
         sizes: ["Talla 10", "Talla 8", "Talla 8.5"],
         sizePrices: [
-          { size: "Talla 10", price: 116.96, url: "https://www.awin1.com/pclick.php?p=46572078153&a=3013769&m=65912" },
-          { size: "Talla 8", price: 114.83, url: "https://www.awin1.com/pclick.php?p=45018629048&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 114.83, url: "https://www.awin1.com/pclick.php?p=45018629049&a=3013769&m=65912" },
+          { size: "Talla 10", price: 117.96, url: "https://www.awin1.com/pclick.php?p=46572078153&a=3013769&m=65912" },
+          { size: "Talla 8", price: 84.0, url: "https://www.awin1.com/pclick.php?p=45018629048&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 84.0, url: "https://www.awin1.com/pclick.php?p=45018629049&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 114.83,
-        priceMax: 117.9,
+        price: 84.0,
+        priceMax: 118.9,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877195816&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fe%2Freusch-5670085-2290-orange-blue-6a2bf751dea11-1.webp&feedId=119546&k=4c9fbd45d11a631ac6e5a1f6805fee40272a8963",
         sizes: ["Talla 10", "Talla 8", "Talla 8.5"],
         sizePrices: [
-          { size: "Talla 10", price: 117.9, url: "https://www.awin1.com/pclick.php?p=46877204352&a=3013769&m=65906" },
-          { size: "Talla 8", price: 114.83, url: "https://www.awin1.com/pclick.php?p=46877195816&a=3013769&m=65906" },
-          { size: "Talla 8.5", price: 114.83, url: "https://www.awin1.com/pclick.php?p=46877204351&a=3013769&m=65906" },
+          { size: "Talla 10", price: 118.9, url: "https://www.awin1.com/pclick.php?p=46877204352&a=3013769&m=65906" },
+          { size: "Talla 8", price: 84.0, url: "https://www.awin1.com/pclick.php?p=46877195816&a=3013769&m=65906" },
+          { size: "Talla 8.5", price: 84.0, url: "https://www.awin1.com/pclick.php?p=46877204351&a=3013769&m=65906" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 113.9,
-        priceMax: 115.5,
+        price: 84.0,
+        priceMax: 117.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670085-2290-gants-de-gardien-reusch-attrakt-speedbump-coupe-du-monde-2026-orange-blue",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/e/reusch-5670085-2290-orange-blue-6a2bf751dea11-1.webp",
         sizes: ["8", "8.5", "10"],
         sizePrices: [
-          { size: "8", price: 113.9, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670085-2290-gants-de-gardien-reusch-attrakt-speedbump-coupe-du-monde-2026-orange-blue" },
-          { size: "8.5", price: 113.9, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670085-2290-gants-de-gardien-reusch-attrakt-speedbump-coupe-du-monde-2026-orange-blue" },
-          { size: "10", price: 115.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670085-2290-gants-de-gardien-reusch-attrakt-speedbump-coupe-du-monde-2026-orange-blue" },
+          { size: "8", price: 84.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670085-2290-gants-de-gardien-reusch-attrakt-speedbump-coupe-du-monde-2026-orange-blue" },
+          { size: "8.5", price: 84.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670085-2290-gants-de-gardien-reusch-attrakt-speedbump-coupe-du-monde-2026-orange-blue" },
+          { size: "10", price: 117.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670085-2290-gants-de-gardien-reusch-attrakt-speedbump-coupe-du-monde-2026-orange-blue" },
         ],
       },
       {
@@ -15942,7 +16244,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.0,
+        price: 20.51,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45010084750&a=3013769&m=65912",
@@ -15951,7 +16253,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.82,
+        price: 20.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670514-4126-gants-de-gardien-reusch-attrakt-starter-solid-sharp-blu-wht-shock-orng",
@@ -15977,7 +16279,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.0,
+        price: 20.51,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46402726201&a=3013769&m=65912",
@@ -15986,7 +16288,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.82,
+        price: 20.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670514-7783-gants-de-gardien-reusch-attrakt-starter-solid-black-shocking-orange",
@@ -16012,7 +16314,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.0,
+        price: 20.51,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529427039&a=3013769&m=65912",
@@ -16021,7 +16323,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.82,
+        price: 20.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5370501-7700-gants-de-gardien-reusch-dynamic-touch-tec-black",
@@ -16047,7 +16349,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 102.26,
+        price: 103.26,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46737446947&a=3013769&m=65912",
@@ -16056,7 +16358,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 102.0,
+        price: 102.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5670900-4994-gants-de-gardien-reusch-fastgrip-fusion-blue-white",
@@ -16082,7 +16384,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 110.5,
+        price: 111.44,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339468537&a=3013769&m=65912",
@@ -16091,7 +16393,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 110.5,
+        price: 110.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5370979-4024-gants-de-gardien-reusch-fusion-strapless-adaptiveflex-tru-blu-schocking-orange-black",
@@ -16117,7 +16419,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 94.08,
+        price: 95.08,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529690750&a=3013769&m=65912",
@@ -16126,7 +16428,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 93.5,
+        price: 94.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470915-1131-gants-de-gardien-reusch-pure-contact-gold-x-glueprint-strapless-white-gold-black",
@@ -16152,7 +16454,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 61.35,
+        price: 62.35,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339470508&a=3013769&m=65912",
@@ -16161,7 +16463,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 60.33,
+        price: 61.83,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470200-4848-gants-de-gardien-reusch-pure-contact-silver-premi-blu-electr-oran-blc",
@@ -16187,7 +16489,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 100.83,
+        price: 72.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=36485372983&a=3013769&m=65912",
@@ -16196,7 +16498,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 101.77,
+        price: 72.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877198983&a=3013769&m=65906",
@@ -16205,7 +16507,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 99.5,
+        price: 72.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5370956-5010-gants-de-gardien-reusch-venomous-gold-x-black-venom-green",
@@ -16231,7 +16533,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 102.26,
+        price: 103.26,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46339516580&a=3013769&m=65912",
@@ -16240,7 +16542,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 102.0,
+        price: 102.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F5470956-7730-gants-de-gardien-reusch-venomous-gold-x-black-fiery-red",
@@ -16266,7 +16568,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.69,
+        price: 33.69,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795342&a=3013769&m=65912",
@@ -16275,7 +16577,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.94,
+        price: 33.44,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffioa5100m-gants-de-gardien-pour-entrainement-rinat-fiera-green-orange",
@@ -16302,18 +16604,18 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 117.0,
-        priceMax: 117.9,
+        priceMax: 118.74,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46530337866&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat-aepa1100-white-6ae480e29e484-1.webp&feedId=89032&k=fd522f23bb9e836ac4fed0a208d47d8efe7d15ce",
         sizes: ["Talla 10", "Talla 11", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 117.9, url: "https://www.awin1.com/pclick.php?p=46530326904&a=3013769&m=65912" },
+          { size: "Talla 10", price: 118.74, url: "https://www.awin1.com/pclick.php?p=46530326904&a=3013769&m=65912" },
           { size: "Talla 11", price: 117.0, url: "https://www.awin1.com/pclick.php?p=46530337866&a=3013769&m=65912" },
-          { size: "Talla 7", price: 117.9, url: "https://www.awin1.com/pclick.php?p=46530332036&a=3013769&m=65912" },
-          { size: "Talla 8", price: 117.9, url: "https://www.awin1.com/pclick.php?p=46530337865&a=3013769&m=65912" },
-          { size: "Talla 9", price: 117.9, url: "https://www.awin1.com/pclick.php?p=46530354741&a=3013769&m=65912" },
+          { size: "Talla 7", price: 118.74, url: "https://www.awin1.com/pclick.php?p=46530332036&a=3013769&m=65912" },
+          { size: "Talla 8", price: 118.74, url: "https://www.awin1.com/pclick.php?p=46530337865&a=3013769&m=65912" },
+          { size: "Talla 9", price: 118.74, url: "https://www.awin1.com/pclick.php?p=46530354741&a=3013769&m=65912" },
         ],
       },
       {
@@ -16343,6 +16645,15 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         ],
       },
       {
+        store: "ForumSport",
+        price: 75.59,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46276727003&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148562-00-P-X-20261008161447.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzA5MnxpbWFnZS9qcGVnfGFETmxMMmhsTmk4eE5EQTJOakV5TnpRd05UQTROaTl0WldScFlYTmZNVEF3TVRFME9EVTJNbDh3TUY5UVgxZ3RNakF5TmpFd01EZ3hOakUwTkRjdWFuQm58ODMwYWE0ZjUzMmZkYmVkMjZkMGY1NTY2MmM3OTAzZjdlYzQ1NDI4MDRmYTRlMjdkYTg5MGEyOTEwNmQ5YjY1Mw&feedId=58083&k=2853f66b5d431bc30b811ac6d85a3a740548051c",
+        sizes: ["7", "8", "9", "10", "11"],
+      },
+      {
         store: "SportIsGoodFR",
         price: 117.0,
         priceMax: 117.9,
@@ -16358,15 +16669,6 @@ const minedGloveProductsChunk3: GloveProduct[] = [
           { size: "10", price: 117.9, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Faepa1100-gants-de-gardien-rinat-aegix-pro-white" },
           { size: "11", price: 117.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Faepa1100-gants-de-gardien-rinat-aegix-pro-white" },
         ],
-      },
-      {
-        store: "ForumSport",
-        price: 75.59,
-        shipping: 3.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46276727003&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148562-00-P-X-20261008161447.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzA5MnxpbWFnZS9qcGVnfGFETmxMMmhsTmk4eE5EQTJOakV5TnpRd05UQTROaTl0WldScFlYTmZNVEF3TVRFME9EVTJNbDh3TUY5UVgxZ3RNakF5TmpFd01EZ3hOakUwTkRjdWFuQm58ODMwYWE0ZjUzMmZkYmVkMjZkMGY1NTY2MmM3OTAzZjdlYzQ1NDI4MDRmYTRlMjdkYTg5MGEyOTEwNmQ5YjY1Mw&feedId=58083&k=2853f66b5d431bc30b811ac6d85a3a740548051c",
-        sizes: ["7", "8", "9", "10", "11"],
       },
     ],
   },
@@ -16395,40 +16697,40 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 19.16,
-        priceMax: 20.22,
+        price: 20.16,
+        priceMax: 21.22,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46530326985&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat-arga1750-white-gold-6ae432ad63a94-1.webp&feedId=89032&k=5725d583b76a527db350c1b7cec4e552f6e5797e",
         sizes: ["Talla 10", "Talla 4", "Talla 5", "Talla 6", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 20.22, url: "https://www.awin1.com/pclick.php?p=46530355516&a=3013769&m=65912" },
-          { size: "Talla 4", price: 19.16, url: "https://www.awin1.com/pclick.php?p=46530326985&a=3013769&m=65912" },
-          { size: "Talla 5", price: 19.16, url: "https://www.awin1.com/pclick.php?p=46530354742&a=3013769&m=65912" },
-          { size: "Talla 6", price: 19.16, url: "https://www.awin1.com/pclick.php?p=46530328571&a=3013769&m=65912" },
-          { size: "Talla 7", price: 20.22, url: "https://www.awin1.com/pclick.php?p=46530330408&a=3013769&m=65912" },
-          { size: "Talla 8", price: 20.22, url: "https://www.awin1.com/pclick.php?p=46530350880&a=3013769&m=65912" },
-          { size: "Talla 9", price: 20.22, url: "https://www.awin1.com/pclick.php?p=46530332031&a=3013769&m=65912" },
+          { size: "Talla 10", price: 21.22, url: "https://www.awin1.com/pclick.php?p=46530355516&a=3013769&m=65912" },
+          { size: "Talla 4", price: 20.16, url: "https://www.awin1.com/pclick.php?p=46530326985&a=3013769&m=65912" },
+          { size: "Talla 5", price: 20.16, url: "https://www.awin1.com/pclick.php?p=46530354742&a=3013769&m=65912" },
+          { size: "Talla 6", price: 20.16, url: "https://www.awin1.com/pclick.php?p=46530328571&a=3013769&m=65912" },
+          { size: "Talla 7", price: 21.22, url: "https://www.awin1.com/pclick.php?p=46530330408&a=3013769&m=65912" },
+          { size: "Talla 8", price: 21.22, url: "https://www.awin1.com/pclick.php?p=46530350880&a=3013769&m=65912" },
+          { size: "Talla 9", price: 21.22, url: "https://www.awin1.com/pclick.php?p=46530332031&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 18.53,
-        priceMax: 19.58,
+        price: 20.03,
+        priceMax: 21.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fargi1753-gants-de-gardien-rinat-ares-gravity-white-gold",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-arga1750-white-gold-6ae432ad63a94-1.webp",
         sizes: ["4", "5", "6", "7", "8", "9", "10"],
         sizePrices: [
-          { size: "4", price: 18.53, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fargi1753-gants-de-gardien-rinat-ares-gravity-white-gold" },
-          { size: "5", price: 18.53, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fargi1753-gants-de-gardien-rinat-ares-gravity-white-gold" },
-          { size: "6", price: 18.53, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fargi1753-gants-de-gardien-rinat-ares-gravity-white-gold" },
-          { size: "7", price: 19.58, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fargi1753-gants-de-gardien-rinat-ares-gravity-white-gold" },
-          { size: "8", price: 19.58, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fargi1753-gants-de-gardien-rinat-ares-gravity-white-gold" },
-          { size: "9", price: 19.58, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fargi1753-gants-de-gardien-rinat-ares-gravity-white-gold" },
-          { size: "10", price: 19.58, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fargi1753-gants-de-gardien-rinat-ares-gravity-white-gold" },
+          { size: "4", price: 20.03, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fargi1753-gants-de-gardien-rinat-ares-gravity-white-gold" },
+          { size: "5", price: 20.03, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fargi1753-gants-de-gardien-rinat-ares-gravity-white-gold" },
+          { size: "6", price: 20.03, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fargi1753-gants-de-gardien-rinat-ares-gravity-white-gold" },
+          { size: "7", price: 21.08, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fargi1753-gants-de-gardien-rinat-ares-gravity-white-gold" },
+          { size: "8", price: 21.08, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fargi1753-gants-de-gardien-rinat-ares-gravity-white-gold" },
+          { size: "9", price: 21.08, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fargi1753-gants-de-gardien-rinat-ares-gravity-white-gold" },
+          { size: "10", price: 21.08, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fargi1753-gants-de-gardien-rinat-ares-gravity-white-gold" },
         ],
       },
       {
@@ -16494,7 +16796,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.22,
+        price: 21.22,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795355&a=3013769&m=65912",
@@ -16503,7 +16805,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.58,
+        price: 21.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Farga1090m-gants-de-gardien-rinat-aries-gravity-noir",
@@ -16529,7 +16831,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 49.22,
+        price: 50.22,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40632647591&a=3013769&m=65912",
@@ -16538,7 +16840,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 48.33,
+        price: 49.83,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Farra2000-gants-de-gardien-rinat-aries-nemesis-prime-yellow-white",
@@ -16564,7 +16866,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 49.22,
+        price: 50.22,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529748510&a=3013769&m=65912",
@@ -16573,19 +16875,10 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 48.33,
+        price: 49.83,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Farra1980-gants-de-gardien-rinat-aries-nemesis-prime-blue-black",
-        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_arri1984_blue-black_1.webp",
-        sizes: ["7", "8", "10"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 49.75,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Farra1980-gants-de-gardien-rinat-aries-nemesis-prime-blue-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_arri1984_blue-black_1.webp",
         sizes: ["7", "8", "10"],
       },
@@ -16598,6 +16891,15 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001015142-00-P-X-20241008142641.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzk1OHxpbWFnZS9qcGVnfGFEVmxMMmczTUM4eE1qUXhOemcwTXpJNU9ETXpOQzl0WldScFlYTmZNVEF3TVRBeE5URTBNbDh3TUY5UVgxZ3RNakF5TkRFd01EZ3hOREkyTkRFdWFuQm58MWU0YWM4OWRjNjMzMzExNTA5YjI1MWMzNzhjZWM1MWU3YWRiZGQ2MmExYTlmZDM4MGI1ZmRhOTM3ODJjZTFjNg&feedId=58083&k=c6c077030cc65b9173af6dd966088d4b8a25463d",
         sizes: ["8", "9", "10"],
       },
+      {
+        store: "SportIsGoodFR",
+        price: 49.75,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Farra1980-gants-de-gardien-rinat-aries-nemesis-prime-blue-black",
+        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_arri1984_blue-black_1.webp",
+        sizes: ["7", "8", "10"],
+      },
     ],
   },
   {
@@ -16608,7 +16910,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 49.22,
+        price: 50.22,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529748515&a=3013769&m=65912",
@@ -16617,7 +16919,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 48.33,
+        price: 49.83,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Farra1920-gants-de-gardien-rinat-aries-nemesis-prime-green-white",
@@ -16646,7 +16948,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 26.39,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44281365512&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44281365514&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001107707-00-P-X-20260114162419.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTU2NnxpbWFnZS9qcGVnfGFEZGtMMmcwWkM4eE16UTVOekV6TkRnM05EWTFOQzl0WldScFlYTmZNVEF3TVRFd056Y3dOMTh3TUY5UVgxZ3RNakF5TmpBeE1UUXhOakkwTVRrdWFuQm58YjYxZDU3MGQ0ZTRhODA2MGVlZDRiM2E2N2JmNDcwYWRlOGEyMTUwZmYyOTMxNjNlODhkNzlmMzE3MmJiOTIwZQ&feedId=58083&k=f5bd67109b8083b25b13f42784cc43bc0614a4c3",
         sizes: ["8", "9", "10"],
       },
@@ -16677,7 +16979,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.96,
+        price: 28.96,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795350&a=3013769&m=65912",
@@ -16686,7 +16988,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 27.25,
+        price: 28.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Farsa1090m-gants-de-gardien-rinat-aries-noir",
@@ -16712,7 +17014,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 52.12,
+        price: 53.12,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795363&a=3013769&m=65912",
@@ -16721,7 +17023,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 51.21,
+        price: 52.71,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faeea5610-gants-de-gardien-rinat-aries-prime-blue",
@@ -16747,7 +17049,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 52.12,
+        price: 53.12,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795359&a=3013769&m=65912",
@@ -16756,7 +17058,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 51.21,
+        price: 52.71,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faeea1090-gants-de-gardien-rinat-aries-prime-black",
@@ -16782,7 +17084,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 111.94,
+        price: 112.94,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795373&a=3013769&m=65912",
@@ -16791,7 +17093,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 111.0,
+        price: 112.04,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Farpa5610m-gants-de-gardien-rinat-aries-pro-blue",
@@ -16817,7 +17119,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 111.94,
+        price: 112.94,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795367&a=3013769&m=65912",
@@ -16826,7 +17128,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 111.0,
+        price: 112.04,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Farpa1090m-gants-de-gardien-rinat-aries-pro-black",
@@ -16853,7 +17155,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 45.0,
-        priceMax: 48.15,
+        priceMax: 49.15,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795381&a=3013769&m=65912",
@@ -16861,7 +17163,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         sizes: ["Talla 7", "Talla 8"],
         sizePrices: [
           { size: "Talla 7", price: 45.0, url: "https://www.awin1.com/pclick.php?p=42964795381&a=3013769&m=65912" },
-          { size: "Talla 8", price: 48.15, url: "https://www.awin1.com/pclick.php?p=46530327509&a=3013769&m=65912" },
+          { size: "Talla 8", price: 49.15, url: "https://www.awin1.com/pclick.php?p=46530327509&a=3013769&m=65912" },
         ],
       },
       {
@@ -16876,7 +17178,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       {
         store: "FootStoreFR",
         price: 45.0,
-        priceMax: 47.28,
+        priceMax: 48.78,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faeta5610-gants-de-gardien-rinat-aries-turf-blue",
@@ -16884,8 +17186,17 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         sizes: ["7", "8"],
         sizePrices: [
           { size: "7", price: 45.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faeta5610-gants-de-gardien-rinat-aries-turf-blue" },
-          { size: "8", price: 47.28, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faeta5610-gants-de-gardien-rinat-aries-turf-blue" },
+          { size: "8", price: 48.78, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faeta5610-gants-de-gardien-rinat-aries-turf-blue" },
         ],
+      },
+      {
+        store: "ForumSport",
+        price: 45.99,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46276727031&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148575-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzc3MXxpbWFnZS9qcGVnfGFEUTFMMmd5T0M4eE5EQTJOelF3TVRJNU16ZzFOQzl0WldScFlYTmZNVEF3TVRFME9EVTNOVjh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58ZTc1MjVlZGYyNTkxOWMzOWUwODEyYTMxNzhmYjIwODMxZDA0NmY5YmUyMzMwZjZmMzU3ZmMwZjE5ZmQ0NjZlYg&feedId=58083&k=1c6e9145aa98e944430eb490a2274e46026f80e4",
+        sizes: ["7"],
       },
       {
         store: "SportIsGoodFR",
@@ -16900,15 +17211,6 @@ const minedGloveProductsChunk3: GloveProduct[] = [
           { size: "7", price: 45.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Faeta5610-gants-de-gardien-rinat-aries-turf-blue" },
           { size: "8", price: 48.7, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Faeta5610-gants-de-gardien-rinat-aries-turf-blue" },
         ],
-      },
-      {
-        store: "ForumSport",
-        price: 45.99,
-        shipping: 0,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46276727031&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148575-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzc3MXxpbWFnZS9qcGVnfGFEUTFMMmd5T0M4eE5EQTJOelF3TVRJNU16ZzFOQzl0WldScFlYTmZNVEF3TVRFME9EVTNOVjh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58ZTc1MjVlZGYyNTkxOWMzOWUwODEyYTMxNzhmYjIwODMxZDA0NmY5YmUyMzMwZjZmMzU3ZmMwZjE5ZmQ0NjZlYg&feedId=58083&k=1c6e9145aa98e944430eb490a2274e46026f80e4",
-        sizes: ["7"],
       },
     ],
   },
@@ -16971,7 +17273,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 113.9,
+        price: 114.87,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46530353726&a=3013769&m=65912",
@@ -16980,19 +17282,10 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 113.9,
+        price: 113.95,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Faspa1930-gants-de-gardien-rinat-asimetrik-aero-pro-white-blue",
-        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-aspa1930-white-blue-6ae480e48b126-1.webp",
-        sizes: ["7", "8"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 113.9,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Faspa1930-gants-de-gardien-rinat-asimetrik-aero-pro-white-blue",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-aspa1930-white-blue-6ae480e48b126-1.webp",
         sizes: ["7", "8"],
       },
@@ -17005,6 +17298,15 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148543-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODMxOXxpbWFnZS9qcGVnfGFERTBMMmhrTnk4eE5EQTJOek0yTkRZMU9USXpNQzl0WldScFlYTmZNVEF3TVRFME9EVTBNMTh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58ZmU4OTM0YmI5YTdkNDIwYmExZjUzZGE5MjA3OTNkZmVhNjUxZmU2Nzk4YjI5YWNjYmI3YmY1ZDhlY2YxMWRkZg&feedId=58083&k=4308d52daa75c54bcbc03fe5034f70f167aba771",
         sizes: ["7", "8", "11"],
       },
+      {
+        store: "SportIsGoodFR",
+        price: 113.9,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Faspa1930-gants-de-gardien-rinat-asimetrik-aero-pro-white-blue",
+        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-aspa1930-white-blue-6ae480e48b126-1.webp",
+        sizes: ["7", "8"],
+      },
     ],
   },
   {
@@ -17015,7 +17317,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.96,
+        price: 28.96,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795384&a=3013769&m=65912",
@@ -17024,7 +17326,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 27.25,
+        price: 28.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fassa1090m-gants-de-gardien-rinat-asimetrik-black",
@@ -17050,34 +17352,34 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 45.35,
-        priceMax: 47.28,
+        price: 46.35,
+        priceMax: 48.28,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46530330409&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat-asra1930-white-blue-6ae432b0bca7f-1.webp&feedId=89032&k=5b96d0083706ed155dad2d09f85e42cee0b6e0f5",
         sizes: ["Talla 4", "Talla 5", "Talla 6", "Talla 7"],
         sizePrices: [
-          { size: "Talla 4", price: 45.35, url: "https://www.awin1.com/pclick.php?p=46530330409&a=3013769&m=65912" },
-          { size: "Talla 5", price: 45.35, url: "https://www.awin1.com/pclick.php?p=46530352235&a=3013769&m=65912" },
-          { size: "Talla 6", price: 45.35, url: "https://www.awin1.com/pclick.php?p=46530332034&a=3013769&m=65912" },
-          { size: "Talla 7", price: 47.28, url: "https://www.awin1.com/pclick.php?p=46530353750&a=3013769&m=65912" },
+          { size: "Talla 4", price: 46.35, url: "https://www.awin1.com/pclick.php?p=46530330409&a=3013769&m=65912" },
+          { size: "Talla 5", price: 46.35, url: "https://www.awin1.com/pclick.php?p=46530352235&a=3013769&m=65912" },
+          { size: "Talla 6", price: 46.35, url: "https://www.awin1.com/pclick.php?p=46530332034&a=3013769&m=65912" },
+          { size: "Talla 7", price: 48.28, url: "https://www.awin1.com/pclick.php?p=46530353750&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 44.5,
-        priceMax: 46.42,
+        price: 46.0,
+        priceMax: 47.92,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasri1934-gants-de-gardien-rinat-asimetrik-prime-white-blue",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-asra1930-white-blue-6ae432b0bca7f-1.webp",
         sizes: ["4", "5", "6", "7"],
         sizePrices: [
-          { size: "4", price: 44.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasri1934-gants-de-gardien-rinat-asimetrik-prime-white-blue" },
-          { size: "5", price: 44.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasri1934-gants-de-gardien-rinat-asimetrik-prime-white-blue" },
-          { size: "6", price: 44.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasri1934-gants-de-gardien-rinat-asimetrik-prime-white-blue" },
-          { size: "7", price: 46.42, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasri1934-gants-de-gardien-rinat-asimetrik-prime-white-blue" },
+          { size: "4", price: 46.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasri1934-gants-de-gardien-rinat-asimetrik-prime-white-blue" },
+          { size: "5", price: 46.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasri1934-gants-de-gardien-rinat-asimetrik-prime-white-blue" },
+          { size: "6", price: 46.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasri1934-gants-de-gardien-rinat-asimetrik-prime-white-blue" },
+          { size: "7", price: 47.92, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasri1934-gants-de-gardien-rinat-asimetrik-prime-white-blue" },
         ],
       },
       {
@@ -17109,7 +17411,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 70.39,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46276726921&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46276726917&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148537-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODkzMHxpbWFnZS9qcGVnfGFERXhMMmcyTUM4eE5EQTJOek0xTkRnMk1UVTVPQzl0WldScFlYTmZNVEF3TVRFME9EVXpOMTh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58ZjY2Y2EzYTMyNTY2OWJlZmJlZmQ5NThjNjBhYjk4YWYyOWZlZDQxYjAxZWYzMjFiZGEyNjRkZGQxZDQyZGU5MA&feedId=58083&k=ae49d4fbe1c6fb695010eb48e4eddba554697ddc",
         sizes: ["7", "8", "9", "10", "11"],
       },
@@ -17126,7 +17428,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 43.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46276726946&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46276726940&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148539-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTE2NnxpbWFnZS9qcGVnfGFERmxMMmd3WVM4eE5EQTJOek0xT0RNek5UQXdOaTl0WldScFlYTmZNVEF3TVRFME9EVXpPVjh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58MTk5ZjQ4MTg2OWM1M2YzNGJhNjIxM2ZjZTUzMWNmYzI4ZWQwMGZmY2RmZTQyNGNhMDIyYTdmOWU0OGZjYzc0NQ&feedId=58083&k=87ba0fea7647e4d7391974e240d90e694843d95e",
         sizes: ["7", "8", "9", "10"],
       },
@@ -17140,7 +17442,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 47.77,
+        price: 48.77,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795388&a=3013769&m=65912",
@@ -17149,7 +17451,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 46.9,
+        price: 48.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasna1090-gants-de-gardien-rinat-asimetrik-spine-turf-black",
@@ -17195,7 +17497,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 27.3,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39265342432&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=39265342455&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000874439-00-P-X-20221102161654.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODE0OHxpbWFnZS9qcGVnfGFERmtMMmc0Wmk4eE1UQXdOVFl6T0RRM05UZ3dOaTl0WldScFlYTmZNVEF3TURnM05EUXpPVjh3TUY5UVgxZ3RNakF5TWpFeE1ESXhOakUyTlRRdWFuQm58ODUxNjExZjgzZjMyZDJiNzQ1MzU4MzcxMzU1MmJlYTQ3ZmY2MWRiNTkwZTc1ZDRhOGM3MTY5ODY1N2YyYTllNw&feedId=58083&k=f163672c85200244f45caf6ad89ae49333c6cf54",
         sizes: ["8", "9", "10"],
       },
@@ -17212,7 +17514,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 38.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46276726951&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46276726894&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148541-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjkxM3xpbWFnZS9qcGVnfGFETTBMMmd3WlM4eE5EQTJOek0yTVRnd09EUXhOQzl0WldScFlYTmZNVEF3TVRFME9EVTBNVjh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58NmVmZmFhYzE2NGMxNmRhMzkxNGFmYjE2MmViMmNjNmNkZWNhODYyOTkwY2IxNDViYWM5YjZkNjBjYzY1Y2UyOA&feedId=58083&k=18824639756561ece639861e5c8f4bfe8e986f8c",
         sizes: ["8", "9", "10"],
       },
@@ -17227,17 +17529,17 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 37.0,
-        priceMax: 40.42,
+        priceMax: 41.42,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795392&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat-asti1094m-black-1.webp&feedId=89032&k=49ea28a7e38b9e8c847493c092aaba508e378612",
         sizes: ["Talla 10", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 40.42, url: "https://www.awin1.com/pclick.php?p=42964795391&a=3013769&m=65912" },
+          { size: "Talla 10", price: 41.42, url: "https://www.awin1.com/pclick.php?p=42964795391&a=3013769&m=65912" },
           { size: "Talla 7", price: 37.0, url: "https://www.awin1.com/pclick.php?p=42964795392&a=3013769&m=65912" },
-          { size: "Talla 8", price: 40.42, url: "https://www.awin1.com/pclick.php?p=42964795393&a=3013769&m=65912" },
-          { size: "Talla 9", price: 40.42, url: "https://www.awin1.com/pclick.php?p=42964795394&a=3013769&m=65912" },
+          { size: "Talla 8", price: 41.42, url: "https://www.awin1.com/pclick.php?p=42964795393&a=3013769&m=65912" },
+          { size: "Talla 9", price: 41.42, url: "https://www.awin1.com/pclick.php?p=42964795394&a=3013769&m=65912" },
         ],
       },
       {
@@ -17252,7 +17554,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       {
         store: "FootStoreFR",
         price: 37.0,
-        priceMax: 39.61,
+        priceMax: 41.11,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasta1090m-gants-de-gardien-rinat-asimetrik-turf-black",
@@ -17260,9 +17562,9 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         sizes: ["7", "8", "9", "10"],
         sizePrices: [
           { size: "7", price: 37.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasta1090m-gants-de-gardien-rinat-asimetrik-turf-black" },
-          { size: "8", price: 39.61, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasta1090m-gants-de-gardien-rinat-asimetrik-turf-black" },
-          { size: "9", price: 39.61, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasta1090m-gants-de-gardien-rinat-asimetrik-turf-black" },
-          { size: "10", price: 39.61, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasta1090m-gants-de-gardien-rinat-asimetrik-turf-black" },
+          { size: "8", price: 41.11, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasta1090m-gants-de-gardien-rinat-asimetrik-turf-black" },
+          { size: "9", price: 41.11, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasta1090m-gants-de-gardien-rinat-asimetrik-turf-black" },
+          { size: "10", price: 41.11, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fasta1090m-gants-de-gardien-rinat-asimetrik-turf-black" },
         ],
       },
       {
@@ -17291,7 +17593,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.47,
+        price: 28.47,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46530352256&a=3013769&m=65912",
@@ -17300,11 +17602,20 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.77,
+        price: 28.27,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcosa1500-gants-de-gardien-rinat-condor-as-yellow-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-cosa1500-yellow-black-6ae480e8e1ab3-1.webp",
+        sizes: ["7", "8", "9", "10"],
+      },
+      {
+        store: "ForumSport",
+        price: 24.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46276726977&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148565-00-P-X-20261008161447.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTgxNHxpbWFnZS9qcGVnfGFEaGhMMmhrTVM4eE5EQTJOakV6TURReE9UYzBNaTl0WldScFlYTmZNVEF3TVRFME9EVTJOVjh3TUY5UVgxZ3RNakF5TmpFd01EZ3hOakUwTkRjdWFuQm58MmU3ZGI4NWExM2RiZjUxMWRhNTkwOGZkNTUwNjE5YWM2NmM4YzU2NWUyMzQ0OGY4YmI3ZTc0MzhkMzBjYWU3Mw&feedId=58083&k=d1b2efd112d7c67493c30b5efebae3b49cd1f736",
         sizes: ["7", "8", "9", "10"],
       },
       {
@@ -17314,15 +17625,6 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fcosa1500-gants-de-gardien-rinat-condor-as-yellow-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-cosa1500-yellow-black-6ae480e8e1ab3-1.webp",
-        sizes: ["7", "8", "9", "10"],
-      },
-      {
-        store: "ForumSport",
-        price: 24.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46276726958&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148565-00-P-X-20261008161447.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTgxNHxpbWFnZS9qcGVnfGFEaGhMMmhrTVM4eE5EQTJOakV6TURReE9UYzBNaTl0WldScFlYTmZNVEF3TVRFME9EVTJOVjh3TUY5UVgxZ3RNakF5TmpFd01EZ3hOakUwTkRjdWFuQm58MmU3ZGI4NWExM2RiZjUxMWRhNTkwOGZkNTUwNjE5YWM2NmM4YzU2NWUyMzQ0OGY4YmI3ZTc0MzhkMzBjYWU3Mw&feedId=58083&k=d1b2efd112d7c67493c30b5efebae3b49cd1f736",
         sizes: ["7", "8", "9", "10"],
       },
     ],
@@ -17338,7 +17640,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 38.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46276726998&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46276726979&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148589-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODc1NHxpbWFnZS9qcGVnfGFEZzFMMmhtTnk4eE5EQTJOelF3T0RFd09UVTVPQzl0WldScFlYTmZNVEF3TVRFME9EVTRPVjh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58ODNhZTc3YmFjNDA2MTdhMzdlZGViYWFiYzNkOGMzZjFjYmI4NWQ2NjllY2UxMGE5ZTYwN2JlNmFhZDQ3YjFiYQ&feedId=58083&k=f90787e2187709e580b9fe58d7b2c747e4a36841",
         sizes: ["7", "8", "9", "10"],
       },
@@ -17352,7 +17654,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 41.49,
+        price: 42.49,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795399&a=3013769&m=65912",
@@ -17361,7 +17663,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 40.67,
+        price: 42.17,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fxtta6470-gants-de-gardien-rinat-ctreme-dominius-turf-white-red-blue",
@@ -17388,7 +17690,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 36.0,
-        priceMax: 44.29,
+        priceMax: 45.29,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46956703153&a=3013769&m=65912",
@@ -17396,7 +17698,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         sizes: ["Talla 10", "Talla 7"],
         sizePrices: [
           { size: "Talla 10", price: 36.0, url: "https://www.awin1.com/pclick.php?p=46956703153&a=3013769&m=65912" },
-          { size: "Talla 7", price: 44.29, url: "https://www.awin1.com/pclick.php?p=41070885239&a=3013769&m=65912" },
+          { size: "Talla 7", price: 45.29, url: "https://www.awin1.com/pclick.php?p=41070885239&a=3013769&m=65912" },
         ],
       },
       {
@@ -17411,14 +17713,14 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       {
         store: "FootStoreFR",
         price: 38.0,
-        priceMax: 43.45,
+        priceMax: 44.95,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fxtra1300-gants-de-gardien-rinat-dominius-prime-white-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_xtra1300_white-black_1.webp",
         sizes: ["7", "10"],
         sizePrices: [
-          { size: "7", price: 43.45, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fxtra1300-gants-de-gardien-rinat-dominius-prime-white-black" },
+          { size: "7", price: 44.95, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fxtra1300-gants-de-gardien-rinat-dominius-prime-white-black" },
           { size: "10", price: 38.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fxtra1300-gants-de-gardien-rinat-dominius-prime-white-black" },
         ],
       },
@@ -17446,7 +17748,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 44.29,
+        price: 45.29,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529748524&a=3013769&m=65912",
@@ -17455,7 +17757,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 43.45,
+        price: 44.95,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fxtra1530-gants-de-gardien-rinat-dominius-prime-green-black",
@@ -17481,7 +17783,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 106.0,
+        price: 102.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42630371721&a=3013769&m=65912",
@@ -17490,7 +17792,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 106.0,
+        price: 102.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46890361468&a=3013769&m=65906",
@@ -17525,7 +17827,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.69,
+        price: 33.69,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795403&a=3013769&m=65912",
@@ -17534,7 +17836,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.94,
+        price: 33.44,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegoa1330m-gants-de-gardien-rinat-egotiko-orange-black",
@@ -17560,7 +17862,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.15,
+        price: 52.15,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795407&a=3013769&m=65912",
@@ -17569,11 +17871,20 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 50.25,
+        price: 51.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fexra1330-gants-de-gardien-rinat-egotiko-prime-orange-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-exra1330-orange-black-1.webp",
+        sizes: ["7", "8", "9", "10"],
+      },
+      {
+        store: "ForumSport",
+        price: 48.99,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46276727070&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148571-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzk3MnxpbWFnZS9qcGVnfGFEQmxMMmd3TlM4eE5EQTJOek01TlRjeU16STVOQzl0WldScFlYTmZNVEF3TVRFME9EVTNNVjh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58ZmE2OTMyNDBiZDBmNTI3NTYwOWZiOTRmMzNhZGZiZTFjOWZjZWY2Yzc3ZGIxMWE0NmFlMWRlNzc5YzhiZDc4MQ&feedId=58083&k=7f699cb8776760ae82c8147438ed09ac4d63df2d",
         sizes: ["7", "8", "9", "10"],
       },
       {
@@ -17583,15 +17894,6 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fexra1330-gants-de-gardien-rinat-egotiko-prime-orange-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-exra1330-orange-black-1.webp",
-        sizes: ["7", "8", "9", "10"],
-      },
-      {
-        store: "ForumSport",
-        price: 48.99,
-        shipping: 0,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46276727078&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148571-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzk3MnxpbWFnZS9qcGVnfGFEQmxMMmd3TlM4eE5EQTJOek01TlRjeU16STVOQzl0WldScFlYTmZNVEF3TVRFME9EVTNNVjh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58ZmE2OTMyNDBiZDBmNTI3NTYwOWZiOTRmMzNhZGZiZTFjOWZjZWY2Yzc3ZGIxMWE0NmFlMWRlNzc5YzhiZDc4MQ&feedId=58083&k=7f699cb8776760ae82c8147438ed09ac4d63df2d",
         sizes: ["7", "8", "9", "10"],
       },
     ],
@@ -17604,7 +17906,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 114.0,
+        price: 114.87,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795411&a=3013769&m=65912",
@@ -17621,6 +17923,15 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         sizes: ["7", "8", "9", "10", "11"],
       },
       {
+        store: "ForumSport",
+        price: 57.5,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=44281365578&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001107709-00-P-X-20260114162419.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTc5MHxpbWFnZS9qcGVnfGFHSTJMMmhoTWk4eE16UTVOekV6TlRJMk56ZzNNQzl0WldScFlYTmZNVEF3TVRFd056Y3dPVjh3TUY5UVgxZ3RNakF5TmpBeE1UUXhOakkwTVRrdWFuQm58OGFhMzBhNTA3ZTczNTQ3ZmE1NzNiYzBkNzJlMjVlZmQyNzc3ZTExMjgzMjQxNGE5ZTk1NTM5Mzk0ZTJmN2M0OA&feedId=58083&k=bfd083a583c1b13a55e0ed50fd5a725ee2f7a196",
+        sizes: ["8", "9", "10"],
+      },
+      {
         store: "SportIsGoodFR",
         price: 114.0,
         shipping: 7.99,
@@ -17628,15 +17939,6 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fegxa1330-gants-de-gardien-rinat-egotiko-pro-orange-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-egxa1330-orange-black-1.webp",
         sizes: ["7", "8", "9", "10", "11"],
-      },
-      {
-        store: "ForumSport",
-        price: 57.5,
-        shipping: 3.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44486709297&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001107709-00-P-X-20260114162419.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTc5MHxpbWFnZS9qcGVnfGFHSTJMMmhoTWk4eE16UTVOekV6TlRJMk56ZzNNQzl0WldScFlYTmZNVEF3TVRFd056Y3dPVjh3TUY5UVgxZ3RNakF5TmpBeE1UUXhOakkwTVRrdWFuQm58OGFhMzBhNTA3ZTczNTQ3ZmE1NzNiYzBkNzJlMjVlZmQyNzc3ZTExMjgzMjQxNGE5ZTk1NTM5Mzk0ZTJmN2M0OA&feedId=58083&k=bfd083a583c1b13a55e0ed50fd5a725ee2f7a196",
-        sizes: ["8", "9", "10"],
       },
     ],
   },
@@ -17651,7 +17953,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 48.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=36185114206&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=36185114202&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000914780-00-P-X-20230804101039.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTIyMnxpbWFnZS9qcGVnfGFEQTJMMmhpWVM4eE1UVTJNekU1TlRNek5EWTROaTl0WldScFlYTmZNVEF3TURreE5EYzRNRjh3TUY5UVgxZ3RNakF5TXpBNE1EUXhNREV3TXprdWFuQm58NmUyOTNiZDdmOWQ3OTg2NjI4YzIzZWRjY2IwZGM4NjJmYWViNjlhYjVlOGNjYWEyZjMxZWJlNGY4NjdkZTZkZQ&feedId=58083&k=2b89ac1aeea5ea674ef8011c8afbda70f12ec80b",
         sizes: ["8", "9", "10"],
       },
@@ -17665,21 +17967,21 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.3,
+        price: 33.3,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795416&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat-egta6700-black-yellow-1.webp&feedId=89032&k=5ac8bed06d6db2221756d68a1af74af4be9b9cff",
-        sizes: ["Talla 10", "Talla 7", "Talla 8", "Talla 9"],
+        sizes: ["Talla 10", "Talla 7", "Talla 8"],
       },
       {
         store: "FootStoreFR",
-        price: 31.56,
+        price: 33.06,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegta6700-gants-de-gardien-rinat-egotiko-turf-black-yellow",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-egta6700-black-yellow-1.webp",
-        sizes: ["7", "8", "9", "10"],
+        sizes: ["7", "8", "10"],
       },
       {
         store: "SportIsGoodFR",
@@ -17730,7 +18032,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 22.0,
+        price: 21.0,
         priceMax: 24.0,
         shipping: 7.99,
         currency: "EUR",
@@ -17739,7 +18041,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         sizes: ["7", "8", "9"],
         sizePrices: [
           { size: "7", price: 23.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegsa2970-gants-de-gardien-rinat-egotiko-vengador-as-royal-blue-red" },
-          { size: "8", price: 22.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegsa2970-gants-de-gardien-rinat-egotiko-vengador-as-royal-blue-red" },
+          { size: "8", price: 21.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegsa2970-gants-de-gardien-rinat-egotiko-vengador-as-royal-blue-red" },
           { size: "9", price: 24.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegsa2970-gants-de-gardien-rinat-egotiko-vengador-as-royal-blue-red" },
         ],
       },
@@ -17768,7 +18070,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.59,
+        price: 39.59,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40236338779&a=3013769&m=65912",
@@ -17777,7 +18079,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 37.79,
+        price: 39.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegna1490-gants-de-gardien-rinat-egotiko-vengador-white-navy-blue",
@@ -17803,8 +18105,8 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 16.0,
-        priceMax: 19.0,
+        price: 15.0,
+        priceMax: 19.39,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529748542&a=3013769&m=65912",
@@ -17812,14 +18114,14 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         sizes: ["Talla 10", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
           { size: "Talla 10", price: 19.0, url: "https://www.awin1.com/pclick.php?p=44230425553&a=3013769&m=65912" },
-          { size: "Talla 7", price: 18.39, url: "https://www.awin1.com/pclick.php?p=42529748541&a=3013769&m=65912" },
-          { size: "Talla 8", price: 16.0, url: "https://www.awin1.com/pclick.php?p=42529748542&a=3013769&m=65912" },
-          { size: "Talla 9", price: 18.39, url: "https://www.awin1.com/pclick.php?p=42529748543&a=3013769&m=65912" },
+          { size: "Talla 7", price: 19.39, url: "https://www.awin1.com/pclick.php?p=42529748541&a=3013769&m=65912" },
+          { size: "Talla 8", price: 15.0, url: "https://www.awin1.com/pclick.php?p=42529748542&a=3013769&m=65912" },
+          { size: "Talla 9", price: 19.39, url: "https://www.awin1.com/pclick.php?p=42529748543&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 16.0,
+        price: 15.0,
         priceMax: 19.0,
         shipping: 11.99,
         currency: "EUR",
@@ -17828,22 +18130,22 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         sizes: ["Talla 10", "Talla 8"],
         sizePrices: [
           { size: "Talla 10", price: 19.0, url: "https://www.awin1.com/pclick.php?p=46889872853&a=3013769&m=65906" },
-          { size: "Talla 8", price: 16.0, url: "https://www.awin1.com/pclick.php?p=46890039743&a=3013769&m=65906" },
+          { size: "Talla 8", price: 15.0, url: "https://www.awin1.com/pclick.php?p=46890039743&a=3013769&m=65906" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 17.0,
-        priceMax: 17.76,
+        price: 16.0,
+        priceMax: 19.26,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegga2970-gants-de-gardien-rinat-egotiko-vengador-gravity-royal-blue-red",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_eggi2973_royal-blue-red_1.webp",
         sizes: ["7", "8", "9"],
         sizePrices: [
-          { size: "7", price: 17.76, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegga2970-gants-de-gardien-rinat-egotiko-vengador-gravity-royal-blue-red" },
-          { size: "8", price: 17.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegga2970-gants-de-gardien-rinat-egotiko-vengador-gravity-royal-blue-red" },
-          { size: "9", price: 17.76, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegga2970-gants-de-gardien-rinat-egotiko-vengador-gravity-royal-blue-red" },
+          { size: "7", price: 19.26, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegga2970-gants-de-gardien-rinat-egotiko-vengador-gravity-royal-blue-red" },
+          { size: "8", price: 16.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegga2970-gants-de-gardien-rinat-egotiko-vengador-gravity-royal-blue-red" },
+          { size: "9", price: 19.26, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegga2970-gants-de-gardien-rinat-egotiko-vengador-gravity-royal-blue-red" },
         ],
       },
       {
@@ -17871,7 +18173,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 41.49,
+        price: 42.49,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529748549&a=3013769&m=65912",
@@ -17883,13 +18185,13 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 27.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=38877658692&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=38877658691&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001015153-00-P-X-20240916163012.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTEyMXxpbWFnZS9qcGVnfGFETTVMMmcyTkM4eE1qTTNORGt4T0RjeU5UWTJNaTl0WldScFlYTmZNVEF3TVRBeE5URTFNMTh3TUY5UVgxZ3RNakF5TkRBNU1UWXhOak13TVRJdWFuQm58MDFlMDYwOTE2ZTM5ODZhNGEyNDc1NzBkNTNiNzRmZTU1YTU5NjY0ZmQzNDY2MDljYjYyZjA5NDZjZDExYzQ0Nw&feedId=58083&k=ba134e474ecd86533cbeb907fda95f1e3b463453",
         sizes: ["8", "9", "10"],
       },
       {
         store: "FootStoreFR",
-        price: 40.67,
+        price: 42.17,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegra1490-gants-de-gardien-rinat-egotiko-vengador-prime-white-navy-blue",
@@ -17916,16 +18218,16 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 39.0,
-        priceMax: 41.49,
+        priceMax: 42.49,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529748547&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat_egri1913_orange-white_1.webp&feedId=89032&k=21c948a5950633a19e1c1e3a3aacaf0892774219",
         sizes: ["Talla 10", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 41.49, url: "https://www.awin1.com/pclick.php?p=42529748544&a=3013769&m=65912" },
-          { size: "Talla 7", price: 41.49, url: "https://www.awin1.com/pclick.php?p=42529748545&a=3013769&m=65912" },
-          { size: "Talla 8", price: 41.49, url: "https://www.awin1.com/pclick.php?p=42529748546&a=3013769&m=65912" },
+          { size: "Talla 10", price: 42.49, url: "https://www.awin1.com/pclick.php?p=42529748544&a=3013769&m=65912" },
+          { size: "Talla 7", price: 42.49, url: "https://www.awin1.com/pclick.php?p=42529748545&a=3013769&m=65912" },
+          { size: "Talla 8", price: 42.49, url: "https://www.awin1.com/pclick.php?p=42529748546&a=3013769&m=65912" },
           { size: "Talla 9", price: 39.0, url: "https://www.awin1.com/pclick.php?p=42529748547&a=3013769&m=65912" },
         ],
       },
@@ -17950,17 +18252,17 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       {
         store: "FootStoreFR",
         price: 39.0,
-        priceMax: 40.67,
+        priceMax: 42.17,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegra1910-gants-de-gardien-rinat-egotiko-vengador-prime-orange-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_egri1913_orange-white_1.webp",
         sizes: ["7", "8", "9", "10"],
         sizePrices: [
-          { size: "7", price: 40.67, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegra1910-gants-de-gardien-rinat-egotiko-vengador-prime-orange-white" },
-          { size: "8", price: 40.67, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegra1910-gants-de-gardien-rinat-egotiko-vengador-prime-orange-white" },
+          { size: "7", price: 42.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegra1910-gants-de-gardien-rinat-egotiko-vengador-prime-orange-white" },
+          { size: "8", price: 42.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegra1910-gants-de-gardien-rinat-egotiko-vengador-prime-orange-white" },
           { size: "9", price: 39.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegra1910-gants-de-gardien-rinat-egotiko-vengador-prime-orange-white" },
-          { size: "10", price: 40.67, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegra1910-gants-de-gardien-rinat-egotiko-vengador-prime-orange-white" },
+          { size: "10", price: 42.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegra1910-gants-de-gardien-rinat-egotiko-vengador-prime-orange-white" },
         ],
       },
       {
@@ -18064,7 +18366,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.96,
+        price: 28.96,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46530356126&a=3013769&m=65912",
@@ -18073,11 +18375,20 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 27.25,
+        price: 28.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegsa2510-gants-de-gardien-rinat-egotiko-x-as-blue-orange",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-egsa2510-blue-orange-6ae480eb536e9-1.webp",
+        sizes: ["7", "8", "9", "10"],
+      },
+      {
+        store: "ForumSport",
+        price: 24.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46276727029&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148569-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODQ3NnxpbWFnZS9qcGVnfGFERTJMMmhrWXk4eE5EQTJOek01TXpNek1USXpNQzl0WldScFlYTmZNVEF3TVRFME9EVTJPVjh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58YTQ3ZTk1NjdkYTAzZDM1YzQyNjgwNGM1YThiZjdlMWJlMzM1YTYwZWVkMzhkZDgwZTlhMDFkZDY0NzI2MjBlOA&feedId=58083&k=8fda1f659c0c2ea0ab7506e088d49e44a59184f2",
         sizes: ["7", "8", "9", "10"],
       },
       {
@@ -18087,15 +18398,6 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fegsa2510-gants-de-gardien-rinat-egotiko-x-as-blue-orange",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-egsa2510-blue-orange-6ae480eb536e9-1.webp",
-        sizes: ["7", "8", "9", "10"],
-      },
-      {
-        store: "ForumSport",
-        price: 24.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46276727014&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148569-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODQ3NnxpbWFnZS9qcGVnfGFERTJMMmhrWXk4eE5EQTJOek01TXpNek1USXpNQzl0WldScFlYTmZNVEF3TVRFME9EVTJPVjh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58YTQ3ZTk1NjdkYTAzZDM1YzQyNjgwNGM1YThiZjdlMWJlMzM1YTYwZWVkMzhkZDgwZTlhMDFkZDY0NzI2MjBlOA&feedId=58083&k=8fda1f659c0c2ea0ab7506e088d49e44a59184f2",
         sizes: ["7", "8", "9", "10"],
       },
     ],
@@ -18108,21 +18410,21 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 33.0,
-        priceMax: 33.75,
+        price: 31.0,
+        priceMax: 34.75,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47021916606&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat-egoa2510-blue-orange-6ae480ed86fc9-1.webp&feedId=89032&k=0ea0c64640c1f3be99a4f9ec9b8849b88126590d",
         sizes: ["Talla 10", "Talla 8"],
         sizePrices: [
-          { size: "Talla 10", price: 33.75, url: "https://www.awin1.com/pclick.php?p=46530354782&a=3013769&m=65912" },
-          { size: "Talla 8", price: 33.0, url: "https://www.awin1.com/pclick.php?p=47021916606&a=3013769&m=65912" },
+          { size: "Talla 10", price: 34.75, url: "https://www.awin1.com/pclick.php?p=46530354782&a=3013769&m=65912" },
+          { size: "Talla 8", price: 31.0, url: "https://www.awin1.com/pclick.php?p=47021916606&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 33.0,
+        price: 31.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47022019121&a=3013769&m=65906",
@@ -18131,11 +18433,25 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 33.0,
+        price: 31.0,
+        priceMax: 34.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegoa2510-gants-de-gardien-rinat-egotiko-x-training-blue-orange",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-egoa2510-blue-orange-6ae480ed86fc9-1.webp",
+        sizes: ["8", "10"],
+        sizePrices: [
+          { size: "8", price: 31.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegoa2510-gants-de-gardien-rinat-egotiko-x-training-blue-orange" },
+          { size: "10", price: 34.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fegoa2510-gants-de-gardien-rinat-egotiko-x-training-blue-orange" },
+        ],
+      },
+      {
+        store: "ForumSport",
+        price: 29.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46276727004&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148567-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTgxMXxpbWFnZS9qcGVnfGFEZ3lMMmhpTXk4eE5EQTJOek01TWpFMU1UVTRNaTl0WldScFlYTmZNVEF3TVRFME9EVTJOMTh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58ODBjYjZlMWJkZmJjMzY4YTYxYmFiM2M4Mjg5Y2MzY2UxNDVhMjQ3ZjdlMDYwNTA3OTk3ZmJmMGFiNzU5MDk4Mg&feedId=58083&k=7bf3ab972840c57ebd943a71eefa8d752a096f0e",
         sizes: ["10"],
       },
       {
@@ -18145,15 +18461,6 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fegoa2510-gants-de-gardien-rinat-egotiko-x-training-blue-orange",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-egoa2510-blue-orange-6ae480ed86fc9-1.webp",
-        sizes: ["10"],
-      },
-      {
-        store: "ForumSport",
-        price: 29.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46276727004&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148567-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTgxMXxpbWFnZS9qcGVnfGFEZ3lMMmhpTXk4eE5EQTJOek01TWpFMU1UVTRNaTl0WldScFlYTmZNVEF3TVRFME9EVTJOMTh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58ODBjYjZlMWJkZmJjMzY4YTYxYmFiM2M4Mjg5Y2MzY2UxNDVhMjQ3ZjdlMDYwNTA3OTk3ZmJmMGFiNzU5MDk4Mg&feedId=58083&k=7bf3ab972840c57ebd943a71eefa8d752a096f0e",
         sizes: ["10"],
       },
     ],
@@ -18178,7 +18485,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 29.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46889916099&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46890304828&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat-fioi6464m-gold-black-2.webp&feedId=119546&k=1ed3cd01e6f73f473d85a4ce5bb6ceded9408eef",
         sizes: ["Talla 10", "Talla 9"],
       },
@@ -18210,7 +18517,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.15,
+        price: 52.15,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795428&a=3013769&m=65912",
@@ -18219,12 +18526,21 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 50.25,
+        price: 51.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffira6460m-gants-de-gardien-rinat-fiera-prime-gold-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-fira6460m-gold-black-1.webp",
         sizes: ["7", "8", "9", "10"],
+      },
+      {
+        store: "ForumSport",
+        price: 31.74,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=42095381112&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001068546-00-P-X-20250813134244.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzkyN3xpbWFnZS9qcGVnfGFEQTJMMmhpTVM4eE16RXhOelkxTWpFd056STVOQzl0WldScFlYTmZNVEF3TVRBMk9EVTBObDh3TUY5UVgxZ3RNakF5TlRBNE1UTXhNelF5TkRRdWFuQm58ZmNhMGNhOWJlZDg0ZGUwOGRkODhmNDIwNzczM2JlNDhmZDBjMWM3OTVkY2RjYjgyZDI1ZDAyNGFmOTdlMWRmZA&feedId=58083&k=d0e880e8893744e30bcc84ad592971676fa0ba5c",
+        sizes: ["8", "9", "10"],
       },
       {
         store: "SportIsGoodFR",
@@ -18234,15 +18550,6 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffira6460m-gants-de-gardien-rinat-fiera-prime-gold-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-fira6460m-gold-black-1.webp",
         sizes: ["7", "8", "9", "10"],
-      },
-      {
-        store: "ForumSport",
-        price: 31.74,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45849119565&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001068546-00-P-X-20250813134244.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzkyN3xpbWFnZS9qcGVnfGFEQTJMMmhpTVM4eE16RXhOelkxTWpFd056STVOQzl0WldScFlYTmZNVEF3TVRBMk9EVTBObDh3TUY5UVgxZ3RNakF5TlRBNE1UTXhNelF5TkRRdWFuQm58ZmNhMGNhOWJlZDg0ZGUwOGRkODhmNDIwNzczM2JlNDhmZDBjMWM3OTVkY2RjYjgyZDI1ZDAyNGFmOTdlMWRmZA&feedId=58083&k=d0e880e8893744e30bcc84ad592971676fa0ba5c",
-        sizes: ["8", "9", "10"],
       },
     ],
   },
@@ -18254,7 +18561,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.15,
+        price: 52.15,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795432&a=3013769&m=65912",
@@ -18263,11 +18570,20 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 50.25,
+        price: 51.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffira5100m-gants-de-gardien-rinat-fiera-prime-green-orange",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-fira5100m-green-orange-1.webp",
+        sizes: ["7", "8", "9", "10"],
+      },
+      {
+        store: "ForumSport",
+        price: 48.99,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46276726978&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148573-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTAyNXxpbWFnZS9qcGVnfGFHTmtMMmhrWmk4eE5EQTJOek01TnprMU1UVXhPQzl0WldScFlYTmZNVEF3TVRFME9EVTNNMTh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58MmI5MTE1NjA4OGM4NzEzYzhkYTBjZGY4OTU0YTg4MTNjNjc0ZjExYTY0ZGZmMjJmNGZiYjZlZDk3YTE4MDAyOA&feedId=58083&k=ed3253cb9f7177bb06e489a37a1daeb13640eebc",
         sizes: ["7", "8", "9", "10"],
       },
       {
@@ -18277,15 +18593,6 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffira5100m-gants-de-gardien-rinat-fiera-prime-green-orange",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-fira5100m-green-orange-1.webp",
-        sizes: ["7", "8", "9", "10"],
-      },
-      {
-        store: "ForumSport",
-        price: 48.99,
-        shipping: 0,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46276726986&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148573-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTAyNXxpbWFnZS9qcGVnfGFHTmtMMmhrWmk4eE5EQTJOek01TnprMU1UVXhPQzl0WldScFlYTmZNVEF3TVRFME9EVTNNMTh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58MmI5MTE1NjA4OGM4NzEzYzhkYTBjZGY4OTU0YTg4MTNjNjc0ZjExYTY0ZGZmMjJmNGZiYjZlZDk3YTE4MDAyOA&feedId=58083&k=ed3253cb9f7177bb06e489a37a1daeb13640eebc",
         sizes: ["7", "8", "9", "10"],
       },
     ],
@@ -18298,7 +18605,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 110.01,
+        price: 111.01,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795436&a=3013769&m=65912",
@@ -18307,7 +18614,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 110.0,
+        price: 110.12,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffipa6460m-gants-de-gardien-rinat-fiera-pro-gold-black",
@@ -18333,7 +18640,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 110.01,
+        price: 111.01,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795441&a=3013769&m=65912",
@@ -18342,7 +18649,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 110.0,
+        price: 110.12,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffipa5100m-gants-de-gardien-rinat-fiera-pro-green-orange",
@@ -18424,7 +18731,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 21.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46890404464&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46890041349&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat_kasi1233_blue-white_1.webp&feedId=119546&k=525092324fe85ad84ce95b4165eced4b25dd019e",
         sizes: ["Talla 8", "Talla 9"],
       },
@@ -18456,7 +18763,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 41.49,
+        price: 42.49,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45698856465&a=3013769&m=65912",
@@ -18465,19 +18772,10 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 40.67,
+        price: 42.17,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fkrtfa1107-gants-de-gardien-rinat-kratos-white",
-        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-krtfa1107-white-1.webp",
-        sizes: ["7", "8", "9"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 42.08,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fkrtfa1107-gants-de-gardien-rinat-kratos-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-krtfa1107-white-1.webp",
         sizes: ["7", "8", "9"],
       },
@@ -18489,6 +18787,15 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=46276726971&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148547-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjgwNnxpbWFnZS9qcGVnfGFEUTJMMmcxWWk4eE5EQTJOek0zTURreE56a3hPQzl0WldScFlYTmZNVEF3TVRFME9EVTBOMTh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58NTVhYmU4NGI1MmQyZDQyMmVmOGRhNDdiNjI2YWJjZDg3ODcxYjRhNTQ2N2Q5NTk3YzU2MGY3MjA4MWFmOGRiOQ&feedId=58083&k=a8dceeaaf8ecb64018e376d1e22549cdfc2ac54e",
         sizes: ["7", "8", "9", "10"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 42.08,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fkrtfa1107-gants-de-gardien-rinat-kratos-white",
+        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-krtfa1107-white-1.webp",
+        sizes: ["7", "8", "9"],
       },
     ],
   },
@@ -18561,21 +18868,21 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 41.49,
+        price: 42.49,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45698844070&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=45698844071&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat_krtfa1099_black-black_1.webp&feedId=89032&k=2556e2bc4df4e98f4c8b770327dac2a911e251f6",
-        sizes: ["Talla 10", "Talla 9"],
+        sizes: ["Talla 10"],
       },
       {
         store: "FootStoreFR",
-        price: 40.67,
+        price: 42.17,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fkrtfa1099-gants-de-gardien-rinat-kratos-semi-black-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_krtfa1099_black-black_1.webp",
-        sizes: ["9", "10"],
+        sizes: ["10"],
       },
       {
         store: "SportIsGoodFR",
@@ -18613,7 +18920,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 48.15,
+        price: 49.15,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529748579&a=3013769&m=65912",
@@ -18622,7 +18929,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 47.28,
+        price: 48.78,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Flgsa1489-gants-de-gardien-rinat-lexus-semi-2023-24-white-royal-blue",
@@ -18648,7 +18955,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 44.38,
+        price: 45.38,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529748581&a=3013769&m=65912",
@@ -18657,19 +18964,10 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 43.54,
+        price: 45.04,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fmgs1790-gants-de-gardien-rinat-meta-semi-2022-23-gray-oxford-gray",
-        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_mgs1790_gray-oxford-gray_1.webp",
-        sizes: ["10"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 44.96,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fmgs1790-gants-de-gardien-rinat-meta-semi-2022-23-gray-oxford-gray",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_mgs1790_gray-oxford-gray_1.webp",
         sizes: ["10"],
       },
@@ -18682,6 +18980,15 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000874444-00-P-X-20221102161654.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQ1MHxpbWFnZS9qcGVnfGFEQTFMMmc1T1M4eE1UQXdOVFkwTkRRek9UVTRNaTl0WldScFlYTmZNVEF3TURnM05EUTBORjh3TUY5UVgxZ3RNakF5TWpFeE1ESXhOakUyTlRRdWFuQm58NjJlZTk2NDIzNzg3NDBjOWQyODZlY2Q2YTc2NWRjMzc4YjhhZjI4NTMyZTZhYWNjYjM3Y2Q0ZWQ2MTI4NGQ5ZA&feedId=58083&k=ee9b24e3d4c2be2b3a3768132df553332144e012",
         sizes: ["10"],
       },
+      {
+        store: "SportIsGoodFR",
+        price: 44.96,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fmgs1790-gants-de-gardien-rinat-meta-semi-2022-23-gray-oxford-gray",
+        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_mgs1790_gray-oxford-gray_1.webp",
+        sizes: ["10"],
+      },
     ],
   },
   {
@@ -18692,7 +18999,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 29.89,
+        price: 30.89,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529748584&a=3013769&m=65912",
@@ -18701,7 +19008,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.17,
+        price: 30.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fmasa6680-gants-de-gardien-rinat-meta-tactik-as-2023-24-oxford-white",
@@ -18719,6 +19026,9 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
     ],
   },
+];
+
+const minedGloveProductsChunk4: GloveProduct[] = [
   {
     id: "rinat-guantes-de-portero-rinat-meta-tactik-as-2023-24-negro",
     brand: "Rinat",
@@ -18774,7 +19084,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         price: 48.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39265348597&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44686176193&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000914779-00-P-X-20230816141640.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODU1NnxpbWFnZS9qcGVnfGFEQmhMMmhoTkM4eE1UVTRNakkzTlRBMU9UYzBNaTl0WldScFlYTmZNVEF3TURreE5EYzNPVjh3TUY5UVgxZ3RNakF5TXpBNE1UWXhOREUyTkRBdWFuQm58NGRlNDExZjY3NTVhNDU4MzJhZDhlY2M5ZjhmYjA0NGQwODFhMDVlMjUwNDUzN2I4NzczMDA0ZmQ2NjhjMDE5Zg&feedId=58083&k=d8310bd62e17dbbd1eacf420f6ff8ed2b9ff319f",
         sizes: ["9", "10"],
       },
@@ -18788,7 +19098,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 30.47,
+        price: 31.47,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40152187465&a=3013769&m=65912",
@@ -18797,7 +19107,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.74,
+        price: 31.24,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fnkaa689-gants-de-gardien-rinat-nkam-as-yellow-red",
@@ -18823,7 +19133,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 29.89,
+        price: 30.89,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529820108&a=3013769&m=65912",
@@ -18832,7 +19142,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.17,
+        price: 30.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fnksa2070-gants-de-gardien-rinat-nkam-as-white-green-aqua",
@@ -18858,7 +19168,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.3,
+        price: 33.3,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42393329020&a=3013769&m=65912",
@@ -18867,7 +19177,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.56,
+        price: 33.06,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fnkqa6830-gants-de-gardien-rinat-nkam-royal-blue-white",
@@ -18893,7 +19203,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.69,
+        price: 33.69,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529820103&a=3013769&m=65912",
@@ -18902,7 +19212,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.94,
+        price: 33.44,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fnkqa2070-gants-de-gardien-rinat-nkam-white-green-aqua",
@@ -18928,7 +19238,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 45.35,
+        price: 46.35,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42431402823&a=3013769&m=65912",
@@ -18937,7 +19247,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 44.5,
+        price: 46.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fnkra6830-gants-de-gardien-rinat-nkam-prime-royal-blue-white",
@@ -18955,9 +19265,6 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
     ],
   },
-];
-
-const minedGloveProductsChunk4: GloveProduct[] = [
   {
     id: "rinat-nkam-prime-blanco",
     brand: "Rinat",
@@ -18966,7 +19273,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 46.22,
+        price: 47.22,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41297913145&a=3013769&m=65912",
@@ -18984,7 +19291,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 45.36,
+        price: 46.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fnkra2070-gants-de-gardien-rinat-nkam-prime-white-green-aqua",
@@ -19010,16 +19317,16 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 41.49,
-        priceMax: 43.42,
+        price: 42.49,
+        priceMax: 44.42,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529750179&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat_nkra1400_red-white_1.webp&feedId=89032&k=d2732720d99f88a31bb9a84cfbedc7e9985c414c",
         sizes: ["Talla 4", "Talla 7"],
         sizePrices: [
-          { size: "Talla 4", price: 41.49, url: "https://www.awin1.com/pclick.php?p=42529750179&a=3013769&m=65912" },
-          { size: "Talla 7", price: 43.42, url: "https://www.awin1.com/pclick.php?p=42529750182&a=3013769&m=65912" },
+          { size: "Talla 4", price: 42.49, url: "https://www.awin1.com/pclick.php?p=42529750179&a=3013769&m=65912" },
+          { size: "Talla 7", price: 44.42, url: "https://www.awin1.com/pclick.php?p=42529750182&a=3013769&m=65912" },
         ],
       },
       {
@@ -19033,16 +19340,16 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 40.67,
-        priceMax: 42.58,
+        price: 42.17,
+        priceMax: 44.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fnkri1404-gants-de-gardien-rinat-nkam-prime-red-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_nkra1400_red-white_1.webp",
         sizes: ["4", "7"],
         sizePrices: [
-          { size: "4", price: 40.67, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fnkri1404-gants-de-gardien-rinat-nkam-prime-red-white" },
-          { size: "7", price: 42.58, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fnkri1404-gants-de-gardien-rinat-nkam-prime-red-white" },
+          { size: "4", price: 42.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fnkri1404-gants-de-gardien-rinat-nkam-prime-red-white" },
+          { size: "7", price: 44.08, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fnkri1404-gants-de-gardien-rinat-nkam-prime-red-white" },
         ],
       },
       {
@@ -19089,7 +19396,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 83.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=36715385769&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=36715385767&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000933567-00-P-X-20231113155935.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODk1MnxpbWFnZS9qcGVnfGFEVmpMMmc1TXk4eE1UYzBNak0yTlRrM05EVTFPQzl0WldScFlYTmZNVEF3TURrek16VTJOMTh3TUY5UVgxZ3RNakF5TXpFeE1UTXhOVFU1TXpVdWFuQm58ZmIwMDUwM2IyYTE0YTA0NmE1MjIzNGU5MjA3NDVlNjQwM2EyZDZjMmEyMTI0YTFlMDViMDVlMjk2OWU0OGM2Nw&feedId=58083&k=82c122465aa2683d047384af7dcffc3a3437ea93",
         sizes: ["8", "9", "10"],
       },
@@ -19103,7 +19410,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 53.86,
+        price: 54.86,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42216186216&a=3013769&m=65912",
@@ -19112,12 +19419,21 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 52.93,
+        price: 54.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fnksa689-gants-de-gardien-rinat-nkam-semi-yellow-red",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_nksa689_0.webp",
         sizes: ["10"],
+      },
+      {
+        store: "ForumSport",
+        price: 37.09,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=39265351712&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000933564-00-P-X-20240109190146.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTA4NnxpbWFnZS9qcGVnfGFHWmxMMmcxTUM4eE1UZzVOemt6TXprNE56ZzNNQzl0WldScFlYTmZNVEF3TURrek16VTJORjh3TUY5UVgxZ3RNakF5TkRBeE1Ea3hPVEF4TkRZdWFuQm58ZmNlM2M2ZjEwYjU4ODc5MmZmMjdjMjFhOTEyZTZhYjIxZWZlOWI2ZjBlZDc2YzdkOWEzZDRjZjZkNjkzYTAwMg&feedId=58083&k=fa84e51d359b14af633c48ea426ae88c247932f1",
+        sizes: ["8", "9", "10"],
       },
       {
         store: "SportIsGoodFR",
@@ -19127,15 +19443,6 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fnksa689-gants-de-gardien-rinat-nkam-semi-yellow-red",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_nksa689_0.webp",
         sizes: ["10"],
-      },
-      {
-        store: "ForumSport",
-        price: 37.09,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39265351714&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000933564-00-P-X-20240109190146.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTA4NnxpbWFnZS9qcGVnfGFHWmxMMmcxTUM4eE1UZzVOemt6TXprNE56ZzNNQzl0WldScFlYTmZNVEF3TURrek16VTJORjh3TUY5UVgxZ3RNakF5TkRBeE1Ea3hPVEF4TkRZdWFuQm58ZmNlM2M2ZjEwYjU4ODc5MmZmMjdjMjFhOTEyZTZhYjIxZWZlOWI2ZjBlZDc2YzdkOWEzZDRjZjZkNjkzYTAwMg&feedId=58083&k=fa84e51d359b14af633c48ea426ae88c247932f1",
-        sizes: ["8", "9", "10"],
       },
     ],
   },
@@ -19147,7 +19454,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 53.86,
+        price: 54.86,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40152187471&a=3013769&m=65912",
@@ -19165,7 +19472,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 52.93,
+        price: 54.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fnksa572-gants-de-gardien-rinat-nkam-semi-blue-oxford",
@@ -19208,7 +19515,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 37.62,
+        price: 38.62,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46530333524&a=3013769&m=65912",
@@ -19217,19 +19524,10 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 36.83,
+        price: 38.33,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funta1310-gants-de-gardien-rinat-premier-turf-white-red",
-        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-unta1310-white-red-6ae480efb1fcd-1.webp",
-        sizes: ["7", "8", "9", "10"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 38.25,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Funta1310-gants-de-gardien-rinat-premier-turf-white-red",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-unta1310-white-red-6ae480efb1fcd-1.webp",
         sizes: ["7", "8", "9", "10"],
       },
@@ -19242,6 +19540,15 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148553-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODAxMXxpbWFnZS9qcGVnfGFEY3lMMmhqTWk4eE5EQTJOek0zTmpNNU1ERTNOQzl0WldScFlYTmZNVEF3TVRFME9EVTFNMTh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58Y2RiYWZkOGQxYjhjYTE3N2U0NDFlZDg1MmRmZTIyNDIyYjhlMjg3N2M1MzVhNTk3ZmQ2NWQ4ZWVlYjU0MjA2Mg&feedId=58083&k=005fe6d2fcace7fa9f4782b2895b5db1ec4dbf07",
         sizes: ["7", "8", "9", "10"],
       },
+      {
+        store: "SportIsGoodFR",
+        price: 38.25,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Funta1310-gants-de-gardien-rinat-premier-turf-white-red",
+        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-unta1310-white-red-6ae480efb1fcd-1.webp",
+        sizes: ["7", "8", "9", "10"],
+      },
     ],
   },
   {
@@ -19252,7 +19559,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 81.01,
+        price: 82.01,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46530355517&a=3013769&m=65912",
@@ -19261,7 +19568,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 79.9,
+        price: 81.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaaa1101-gants-de-gardien-rinat-santoloco-alpha-white-taille-11",
@@ -19288,16 +19595,16 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 71.0,
-        priceMax: 73.28,
+        priceMax: 74.28,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45698844079&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat_saaa1100_white_1.webp&feedId=89032&k=0d0772645b6142e7ce055447b8456ed4e7866d53",
         sizes: ["Talla 10", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 73.28, url: "https://www.awin1.com/pclick.php?p=45698844076&a=3013769&m=65912" },
-          { size: "Talla 7", price: 73.28, url: "https://www.awin1.com/pclick.php?p=45698844077&a=3013769&m=65912" },
-          { size: "Talla 8", price: 73.28, url: "https://www.awin1.com/pclick.php?p=45698844078&a=3013769&m=65912" },
+          { size: "Talla 10", price: 74.28, url: "https://www.awin1.com/pclick.php?p=45698844076&a=3013769&m=65912" },
+          { size: "Talla 7", price: 74.28, url: "https://www.awin1.com/pclick.php?p=45698844077&a=3013769&m=65912" },
+          { size: "Talla 8", price: 74.28, url: "https://www.awin1.com/pclick.php?p=45698844078&a=3013769&m=65912" },
           { size: "Talla 9", price: 71.0, url: "https://www.awin1.com/pclick.php?p=45698844079&a=3013769&m=65912" },
         ],
       },
@@ -19313,18 +19620,27 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       {
         store: "FootStoreFR",
         price: 71.0,
-        priceMax: 72.2,
+        priceMax: 73.7,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaai1105-gants-de-gardien-rinat-santoloco-alpha-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_saaa1100_white_1.webp",
         sizes: ["7", "8", "9", "10"],
         sizePrices: [
-          { size: "7", price: 72.2, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaai1105-gants-de-gardien-rinat-santoloco-alpha-white" },
-          { size: "8", price: 72.2, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaai1105-gants-de-gardien-rinat-santoloco-alpha-white" },
+          { size: "7", price: 73.7, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaai1105-gants-de-gardien-rinat-santoloco-alpha-white" },
+          { size: "8", price: 73.7, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaai1105-gants-de-gardien-rinat-santoloco-alpha-white" },
           { size: "9", price: 71.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaai1105-gants-de-gardien-rinat-santoloco-alpha-white" },
-          { size: "10", price: 72.2, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaai1105-gants-de-gardien-rinat-santoloco-alpha-white" },
+          { size: "10", price: 73.7, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaai1105-gants-de-gardien-rinat-santoloco-alpha-white" },
         ],
+      },
+      {
+        store: "ForumSport",
+        price: 52.79,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46276727036&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148563-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTkwM3xpbWFnZS9qcGVnfGFERmhMMmhrTmk4eE5EQTJOek00T1RVMk1qa3hNQzl0WldScFlYTmZNVEF3TVRFME9EVTJNMTh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58ZjE0ZGI4YzBhNjI3YWJmNGVmZTBjMzM5OTY4NzI3YzE3Zjg4M2FkNTRkYWU1MTc2NTNjNjhmM2EyNzUwNWEwNQ&feedId=58083&k=2b8fd4221715156fb8e2d045fe3deb2249f3947a",
+        sizes: ["7", "8", "9", "11"],
       },
       {
         store: "SportIsGoodFR",
@@ -19342,15 +19658,6 @@ const minedGloveProductsChunk4: GloveProduct[] = [
           { size: "10", price: 73.62, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fsaai1105-gants-de-gardien-rinat-santoloco-alpha-white" },
         ],
       },
-      {
-        store: "ForumSport",
-        price: 52.79,
-        shipping: 3.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46276727036&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148563-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTkwM3xpbWFnZS9qcGVnfGFERmhMMmhrTmk4eE5EQTJOek00T1RVMk1qa3hNQzl0WldScFlYTmZNVEF3TVRFME9EVTJNMTh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58ZjE0ZGI4YzBhNjI3YWJmNGVmZTBjMzM5OTY4NzI3YzE3Zjg4M2FkNTRkYWU1MTc2NTNjNjhmM2EyNzUwNWEwNQ&feedId=58083&k=2b8fd4221715156fb8e2d045fe3deb2249f3947a",
-        sizes: ["7", "8", "9", "11"],
-      },
     ],
   },
   {
@@ -19361,7 +19668,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 73.28,
+        price: 74.28,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45698844072&a=3013769&m=65912",
@@ -19373,13 +19680,13 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 48.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45841242453&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45841242454&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001015148-00-P-X-20240916163012.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODEyNXxpbWFnZS9qcGVnfGFERmxMMmcxT0M4eE1qTTNORGt4TlRVM09Ua3pOQzl0WldScFlYTmZNVEF3TVRBeE5URTBPRjh3TUY5UVgxZ3RNakF5TkRBNU1UWXhOak13TVRJdWFuQm58OGU5MjdiNzQ1NDBkNmMyODQ5ZTE5OTcyNTRiYTViNzc5YWRmOWEwMDQ1MmI4NTIyNzYxMDVkMGRiMWQ4ODQ3Zg&feedId=58083&k=2746480212460c31c97a5daebde69fce56f522c7",
-        sizes: ["8"],
+        sizes: ["8", "9"],
       },
       {
         store: "FootStoreFR",
-        price: 72.2,
+        price: 73.7,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaai1095-gants-de-gardien-rinat-santoloco-alpha-black",
@@ -19405,7 +19712,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 81.01,
+        price: 82.01,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46530332028&a=3013769&m=65912",
@@ -19414,7 +19721,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 79.9,
+        price: 81.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaaa1091-gants-de-gardien-rinat-santoloco-alpha-black-taille-11",
@@ -19440,7 +19747,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 81.01,
+        price: 82.01,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46530314784&a=3013769&m=65912",
@@ -19449,19 +19756,10 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 79.9,
+        price: 81.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsaaa1020-gants-de-gardien-rinat-santoloco-alpha-orange",
-        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-saaa1020-orange-6ae36d7e93a69-1.webp",
-        sizes: ["7", "8", "9", "10", "11"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 81.28,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fsaaa1020-gants-de-gardien-rinat-santoloco-alpha-orange",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-saaa1020-orange-6ae36d7e93a69-1.webp",
         sizes: ["7", "8", "9", "10", "11"],
       },
@@ -19474,6 +19772,15 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148556-00-P-X-20261009113229.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODIwMXxpbWFnZS9qcGVnfGFEVXhMMmhtWWk4eE5EQTJOelV5TVRnNE1EQTVOQzl0WldScFlYTmZNVEF3TVRFME9EVTFObDh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNVE15TWprdWFuQm58NDlhNTRkNGFlODNkMDk1MmJlMGI3ZDZiY2U0MTNlMmRjYzk5M2RhNzdlMjk3ZDdkZTExYmFjZjdlNTY1M2M2ZA&feedId=58083&k=ea43b14e2d853b25efe7029326e94085485c158b",
         sizes: ["7", "8", "9", "10", "11"],
       },
+      {
+        store: "SportIsGoodFR",
+        price: 81.28,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fsaaa1020-gants-de-gardien-rinat-santoloco-alpha-orange",
+        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-saaa1020-orange-6ae36d7e93a69-1.webp",
+        sizes: ["7", "8", "9", "10", "11"],
+      },
     ],
   },
   {
@@ -19484,7 +19791,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.96,
+        price: 28.96,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795452&a=3013769&m=65912",
@@ -19493,12 +19800,21 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 27.25,
+        price: 28.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsasa1100m-gants-de-gardien-rinat-santoloco-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-sasa1100m-white-1.webp",
         sizes: ["7", "10"],
+      },
+      {
+        store: "ForumSport",
+        price: 25.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45078011061&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001107708-00-P-X-20260114162419.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzkzNXxpbWFnZS9qcGVnfGFHWTVMMmc1WWk4eE16UTVOekV6TlRBM01USTJNaTl0WldScFlYTmZNVEF3TVRFd056Y3dPRjh3TUY5UVgxZ3RNakF5TmpBeE1UUXhOakkwTVRrdWFuQm58YTM0NDI5ZTZiOWJlNDExNzE1MTRmZTQ2NzA3MTU0MDhhYWRmMWNiZWI2N2E4MjVhZjFiZjJjNGI5ZWJmMzVjMQ&feedId=58083&k=39fbe4186c133cbcb80a8f4d1517b4dea6dde131",
+        sizes: ["8", "9", "10"],
       },
       {
         store: "SportIsGoodFR",
@@ -19508,15 +19824,6 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fsasa1100m-gants-de-gardien-rinat-santoloco-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-sasa1100m-white-1.webp",
         sizes: ["7", "10"],
-      },
-      {
-        store: "ForumSport",
-        price: 25.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44281365518&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001107708-00-P-X-20260114162419.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzkzNXxpbWFnZS9qcGVnfGFHWTVMMmc1WWk4eE16UTVOekV6TlRBM01USTJNaTl0WldScFlYTmZNVEF3TVRFd056Y3dPRjh3TUY5UVgxZ3RNakF5TmpBeE1UUXhOakkwTVRrdWFuQm58YTM0NDI5ZTZiOWJlNDExNzE1MTRmZTQ2NzA3MTU0MDhhYWRmMWNiZWI2N2E4MjVhZjFiZjJjNGI5ZWJmMzVjMQ&feedId=58083&k=39fbe4186c133cbcb80a8f4d1517b4dea6dde131",
-        sizes: ["8", "9", "10"],
       },
     ],
   },
@@ -19528,7 +19835,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 71.35,
+        price: 72.35,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41929584114&a=3013769&m=65912",
@@ -19537,7 +19844,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 70.28,
+        price: 71.78,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fgeea1090-gants-de-gardien-rinat-santoloco-full-latex-2023-24-black",
@@ -19563,7 +19870,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.96,
+        price: 28.96,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795449&a=3013769&m=65912",
@@ -19572,7 +19879,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 27.25,
+        price: 28.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsasa1090m-gants-de-gardien-rinat-santoloco-black",
@@ -19598,7 +19905,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 50.09,
+        price: 51.09,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795461&a=3013769&m=65912",
@@ -19607,19 +19914,10 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 49.2,
+        price: 50.7,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsara1100-gants-de-gardien-rinat-santoloco-prime-white",
-        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-sara1100-white-1.webp",
-        sizes: ["7"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 50.61,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fsara1100-gants-de-gardien-rinat-santoloco-prime-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-sara1100-white-1.webp",
         sizes: ["7"],
       },
@@ -19630,6 +19928,15 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46276727087&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148583-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQ5MXxpbWFnZS9qcGVnfGFHVmxMMmd4WXk4eE5EQTJOelF3TlRneE5UZ3pPQzl0WldScFlYTmZNVEF3TVRFME9EVTRNMTh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58MTM2ZDkxZmNmNDlmOGMxMjdlMmYwODBhOWViYzllOGFmOGQyZjZjZWNjNTFhNTZjZTYxZmIyYTg5Njg0NzQyYw&feedId=58083&k=17bdadf887a7dc56171a4ff84d538a57f616b74c",
+        sizes: ["7"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 50.61,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fsara1100-gants-de-gardien-rinat-santoloco-prime-white",
+        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-sara1100-white-1.webp",
         sizes: ["7"],
       },
     ],
@@ -19703,7 +20010,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 110.01,
+        price: 111.01,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46660186629&a=3013769&m=65912",
@@ -19712,7 +20019,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 110.0,
+        price: 110.12,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsapa1100m-gants-de-gardien-rinat-santoloco-pro-white",
@@ -19738,7 +20045,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 110.01,
+        price: 111.01,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46660182372&a=3013769&m=65912",
@@ -19747,7 +20054,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 110.0,
+        price: 110.12,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsapa1090m-gants-de-gardien-rinat-santoloco-pro-black",
@@ -19773,7 +20080,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 40.52,
+        price: 41.52,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46530326992&a=3013769&m=65912",
@@ -19782,7 +20089,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 39.71,
+        price: 41.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsata1020-gants-de-gardien-rinat-santoloco-turf-orange",
@@ -19808,7 +20115,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 61.78,
+        price: 62.78,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529750190&a=3013769&m=65912",
@@ -19817,19 +20124,10 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 60.79,
+        price: 62.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fbsa1790-gants-de-gardien-rinat-the-boss-stellar-alpha-2022-23-gray-oxford-gray",
-        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_bsa1790_gray-oxford-gray_1.webp",
-        sizes: ["10"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 62.21,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fbsa1790-gants-de-gardien-rinat-the-boss-stellar-alpha-2022-23-gray-oxford-gray",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_bsa1790_gray-oxford-gray_1.webp",
         sizes: ["10"],
       },
@@ -19841,6 +20139,49 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=40123662346&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000874431-00-P-X-20221102161654.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzk2MHxpbWFnZS9qcGVnfGFHUmlMMmhtWmk4eE1UQXdOVFl6TnpJMk16TTVNQzl0WldScFlYTmZNVEF3TURnM05EUXpNVjh3TUY5UVgxZ3RNakF5TWpFeE1ESXhOakUyTlRRdWFuQm58YjhjMjI1MTZjYTRlMDM1MTFhN2EwNWJlMjE1YzE0YzhiOWQzZjVkNTZiYTNlOTZkZGE5NjIwNmUxZWIzNjBlOQ&feedId=58083&k=3efc8f8c8ce41876728977559753c8a15bb6a46d",
         sizes: ["10"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 62.21,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fbsa1790-gants-de-gardien-rinat-the-boss-stellar-alpha-2022-23-gray-oxford-gray",
+        imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_bsa1790_gray-oxford-gray_1.webp",
+        sizes: ["10"],
+      },
+    ],
+  },
+  {
+    id: "rinat-uno-premier-aero-pro-blanco",
+    brand: "Rinat",
+    model: "Guantes de portero Rinat Uno Premier Aero Pro - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 81.59,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46276726954&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148551-00-P-X-20261008161447.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTAwNHxpbWFnZS9qcGVnfGFEQTVMMmcwWXk4eE5EQTJOakV5TkRjNE16WTBOaTl0WldScFlYTmZNVEF3TVRFME9EVTFNVjh3TUY5UVgxZ3RNakF5TmpFd01EZ3hOakUwTkRjdWFuQm58ODE5ZDkyMTQ5Mzk5NWI1Y2Y2Y2E5MDUwYTUxMmE1NGFmN2NkNzhjOTc1Y2MyZmE3NTkwNWQ4ODI5YzUwYzM2Zg&feedId=58083&k=7e8eb911164850d534b1af4789a898518027b1b5",
+        sizes: ["7", "8", "9", "10", "11"],
+      },
+    ],
+  },
+  {
+    id: "rinat-uno-premier-aero-pro-negro",
+    brand: "Rinat",
+    model: "Guantes de portero Rinat Uno Premier Aero Pro - Negro",
+    colour: "Negro",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 81.59,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46276727017&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001148548-00-P-X-20261009101936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODQ0MXxpbWFnZS9qcGVnfGFHVTNMMmhsT0M4eE5EQTJOek0zTWpJeU9EWXpPQzl0WldScFlYTmZNVEF3TVRFME9EVTBPRjh3TUY5UVgxZ3RNakF5TmpFd01Ea3hNREU1TXpZdWFuQm58NGU1MmYyOTA3ZDUzNWRlOWU3NGU0OWU2NzRlYmU0MjZhNWIyYTFjNGM5MDJmZjAwYTllNDI0YmMxZTY5Mzc3Ng&feedId=58083&k=b416c526cd28e7c4be88f767795a6368c72bcd36",
+        sizes: ["7", "8", "9", "10", "11"],
       },
     ],
   },
@@ -19886,41 +20227,50 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 46.32,
-        priceMax: 48.25,
+        price: 47.32,
+        priceMax: 49.25,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46530337808&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fi%2Frinat-unra1170-black-white-6ae480f6369b4-1.webp&feedId=89032&k=efb31fa5a8df107cbd9f4e2f010ad207aa3e016b",
         sizes: ["Talla 10", "Talla 4", "Talla 5", "Talla 6", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 48.25, url: "https://www.awin1.com/pclick.php?p=46530326997&a=3013769&m=65912" },
-          { size: "Talla 4", price: 46.32, url: "https://www.awin1.com/pclick.php?p=46530337808&a=3013769&m=65912" },
-          { size: "Talla 5", price: 46.32, url: "https://www.awin1.com/pclick.php?p=46530326998&a=3013769&m=65912" },
-          { size: "Talla 6", price: 46.32, url: "https://www.awin1.com/pclick.php?p=46530355519&a=3013769&m=65912" },
-          { size: "Talla 7", price: 48.25, url: "https://www.awin1.com/pclick.php?p=46530352909&a=3013769&m=65912" },
-          { size: "Talla 8", price: 48.25, url: "https://www.awin1.com/pclick.php?p=46530326987&a=3013769&m=65912" },
-          { size: "Talla 9", price: 48.25, url: "https://www.awin1.com/pclick.php?p=46530333525&a=3013769&m=65912" },
+          { size: "Talla 10", price: 49.25, url: "https://www.awin1.com/pclick.php?p=46530326997&a=3013769&m=65912" },
+          { size: "Talla 4", price: 47.32, url: "https://www.awin1.com/pclick.php?p=46530337808&a=3013769&m=65912" },
+          { size: "Talla 5", price: 47.32, url: "https://www.awin1.com/pclick.php?p=46530326998&a=3013769&m=65912" },
+          { size: "Talla 6", price: 47.32, url: "https://www.awin1.com/pclick.php?p=46530355519&a=3013769&m=65912" },
+          { size: "Talla 7", price: 49.25, url: "https://www.awin1.com/pclick.php?p=46530352909&a=3013769&m=65912" },
+          { size: "Talla 8", price: 49.25, url: "https://www.awin1.com/pclick.php?p=46530326987&a=3013769&m=65912" },
+          { size: "Talla 9", price: 49.25, url: "https://www.awin1.com/pclick.php?p=46530333525&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 45.46,
-        priceMax: 47.38,
+        price: 46.96,
+        priceMax: 48.88,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-unra1170-black-white-6ae480f6369b4-1.webp",
         sizes: ["4", "5", "6", "7", "8", "9", "10"],
         sizePrices: [
-          { size: "4", price: 45.46, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white" },
-          { size: "5", price: 45.46, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white" },
-          { size: "6", price: 45.46, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white" },
-          { size: "7", price: 47.38, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white" },
-          { size: "8", price: 47.38, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white" },
-          { size: "9", price: 47.38, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white" },
-          { size: "10", price: 47.38, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white" },
+          { size: "4", price: 46.96, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white" },
+          { size: "5", price: 46.96, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white" },
+          { size: "6", price: 46.96, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white" },
+          { size: "7", price: 48.88, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white" },
+          { size: "8", price: 48.88, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white" },
+          { size: "9", price: 48.88, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white" },
+          { size: "10", price: 48.88, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white" },
         ],
+      },
+      {
+        store: "ForumSport",
+        price: 43.99,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46125470716&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001142877-00-P-X-20260821142858.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTc4OXxpbWFnZS9qcGVnfGFEUmlMMmcwT0M4eE16azJOelExTXpJMU56YzFPQzl0WldScFlYTmZNVEF3TVRFME1qZzNOMTh3TUY5UVgxZ3RNakF5TmpBNE1qRXhOREk0TlRndWFuQm58YTdiYjBmMmEwYzQ1NmVkYjIzZTc4MDRjOTUwNmJlNDBlNmIyYjZkZjkwNzk0MDY2YzZkM2Y2ODdlZTYxZGYyMA&feedId=58083&k=ca50fe9c0de9093d9f2934586a02c3241d059211",
+        sizes: ["8", "9", "10"],
       },
       {
         store: "SportIsGoodFR",
@@ -19941,15 +20291,6 @@ const minedGloveProductsChunk4: GloveProduct[] = [
           { size: "10", price: 48.79, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Funri1174-gants-de-gardien-rinat-uno-premier-prime-black-white" },
         ],
       },
-      {
-        store: "ForumSport",
-        price: 43.99,
-        shipping: 0,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46125470750&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001142877-00-P-X-20260821142858.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTc4OXxpbWFnZS9qcGVnfGFEUmlMMmcwT0M4eE16azJOelExTXpJMU56YzFPQzl0WldScFlYTmZNVEF3TVRFME1qZzNOMTh3TUY5UVgxZ3RNakF5TmpBNE1qRXhOREk0TlRndWFuQm58YTdiYjBmMmEwYzQ1NmVkYjIzZTc4MDRjOTUwNmJlNDBlNmIyYjZkZjkwNzk0MDY2YzZkM2Y2ODdlZTYxZGYyMA&feedId=58083&k=ca50fe9c0de9093d9f2934586a02c3241d059211",
-        sizes: ["8", "9", "10"],
-      },
     ],
   },
   {
@@ -19961,7 +20302,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 41.0,
-        priceMax: 45.35,
+        priceMax: 46.35,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47011417478&a=3013769&m=65912",
@@ -19969,7 +20310,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         sizes: ["Talla 10", "Talla 8"],
         sizePrices: [
           { size: "Talla 10", price: 41.0, url: "https://www.awin1.com/pclick.php?p=47011417478&a=3013769&m=65912" },
-          { size: "Talla 8", price: 45.35, url: "https://www.awin1.com/pclick.php?p=47038244101&a=3013769&m=65912" },
+          { size: "Talla 8", price: 46.35, url: "https://www.awin1.com/pclick.php?p=47038244101&a=3013769&m=65912" },
         ],
       },
       {
@@ -19984,14 +20325,14 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       {
         store: "FootStoreFR",
         price: 43.0,
-        priceMax: 44.5,
+        priceMax: 46.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fxtra1930-gants-de-gardien-rinat-xtreme-dominius-white-blue",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat_xtra1930_white-blue_1.webp",
         sizes: ["8", "10"],
         sizePrices: [
-          { size: "8", price: 44.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fxtra1930-gants-de-gardien-rinat-xtreme-dominius-white-blue" },
+          { size: "8", price: 46.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fxtra1930-gants-de-gardien-rinat-xtreme-dominius-white-blue" },
           { size: "10", price: 43.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fxtra1930-gants-de-gardien-rinat-xtreme-dominius-white-blue" },
         ],
       },
@@ -20019,7 +20360,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 81.01,
+        price: 82.01,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795478&a=3013769&m=65912",
@@ -20028,12 +20369,21 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 79.9,
+        price: 81.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fxtma6470-gants-de-gardien-rinat-xtreme-dominius-premium-white-red-blue",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-xtma6470-white-red-blue-1.webp",
         sizes: ["7", "10"],
+      },
+      {
+        store: "ForumSport",
+        price: 55.67,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=42408846094&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001068549-00-P-X-20250910170903.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzc3MnxpbWFnZS9qcGVnfGFHWmtMMmcxWlM4eE16RTNOVEF3T1RJME56STJNaTl0WldScFlYTmZNVEF3TVRBMk9EVTBPVjh3TUY5UVgxZ3RNakF5TlRBNU1UQXhOekE1TURNdWFuQm58NTcxNDUwNzNjM2JhMzkxMTkxYjE4YzFmNmUzNjVkN2MyNmQyNTJlZmI5ZmNmMTA3OGQ2MjlkOTE5ZGUyNGZkMQ&feedId=58083&k=5b373b93ef7fb2599ef505568a83469098b48da0",
+        sizes: ["8", "9", "10", "11"],
       },
       {
         store: "SportIsGoodFR",
@@ -20043,15 +20393,6 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fxtma6470-gants-de-gardien-rinat-xtreme-dominius-premium-white-red-blue",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/i/rinat-xtma6470-white-red-blue-1.webp",
         sizes: ["7", "10"],
-      },
-      {
-        store: "ForumSport",
-        price: 55.67,
-        shipping: 3.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42408846093&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001068549-00-P-X-20250910170903.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzc3MnxpbWFnZS9qcGVnfGFHWmtMMmcxWlM4eE16RTNOVEF3T1RJME56STJNaTl0WldScFlYTmZNVEF3TVRBMk9EVTBPVjh3TUY5UVgxZ3RNakF5TlRBNU1UQXhOekE1TURNdWFuQm58NTcxNDUwNzNjM2JhMzkxMTkxYjE4YzFmNmUzNjVkN2MyNmQyNTJlZmI5ZmNmMTA3OGQ2MjlkOTE5ZGUyNGZkMQ&feedId=58083&k=5b373b93ef7fb2599ef505568a83469098b48da0",
-        sizes: ["8", "9", "10", "11"],
       },
     ],
   },
@@ -20063,7 +20404,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 115.0,
+        price: 115.93,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42964795484&a=3013769&m=65912",
@@ -20072,7 +20413,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 115.0,
+        price: 115.01,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fxtpa6470-gants-de-gardien-rinat-xtreme-dominius-pro-white-red-blue",
@@ -20101,7 +20442,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 48.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=38877658688&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=38877658687&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001015151-00-P-X-20240916163012.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODQyNHxpbWFnZS9qcGVnfGFEZzJMMmhqT0M4eE1qTTNORGt4TmpjMU9UVTRNaTl0WldScFlYTmZNVEF3TVRBeE5URTFNVjh3TUY5UVgxZ3RNakF5TkRBNU1UWXhOak13TVRJdWFuQm58MzcwYjYwOTcyMzdjY2ZmZTRlZWZjNWZhYmE5NzcyNWIzYjdmMjU1ZTEzYzRkNWQzMWFmODRkNzI2NThjNzg5OQ&feedId=58083&k=2e083b8725edb971f6f9b39f1481bbb4811e00d4",
         sizes: ["9", "10"],
       },
@@ -20125,23 +20466,6 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     ],
   },
   {
-    id: "rox-gants-de-gardien-rox-sabor-bleu",
-    brand: "Rox",
-    model: "Gants de gardien Rox Sabor - Bleu",
-    colour: "Bleu",
-    offers: [
-      {
-        store: "SportIsGoodFR",
-        price: 12.67,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fa005680-a48-3-gants-de-gardien-rox-sabor-azul-negro",
-        imageUrl: "https://cdn.blazimg.com/1800/product/r/o/rox-a005680-a48-3-azul-negro-69eb23ec1ad5f-1.webp",
-        sizes: ["3", "4", "5", "6", "7"],
-      },
-    ],
-  },
-  {
     id: "rwlk-gants-de-gardien-rwlk-allround-blanc",
     brand: "RWLK",
     model: "Guantes de portero RWLK ALLROUND + - Blanco",
@@ -20149,7 +20473,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 39.47,
+        price: 40.47,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923903551&a=3013769&m=65912",
@@ -20158,7 +20482,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 38.63,
+        price: 40.13,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw20004-gants-de-gardien-rwlk-allround-blanc-bleu",
@@ -20193,7 +20517,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 34.25,
+        price: 34.95,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw20004-gants-de-gardien-rwlk-allround-plus-blanc-bleu",
@@ -20228,7 +20552,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 34.25,
+        price: 34.95,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw2000350-gants-de-gardien-rwlk-future-i-blanc-bleu",
@@ -20254,7 +20578,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 57.13,
+        price: 58.13,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38846276185&a=3013769&m=65912",
@@ -20263,7 +20587,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 56.14,
+        price: 57.64,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw2001-gants-de-gardien-rwlk-metro-comfort-blanc-orange",
@@ -20289,7 +20613,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 57.13,
+        price: 58.13,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529218608&a=3013769&m=65912",
@@ -20298,7 +20622,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 56.14,
+        price: 57.64,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw2001310-gants-de-gardien-rwlk-metro-comfort-blanc-bleu-11",
@@ -20324,7 +20648,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 101.28,
+        price: 102.28,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38310819158&a=3013769&m=65912",
@@ -20333,7 +20657,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 99.93,
+        price: 101.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw20014-gants-de-gardien-rwlk-metro-overlap-blanc-orange",
@@ -20359,7 +20683,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 74.79,
+        price: 75.79,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529218613&a=3013769&m=65912",
@@ -20368,7 +20692,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 73.66,
+        price: 75.16,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw20013-gants-de-gardien-rwlk-metro-titanium-blanc-bleu",
@@ -20394,7 +20718,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 91.57,
+        price: 92.57,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529218618&a=3013769&m=65912",
@@ -20403,7 +20727,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 90.3,
+        price: 91.8,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw20001-gants-de-gardien-rwlk-one-touch-bleu-blanc",
@@ -20429,7 +20753,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 91.57,
+        price: 92.57,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40387243759&a=3013769&m=65912",
@@ -20438,7 +20762,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 90.3,
+        price: 91.8,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw20001-gants-de-gardien-rwlk-one-touch-bk-noir-blanc",
@@ -20464,7 +20788,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 83.62,
+        price: 84.62,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40405491172&a=3013769&m=65912",
@@ -20473,7 +20797,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 82.41,
+        price: 83.91,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw20011-gants-de-gardien-rwlk-original-titanium-fn-blanc-noir",
@@ -20499,7 +20823,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 83.62,
+        price: 84.62,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923903556&a=3013769&m=65912",
@@ -20508,7 +20832,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 82.41,
+        price: 83.91,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw20011-gants-de-gardien-rwlk-original-titanium-negative-blanc-noir",
@@ -20534,7 +20858,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 92.45,
+        price: 93.45,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529218623&a=3013769&m=65912",
@@ -20543,7 +20867,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 91.17,
+        price: 92.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw2000700-gants-de-gardien-rwlk-picasso-line-p-blanc-orange",
@@ -20569,7 +20893,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 92.45,
+        price: 93.45,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529218628&a=3013769&m=65912",
@@ -20578,7 +20902,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 91.17,
+        price: 92.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw2000750-gants-de-gardien-rwlk-picasso-line-p-blanc-bleu",
@@ -20604,7 +20928,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 92.45,
+        price: 93.45,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923903563&a=3013769&m=65912",
@@ -20613,7 +20937,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 91.17,
+        price: 92.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw2000600-gants-de-gardien-rwlk-picasso-line-s-n-blanc-orange",
@@ -20639,7 +20963,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 92.45,
+        price: 93.45,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529218632&a=3013769&m=65912",
@@ -20648,7 +20972,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 91.17,
+        price: 92.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw2000690-gants-de-gardien-rwlk-picasso-line-s-n-blanc-bleu",
@@ -20674,7 +20998,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 88.03,
+        price: 89.03,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529218636&a=3013769&m=65912",
@@ -20683,7 +21007,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 86.79,
+        price: 88.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw2000250-gants-de-gardien-rwlk-pro-line-slim-hybrid-fit-blanc-noir",
@@ -20709,7 +21033,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 88.03,
+        price: 89.03,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529218641&a=3013769&m=65912",
@@ -20718,7 +21042,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 86.79,
+        price: 88.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw2000200-gants-de-gardien-rwlk-pro-line-slim-hybrid-fit-blanc-bleu",
@@ -20744,7 +21068,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 65.96,
+        price: 66.96,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529218645&a=3013769&m=65912",
@@ -20753,7 +21077,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 64.9,
+        price: 66.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw2000-gants-de-gardien-rwlk-the-clyde-fn-blanc-bleu-bleu",
@@ -20779,7 +21103,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 65.96,
+        price: 66.96,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529218651&a=3013769&m=65912",
@@ -20788,7 +21112,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 64.9,
+        price: 66.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw20008-gants-de-gardien-rwlk-the-clyde-pl-blanc-bleu-bleu",
@@ -20814,7 +21138,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 65.96,
+        price: 66.96,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529218657&a=3013769&m=65912",
@@ -20823,7 +21147,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 64.9,
+        price: 66.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Frw20009-gants-de-gardien-rwlk-the-clyde-titanium-negative-blanc-bleu-bleu",
@@ -20849,7 +21173,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.23,
+        price: 28.23,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529662427&a=3013769&m=65912",
@@ -20858,7 +21182,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.49,
+        price: 27.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fa002127-a42-813-gants-de-gardien-select-34-allround-blanco-amarillo",
@@ -20884,7 +21208,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 42.07,
+        price: 43.07,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529662430&a=3013769&m=65912",
@@ -20893,7 +21217,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 41.2,
+        price: 42.7,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fa002126-a80-813-gants-de-gardien-select-55-extra-fg-negro-blanco",
@@ -20919,7 +21243,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 40.81,
+        price: 41.81,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529662433&a=3013769&m=65912",
@@ -20928,7 +21252,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 39.96,
+        price: 41.46,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fa002125-002-813-gants-de-gardien-select-77-super-grip-blanco",
@@ -20954,7 +21278,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 55.55,
+        price: 56.55,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529662436&a=3013769&m=65912",
@@ -20963,7 +21287,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 54.58,
+        price: 56.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fa002124-b27-813-gants-de-gardien-select-99-blanco-oro",
@@ -20989,7 +21313,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 14.46,
+        price: 15.46,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=39277402210&a=3013769&m=65912",
@@ -21006,7 +21330,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 14.46,
+        price: 15.46,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529515544&a=3013769&m=65912",
@@ -21023,7 +21347,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.17,
+        price: 21.17,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44572519216&a=3013769&m=65912",
@@ -21032,7 +21356,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 20.03,
+        price: 21.53,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fa005682-a55-3-gants-de-gardien-softee-beast-emboss-rosa-negro",
@@ -21058,7 +21382,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 18.32,
+        price: 19.32,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44572519211&a=3013769&m=65912",
@@ -21067,7 +21391,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 18.19,
+        price: 19.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fa005681-a33-3-gants-de-gardien-softee-beast-violeta-negro",
@@ -21092,45 +21416,6 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     colour: "Blanco",
     offers: [
       {
-        store: "FootStoreES",
-        price: 6.79,
-        priceMax: 14.46,
-        shipping: 11.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=37923993880&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fo%2Fsoftee_35053.775.11_blanco-negro-rosa_2.webp&feedId=89032&k=39245ca842adcab9485875a10d3d2e0fb2b122a3",
-        sizes: ["Talla 7", "Talla 8", "Talla 9"],
-        sizePrices: [
-          { size: "Talla 7", price: 14.46, url: "https://www.awin1.com/pclick.php?p=42529515545&a=3013769&m=65912" },
-          { size: "Talla 8", price: 6.79, url: "https://www.awin1.com/pclick.php?p=37923993880&a=3013769&m=65912" },
-          { size: "Talla 9", price: 14.46, url: "https://www.awin1.com/pclick.php?p=42529515546&a=3013769&m=65912" },
-        ],
-      },
-      {
-        store: "FootStoreFR",
-        price: 6.81,
-        priceMax: 13.86,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F35053-775-15-paire-de-gants-de-gardien-softee-europa-blanco-taille-8",
-        imageUrl: "https://cdn.blazimg.com/1800/product/s/o/softee_35053.775.11_blanco-negro-rosa_2.webp",
-        sizes: ["7", "8", "9"],
-        sizePrices: [
-          { size: "7", price: 13.86, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F35053-775-13-paire-de-gants-de-gardien-softee-europa-blanc-taille-7" },
-          { size: "8", price: 6.81, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F35053-775-15-paire-de-gants-de-gardien-softee-europa-blanco-taille-8" },
-          { size: "9", price: 13.86, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F35053-775-17-paire-de-gants-de-gardien-softee-europa-blanco-negro-taille-9" },
-        ],
-      },
-      {
-        store: "SportIsGoodES",
-        price: 7.35,
-        shipping: 11.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877376530&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fo%2Fsoftee_35053.775.11_blanco-negro-rosa_2.webp&feedId=119546&k=39245ca842adcab9485875a10d3d2e0fb2b122a3",
-        sizes: ["Talla 8"],
-      },
-      {
         store: "SportIsGoodFR",
         price: 7.68,
         priceMax: 15.28,
@@ -21145,6 +21430,45 @@ const minedGloveProductsChunk4: GloveProduct[] = [
           { size: "9", price: 15.28, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F35053-775-17-paire-de-gants-de-gardien-softee-europa-blanco-negro-taille-9" },
         ],
       },
+      {
+        store: "FootStoreES",
+        price: 7.79,
+        priceMax: 15.46,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=37923993880&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fo%2Fsoftee_35053.775.11_blanco-negro-rosa_2.webp&feedId=89032&k=39245ca842adcab9485875a10d3d2e0fb2b122a3",
+        sizes: ["Talla 7", "Talla 8", "Talla 9"],
+        sizePrices: [
+          { size: "Talla 7", price: 15.46, url: "https://www.awin1.com/pclick.php?p=42529515545&a=3013769&m=65912" },
+          { size: "Talla 8", price: 7.79, url: "https://www.awin1.com/pclick.php?p=37923993880&a=3013769&m=65912" },
+          { size: "Talla 9", price: 15.46, url: "https://www.awin1.com/pclick.php?p=42529515546&a=3013769&m=65912" },
+        ],
+      },
+      {
+        store: "FootStoreFR",
+        price: 8.31,
+        priceMax: 15.36,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F35053-775-15-paire-de-gants-de-gardien-softee-europa-blanco-taille-8",
+        imageUrl: "https://cdn.blazimg.com/1800/product/s/o/softee_35053.775.11_blanco-negro-rosa_2.webp",
+        sizes: ["7", "8", "9"],
+        sizePrices: [
+          { size: "7", price: 15.36, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F35053-775-13-paire-de-gants-de-gardien-softee-europa-blanc-taille-7" },
+          { size: "8", price: 8.31, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F35053-775-15-paire-de-gants-de-gardien-softee-europa-blanco-taille-8" },
+          { size: "9", price: 15.36, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F35053-775-17-paire-de-gants-de-gardien-softee-europa-blanco-negro-taille-9" },
+        ],
+      },
+      {
+        store: "SportIsGoodES",
+        price: 8.35,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46877376530&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fo%2Fsoftee_35053.775.11_blanco-negro-rosa_2.webp&feedId=119546&k=39245ca842adcab9485875a10d3d2e0fb2b122a3",
+        sizes: ["Talla 8"],
+      },
     ],
   },
   {
@@ -21155,7 +21479,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 12.75,
+        price: 13.75,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44572519221&a=3013769&m=65912",
@@ -21164,7 +21488,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 12.67,
+        price: 14.17,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fa005679-a26-3-gants-de-gardien-softee-lunar-rojo-negro",
@@ -21190,7 +21514,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 14.46,
+        price: 15.46,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529515543&a=3013769&m=65912",
@@ -21199,7 +21523,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 13.86,
+        price: 15.36,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F35052-019-13-paire-de-gants-de-gardien-softee-america-amarillo-taille-7",
@@ -21225,7 +21549,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 90.0,
+        price: 91.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529856141&a=3013769&m=65912",
@@ -21234,7 +21558,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 88.74,
+        price: 90.24,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F480247-9300-gants-de-gardien-stanno-mighty-ii-grey-orange",
@@ -21348,7 +21672,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 77.73,
+        price: 78.73,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529856144&a=3013769&m=65912",
@@ -21357,7 +21681,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 76.58,
+        price: 78.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F480248-2900-gants-de-gardien-stanno-ultimate-grip-opf-white-grey",
@@ -22690,7 +23014,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 35.19,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44594494006&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44594494042&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122237-00-P-X-20260424125429.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzc5NnxpbWFnZS9qcGVnfGFEYzNMMmd3T0M4eE16Y3lNRFkzTkRrNU1qRTFPQzl0WldScFlYTmZNVEF3TVRFeU1qSXpOMTh3TUY5UVgxZ3RNakF5TmpBME1qUXhNalUwTWprdWFuQm58ZTgwY2RlMjJlODMwMDJkYWRiZDI0MjZlYzg2ZWRhOTZmNjkyNDU3NjFmYWU2MmVjMWQxNjQ2ZjUyYTI2YTk1MA&feedId=58083&k=dd5f730e2c6fe4b0757d415fafad1ecf1b3ac529",
         sizes: ["7", "8", "9", "10", "11"],
       },
@@ -22707,7 +23031,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 44.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46428424903&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46428424219&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001149032-00-P-X-20261019125034.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODAzNHxpbWFnZS9qcGVnfGFEUXpMMmd4Wmk4eE5EQTROalF3TkRjd01qSXpPQzl0WldScFlYTmZNVEF3TVRFME9UQXpNbDh3TUY5UVgxZ3RNakF5TmpFd01Ua3hNalV3TXpRdWFuQm58YTlhNDFlMDVhYjQ4MGYxYzM5NGExN2RkZTBlODdiMTFkZDVkYzY2NjExZjIwNWQ1YzIyNTU0OGM3NmQwNzZiYQ&feedId=58083&k=f493335eecfc02577e0a6acdd98e6b1297df2b41",
         sizes: ["8", "9", "10", "11"],
       },
@@ -22738,7 +23062,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 31.36,
+        price: 32.36,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44480986144&a=3013769&m=65912",
@@ -22747,19 +23071,10 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.11,
+        price: 32.61,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F13743-gants-de-gardien-twofive-atlanta-advance-red",
-        imageUrl: "https://cdn.blazimg.com/1800/product/t/w/twofive-13740-red-69dcf8385b305-1.webp",
-        sizes: ["11"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 31.11,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F13743-gants-de-gardien-twofive-atlanta-advance-red",
         imageUrl: "https://cdn.blazimg.com/1800/product/t/w/twofive-13740-red-69dcf8385b305-1.webp",
         sizes: ["11"],
       },
@@ -22770,6 +23085,15 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44594493942&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122238-00-P-X-20260424125429.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODI0MHxpbWFnZS9qcGVnfGFHRTJMMmhrT0M4eE16Y3lNRFkzTmpnNU1qY3dNaTl0WldScFlYTmZNVEF3TVRFeU1qSXpPRjh3TUY5UVgxZ3RNakF5TmpBME1qUXhNalUwTWprdWFuQm58NzQ5YzIwNTQ4ODdiYzRmNTQzODk0ODE2ZDk4OGU4ODI4ODdmNDFmNjc0MzhhMTQwM2EwNmMxN2M2NDk4NjcyNA&feedId=58083&k=8669b7f47a2a1ffd9b9fc520b7654778a4fbbf41",
+        sizes: ["11"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 31.11,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F13743-gants-de-gardien-twofive-atlanta-advance-red",
+        imageUrl: "https://cdn.blazimg.com/1800/product/t/w/twofive-13740-red-69dcf8385b305-1.webp",
         sizes: ["11"],
       },
     ],
@@ -22785,7 +23109,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 44.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46428424679&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46428424600&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001149042-00-P-X-20261019125034.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODE3OHxpbWFnZS9qcGVnfGFHSTFMMmd5Tmk4eE5EQTROalF5TURjeU5UYzVNQzl0WldScFlYTmZNVEF3TVRFME9UQTBNbDh3TUY5UVgxZ3RNakF5TmpFd01Ua3hNalV3TXpRdWFuQm58ZDEzYjA2ZDVmMmIzOTQ1MzU3ZDY5NjI4MzhiM2Y2MDg2MjhjZGNkNTRkMTYyZTNhZmY3MmZmNWY5MmNiNzRlZg&feedId=58083&k=8444d14bb9d94b58f1b7cb09d37c83bfa09d88dc",
         sizes: ["8", "9", "10", "11"],
       },
@@ -22836,7 +23160,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 54.39,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46428424635&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46428424597&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001149024-00-P-X-20261019125034.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTgwMXxpbWFnZS9qcGVnfGFHSTNMMmhqT1M4eE5EQTROak01TWpnME1ESXlNaTl0WldScFlYTmZNVEF3TVRFME9UQXlORjh3TUY5UVgxZ3RNakF5TmpFd01Ua3hNalV3TXpRdWFuQm58ZjY0NGUxYzg3MmFkZTc0YWYzMzBkNDMwODAyYjlkMzE3OGMxMGVmYzQ5ODk2NjAyZTcyNjE1YTE2MTM4YWZiYw&feedId=58083&k=0af73047d3a610721496d2659b7e063c4fe1e4cb",
         sizes: ["8", "9", "10", "11"],
       },
@@ -22884,21 +23208,21 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.08,
-        priceMax: 39.0,
+        price: 39.08,
+        priceMax: 40.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44023889631&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ft%2Fw%2Ftwofive-11733-black-1.webp&feedId=89032&k=48eaa12433da67fb80bd959c958ed6963dd5e18f",
         sizes: ["Talla 10", "Talla 11"],
         sizePrices: [
-          { size: "Talla 10", price: 39.0, url: "https://www.awin1.com/pclick.php?p=46427065095&a=3013769&m=65912" },
-          { size: "Talla 11", price: 38.08, url: "https://www.awin1.com/pclick.php?p=44023889631&a=3013769&m=65912" },
+          { size: "Talla 10", price: 40.0, url: "https://www.awin1.com/pclick.php?p=46427065095&a=3013769&m=65912" },
+          { size: "Talla 11", price: 39.08, url: "https://www.awin1.com/pclick.php?p=44023889631&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 39.0,
+        price: 40.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46890203935&a=3013769&m=65906",
@@ -22907,17 +23231,21 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 37.25,
-        priceMax: 39.0,
+        price: 38.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F11736-gants-de-gardien-twofive-atlanta96-advance-2025-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/t/w/twofive-11733-black-1.webp",
-        sizes: ["10", "11"],
-        sizePrices: [
-          { size: "10", price: 39.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F11736-gants-de-gardien-twofive-atlanta96-advance-2025-black" },
-          { size: "11", price: 37.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F11736-gants-de-gardien-twofive-atlanta96-advance-2025-black" },
-        ],
+        sizes: ["11"],
+      },
+      {
+        store: "ForumSport",
+        price: 33.19,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=44187710670&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095742-00-P-X-20260310104838.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODIzM3xpbWFnZS9qcGVnfGFESXhMMmcwWXk4eE16WXlPVEU0TXpVNU1EUXpNQzl0WldScFlYTmZNVEF3TVRBNU5UYzBNbDh3TUY5UVgxZ3RNakF5TmpBek1UQXhNRFE0TXpndWFuQm58NjRjNjZiODdlMDVmMWViYWJiYzdmYWJkZTAzNjc1YTk1Y2ViOTI1ZDk0NDYyYjI2MDc5Yjc3ODQ1YjdkZTVlNw&feedId=58083&k=ccf92b24757716a6f02d5fd1e9f1a27bc4f9a5d4",
+        sizes: ["11"],
       },
       {
         store: "SportIsGoodFR",
@@ -22933,15 +23261,6 @@ const minedGloveProductsChunk4: GloveProduct[] = [
           { size: "11", price: 38.73, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F11736-gants-de-gardien-twofive-atlanta96-advance-2025-black" },
         ],
       },
-      {
-        store: "ForumSport",
-        price: 33.19,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44187710670&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095742-00-P-X-20260310104838.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODIzM3xpbWFnZS9qcGVnfGFESXhMMmcwWXk4eE16WXlPVEU0TXpVNU1EUXpNQzl0WldScFlYTmZNVEF3TVRBNU5UYzBNbDh3TUY5UVgxZ3RNakF5TmpBek1UQXhNRFE0TXpndWFuQm58NjRjNjZiODdlMDVmMWViYWJiYzdmYWJkZTAzNjc1YTk1Y2ViOTI1ZDk0NDYyYjI2MDc5Yjc3ODQ1YjdkZTVlNw&feedId=58083&k=ccf92b24757716a6f02d5fd1e9f1a27bc4f9a5d4",
-        sizes: ["11"],
-      },
     ],
   },
   {
@@ -22952,7 +23271,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 72.09,
+        price: 73.09,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44023889637&a=3013769&m=65912",
@@ -22961,7 +23280,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 70.98,
+        price: 72.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F10919-gants-de-gardien-twofive-atlanta96-pro-white",
@@ -22987,7 +23306,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 72.09,
+        price: 73.09,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45526323892&a=3013769&m=65912",
@@ -22996,11 +23315,20 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 70.98,
+        price: 72.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F10847-gants-de-gardien-twofive-atlanta96-pro-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/t/w/twofive-10847-black-6a1ea9f2e5adf-1.webp",
+        sizes: ["6", "7", "8", "9", "10", "11"],
+      },
+      {
+        store: "ForumSport",
+        price: 63.99,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=44187710611&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095744-00-P-X-20260310104838.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODczN3xpbWFnZS9qcGVnfGFEa3pMMmd6WlM4eE16WXlPVEU0TXprNE16WTBOaTl0WldScFlYTmZNVEF3TVRBNU5UYzBORjh3TUY5UVgxZ3RNakF5TmpBek1UQXhNRFE0TXpndWFuQm58ZDY0NDM4Mzk3MDEwNGFhZTRkNWMzZDYwMmU0NWQ3NTNjMGM5NGNlZjE4YzRlMjQ2ZTNhOTZlMWNmMmQyOWMzMA&feedId=58083&k=a284d8defbe90725be26c0327867eb67cb7c7bc8",
         sizes: ["6", "7", "8", "9", "10", "11"],
       },
       {
@@ -23010,15 +23338,6 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F10847-gants-de-gardien-twofive-atlanta96-pro-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/t/w/twofive-10847-black-6a1ea9f2e5adf-1.webp",
-        sizes: ["6", "7", "8", "9", "10", "11"],
-      },
-      {
-        store: "ForumSport",
-        price: 63.99,
-        shipping: 3.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44187710769&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095744-00-P-X-20260310104838.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODczN3xpbWFnZS9qcGVnfGFEa3pMMmd6WlM4eE16WXlPVEU0TXprNE16WTBOaTl0WldScFlYTmZNVEF3TVRBNU5UYzBORjh3TUY5UVgxZ3RNakF5TmpBek1UQXhNRFE0TXpndWFuQm58ZDY0NDM4Mzk3MDEwNGFhZTRkNWMzZDYwMmU0NWQ3NTNjMGM5NGNlZjE4YzRlMjQ2ZTNhOTZlMWNmMmQyOWMzMA&feedId=58083&k=a284d8defbe90725be26c0327867eb67cb7c7bc8",
         sizes: ["6", "7", "8", "9", "10", "11"],
       },
     ],
@@ -23034,7 +23353,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 40.04,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44594493986&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44594493977&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122234-00-P-X-20260424125429.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTcxOHxpbWFnZS9qcGVnfGFHRmtMMmcyTnk4eE16Y3lNRFkyTnpVeU1UQTFOQzl0WldScFlYTmZNVEF3TVRFeU1qSXpORjh3TUY5UVgxZ3RNakF5TmpBME1qUXhNalUwTWprdWFuQm58YTU5YjI0MDM1M2RiN2JhZjZmOTc3MTU5MDJmMjg4YTU4ZDMwYWZkOTdhMDFlYThkZmNlMWJhNWVkNGQyNmE3Mw&feedId=58083&k=dd4cb4c6057d3d28355af15a2c7f83f13e9ec190",
         sizes: ["9", "10"],
       },
@@ -23058,6 +23377,32 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     ],
   },
   {
+    id: "twofive-guantes-de-portero-twofive-new-york-advance-bleu",
+    brand: "Twofive",
+    model: "Guantes de portero TwoFive New York Advance - Bleu",
+    colour: "Bleu",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 44.0,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47059938267&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ft%2Fw%2Ftwofive-13814-blue-69dcf83b40eec-1.webp&feedId=89032&k=7687daeee6bc0ef2078beac71e257ae6fa52bcc3",
+        sizes: ["Talla 11"],
+      },
+      {
+        store: "SportIsGoodES",
+        price: 44.0,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47059964874&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ft%2Fw%2Ftwofive-13814-blue-69dcf83b40eec-1.webp&feedId=119546&k=7687daeee6bc0ef2078beac71e257ae6fa52bcc3",
+        sizes: ["Talla 11"],
+      },
+    ],
+  },
+  {
     id: "twofive-new-york-advance-naranja",
     brand: "Twofive",
     model: "Guantes de portero Twofive New York Advance - Naranja",
@@ -23068,7 +23413,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 40.04,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44594493922&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44594493913&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001122235-00-P-X-20260424125429.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODI1M3xpbWFnZS9qcGVnfGFEWTFMMmhqTVM4eE16Y3lNRFkyT1RZeE9ESXdOaTl0WldScFlYTmZNVEF3TVRFeU1qSXpOVjh3TUY5UVgxZ3RNakF5TmpBME1qUXhNalUwTWprdWFuQm58MTFiNGZmYTI0NWIzNmU3NTc3ZmIyMGRmM2QxMjMwNGI0ZWZlNTI5ZThjNGQxZWE2NjlkZDI1MjIyOWIxMTNkMg&feedId=58083&k=40600a03ef44078d85a2b0ce721d6d532f20e221",
         sizes: ["9", "10"],
       },
@@ -23102,7 +23447,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 44.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46428424474&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46428424434&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001149022-00-P-X-20261019125034.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODYyM3xpbWFnZS9qcGVnfGFHSm1MMmhpTkM4eE5EQTROak00T1RnMU9ETXpOQzl0WldScFlYTmZNVEF3TVRFME9UQXlNbDh3TUY5UVgxZ3RNakF5TmpFd01Ua3hNalV3TXpRdWFuQm58ZDU1Mjk1NGY1MmFlZDZkZmVjZWE5OTUxYjIzYWMyZTBkMTY1ODk1NWEyZTlkY2JiMTE0ZDk4NDNiYTQwMTk3ZQ&feedId=58083&k=467aa4e26d012caa2fda1cb9155b4356d58fe000",
         sizes: ["8", "9"],
       },
@@ -23136,7 +23481,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 44.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46428424826&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46428424680&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001149048-00-P-X-20261019125034.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODc1MXxpbWFnZS9qcGVnfGFHTTFMMmd4WkM4eE5EQTROalEyTWpRM01qSXlNaTl0WldScFlYTmZNVEF3TVRFME9UQTBPRjh3TUY5UVgxZ3RNakF5TmpFd01Ua3hNalV3TXpRdWFuQm58ZjhjNDQ4MzhlMzQyYzViYzVkZTMzNzUyNWIxOGNjMDNiOGUzMzIwNmYzZmY4ODUwNjk4NzEzNGQxNzI5ZDIzMA&feedId=58083&k=13fdfd6ef714a6e5cae187e1b405db4934855097",
         sizes: ["8", "9", "10", "11"],
       },
@@ -23194,6 +23539,60 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     ],
   },
   {
+    id: "uhlsport-guantes-de-portero-uhlsport-aquasoft-hn-azul",
+    brand: "uhlsport",
+    model: "Gants de gardien Uhlsport Aquasoft HN - Bleu",
+    colour: "Bleu",
+    offers: [
+      {
+        store: "FootStoreFR",
+        price: 80.0,
+        priceMax: 89.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134001-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc",
+        imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101134001_bleu-pacifique-vert-fluo-blanc_1.webp",
+        sizes: ["7.5", "8", "8.5"],
+        sizePrices: [
+          { size: "7.5", price: 86.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134001-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc" },
+          { size: "8", price: 89.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134001-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc" },
+          { size: "8.5", price: 80.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134001-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc" },
+        ],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 64.0,
+        priceMax: 70.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101131401-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc",
+        imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101131401_bleu-pacifique-vert-fluo-blanc_1.webp",
+        sizes: ["7.5", "8"],
+        sizePrices: [
+          { size: "7.5", price: 64.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101131401-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc" },
+          { size: "8", price: 70.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101131401-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc" },
+        ],
+      },
+    ],
+  },
+  {
+    id: "uhlsport-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-noir",
+    brand: "uhlsport",
+    model: "Gants de gardien Uhlsport Comfort Absolutgrip HN - Noir",
+    colour: "Noir",
+    offers: [
+      {
+        store: "FootStoreFR",
+        price: 75.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134901-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-noir",
+        imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101134901_0.webp",
+        sizes: ["7.5"],
+      },
+    ],
+  },
+  {
     id: "uhlsport-guantes-de-portero-aquagrip-hn-uhlsport-azul",
     brand: "uhlsport",
     model: "Guantes de portero Aquagrip HN Uhlsport - Azul",
@@ -23201,7 +23600,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 77.73,
+        price: 78.73,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40632647589&a=3013769&m=65912",
@@ -23210,7 +23609,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 76.58,
+        price: 78.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101133901-gants-de-gardien-aquagrip-hn-uhlsport-bleu-pacifique-vert-fluo-blanc",
@@ -23236,7 +23635,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 16.42,
+        price: 17.42,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37091617816&a=3013769&m=65912",
@@ -23245,7 +23644,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 15.77,
+        price: 17.27,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100096901-gants-de-gardien-de-joueur-uhlsport-nitrofield-noir",
@@ -23271,7 +23670,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 40.99,
+        price: 41.99,
         priceMax: 62.0,
         shipping: 11.99,
         currency: "EUR",
@@ -23281,12 +23680,12 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         sizePrices: [
           { size: "Talla 10", price: 62.0, url: "https://www.awin1.com/pclick.php?p=45047894159&a=3013769&m=65912" },
           { size: "Talla 8.5", price: 62.0, url: "https://www.awin1.com/pclick.php?p=45047894157&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 40.99, url: "https://www.awin1.com/pclick.php?p=45242386043&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 41.99, url: "https://www.awin1.com/pclick.php?p=45242386043&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 41.74,
+        price: 42.74,
         priceMax: 62.0,
         shipping: 11.99,
         currency: "EUR",
@@ -23296,12 +23695,12 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         sizePrices: [
           { size: "Talla 10", price: 62.0, url: "https://www.awin1.com/pclick.php?p=46890073799&a=3013769&m=65906" },
           { size: "Talla 8.5", price: 62.0, url: "https://www.awin1.com/pclick.php?p=46889909213&a=3013769&m=65906" },
-          { size: "Talla 9.5", price: 41.74, url: "https://www.awin1.com/pclick.php?p=46877229255&a=3013769&m=65906" },
+          { size: "Talla 9.5", price: 42.74, url: "https://www.awin1.com/pclick.php?p=46877229255&a=3013769&m=65906" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 40.33,
+        price: 41.83,
         priceMax: 64.0,
         shipping: 7.99,
         currency: "EUR",
@@ -23310,23 +23709,8 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         sizes: ["8.5", "9.5", "10"],
         sizePrices: [
           { size: "8.5", price: 64.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139901-gants-de-gardien-uhlsport-absolutgrip-white-black-red" },
-          { size: "9.5", price: 40.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139901-gants-de-gardien-uhlsport-absolutgrip-white-black-red" },
+          { size: "9.5", price: 41.83, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139901-gants-de-gardien-uhlsport-absolutgrip-white-black-red" },
           { size: "10", price: 64.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139901-gants-de-gardien-uhlsport-absolutgrip-white-black-red" },
-        ],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 41.51,
-        priceMax: 64.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101139901-gants-de-gardien-uhlsport-absolutgrip-white-black-red",
-        imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport-101139901-white-black-red-6a2fbaa8b4b05-1.webp",
-        sizes: ["8.5", "9.5", "10"],
-        sizePrices: [
-          { size: "8.5", price: 64.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101139901-gants-de-gardien-uhlsport-absolutgrip-white-black-red" },
-          { size: "9.5", price: 41.51, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101139901-gants-de-gardien-uhlsport-absolutgrip-white-black-red" },
-          { size: "10", price: 64.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101139901-gants-de-gardien-uhlsport-absolutgrip-white-black-red" },
         ],
       },
       {
@@ -23347,6 +23731,21 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.gigasport.ch%2Fuhlsport-1-768_1024_100-7769533_1.jpg&feedId=51705&k=3ea28968daeb25d8750a96905ca1320c26e948c2",
         sizes: ["5", "6", "7", "8", "9", "10", "11"],
       },
+      {
+        store: "SportIsGoodFR",
+        price: 41.51,
+        priceMax: 64.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101139901-gants-de-gardien-uhlsport-absolutgrip-white-black-red",
+        imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport-101139901-white-black-red-6a2fbaa8b4b05-1.webp",
+        sizes: ["8.5", "9.5", "10"],
+        sizePrices: [
+          { size: "8.5", price: 64.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101139901-gants-de-gardien-uhlsport-absolutgrip-white-black-red" },
+          { size: "9.5", price: 41.51, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101139901-gants-de-gardien-uhlsport-absolutgrip-white-black-red" },
+          { size: "10", price: 64.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101139901-gants-de-gardien-uhlsport-absolutgrip-white-black-red" },
+        ],
+      },
     ],
   },
   {
@@ -23357,7 +23756,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.49,
+        price: 39.49,
         priceMax: 52.0,
         shipping: 11.99,
         currency: "EUR",
@@ -23365,8 +23764,8 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101135101_0.webp&feedId=89032&k=62f068b11a38d94ae193f4356c0c9e1ef7a34681",
         sizes: ["Talla 7.5", "Talla 8", "Talla 8.5"],
         sizePrices: [
-          { size: "Talla 7.5", price: 38.49, url: "https://www.awin1.com/pclick.php?p=37488693087&a=3013769&m=65912" },
-          { size: "Talla 8", price: 38.49, url: "https://www.awin1.com/pclick.php?p=37488693088&a=3013769&m=65912" },
+          { size: "Talla 7.5", price: 39.49, url: "https://www.awin1.com/pclick.php?p=37488693087&a=3013769&m=65912" },
+          { size: "Talla 8", price: 39.49, url: "https://www.awin1.com/pclick.php?p=37488693088&a=3013769&m=65912" },
           { size: "Talla 8.5", price: 52.0, url: "https://www.awin1.com/pclick.php?p=37488693089&a=3013769&m=65912" },
         ],
       },
@@ -23384,13 +23783,13 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 55.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42215937761&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=42242613151&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001068579-00-P-X-20250314165550.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODc1M3xpbWFnZS9qcGVnfGFHUmtMMmhoTVM4eE1qZ3dNak0xT1RVeU5UUXdOaTl0WldScFlYTmZNVEF3TVRBMk9EVTNPVjh3TUY5UVgxZ3RNakF5TlRBek1UUXhOalUxTlRBdWFuQm58YWZlNWYwMjljYTkxZGRkZmZkNWQ4NjgyYWYxYzY5NmY0MmFjMTk1NTA0Y2I5YzQ1ZjYzNGVhZmVmZjRiMWY0ZA&feedId=58083&k=86ed751946d6825a49eb6418698aaf1a305b12cb",
         sizes: ["8", "9", "10", "11"],
       },
       {
         store: "FootStoreFR",
-        price: 37.66,
+        price: 39.16,
         priceMax: 54.0,
         shipping: 7.99,
         currency: "EUR",
@@ -23398,8 +23797,8 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101135101_0.webp",
         sizes: ["7.5", "8", "8.5"],
         sizePrices: [
-          { size: "7.5", price: 37.66, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101135101-gants-de-gardien-uhlsport-absolutgrip-blanc-noir-rouge" },
-          { size: "8", price: 37.66, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101135101-gants-de-gardien-uhlsport-absolutgrip-blanc-noir-rouge" },
+          { size: "7.5", price: 39.16, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101135101-gants-de-gardien-uhlsport-absolutgrip-blanc-noir-rouge" },
+          { size: "8", price: 39.16, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101135101-gants-de-gardien-uhlsport-absolutgrip-blanc-noir-rouge" },
           { size: "8.5", price: 54.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101135101-gants-de-gardien-uhlsport-absolutgrip-blanc-noir-rouge" },
         ],
       },
@@ -23475,7 +23874,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 55.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39265336481&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=39265336456&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000817986-00-P-X-20221006163127.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODMzM3xpbWFnZS9qcGVnfGFEZzFMMmc1WkM4eE1EazJNak16TURZeE5UZ3pPQzl0WldScFlYTmZNVEF3TURneE56azRObDh3TUY5UVgxZ3RNakF5TWpFd01EWXhOak14TWpjdWFuQm58NWQxNjhiNTVlMzY5OGViY2UxZTE1MTNiOWZhZDNjNjRkMDlmZjZhNzQ5ZDgzNWQwOGJmNzRlMDc1N2Y5M2Q2YQ&feedId=58083&k=ce983b6de4adb07cbe2d195692feb234f7425d53",
         sizes: ["8.5", "9.5", "10", "10.5"],
       },
@@ -23489,7 +23888,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 48.3,
+        price: 49.3,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41716515736&a=3013769&m=65912",
@@ -23498,7 +23897,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 47.39,
+        price: 48.89,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134101-gants-de-gardien-uhlsport-aquasoft-bleu-pacifique-vert-fluo-blanc",
@@ -23524,7 +23923,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 74.0,
+        price: 73.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529517135&a=3013769&m=65912",
@@ -23533,10 +23932,10 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 74.0,
+        price: 73.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46890394561&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46889901746&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101131501_bleu-pacifique-vert-fluo-blanc_1.webp&feedId=119546&k=cd213cb3cd1ac73439c8d330798a9a537c51437e",
         sizes: ["Talla 10", "Talla 8"],
       },
@@ -23570,43 +23969,45 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     ],
   },
   {
-    id: "uhlsport-guantes-de-portero-uhlsport-aquasoft-hn-azul",
+    id: "uhlsport-guantes-de-portero-uhlsport-aquasoft-hn-azul-2",
     brand: "uhlsport",
-    model: "Guantes de portero Uhlsport Aquasoft HN - Azul (101131401)",
+    model: "Guantes de portero Uhlsport Aquasoft HN - Azul",
     colour: "Azul",
     offers: [
       {
         store: "FootStoreES",
         price: 62.0,
-        priceMax: 69.0,
+        priceMax: 86.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41104844067&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101131401_bleu-pacifique-vert-fluo-blanc_1.webp&feedId=89032&k=418bc775522c76f9ad1ff9874765f11546ba4086",
-        sizes: ["Talla 7.5", "Talla 8"],
+        sizes: ["Talla 7.5", "Talla 8", "Talla 8.5"],
         sizePrices: [
           { size: "Talla 7.5", price: 62.0, url: "https://www.awin1.com/pclick.php?p=41104844067&a=3013769&m=65912" },
           { size: "Talla 8", price: 69.0, url: "https://www.awin1.com/pclick.php?p=41104844068&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 79.0, url: "https://www.awin1.com/pclick.php?p=41554274493&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
         price: 62.0,
-        priceMax: 69.0,
+        priceMax: 86.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46890080210&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101131401_bleu-pacifique-vert-fluo-blanc_1.webp&feedId=119546&k=418bc775522c76f9ad1ff9874765f11546ba4086",
-        sizes: ["Talla 7.5", "Talla 8"],
+        sizes: ["Talla 7.5", "Talla 8", "Talla 8.5"],
         sizePrices: [
           { size: "Talla 7.5", price: 62.0, url: "https://www.awin1.com/pclick.php?p=46890080210&a=3013769&m=65906" },
           { size: "Talla 8", price: 69.0, url: "https://www.awin1.com/pclick.php?p=46890254154&a=3013769&m=65906" },
+          { size: "Talla 8.5", price: 79.0, url: "https://www.awin1.com/pclick.php?p=46890076740&a=3013769&m=65906" },
         ],
       },
       {
         store: "FootStoreFR",
         price: 64.0,
-        priceMax: 70.0,
+        priceMax: 71.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101131401-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc",
@@ -23614,74 +24015,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         sizes: ["7.5", "8"],
         sizePrices: [
           { size: "7.5", price: 64.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101131401-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc" },
-          { size: "8", price: 70.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101131401-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc" },
-        ],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 64.0,
-        priceMax: 70.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101131401-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc",
-        imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101131401_bleu-pacifique-vert-fluo-blanc_1.webp",
-        sizes: ["7.5", "8"],
-        sizePrices: [
-          { size: "7.5", price: 64.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101131401-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc" },
-          { size: "8", price: 70.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101131401-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc" },
-        ],
-      },
-    ],
-  },
-  {
-    id: "uhlsport-guantes-de-portero-uhlsport-aquasoft-hn-azul-2",
-    brand: "uhlsport",
-    model: "Guantes de portero Uhlsport Aquasoft HN - Azul (101134001)",
-    colour: "Azul",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 79.0,
-        priceMax: 85.0,
-        shipping: 11.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41554274493&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101134001_bleu-pacifique-vert-fluo-blanc_1.webp&feedId=89032&k=6707a1a59c3f9ee98698928377d3178d54314394",
-        sizes: ["Talla 7.5", "Talla 8", "Talla 8.5"],
-        sizePrices: [
-          { size: "Talla 7.5", price: 85.0, url: "https://www.awin1.com/pclick.php?p=41554274491&a=3013769&m=65912" },
-          { size: "Talla 8", price: 82.0, url: "https://www.awin1.com/pclick.php?p=41554274492&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 79.0, url: "https://www.awin1.com/pclick.php?p=41554274493&a=3013769&m=65912" },
-        ],
-      },
-      {
-        store: "SportIsGoodES",
-        price: 79.0,
-        priceMax: 85.0,
-        shipping: 11.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46890076740&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101134001_bleu-pacifique-vert-fluo-blanc_1.webp&feedId=119546&k=6707a1a59c3f9ee98698928377d3178d54314394",
-        sizes: ["Talla 7.5", "Talla 8", "Talla 8.5"],
-        sizePrices: [
-          { size: "Talla 7.5", price: 85.0, url: "https://www.awin1.com/pclick.php?p=46889992756&a=3013769&m=65906" },
-          { size: "Talla 8", price: 82.0, url: "https://www.awin1.com/pclick.php?p=46890337172&a=3013769&m=65906" },
-          { size: "Talla 8.5", price: 79.0, url: "https://www.awin1.com/pclick.php?p=46890076740&a=3013769&m=65906" },
-        ],
-      },
-      {
-        store: "FootStoreFR",
-        price: 80.0,
-        priceMax: 87.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134001-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc",
-        imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101134001_bleu-pacifique-vert-fluo-blanc_1.webp",
-        sizes: ["7.5", "8", "8.5"],
-        sizePrices: [
-          { size: "7.5", price: 86.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134001-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc" },
-          { size: "8", price: 87.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134001-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc" },
-          { size: "8.5", price: 80.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134001-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc" },
+          { size: "8", price: 71.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101131401-gants-de-gardien-uhlsport-aquasoft-hn-bleu-pacifique-vert-fluo-blanc" },
         ],
       },
       {
@@ -23712,7 +24046,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 24.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46272938557&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46272938559&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000963728-00-P-X-20240222140646.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTM0MXxpbWFnZS9qcGVnfGFEY3dMMmhqTlM4eE1UazRPREk0TkRNM05UQTNNQzl0WldScFlYTmZNVEF3TURrMk16Y3lPRjh3TUY5UVgxZ3RNakF5TkRBeU1qSXhOREEyTkRZdWFuQm58ZmQ2NWQyNDM1NGRkNjE2ZjZkNmVmOWRlNWNmYjQ5MmRlMjQ4MGI1OGMwM2I1MDg5ZWFjNzZjODE3MjYwYWNjNA&feedId=58083&k=246f2106f1ab098efd218164730c89e4e2d14700",
         sizes: ["8.5", "9", "9.5", "10", "10.5"],
       },
@@ -23729,9 +24063,9 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 20.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=40154755010&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=40154755012&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000914755-00-P-X-20230915110439.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTMwOHxpbWFnZS9qcGVnfGFHTmhMMmhtWlM4eE1UWXpOVE00TVRZd01ESTROaTl0WldScFlYTmZNVEF3TURreE5EYzFOVjh3TUY5UVgxZ3RNakF5TXpBNU1UVXhNVEEwTXprdWFuQm58YTIyMGUzNzhiZmY2Y2MyZDVjYTQ0MTllOWU4MjJiNGExM2I1MTJkY2IzOGFhZTRiNDZkMmM0M2FlOWU2ODRiZg&feedId=58083&k=25bf012a5ed86166908f06341915f358a8173f98",
-        sizes: ["9", "11"],
+        sizes: ["11"],
       },
     ],
   },
@@ -23743,27 +24077,27 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 43.75,
-        priceMax: 56.26,
+        price: 44.75,
+        priceMax: 57.26,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45356587825&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport-101143001-black-69babd260436a-1.webp&feedId=89032&k=27e3379ab902cf10e4117e700d1cd09c008bb1a9",
         sizes: ["Talla 10", "Talla 10.5", "Talla 7", "Talla 7.5", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
-          { size: "Talla 10", price: 56.26, url: "https://www.awin1.com/pclick.php?p=45018628243&a=3013769&m=65912" },
-          { size: "Talla 10.5", price: 56.26, url: "https://www.awin1.com/pclick.php?p=45371031215&a=3013769&m=65912" },
-          { size: "Talla 7", price: 56.26, url: "https://www.awin1.com/pclick.php?p=44536077544&a=3013769&m=65912" },
-          { size: "Talla 7.5", price: 43.75, url: "https://www.awin1.com/pclick.php?p=45356587825&a=3013769&m=65912" },
-          { size: "Talla 8", price: 56.26, url: "https://www.awin1.com/pclick.php?p=45018628241&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 56.26, url: "https://www.awin1.com/pclick.php?p=44755565202&a=3013769&m=65912" },
-          { size: "Talla 9", price: 56.26, url: "https://www.awin1.com/pclick.php?p=45018628242&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 56.26, url: "https://www.awin1.com/pclick.php?p=45356587826&a=3013769&m=65912" },
+          { size: "Talla 10", price: 57.26, url: "https://www.awin1.com/pclick.php?p=45018628243&a=3013769&m=65912" },
+          { size: "Talla 10.5", price: 57.26, url: "https://www.awin1.com/pclick.php?p=45371031215&a=3013769&m=65912" },
+          { size: "Talla 7", price: 57.26, url: "https://www.awin1.com/pclick.php?p=44536077544&a=3013769&m=65912" },
+          { size: "Talla 7.5", price: 44.75, url: "https://www.awin1.com/pclick.php?p=45356587825&a=3013769&m=65912" },
+          { size: "Talla 8", price: 57.26, url: "https://www.awin1.com/pclick.php?p=45018628241&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 57.26, url: "https://www.awin1.com/pclick.php?p=44755565202&a=3013769&m=65912" },
+          { size: "Talla 9", price: 57.26, url: "https://www.awin1.com/pclick.php?p=45018628242&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 57.26, url: "https://www.awin1.com/pclick.php?p=45356587826&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 44.5,
+        price: 45.5,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877315862&a=3013769&m=65906",
@@ -23772,23 +24106,32 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 43.07,
-        priceMax: 55.28,
+        price: 44.57,
+        priceMax: 56.78,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport-101143001-black-69babd260436a-1.webp",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5"],
         sizePrices: [
-          { size: "7", price: 55.28, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
-          { size: "7.5", price: 43.07, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
-          { size: "8", price: 55.28, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
-          { size: "8.5", price: 55.28, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
-          { size: "9", price: 55.28, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
-          { size: "9.5", price: 55.28, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
-          { size: "10", price: 55.28, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
-          { size: "10.5", price: 55.28, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
+          { size: "7", price: 56.78, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
+          { size: "7.5", price: 44.57, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
+          { size: "8", price: 56.78, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
+          { size: "8.5", price: 56.78, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
+          { size: "9", price: 56.78, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
+          { size: "9.5", price: 56.78, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
+          { size: "10", price: 56.78, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
+          { size: "10.5", price: 56.78, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
         ],
+      },
+      {
+        store: "ForumSport",
+        price: 48.5,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=44546407563&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001116181-00-P-X-20260420135731.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzM2NnxpbWFnZS9qcGVnfGFEWTJMMmhqTmk4eE16Y3dPVFk0TXpVeU16WXhOQzl0WldScFlYTmZNVEF3TVRFeE5qRTRNVjh3TUY5UVgxZ3RNakF5TmpBME1qQXhNelUzTXpFdWFuQm58NDk2ODk2Yzk5MDEwNjRlMDVhZmNhODMyMDdiYmQyYmY5MmQ3MDhhOTI5NzFlNmUzZDgyN2FjMTJlM2IzMmFkYQ&feedId=58083&k=3456027a3102547fd64008aed62b254cba898c01",
+        sizes: ["8", "9", "10", "11"],
       },
       {
         store: "SportIsGoodFR",
@@ -23809,15 +24152,6 @@ const minedGloveProductsChunk4: GloveProduct[] = [
           { size: "10", price: 56.76, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
           { size: "10.5", price: 56.76, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101143001-gants-de-gardien-uhlsport-comfort-absolutgrip-hn-black" },
         ],
-      },
-      {
-        store: "ForumSport",
-        price: 48.5,
-        shipping: 3.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44546407563&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001116181-00-P-X-20260420135731.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzM2NnxpbWFnZS9qcGVnfGFEWTJMMmhqTmk4eE16Y3dPVFk0TXpVeU16WXhOQzl0WldScFlYTmZNVEF3TVRFeE5qRTRNVjh3TUY5UVgxZ3RNakF5TmpBME1qQXhNelUzTXpFdWFuQm58NDk2ODk2Yzk5MDEwNjRlMDVhZmNhODMyMDdiYmQyYmY5MmQ3MDhhOTI5NzFlNmUzZDgyN2FjMTJlM2IzMmFkYQ&feedId=58083&k=3456027a3102547fd64008aed62b254cba898c01",
-        sizes: ["8", "9", "10", "11"],
       },
     ],
   },
@@ -23846,7 +24180,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 52.8,
+        price: 53.8,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46309364444&a=3013769&m=65912",
@@ -23855,7 +24189,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 51.85,
+        price: 53.35,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101143101-gants-de-gardien-uhlsport-comfort-absolutgrip-black",
@@ -23884,7 +24218,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         price: 19.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45237587469&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45237587468&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001116180-00-P-X-20260706140715.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTkyNXxpbWFnZS9qcGVnfGFEQXlMMmd4TVM4eE16ZzNOVEF6TVRNME16RXpOQzl0WldScFlYTmZNVEF3TVRFeE5qRTRNRjh3TUY5UVgxZ3RNakF5TmpBM01EWXhOREEzTVRVdWFuQm58MjY1NDA1ZWUzOWFlMGI0MzcwOWRkZGU5Y2ExZGZkYzRhMWM3NmUwNmExNWNjMjhjNzQxMmViOWE0YzAyOGQxNg&feedId=58083&k=c7804a4e99000e425ab5825c32af10e1303ddef5",
         sizes: ["8", "9", "10", "11"],
       },
@@ -23898,7 +24232,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 59.75,
+        price: 60.75,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43383153749&a=3013769&m=65912",
@@ -23907,7 +24241,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 58.74,
+        price: 60.24,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138701-gants-de-gardien-uhlsport-fm-marine-pacific-blau-weiss",
@@ -23951,7 +24285,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 119.0,
+        price: 116.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101137601-gants-de-gardien-uhlsport-fm-cybertec-flex-hn-blanc-cyber-bleu-noir",
@@ -23977,31 +24311,31 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.4,
-        priceMax: 28.68,
+        price: 26.4,
+        priceMax: 29.68,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529973925&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101138201_blanc-cyber-bleu-noir_1.webp&feedId=89032&k=010e3ad5ffde113cc17bdabf43c31aa3776385fb",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 4", "Talla 4.5", "Talla 5.5", "Talla 6.5", "Talla 7.5", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
-          { size: "Talla 10", price: 28.68, url: "https://www.awin1.com/pclick.php?p=42529973930&a=3013769&m=65912" },
-          { size: "Talla 10.5", price: 28.68, url: "https://www.awin1.com/pclick.php?p=42529973931&a=3013769&m=65912" },
-          { size: "Talla 11", price: 28.68, url: "https://www.awin1.com/pclick.php?p=42529973932&a=3013769&m=65912" },
-          { size: "Talla 4", price: 26.23, url: "https://www.awin1.com/pclick.php?p=42529973918&a=3013769&m=65912" },
-          { size: "Talla 4.5", price: 26.23, url: "https://www.awin1.com/pclick.php?p=42529973919&a=3013769&m=65912" },
-          { size: "Talla 5.5", price: 26.23, url: "https://www.awin1.com/pclick.php?p=42529973921&a=3013769&m=65912" },
-          { size: "Talla 6.5", price: 26.23, url: "https://www.awin1.com/pclick.php?p=42529973923&a=3013769&m=65912" },
-          { size: "Talla 7.5", price: 25.4, url: "https://www.awin1.com/pclick.php?p=42529973925&a=3013769&m=65912" },
-          { size: "Talla 8", price: 26.23, url: "https://www.awin1.com/pclick.php?p=42529973926&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 28.68, url: "https://www.awin1.com/pclick.php?p=42529973927&a=3013769&m=65912" },
-          { size: "Talla 9", price: 28.68, url: "https://www.awin1.com/pclick.php?p=42529973928&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 28.68, url: "https://www.awin1.com/pclick.php?p=42529973929&a=3013769&m=65912" },
+          { size: "Talla 10", price: 29.68, url: "https://www.awin1.com/pclick.php?p=42529973930&a=3013769&m=65912" },
+          { size: "Talla 10.5", price: 29.68, url: "https://www.awin1.com/pclick.php?p=42529973931&a=3013769&m=65912" },
+          { size: "Talla 11", price: 29.68, url: "https://www.awin1.com/pclick.php?p=42529973932&a=3013769&m=65912" },
+          { size: "Talla 4", price: 27.23, url: "https://www.awin1.com/pclick.php?p=42529973918&a=3013769&m=65912" },
+          { size: "Talla 4.5", price: 27.23, url: "https://www.awin1.com/pclick.php?p=42529973919&a=3013769&m=65912" },
+          { size: "Talla 5.5", price: 27.23, url: "https://www.awin1.com/pclick.php?p=42529973921&a=3013769&m=65912" },
+          { size: "Talla 6.5", price: 27.23, url: "https://www.awin1.com/pclick.php?p=42529973923&a=3013769&m=65912" },
+          { size: "Talla 7.5", price: 26.4, url: "https://www.awin1.com/pclick.php?p=42529973925&a=3013769&m=65912" },
+          { size: "Talla 8", price: 27.23, url: "https://www.awin1.com/pclick.php?p=42529973926&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 29.68, url: "https://www.awin1.com/pclick.php?p=42529973927&a=3013769&m=65912" },
+          { size: "Talla 9", price: 29.68, url: "https://www.awin1.com/pclick.php?p=42529973928&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 29.68, url: "https://www.awin1.com/pclick.php?p=42529973929&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 27.17,
+        price: 28.17,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47011480769&a=3013769&m=65906",
@@ -24010,27 +24344,36 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.71,
-        priceMax: 27.93,
+        price: 26.21,
+        priceMax: 29.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir",
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101138201_blanc-cyber-bleu-noir_1.webp",
         sizes: ["4", "4.5", "5.5", "6.5", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
         sizePrices: [
-          { size: "4", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
-          { size: "4.5", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
-          { size: "5.5", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
-          { size: "6.5", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
-          { size: "7.5", price: 24.71, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
-          { size: "8", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
-          { size: "8.5", price: 27.93, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
-          { size: "9", price: 27.93, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
-          { size: "9.5", price: 27.93, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
-          { size: "10", price: 27.93, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
-          { size: "10.5", price: 27.93, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
-          { size: "11", price: 27.93, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
+          { size: "4", price: 27.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
+          { size: "4.5", price: 27.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
+          { size: "5.5", price: 27.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
+          { size: "6.5", price: 27.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
+          { size: "7.5", price: 26.21, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
+          { size: "8", price: 27.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
+          { size: "8.5", price: 29.43, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
+          { size: "9", price: 29.43, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
+          { size: "9.5", price: 29.43, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
+          { size: "10", price: 29.43, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
+          { size: "10.5", price: 29.43, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
+          { size: "11", price: 29.43, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
         ],
+      },
+      {
+        store: "ForumSport",
+        price: 33.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45854597515&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001068587-00-P-X-20250827104513.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODI5OXxpbWFnZS9qcGVnfGFHTTNMMmcxWmk4eE16RTBNakUxT1RJNU5EUTVOQzl0WldScFlYTmZNVEF3TVRBMk9EVTROMTh3TUY5UVgxZ3RNakF5TlRBNE1qY3hNRFExTVRNdWFuQm58MjAwNTMyZjYxZWExNGIyN2YzZTk4YTE5Y2I3ZmY2N2U4OTBmY2MwNWJmODE3MTVhMTAzYTU0YWY4NjZjODRhMQ&feedId=58083&k=62c15fb89f1e76b21cf2b72055230fe8d597d145",
+        sizes: ["9", "10", "11"],
       },
       {
         store: "SportIsGoodFR",
@@ -24056,15 +24399,6 @@ const minedGloveProductsChunk4: GloveProduct[] = [
           { size: "11", price: 29.4, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101138201-gants-de-gardien-uhlsport-fm-cybertec-soft-flex-frame-blanc-cyber-bleu-noir" },
         ],
       },
-      {
-        store: "ForumSport",
-        price: 33.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45854597512&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001068587-00-P-X-20250827104513.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODI5OXxpbWFnZS9qcGVnfGFHTTNMMmcxWmk4eE16RTBNakUxT1RJNU5EUTVOQzl0WldScFlYTmZNVEF3TVRBMk9EVTROMTh3TUY5UVgxZ3RNakF5TlRBNE1qY3hNRFExTVRNdWFuQm58MjAwNTMyZjYxZWExNGIyN2YzZTk4YTE5Y2I3ZmY2N2U4OTBmY2MwNWJmODE3MTVhMTAzYTU0YWY4NjZjODRhMQ&feedId=58083&k=62c15fb89f1e76b21cf2b72055230fe8d597d145",
-        sizes: ["9", "10", "11"],
-      },
     ],
   },
   {
@@ -24075,28 +24409,28 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.63,
-        priceMax: 21.32,
+        price: 21.63,
+        priceMax: 22.32,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41670116764&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport-101138301-6b070aacebec3-1.webp&feedId=89032&k=c74491d1d8480be3ece509cbc4abc2cac0cde191",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 4", "Talla 4.5", "Talla 5.5", "Talla 6.5", "Talla 7.5", "Talla 8.5"],
         sizePrices: [
-          { size: "Talla 10", price: 21.32, url: "https://www.awin1.com/pclick.php?p=41670116767&a=3013769&m=65912" },
-          { size: "Talla 10.5", price: 21.32, url: "https://www.awin1.com/pclick.php?p=41670116768&a=3013769&m=65912" },
-          { size: "Talla 11", price: 21.32, url: "https://www.awin1.com/pclick.php?p=41670116769&a=3013769&m=65912" },
-          { size: "Talla 4", price: 21.32, url: "https://www.awin1.com/pclick.php?p=42529973933&a=3013769&m=65912" },
-          { size: "Talla 4.5", price: 21.32, url: "https://www.awin1.com/pclick.php?p=42529973934&a=3013769&m=65912" },
-          { size: "Talla 5.5", price: 21.32, url: "https://www.awin1.com/pclick.php?p=42529973936&a=3013769&m=65912" },
-          { size: "Talla 6.5", price: 21.32, url: "https://www.awin1.com/pclick.php?p=42529973938&a=3013769&m=65912" },
-          { size: "Talla 7.5", price: 21.32, url: "https://www.awin1.com/pclick.php?p=41670116762&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 20.63, url: "https://www.awin1.com/pclick.php?p=41670116764&a=3013769&m=65912" },
+          { size: "Talla 10", price: 22.32, url: "https://www.awin1.com/pclick.php?p=41670116767&a=3013769&m=65912" },
+          { size: "Talla 10.5", price: 22.32, url: "https://www.awin1.com/pclick.php?p=41670116768&a=3013769&m=65912" },
+          { size: "Talla 11", price: 22.32, url: "https://www.awin1.com/pclick.php?p=41670116769&a=3013769&m=65912" },
+          { size: "Talla 4", price: 22.32, url: "https://www.awin1.com/pclick.php?p=42529973933&a=3013769&m=65912" },
+          { size: "Talla 4.5", price: 22.32, url: "https://www.awin1.com/pclick.php?p=42529973934&a=3013769&m=65912" },
+          { size: "Talla 5.5", price: 22.32, url: "https://www.awin1.com/pclick.php?p=42529973936&a=3013769&m=65912" },
+          { size: "Talla 6.5", price: 22.32, url: "https://www.awin1.com/pclick.php?p=42529973938&a=3013769&m=65912" },
+          { size: "Talla 7.5", price: 22.32, url: "https://www.awin1.com/pclick.php?p=41670116762&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 21.63, url: "https://www.awin1.com/pclick.php?p=41670116764&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 22.27,
+        price: 23.27,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46878163193&a=3013769&m=65906",
@@ -24105,23 +24439,23 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.97,
-        priceMax: 20.63,
+        price: 21.47,
+        priceMax: 22.13,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir",
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport-101138301-6b070aacebec3-1.webp",
         sizes: ["4", "4.5", "5.5", "6.5", "7.5", "8.5", "10", "10.5", "11"],
         sizePrices: [
-          { size: "4", price: 20.63, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
-          { size: "4.5", price: 20.63, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
-          { size: "5.5", price: 20.63, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
-          { size: "6.5", price: 20.63, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
-          { size: "7.5", price: 20.63, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
-          { size: "8.5", price: 19.97, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
-          { size: "10", price: 20.63, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
-          { size: "10.5", price: 20.63, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
-          { size: "11", price: 20.63, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
+          { size: "4", price: 22.13, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
+          { size: "4.5", price: 22.13, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
+          { size: "5.5", price: 22.13, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
+          { size: "6.5", price: 22.13, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
+          { size: "7.5", price: 22.13, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
+          { size: "8.5", price: 21.47, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
+          { size: "10", price: 22.13, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
+          { size: "10.5", price: 22.13, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
+          { size: "11", price: 22.13, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138301-gants-de-gardien-uhlsport-fm-cybertec-soft-pro-blanc-cyber-bleu-noir" },
         ],
       },
       {
@@ -24155,7 +24489,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 13.96,
+        price: 14.96,
         priceMax: 20.0,
         shipping: 11.99,
         currency: "EUR",
@@ -24163,19 +24497,19 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101138401_blanc-cyber-bleu-noir_1.webp&feedId=89032&k=4ea9d9d8358593ee4c7ff5d0931f28e4c837fe66",
         sizes: ["Talla 10", "Talla 11", "Talla 2", "Talla 2.5", "Talla 3", "Talla 3.5", "Talla 4", "Talla 4.5", "Talla 5", "Talla 5.5", "Talla 7.5", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 13.96, url: "https://www.awin1.com/pclick.php?p=41773059777&a=3013769&m=65912" },
-          { size: "Talla 11", price: 13.96, url: "https://www.awin1.com/pclick.php?p=41773059778&a=3013769&m=65912" },
-          { size: "Talla 2", price: 13.96, url: "https://www.awin1.com/pclick.php?p=41773059763&a=3013769&m=65912" },
-          { size: "Talla 2.5", price: 13.96, url: "https://www.awin1.com/pclick.php?p=41773059764&a=3013769&m=65912" },
-          { size: "Talla 3", price: 13.96, url: "https://www.awin1.com/pclick.php?p=41773059765&a=3013769&m=65912" },
-          { size: "Talla 3.5", price: 13.96, url: "https://www.awin1.com/pclick.php?p=41773059766&a=3013769&m=65912" },
-          { size: "Talla 4", price: 13.96, url: "https://www.awin1.com/pclick.php?p=41773059767&a=3013769&m=65912" },
-          { size: "Talla 4.5", price: 13.96, url: "https://www.awin1.com/pclick.php?p=41773059768&a=3013769&m=65912" },
-          { size: "Talla 5", price: 13.96, url: "https://www.awin1.com/pclick.php?p=41773059769&a=3013769&m=65912" },
+          { size: "Talla 10", price: 14.96, url: "https://www.awin1.com/pclick.php?p=41773059777&a=3013769&m=65912" },
+          { size: "Talla 11", price: 14.96, url: "https://www.awin1.com/pclick.php?p=41773059778&a=3013769&m=65912" },
+          { size: "Talla 2", price: 14.96, url: "https://www.awin1.com/pclick.php?p=41773059763&a=3013769&m=65912" },
+          { size: "Talla 2.5", price: 14.96, url: "https://www.awin1.com/pclick.php?p=41773059764&a=3013769&m=65912" },
+          { size: "Talla 3", price: 14.96, url: "https://www.awin1.com/pclick.php?p=41773059765&a=3013769&m=65912" },
+          { size: "Talla 3.5", price: 14.96, url: "https://www.awin1.com/pclick.php?p=41773059766&a=3013769&m=65912" },
+          { size: "Talla 4", price: 14.96, url: "https://www.awin1.com/pclick.php?p=41773059767&a=3013769&m=65912" },
+          { size: "Talla 4.5", price: 14.96, url: "https://www.awin1.com/pclick.php?p=41773059768&a=3013769&m=65912" },
+          { size: "Talla 5", price: 14.96, url: "https://www.awin1.com/pclick.php?p=41773059769&a=3013769&m=65912" },
           { size: "Talla 5.5", price: 20.0, url: "https://www.awin1.com/pclick.php?p=41773059770&a=3013769&m=65912" },
-          { size: "Talla 7.5", price: 13.96, url: "https://www.awin1.com/pclick.php?p=41773059774&a=3013769&m=65912" },
-          { size: "Talla 8", price: 13.96, url: "https://www.awin1.com/pclick.php?p=46339473841&a=3013769&m=65912" },
-          { size: "Talla 9", price: 13.96, url: "https://www.awin1.com/pclick.php?p=41773059776&a=3013769&m=65912" },
+          { size: "Talla 7.5", price: 14.96, url: "https://www.awin1.com/pclick.php?p=41773059774&a=3013769&m=65912" },
+          { size: "Talla 8", price: 14.96, url: "https://www.awin1.com/pclick.php?p=46339473841&a=3013769&m=65912" },
+          { size: "Talla 9", price: 14.96, url: "https://www.awin1.com/pclick.php?p=41773059776&a=3013769&m=65912" },
         ],
       },
       {
@@ -24189,27 +24523,27 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 13.33,
-        priceMax: 22.0,
+        price: 14.83,
+        priceMax: 21.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir",
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101138401_blanc-cyber-bleu-noir_1.webp",
         sizes: ["2", "2.5", "3", "3.5", "4", "4.5", "5", "5.5", "7.5", "8", "9", "10", "11"],
         sizePrices: [
-          { size: "2", price: 13.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
-          { size: "2.5", price: 13.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
-          { size: "3", price: 13.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
-          { size: "3.5", price: 13.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
-          { size: "4", price: 13.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
-          { size: "4.5", price: 13.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
-          { size: "5", price: 13.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
-          { size: "5.5", price: 22.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
-          { size: "7.5", price: 13.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
-          { size: "8", price: 13.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
-          { size: "9", price: 13.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
-          { size: "10", price: 13.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
-          { size: "11", price: 13.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
+          { size: "2", price: 14.83, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
+          { size: "2.5", price: 14.83, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
+          { size: "3", price: 14.83, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
+          { size: "3.5", price: 14.83, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
+          { size: "4", price: 14.83, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
+          { size: "4.5", price: 14.83, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
+          { size: "5", price: 14.83, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
+          { size: "5.5", price: 21.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
+          { size: "7.5", price: 14.83, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
+          { size: "8", price: 14.83, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
+          { size: "9", price: 14.83, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
+          { size: "10", price: 14.83, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
+          { size: "11", price: 14.83, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138401-gants-de-gardien-uhlsport-fm-cybertec-starter-soft-blanc-cyber-bleu-noir" },
         ],
       },
       {
@@ -24247,7 +24581,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 77.73,
+        price: 78.73,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41877230965&a=3013769&m=65912",
@@ -24256,7 +24590,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 76.58,
+        price: 78.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101137401-gants-de-gardien-uhlsport-fm-cybertec-supergrip-finger-blanc-cyber-bleu-noir",
@@ -24282,11 +24616,11 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 39.0,
+        price: 36.0,
         priceMax: 60.0,
         shipping: 11.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42529973939&a=3013769&m=65912",
+        url: "https://www.awin1.com/pclick.php?p=41670116792&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport-101138101-6b058b20c7f71-1.webp&feedId=89032&k=920b937fd81ded5ead6c65df4ef142080da69506",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 6.5", "Talla 7", "Talla 7.5", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
@@ -24298,13 +24632,13 @@ const minedGloveProductsChunk4: GloveProduct[] = [
           { size: "Talla 7.5", price: 39.0, url: "https://www.awin1.com/pclick.php?p=41670116789&a=3013769&m=65912" },
           { size: "Talla 8", price: 39.0, url: "https://www.awin1.com/pclick.php?p=41670116790&a=3013769&m=65912" },
           { size: "Talla 8.5", price: 39.0, url: "https://www.awin1.com/pclick.php?p=41670116791&a=3013769&m=65912" },
-          { size: "Talla 9", price: 39.0, url: "https://www.awin1.com/pclick.php?p=41670116792&a=3013769&m=65912" },
+          { size: "Talla 9", price: 36.0, url: "https://www.awin1.com/pclick.php?p=41670116792&a=3013769&m=65912" },
           { size: "Talla 9.5", price: 39.0, url: "https://www.awin1.com/pclick.php?p=41670116793&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 39.0,
+        price: 36.0,
         priceMax: 60.0,
         shipping: 11.99,
         currency: "EUR",
@@ -24313,12 +24647,12 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         sizes: ["Talla 7", "Talla 9"],
         sizePrices: [
           { size: "Talla 7", price: 60.0, url: "https://www.awin1.com/pclick.php?p=46890443695&a=3013769&m=65906" },
-          { size: "Talla 9", price: 39.0, url: "https://www.awin1.com/pclick.php?p=46877595629&a=3013769&m=65906" },
+          { size: "Talla 9", price: 36.0, url: "https://www.awin1.com/pclick.php?p=46877595629&a=3013769&m=65906" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 39.0,
+        price: 36.0,
         priceMax: 60.0,
         shipping: 7.99,
         currency: "EUR",
@@ -24331,7 +24665,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
           { size: "7.5", price: 39.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138101-gants-de-gardien-uhlsport-fm-cybertec-supersoft-blanc-cyber-bleu-noir" },
           { size: "8", price: 39.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138101-gants-de-gardien-uhlsport-fm-cybertec-supersoft-blanc-cyber-bleu-noir" },
           { size: "8.5", price: 39.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138101-gants-de-gardien-uhlsport-fm-cybertec-supersoft-blanc-cyber-bleu-noir" },
-          { size: "9", price: 39.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138101-gants-de-gardien-uhlsport-fm-cybertec-supersoft-blanc-cyber-bleu-noir" },
+          { size: "9", price: 36.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138101-gants-de-gardien-uhlsport-fm-cybertec-supersoft-blanc-cyber-bleu-noir" },
           { size: "9.5", price: 39.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138101-gants-de-gardien-uhlsport-fm-cybertec-supersoft-blanc-cyber-bleu-noir" },
           { size: "10", price: 39.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138101-gants-de-gardien-uhlsport-fm-cybertec-supersoft-blanc-cyber-bleu-noir" },
           { size: "10.5", price: 39.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138101-gants-de-gardien-uhlsport-fm-cybertec-supersoft-blanc-cyber-bleu-noir" },
@@ -24446,21 +24780,21 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 83.94,
-        priceMax: 87.54,
+        price: 84.94,
+        priceMax: 88.54,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41747473634&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F1%2F0%2F101137201.webp&feedId=89032&k=54f1df359641d05f926d7a9465e8f4bddc3ea3ef",
         sizes: ["Talla 12", "Talla 7"],
         sizePrices: [
-          { size: "Talla 12", price: 83.94, url: "https://www.awin1.com/pclick.php?p=41747473634&a=3013769&m=65912" },
-          { size: "Talla 7", price: 87.54, url: "https://www.awin1.com/pclick.php?p=41747473629&a=3013769&m=65912" },
+          { size: "Talla 12", price: 84.94, url: "https://www.awin1.com/pclick.php?p=41747473634&a=3013769&m=65912" },
+          { size: "Talla 7", price: 88.54, url: "https://www.awin1.com/pclick.php?p=41747473629&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 84.85,
+        price: 85.85,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877268082&a=3013769&m=65906",
@@ -24469,16 +24803,16 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 82.77,
-        priceMax: 86.31,
+        price: 84.27,
+        priceMax: 87.81,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101137201-gants-de-gardien-uhlsport-fm-cybertec-ultragrip-blanc-cyber-bleu-noir",
         imageUrl: "https://cdn.blazimg.com/1800/product/1/0/101137201.webp",
         sizes: ["7", "12"],
         sizePrices: [
-          { size: "7", price: 86.31, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101137201-gants-de-gardien-uhlsport-fm-cybertec-ultragrip-blanc-cyber-bleu-noir" },
-          { size: "12", price: 82.77, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101137201-gants-de-gardien-uhlsport-fm-cybertec-ultragrip-blanc-cyber-bleu-noir" },
+          { size: "7", price: 87.81, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101137201-gants-de-gardien-uhlsport-fm-cybertec-ultragrip-blanc-cyber-bleu-noir" },
+          { size: "12", price: 84.27, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101137201-gants-de-gardien-uhlsport-fm-cybertec-ultragrip-blanc-cyber-bleu-noir" },
         ],
       },
       {
@@ -24505,7 +24839,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 115.34,
+        price: 116.34,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46422337673&a=3013769&m=65912",
@@ -24514,7 +24848,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 113.87,
+        price: 115.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139501-gants-de-gardien-uhlsport-fm-supergrip-flex-black-fluo-yellow",
@@ -24540,7 +24874,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 108.39,
+        price: 109.39,
         priceMax: 150.0,
         shipping: 11.99,
         currency: "EUR",
@@ -24549,8 +24883,8 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         sizes: ["Talla 10.5", "Talla 12", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
           { size: "Talla 10.5", price: 150.0, url: "https://www.awin1.com/pclick.php?p=46956705889&a=3013769&m=65912" },
-          { size: "Talla 12", price: 108.39, url: "https://www.awin1.com/pclick.php?p=45971960037&a=3013769&m=65912" },
-          { size: "Talla 8", price: 136.0, url: "https://www.awin1.com/pclick.php?p=44086762588&a=3013769&m=65912" },
+          { size: "Talla 12", price: 109.39, url: "https://www.awin1.com/pclick.php?p=45971960037&a=3013769&m=65912" },
+          { size: "Talla 8", price: 150.0, url: "https://www.awin1.com/pclick.php?p=44086762588&a=3013769&m=65912" },
           { size: "Talla 8.5", price: 150.0, url: "https://www.awin1.com/pclick.php?p=46779434994&a=3013769&m=65912" },
           { size: "Talla 9", price: 150.0, url: "https://www.awin1.com/pclick.php?p=46956705887&a=3013769&m=65912" },
           { size: "Talla 9.5", price: 150.0, url: "https://www.awin1.com/pclick.php?p=46956705888&a=3013769&m=65912" },
@@ -24558,24 +24892,16 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 136.0,
-        priceMax: 150.0,
+        price: 150.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46963631940&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101138501_bleu-marine-bleu-pacifique-blanc_1.webp&feedId=119546&k=0154c185603d7731956f5f563d6c05ae99a54712",
         sizes: ["Talla 10.5", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
-        sizePrices: [
-          { size: "Talla 10.5", price: 150.0, url: "https://www.awin1.com/pclick.php?p=46963608766&a=3013769&m=65906" },
-          { size: "Talla 8", price: 136.0, url: "https://www.awin1.com/pclick.php?p=46963631940&a=3013769&m=65906" },
-          { size: "Talla 8.5", price: 150.0, url: "https://www.awin1.com/pclick.php?p=46963653899&a=3013769&m=65906" },
-          { size: "Talla 9", price: 150.0, url: "https://www.awin1.com/pclick.php?p=46963688826&a=3013769&m=65906" },
-          { size: "Talla 9.5", price: 150.0, url: "https://www.awin1.com/pclick.php?p=46963697502&a=3013769&m=65906" },
-        ],
       },
       {
         store: "FootStoreFR",
-        price: 106.98,
+        price: 108.48,
         priceMax: 150.0,
         shipping: 7.99,
         currency: "EUR",
@@ -24583,12 +24909,12 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101138501_bleu-marine-bleu-pacifique-blanc_1.webp",
         sizes: ["8", "8.5", "9", "9.5", "10.5", "12"],
         sizePrices: [
-          { size: "8", price: 137.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138501-gants-de-gardien-uhlsport-fm-uhlsport-aquagrip-hn-bleu-marine-bleu-pacifique-blanc" },
+          { size: "8", price: 150.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138501-gants-de-gardien-uhlsport-fm-uhlsport-aquagrip-hn-bleu-marine-bleu-pacifique-blanc" },
           { size: "8.5", price: 150.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138501-gants-de-gardien-uhlsport-fm-uhlsport-aquagrip-hn-bleu-marine-bleu-pacifique-blanc" },
           { size: "9", price: 150.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138501-gants-de-gardien-uhlsport-fm-uhlsport-aquagrip-hn-bleu-marine-bleu-pacifique-blanc" },
           { size: "9.5", price: 150.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138501-gants-de-gardien-uhlsport-fm-uhlsport-aquagrip-hn-bleu-marine-bleu-pacifique-blanc" },
           { size: "10.5", price: 150.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138501-gants-de-gardien-uhlsport-fm-uhlsport-aquagrip-hn-bleu-marine-bleu-pacifique-blanc" },
-          { size: "12", price: 106.98, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138501-gants-de-gardien-uhlsport-fm-uhlsport-aquagrip-hn-bleu-marine-bleu-pacifique-blanc" },
+          { size: "12", price: 108.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138501-gants-de-gardien-uhlsport-fm-uhlsport-aquagrip-hn-bleu-marine-bleu-pacifique-blanc" },
         ],
       },
       {
@@ -24619,7 +24945,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 66.7,
+        price: 67.7,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43970802577&a=3013769&m=65912",
@@ -24628,7 +24954,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 65.63,
+        price: 67.13,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138601-gants-de-gardien-uhlsport-fm-uhlsport-aquasoft-hn-bleu-marine-bleu-pacifique-blanc",
@@ -24654,52 +24980,52 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 23.77,
-        priceMax: 26.23,
+        price: 24.77,
+        priceMax: 27.23,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41670116831&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101138901_noir-orange-fluo_1.webp&feedId=89032&k=335b9bdfdb7280bce7103a8501f7487c830807b3",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 5", "Talla 5.5", "Talla 6", "Talla 6.5", "Talla 7", "Talla 7.5", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
-          { size: "Talla 10", price: 26.23, url: "https://www.awin1.com/pclick.php?p=42313338014&a=3013769&m=65912" },
-          { size: "Talla 10.5", price: 26.23, url: "https://www.awin1.com/pclick.php?p=42313338015&a=3013769&m=65912" },
-          { size: "Talla 11", price: 26.23, url: "https://www.awin1.com/pclick.php?p=42313338016&a=3013769&m=65912" },
-          { size: "Talla 5", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41670116831&a=3013769&m=65912" },
-          { size: "Talla 5.5", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41670116832&a=3013769&m=65912" },
-          { size: "Talla 6", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41670116833&a=3013769&m=65912" },
-          { size: "Talla 6.5", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41670116834&a=3013769&m=65912" },
-          { size: "Talla 7", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41670116835&a=3013769&m=65912" },
-          { size: "Talla 7.5", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41670116836&a=3013769&m=65912" },
-          { size: "Talla 8", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41670116837&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 26.23, url: "https://www.awin1.com/pclick.php?p=42313338011&a=3013769&m=65912" },
-          { size: "Talla 9", price: 26.23, url: "https://www.awin1.com/pclick.php?p=42313338012&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 26.23, url: "https://www.awin1.com/pclick.php?p=42313338013&a=3013769&m=65912" },
+          { size: "Talla 10", price: 27.23, url: "https://www.awin1.com/pclick.php?p=42313338014&a=3013769&m=65912" },
+          { size: "Talla 10.5", price: 27.23, url: "https://www.awin1.com/pclick.php?p=42313338015&a=3013769&m=65912" },
+          { size: "Talla 11", price: 27.23, url: "https://www.awin1.com/pclick.php?p=42313338016&a=3013769&m=65912" },
+          { size: "Talla 5", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41670116831&a=3013769&m=65912" },
+          { size: "Talla 5.5", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41670116832&a=3013769&m=65912" },
+          { size: "Talla 6", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41670116833&a=3013769&m=65912" },
+          { size: "Talla 6.5", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41670116834&a=3013769&m=65912" },
+          { size: "Talla 7", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41670116835&a=3013769&m=65912" },
+          { size: "Talla 7.5", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41670116836&a=3013769&m=65912" },
+          { size: "Talla 8", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41670116837&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 27.23, url: "https://www.awin1.com/pclick.php?p=42313338011&a=3013769&m=65912" },
+          { size: "Talla 9", price: 27.23, url: "https://www.awin1.com/pclick.php?p=42313338012&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 27.23, url: "https://www.awin1.com/pclick.php?p=42313338013&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 23.06,
-        priceMax: 25.5,
+        price: 24.56,
+        priceMax: 27.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo",
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101138901_noir-orange-fluo_1.webp",
         sizes: ["5", "5.5", "6", "6.5", "7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
         sizePrices: [
-          { size: "5", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
-          { size: "5.5", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
-          { size: "6", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
-          { size: "6.5", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
-          { size: "7", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
-          { size: "7.5", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
-          { size: "8", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
-          { size: "8.5", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
-          { size: "9", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
-          { size: "9.5", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
-          { size: "10", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
-          { size: "10.5", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
-          { size: "11", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
+          { size: "5", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
+          { size: "5.5", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
+          { size: "6", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
+          { size: "6.5", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
+          { size: "7", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
+          { size: "7.5", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
+          { size: "8", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
+          { size: "8.5", price: 27.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
+          { size: "9", price: 27.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
+          { size: "9.5", price: 27.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
+          { size: "10", price: 27.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
+          { size: "10.5", price: 27.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
+          { size: "11", price: 27.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
         ],
       },
       {
@@ -24737,7 +25063,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 23.02,
+        price: 24.02,
         priceMax: 40.0,
         shipping: 11.99,
         currency: "EUR",
@@ -24745,24 +25071,24 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101139001_noir-orange-fluo_1.webp&feedId=89032&k=6854ff9c9b75b1c21a943f46185cfb63e32aee29",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 5", "Talla 5.5", "Talla 6", "Talla 6.5", "Talla 7", "Talla 7.5", "Talla 8", "Talla 8.5", "Talla 9", "Talla 9.5"],
         sizePrices: [
-          { size: "Talla 10", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41670116829&a=3013769&m=65912" },
-          { size: "Talla 10.5", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41670116830&a=3013769&m=65912" },
-          { size: "Talla 11", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41740155785&a=3013769&m=65912" },
-          { size: "Talla 5", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41740155781&a=3013769&m=65912" },
-          { size: "Talla 5.5", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41740155782&a=3013769&m=65912" },
-          { size: "Talla 6", price: 23.02, url: "https://www.awin1.com/pclick.php?p=41740155783&a=3013769&m=65912" },
+          { size: "Talla 10", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41670116829&a=3013769&m=65912" },
+          { size: "Talla 10.5", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41670116830&a=3013769&m=65912" },
+          { size: "Talla 11", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41740155785&a=3013769&m=65912" },
+          { size: "Talla 5", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41740155781&a=3013769&m=65912" },
+          { size: "Talla 5.5", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41740155782&a=3013769&m=65912" },
+          { size: "Talla 6", price: 24.02, url: "https://www.awin1.com/pclick.php?p=41740155783&a=3013769&m=65912" },
           { size: "Talla 6.5", price: 40.0, url: "https://www.awin1.com/pclick.php?p=41740155784&a=3013769&m=65912" },
-          { size: "Talla 7", price: 23.77, url: "https://www.awin1.com/pclick.php?p=43970800962&a=3013769&m=65912" },
-          { size: "Talla 7.5", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41670116824&a=3013769&m=65912" },
-          { size: "Talla 8", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41670116825&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41670116826&a=3013769&m=65912" },
-          { size: "Talla 9", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41670116827&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 23.77, url: "https://www.awin1.com/pclick.php?p=41670116828&a=3013769&m=65912" },
+          { size: "Talla 7", price: 24.77, url: "https://www.awin1.com/pclick.php?p=43970800962&a=3013769&m=65912" },
+          { size: "Talla 7.5", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41670116824&a=3013769&m=65912" },
+          { size: "Talla 8", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41670116825&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41670116826&a=3013769&m=65912" },
+          { size: "Talla 9", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41670116827&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 24.77, url: "https://www.awin1.com/pclick.php?p=41670116828&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 24.72,
+        price: 25.72,
         priceMax: 40.0,
         shipping: 11.99,
         currency: "EUR",
@@ -24770,13 +25096,13 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101139001_noir-orange-fluo_1.webp&feedId=119546&k=6854ff9c9b75b1c21a943f46185cfb63e32aee29",
         sizes: ["Talla 6", "Talla 6.5"],
         sizePrices: [
-          { size: "Talla 6", price: 24.72, url: "https://www.awin1.com/pclick.php?p=46889996997&a=3013769&m=65906" },
+          { size: "Talla 6", price: 25.72, url: "https://www.awin1.com/pclick.php?p=46889996997&a=3013769&m=65906" },
           { size: "Talla 6.5", price: 40.0, url: "https://www.awin1.com/pclick.php?p=46905607728&a=3013769&m=65906" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 22.34,
+        price: 23.84,
         priceMax: 40.0,
         shipping: 7.99,
         currency: "EUR",
@@ -24784,19 +25110,19 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101139001_noir-orange-fluo_1.webp",
         sizes: ["5", "5.5", "6", "6.5", "7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
         sizePrices: [
-          { size: "5", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
-          { size: "5.5", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
-          { size: "6", price: 22.34, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
+          { size: "5", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
+          { size: "5.5", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
+          { size: "6", price: 23.84, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
           { size: "6.5", price: 40.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
-          { size: "7", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
-          { size: "7.5", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
-          { size: "8", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
-          { size: "8.5", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
-          { size: "9", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
-          { size: "9.5", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
-          { size: "10", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
-          { size: "10.5", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
-          { size: "11", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
+          { size: "7", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
+          { size: "7.5", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
+          { size: "8", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
+          { size: "8.5", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
+          { size: "9", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
+          { size: "9.5", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
+          { size: "10", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
+          { size: "10.5", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
+          { size: "11", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139001-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-noir-orange-fluo" },
         ],
       },
       {
@@ -24834,7 +25160,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 12.98,
+        price: 13.98,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529973940&a=3013769&m=65912",
@@ -24843,7 +25169,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 12.36,
+        price: 13.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101139101-gants-de-gardien-uhlsport-fm-uhlsport-starter-resist-noir-orange-fluo",
@@ -24869,7 +25195,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 43.4,
+        price: 44.4,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42482243941&a=3013769&m=65912",
@@ -24878,7 +25204,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 42.52,
+        price: 44.02,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101138801-gants-de-gardien-uhlsport-fm-uhlsport-super-resist-hn-noir-orange-fluo",
@@ -24905,15 +25231,15 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       {
         store: "FootStoreES",
         price: 62.99,
-        priceMax: 64.54,
+        priceMax: 65.54,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45075022545&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport-101141501-rouge-fluo-blanc-jaune-fluo-6a3267f898829-1.webp&feedId=89032&k=ff4a44ff604864283734f7935034cc5ea4741401",
         sizes: ["Talla 8", "Talla 8.5", "Talla 9"],
         sizePrices: [
-          { size: "Talla 8", price: 64.54, url: "https://www.awin1.com/pclick.php?p=46246404757&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 64.54, url: "https://www.awin1.com/pclick.php?p=45075022544&a=3013769&m=65912" },
+          { size: "Talla 8", price: 65.54, url: "https://www.awin1.com/pclick.php?p=46246404757&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 65.54, url: "https://www.awin1.com/pclick.php?p=45075022544&a=3013769&m=65912" },
           { size: "Talla 9", price: 62.99, url: "https://www.awin1.com/pclick.php?p=45075022545&a=3013769&m=65912" },
         ],
       },
@@ -24929,17 +25255,26 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       {
         store: "FootStoreFR",
         price: 62.99,
-        priceMax: 64.01,
+        priceMax: 65.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141501-gants-de-gardien-uhlsport-fm-zne-absolutgrip-hn-rouge-fluo-blanc-jaune-fluo",
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport-101141501-rouge-fluo-blanc-jaune-fluo-6a3267f898829-1.webp",
         sizes: ["8", "8.5", "9"],
         sizePrices: [
-          { size: "8", price: 64.01, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141501-gants-de-gardien-uhlsport-fm-zne-absolutgrip-hn-rouge-fluo-blanc-jaune-fluo" },
-          { size: "8.5", price: 64.01, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141501-gants-de-gardien-uhlsport-fm-zne-absolutgrip-hn-rouge-fluo-blanc-jaune-fluo" },
+          { size: "8", price: 65.51, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141501-gants-de-gardien-uhlsport-fm-zne-absolutgrip-hn-rouge-fluo-blanc-jaune-fluo" },
+          { size: "8.5", price: 65.51, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141501-gants-de-gardien-uhlsport-fm-zne-absolutgrip-hn-rouge-fluo-blanc-jaune-fluo" },
           { size: "9", price: 62.99, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141501-gants-de-gardien-uhlsport-fm-zne-absolutgrip-hn-rouge-fluo-blanc-jaune-fluo" },
         ],
+      },
+      {
+        store: "ForumSport",
+        price: 58.49,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45160303154&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001116179-00-P-X-20260618110318.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzEzNnxpbWFnZS9qcGVnfGFHWmlMMmhsTXk4eE16Z3pOakExTVRrd05qVTVNQzl0WldScFlYTmZNVEF3TVRFeE5qRTNPVjh3TUY5UVgxZ3RNakF5TmpBMk1UZ3hNVEF6TVRndWFuQm58YTY1MzE3YzcwOWZiM2U2ZTFkNDMwZWMxMTY0Y2Q5NmEwZWE2MzZhN2E0OThhMTIxOGIxNjU5MTk3ZTQ0MTAzZg&feedId=58083&k=397acd51d53e265c776830fb0b572396b9a959a4",
+        sizes: ["8", "9", "10", "11"],
       },
       {
         store: "SportIsGoodFR",
@@ -24956,15 +25291,6 @@ const minedGloveProductsChunk4: GloveProduct[] = [
           { size: "9", price: 62.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101141501-gants-de-gardien-uhlsport-fm-zne-absolutgrip-hn-rouge-fluo-blanc-jaune-fluo" },
         ],
       },
-      {
-        store: "ForumSport",
-        price: 58.49,
-        shipping: 3.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46480460257&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001116179-00-P-X-20260618110318.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzEzNnxpbWFnZS9qcGVnfGFHWmlMMmhsTXk4eE16Z3pOakExTVRrd05qVTVNQzl0WldScFlYTmZNVEF3TVRFeE5qRTNPVjh3TUY5UVgxZ3RNakF5TmpBMk1UZ3hNVEF6TVRndWFuQm58YTY1MzE3YzcwOWZiM2U2ZTFkNDMwZWMxMTY0Y2Q5NmEwZWE2MzZhN2E0OThhMTIxOGIxNjU5MTk3ZTQ0MTAzZg&feedId=58083&k=397acd51d53e265c776830fb0b572396b9a959a4",
-        sizes: ["8", "9", "10", "11"],
-      },
     ],
   },
   {
@@ -24975,7 +25301,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 78.44,
+        price: 77.24,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46246404445&a=3013769&m=65912",
@@ -24984,7 +25310,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 78.44,
+        price: 79.44,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47054956375&a=3013769&m=65906",
@@ -24993,7 +25319,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 77.79,
+        price: 77.13,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141301-gants-de-gardien-uhlsport-fm-zne-absolutgrip-hybd-fluo-red-white-fluo-yellow",
@@ -25019,7 +25345,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 19.91,
+        price: 20.91,
         priceMax: 35.0,
         shipping: 11.99,
         currency: "EUR",
@@ -25027,14 +25353,14 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport-101142201-rouge-fluo-blanc-jaune-fluo-6a3267f9387bd-1.webp&feedId=89032&k=a63f5c6d5e9767b4b607af0a56721eec0e0f0362",
         sizes: ["Talla 8", "Talla 8.5", "Talla 9"],
         sizePrices: [
-          { size: "Talla 8", price: 19.91, url: "https://www.awin1.com/pclick.php?p=45075022548&a=3013769&m=65912" },
+          { size: "Talla 8", price: 20.91, url: "https://www.awin1.com/pclick.php?p=45075022548&a=3013769&m=65912" },
           { size: "Talla 8.5", price: 35.0, url: "https://www.awin1.com/pclick.php?p=45075022549&a=3013769&m=65912" },
           { size: "Talla 9", price: 35.0, url: "https://www.awin1.com/pclick.php?p=45075022550&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 19.91,
+        price: 20.91,
         priceMax: 35.0,
         shipping: 11.99,
         currency: "EUR",
@@ -25042,14 +25368,14 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport-101142201-rouge-fluo-blanc-jaune-fluo-6a3267f9387bd-1.webp&feedId=119546&k=a63f5c6d5e9767b4b607af0a56721eec0e0f0362",
         sizes: ["Talla 8", "Talla 8.5", "Talla 9"],
         sizePrices: [
-          { size: "Talla 8", price: 19.91, url: "https://www.awin1.com/pclick.php?p=46890513698&a=3013769&m=65906" },
+          { size: "Talla 8", price: 20.91, url: "https://www.awin1.com/pclick.php?p=46890513698&a=3013769&m=65906" },
           { size: "Talla 8.5", price: 35.0, url: "https://www.awin1.com/pclick.php?p=46877223388&a=3013769&m=65906" },
           { size: "Talla 9", price: 35.0, url: "https://www.awin1.com/pclick.php?p=46877229257&a=3013769&m=65906" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 19.84,
+        price: 21.34,
         priceMax: 35.0,
         shipping: 7.99,
         currency: "EUR",
@@ -25057,7 +25383,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport-101142201-rouge-fluo-blanc-jaune-fluo-6a3267f9387bd-1.webp",
         sizes: ["8", "8.5", "9"],
         sizePrices: [
-          { size: "8", price: 19.84, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101142201-gants-de-gardien-uhlsport-fm-zne-soft-pro-rouge-fluo-blanc-jaune-fluo" },
+          { size: "8", price: 21.34, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101142201-gants-de-gardien-uhlsport-fm-zne-soft-pro-rouge-fluo-blanc-jaune-fluo" },
           { size: "8.5", price: 35.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101142201-gants-de-gardien-uhlsport-fm-zne-soft-pro-rouge-fluo-blanc-jaune-fluo" },
           { size: "9", price: 35.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101142201-gants-de-gardien-uhlsport-fm-zne-soft-pro-rouge-fluo-blanc-jaune-fluo" },
         ],
@@ -25080,6 +25406,32 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     ],
   },
   {
+    id: "uhlsport-guantes-de-portero-uhlsport-fm-zne-soft-resist-flex-frame-noir",
+    brand: "uhlsport",
+    model: "Guantes de portero Uhlsport FM ZNE Soft Resist+ Flex Frame - Noir",
+    colour: "Noir",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 30.79,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47059941021&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport-101142501-black-fluo-orange-6a3e9803af68b-1.webp&feedId=89032&k=739f1c77d1bae70ab8ffceda4235261e9bdb70f4",
+        sizes: ["Talla 8"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 31.05,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101142501-gants-de-gardien-uhlsport-fm-zne-soft-resist-plus-flex-frame-black-fluo-orange",
+        imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport-101142501-black-fluo-orange-6a3e9803af68b-1.webp",
+        sizes: ["8"],
+      },
+    ],
+  },
+  {
     id: "uhlsport-guantes-de-portero-uhlsport-fm-zne-starter-resist-noir",
     brand: "uhlsport",
     model: "Guantes de portero Uhlsport FM ZNE Starter Resist+ - Noir",
@@ -25087,7 +25439,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 14.5,
+        price: 15.5,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46501542177&a=3013769&m=65912",
@@ -25096,7 +25448,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 14.39,
+        price: 15.89,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101142801-gants-de-gardien-uhlsport-fm-zne-starter-resist-plus-black-fluo-orange",
@@ -25122,7 +25474,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 57.59,
+        price: 58.59,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46381769654&a=3013769&m=65912",
@@ -25131,7 +25483,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 57.12,
+        price: 58.62,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101142401-gants-de-gardien-uhlsport-fm-zne-super-resist-plus-black-fluo-orange",
@@ -25157,40 +25509,45 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 105.0,
-        priceMax: 106.23,
+        price: 90.0,
+        priceMax: 107.23,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45075022552&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport-101141001-rouge-fluo-blanc-jaune-fluo-6a3267f9c9895-1.webp&feedId=89032&k=d45e377c2caf7ffc50ea433b4361d6ad907348a3",
         sizes: ["Talla 7", "Talla 7.5", "Talla 8"],
         sizePrices: [
-          { size: "Talla 7", price: 106.23, url: "https://www.awin1.com/pclick.php?p=45075022551&a=3013769&m=65912" },
-          { size: "Talla 7.5", price: 105.0, url: "https://www.awin1.com/pclick.php?p=45075022552&a=3013769&m=65912" },
+          { size: "Talla 7", price: 107.23, url: "https://www.awin1.com/pclick.php?p=45075022551&a=3013769&m=65912" },
+          { size: "Talla 7.5", price: 90.0, url: "https://www.awin1.com/pclick.php?p=45075022552&a=3013769&m=65912" },
           { size: "Talla 8", price: 105.0, url: "https://www.awin1.com/pclick.php?p=45075022553&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 105.0,
+        price: 90.0,
+        priceMax: 105.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877223373&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport-101141001-rouge-fluo-blanc-jaune-fluo-6a3267f9c9895-1.webp&feedId=119546&k=d45e377c2caf7ffc50ea433b4361d6ad907348a3",
         sizes: ["Talla 7.5", "Talla 8"],
+        sizePrices: [
+          { size: "Talla 7.5", price: 90.0, url: "https://www.awin1.com/pclick.php?p=46877223373&a=3013769&m=65906" },
+          { size: "Talla 8", price: 105.0, url: "https://www.awin1.com/pclick.php?p=46877223375&a=3013769&m=65906" },
+        ],
       },
       {
         store: "FootStoreFR",
-        price: 105.0,
-        priceMax: 105.36,
+        price: 90.0,
+        priceMax: 106.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141001-gants-de-gardien-uhlsport-fm-zne-supergrip-finger-surround-rouge-fluo-blanc-jaune-fluo",
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport-101141001-rouge-fluo-blanc-jaune-fluo-6a3267f9c9895-1.webp",
         sizes: ["7", "7.5", "8"],
         sizePrices: [
-          { size: "7", price: 105.36, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141001-gants-de-gardien-uhlsport-fm-zne-supergrip-finger-surround-rouge-fluo-blanc-jaune-fluo" },
-          { size: "7.5", price: 105.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141001-gants-de-gardien-uhlsport-fm-zne-supergrip-finger-surround-rouge-fluo-blanc-jaune-fluo" },
+          { size: "7", price: 106.86, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141001-gants-de-gardien-uhlsport-fm-zne-supergrip-finger-surround-rouge-fluo-blanc-jaune-fluo" },
+          { size: "7.5", price: 90.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141001-gants-de-gardien-uhlsport-fm-zne-supergrip-finger-surround-rouge-fluo-blanc-jaune-fluo" },
           { size: "8", price: 105.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141001-gants-de-gardien-uhlsport-fm-zne-supergrip-finger-surround-rouge-fluo-blanc-jaune-fluo" },
         ],
       },
@@ -25219,7 +25576,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 99.28,
+        price: 100.28,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45075022558&a=3013769&m=65912",
@@ -25228,7 +25585,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 98.47,
+        price: 99.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141101-gants-de-gardien-uhlsport-fm-zne-supergrip-hn-rouge-fluo-blanc-jaune-fluo",
@@ -25254,7 +25611,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 50.64,
+        price: 51.64,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45698873943&a=3013769&m=65912",
@@ -25263,7 +25620,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 50.22,
+        price: 51.72,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101141601-gants-de-gardien-uhlsport-fm-zne-supersoft-hn-fluo-red-white-fluo-yellow",
@@ -25289,46 +25646,46 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 108.58,
-        priceMax: 147.0,
+        price: 109.58,
+        priceMax: 143.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45075022564&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport-101140801-rouge-fluo-blanc-jaune-fluo-6a3267fb369ab-1.webp&feedId=89032&k=c6e8f6d1627ef55bb8114549e0783745a2d1b227",
         sizes: ["Talla 11", "Talla 12", "Talla 8"],
         sizePrices: [
-          { size: "Talla 11", price: 147.0, url: "https://www.awin1.com/pclick.php?p=45075022570&a=3013769&m=65912" },
-          { size: "Talla 12", price: 113.18, url: "https://www.awin1.com/pclick.php?p=45888246135&a=3013769&m=65912" },
-          { size: "Talla 8", price: 108.58, url: "https://www.awin1.com/pclick.php?p=45075022564&a=3013769&m=65912" },
+          { size: "Talla 11", price: 143.0, url: "https://www.awin1.com/pclick.php?p=45075022570&a=3013769&m=65912" },
+          { size: "Talla 12", price: 114.18, url: "https://www.awin1.com/pclick.php?p=45888246135&a=3013769&m=65912" },
+          { size: "Talla 8", price: 109.58, url: "https://www.awin1.com/pclick.php?p=45075022564&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 108.58,
-        priceMax: 147.0,
+        price: 109.58,
+        priceMax: 143.0,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46878114413&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport-101140801-rouge-fluo-blanc-jaune-fluo-6a3267fb369ab-1.webp&feedId=119546&k=c6e8f6d1627ef55bb8114549e0783745a2d1b227",
         sizes: ["Talla 11", "Talla 8"],
         sizePrices: [
-          { size: "Talla 11", price: 147.0, url: "https://www.awin1.com/pclick.php?p=47038306378&a=3013769&m=65906" },
-          { size: "Talla 8", price: 108.58, url: "https://www.awin1.com/pclick.php?p=46878114413&a=3013769&m=65906" },
+          { size: "Talla 11", price: 143.0, url: "https://www.awin1.com/pclick.php?p=47038306378&a=3013769&m=65906" },
+          { size: "Talla 8", price: 109.58, url: "https://www.awin1.com/pclick.php?p=46878114413&a=3013769&m=65906" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 107.7,
-        priceMax: 145.0,
+        price: 109.2,
+        priceMax: 144.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101140801-gants-de-gardien-uhlsport-fm-zne-ultragrip-hn-rouge-fluo-blanc-jaune-fluo",
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport-101140801-rouge-fluo-blanc-jaune-fluo-6a3267fb369ab-1.webp",
         sizes: ["8", "11", "12"],
         sizePrices: [
-          { size: "8", price: 107.7, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101140801-gants-de-gardien-uhlsport-fm-zne-ultragrip-hn-rouge-fluo-blanc-jaune-fluo" },
-          { size: "11", price: 145.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101140801-gants-de-gardien-uhlsport-fm-zne-ultragrip-hn-rouge-fluo-blanc-jaune-fluo" },
-          { size: "12", price: 112.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101140801-gants-de-gardien-uhlsport-fm-zne-ultragrip-hn-rouge-fluo-blanc-jaune-fluo" },
+          { size: "8", price: 109.2, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101140801-gants-de-gardien-uhlsport-fm-zne-ultragrip-hn-rouge-fluo-blanc-jaune-fluo" },
+          { size: "11", price: 144.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101140801-gants-de-gardien-uhlsport-fm-zne-ultragrip-hn-rouge-fluo-blanc-jaune-fluo" },
+          { size: "12", price: 113.75, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101140801-gants-de-gardien-uhlsport-fm-zne-ultragrip-hn-rouge-fluo-blanc-jaune-fluo" },
         ],
       },
       {
@@ -25356,7 +25713,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 134.03,
+        price: 135.03,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46875399491&a=3013769&m=65912",
@@ -25365,7 +25722,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 132.93,
+        price: 134.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101140601-gants-de-gardien-uhlsport-fm-zne-ultragrip-hybd-fluo-red-white-fluo-yellow",
@@ -25379,6 +25736,35 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101140601-gants-de-gardien-uhlsport-fm-zne-ultragrip-hybd-fluo-red-white-fluo-yellow",
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport-101140601-fluo-red-white-fluo-yellow-6a3e9801ae658-1.webp",
+        sizes: ["7.5"],
+      },
+    ],
+  },
+];
+
+const minedGloveProductsChunk5: GloveProduct[] = [
+  {
+    id: "uhlsport-guantes-de-portero-uhlsport-fm-zne-ultragrip-rc-rouge",
+    brand: "uhlsport",
+    model: "Guantes de portero Uhlsport FM ZNE Ultragrip RC - Rouge",
+    colour: "Rouge",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 121.13,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47059941020&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport-101140701-fluo-red-white-fluo-yellow-6a3e9801cda39-1.webp&feedId=89032&k=f0c88918a3765ed3cd270dc291751d85a0311af3",
+        sizes: ["Talla 7.5"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 120.64,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101140701-gants-de-gardien-uhlsport-fm-zne-ultragrip-rc-fluo-red-white-fluo-yellow",
+        imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport-101140701-fluo-red-white-fluo-yellow-6a3e9801cda39-1.webp",
         sizes: ["7.5"],
       },
     ],
@@ -25408,7 +25794,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 23.77,
+        price: 24.77,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529844223&a=3013769&m=65912",
@@ -25417,7 +25803,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.06,
+        price: 24.56,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101136801-gants-de-gardien-uhlsport-hn-comp-soft-blanc-noir-orange-fluo",
@@ -25477,7 +25863,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.46,
+        price: 36.46,
         priceMax: 60.0,
         shipping: 11.99,
         currency: "EUR",
@@ -25485,7 +25871,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101130901_0.webp&feedId=89032&k=e5978db5e370a54364729ea277b17ebc0f00939e",
         sizes: ["Talla 10", "Talla 7", "Talla 7.5", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 35.46, url: "https://www.awin1.com/pclick.php?p=41104842471&a=3013769&m=65912" },
+          { size: "Talla 10", price: 36.46, url: "https://www.awin1.com/pclick.php?p=41104842471&a=3013769&m=65912" },
           { size: "Talla 7", price: 50.0, url: "https://www.awin1.com/pclick.php?p=41104842465&a=3013769&m=65912" },
           { size: "Talla 7.5", price: 40.0, url: "https://www.awin1.com/pclick.php?p=41104842466&a=3013769&m=65912" },
           { size: "Talla 8", price: 50.0, url: "https://www.awin1.com/pclick.php?p=41104842467&a=3013769&m=65912" },
@@ -25494,7 +25880,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 36.21,
+        price: 37.21,
         priceMax: 60.0,
         shipping: 11.99,
         currency: "EUR",
@@ -25502,7 +25888,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101130901_0.webp&feedId=119546&k=e5978db5e370a54364729ea277b17ebc0f00939e",
         sizes: ["Talla 10", "Talla 7", "Talla 7.5", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 36.21, url: "https://www.awin1.com/pclick.php?p=46877745366&a=3013769&m=65906" },
+          { size: "Talla 10", price: 37.21, url: "https://www.awin1.com/pclick.php?p=46877745366&a=3013769&m=65906" },
           { size: "Talla 7", price: 50.0, url: "https://www.awin1.com/pclick.php?p=46890409130&a=3013769&m=65906" },
           { size: "Talla 7.5", price: 40.0, url: "https://www.awin1.com/pclick.php?p=46889993688&a=3013769&m=65906" },
           { size: "Talla 8", price: 50.0, url: "https://www.awin1.com/pclick.php?p=46890149882&a=3013769&m=65906" },
@@ -25520,7 +25906,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 34.85,
+        price: 36.35,
         priceMax: 59.0,
         shipping: 7.99,
         currency: "EUR",
@@ -25532,7 +25918,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
           { size: "7.5", price: 41.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101130901-gants-de-gardien-uhlsport-powerline-supersoft-noir-rouge-blanc" },
           { size: "8", price: 52.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101130901-gants-de-gardien-uhlsport-powerline-supersoft-noir-rouge-blanc" },
           { size: "9", price: 59.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101130901-gants-de-gardien-uhlsport-powerline-supersoft-noir-rouge-blanc" },
-          { size: "10", price: 34.85, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101130901-gants-de-gardien-uhlsport-powerline-supersoft-noir-rouge-blanc" },
+          { size: "10", price: 36.35, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101130901-gants-de-gardien-uhlsport-powerline-supersoft-noir-rouge-blanc" },
         ],
       },
       {
@@ -25562,7 +25948,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 28.68,
+        price: 29.68,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40132376466&a=3013769&m=65912",
@@ -25571,7 +25957,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 27.93,
+        price: 29.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101133601-gants-de-gardien-uhlsport-prediction-soft-flex-frame-bleu-marine-blanc-jaune-fluo",
@@ -25614,7 +26000,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.32,
+        price: 22.32,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40249036262&a=3013769&m=65912",
@@ -25623,19 +26009,10 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 20.63,
+        price: 22.13,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101133701-gants-de-gardien-uhlsport-prediction-soft-pro-bleu-marine-blanc-jaune-fluo",
-        imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101133701_bleu-marine-blanc-jaune-fluo_1.webp",
-        sizes: ["8.5", "9", "9.5", "10", "10.5"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 22.11,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101133701-gants-de-gardien-uhlsport-prediction-soft-pro-bleu-marine-blanc-jaune-fluo",
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101133701_bleu-marine-blanc-jaune-fluo_1.webp",
         sizes: ["8.5", "9", "9.5", "10", "10.5"],
       },
@@ -25648,6 +26025,15 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001014069-00-P-X-20240906142414.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODYyMXxpbWFnZS9qcGVnfGFEazVMMmhpTmk4eE1qTTFORE0xTVRrMU5UazVPQzl0WldScFlYTmZNVEF3TVRBeE5EQTJPVjh3TUY5UVgxZ3RNakF5TkRBNU1EWXhOREkwTVRRdWFuQm58YjIwOTRlYTNkMjE2NzhiODU4MmYzZWFkMjRjODgzOTIxM2QxMTA0NDJkZTcxNmE1MjdmOWI5ZmE4YzRmZTdhNQ&feedId=58083&k=31c2c042bc097d700a8ed8774d5bddd635ad011d",
         sizes: ["9", "10"],
       },
+      {
+        store: "SportIsGoodFR",
+        price: 22.11,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101133701-gants-de-gardien-uhlsport-prediction-soft-pro-bleu-marine-blanc-jaune-fluo",
+        imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101133701_bleu-marine-blanc-jaune-fluo_1.webp",
+        sizes: ["8.5", "9", "9.5", "10", "10.5"],
+      },
     ],
   },
   {
@@ -25658,7 +26044,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 18.05,
+        price: 19.05,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46889820244&a=3013769&m=65912",
@@ -25667,12 +26053,21 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 17.39,
+        price: 18.89,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101133801-gants-de-gardien-uhlsport-prediction-starter-soft-bleu-marine-blanc-jaune-fluo",
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101133801_bleu-marine-blanc-jaune-fluo_1.webp",
         sizes: ["9"],
+      },
+      {
+        store: "ForumSport",
+        price: 15.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=38786267379&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001014057-00-P-X-20240902130544.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTM5M3xpbWFnZS9qcGVnfGFEQXpMMmhsTUM4eE1qTTBORFF6TmpjMU1qUXhOQzl0WldScFlYTmZNVEF3TVRBeE5EQTFOMTh3TUY5UVgxZ3RNakF5TkRBNU1ESXhNekExTkRRdWFuQm58MGFkYTdhYmMxMmRjOTQ0NDhlYmU2Y2ZlNzY2NzY5YWEyYTIxZjM2ZjcwZTEwYTQ4MjQxMjk1NDc2YjRhMzUxNA&feedId=58083&k=1775082bd240844a057f6bdfa5574716fcb53992",
+        sizes: ["9", "10", "11"],
       },
       {
         store: "SportIsGoodFR",
@@ -25682,15 +26077,6 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101133801-gants-de-gardien-uhlsport-prediction-starter-soft-bleu-marine-blanc-jaune-fluo",
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101133801_bleu-marine-blanc-jaune-fluo_1.webp",
         sizes: ["9"],
-      },
-      {
-        store: "ForumSport",
-        price: 15.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=38761049489&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001014057-00-P-X-20240902130544.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTM5M3xpbWFnZS9qcGVnfGFEQXpMMmhsTUM4eE1qTTBORFF6TmpjMU1qUXhOQzl0WldScFlYTmZNVEF3TVRBeE5EQTFOMTh3TUY5UVgxZ3RNakF5TkRBNU1ESXhNekExTkRRdWFuQm58MGFkYTdhYmMxMmRjOTQ0NDhlYmU2Y2ZlNzY2NzY5YWEyYTIxZjM2ZjcwZTEwYTQ4MjQxMjk1NDc2YjRhMzUxNA&feedId=58083&k=1775082bd240844a057f6bdfa5574716fcb53992",
-        sizes: ["9", "10", "11"],
       },
     ],
   },
@@ -25746,7 +26132,7 @@ const minedGloveProductsChunk4: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 33.58,
+        price: 34.58,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38371707397&a=3013769&m=65912",
@@ -25755,19 +26141,10 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 32.79,
+        price: 34.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101133501-gants-de-gardien-uhlsport-prediction-supersoft-bleu-marine-blanc-jaune-fluo",
-        imageUrl: "https://cdn.blazimg.com/1800/product/1/0/101133501.webp",
-        sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 34.27,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101133501-gants-de-gardien-uhlsport-prediction-supersoft-bleu-marine-blanc-jaune-fluo",
         imageUrl: "https://cdn.blazimg.com/1800/product/1/0/101133501.webp",
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
@@ -25780,11 +26157,17 @@ const minedGloveProductsChunk4: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.gigasport.ch%2Fuhlsport-1-768_1024_100-7656574_1.jpg&feedId=51705&k=7e7cecd9cd716b4f1055bb93b00f54c24587e0dc",
         sizes: ["7", "9"],
       },
+      {
+        store: "SportIsGoodFR",
+        price: 34.27,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101133501-gants-de-gardien-uhlsport-prediction-supersoft-bleu-marine-blanc-jaune-fluo",
+        imageUrl: "https://cdn.blazimg.com/1800/product/1/0/101133501.webp",
+        sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
+      },
     ],
   },
-];
-
-const minedGloveProductsChunk5: GloveProduct[] = [
   {
     id: "uhlsport-guantes-de-portero-uhlsport-prediction-supersoft-hn-azul",
     brand: "uhlsport",
@@ -25793,7 +26176,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.49,
+        price: 39.49,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38371707407&a=3013769&m=65912",
@@ -25802,7 +26185,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 37.66,
+        price: 39.16,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101133401-gants-de-gardien-uhlsport-prediction-supersoft-hn-bleu-marine-blanc-jaune-fluo",
@@ -25828,7 +26211,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 18.87,
+        price: 19.87,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529877447&a=3013769&m=65912",
@@ -25837,7 +26220,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 18.2,
+        price: 19.7,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101136901-gants-de-gardien-uhlsport-soft-advanced-blanc-noir-vert-fluo",
@@ -25866,7 +26249,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
         price: 31.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42215937663&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=42215937766&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001068593-00-P-X-20250314165550.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzc2OXxpbWFnZS9qcGVnfGFEWmpMMmd4T1M4eE1qZ3dNak0yTVRJMk1qRXhNQzl0WldScFlYTmZNVEF3TVRBMk9EVTVNMTh3TUY5UVgxZ3RNakF5TlRBek1UUXhOalUxTlRBdWFuQm58Mjc4NzA2MDU3ODBiOGVkZWZmZDE3ZTdmOWM3NTVhNDJmYTMxZjE5ZTM2OTg3YTYwYjU3MzY0NWU4Njc4MjJmYg&feedId=58083&k=8fda9e7c1d60c81a459d94ba10fdd75767eca707",
         sizes: ["9", "10", "11"],
       },
@@ -25897,7 +26280,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.23,
+        price: 27.23,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38925471638&a=3013769&m=65912",
@@ -25915,7 +26298,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 25.5,
+        price: 27.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101135401-gants-de-gardien-uhlsport-soft-hn-noir-bleu-fluo-blanc",
@@ -25941,32 +26324,32 @@ const minedGloveProductsChunk5: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 23.77,
-        priceMax: 26.23,
+        price: 24.77,
+        priceMax: 27.23,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529737589&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101134301_orange-fluo-blanc-noir_1.webp&feedId=89032&k=eb7eeaa6d0d996d0fd51e06fa8aec90ce2d873b6",
         sizes: ["Talla 11", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 11", price: 26.23, url: "https://www.awin1.com/pclick.php?p=42529737595&a=3013769&m=65912" },
-          { size: "Talla 8", price: 23.77, url: "https://www.awin1.com/pclick.php?p=42529737589&a=3013769&m=65912" },
-          { size: "Talla 9", price: 26.23, url: "https://www.awin1.com/pclick.php?p=42529737591&a=3013769&m=65912" },
+          { size: "Talla 11", price: 27.23, url: "https://www.awin1.com/pclick.php?p=42529737595&a=3013769&m=65912" },
+          { size: "Talla 8", price: 24.77, url: "https://www.awin1.com/pclick.php?p=42529737589&a=3013769&m=65912" },
+          { size: "Talla 9", price: 27.23, url: "https://www.awin1.com/pclick.php?p=42529737591&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 23.06,
-        priceMax: 25.5,
+        price: 24.56,
+        priceMax: 27.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134301-gants-de-gardien-uhlsport-soft-orange-fluo-blanc-noir",
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101134301_orange-fluo-blanc-noir_1.webp",
         sizes: ["8", "9", "11"],
         sizePrices: [
-          { size: "8", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134301-gants-de-gardien-uhlsport-soft-orange-fluo-blanc-noir" },
-          { size: "9", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134301-gants-de-gardien-uhlsport-soft-orange-fluo-blanc-noir" },
-          { size: "11", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134301-gants-de-gardien-uhlsport-soft-orange-fluo-blanc-noir" },
+          { size: "8", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134301-gants-de-gardien-uhlsport-soft-orange-fluo-blanc-noir" },
+          { size: "9", price: 27.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134301-gants-de-gardien-uhlsport-soft-orange-fluo-blanc-noir" },
+          { size: "11", price: 27.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134301-gants-de-gardien-uhlsport-soft-orange-fluo-blanc-noir" },
         ],
       },
       {
@@ -25994,21 +26377,21 @@ const minedGloveProductsChunk5: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.79,
-        priceMax: 28.68,
+        price: 28.79,
+        priceMax: 29.68,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923982052&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport_101131701_0.webp&feedId=89032&k=2fe38561193bc7cd84bc0c2d10a877f278af2017",
         sizes: ["Talla 9", "Talla 9.5"],
         sizePrices: [
-          { size: "Talla 9", price: 27.79, url: "https://www.awin1.com/pclick.php?p=37923982052&a=3013769&m=65912" },
-          { size: "Talla 9.5", price: 28.68, url: "https://www.awin1.com/pclick.php?p=37923982053&a=3013769&m=65912" },
+          { size: "Talla 9", price: 28.79, url: "https://www.awin1.com/pclick.php?p=37923982052&a=3013769&m=65912" },
+          { size: "Talla 9.5", price: 29.68, url: "https://www.awin1.com/pclick.php?p=37923982053&a=3013769&m=65912" },
         ],
       },
       {
         store: "SportIsGoodES",
-        price: 29.63,
+        price: 30.63,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877701670&a=3013769&m=65906",
@@ -26026,16 +26409,16 @@ const minedGloveProductsChunk5: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 27.07,
-        priceMax: 27.93,
+        price: 28.57,
+        priceMax: 29.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101131701-gants-de-gardien-uhlsport-soft-resist-flex-frame-orange-fluo-noir-blanc",
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101131701_0.webp",
         sizes: ["9", "9.5"],
         sizePrices: [
-          { size: "9", price: 27.07, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101131701-gants-de-gardien-uhlsport-soft-resist-flex-frame-orange-fluo-noir-blanc" },
-          { size: "9.5", price: 27.93, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101131701-gants-de-gardien-uhlsport-soft-resist-flex-frame-orange-fluo-noir-blanc" },
+          { size: "9", price: 28.57, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101131701-gants-de-gardien-uhlsport-soft-resist-flex-frame-orange-fluo-noir-blanc" },
+          { size: "9.5", price: 29.43, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101131701-gants-de-gardien-uhlsport-soft-resist-flex-frame-orange-fluo-noir-blanc" },
         ],
       },
       {
@@ -26062,7 +26445,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 23.77,
+        price: 24.77,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923982044&a=3013769&m=65912",
@@ -26080,7 +26463,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.06,
+        price: 24.56,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101131801-gants-de-gardien-uhlsport-soft-resist-orange-fluo-noir-blanc",
@@ -26106,7 +26489,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 23.77,
+        price: 24.77,
         priceMax: 35.0,
         shipping: 11.99,
         currency: "EUR",
@@ -26114,9 +26497,9 @@ const minedGloveProductsChunk5: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F1%2F0%2F101134401.webp&feedId=89032&k=da00c0d2c73b9f35fa96f07afdb5d29b4e4af030",
         sizes: ["Talla 10", "Talla 11", "Talla 8.5"],
         sizePrices: [
-          { size: "Talla 10", price: 23.77, url: "https://www.awin1.com/pclick.php?p=38371707421&a=3013769&m=65912" },
+          { size: "Talla 10", price: 24.77, url: "https://www.awin1.com/pclick.php?p=38371707421&a=3013769&m=65912" },
           { size: "Talla 11", price: 35.0, url: "https://www.awin1.com/pclick.php?p=39589569240&a=3013769&m=65912" },
-          { size: "Talla 8.5", price: 23.77, url: "https://www.awin1.com/pclick.php?p=38371707418&a=3013769&m=65912" },
+          { size: "Talla 8.5", price: 24.77, url: "https://www.awin1.com/pclick.php?p=38371707418&a=3013769&m=65912" },
         ],
       },
       {
@@ -26130,7 +26513,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.06,
+        price: 24.56,
         priceMax: 38.0,
         shipping: 7.99,
         currency: "EUR",
@@ -26138,10 +26521,19 @@ const minedGloveProductsChunk5: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/1/0/101134401.webp",
         sizes: ["8.5", "10", "11"],
         sizePrices: [
-          { size: "8.5", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134401-gants-de-gardien-uhlsport-soft-resist-orange-fluo-blanc-noir" },
-          { size: "10", price: 23.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134401-gants-de-gardien-uhlsport-soft-resist-orange-fluo-blanc-noir" },
+          { size: "8.5", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134401-gants-de-gardien-uhlsport-soft-resist-orange-fluo-blanc-noir" },
+          { size: "10", price: 24.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134401-gants-de-gardien-uhlsport-soft-resist-orange-fluo-blanc-noir" },
           { size: "11", price: 38.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101134401-gants-de-gardien-uhlsport-soft-resist-orange-fluo-blanc-noir" },
         ],
+      },
+      {
+        store: "ForumSport",
+        price: 27.15,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=44050609177&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001014058-00-P-X-20240819163637.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTgyMXxpbWFnZS9qcGVnfGFETXlMMmhsTnk4eE1qTXhPVGMzTkRrd01ESTFOQzl0WldScFlYTmZNVEF3TVRBeE5EQTFPRjh3TUY5UVgxZ3RNakF5TkRBNE1Ua3hOak0yTXpjdWFuQm58ODhmNTgwZTAwZGMxOWViYmEzYWRlYzRiYTcwMGZjMWI1YzU0MGQ0NjM1NGY4ODBkOGM0M2M3Y2JiZDdlNGMzMQ&feedId=58083&k=8255bb45145a3e1ea0a9628b12757378d4277e0c",
+        sizes: ["8.5", "9", "10", "11"],
       },
       {
         store: "SportIsGoodFR",
@@ -26157,15 +26549,6 @@ const minedGloveProductsChunk5: GloveProduct[] = [
           { size: "10", price: 24.54, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101134401-gants-de-gardien-uhlsport-soft-resist-orange-fluo-blanc-noir" },
           { size: "11", price: 38.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101134401-gants-de-gardien-uhlsport-soft-resist-orange-fluo-blanc-noir" },
         ],
-      },
-      {
-        store: "ForumSport",
-        price: 27.15,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44050609175&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001014058-00-P-X-20240819163637.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTgyMXxpbWFnZS9qcGVnfGFETXlMMmhsTnk4eE1qTXhPVGMzTkRrd01ESTFOQzl0WldScFlYTmZNVEF3TVRBeE5EQTFPRjh3TUY5UVgxZ3RNakF5TkRBNE1Ua3hOak0yTXpjdWFuQm58ODhmNTgwZTAwZGMxOWViYmEzYWRlYzRiYTcwMGZjMWI1YzU0MGQ0NjM1NGY4ODBkOGM0M2M3Y2JiZDdlNGMzMQ&feedId=58083&k=8255bb45145a3e1ea0a9628b12757378d4277e0c",
-        sizes: ["8.5", "9", "10", "11"],
       },
     ],
   },
@@ -26228,7 +26611,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 17.48,
+        price: 18.48,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43656578077&a=3013769&m=65912",
@@ -26237,7 +26620,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 18.03,
+        price: 19.03,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877538791&a=3013769&m=65906",
@@ -26246,7 +26629,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 17.23,
+        price: 18.73,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101126501-gants-de-gardien-uhlsport-speed-contact-supersoft-noir-orange-blanc",
@@ -26350,7 +26733,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.49,
+        price: 39.49,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37488693115&a=3013769&m=65912",
@@ -26359,7 +26742,7 @@ const minedGloveProductsChunk5: GloveProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 37.66,
+        price: 39.16,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F101135201-gants-de-gardien-uhlsport-supersoft-hn-flex-frame-noir-blanc-vert",
@@ -26420,40 +26803,40 @@ const minedGloveProductsChunk5: GloveProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.0,
-        priceMax: 26.23,
+        price: 26.0,
+        priceMax: 26.99,
         shipping: 11.99,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47038260946&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fv%2Fi%2Fvizari-vzgl80076-10-blue-green-6b102c2c1570a-1.webp&feedId=89032&k=38f5f363a45a73700507248afc0eec3e522d31c8",
         sizes: ["Talla 10", "Talla 4", "Talla 5", "Talla 6", "Talla 7", "Talla 8", "Talla 9"],
         sizePrices: [
-          { size: "Talla 10", price: 26.23, url: "https://www.awin1.com/pclick.php?p=47038260945&a=3013769&m=65912" },
-          { size: "Talla 4", price: 25.0, url: "https://www.awin1.com/pclick.php?p=47038260946&a=3013769&m=65912" },
-          { size: "Talla 5", price: 25.0, url: "https://www.awin1.com/pclick.php?p=47038260947&a=3013769&m=65912" },
-          { size: "Talla 6", price: 26.23, url: "https://www.awin1.com/pclick.php?p=47038260948&a=3013769&m=65912" },
-          { size: "Talla 7", price: 26.23, url: "https://www.awin1.com/pclick.php?p=47038260949&a=3013769&m=65912" },
-          { size: "Talla 8", price: 26.23, url: "https://www.awin1.com/pclick.php?p=47038260951&a=3013769&m=65912" },
-          { size: "Talla 9", price: 26.23, url: "https://www.awin1.com/pclick.php?p=47038260950&a=3013769&m=65912" },
+          { size: "Talla 10", price: 26.99, url: "https://www.awin1.com/pclick.php?p=47038260945&a=3013769&m=65912" },
+          { size: "Talla 4", price: 26.0, url: "https://www.awin1.com/pclick.php?p=47038260946&a=3013769&m=65912" },
+          { size: "Talla 5", price: 26.0, url: "https://www.awin1.com/pclick.php?p=47038260947&a=3013769&m=65912" },
+          { size: "Talla 6", price: 26.99, url: "https://www.awin1.com/pclick.php?p=47038260948&a=3013769&m=65912" },
+          { size: "Talla 7", price: 26.99, url: "https://www.awin1.com/pclick.php?p=47038260949&a=3013769&m=65912" },
+          { size: "Talla 8", price: 26.99, url: "https://www.awin1.com/pclick.php?p=47038260951&a=3013769&m=65912" },
+          { size: "Talla 9", price: 26.99, url: "https://www.awin1.com/pclick.php?p=47038260950&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 24.28,
-        priceMax: 25.5,
+        price: 25.78,
+        priceMax: 26.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvzgl80076-10-gants-de-gardien-vizari-avio-f-p-blue-green",
         imageUrl: "https://cdn.blazimg.com/1800/product/v/i/vizari-vzgl80076-10-blue-green-6b102c2c1570a-1.webp",
         sizes: ["4", "5", "6", "7", "8", "9", "10"],
         sizePrices: [
-          { size: "4", price: 24.28, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvzgl80076-10-gants-de-gardien-vizari-avio-f-p-blue-green" },
-          { size: "5", price: 24.28, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvzgl80076-10-gants-de-gardien-vizari-avio-f-p-blue-green" },
-          { size: "6", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvzgl80076-10-gants-de-gardien-vizari-avio-f-p-blue-green" },
-          { size: "7", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvzgl80076-10-gants-de-gardien-vizari-avio-f-p-blue-green" },
-          { size: "8", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvzgl80076-10-gants-de-gardien-vizari-avio-f-p-blue-green" },
-          { size: "9", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvzgl80076-10-gants-de-gardien-vizari-avio-f-p-blue-green" },
-          { size: "10", price: 25.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvzgl80076-10-gants-de-gardien-vizari-avio-f-p-blue-green" },
+          { size: "4", price: 25.78, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvzgl80076-10-gants-de-gardien-vizari-avio-f-p-blue-green" },
+          { size: "5", price: 25.78, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvzgl80076-10-gants-de-gardien-vizari-avio-f-p-blue-green" },
+          { size: "6", price: 26.99, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvzgl80076-10-gants-de-gardien-vizari-avio-f-p-blue-green" },
+          { size: "7", price: 26.99, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvzgl80076-10-gants-de-gardien-vizari-avio-f-p-blue-green" },
+          { size: "8", price: 26.99, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvzgl80076-10-gants-de-gardien-vizari-avio-f-p-blue-green" },
+          { size: "9", price: 26.99, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvzgl80076-10-gants-de-gardien-vizari-avio-f-p-blue-green" },
+          { size: "10", price: 26.99, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvzgl80076-10-gants-de-gardien-vizari-avio-f-p-blue-green" },
         ],
       },
       {
@@ -26627,6 +27010,23 @@ const minedGloveProductsChunk5: GloveProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=40324649594&a=3013769&m=19598",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2F53%2F30%2Faf%2FGUANTO-ZPRO-ROYAL-1_600x600.jpg&feedId=99907&k=687f12df4249663947d058fe31d9e3412e7c849f",
         sizes: ["12"],
+      },
+    ],
+  },
+  {
+    id: "rox-gants-de-gardien-rox-sabor-bleu",
+    brand: "Rox",
+    model: "Gants de gardien Rox Sabor - Bleu",
+    colour: "Bleu",
+    offers: [
+      {
+        store: "SportIsGoodFR",
+        price: 12.67,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fa005680-a48-3-gants-de-gardien-rox-sabor-azul-negro",
+        imageUrl: "https://cdn.blazimg.com/1800/product/r/o/rox-a005680-a48-3-azul-negro-69eb23ec1ad5f-1.webp",
+        sizes: ["3", "4", "5", "6", "7"],
       },
     ],
   },
