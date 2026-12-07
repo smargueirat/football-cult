@@ -84,7 +84,6 @@ palermo-home-202526,Futbol Emotion,actual,39.99,39.99,39.99
 palermo-home-202526,eBay IT,actual,101.11,101.11,101.11
 pumasunam-home-202526,eBay IT,actual,30,30,30
 stlouiscity-away-2026,eBay ES,actual,102.05,102.05,102.05
-venezia-home-202526,eBay ES,actual,154.15,154.15,154.15
 acsavoia-away-202526,DeporteOutlet,actual,16.99,8.33,16.99
 acsavoia-home-202526,DeporteOutlet,actual,16.99,8.33,16.99
 northerncyprus-away-202526,DeporteOutlet,actual,14.99,5,14.99
@@ -909,7 +908,6 @@ wolves-retro-2013-home,eBay ES,clasica,44.92,44.92,44.92
 wolves-retro-201920-home,eBay ES,clasica,48.41,48.41,48.41
 wolves-retro-202021-home,eBay ES,actual,57.68,57.68,57.68
 tottenham-third-202526-kids,eBay ES,actual,48.6,48.6,48.6
-arg-home-2026,FootStoreES,actual,70,70,80
 arg-home-2026,AdidasES,actual,100,100,100
 arg-home-2026,AdidasPT,actual,100,100,100
 arg-home-2026,FootStoreFR,actual,70,65,80
@@ -936,6 +934,7 @@ arg-away-2026,eBay IT,actual,57.56,57.56,57.56
 bra-home-2026,FootStoreES,actual,76.68,60.49,86.91
 bra-home-2026,FootStoreFR,actual,76.04,60.49,84.97
 bra-home-2026,Amazon,actual,159.99,159.99,159.99
+bra-home-2026,ForumSport,actual,76.99,127.99,127.99
 bra-home-2026,Futbol Emotion,actual,81.99,81.99,81.99
 bra-home-2026,Pro:Direct ES,actual,78,65,70
 bra-home-2026,Futbol Emotion,actual,119.99,119.99,119.99
@@ -990,7 +989,6 @@ manutd-home-2025,FootStoreES,actual,56.44,55,57.13
 manutd-home-2025,Pro:Direct ES,actual,75,50,40
 manutd-home-2025,Futbol Emotion,actual,59.99,59.99,59.99
 manutd-home-2025,eBay ES,actual,74.44,74.44,74.44
-ale-home-2026,PlanetFoot,actual,59.99,59.99,59.99
 ale-home-2026,FootStoreES,actual,64.19,59.07,62.51
 ale-home-2026,FootStoreFR,actual,63.45,58.26,61.63
 ale-home-2026,SportIsGoodFR,actual,60,60,62.87
@@ -1453,7 +1451,6 @@ francia-home-kids,FootStoreES,actual,72.22,55.24,55.24
 francia-home-kids,FootStoreFR,actual,74.92,55.24,55.24
 francia-home-kids,Futbol Emotion,actual,84.99,71.99,71.99
 inglaterra-away-kids,FootStoreES,actual,64.35,55.24,63.13
-inglaterra-away-kids,eBay ES,actual,70.02,70.02,70.02
 inglaterra-away-kids,Futbol Emotion,actual,50.99,46.99,46.99
 inglaterra-home-kids,FootStoreES,actual,129,129,129
 inglaterra-home-kids,FootStoreFR,actual,129,129,129
@@ -1570,7 +1567,6 @@ acmilan-home-202526,FootStoreES,actual,61.99,61.99,61.99
 acmilan-home-202526,FootStoreFR,actual,55.6,55.6,55.6
 acmilan-home-202526,Amazon,actual,79.87,79.87,79.87
 acmilan-home-202526,Futbol Emotion,actual,44.99,39.99,39.99
-acmilan-home-202526,ForumSport,actual,60.49,57.74,60.49
 acmilan-home-202526,Pro:Direct ES,actual,70,70,70
 acmilan-home-202526,SportIsGoodFR,actual,77,77,82.5
 acmilan-home-202526,Futbol Emotion,actual,81.99,67.99,67.99
@@ -1659,7 +1655,7 @@ mancity-home-202526,ForumSport,actual,59.99,58.19,59.99
 mancity-home-202526,Pro:Direct ES,actual,50,40,40
 mancity-home-202526,eBay ES,actual,32.04,32.04,32.04
 mancity-home-202526,Futbol Emotion,actual,59.99,52.99,52.99
-marseille-away-202526,FootStoreES,actual,47.58,35,35
+marseille-away-202526,FootStoreES,actual,54.72,35,35
 marseille-away-202526,FootStoreFR,actual,35,35,35
 marseille-away-202526,SportIsGoodFR,actual,47.19,35,35
 marseille-away-202526,PlanetFoot,actual,50.95,50.95,50.95
@@ -1672,7 +1668,6 @@ marseille-home-202526,SportIsGoodFR,actual,53.26,55,55
 marseille-home-202526,ForumSport,actual,56.99,56.99,56.99
 marseille-home-202526,Futbol Emotion,actual,59.99,54.99,59.99
 marseille-home-202526,eBay ES,actual,55.44,55.44,55.44
-marseille-third-202526,FootStoreES,actual,66.49,60.38,60.38
 marseille-third-202526,FootStoreFR,actual,65.57,59.36,59.36
 marseille-third-202526,SportIsGoodES,actual,60.24,60.24,60.24
 marseille-third-202526,SportIsGoodFR,actual,105,65.09,65.59
@@ -1849,6 +1844,7 @@ arabiasaudita-home-2026,eBay IT,actual,65.79,65.79,65.79
 australia-away-2026,FootStoreES,actual,87.99,76.99,87.99
 australia-away-2026,FootStoreFR,actual,87.99,76.99,87.99
 australia-away-2026,Pro:Direct ES,actual,75,55,55
+australia-home-2026,FootStoreES,actual,97.22,88.39,90.68
 australia-home-2026,FootStoreFR,actual,96.31,88.09,89.87
 australia-home-2026,Pro:Direct ES,actual,100,45,45
 belgica-home-2026,FootStoreFR,actual,70,65,75
@@ -1895,7 +1891,6 @@ marruecos-home-2026,Futbol Emotion,actual,79.99,59.99,59.99
 marruecos-home-2026,Amazon,actual,84.16,84.16,84.16
 marruecos-home-2026,eBay IT,actual,92.14,92.14,92.14
 mexico-away-2026,FootStoreES,actual,60,50,66.01
-mexico-away-2026,AdidasES,actual,100,100,100
 mexico-away-2026,AdidasPT,actual,150,105,150
 mexico-away-2026,FootStoreFR,actual,60,50,64.99
 mexico-away-2026,SportIsGoodFR,actual,60,60,66.4
@@ -1916,7 +1911,6 @@ mexico-home-2026,Pro:Direct ES,actual,75,60,60
 mexico-home-2026,eBay ES,actual,63.73,63.73,63.73
 mexico-home-2026,ForumSport,actual,79.99,69.99,79.99
 mexico-third-2026,SportIsGoodES,actual,70,70,70
-mexico-third-2026,AdidasES,actual,100,100,100
 mexico-third-2026,AdidasPT,actual,150,150,150
 mexico-third-2026,SportIsGoodFR,actual,70,70,70
 mexico-third-2026,PlanetFoot,actual,99.99,99.99,99.99
@@ -2069,7 +2063,7 @@ peru-home-2026,PlanetFoot,actual,79.99,79.99,79.99
 peru-home-2026,Pro:Direct ES,actual,60,55,55
 peru-home-2026,eBay ES,actual,38.69,38.69,38.69
 strasbourg-home-202627,AdidasPT,actual,100,100,100
-strasbourg-home-202627,FootStoreES,actual,81.62,74.78,76.38
+strasbourg-home-202627,FootStoreES,actual,70,70,70
 strasbourg-home-202627,FootStoreFR,actual,80.57,73.64,75.22
 strasbourg-home-202627,SportIsGoodFR,actual,60,60,70
 strasbourg-home-202627,Futbol Emotion,actual,99.99,79.99,79.99
@@ -2092,7 +2086,6 @@ ajax-third-202627,AdidasPT,actual,100,85,100
 ajax-third-202627,Futbol Emotion,actual,99.99,84.99,84.99
 ajax-third-202627,PlanetFoot,actual,89.89,89.89,89.89
 alemania-training-2026,FootStoreES,actual,40,37,37
-alemania-training-2026,AdidasES,actual,55,55,55
 alemania-training-2026,AdidasPT,actual,52.5,52.5,52.5
 alemania-training-2026,Futbol Factory,actual,29.95,26.96,29.95
 alemania-training-2026,eBay ES,actual,24.47,24.47,24.47
@@ -2114,7 +2107,6 @@ argentina-training-2026,FootStoreES,actual,55,55,55
 argentina-training-2026,AdidasES,actual,75,75,75
 argentina-training-2026,AdidasPT,actual,75,52.5,52.5
 argentina-training-2026,eBay ES,actual,53.2,53.2,53.2
-argentina-training-2026,ForumSport,actual,39.49,39.49,39.49
 argentina-training-2026,Futbol Emotion,actual,46.99,46.99,46.99
 argentina-training-2026,Futbol Emotion,actual,54.99,54.99,54.99
 arsenal-training-202526,FootStoreES,actual,48,52,44
@@ -2179,7 +2171,6 @@ costarica-home-2026,eBay ES,actual,54.31,54.31,54.31
 dortmund-training-202526,FootStoreES,actual,44.97,43.62,44.12
 dortmund-training-202526,PlanetFoot,actual,29.95,29.95,29.95
 espana-prematch-2026,PlanetFoot,actual,55.99,55.99,55.99
-espana-prematch-2026,FootStoreES,actual,70,70,70
 espana-prematch-2026,FootStoreFR,actual,70,70,70
 espana-prematch-2026,Futbol Factory,actual,48.95,44.06,44.06
 espana-prematch-2026,Pro:Direct ES,actual,55,42,42
@@ -2268,7 +2259,6 @@ liverpool-training-202627,AdidasPT,actual,75,75,75
 liverpool-training-202627,Pro:Direct ES,actual,47,35,35
 liverpool-training-202627,Futbol Emotion,actual,46.99,43.99,43.99
 mancity-training-202526,Futbol Emotion,actual,26.99,22.99,24.99
-mancity-training-black-202526,PlanetFoot,actual,34.95,34.95,30.95
 manutd-training-202526,SportIsGoodES,actual,45.77,45.77,45.77
 manutd-training-202526,AdidasES,actual,70,70,70
 manutd-training-202526,PlanetFoot,actual,34.95,34.95,34.95
@@ -2286,7 +2276,7 @@ mexico-training-2026,eBay ES,actual,31.16,31.16,31.16
 nigeria-prematch-2026,FootStoreES,actual,53.2,44.91,47.7
 nigeria-prematch-2026,FootStoreFR,actual,52.73,44.57,47.33
 nigeria-prematch-2026,eBay ES,actual,64.16,64.16,64.16
-paisesbajos-training-2026,FootStoreES,actual,65.85,61.03,62.44
+paisesbajos-training-2026,FootStoreES,actual,66.9,57.92,57.92
 paisesbajos-training-2026,ForumSport,actual,39.49,38.31,38.31
 paisesbajos-training-2026,Futbol Factory,actual,44.95,44.95,44.95
 porto-home-202627,FootStoreES,actual,78.19,76.02,76.52
@@ -2348,13 +2338,16 @@ tunez-home-202526,eBay ES,actual,64.76,64.76,64.76
 tunez-third-202526,FootStoreFR,actual,59,55,63
 tunez-third-202526,SportIsGoodFR,actual,62.81,62.81,63
 tunez-third-202526,PlanetFoot,actual,89.95,89.95,89.95
+vascodagama-away-202526,FootStoreES,actual,110.34,110.34,110.34
 vascodagama-away-202526,FootStoreFR,actual,84,78,55
 vascodagama-away-202526,SportIsGoodFR,actual,88.68,88.68,55
 vascodagama-home-202526,FootStoreES,actual,112.04,102.74,104.72
 vascodagama-home-202526,FootStoreFR,actual,110.74,101.37,103.33
 vascodagama-home-202526,eBay ES,actual,31.28,31.28,31.28
+vascodagama-third-202526,FootStoreES,actual,110.34,110.34,110.34
 vascodagama-third-202526,FootStoreFR,actual,60,55,55
 benfica-goalkeeper-202627,FootStoreFR,actual,78.92,72.12,73.68
+benfica-goalkeeper-202627,FootStoreES,actual,79.69,69.25,69.25
 benfica-goalkeeper-202627,Futbol Emotion,actual,99.99,99.99,99.99
 clubamerica-home-202627,FootStoreFR,actual,70,65,75
 clubamerica-home-202627,SportIsGoodFR,actual,110,110,82.5
@@ -2496,10 +2489,12 @@ alnassr-home-202526,ForumSport,actual,62.69,62.69,62.69
 alnassr-home-202526,eBay ES,actual,60.71,60.71,60.71
 asse-home-202627,SportIsGoodFR,actual,72.39,72.39,89.95
 asse-home-202627,eBay IT,actual,31.57,31.57,31.57
+estunis-away-202526,FootStoreES,actual,79.34,79.34,79.34
 estunis-away-202526,FootStoreFR,actual,57,52,53
 estunis-away-202526,PlanetFoot,actual,85,85,85
 estunis-goalkeeper-202526,FootStoreES,actual,78.67,71.85,73.4
 estunis-goalkeeper-202526,FootStoreFR,actual,77.91,71.19,72.73
+estunis-home-202526,FootStoreES,actual,80.59,70.25,70.25
 estunis-home-202526,FootStoreFR,actual,57,52,53
 fccopenhagen-home-202627,FootStoreES,actual,70,65,75
 fccopenhagen-home-202627,FootStoreFR,actual,70,65,75
@@ -2661,6 +2656,7 @@ genoa-home-202526,FootStoreES,actual,80.59,73.84,75.43
 genoa-home-202526,FootStoreFR,actual,77.91,71.19,72.73
 genoa-home-202526,Futbol Emotion,actual,71.99,54.99,54.99
 genoa-home-202526,Amazon,actual,59.99,59.99,59.99
+genoa-third-202526,FootStoreES,actual,80.59,70.25,70.25
 genoa-third-202526,FootStoreFR,actual,57,64,53
 nycfc-home-202526,FootStoreES,actual,100,100,100
 nycfc-home-202526,FootStoreFR,actual,100,100,100
@@ -2687,7 +2683,6 @@ rbsalzburg-home-202526,eBay ES,actual,64.8,64.8,64.8
 rbsalzburg-third-202526,FootStoreES,actual,44.97,43.62,44.12
 rbsalzburg-third-202526,FootStoreFR,actual,37.84,36.02,36.52
 rbsalzburg-third-202526,SportIsGoodFR,actual,38.88,36.95,37.45
-rennes-third-202526,FootStoreES,actual,72.77,72.77,72.77
 sandiegofc-home-202526,FootStoreES,actual,100,97,99
 sandiegofc-home-202526,FootStoreFR,actual,93,86,87
 sandiegofc-home-202526,AdidasES,actual,150,150,150
@@ -2707,7 +2702,6 @@ rennes-away-202526,Pro:Direct ES,actual,60,45,45
 nycfc-away-202627,PlanetFoot,actual,99.99,99.99,99.99
 nycfc-away-202627,AdidasES,actual,150,150,150
 nycfc-away-202627,AdidasPT,actual,60,60,60
-werderbremen-away-202526,FootStoreES,actual,57.41,55.7,56.2
 werderbremen-away-202526,FootStoreFR,actual,48.53,46.26,46.76
 werderbremen-away-202526,SportIsGoodFR,actual,49.97,47.19,47.69
 werderbremen-home-202526,FootStoreES,actual,69.23,69.23,69.23
@@ -2988,8 +2982,6 @@ gladbach-retro-199495-away,FootStoreES,retro,69.95,66.87,68.36
 gladbach-retro-199495-away,FootStoreFR,retro,69.95,65.8,67.27
 gladbach-retro-199596-away,FootStoreES,retro,69.95,66.87,68.36
 gladbach-retro-199596-away,FootStoreFR,retro,69.95,64.27,65.72
-guingamp-retro-202425-away,FootStoreES,actual,67.11,61.81,61.81
-guingamp-retro-202425-away,FootStoreFR,actual,66.18,61.25,61.25
 guingamp-retro-202425-home,FootStoreES,actual,67.11,61.81,61.81
 guingamp-retro-202425-home,FootStoreFR,actual,66.18,61.25,61.25
 inglaterra-retro-1998-home,eBay ES,retro,56.39,56.39,56.39
@@ -3510,7 +3502,6 @@ torino-home-202526,Futbol Emotion,actual,50.99,42.99,42.99
 villarreal-home-202526,UK Soccer Shop,actual,53.65,53.65,53.65
 sevilla-goalkeeper-202526,DeporteOutlet,actual,10,10,10
 sevilla-goalkeeper-202526,Futbol Emotion,actual,35.99,31.99,31.99
-benfica-third-202627,FootStoreES,actual,70,65,76.38
 benfica-third-202627,FootStoreFR,actual,70,65,70
 benfica-third-202627,SportIsGoodES,actual,70,70,70
 benfica-third-202627,SportIsGoodFR,actual,80,80,70
@@ -3519,7 +3510,6 @@ benfica-third-202627,AdidasPT,actual,100,100,100
 albania-home-2026,FootStoreFR,actual,59.39,54.18,55.5
 albania-third-2026,FootStoreFR,actual,83.21,76.08,77.69
 bosnia-home-2026,eBay ES,actual,37.18,37.18,37.18
-bosnia-home-2026,eBay IT,actual,54.28,54.28,54.28
 caboverde-away-2026,eBay ES,actual,31.22,31.22,31.22
 canada-away-2026,eBay IT,actual,42.33,42.33,42.33
 canada-away-2026,eBay ES,actual,31.21,31.21,31.21
@@ -3531,8 +3521,6 @@ elsalvador-away-202526,eBay ES,actual,48.46,48.46,48.46
 elsalvador-home-202526,eBay ES,actual,74.42,74.42,74.42
 elsalvador-third-202526,eBay ES,actual,45.22,45.22,45.22
 eslovenia-away-2026,eBay ES,actual,134.6,134.6,134.6
-finlandia-away-202526,eBay IT,actual,106.03,106.03,106.03
-finlandia-away-202526,eBay ES,actual,31.21,31.21,31.21
 guatemala-away-202526,eBay ES,actual,42.52,42.52,42.52
 guatemala-away-202526,eBay IT,actual,54.28,54.28,54.28
 hellasverona-away-202526,Futbol Emotion,actual,39.99,31.99,31.99
@@ -3580,7 +3568,6 @@ intermiami-home-kids,eBay ES,actual,86.78,86.78,86.78
 intermiami-third-kids,Futbol Emotion,actual,36.99,36.99,36.99
 intermilan-home-202526-kids,eBay ES,actual,29.16,29.16,29.16
 intermilan-home-202526-kids,Futbol Emotion,actual,39.99,31.99,31.99
-intermilan-third-202526-kids,Futbol Emotion,actual,47.99,39.99,39.99
 jamaica-home-kids,eBay ES,actual,37.89,37.89,37.89
 jamaica-home-kids,eBay IT,actual,49.09,49.09,49.09
 japon-away-kids,eBay ES,actual,87,88.25,88.25
@@ -3712,7 +3699,6 @@ sevilla-retro-201819-home,eBay ES,clasica,53.81,53.81,53.81
 sudafrica-retro-2005-away,eBay ES,retro,97.23,97.23,97.23
 suecia-retro-1994-home,eBay IT,retro,98.87,98.87,98.87
 suecia-retro-1994-home,eBay ES,retro,37.63,37.63,37.63
-suiza-retro-2006-home,eBay ES,retro,108.29,108.29,108.29
 sunderland-retro-199192-away,eBay ES,retro,64.08,64.08,64.08
 tigresuanl-retro-202425-home,eBay IT,actual,48.25,49.55,49.55
 unionberlin-retro-202021-home,eBay IT,actual,53.11,53.11,53.11
@@ -3920,7 +3906,6 @@ italia-training-2026,Futbol Emotion,actual,32.99,29.99,29.99
 italia-training-2026,Futbol Factory,actual,29.95,29.95,29.95
 italia-training-2026,eBay ES,actual,37.7,37.7,37.7
 italia-training-2026,Futbol Emotion,actual,40.99,40.99,43.99
-italia-training-2026,DeporteOutlet,actual,14.99,7.35,7.35
 manutd-prematch-202526,FootStoreES,actual,49,45.5,52.5
 manutd-prematch-202526,FootStoreFR,actual,49,45.5,52.5
 manutd-prematch-202526,SportIsGoodFR,actual,49,49,52.5
@@ -3989,7 +3974,6 @@ ipswichtown-away-202526,eBay ES,actual,83.09,83.09,83.09
 ipswichtown-home-202526,eBay ES,actual,83.09,83.09,83.09
 fcbasel-goalkeeper-202526,DeporteOutlet,actual,19.99,19.99,19.99
 como-training-202526,ComoFCShop,actual,24.5,24.5,24.5
-monaco-third-202627,FootStoreES,actual,87.63,84.22,85.9
 monaco-third-202627,FootStoreFR,actual,85.38,83.05,83.55
 monaco-third-202627,SportIsGoodFR,actual,82.82,82.82,84.97
 monaco-third-202627,Pro:Direct ES,actual,103,70,80
@@ -4019,7 +4003,7 @@ pumasunam-goalkeeper-2026,eBay IT,actual,107.17,107.17,107.17
 realsociedad-away-202526,ForumSport,actual,67.99,65.95,67.99
 realsociedad-away-202526,Futbol Emotion,actual,50.99,42.99,42.99
 sanjoseearthquakes-home-202526,eBay IT,actual,50.11,50.11,50.11
-sanjoseearthquakes-home-202526,eBay ES,actual,69.98,69.98,69.98
+sanjoseearthquakes-home-202526,eBay ES,actual,69.1,69.1,69.1
 sportingkc-home-202526,eBay IT,actual,48.85,48.85,48.85
 venezia-third-202526,eBay ES,actual,60.27,60.27,60.27
 aberdeen-retro-2023-away,eBay ES,actual,154.15,154.15,154.15
@@ -4245,7 +4229,6 @@ hullcity-retro-201819-away,eBay ES,clasica,48.62,48.62,48.62
 hullcity-retro-201112-home,eBay ES,clasica,53.46,53.46,53.46
 hullcity-retro-2014-home,eBay ES,clasica,42.51,42.51,42.51
 indonesia-retro-202425-home,eBay ES,actual,44.76,44.76,44.76
-inglaterra-retro-2014-away,eBay IT,clasica,32.56,32.56,32.56
 inglaterra-retro-2022-away,eBay IT,actual,117.81,117.81,117.81
 inglaterra-retro-2022-away,eBay ES,actual,95.76,95.76,95.76
 inglaterra-retro-2014-home,eBay ES,clasica,107.73,107.73,107.73
@@ -4370,7 +4353,6 @@ monterrey-retro-202324-home,eBay ES,actual,46.53,46.53,46.53
 monterrey-retro-201819-third,eBay ES,clasica,108.06,108.06,108.06
 monterrey-retro-202021-third,eBay ES,actual,45.39,45.39,45.39
 monterrey-retro-202122-third,eBay ES,actual,54.03,54.03,54.03
-monterrey-retro-2022-third,Amazon,actual,129.95,129.95,129.95
 monterrey-retro-202223-third,eBay ES,actual,75.64,75.64,75.64
 monterrey-retro-202324-third,eBay ES,actual,41.4,41.4,41.4
 monterrey-retro-202324-third,eBay ES,actual,54.02,54.02,54.02
@@ -4380,7 +4362,6 @@ napoli-retro-198889-away,eBay ES,retro,444.25,444.25,444.25
 napoli-retro-199697-away,eBay ES,retro,233.8,233.8,233.8
 napoli-retro-202122-away,eBay ES,actual,134.38,134.38,134.38
 napoli-retro-202122-away,eBay ES,actual,80.63,82.69,82.69
-nashvillesc-retro-2023-away,eBay IT,actual,73.43,73.43,73.43
 nashvillesc-retro-2023-away,eBay ES,actual,67.98,67.98,67.98
 nashvillesc-retro-202021-home,eBay IT,actual,62.13,62.13,62.13
 nashvillesc-retro-202021-home,eBay ES,actual,65.34,65.34,65.34
@@ -4509,7 +4490,6 @@ rotherhamunited-retro-202223-home,eBay ES,actual,38.08,38.08,38.08
 samsunspor-retro-202324-away,eBay ES,actual,75.49,75.49,75.49
 samsunspor-retro-201920-home,eBay ES,clasica,61.77,61.77,61.77
 sanjoseearthquakes-retro-201617-away,eBay IT,clasica,37.51,37.51,37.51
-sanjoseearthquakes-retro-2020-away,eBay ES,actual,63.51,63.51,63.51
 sanjoseearthquakes-retro-202425-away,eBay ES,actual,69.1,69.1,69.1
 sanlorenzo-retro-2023-third,eBay ES,actual,108.06,108.06,108.06
 seattlesounders-retro-2023-away,eBay ES,actual,54.01,54.01,54.01
@@ -4681,7 +4661,6 @@ marruecos-home-kids,Futbol Emotion,actual,47.99,39.99,39.99
 mexico-away-kids,eBay ES,actual,26.88,26.88,26.88
 mexico-away-kids,Futbol Emotion,actual,66.99,66.99,66.99
 nashvillesc-third-kids,eBay ES,actual,35.61,35.61,35.61
-nashvillesc-third-kids,eBay IT,actual,43.52,43.52,43.52
 newcastle-away-202526-kids,eBay ES,actual,48.6,48.6,48.6
 newcastle-away-202526-kids,eBay IT,actual,49,49,49
 nycfc-home-kids,eBay IT,actual,87.13,87.13,87.13
@@ -4704,6 +4683,7 @@ acmilan-away-202627,Futbol Emotion,actual,99.99,99.99,99.99
 acmilan-away-202627,Futbol Emotion,actual,109.99,109.99,109.99
 acmilan-away-202627,SportIsGoodFR,actual,70,70,70.92
 acmilan-away-202627,FootStoreFR,actual,70.93,65,70
+acmilan-away-202627,ForumSport,actual,89.99,89.99,89.99
 acmilan-home-202627,Amazon,actual,84.99,84.99,84.99
 acmilan-home-202627,PlanetFoot,actual,99.99,99.99,99.99
 acmilan-home-202627,FootStoreES,actual,70.13,50.41,72.59
@@ -4890,7 +4870,6 @@ lens-home-202627,PlanetFoot,actual,89.89,89.89,89.89
 lens-home-202627,AdidasES,actual,100,100,100
 lens-home-202627,AdidasPT,actual,100,100,100
 lens-home-202627,Pro:Direct ES,actual,100,70,70
-lens-home-202627,FootStoreES,actual,65,57.47,71.22
 lens-home-202627,FootStoreFR,actual,65,57.03,70.59
 lens-home-202627,SportIsGoodFR,actual,70,70,70.59
 lille-away-202627,FootStoreFR,actual,80.11,76.81,78.39
@@ -5077,7 +5056,7 @@ frankfurt-home-202526,AdidasPT,actual,70,50,50
 japon-home-2025,PlanetFoot,actual,87.99,87.99,87.99
 monaco-third-202526,PlanetFoot,actual,103,103,103
 monaco-third-202526,Futbol Emotion,actual,59.99,49.99,49.99
-nigeria-training-202627,FootStoreES,actual,65.85,61.03,62.44
+nigeria-training-202627,FootStoreES,actual,65.85,60.53,60.53
 tottenham-training-202627,FootStoreES,actual,62.91,60.46,60.96
 ajax-home-202526,Pro:Direct ES,actual,70,40,40
 ajax-home-202526,eBay ES,actual,56.55,57.36,57.36
@@ -5287,7 +5266,7 @@ chelsea-away-202627,eBay ES,actual,92.59,92.59,92.59
 chelsea-away-202627,Futbol Emotion,actual,109.99,92.99,92.99
 chelsea-away-202627,Futbol Emotion,actual,159.99,135.99,135.99
 chelsea-third-202627,Futbol Factory,actual,109.95,93.46,109.95
-chelsea-third-202627,ForumSport,actual,80.29,80.29,80.29
+chelsea-third-202627,ForumSport,actual,81.39,81.39,81.39
 chelsea-third-202627,FootStoreES,actual,88.89,85.21,85.71
 chelsea-third-202627,Futbol Emotion,actual,109.99,92.99,92.99
 chelsea-third-202627,Futbol Emotion,actual,159.99,135.99,135.99
@@ -5311,7 +5290,7 @@ manutd-third-202627,SportIsGoodFR,actual,70,70,70.59
 manutd-third-202627,FootStoreFR,actual,70,55,70.59
 psg-prematch-202627,Futbol Factory,actual,64.95,55.21,59.95
 psg-prematch-202627,ForumSport,actual,49.76,46.61,49.76
-psg-prematch-202627,FootStoreES,actual,58.94,69,69
+psg-prematch-202627,FootStoreES,actual,58.94,55.15,55.15
 psg-prematch-202627,FootStoreFR,actual,58.14,55.7,56.2
 psg-prematch-202627,Futbol Emotion,actual,69.99,51.99,51.99
 realsociedad-training-202627,ForumSport,actual,41.85,37.59,39.99
@@ -5331,10 +5310,8 @@ toulouse-away-202627,SportIsGoodFR,actual,71.62,71.62,76.15
 toulouse-away-202627,PlanetFoot,actual,89.99,89.99,89.99
 toulouse-away-202627,FootStoreES,actual,77.31,73.22,75.82
 boca-away-202627,AdidasES,actual,100,100,100
-boca-away-202627,AdidasPT,actual,100,100,100
 boca-away-202627,Futbol Emotion,actual,99.99,99.99,99.99
 boca-away-202627,FootStoreES,actual,79.69,72.79,72.79
-boca-away-202627,PlanetFoot,actual,89.99,89.99,89.99
 boca-away-202627,FootStoreFR,actual,78.92,72.12,75.22
 liverpool-third-202627,AdidasES,actual,150,150,150
 liverpool-third-202627,Pro:Direct ES,actual,85,70,70
@@ -5428,7 +5405,6 @@ atalanta-third-202526,Futbol Emotion,actual,31.99,26.99,26.99
 atalanta-third-202526,Pro:Direct ES,actual,50,35,35
 athleticbilbao-goalkeeper-202627,Futbol Emotion,actual,104.99,83.99,83.99
 cagliari-away-202526,Futbol Emotion,actual,42.99,42.99,42.99
-cagliari-home-202526,Futbol Emotion,actual,56.99,56.99,56.99
 celtavigo-third-202627,Futbol Emotion,actual,79.99,71.99,71.99
 cremonese-home-202526,Futbol Emotion,actual,42.99,33.99,33.99
 dinamozagreb-away-202526,Futbol Emotion,actual,35.99,31.99,31.99
@@ -5718,10 +5694,8 @@ fiorentina-retro-201617-third,eBay ES,clasica,69.88,69.88,69.88
 flamengo-retro-201516-away,eBay ES,clasica,37.63,37.63,37.63
 flamengo-retro-2023-home,eBay ES,actual,346.51,346.51,346.51
 flamengo-retro-202223-third,eBay ES,actual,310.97,310.97,310.97
-frankfurt-retro-2022-home,eBay ES,actual,75.25,75.25,75.25
 fulham-retro-201922-away,eBay ES,clasica,25.6,25.6,25.6
 gales-retro-200203-away,eBay ES,retro,86.93,86.93,86.93
-gales-retro-2018-away,eBay ES,clasica,51.97,51.97,51.97
 gales-retro-1977-home,eBay ES,retro,75.44,75.44,75.44
 gales-retro-2004-home,eBay ES,retro,64.1,64.1,64.1
 gales-retro-2020-home,eBay ES,actual,70.86,70.86,70.86
@@ -5752,7 +5726,6 @@ leeds-retro-2022-away,eBay ES,actual,69.42,69.42,69.42
 leeds-retro-1977-home,eBay ES,retro,51.99,51.99,51.99
 liverpool-retro-202021-away,eBay ES,actual,63.65,63.65,63.65
 liverpool-retro-202021-away,eBay IT,actual,92.45,92.45,92.45
-liverpool-retro-200708-home,eBay ES,clasica,63.84,63.84,63.84
 liverpool-retro-201920-third,eBay ES,clasica,148.98,148.98,148.98
 lyon-retro-199596-home,eBay IT,retro,102.98,102.98,102.98
 mallorca-retro-201920-home,eBay ES,clasica,75.28,75.28,75.28
@@ -6007,7 +5980,6 @@ kawasakifrontale-retro-2019-home,eBay ES,clasica,147.96,147.96,147.96
 laspalmas-retro-2010-home,eBay ES,clasica,53.79,53.79,53.79
 lasvegaslights-retro-2022-away,eBay ES,actual,64.1,64.1,64.1
 minnesotaunited-retro-201718-home,eBay IT,clasica,53.59,53.59,53.59
-parmacalcio-retro-199900-home,eBay IT,retro,68.2,68.2,68.2
 parmacalcio-retro-2002-home,eBay ES,retro,196.52,196.52,196.52
 perugia-retro-201011-away,eBay ES,clasica,44,44,44
 pumasunam-retro-2010-away,eBay IT,clasica,139.34,139.34,139.34
@@ -6018,7 +5990,6 @@ sanjoseearthquakes-retro-2015-home,eBay ES,clasica,69.1,69.1,69.1
 tampicomadero-retro-201819-away,eBay IT,clasica,49,49,49
 venezia-retro-199900-home,eBay ES,retro,110,110,110
 munich1860-retro-1995-home,eBay ES,retro,197.67,197.67,197.67
-nashvillesc-retro-2024-third,eBay ES,actual,80.25,80.25,80.25
 oaklandroots-retro-2023-away,eBay ES,actual,92.09,92.09,92.09
 schalke04-retro-202425-away,eBay ES,actual,59.99,59.99,59.99
 udinese-home-202627,FootStoreFR,actual,81.85,78.47,80.06
@@ -6195,7 +6166,6 @@ inglaterra-goalkeeper-women,Amazon,actual,109.99,109.99,109.99
 parisfc-home-women,FootStoreFR,actual,51.23,48.84,49.34
 parisfc-home-women,SportIsGoodFR,actual,52.77,52.77,50.27
 porto-home-women,FootStoreFR,actual,77.49,66.5,76
-porto-home-women,FootStoreES,actual,78.19,76.02,76.52
 porto-home-women,Futbol Emotion,actual,94.99,94.99,94.99
 psg-goalkeeper-women,FootStoreFR,actual,106.51,97.48,99.39
 psg-third-women,FootStoreFR,actual,64,64,64
@@ -6465,7 +6435,6 @@ peru-retro-2022-home,eBay ES,actual,64.45,64.45,64.45
 polonia-retro-2002-home,eBay ES,retro,128.59,128.59,128.59
 polonia-retro-202021-home,eBay ES,actual,48.25,48.25,48.25
 rangers-retro-200405-away,eBay ES,retro,169.49,169.49,169.49
-tigresuanl-retro-2017-home,eBay ES,clasica,53.11,53.11,53.11
 charlton-training-kids,Reebok DE,actual,22,22,22
 charlton-goalkeeper-kids,Reebok DE,actual,30,30,30
 charlton-third-kids,Reebok DE,actual,30,30,30
@@ -6478,10 +6447,8 @@ charlton-prematch-kids,Reebok DE,actual,22,22,22
 charlton-goalkeeper-202526,Reebok DE,actual,42,42,42
 charlton-goalkeeper-third-202526,Reebok DE,actual,42,42,42
 charlton-home-kids,Reebok DE,actual,30,30,30
-charlton-goalkeeper-away-kids,Reebok DE,actual,30,30,30
 mkdons-away-kids,Reebok DE,actual,25,25,25
 mkdons-prematch-kids,Reebok DE,actual,19,19,19
-mkdons-training-202526,Reebok DE,actual,22.5,22.5,22.5
 mkdons-away-202526,Reebok DE,actual,35,35,35
 mkdons-goalkeeper-202526,Reebok DE,actual,35,35,35
 mkdons-goalkeeper-kids,Reebok DE,actual,25,25,25
@@ -6489,7 +6456,6 @@ mkdons-home-kids,Reebok DE,actual,25,25,25
 hibernian-home-women,Reebok DE,actual,52,75,75
 hansarostock-home-kids,Reebok DE,actual,59,85,85
 hansarostock-home-women,Reebok DE,actual,59,85,85
-hansarostock-home-202627,Reebok DE,actual,59,85,85
 hibernian-home-202627,Reebok DE,actual,52,75,75
 espana-prematch-women,FootStoreES,actual,70,70,70
 espana-prematch-women,Futbol Emotion,actual,69.99,69.99,69.99
@@ -6688,11 +6654,7 @@ fczurich-home-202526,Futbol Emotion,actual,44.99,35.99,35.99
 francia-training-kids,Futbol Emotion,actual,26.99,26.99,26.99
 frankfurt-home-kids,Futbol Emotion,actual,74.99,59.99,59.99
 getafe-away-202627,Futbol Emotion,actual,69.99,69.99,69.99
-gimnastic-away-202526,Futbol Emotion,actual,48.99,48.99,48.99
-gimnastic-away-kids,Futbol Emotion,actual,44.99,44.99,44.99
 gimnastic-goalkeeper-202526,Futbol Emotion,actual,48.99,48.99,48.99
-gimnastic-goalkeeper-kids,Futbol Emotion,actual,44.99,44.99,44.99
-gimnastic-home-kids,Futbol Emotion,actual,48.99,48.99,48.99
 gimnastic-training-202526,Futbol Emotion,actual,30.99,18,30.99
 gimnastic-training-kids,Futbol Emotion,actual,27.99,16,27.99
 girona-away-kids,Futbol Emotion,actual,36.99,33.99,33.99
@@ -6705,16 +6667,12 @@ granada-away-202526,Futbol Emotion,actual,50.99,46.99,46.99
 granada-home-202526,Futbol Emotion,actual,58.99,50.99,50.99
 granada-home-kids,Futbol Emotion,actual,47.99,39.99,39.99
 granada-third-202526,Futbol Emotion,actual,50.99,50.99,58.99
-granada-training-202526,Futbol Emotion,actual,26.99,21.99,21.99
 hellasverona-home-202627,Futbol Emotion,actual,89.99,89.99,89.99
 huesca-away-kids,Futbol Emotion,actual,44.99,44.99,44.99
 huesca-away-women,Futbol Emotion,actual,48.99,21,21
 huesca-goalkeeper-202526,Futbol Emotion,actual,44.99,21,44.99
 huesca-goalkeeper-kids,Futbol Emotion,actual,41.99,19.5,19.5
-huesca-home-202526,Futbol Emotion,actual,44.99,44.99,44.99
 huesca-home-kids,Futbol Emotion,actual,41.99,19.5,19.5
-huesca-third-202526,Futbol Emotion,actual,34.99,34.99,34.99
-huesca-third-kids,Futbol Emotion,actual,31.99,31.99,31.99
 huesca-training-202526,Futbol Emotion,actual,19.99,9.9,19.99
 inglaterra-training-kids,Futbol Emotion,actual,26.99,21.99,21.99
 intermiami-away-202627-kids,Futbol Emotion,actual,44.99,44.99,44.99
@@ -6804,7 +6762,6 @@ mancity-home-202627-kids,Futbol Emotion,actual,79.99,79.99,79.99
 mancity-prematch-kids,Futbol Emotion,actual,23.99,20.99,23.99
 mancity-prematch-202627-kids,Futbol Emotion,actual,59.99,50.99,50.99
 mancity-third-202627-kids,Futbol Emotion,actual,79.99,67.99,67.99
-mancity-training-kids,Futbol Emotion,actual,26.99,21.99,21.99
 mancity-training-202627-kids,Futbol Emotion,actual,37.99,37.99,37.99
 manutd-away-202627-kids,Futbol Emotion,actual,74.99,63.99,63.99
 manutd-home-202627-kids,Futbol Emotion,actual,74.99,63.99,63.99
@@ -6845,7 +6802,6 @@ porto-home-202526-kids,Futbol Emotion,actual,33.99,29.99,33.99
 porto-home-202627-kids,Futbol Emotion,actual,74.99,63.99,63.99
 porto-third-kids,Futbol Emotion,actual,33.99,29.99,29.99
 porto-third-202627-kids,Futbol Emotion,actual,74.99,55.99,55.99
-porto-training-202526,Futbol Emotion,actual,29.99,29.99,29.99
 porto-training-202627,Futbol Emotion,actual,54.99,40.99,40.99
 porto-training-kids,Futbol Emotion,actual,39.99,33.99,33.99
 portugal-training-kids,Futbol Emotion,actual,37.99,37.99,37.99
@@ -7022,7 +6978,6 @@ como-away-women,ComoFCShop,actual,125,125,125
 hertaberlin-retro-202223-home,eBay ES,actual,59.65,59.65,59.65
 holsteinkiel-retro-202425-away,eBay ES,actual,75,75,75
 kaizerchiefs-retro-201819-away,eBay ES,clasica,61.5,61.5,61.5
-atleticomadrid-training-202526-kids,Futbol Emotion,actual,23.99,23.99,23.99
 parisfc-training-202627,FootStoreES,actual,52.25,44,52.25
 parisfc-training-202627,AdidasES,actual,55,55,55
 parisfc-training-202627,AdidasPT,actual,55,55,55
@@ -7033,7 +6988,6 @@ acmilan-prematch-rosa-202526,Futbol Emotion,actual,38.99,31.99,31.99
 acmilan-prematch-away-202627,Futbol Emotion,actual,64.99,64.99,64.99
 acmilan-training-amarillo-202526,Futbol Emotion,actual,26.99,22.99,22.99
 acmilan-training-negro-202526,Futbol Emotion,actual,29.99,24.99,24.99
-acmilan-training-negro-202526-kids,Futbol Emotion,actual,26.99,21.99,21.99
 acmilan-training-blanco-202627,Futbol Emotion,actual,49.99,49.99,49.99
 acmilan-training-gris-202627-kids,Futbol Emotion,actual,44.99,37.99,37.99
 alemania-prematch-away-2026,Futbol Emotion,actual,37.99,34.99,34.99
@@ -7044,7 +6998,6 @@ atalanta-prematch-azul-202526,Futbol Emotion,actual,29.99,26.99,26.99
 atalanta-prematch-azul-202627,Futbol Emotion,actual,64.99,64.99,64.99
 athleticbilbao-goalkeeper-away-202526,Futbol Emotion,actual,44.99,35.99,35.99
 athleticbilbao-goalkeeper-home-202627,Futbol Emotion,actual,104.99,77.99,77.99
-athleticbilbao-prematch-azul-202526,Futbol Emotion,actual,39.99,31.99,31.99
 athleticbilbao-prematch-negro-202526,Futbol Emotion,actual,39.99,35.99,35.99
 athleticbilbao-prematch-gris-202526-kids,Futbol Emotion,actual,33.99,30.99,30.99
 athleticbilbao-prematch-negro-202526-kids,Futbol Emotion,actual,40.99,40.99,40.99
@@ -7070,15 +7023,10 @@ espana-home-rojo-2026-kids,Futbol Emotion,actual,74.99,74.99,74.99
 espana-prematch-away-2026,Futbol Emotion,actual,69.99,69.99,69.99
 espana-prematch-away-2026,Futbol Emotion,actual,55.99,43.99,43.99
 genoa-home-202627,Futbol Emotion,actual,84.99,84.99,84.99
-gimnastic-goalkeeper-away-202526,Futbol Emotion,actual,48.99,48.99,48.99
-gimnastic-goalkeeper-third-202526,Futbol Emotion,actual,48.99,48.99,48.99
-gimnastic-goalkeeper-home-202526-kids,Futbol Emotion,actual,44.99,44.99,44.99
-gimnastic-goalkeeper-third-202526-kids,Futbol Emotion,actual,44.99,44.99,44.99
 gimnastic-training-rojo-202526,Futbol Emotion,actual,37.99,18,37.99
 gimnastic-training-negro-202526,Futbol Emotion,actual,30.99,18,30.99
 gimnastic-training-rojo-202526-kids,Futbol Emotion,actual,27.99,16,27.99
 huesca-goalkeeper-away-202526,Futbol Emotion,actual,44.99,21,44.99
-huesca-goalkeeper-third-202526,Futbol Emotion,actual,44.99,44.99,44.99
 huesca-goalkeeper-away-202526-kids,Futbol Emotion,actual,41.99,19.5,19.5
 huesca-goalkeeper-third-202526-kids,Futbol Emotion,actual,41.99,19.5,41.99
 huesca-training-azul-oscuro-202526,Futbol Emotion,actual,19.99,9.9,19.99
@@ -7095,7 +7043,6 @@ mallorca-training-amarillo-202526,Futbol Emotion,actual,35.99,21.99,21.99
 mancity-prematch-azul-202526,Futbol Emotion,actual,25.99,15.99,22.99
 mancity-prematch-negro-202526-kids,Futbol Emotion,actual,29.99,23.99,23.99
 manutd-prematch-away-202627,Futbol Emotion,actual,69.99,58.99,58.99
-porto-prematch-azul-oscuro-202526,Futbol Emotion,actual,35.99,26.99,26.99
 porto-prematch-azul-oscuro-202627,Futbol Emotion,actual,64.99,64.99,64.99
 porto-prematch-blanco-202627,Futbol Emotion,actual,64.99,64.99,64.99
 porto-training-purpura-202627,Futbol Emotion,actual,40,40,40
@@ -7141,8 +7088,6 @@ guingamp-home-202627,FootStoreES,actual,80.59,73.84,75.43
 guingamp-home-202627,FootStoreFR,actual,79.55,72.71,74.28
 guingamp-third-202627,FootStoreES,actual,80.59,73.84,75.43
 guingamp-third-202627,FootStoreFR,actual,79.55,72.71,74.28
-redstarfc-home-202526,FootStoreES,actual,80.59,74.54,74.54
-redstarfc-home-202526,FootStoreFR,actual,79.55,73.87,73.87
 bosnia-retro-2014-away,eBay ES,clasica,72.59,72.59,72.59
 bosnia-retro-2014-home,eBay ES,clasica,72.59,72.59,72.59
 bosnia-retro-2014-home,eBay IT,clasica,73.19,73.19,73.19
@@ -7204,7 +7149,6 @@ sunderland-retro-202021-away,eBay ES,actual,39.05,39.05,39.05
 sunderland-retro-200708-home,eBay ES,clasica,29.85,29.85,29.85
 tottenham-retro-201516-home,eBay ES,clasica,88.57,88.57,88.57
 manutd-retro-201920-away,eBay IT,clasica,56.52,56.52,56.52
-celtavigo-training-202526,Futbol Emotion,actual,34.99,22.99,22.99
 celtavigo-retro-202425-home,eBay ES,actual,50.55,50.55,50.55
 levante-retro-202122-home,eBay IT,actual,59.68,61.01,61.01
 realbetis-retro-200809-home,eBay ES,clasica,52.07,52.07,52.07
@@ -7318,7 +7262,6 @@ sandiegofc-retro-202425-away,eBay ES,actual,65.04,65.04,65.04
 sudafrica-retro-2010-away,eBay ES,clasica,65,65,65
 sudafrica-retro-202324-away,eBay ES,actual,55.25,55.25,55.25
 sudafrica-retro-2010-home,eBay ES,clasica,75.89,75.89,75.89
-venezuela-retro-202324-home,eBay ES,actual,70.42,70.42,70.42
 venezuela-retro-202425-home,eBay ES,actual,59.63,59.63,59.63
 paisesbajos-prematch-2026,FootStoreES,actual,64.62,59.16,60.55
 paisesbajos-prematch-2026,FootStoreFR,actual,63.71,58.16,59.52
@@ -7386,31 +7329,19 @@ werderbremen-retro-200708-away,eBay ES,clasica,88.76,91.08,91.08
 werderbremen-retro-201112-away,eBay ES,clasica,64.03,72.88,72.88
 wolfsburg-retro-199900-home,eBay ES,retro,333.18,341.89,341.89
 wolfsburg-retro-201112-home,eBay ES,clasica,76.6,78.6,78.6
-peru-home-kids,eBay ES,actual,86,88.25,88.25
-dinamarca-retro-2012-home,eBay ES,clasica,75.79,77.22,77.22
-gales-retro-2022-away,eBay ES,actual,75.79,77.22,77.22
-peru-retro-2018-away,eBay IT,clasica,57.44,58.94,58.94
 polonia-retro-201213-home,eBay ES,clasica,129,132.38,132.38
-suecia-retro-202324-away,eBay ES,actual,97.45,99.28,99.28
 suiza-retro-2010-away,eBay ES,clasica,107.51,110.32,110.32
 suiza-retro-202223-away,eBay ES,actual,32.49,32.46,32.46
-suiza-retro-202223-home,eBay ES,actual,58.47,89.35,89.35
-suiza-retro-2024-home,eBay ES,actual,61.71,94.87,94.87
 fiorentina-third-202627,FootStoreES,actual,68,62,62
 fiorentina-third-202627,FootStoreFR,actual,57,52,53
 westham-training-202627,Futbol Factory,actual,64.95,55.21,64.95
 gremio-home-2026,eBay ES,actual,59.3,55.16,55.16
-penarol-home-2026,eBay ES,actual,59.82,60.68,60.68
 ajax-retro-201415-home,eBay ES,clasica,80.85,80.85,80.85
 corinthians-retro-199900-away,eBay ES,retro,45.27,46.33,46.33
 corinthians-retro-199900-home,eBay ES,retro,45.27,46.33,46.33
 flamengo-retro-202223-home,eBay ES,actual,53.75,38.6,38.6
-flamengo-retro-2024-third,eBay ES,actual,52.21,52.95,52.95
 koln-retro-202324-home,eBay ES,actual,63.89,63.89,63.89
-monaco-retro-201819-home,eBay ES,clasica,53.75,55.15,55.15
 palmeiras-retro-202021-away,eBay ES,actual,86.24,70.6,70.6
-penarol-retro-202223-home,eBay ES,actual,70.7,71.71,71.71
-penarol-retro-2024-third,eBay ES,actual,59.82,60.68,60.68
 polonia-retro-202425-home,eBay ES,actual,32.23,33.08,33.08
 psveindhoven-retro-199697-home,eBay ES,retro,161.79,164.1,164.1
 ucrania-retro-2002-home,eBay ES,retro,108.76,110.31,110.31
@@ -7465,3 +7396,7 @@ werderbremen-retro-200910-away,eBay ES,clasica,102.59,102.59,102.59
 alaves-away-202627,ForumSport,actual,79.99,79.99,79.99
 numancia-retro-202425-away,eBay ES,actual,68.68,68.68,70.63
 grullamorioka-retro-2024-away,eBay ES,actual,59.62,59.62,59.62
+athleticbilbao-home-kids,Futbol Emotion,actual,41.99,41.99,41.99
+honduras-retro-2023-away,eBay IT,actual,97.7,99.6,99.6
+ipswichtown-retro-202324-away,eBay ES,actual,89.66,89.66,89.66
+elsalvador-home-kids,eBay ES,actual,53.83,54.88,54.88

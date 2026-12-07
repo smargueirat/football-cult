@@ -4,28 +4,28 @@
   "blackFriday": "2026-11-28",
   "after": "2026-12-02"
  },
- "generated": "2026-12-03",
+ "generated": "2026-12-07",
  "total": {
-  "n": 7466,
-  "down": 2196,
-  "up": 239,
+  "n": 7401,
+  "down": 2181,
+  "up": 228,
   "medianDropPct": 10
  },
  "byGroup": {
   "actual": {
-   "n": 5867,
-   "down": 2095,
-   "up": 195,
+   "n": 5811,
+   "down": 2080,
+   "up": 187,
    "medianDropPct": 11.1
   },
   "clasica": {
-   "n": 1085,
+   "n": 1078,
    "down": 11,
-   "up": 30,
+   "up": 27,
    "medianDropPct": 10.5
   },
   "retro": {
-   "n": 514,
+   "n": 512,
    "down": 90,
    "up": 14,
    "medianDropPct": 5.9
@@ -41,8 +41,8 @@
   },
   {
    "store": "FootStoreFR",
-   "n": 732,
-   "down": 563,
+   "n": 730,
+   "down": 561,
    "up": 28,
    "medianDropPct": 7.1
   },
@@ -55,28 +55,28 @@
   },
   {
    "store": "FootStoreES",
-   "n": 727,
-   "down": 522,
-   "up": 47,
+   "n": 723,
+   "down": 518,
+   "up": 46,
    "medianDropPct": 7.1
   },
   {
    "store": "ForumSport",
    "n": 169,
-   "down": 108,
-   "up": 9,
+   "down": 107,
+   "up": 10,
    "medianDropPct": 5.9
   },
   {
    "store": "Futbol Emotion",
-   "n": 1079,
-   "down": 657,
+   "n": 1058,
+   "down": 650,
    "up": 0,
    "medianDropPct": 15.7
   },
   {
    "store": "AdidasPT",
-   "n": 209,
+   "n": 208,
    "down": 62,
    "up": 0,
    "medianDropPct": 30
@@ -90,35 +90,35 @@
   },
   {
    "store": "eBay IT",
-   "n": 604,
+   "n": 598,
    "down": 10,
    "up": 23,
    "medianDropPct": 18.1
   },
   {
    "store": "eBay ES",
-   "n": 2678,
+   "n": 2658,
    "down": 9,
-   "up": 98,
+   "up": 88,
    "medianDropPct": 12.4
   },
   {
    "store": "PlanetFoot",
-   "n": 211,
+   "n": 208,
    "down": 0,
    "up": 0,
    "medianDropPct": 0
   },
   {
    "store": "AdidasES",
-   "n": 227,
+   "n": 224,
    "down": 0,
    "up": 2,
    "medianDropPct": 0
   },
   {
    "store": "Amazon",
-   "n": 124,
+   "n": 123,
    "down": 0,
    "up": 0,
    "medianDropPct": 0
@@ -131,9 +131,9 @@
    "medianDropPct": 0
   }
  ],
- "deep30": 171,
- "droppedBackToBase": 477,
- "droppedStill5": 1237,
- "droppedN": 2196,
- "actualRoseAfter": 1491
+ "deep30": 170,
+ "droppedBackToBase": 474,
+ "droppedStill5": 1228,
+ "droppedN": 2181,
+ "actualRoseAfter": 1482
 }
