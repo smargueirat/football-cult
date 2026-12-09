@@ -10,6 +10,10 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-09: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "honduras-retro-2023-away": "honduras-retro-202425-away",
+  "nice-away-202526": "nice-away-202627",
   // 2026-12-09: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
   "speziacalcio-third-2026": "speziacalcio-third-202627",
@@ -71,7 +75,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "guingamp-retro-202425-away": "guingamp-away-202627",
   "acmilan-retro-199900-third": "acmilan-retro-199899-third",
   "bologna-retro-2015-third": "bologna-retro-202425-third",
-  "honduras-retro-202122-away": "honduras-retro-2023-away",
+  "honduras-retro-202122-away": "honduras-retro-202425-away",
   "mexico-retro-2002-away": "mexico-retro-1998-away",
   "inglaterra-retro-199798-away": "inglaterra-retro-1996-away",
   "redstarfc-home-202526": "redstarfc-home-202627",

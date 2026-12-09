@@ -18473,22 +18473,6 @@ const productsData = [
     ],
   },
 {
-    id: "nice-away-202526",
-    teamKey: "nice",
-    season: "2025/26",
-    typeKey: "away",
-    colorHex: "#CC0000",
-    colorHexSecondary: "#000000",
-    jerseyPattern: "solid",
-    brand: "kappa",
-    offers: [
-      { store: "FootStoreES", price: 75.34, shipping: 11.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=43654219311&a=3013769&m=65912", title: "Camiseta de visitante OGC Nice 2025/26", inStock: false, sizes: ["S", "M", "L", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2F2%2F0%2F2025_08_kappa_311q2cw-s03_0.jpg&feedId=89032&k=2eacca694de728ea7f5b7c689755cf39c47b2d8a" },
-      { store: "FootStoreFR", price: 73.19, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F311q2cw-s03-maillot-exterieur-ogc-nice-2025-26-white-vanilla-green-artichoke-orange-coral-sponsor", title: "Maillot Extérieur OGC Nice 2025/26", inStock: false, sizes: ["S", "M", "L", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/2/0/2025_08_kappa_311q2cw-s03_0.webp" },
-      { store: "eBay ES", price: 108.02, shipping: 26.02, currency: "EUR", url: "https://www.ebay.es/itm/298365805909?_skw=OGC+Nice+away+soccer+jersey&hash=item4577fce555%3Ag%3AYkIAAeSwB-1qGdWV&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva OGC Nice 2025/26 visitante grande para hombre", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/YkIAAeSwB-1qGdWV/s-l1600.jpg" },
-      { store: "SportIsGoodFR", price: 74.69, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F311q2cw-s03-maillot-exterieur-ogc-nice-2025-26-white-vanilla-green-artichoke-orange-coral-sponsor", title: "Maillot Extérieur OGC Nice 2025/26", inStock: false, sizes: ["XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/2/0/2025_08_kappa_311q2cw-s03_0.webp" },
-    ],
-  },
-{
     id: "nice-home-202526",
     teamKey: "nice",
     season: "2025/26",
@@ -89993,20 +89977,6 @@ const productsData = [
     ],
   },
 {
-    id: "honduras-retro-2023-away",
-    teamKey: "honduras",
-    season: "2023",
-    typeKey: "retro",
-    colorHex: "#00287A",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    brand: "joma",
-    offers: [
-      { store: "eBay", price: 69.99, shipping: 6.5, currency: "USD", url: "https://www.ebay.com/itm/155563534456?_skw=Honduras+away+soccer+jersey&hash=item24384f2878%3Ag%3A9tIAAOSwOhNkZ97P&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Joma Official Honduras Away Jersey 2023 Adult Color Black/Aqua", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/9tIAAOSwOhNkZ97P/s-l1600.jpg" },
-      { store: "eBay IT", price: 101.4, shipping: 31.21, currency: "EUR", url: "https://www.ebay.it/itm/386255205419?_skw=Honduras+away+soccer+jersey&hash=item59ee9ab42b%3Ag%3ARooAAOSw0Ahnw5VX&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia calcio uomo Joma Honduras Away 2023", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/RooAAOSw0Ahnw5VX/s-l1600.jpg" },
-    ],
-  },
-{
     id: "honduras-retro-202122-home",
     teamKey: "honduras",
     season: "2021/22",
@@ -90703,18 +90673,6 @@ const productsData = [
     ],
   },
 {
-    id: "leeds-goalkeeper-202627",
-    teamKey: "leeds",
-    season: "2026/27",
-    typeKey: "goalkeeper",
-    colorHex: "#FFFFFF",
-    colorHexSecondary: "#1D428A",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay GB", price: 70.0, shipping: 2.95, currency: "GBP", url: "https://www.ebay.co.uk/itm/327296579346?_skw=Leeds+United+goalkeeper+soccer+jersey&hash=item4c34657712%3Ag%3AaZ8AAeSwDy9q%7Ey12&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Leeds United Football Shirt Goalkeeper 2026-27 adidas Green Mens Premier League", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/aZ8AAeSwDy9q~y12/s-l1600.jpg" },
-    ],
-  },
-{
     id: "leeds-training-202627",
     teamKey: "leeds",
     season: "2026/27",
@@ -90724,19 +90682,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay GB", price: 34.99, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/820418572164?_skw=Leeds+United+training+soccer+jersey&hash=itembf04c1ef84%3Ag%3ACVsAAeSwRORrDdrL&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Leeds United FC Tiro 26 Training Jersey Size UK XL BNWT", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/CVsAAeSwRORrDdrL/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "elsalvador-home-kids",
-    teamKey: "elsalvador",
-    season: "2025/26",
-    typeKey: "home",
-    colorHex: "#0047AB",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    ageGroup: "kids",
-    offers: [
-      { store: "eBay ES", price: 55.87, shipping: 34.59, currency: "EUR", url: "https://www.ebay.es/itm/389531254493?_skw=El+Salvador+home+soccer+jersey+kids+youth&hash=item5ab1df3edd%3Ag%3ATwkAAeSwNPhpdByz&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol juvenil local Umbro El Salvador Team 2025", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/TwkAAeSwNPhpdByz/s-l1600.jpg" },
     ],
   },
 {
