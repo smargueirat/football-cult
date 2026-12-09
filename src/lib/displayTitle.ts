@@ -61,6 +61,10 @@ const SELLER_NOISE: RegExp[] = [
   /\b(bnib|bnwt|bnwot|nwot|nwt)\b/gi,
   /\bbrand\s+new\s+(?:with\s+|w\/\s*)?tags?(?:\s+on)?\b/gi,
   /\bnew\s+with\s+tags?\b/gi,
+  // "NEW Adidas ..." / "Brand New Manchester United ...": solo AL PRINCIPIO,
+  // y nunca si sigue un nombre real (New Balance, New York, New Zealand...).
+  /^\s*brand[\s-]+new\b/i,
+  /^\s*new\b(?!\s+(?:balance|york|zealand|england|era|castle|orleans|mexico|jersey|south|saints|city|caledonia))/i,
   /\bwith\s+tags\s+on\b/gi,
   /\bcon\s+etiquetas\b/gi,
   /\bnuov[ao]\s+con\s+(?:etichett[ae]|cartellino)\b/gi,

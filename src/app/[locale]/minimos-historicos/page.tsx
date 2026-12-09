@@ -10,7 +10,7 @@ import { DealTable, DealsRelated, dealsListLd } from "@/components/hubs/DealPart
 // archivo, 3 %+ bajo su mediana). Ver historicLowRows en dealsData.ts.
 export const revalidate = 3600;
 
-const PER_SECTION = 40;
+const PER_SECTION = 20; // con 40 el HTML pesaba 944 KB (217 filas); las demás páginas de bajadas usan 24-25
 type P = { params: Promise<{ locale: string }> };
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {

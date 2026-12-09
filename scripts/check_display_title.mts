@@ -22,6 +22,13 @@ const CASOS: [string, string][] = [
   ["Napoli 2008 - 2009 Away Diadora size S/M", "Napoli 2008 - 2009 Away Diadora size S/M"],
   // saca el "nuova con etichette" de eBay IT
   ["Maglia calcio Inter 2026/27 nuova con etichette uomo XXL", "Maglia calcio Inter 2026/27 uomo XXL"],
+  // saca "NEW"/"Brand New" al principio, pero no en nombres reales
+  ["NEW Adidas Fifa Copa del Mundo 2026 Algeria Home", "Adidas Fifa Copa del Mundo 2026 Algeria Home"],
+  ["Brand New Manchester United 1992 1993 Away Kit", "Manchester United 1992 1993 Away Kit"],
+  ["New Balance FC Porto Third Jersey 2026-2027", "New Balance FC Porto Third Jersey 2026-2027"],
+  ["NEW BALANCE Liverpool 2019 Home Shirt", "NEW Balance Liverpool 2019 Home Shirt"],
+  ["New Zealand 2023 Home Jersey", "New Zealand 2023 Home Jersey"],
+  ["Newcastle United Home Shirt 2025", "Newcastle United Home Shirt 2025"],
   // si la limpieza se comería el título entero, se devuelve el original
   ["BNWT NWT", "BNWT NWT"],
 ];

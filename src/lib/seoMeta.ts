@@ -96,16 +96,28 @@ const DESC: Record<
   (o: { subject: string; n: number; price?: string; country: string }) => string
 > = {
   es: ({ subject, n, price, country }) =>
-    `${subject}: ${n > 1 ? `compara ${n} tiendas` : "precio en 1 tienda"}${price ? `, desde ${price} con envío a ${country}` : ""}. Precios revisados a diario y enlace directo a la tienda.`,
+    `${subject}: ${n > 1 ? `compara ${n} tiendas` : "precio en 1 tienda"}${price ? `, desde ${price} con envío a ${country}` : ""}.`,
   en: ({ subject, n, price, country }) =>
-    `${subject}: ${n > 1 ? `compare ${n} stores` : "price at 1 store"}${price ? `, from ${price} delivered to ${country}` : ""}. Prices checked daily, direct link to the store.`,
+    `${subject}: ${n > 1 ? `compare ${n} stores` : "price at 1 store"}${price ? `, from ${price} delivered to ${country}` : ""}.`,
   pt: ({ subject, n, price, country }) =>
-    `${subject}: ${n > 1 ? `compare ${n} lojas` : "preço em 1 loja"}${price ? `, a partir de ${price} com envio para ${country}` : ""}. Preços revistos todos os dias e link direto para a loja.`,
+    `${subject}: ${n > 1 ? `compare ${n} lojas` : "preço em 1 loja"}${price ? `, a partir de ${price} com envio para ${country}` : ""}.`,
   fr: ({ subject, n, price, country }) =>
-    `${subject} : ${n > 1 ? `comparez ${n} boutiques` : "prix dans 1 boutique"}${price ? `, dès ${price} livré en ${country}` : ""}. Prix vérifiés chaque jour, lien direct vers la boutique.`,
+    `${subject} : ${n > 1 ? `comparez ${n} boutiques` : "prix dans 1 boutique"}${price ? `, dès ${price} livré en ${country}` : ""}.`,
   it: ({ subject, n, price, country }) =>
-    `${subject}: ${n > 1 ? `confronta ${n} negozi` : "prezzo in 1 negozio"}${price ? `, da ${price} con spedizione in ${country}` : ""}. Prezzi controllati ogni giorno, link diretto al negozio.`,
+    `${subject}: ${n > 1 ? `confronta ${n} negozi` : "prezzo in 1 negozio"}${price ? `, da ${price} con spedizione in ${country}` : ""}.`,
 };
+
+// Frase genérica: solo entra si cabe. Google corta la descripción hacia los
+// 155-160 caracteres y el código de fabricante (único, y lo que se busca
+// literalmente) vale más que esta coletilla.
+const TAIL: Record<HubLocale, string> = {
+  es: "Precios revisados a diario y enlace directo a la tienda.",
+  en: "Prices checked daily, direct link to the store.",
+  pt: "Preços revistos todos os dias e link direto para a loja.",
+  fr: "Prix vérifiés chaque jour, lien direct vers la boutique.",
+  it: "Prezzi controllati ogni giorno, link diretto al negozio.",
+};
+const MAX_DESC = 160;
 
 const CODE_LABEL: Record<HubLocale, string> = { es: "Código del fabricante:", en: "Manufacturer code:", pt: "Código do fabricante:", fr: "Référence fabricant :", it: "Codice produttore:" };
 
@@ -117,7 +129,11 @@ export function describe(subject: string, offers: readonly MoneyOffer[], locale:
     price,
     country: findCountry(MARKET[locale]).name[locale],
   });
-  return code ? `${d} ${CODE_LABEL[locale]} ${code}.` : d;
+  let out = d;
+  for (const extra of [code ? `${CODE_LABEL[locale]} ${code}.` : "", TAIL[locale]]) {
+    if (extra && out.length + 1 + extra.length <= MAX_DESC) out += ` ${extra}`;
+  }
+  return out;
 }
 
 // ---------------------------------------------------------------- unicidad

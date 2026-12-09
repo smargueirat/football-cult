@@ -25,7 +25,7 @@ export default function Header() {
   const { t, locale } = useLanguage();
 
   return (
-    <header className="glass-panel sticky top-0 z-50 border-b border-[#C9A24B]/25">
+    <header className="solid-panel sticky top-0 z-50 border-b border-[#C9A24B]/25">
       <div className="mx-auto flex w-full max-w-[1800px] items-center justify-between px-3 py-2 sm:px-8 sm:py-2.5">
         <div className="flex min-w-0 items-center gap-1 sm:gap-4">
           <MobileMenu />

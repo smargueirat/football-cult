@@ -405,3 +405,14 @@ body {
   background: transparent;
 }
 
+
+/* Filas de las tablas de bajadas/mínimos (DealParts.tsx): cientos de filas por
+   página, y cada clase larga se repetía dos veces (HTML + carga RSC). */
+.dt-td { @apply px-2 py-2 align-top; }
+.dt-row { @apply border-t border-[#C9A24B]/20; }
+.dt-cell { @apply flex items-start gap-3; }
+.dt-thumb { @apply flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-[#C9A24B]/25 bg-white; }
+.dt-img { @apply h-full w-full object-contain; }
+.dt-name { @apply font-medium text-[#1B3B2B] underline decoration-[#C9A24B]/60 underline-offset-2; }
+.dt-mprice { @apply mt-1 block font-semibold text-[#1B3B2B] sm:hidden; }
+.dt-go { @apply mt-1.5 flex min-h-11 w-fit items-center rounded-full bg-[#1B3B2B] px-3 py-1 text-xs font-medium text-[#F3E9C9] hover:bg-[#15301f]; }

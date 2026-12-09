@@ -20,10 +20,10 @@ const GO_KIND: Record<DealRow["section"], GoKind> = { camiseta: "j", botas: "b",
 /** Miniatura de producto para las tablas: sin foto no se puede comprobar de un vistazo que la fila es lo que dice. */
 export function DealThumb({ src, alt }: { src: string; alt: string }) {
   return (
-    <span className="flex h-16 w-16 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-[#C9A24B]/25 bg-white">
+    <span className="dt-thumb">
       {src && (
         // eslint-disable-next-line @next/next/no-img-element
-        <img src={getDisplaySrc(src, 160)} alt={alt} width={64} height={64} loading="lazy" decoding="async" className="h-full w-full object-contain" />
+        <img src={getDisplaySrc(src, 160)} alt={alt} width={64} height={64} loading="lazy" decoding="async" className="dt-img" />
       )}
     </span>
   );
@@ -32,7 +32,7 @@ export function DealThumb({ src, alt }: { src: string; alt: string }) {
 export function DealTable({ rows, locale, mode }: { rows: DealRow[]; locale: HubLocale; mode: "drop" | "low" }) {
   const c = DEALS[locale].col;
   const th = "px-2 py-2 text-left font-semibold";
-  const td = "px-2 py-2 align-top";
+  const td = "dt-td";
   return (
     <div className="overflow-x-auto rounded-2xl border border-[#C9A24B]/35 bg-[#fffdf8]">
       <table className="w-full min-w-[720px] text-sm text-[#3a3a36]">
@@ -49,22 +49,22 @@ export function DealTable({ rows, locale, mode }: { rows: DealRow[]; locale: Hub
         </thead>
         <tbody>
           {rows.map((r) => (
-            <tr key={`${r.section}/${r.item.id}`} className="border-t border-[#C9A24B]/20">
+            <tr key={`${r.section}/${r.item.id}`} className="dt-row">
               <td className={td}>
-                <div className="flex items-start gap-3">
+                <div className="dt-cell">
                 <DealThumb src={dealImage(r)} alt={dealName(r, locale)} />
                 <div className="min-w-0">
-                <Link className="font-medium text-[#1B3B2B] underline decoration-[#C9A24B]/60 underline-offset-2" href={dealHref(r, locale)}>
+                <Link className="dt-name" href={dealHref(r, locale)}>
                   {dealName(r, locale)}
                 </Link>
                 {/* Celular: la columna del precio queda fuera de pantalla; se repite acá. */}
-                <span className="mt-1 block font-semibold text-[#1B3B2B] sm:hidden">{formatOfferMoney(r.price, r.currency, locale)}</span>
+                <span className="dt-mprice">{formatOfferMoney(r.price, r.currency, locale)}</span>
                 {/* Directo a la tienda: la tabla era solo enlaces a fichas. */}
                 <a
                   href={goHref({ kind: GO_KIND[r.section], productId: r.item.id, url: r.offerUrl, locale, origin: "bajadas" })}
                   target="_blank"
                   rel="noopener noreferrer nofollow sponsored"
-                  className="mt-1.5 flex min-h-11 w-fit items-center rounded-full bg-[#1B3B2B] px-3 py-1 text-xs font-medium text-[#F3E9C9] hover:bg-[#15301f]"
+                  className="dt-go"
                 >
                   {CONV[locale].goStore.replace("{store}", r.store)} →
                 </a>
