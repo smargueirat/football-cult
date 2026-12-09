@@ -36285,6 +36285,23 @@ const minedBootProductsChunk4: BootProduct[] = [
     ],
   },
   {
+    id: "cloviscalcadosbr-topper-futsal-slick-iv-topper-tp04140006-ic",
+    brand: "Topper",
+    model: "Futsal Slick IV Topper TP04140006",
+    groundType: "IC",
+    offers: [
+      {
+        store: "ClovisCalcadosBR",
+        price: 129.99,
+        shipping: 0,
+        currency: "BRL",
+        url: "https://www.awin1.com/pclick.php?p=41741922400&a=3013769&m=107702",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acloviscalcados.vteximg.com.br%2Farquivos%2Fids%2F1291631_2&feedId=98680&k=68d6ff7bbe9061a3862fc34f755f71134026c1e0",
+        sizes: ["37"],
+      },
+    ],
+  },
+  {
     id: "cloviscalcadosbr-topper-futsal-slick-v-topper-tp0492-ic",
     brand: "Topper",
     model: "Futsal Slick V Topper TP0492",
@@ -38310,6 +38327,23 @@ const minedBootProductsChunk4: BootProduct[] = [
     ],
   },
   {
+    id: "decathlonie-kipsta-football-boots-viralto-iv-premium-leather-fg-pro-evolution-jewel-of-romelu-fg",
+    brand: "KIPSTA",
+    model: "Football Boots Viralto IV Premium Leather FG Pro Evolution - Jewel of Romelu",
+    groundType: "FG",
+    offers: [
+      {
+        store: "DecathlonIE",
+        price: 80.0,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=38493097625&a=3013769&m=37550",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontents.mediadecathlon.com%2Fp2615537%2Fk%2426ab964dee4763cd93730daf615a7549%2Fleather-football-boots-viralto-iv-premium-fg-black.jpg%3Fformat%3Dauto%26quality%3D40%26f%3D800x800&feedId=80635&k=eade39865df92d3c30644e5daca91a9477dec6d5",
+        sizes: [],
+      },
+    ],
+  },
+  {
     id: "decathlonie-kipsta-football-boots-viralto-iv-premium-leather-sg-pro-evolution-sg",
     brand: "KIPSTA",
     model: "Football Boots Viralto IV Premium Leather SG - Pro Evolution",
@@ -39020,6 +39054,9 @@ const minedBootProductsChunk4: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk5: BootProduct[] = [
   {
     id: "decathlonie-kipsta-kids-lace-up-football-boots-viralto-i-turf-tf-orange-blue-ag-ninos",
     brand: "KIPSTA",
@@ -39056,9 +39093,6 @@ const minedBootProductsChunk4: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk5: BootProduct[] = [
   {
     id: "decathlonie-kipsta-kids-lace-up-football-boots-viralto-iii-fg-ice-green-fg-ninos",
     brand: "KIPSTA",
@@ -39661,6 +39695,23 @@ const minedBootProductsChunk5: BootProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=34727102895&a=3013769&m=37550",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontents.mediadecathlon.com%2Fp2268098%2Fk%248e46c53485932d5ab97830fd4a51270a%2Fwomen-s-futsal-trainers-eskudo-500-greyslashpink.jpg%3Fformat%3Dauto%26quality%3D40%26f%3D800x800&feedId=80635&k=340bcba226a18f152b168c4dbb57cbbaa3ebfac9",
+        sizes: [],
+      },
+    ],
+  },
+  {
+    id: "decathlonie-kipsta-women-s-mg-football-boots-viralto-iii-grey-fg",
+    brand: "KIPSTA",
+    model: "Women's MG Football Boots Viralto+ III - Grey",
+    groundType: "FG",
+    offers: [
+      {
+        store: "DecathlonIE",
+        price: 40.0,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=37600042984&a=3013769&m=37550",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acontents.mediadecathlon.com%2Fp2066732%2Fk%241baa942053fc8e1b5cf29a235d8aa526%2Fwomen-s-mg-football-boots-viralto-iii-grey.jpg%3Fformat%3Dauto%26quality%3D40%26f%3D800x800&feedId=80635&k=e73788304e223b2def9a721259582ba04768c579",
         sizes: [],
       },
     ],
@@ -42479,24 +42530,6 @@ const minedBootProductsChunk5: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fu%2Fhummel-234857-2001-black-4.webp&feedId=89032&k=a2d3fda072d7ba949d7445985aec973248afba63",
         sizes: ["24", "25", "26"],
       },
-      {
-        store: "FootStoreFR",
-        price: 31.02,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-bebe-hummel-top-star-2-0-vc-fg-black",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-4.webp",
-        sizes: ["24", "25", "26"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 30.99,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-bebe-hummel-top-star-2-0-vc-fg-black",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-4.webp",
-        sizes: ["24", "25", "26"],
-      },
     ],
   },
   {
@@ -43679,6 +43712,9 @@ const minedBootProductsChunk5: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk6: BootProduct[] = [
   {
     id: "footstorees-jako-botas-de-futbol-jako-opura-team-fg-ag-fg-ag",
     brand: "Jako",
@@ -43784,9 +43820,6 @@ const minedBootProductsChunk5: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk6: BootProduct[] = [
   {
     id: "footstorees-jako-botas-de-futbol-para-ninos-jako-classico-ii-id-ninos",
     brand: "Jako",
@@ -50585,6 +50618,9 @@ const minedBootProductsChunk6: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk7: BootProduct[] = [
   {
     id: "footstorees-mizuno-botas-de-futbol-mizuno-mrl-sala-in-ic-q1ga261640",
     brand: "Mizuno",
@@ -50708,9 +50744,6 @@ const minedBootProductsChunk6: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk7: BootProduct[] = [
   {
     id: "footstorees-mizuno-botas-de-futbol-para-ninos-mizuno-alpha-3-select-ag-ag-ninos",
     brand: "Mizuno",
@@ -57110,6 +57143,9 @@ const minedBootProductsChunk7: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk8: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-nike-mercurial-vapor-16-academy-sg-sg-fq8425-300",
     brand: "Nike",
@@ -57188,9 +57224,6 @@ const minedBootProductsChunk7: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk8: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-nike-mercurial-vapor-16-academy-tf-tf-fq8449-300",
     brand: "Nike",
@@ -62400,15 +62433,6 @@ const minedBootProductsChunk8: BootProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-hq2325-100-white-dusty-cactus-white-6acf7b7727cb0-1.webp",
         sizes: ["38.5"],
       },
-      {
-        store: "Pro:Direct ES",
-        price: 63.0,
-        shipping: 3.62,
-        currency: "EUR",
-        url: "https://www.prodirectsport.es/products/nike-phantom-6-low-academy-turf-blanco-dusty-cactus-blanco-botas-para-adultos-4005960",
-        imageUrl: "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/4005960_main.jpg?v=1796201016",
-        sizes: ["42.5", "43", "44", "44.5", "45", "45.5", "46"],
-      },
     ],
   },
   {
@@ -64205,6 +64229,9 @@ const minedBootProductsChunk8: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk9: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-nike-phantom-gx-2-club-ic-ic",
     brand: "Nike",
@@ -64274,9 +64301,6 @@ const minedBootProductsChunk8: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk9: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-nike-phantom-gx-2-elite-fg-fg-fj2559-800",
     brand: "Nike",
@@ -70799,6 +70823,9 @@ const minedBootProductsChunk9: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk10: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-nino-nike-phantom-6-low-academy-mg-mg-ninos",
     brand: "Nike",
@@ -70880,9 +70907,6 @@ const minedBootProductsChunk9: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk10: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-para-bebe-nino-nike-mercurial-vapor-17-club-ps-mg-mg-ninos-io1486-001",
     brand: "Nike",
@@ -76526,6 +76550,9 @@ const minedBootProductsChunk10: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk11: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-para-ninos-nike-phantom-6-club-ag-ag-ninos",
     brand: "Nike",
@@ -76623,9 +76650,6 @@ const minedBootProductsChunk10: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk11: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-para-ninos-nike-phantom-6-fg-mg-fg-ninos",
     brand: "Nike",
@@ -82092,6 +82116,9 @@ const minedBootProductsChunk11: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk12: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-sinteticas-nike-phantom-6-elite-low-fg-fg-hj2146-001",
     brand: "Nike",
@@ -82261,9 +82288,6 @@ const minedBootProductsChunk11: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk12: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-sinteticas-nino-nike-phantom-6-elite-low-fg-fg-ninos-hj2146-001",
     brand: "Nike",
@@ -90020,6 +90044,9 @@ const minedBootProductsChunk12: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk13: BootProduct[] = [
   {
     id: "footstorees-vizari-botas-de-futbol-para-bebes-vizari-ranger-fg-fg-ninos-vzseu93375y-10",
     brand: "Vizari",
@@ -90128,9 +90155,6 @@ const minedBootProductsChunk12: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk13: BootProduct[] = [
   {
     id: "footstorees-vizari-botas-de-futbol-para-bebes-vizari-smu-bolt-fg-fg-ninos-vzseu93370y-10",
     brand: "Vizari",
@@ -91167,6 +91191,63 @@ const minedBootProductsChunk13: BootProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fgz2455-chaussures-de-football-enfant-adidas-x-speedportal-4-fxg-own-your-football-teshpk-ftwwht-cblack",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_gz2455_1_footwear_photography_side_lateral_center_view_white_000.webp",
         sizes: ["35"],
+      },
+    ],
+  },
+  {
+    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-fg-fg-ninos-3",
+    brand: "Hummel",
+    model: "Hummel Top Star 2.0 VC FG",
+    groundType: "FG",
+    ageGroup: "kids",
+    offers: [
+      {
+        store: "FootStoreFR",
+        price: 29.69,
+        priceMax: 31.02,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-5.webp",
+        sizes: ["27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
+        sizePrices: [
+          { size: "27", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "28", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "29", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "30", price: 29.69, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "31", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "32", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "33", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "34", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "35", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "36", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "37", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "38", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+        ],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 29.61,
+        priceMax: 30.99,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-5.webp",
+        sizes: ["27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
+        sizePrices: [
+          { size: "27", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "28", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "29", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "30", price: 29.61, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "31", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "32", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "33", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "34", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "35", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "36", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "37", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "38", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+        ],
       },
     ],
   },
@@ -94123,6 +94204,9 @@ const minedBootProductsChunk13: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk14: BootProduct[] = [
   {
     id: "forumsport-adidas-adidas-predator-pro-ft-fg-fg",
     brand: "Adidas",
@@ -94192,9 +94276,6 @@ const minedBootProductsChunk13: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk14: BootProduct[] = [
   {
     id: "forumsport-joma-joma-evolution-cup-ag-ag",
     brand: "Joma",
@@ -97198,6 +97279,15 @@ const minedBootProductsChunk14: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001126988-00-P-X-20260922093139.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4NTcxN3xpbWFnZS9qcGVnfGFEbGxMMmhqWkM4eE5EQXpNalkxTkRjeU9USTBOaTl0WldScFlYTmZNVEF3TVRFeU5qazRPRjh3TUY5UVgxZ3RNakF5TmpBNU1qSXdPVE14TXprdWFuQm58ZWFjZThkOTY0NGEzYmI1MjMwZGY2ZDNiNGViOTE5MDg5OWIxY2QxMzQ3NjdiNDc5NTYwZGFmNDg2ZTMxN2NmYQ&feedId=58083&k=07788206c1bce25e292b61f010022375c49d3fbe",
         sizes: ["40", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45", "46"],
       },
+      {
+        store: "Pro:Direct ES",
+        price: 63.0,
+        shipping: 3.62,
+        currency: "EUR",
+        url: "https://www.prodirectsport.es/products/nike-phantom-6-low-academy-turf-blanco-dusty-cactus-blanco-botas-para-adultos-4005960",
+        imageUrl: "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/4005960_main.jpg?v=1796201016",
+        sizes: ["42.5", "43", "44", "44.5", "45", "45.5", "46"],
+      },
     ],
   },
   {
@@ -97306,6 +97396,9 @@ const minedBootProductsChunk14: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk15: BootProduct[] = [
   {
     id: "forumsport-nike-nike-phantom-6-low-club-tf-infantil-tf-ninos",
     brand: "Nike",
@@ -97385,9 +97478,6 @@ const minedBootProductsChunk14: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk15: BootProduct[] = [
   {
     id: "forumsport-nike-nike-phantom-gx-ii-academy-ic-ic-ninos",
     brand: "Nike",
@@ -100529,6 +100619,9 @@ const minedBootProductsChunk15: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk16: BootProduct[] = [
   {
     id: "forumsport-puma-puma-king-20-ultimate-mxs-fg",
     brand: "Puma",
@@ -100597,9 +100690,6 @@ const minedBootProductsChunk15: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk16: BootProduct[] = [
   {
     id: "forumsport-puma-puma-king-match-mg-mg",
     brand: "Puma",
@@ -103703,6 +103793,9 @@ const minedBootProductsChunk16: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk17: BootProduct[] = [
   {
     id: "futbolemotion-adidas-adidas-f50-hyperfast-elite-fg-fg-2",
     brand: "adidas",
@@ -103772,9 +103865,6 @@ const minedBootProductsChunk16: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk17: BootProduct[] = [
   {
     id: "futbolemotion-adidas-adidas-f50-hyperfast-elite-fg-nino-fg-ninos-2",
     brand: "adidas",
@@ -106837,6 +106927,9 @@ const minedBootProductsChunk17: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk18: BootProduct[] = [
   {
     id: "futbolemotion-adidas-adidas-predator-pro-ft-turf",
     brand: "adidas",
@@ -106905,9 +106998,6 @@ const minedBootProductsChunk17: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk18: BootProduct[] = [
   {
     id: "futbolemotion-adidas-adidas-super-sala-iii-ic-3",
     brand: "adidas",
@@ -109976,6 +110066,9 @@ const minedBootProductsChunk18: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk19: BootProduct[] = [
   {
     id: "futbolemotion-nike-nike-air-zoom-mercurial-superfly-10-pro-fg-fg",
     brand: "Nike",
@@ -110044,9 +110137,6 @@ const minedBootProductsChunk18: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk19: BootProduct[] = [
   {
     id: "futbolemotion-nike-nike-air-zoom-mercurial-superfly-11-academy-ag-ag-4",
     brand: "Nike",
@@ -113113,6 +113203,9 @@ const minedBootProductsChunk19: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk20: BootProduct[] = [
   {
     id: "futbolemotion-nike-nike-phantom-6-low-pro-ag-pro-eh-ag",
     brand: "Nike",
@@ -113184,9 +113277,6 @@ const minedBootProductsChunk19: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk20: BootProduct[] = [
   {
     id: "futbolemotion-nike-nike-phantom-6-low-pro-fg-mg-nino-fg-ninos-3",
     brand: "Nike",
@@ -116237,6 +116327,9 @@ const minedBootProductsChunk20: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk21: BootProduct[] = [
   {
     id: "futbolemotion-puma-puma-ultra-nitro-7-ultimate-nino-fg-fg-ninos",
     brand: "Puma",
@@ -116306,9 +116399,6 @@ const minedBootProductsChunk20: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk21: BootProduct[] = [
   {
     id: "futbolemotion-under-armour-under-armour-magnetico-elite-6-rcs-fg-fg-2",
     brand: "Under Armour",
@@ -119369,6 +119459,9 @@ const minedBootProductsChunk21: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk22: BootProduct[] = [
   {
     id: "pro-direct-es-mizuno-mizuno-monarcida-neo-iii-select-fg-fg-2",
     brand: "Mizuno",
@@ -119437,9 +119530,6 @@ const minedBootProductsChunk21: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk22: BootProduct[] = [
   {
     id: "footstorees-mizuno-botas-de-futbol-mizuno-morelia-ii-club-fg-fg-p1ga250801",
     brand: "Mizuno",
@@ -122433,6 +122523,9 @@ const minedBootProductsChunk22: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk23: BootProduct[] = [
   {
     id: "pro-direct-es-pantofola-d-oro-pantofola-d-oro-lazzarini-x-indomitable-fg",
     brand: "Pantofola d'Oro",
@@ -122501,9 +122594,6 @@ const minedBootProductsChunk22: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk23: BootProduct[] = [
   {
     id: "pro-direct-es-pantofola-d-oro-pantofola-d-oro-n-10-fg-fg",
     brand: "Pantofola d'Oro",
@@ -125916,6 +126006,9 @@ const minedBootProductsChunk23: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk24: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-adidas-copa-ii-1-ag-ag",
     brand: "Adidas",
@@ -126167,9 +126260,6 @@ const minedBootProductsChunk23: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk24: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-adidas-copa-pure-1-fg-fg",
     brand: "Adidas",
@@ -136530,6 +136620,9 @@ const minedBootProductsChunk24: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk25: BootProduct[] = [
   {
     id: "sportisgoodes-adidas-botas-de-futbol-adidas-f50-league-fg-mg-fg-ie9073",
     brand: "Adidas",
@@ -136778,9 +136871,6 @@ const minedBootProductsChunk24: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk25: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-adidas-f50-league-fg-mg-fg-ie1294",
     brand: "Adidas",
@@ -147331,6 +147421,9 @@ const minedBootProductsChunk25: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk26: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-adidas-predator-elite-sg-sg-ie1804",
     brand: "Adidas",
@@ -147603,9 +147696,6 @@ const minedBootProductsChunk25: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk26: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-adidas-predator-freestyle-jude-bellingham-indoor-ic",
     brand: "Adidas",
@@ -158142,6 +158232,9 @@ const minedBootProductsChunk26: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk27: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-blandas-adidas-f50-messi-pro-fg-fg",
     brand: "Adidas",
@@ -158359,9 +158452,6 @@ const minedBootProductsChunk26: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk27: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-con-velcro-adidas-predator-club-turf",
     brand: "Adidas",
@@ -167332,6 +167422,9 @@ const minedBootProductsChunk27: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk28: BootProduct[] = [
   {
     id: "adidases-adidas-bota-de-futbol-predator-elite-cesped-natural-seco-fg-ninos-ih1997",
     brand: "Adidas",
@@ -167560,9 +167653,6 @@ const minedBootProductsChunk27: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk28: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-para-ninos-adidas-predator-elite-ft-fg-fg-ninos-jp9915",
     brand: "Adidas",
@@ -176415,7 +176505,7 @@ const minedBootProductsChunk28: BootProduct[] = [
     ],
   },
   {
-    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-fg-fg-ninos-3",
+    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-fg-fg-ninos-2",
     brand: "Hummel",
     model: "Botas de fútbol para niños Hummel Top Star 2.0 VC FG",
     groundType: "FG",
@@ -176456,51 +176546,21 @@ const minedBootProductsChunk28: BootProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.69,
-        priceMax: 31.02,
+        price: 31.02,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-5.webp",
-        sizes: ["27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
-        sizePrices: [
-          { size: "27", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "28", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "29", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "30", price: 29.69, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "31", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "32", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "33", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "34", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "35", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "36", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "37", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "38", price: 31.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-        ],
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-bebe-hummel-top-star-2-0-vc-fg-black",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-4.webp",
+        sizes: ["24", "25", "26"],
       },
       {
         store: "SportIsGoodFR",
-        price: 29.61,
-        priceMax: 30.99,
+        price: 30.99,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-5.webp",
-        sizes: ["27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
-        sizePrices: [
-          { size: "27", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "28", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "29", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "30", price: 29.61, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "31", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "32", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "33", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "34", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "35", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "36", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "37", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "38", price: 30.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-        ],
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-bebe-hummel-top-star-2-0-vc-fg-black",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-4.webp",
+        sizes: ["24", "25", "26"],
       },
     ],
   },
@@ -177466,6 +177526,9 @@ const minedBootProductsChunk28: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk29: BootProduct[] = [
   {
     id: "footstorees-hummel-botas-de-futbol-para-ninos-hummel-top-star-vc-2-0-m-g-ninos-236169-7162",
     brand: "Hummel",
@@ -177734,9 +177797,6 @@ const minedBootProductsChunk28: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk29: BootProduct[] = [
   {
     id: "footstorees-joma-botas-de-futbol-joma-aguila-2521-turf-mg",
     brand: "Joma",
@@ -187935,6 +187995,9 @@ const minedBootProductsChunk29: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk30: BootProduct[] = [
   {
     id: "footstorees-mizuno-botas-de-futbol-mizuno-morelia-sala-classic-in-ic-q1ga230250",
     brand: "Mizuno",
@@ -188133,9 +188196,6 @@ const minedBootProductsChunk29: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk30: BootProduct[] = [
   {
     id: "footstorees-mizuno-botas-de-futbol-mizuno-morelia-sala-elite-ic-ic-q1ga251201",
     brand: "Mizuno",
@@ -198078,6 +198138,9 @@ const minedBootProductsChunk30: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk31: BootProduct[] = [
   {
     id: "sportisgoodes-puma-botas-de-futbol-puma-ultra-5-ultimate-ag-ag",
     brand: "Puma",
@@ -198254,9 +198317,6 @@ const minedBootProductsChunk30: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk31: BootProduct[] = [
   {
     id: "footstorees-puma-botas-de-futbol-puma-ultra-6-match-fg-ag-fg-ag",
     brand: "Puma",
@@ -207605,6 +207665,9 @@ const minedBootProductsChunk31: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk32: BootProduct[] = [
   {
     id: "umbro-uk-umbro-speciali-pro-firm-ground-black-white-tw-royal-fg",
     brand: "Umbro",
@@ -207673,9 +207736,6 @@ const minedBootProductsChunk31: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk32: BootProduct[] = [
   {
     id: "umbro-uk-umbro-tocco-2-pro-sg-blue-coral-plein-air-gernanium-sg",
     brand: "Umbro",
