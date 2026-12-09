@@ -163,7 +163,8 @@ for (const l of LOCALES) {
 const sitemap = (sm.default as unknown as { default?: typeof sm.default }).default ?? sm.default;
 const urls = new Set<string>();
 for (const { id } of await sm.generateSitemaps()) for (const { url } of await sitemap({ id: Promise.resolve(String(id)) })) urls.add(url);
-ok(urls.has("https://football-cult.com/es/black-friday") && urls.has("https://football-cult.com/es/regalos-futbol"), "sitemap sin las páginas estacionales");
+// /black-friday salió del sitemap el 03-12 (redirige a regalos hasta nov 2027).
+ok(urls.has("https://football-cult.com/es/regalos-futbol"), "sitemap sin las páginas estacionales");
 ok(!urls.has("https://football-cult.com/es/regalos"), "sitemap todavía lista /regalos (redirige)");
 
 if (failed) {
