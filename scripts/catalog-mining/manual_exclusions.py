@@ -12,6 +12,32 @@ change between mining runs.
 """
 
 MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
+    # --- Daily pass 2026-12-09 ---
+    "/itm/377708405824",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/307122902839",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/377354728466",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/800875375925",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/168693713683",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/800670971428",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/800328513337",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/335991909076",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/920036743597",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/960269045610",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/147312120284",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/168120629033",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/137852205567",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/267796400626",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/407315063845",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/267534993027",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/820024020149",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
+    "/itm/137990042805",  # 2026-12-09 eBay IT current: player print / women's / youth
+    "/itm/860155852790",  # 2026-12-09 eBay IT current: player print / women's / youth
+    "/itm/318872770882",  # 2026-12-09 eBay IT current: player print / women's / youth
+    "/itm/227579129424",  # 2026-12-09 eBay IT current: player print / women's / youth
+    "/itm/900156554309",  # 2026-12-09 eBay IT current: player print / women's / youth
+    "_JZ3072_",  # 2026-12-09 AdidasES/PT bayern-away-women: "Women Team" = FC Bayern Frauen kit (Allianz), not the women's cut
+    "chelsea-womens-away-soccer-jersey-2026-27",  # 2026-12-09 FansJerseyHub chelsea-away-women: removed 12-06, 12-07 and again
+    "blaugrana-womens-goalkeeper-away-soccer-jersey-2026-27",  # 2026-12-09 FansJerseyHub barcelona-goalkeeper-women: removed 12-06, 12-07 and again
     "/itm/287582404657",  # 2026-11-24 removed: ebay_gb_retro: player print
     "/itm/168619161627",  # 2026-11-24 removed: eBay US retro review: other team/print/sleeveless/size range/render/ad
     "/itm/126714555022",  # 2026-11-24 removed: eBay US retro review: other team/print/sleeveless/size range/render/ad
