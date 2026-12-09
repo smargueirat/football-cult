@@ -13,6 +13,10 @@ change between mining runs.
 
 MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     # --- Daily pass 2026-12-09 ---
+    "/itm/307325111973",  # 2026-12-09 eBay retro: seller ad collage / 322 EUR outlier, ficha removed
+    "/itm/820183702857",  # 2026-12-09 eBay retro: seller ad collage / 322 EUR outlier, ficha removed
+    "/itm/920234856100",  # 2026-12-09 eBay IT: Firmino back print / same-store duplicate on psg-away-202627
+    "/itm/407306130943",  # 2026-12-09 eBay IT: Firmino back print / same-store duplicate on psg-away-202627
     "/itm/377708405824",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
     "/itm/307122902839",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
     "/itm/377354728466",  # 2026-12-09 ebay_gb_retro: ladies/LS/youth/print/metal sign/Then Now Again/Score Draw/player issue/FA Cup edition/Basel Macron/other design
