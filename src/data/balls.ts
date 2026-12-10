@@ -1470,9 +1470,9 @@ const minedBallProductsChunk1: BallProduct[] = [
         price: 25.0,
         shipping: 4.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46234848242&a=3013769&m=77008",
+        url: "https://www.awin1.com/pclick.php?p=42672216749&a=3013769&m=77008",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fcb102e4ad73f47dd848b20f34caa5652_9366%2FBalon_Copa_Mundial_de_la_FIFA_26tm_Trionda_Club_Azul_JD8027_01_00_standard.jpg&feedId=92152&k=3517bb820cbf7cb976c6ad1ec61b224846769a3c",
-        sizes: ["4", "5"],
+        sizes: ["5"],
       },
     ],
   },
@@ -1592,7 +1592,7 @@ const minedBallProductsChunk1: BallProduct[] = [
         price: 18.0,
         shipping: 4.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47003362249&a=3013769&m=77008",
+        url: "https://www.awin1.com/pclick.php?p=46381362803&a=3013769&m=77008",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3aa3ec3d750b4fea85dd5bcfd2ad2a1b_9366%2FBALON_EPP_CLUB_Oro_JW4010_01_00_standard.jpg&feedId=92152&k=f987a46b4ac3eb12a0350d22e94e1f7e3414d9c0",
         sizes: ["3", "4", "5"],
       },
@@ -2462,15 +2462,6 @@ const minedBallProductsChunk1: BallProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fd6e5c6d225d44fe5a838378de6759ba6_9366%2FBalon_Starlancer_Club_Verde_IT6382_01_00_standard.jpg&feedId=95013&k=e3980de1c0ac126127a1bf094b4bb7704a46c90e",
         sizes: ["4", "5"],
       },
-      {
-        store: "AdidasCO",
-        price: 59970.0,
-        shipping: 0,
-        currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=46343279991&a=3013769&m=79924",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3d5537e83de94eb8aaa202cf40e6d09e_9366%2FBalon_Starlancer_Club_Verde_IT6383_01_00_standard.jpg&feedId=95017&k=96ea093dbbe91a09d2caeaf9ead159877cb9e873",
-        sizes: ["5"],
-      },
     ],
   },
   {
@@ -2544,8 +2535,8 @@ const minedBallProductsChunk1: BallProduct[] = [
         price: 499.0,
         shipping: 0,
         currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=47056844248&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9b1810c29986440a8f5396cc40152d1c_9366%2FBalon_Starlancer_Club_Verde_KR4534_01_00_standard.jpg&feedId=95013&k=55732e57e1aacf34acab315dae2110841cc58073",
+        url: "https://www.awin1.com/pclick.php?p=38996069603&a=3013769&m=79918",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3d5537e83de94eb8aaa202cf40e6d09e_9366%2FBalon_Starlancer_Club_Verde_IT6383_01_00_standard.jpg&feedId=95013&k=96ea093dbbe91a09d2caeaf9ead159877cb9e873",
         sizes: ["4", "5"],
       },
     ],
@@ -2884,7 +2875,7 @@ const minedBallProductsChunk1: BallProduct[] = [
   {
     id: "adidas-balon-adidas-tiro-club-blanco",
     brand: "Adidas",
-    model: "Balón adidas Tiro Club - Blanco",
+    model: "Balón adidas Tiro Club - Blanco (JW1531)",
     colour: "Blanco",
     offers: [
       {
@@ -2895,6 +2886,92 @@ const minedBallProductsChunk1: BallProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=44905088044&a=3013769&m=77008",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F6b79c5bb242f41039bf31d8e870274d8_9366%2FBALON_TIRO_CLUB_Blanco_JW1531_01_00_standard.jpg&feedId=92152&k=3967a207d681cb7ee9b21a84aefb8eadf1a0baf0",
         sizes: ["3", "5"],
+      },
+      {
+        store: "FootStoreES",
+        price: 18.34,
+        priceMax: 20.05,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46114042572&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jw1531_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=e34f0d48b8dec213e4357f0cdaf841d14be8bd7f",
+        sizes: ["Talla 3", "Talla 4", "Talla 5"],
+        sizePrices: [
+          { size: "Talla 3", price: 20.05, url: "https://www.awin1.com/pclick.php?p=46163956562&a=3013769&m=65912" },
+          { size: "Talla 4", price: 20.05, url: "https://www.awin1.com/pclick.php?p=46163926300&a=3013769&m=65912" },
+          { size: "Talla 5", price: 18.34, url: "https://www.awin1.com/pclick.php?p=46114042572&a=3013769&m=65912" },
+        ],
+      },
+      {
+        store: "SportIsGoodES",
+        price: 20.96,
+        priceMax: 22.0,
+        shipping: 11.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46878174684&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_kf8846_1_hardware_photography_front_center_view_white.webp&feedId=119546&k=8afef31f2c6e87510bd6ce10e4e8a1cdc3b951c5",
+        sizes: ["Talla 3", "Talla 4", "Talla 5"],
+        sizePrices: [
+          { size: "Talla 3", price: 22.0, url: "https://www.awin1.com/pclick.php?p=46878180759&a=3013769&m=65906" },
+          { size: "Talla 4", price: 22.0, url: "https://www.awin1.com/pclick.php?p=46878203489&a=3013769&m=65906" },
+          { size: "Talla 5", price: 20.96, url: "https://www.awin1.com/pclick.php?p=46878174684&a=3013769&m=65906" },
+        ],
+      },
+      {
+        store: "FootStoreFR",
+        price: 18.42,
+        priceMax: 20.17,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jw1531_1_hardware_photography_front_center_view_white.webp",
+        sizes: ["3", "4", "5"],
+        sizePrices: [
+          { size: "3", price: 20.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred" },
+          { size: "4", price: 20.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred" },
+          { size: "5", price: 18.42, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred" },
+        ],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 18.42,
+        priceMax: 21.59,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred",
+        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jw1531_1_hardware_photography_front_center_view_white.webp",
+        sizes: ["3", "4", "5"],
+        sizePrices: [
+          { size: "3", price: 21.59, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred" },
+          { size: "4", price: 21.59, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred" },
+          { size: "5", price: 18.42, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred" },
+        ],
+      },
+      {
+        store: "AdidasMX",
+        price: 499.0,
+        shipping: 0,
+        currency: "MXN",
+        url: "https://www.awin1.com/pclick.php?p=46307575321&a=3013769&m=79918",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F6b79c5bb242f41039bf31d8e870274d8_9366%2FBalon_Tiro_Club_Blanco_JW1531_01_00_standard.jpg&feedId=95013&k=1c27f25de911339ff06775c09d71c982d4ff2534",
+        sizes: ["4", "5"],
+      },
+    ],
+  },
+  {
+    id: "adidas-balon-tiro-club-blanco",
+    brand: "Adidas",
+    model: "Balón adidas Tiro Club - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "AdidasES",
+        price: 20.0,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45692081692&a=3013769&m=77008",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3b17ebffd2f148c4a0fdaf2b00bf4741_9366%2FBalon_Tiro_Club_Blanco_HZ6913_01_00_standard.jpg&feedId=92152&k=7cfd7868c755c40874e53b593bf1390efbadea40",
+        sizes: ["3"],
       },
       {
         store: "AdidasMX",
@@ -2940,23 +3017,6 @@ const minedBallProductsChunk1: BallProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjw1530-ballon-de-football-adidas-tiro-club-white-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jw1530_1_hardware_photography_front_center_view_white.webp",
         sizes: ["3", "4", "5"],
-      },
-    ],
-  },
-  {
-    id: "adidas-balon-tiro-club-blanco",
-    brand: "Adidas",
-    model: "Balón adidas Tiro Club - Blanco (HZ6913)",
-    colour: "Blanco",
-    offers: [
-      {
-        store: "AdidasES",
-        price: 20.0,
-        shipping: 4.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45692081692&a=3013769&m=77008",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3b17ebffd2f148c4a0fdaf2b00bf4741_9366%2FBalon_Tiro_Club_Blanco_HZ6913_01_00_standard.jpg&feedId=92152&k=7cfd7868c755c40874e53b593bf1390efbadea40",
-        sizes: ["3"],
       },
     ],
   },
@@ -7160,9 +7220,18 @@ const minedBallProductsChunk2: BallProduct[] = [
         price: 499.0,
         shipping: 0,
         currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=38996069603&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3d5537e83de94eb8aaa202cf40e6d09e_9366%2FBalon_Starlancer_Club_Verde_IT6383_01_00_standard.jpg&feedId=95013&k=96ea093dbbe91a09d2caeaf9ead159877cb9e873",
+        url: "https://www.awin1.com/pclick.php?p=47056844248&a=3013769&m=79918",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9b1810c29986440a8f5396cc40152d1c_9366%2FBalon_Starlancer_Club_Verde_KR4534_01_00_standard.jpg&feedId=95013&k=55732e57e1aacf34acab315dae2110841cc58073",
         sizes: ["4", "5"],
+      },
+      {
+        store: "AdidasCO",
+        price: 59970.0,
+        shipping: 0,
+        currency: "COP",
+        url: "https://www.awin1.com/pclick.php?p=46343279991&a=3013769&m=79924",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3d5537e83de94eb8aaa202cf40e6d09e_9366%2FBalon_Starlancer_Club_Verde_IT6383_01_00_standard.jpg&feedId=95017&k=96ea093dbbe91a09d2caeaf9ead159877cb9e873",
+        sizes: ["5"],
       },
     ],
   },
@@ -7257,84 +7326,7 @@ const minedBallProductsChunk2: BallProduct[] = [
   {
     id: "adidas-balones-de-futbol-adidas-tiro-club-blanc-2",
     brand: "Adidas",
-    model: "Balones de Fútbol adidas Tiro Club - Blanc (JW1531)",
-    colour: "Blanc",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 18.34,
-        priceMax: 20.05,
-        shipping: 11.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46114042572&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jw1531_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=e34f0d48b8dec213e4357f0cdaf841d14be8bd7f",
-        sizes: ["Talla 3", "Talla 4", "Talla 5"],
-        sizePrices: [
-          { size: "Talla 3", price: 20.05, url: "https://www.awin1.com/pclick.php?p=46163956562&a=3013769&m=65912" },
-          { size: "Talla 4", price: 20.05, url: "https://www.awin1.com/pclick.php?p=46163926300&a=3013769&m=65912" },
-          { size: "Talla 5", price: 18.34, url: "https://www.awin1.com/pclick.php?p=46114042572&a=3013769&m=65912" },
-        ],
-      },
-      {
-        store: "SportIsGoodES",
-        price: 20.96,
-        priceMax: 22.0,
-        shipping: 11.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46878174684&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_kf8846_1_hardware_photography_front_center_view_white.webp&feedId=119546&k=8afef31f2c6e87510bd6ce10e4e8a1cdc3b951c5",
-        sizes: ["Talla 3", "Talla 4", "Talla 5"],
-        sizePrices: [
-          { size: "Talla 3", price: 22.0, url: "https://www.awin1.com/pclick.php?p=46878180759&a=3013769&m=65906" },
-          { size: "Talla 4", price: 22.0, url: "https://www.awin1.com/pclick.php?p=46878203489&a=3013769&m=65906" },
-          { size: "Talla 5", price: 20.96, url: "https://www.awin1.com/pclick.php?p=46878174684&a=3013769&m=65906" },
-        ],
-      },
-      {
-        store: "FootStoreFR",
-        price: 18.42,
-        priceMax: 20.17,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jw1531_1_hardware_photography_front_center_view_white.webp",
-        sizes: ["3", "4", "5"],
-        sizePrices: [
-          { size: "3", price: 20.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred" },
-          { size: "4", price: 20.17, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred" },
-          { size: "5", price: 18.42, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred" },
-        ],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 18.42,
-        priceMax: 21.59,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jw1531_1_hardware_photography_front_center_view_white.webp",
-        sizes: ["3", "4", "5"],
-        sizePrices: [
-          { size: "3", price: 21.59, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred" },
-          { size: "4", price: 21.59, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred" },
-          { size: "5", price: 18.42, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjw1531-ballon-de-football-adidas-tiro-club-white-lucred" },
-        ],
-      },
-      {
-        store: "AdidasMX",
-        price: 499.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=46307575321&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F6b79c5bb242f41039bf31d8e870274d8_9366%2FBalon_Tiro_Club_Blanco_JW1531_01_00_standard.jpg&feedId=95013&k=1c27f25de911339ff06775c09d71c982d4ff2534",
-        sizes: ["4", "5"],
-      },
-    ],
-  },
-  {
-    id: "adidas-balones-de-futbol-adidas-tiro-club-blanc-3",
-    brand: "Adidas",
-    model: "Balones de Fútbol adidas Tiro Club - Blanc (KF8846)",
+    model: "Balones de Fútbol adidas Tiro Club - Blanc",
     colour: "Blanc",
     offers: [
       {
@@ -8239,15 +8231,6 @@ const minedBallProductsChunk2: BallProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F84e42fb8e93146d1a121548e088f84e3_9366%2FBalon_Universadi_Blanco_IW3729_01_standard.jpg&feedId=95013&k=93423a0990d69b4480b3cf35ac6f4107ad317dec",
         sizes: ["5"],
       },
-      {
-        store: "AdidasCO",
-        price: 48965.0,
-        shipping: 0,
-        currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=44682375265&a=3013769&m=79924",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fffebe908636346eba3eaaab073377458_9366%2FBalon_Universadi_Blanco_KB9775_01_00_standard.jpg&feedId=95017&k=7d2b3021bcc27a2af530c3509003acef1ef170bd",
-        sizes: ["5"],
-      },
     ],
   },
   {
@@ -8292,6 +8275,15 @@ const minedBallProductsChunk2: BallProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fffebe908636346eba3eaaab073377458_9366%2FBalon_Universadi_Blanco_KB9775_01_00_standard.jpg&feedId=95013&k=7d2b3021bcc27a2af530c3509003acef1ef170bd",
         sizes: ["5"],
       },
+      {
+        store: "AdidasCO",
+        price: 48965.0,
+        shipping: 0,
+        currency: "COP",
+        url: "https://www.awin1.com/pclick.php?p=44682375265&a=3013769&m=79924",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fffebe908636346eba3eaaab073377458_9366%2FBalon_Universadi_Blanco_KB9775_01_00_standard.jpg&feedId=95017&k=7d2b3021bcc27a2af530c3509003acef1ef170bd",
+        sizes: ["5"],
+      },
     ],
   },
   {
@@ -8325,15 +8317,6 @@ const minedBallProductsChunk2: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fkb9777-ballon-de-football-adidas-universadi-sorang-black-taille-5",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_kb9777_sorang-black_7.webp",
-        sizes: ["5"],
-      },
-      {
-        store: "AdidasMX",
-        price: 349.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=46888953412&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F508d12f351c94ba198c34875e7ba1b47_9366%2FBalon_Universadi_Naranja_KB9777_01_00_standard.jpg&feedId=95013&k=0d5571f77fd1df90525c51914cf9fca72c63f8ad",
         sizes: ["5"],
       },
       {
@@ -9047,15 +9030,6 @@ const minedBallProductsChunk2: BallProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F28dc16b3cc0f46e5b5f2747a6867f513_9366%2FMinibalon_Kings_League_Espana_Blanco_KW4050_01_00_standard.jpg&feedId=92152&k=0db8aec20895580ef4ea3073f4816e925deb3ca9",
         sizes: ["1"],
       },
-      {
-        store: "AdidasMX",
-        price: 399.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=47008546479&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F28dc16b3cc0f46e5b5f2747a6867f513_9366%2FBalon_Kings_League_Mini_Espana_Blanco_KW4050_01_00_standard.jpg&feedId=95013&k=5ee4ff403c1a5bacae00a6348fe43c2bcca83de4",
-        sizes: ["1"],
-      },
     ],
   },
   {
@@ -9723,23 +9697,6 @@ const minedBallProductsChunk2: BallProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43960702210&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001110789-00-P-X-20260205155057.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTI4NXxpbWFnZS9qcGVnfGFEWTNMMmd6Tnk4eE16VTFNRE15TlRRNU56ZzROaTl0WldScFlYTmZNVEF3TVRFeE1EYzRPVjh3TUY5UVgxZ3RNakF5TmpBeU1EVXhOVFV3TlRjdWFuQm58ODM1ZWJmZTVhM2IxYmFhOTQzMGMyZmY0NzY3ZDQ5YjZmOGJhZjZhZWE5Mjg0MjM3NTBmMmI1ZTYyZWM3ZjcyYw&feedId=58083&k=31f0f61f87f1e2dc698ae96810a308427a002cd5",
-        sizes: [],
-      },
-    ],
-  },
-  {
-    id: "athletic-club-balon-athletic-club-retro-historico-marron",
-    brand: "Athletic Club",
-    model: "Balón Athletic Club Retro Historico - Marron",
-    colour: "Marron",
-    offers: [
-      {
-        store: "ForumSport",
-        price: 38.27,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45692355186&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095699-00-P-X-20251021155025.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTUwNXxpbWFnZS9qcGVnfGFETmxMMmd6TUM4eE16STJNVFF5TkRFMk5EZzVOQzl0WldScFlYTmZNVEF3TVRBNU5UWTVPVjh3TUY5UVgxZ3RNakF5TlRFd01qRXhOVFV3TWpVdWFuQm58MjBiMjIzYTA5ZTkwZTcyNWE4YTZjMWM5YjY5NzA0YzhmYWUzZDE0NGE5ZmQzNzBlODM0NmUwMDM1YTNhYWI2MQ&feedId=58083&k=21ed943d36b4a7d6d27c185e1fa86f833234c2b6",
         sizes: [],
       },
     ],
@@ -13436,23 +13393,6 @@ const minedBallProductsChunk2: BallProduct[] = [
     ],
   },
   {
-    id: "fc-barcelone-ballon-domicile-fc-barcelona-2026-27-bleu-marine-grenat",
-    brand: "Fc Barcelone",
-    model: "Ballon Domicile FC Barcelona 2026/27 Bleu Marine Grenat",
-    colour: "N/D",
-    offers: [
-      {
-        store: "PlanetFoot",
-        price: 29.99,
-        shipping: 5.95,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fballon-domicile-fc-barcelona-2026-27-bleu-marine-grenat%3Fvariant%3D55108741169493",
-        imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/ballon-domicile-fc-barcelona-2026-27-bleu-marine-grenat-1.webp?v=1791115093",
-        sizes: [],
-      },
-    ],
-  },
-  {
     id: "fc-barcelone-ballon-fc-barcelona-bleu-rouge",
     brand: "Fc Barcelone",
     model: "Ballon FC Barcelona Bleu Rouge",
@@ -13469,9 +13409,6 @@ const minedBallProductsChunk2: BallProduct[] = [
       },
     ],
   },
-];
-
-const minedBallProductsChunk3: BallProduct[] = [
   {
     id: "fc-barcelone-ballon-fc-barcelona-rouge-bleu",
     brand: "Fc Barcelone",
@@ -13523,6 +13460,9 @@ const minedBallProductsChunk3: BallProduct[] = [
       },
     ],
   },
+];
+
+const minedBallProductsChunk3: BallProduct[] = [
   {
     id: "get-go-balon-de-futbol-de-entrenamiento-get-go-counter-strike-blanc",
     brand: "Get & Go®",
@@ -19462,9 +19402,6 @@ const minedBallProductsChunk3: BallProduct[] = [
       },
     ],
   },
-];
-
-const minedBallProductsChunk4: BallProduct[] = [
   {
     id: "megaform-balones-de-futbol-megaform-torball-blanco-2",
     brand: "Megaform",
@@ -19543,6 +19480,9 @@ const minedBallProductsChunk4: BallProduct[] = [
       },
     ],
   },
+];
+
+const minedBallProductsChunk4: BallProduct[] = [
   {
     id: "mikasa-balones-de-futbol-mikasa-d2-bl-azul",
     brand: "Mikasa",
@@ -24565,9 +24505,6 @@ const minedBallProductsChunk4: BallProduct[] = [
       },
     ],
   },
-];
-
-const minedBallProductsChunk5: BallProduct[] = [
   {
     id: "puma-ballon-de-football-puma-stellar-pro-blanc",
     brand: "Puma",
@@ -24628,6 +24565,9 @@ const minedBallProductsChunk5: BallProduct[] = [
       },
     ],
   },
+];
+
+const minedBallProductsChunk5: BallProduct[] = [
   {
     id: "puma-ballon-olympique-de-marseille-2026-27-blanc-bleu-royal",
     brand: "Puma",
@@ -25444,7 +25384,7 @@ const minedBallProductsChunk5: BallProduct[] = [
         price: 29.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45253181428&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44865631621&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001101803-00-P-X-20260526112834.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODYyOHxpbWFnZS9qcGVnfGFEVmxMMmhqWkM4eE16YzRPVGN3T0RBMU9EWTFOQzl0WldScFlYTmZNVEF3TVRFd01UZ3dNMTh3TUY5UVgxZ3RNakF5TmpBMU1qWXhNVEk0TXpRdWFuQm58NzUxZTNjMjQ4NDVkNTYyZTY3NDNiOWFjNzZiMWVhM2YwYmZjYmU3NWY4N2MzZTBjYjVlMTE4ZTdkNmVkODFhZg&feedId=58083&k=611a54292eea28b30c7cafc9a347d60b946dd915",
         sizes: ["3", "5"],
       },
@@ -29712,9 +29652,6 @@ const minedBallProductsChunk5: BallProduct[] = [
       },
     ],
   },
-];
-
-const minedBallProductsChunk6: BallProduct[] = [
   {
     id: "sportsafe-balon-de-futbol-sportsafe-pvc-practice-naranja",
     brand: "Sportsafe",
@@ -29766,6 +29703,9 @@ const minedBallProductsChunk6: BallProduct[] = [
       },
     ],
   },
+];
+
+const minedBallProductsChunk6: BallProduct[] = [
   {
     id: "tanga-sports-balones-de-futbol-tanga-sports-high-bounce-soft-pu-azul",
     brand: "Tanga sports",

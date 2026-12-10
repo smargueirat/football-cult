@@ -6498,7 +6498,7 @@ const minedApparelProductsChunk1: ApparelProduct[] = [
         price: 25.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249375877&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249375951&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113131-00-P-X-20260408121617.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzA4MnxpbWFnZS9qcGVnfGFHUmpMMmhoTVM4eE16WTROVEkxTnpFd09UVXpOQzl0WldScFlYTmZNVEF3TVRFeE16RXpNVjh3TUY5UVgxZ3RNakF5TmpBME1EZ3hNakUyTVRjdWFuQm58NWVjOTRiN2MxZjkzOGQ2ODNkOTUzNmU2OTQ3NzM5ZTQzNjBhZTY1YTM4MzJhMjM0NDIyYzMzMzZlZjk1ZTZkNA&feedId=58083&k=4257da719fb3ad5590d6250c82d4e93ad82867f7",
         sizes: ["37-39", "40-42", "43-45", "46-48"],
       },
@@ -6684,7 +6684,7 @@ const minedApparelProductsChunk1: ApparelProduct[] = [
         price: 49950.0,
         shipping: 0,
         currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=46271570423&a=3013769&m=79924",
+        url: "https://www.awin1.com/pclick.php?p=46271570421&a=3013769&m=79924",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fe1976f8261fa4b0a8ae2824af4a05236_9366%2FMedias_Santos_25_Azul_JJ3610_01_04_standard.jpg&feedId=95017&k=4329963eae5c3bf397e45f46b0dd91d521eb05ba",
         sizes: ["XS", "M", "L"],
       },
@@ -6722,7 +6722,7 @@ const minedApparelProductsChunk1: ApparelProduct[] = [
         currency: "CLP",
         url: "https://www.awin1.com/pclick.php?p=46194188733&a=3013769&m=79922",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F660968b958674740a0fc4d915e3a01e0_9366%2FCalcetines_Santos_25_Blanco_JJ3609_01_04_standard.jpg&feedId=95016&k=0388983bf763c629af508dd585e4b2fd0482c638",
-        sizes: ["S", "M", "L"],
+        sizes: ["M", "L"],
       },
       {
         store: "AdidasMX",
@@ -6837,7 +6837,7 @@ const minedApparelProductsChunk1: ApparelProduct[] = [
         price: 12.49,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249370840&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=40454825609&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001054066-00-P-X-20250217203222.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQ5OXxpbWFnZS9qcGVnfGFHWTFMMmd3TlM4eE1qYzBPRGcwTURneU9EazFPQzl0WldScFlYTmZNVEF3TVRBMU5EQTJObDh3TUY5UVgxZ3RNakF5TlRBeU1UY3lNRE15TWpJdWFuQm58ZWQ5Y2I4ZmNhMzI1MGIwNWIzMTA5NzUxZWM2NjY4OTJmNWY3YjlmYWVjMTBlNmY4YWNiYThhZmVhOWE2YTg0Yw&feedId=58083&k=f16a377598e16417b711b233701826ce066c0075",
         sizes: ["34-36", "40-42", "46-48"],
       },
@@ -6882,7 +6882,7 @@ const minedApparelProductsChunk1: ApparelProduct[] = [
         price: 12.49,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249370814&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=40454825732&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001054067-00-P-X-20250217203222.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODcyNXxpbWFnZS9qcGVnfGFERXpMMmcxTmk4eE1qYzBPRGcwTVRReE9EYzRNaTl0WldScFlYTmZNVEF3TVRBMU5EQTJOMTh3TUY5UVgxZ3RNakF5TlRBeU1UY3lNRE15TWpJdWFuQm58MGEyZWQ4ZDQxMDUyODJjOTBjNGIwYTViNmI3YmQ1MGQxMDU5M2Y2NWI2NDU1NDM2NGQ1NmEwMTFiY2Y1YjcwZA&feedId=58083&k=b0298e7969aff201a5ad93dda0fc3de734d73862",
         sizes: ["34-36", "40-42", "46-48"],
       },
@@ -6927,7 +6927,7 @@ const minedApparelProductsChunk1: ApparelProduct[] = [
         price: 12.49,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249370822&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=43770515534&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001054065-00-P-X-20250217203222.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTg2NHxpbWFnZS9qcGVnfGFERTJMMmhsTmk4eE1qYzBPRGd6T1RrME5ESXlNaTl0WldScFlYTmZNVEF3TVRBMU5EQTJOVjh3TUY5UVgxZ3RNakF5TlRBeU1UY3lNRE15TWpJdWFuQm58Y2M0ZmM2NWNjNTRjZDNjNTU5MzMxMzhmNTE2MjUyZDJkYjhhYThkZjFhNTg1ZTliN2IzZmNlNTczOWMzMjZhYg&feedId=58083&k=f80b2cf5c203c688c34e5f83f57ccc1460092b80",
         sizes: ["34-36", "40-42", "46-48"],
       },
@@ -8723,16 +8723,7 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         currency: "COP",
         url: "https://www.awin1.com/pclick.php?p=42653508127&a=3013769&m=79924",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F743dea7e6fbd44edb05caf020108e3a3_9366%2FMedias_Milano_23_Azul_IB7818_01_04_standard.jpg&feedId=95017&k=6cf16c8be8f30fe5a12c7ed6ad35aba0093426fc",
-        sizes: ["XS", "S", "M", "L"],
-      },
-      {
-        store: "ForumSport",
-        price: 9.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39265337747&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000844654-00-P-X-20221129094831.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTk4MXxpbWFnZS9qcGVnfGFHRXhMMmcxTlM4eE1UQTNNakExTmpFNU56RTFNQzl0WldScFlYTmZNVEF3TURnME5EWTFORjh3TUY5UVgxZ3RNakF5TWpFeE1qa3dPVFE0TXpFdWFuQm58NWZmYjdiOWYzYWExZDc0ZTYwNjExNmQyNTIxYjFhZDM5NGJhMDlmMzNmNTEyMDQxN2I2YTBjYmFjNjYyN2ZhNg&feedId=58083&k=14f82cbf086c68c568c8a8ffcb566185a807d832",
-        sizes: ["34-36", "37-39", "40-42", "43-45", "46-48"],
+        sizes: ["S", "M", "L"],
       },
     ],
   },
@@ -9023,6 +9014,15 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fb34625a8a8c04312a544af02010889bc_9366%2FMedias_Milano_23_Azul_IB7814_01_04_standard.jpg&feedId=95017&k=149b2e2d73067db813575572af1ac8df9cb8f458",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
+      {
+        store: "ForumSport",
+        price: 9.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=43744859890&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000844654-00-P-X-20221129094831.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTk4MXxpbWFnZS9qcGVnfGFHRXhMMmcxTlM4eE1UQTNNakExTmpFNU56RTFNQzl0WldScFlYTmZNVEF3TURnME5EWTFORjh3TUY5UVgxZ3RNakF5TWpFeE1qa3dPVFE0TXpFdWFuQm58NWZmYjdiOWYzYWExZDc0ZTYwNjExNmQyNTIxYjFhZDM5NGJhMDlmMzNmNTEyMDQxN2I2YTBjYmFjNjYyN2ZhNg&feedId=58083&k=14f82cbf086c68c568c8a8ffcb566185a807d832",
+        sizes: ["34-36", "37-39", "40-42", "43-45", "46-48"],
+      },
     ],
   },
   {
@@ -9083,7 +9083,7 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         price: 8990.0,
         shipping: 0,
         currency: "CLP",
-        url: "https://www.awin1.com/pclick.php?p=46893054144&a=3013769&m=79922",
+        url: "https://www.awin1.com/pclick.php?p=41475180899&a=3013769&m=79922",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9058ebcc49cb4dc3ab24af0201085e92_9366%2FCalcetines_Milano_23_Blanco_IB7813_01_04_standard.jpg&feedId=95016&k=4cad9637b3c578a79af25896f968f8dd8b8847b5",
         sizes: ["S", "M", "L"],
       },
@@ -9185,14 +9185,14 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         currency: "MXN",
         url: "https://www.awin1.com/pclick.php?p=44828513707&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F970a752980d047068677af0201014192_9366%2FCalcetines_Milano_23_Negro_HT6538_01_01_00_standard.jpg&feedId=95013&k=ecca7047f56d4ed9fbaeba0aaaa5ff03927b3cc1",
-        sizes: ["XS", "S", "M", "L", "XL"],
+        sizes: ["XS", "S", "M", "L"],
       },
       {
         store: "ForumSport",
         price: 9.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39265337729&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=39987767583&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000844640-00-P-X-20221129094831.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTgyNnxpbWFnZS9qcGVnfGFEZzJMMmhoTUM4eE1UQTNNakEwTnprM01qTTRNaTl0WldScFlYTmZNVEF3TURnME5EWTBNRjh3TUY5UVgxZ3RNakF5TWpFeE1qa3dPVFE0TXpFdWFuQm58OTAwODc0N2E3MDAxYzIwZTg0ZWQzOGM0NzYxMmY3YjlhNGViMDhkMTU5ZThhZmRlZjZjMTdkOGRjMzA5NmVjMg&feedId=58083&k=185266824b55de5da40052c51fbb1532eb24e253",
         sizes: ["34-36", "37-39", "40-42", "43-45", "46-48"],
       },
@@ -10445,7 +10445,7 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         currency: "COP",
         url: "https://www.awin1.com/pclick.php?p=46343275185&a=3013769&m=79924",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F43e863d72f1c46828c86962a1a1cd246_9366%2FCamiseta_de_Training_Tiro_26_Essentials_Gris_KR3005_21_model.jpg&feedId=95017&k=03d4d3e9f865ff37e675535a4a978d028a2b536b",
-        sizes: ["XS", "S", "M", "L"],
+        sizes: ["XS", "S", "L"],
       },
     ],
   },
@@ -11229,7 +11229,7 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         price: 27.19,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383690&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249382762&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001134922-00-S-M-20260618112157.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTM5OXxpbWFnZS9qcGVnfGFHWTJMMmd6T1M4eE16Z3pOamMxT1RNek5EazBNaTl0WldScFlYTmZNVEF3TVRFek5Ea3lNbDh3TUY5VFgwMHRNakF5TmpBMk1UZ3hNVEl4TlRjdWFuQm58NmM0MzBkZDgwMzZlYjc4Njk4MDVjNjljNTE2NGUwNzM3MTI0OGIxYjA2ZmQwOGJiODczMjBmNjllZDIxOTNiMA&feedId=58083&k=ea9e488c77e30849664f043e22bf211db79337c3",
         sizes: ["XS", "S", "M", "XL"],
       },
@@ -11247,7 +11247,7 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         price: 27.19,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383495&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383561&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001134921-00-S-M-20260618081627.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4ODIyN3xpbWFnZS9qcGVnfGFEUTBMMmhoTnk4eE16Z3pOakl5TVRBeU1qSXpPQzl0WldScFlYTmZNVEF3TVRFek5Ea3lNVjh3TUY5VFgwMHRNakF5TmpBMk1UZ3dPREUyTWpjdWFuQm58MDJhN2FlZjdkYjJlMjkwMzFhMjVmYTljMDJmYzVjYzFlN2E0MTJlMjEzNzM4MmMzZGZhMmZiOWNkYWNhNmVhYg&feedId=58083&k=7fc7a7570ae2dabefa55755ad2c3e5f2a38fca3e",
         sizes: ["XS", "S", "M"],
       },
@@ -11301,7 +11301,7 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         price: 76.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45183974339&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45183974338&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135272-00-S-M-20260618081627.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzY5NHxpbWFnZS9qcGVnfGFESTFMMmd6WkM4eE16Z3pOalV4TXpjM01UVTFNQzl0WldScFlYTmZNVEF3TVRFek5USTNNbDh3TUY5VFgwMHRNakF5TmpBMk1UZ3dPREUyTWpjdWFuQm58MTBkNDYxMzEyYmZjNWZkNTVjY2FlODMwOTNkNjI1OTA3YTc1YjM3Y2VhZWZlNTI4NTNiMDVlNDJhNGRkZWUyNQ&feedId=58083&k=c9daf64b175bb5dee4d1fb249a09fac9463c9712",
         sizes: ["S", "M", "XL"],
       },
@@ -11497,7 +11497,7 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         price: 29.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249382780&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383786&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135011-00-P-X-20260618081627.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODMyN3xpbWFnZS9qcGVnfGFEVmlMMmhqTnk4eE16Z3pOakkyTkRZMk9USXhOQzl0WldScFlYTmZNVEF3TVRFek5UQXhNVjh3TUY5UVgxZ3RNakF5TmpBMk1UZ3dPREUyTWpjdWFuQm58MDgxOGZmYzEzMmY2YTAwYWRjNGM3YTYwNDg1ZTA1YzhkYjM5ZmMyZjk0NDBlNWNjMWQ3ZDY2MjdmYzJmYTA2Zg&feedId=58083&k=eb51f99d7ca2f87167852be99b4d1c8b8e57454c",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -11951,7 +11951,7 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         price: 19.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39159731911&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=39159731910&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000844621-00-S-M-20221129094831.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjQ4MXxpbWFnZS9qcGVnfGFEYzNMMmczTUM4eE1UQTNNakF6TnpBeU56ZzNNQzl0WldScFlYTmZNVEF3TURnME5EWXlNVjh3TUY5VFgwMHRNakF5TWpFeE1qa3dPVFE0TXpFdWFuQm58MzhmMjczZTljZWI2NDI2NDkwNDU1MDgxNjNhOWNiMzUwN2I2MjIzZTRmZjNiYWI1MTQzMDJhMTA3MmU5ODhlZg&feedId=58083&k=35b85cafadeb2451738321c6c963cfb3562b7c2f",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -11969,7 +11969,7 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         price: 16.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44861874771&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44861874770&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001032498-00-S-M-20240829112828.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQ5NnxpbWFnZS9qcGVnfGFEUTRMMmhsTUM4eE1qTXpOek15TkRZeU1UZzFOQzl0WldScFlYTmZNVEF3TVRBek1qUTVPRjh3TUY5VFgwMHRNakF5TkRBNE1qa3hNVEk0TWpndWFuQm58Y2ZiNjMyOTUzMTVkZjNhYzdlZGJkMmNkZjUxNWMzYzVmM2ZhMjA0N2M2YWQwYjhkNjFiNzhiOWE2YzcwYTg3MA&feedId=58083&k=9932b4a4db5dd7985247ec39760b84d31d12fa9c",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -12805,7 +12805,7 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         price: 27.19,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249387319&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249387284&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001139128-00-S-M-20260701100443.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTIwMXxpbWFnZS9qcGVnfGFHRmtMMmcyTUM4eE16ZzJORE13TlRnMU1qUTBOaTl0WldScFlYTmZNVEF3TVRFek9URXlPRjh3TUY5VFgwMHRNakF5TmpBM01ERXhNREEwTkRNdWFuQm58NWI5MmIxNTE4ZTJiZGI5MzQxOTQwNDE5ODc3ZGFmZjY1YWY0NmU1NWE4OTUwNjYwNTg3ZTI4OTY3Nzk1OWUyYw&feedId=58083&k=d2218b8653df279e4deee9b0962bf7e2de54ee1f",
         sizes: ["XS", "S", "M", "XL"],
       },
@@ -12994,7 +12994,7 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         price: 35.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383378&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383508&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001134975-00-S-M-20260618142600.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MjE1OXxpbWFnZS9qcGVnfGFEVmpMMmd6Wmk4eE16Z3pOekl4TVRBM05EVTVNQzl0WldScFlYTmZNVEF3TVRFek5EazNOVjh3TUY5VFgwMHRNakF5TmpBMk1UZ3hOREkyTURBdWFuQm58ZTc4MGM5NTIyYTQ4ZjE1MmQ1NGVlZjg1ODM0OTk5MWM2YTdjNzYyODA2NDU5MDMxYjZlY2U3ZDc0ODAzOGM1MA&feedId=58083&k=37956d88264ebf336f7633d7968d1c8ba57bc356",
         sizes: ["S", "M", "L", "XXL"],
       },
@@ -15064,7 +15064,7 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         price: 45.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47068009376&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=47068009378&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001134841-00-S-M-20260618081627.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODY3MHxpbWFnZS9qcGVnfGFEUXlMMmcwT1M4eE16Z3pOakUzTmpjMU1qWTNNQzl0WldScFlYTmZNVEF3TVRFek5EZzBNVjh3TUY5VFgwMHRNakF5TmpBMk1UZ3dPREUyTWpjdWFuQm58OTUxODIyNDdiZTg1NTJlMmZkMzllNTFmOWI0MDNmMjQ1NDRjMWU0YzIzNTJmY2VjZDhmNTRhYTc3NDZlMGIzZA&feedId=58083&k=36375efc8f8357a5ae5734368c4fee5ad0e08cef",
         sizes: ["M", "L"],
       },
@@ -16207,7 +16207,7 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383558&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46776787154&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001134910-00-S-M-20260618112157.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTI2OXxpbWFnZS9qcGVnfGFEWTJMMmd6Tmk4eE16Z3pOamMxTkRjeE5EWTFOQzl0WldScFlYTmZNVEF3TVRFek5Ea3hNRjh3TUY5VFgwMHRNakF5TmpBMk1UZ3hNVEl4TlRjdWFuQm58OGUzZDJjZGE1OGMzZGFjZTY5MDdkZTI1NDgyY2I2Y2JhMDY5ODg1MGJiMWJhM2FiNWNiNjIzNzE1NmIzNWExMg&feedId=58083&k=6e90e892f3c8791d5289c4f88623bb93e08f48df",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -16282,7 +16282,7 @@ const minedApparelProductsChunk2: ApparelProduct[] = [
         price: 30.81,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249382825&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249382760&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001134911-00-S-M-20260618112157.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjIxOXxpbWFnZS9qcGVnfGFHVmxMMmc1T1M4eE16Z3pOamMxTlRVMk5qWXlNaTl0WldScFlYTmZNVEF3TVRFek5Ea3hNVjh3TUY5VFgwMHRNakF5TmpBMk1UZ3hNVEl4TlRjdWFuQm58ZGY1MzllYWQ2ZWM4ZmRiMjM5NTA2NmNmZmZhMzU3N2E0YWEyY2RkMDA2NDlkNmY1OTM2MmU0ZGQyOTY1OGVlMQ&feedId=58083&k=ea56937dc83119e240240585048c3a43c041c521",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -16528,7 +16528,7 @@ const minedApparelProductsChunk3: ApparelProduct[] = [
         price: 31.22,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41634795193&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=42027484000&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001040374-00-P-X-20250603170343.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODIyOHxpbWFnZS9qcGVnfGFEZ3hMMmhrWVM4eE1qazJOak0wTlRZd05URTFNQzl0WldScFlYTmZNVEF3TVRBME1ETTNORjh3TUY5UVgxZ3RNakF5TlRBMk1ETXhOekF6TkRNdWFuQm58MDUwOTVlYjA0MDMxNzY1MWE4YzdhZWM3ZjkyOWJiZjYyNzRmNzFjMWMwMDc5YWFjZWI5MTk0ODc1OTdiMGVlYg&feedId=58083&k=f56d7f218bdd73bd00c651f61075949b39202d39",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -16636,7 +16636,7 @@ const minedApparelProductsChunk3: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383223&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383356&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001134897-00-S-M-20260618112157.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQwMnxpbWFnZS9qcGVnfGFHRmhMMmczWlM4eE16Z3pOalk0TkRnNE5qQTBOaTl0WldScFlYTmZNVEF3TVRFek5EZzVOMTh3TUY5VFgwMHRNakF5TmpBMk1UZ3hNVEl4TlRjdWFuQm58ZDE3ZTAzZjE2MDcxZGRmZjk3Yzc5NDMxYmUzN2Q1NDhmNDYwMDNmZWM4MjI0MWZmNDIwMDQzNjNiMWQ3MGJlMA&feedId=58083&k=c3f584187cae64191843646375e5392396b803c6",
         sizes: ["S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -17483,9 +17483,9 @@ const minedApparelProductsChunk3: ApparelProduct[] = [
         price: 899.0,
         shipping: 0,
         currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=46620198182&a=3013769&m=79918",
+        url: "https://www.awin1.com/pclick.php?p=46620198183&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F483ef133846d429ba4e2b1f0d20dac5e_9366%2FPlayera_TECHFIT_Manga_Larga_Blanco_JP2920_01_laydown.jpg&feedId=95013&k=9f2f993aba785d28e048e2f954f0a36782116a21",
-        sizes: ["S", "M", "L", "XL"],
+        sizes: ["M", "L"],
       },
     ],
   },
@@ -22210,24 +22210,6 @@ const minedApparelProductsChunk3: ApparelProduct[] = [
     ],
   },
   {
-    id: "adidas-espinilleras-adidas-adiflex-azul",
-    brand: "Adidas",
-    model: "Canilleras adidas adiFlex - Azul",
-    colour: "Azul",
-    type: "shinguards",
-    offers: [
-      {
-        store: "AdidasCO",
-        price: 49950.0,
-        shipping: 0,
-        currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=44903072649&a=3013769&m=79924",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F32fe25101e584b67b8e7289c58921fe4_9366%2FCanilleras_adiFlex_Azul_KV3210_01_00_standard.jpg&feedId=95017&k=9b440cda7634cd66edb82598fe118351b1e0fd84",
-        sizes: ["S", "L"],
-      },
-    ],
-  },
-  {
     id: "adidas-canilleras-adidas-adiflex-blanco",
     brand: "Adidas",
     model: "Canilleras adidas adiFlex - Blanco",
@@ -22428,7 +22410,7 @@ const minedApparelProductsChunk3: ApparelProduct[] = [
         price: 23.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45256847124&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45256847130&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102059-00-P-X-20260525112510.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Njc1NXxpbWFnZS9qcGVnfGFEazVMMmcyWlM4eE16YzROamswT1RrME16TXlOaTl0WldScFlYTmZNVEF3TVRFd01qQTFPVjh3TUY5UVgxZ3RNakF5TmpBMU1qVXhNVEkxTVRBdWFuQm58OWYwZTU2MDAxMGRmY2VjOGNjYjI1OWVkNzhlMDRiMDFiMzU5ZDMzNWM1ZWYyOTAyOWFjNDNmMTBmMTZjZjQxZg&feedId=58083&k=de982c2d5945b1b48069e6c48192806cbe7ca04b",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -22518,9 +22500,9 @@ const minedApparelProductsChunk3: ApparelProduct[] = [
         price: 69950.0,
         shipping: 0,
         currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=42217033647&a=3013769&m=79924",
+        url: "https://www.awin1.com/pclick.php?p=42217033648&a=3013769&m=79924",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F52f62e7a987c4f53b287af3a00bedc2a_9366%2FCanilleras_Tiro_Club_Negro_HN5601_01_standard.jpg&feedId=95017&k=902ddba51b1e1164a28df395367b055d6e80859f",
-        sizes: ["S", "M", "L"],
+        sizes: ["M", "L"],
       },
     ],
   },
@@ -23485,7 +23467,7 @@ const minedApparelProductsChunk3: ApparelProduct[] = [
         currency: "MXN",
         url: "https://www.awin1.com/pclick.php?p=44267888950&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F4efd4937f8544c84a045fc29f0f136c6_9366%2FChamarra_Anthem_Visitante_Seleccion_Colombia_Azul_JZ9056_21_model.jpg&feedId=95013&k=117ece716bf9ddd62900b805bd618f5e4c8c5640",
-        sizes: ["S", "M", "L", "XL"],
+        sizes: ["S", "XL"],
       },
       {
         store: "AdidasCO",
@@ -23519,9 +23501,9 @@ const minedApparelProductsChunk3: ApparelProduct[] = [
         price: 329970.0,
         shipping: 0,
         currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=45565444877&a=3013769&m=79924",
+        url: "https://www.awin1.com/pclick.php?p=45565444878&a=3013769&m=79924",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Ff4b1be565ad4486d8f44d1a36ea24897_9366%2Fchaqueta_Anthem_Z.N.E._Arsenal_FC_Azul_KB1800_21_model.jpg&feedId=95017&k=2612bc74f7fc1c0a275e87bc571bb6a0196d1f7e",
-        sizes: ["XS", "S", "M", "L"],
+        sizes: ["S", "M", "L"],
       },
     ],
   },
@@ -23906,7 +23888,7 @@ const minedApparelProductsChunk3: ApparelProduct[] = [
         price: 75.39,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42144671104&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45877078065&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001087335-00-S-M-20250814132136.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODIxMXxpbWFnZS9qcGVnfGFHRTVMMmhqT0M4eE16RXhPVFEyTURBNE1UWTVOQzl0WldScFlYTmZNVEF3TVRBNE56TXpOVjh3TUY5VFgwMHRNakF5TlRBNE1UUXhNekl4TXpZdWFuQm58ZWM3NWM4OWRiNTI4YTkwZTU5ZWQyMGYxMWI2YWQ1ZWQ1NjE1NWM1MGJlZjBlZDdkMzNiMGIzMTAzMmJkMzkzNw&feedId=58083&k=60881a8963550b323caa70fdeb3ffab2909f96b1",
         sizes: ["M", "XL"],
       },
@@ -24052,9 +24034,6 @@ const minedApparelProductsChunk3: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk4: ApparelProduct[] = [
   {
     id: "adidas-chandal-de-arsenal-eqt-bleu",
     brand: "Adidas",
@@ -24100,6 +24079,9 @@ const minedApparelProductsChunk4: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk4: ApparelProduct[] = [
   {
     id: "adidas-chandal-de-arsenal-fc-stadium-rouge",
     brand: "Adidas",
@@ -24913,7 +24895,7 @@ const minedApparelProductsChunk4: ApparelProduct[] = [
         price: 53.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249384323&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249384285&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135106-00-S-M-20260618142600.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjYwNHxpbWFnZS9qcGVnfGFHUmlMMmhsT0M4eE16Z3pOekkwT0RFd01qUXpNQzl0WldScFlYTmZNVEF3TVRFek5URXdObDh3TUY5VFgwMHRNakF5TmpBMk1UZ3hOREkyTURBdWFuQm58ODM1MGM1NGJmYzRkYjI4OGQ2ZjUxZmQ5MmE3MjM2NDBmZmM0MWFjNDEzMTNkOTM2MTkyOGNjZTY4YTQ3OWUzYQ&feedId=58083&k=877c2113484828d4aeb5a18797ee827e7b5881eb",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -25338,7 +25320,7 @@ const minedApparelProductsChunk4: ApparelProduct[] = [
         price: 40.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376557&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376682&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113728-00-S-M-20260206161433.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTkzOHxpbWFnZS9qcGVnfGFEYzJMMmd3WkM4eE16VTJNekEwTnpJNE1EWTNNQzl0WldScFlYTmZNVEF3TVRFeE16Y3lPRjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOakUwTXpNdWFuQm58YjI1N2RkYWRmN2YxZTA5MTBjNjY1MDBmNTYzODQyYzVkMDdhY2YyMmIxZjc2NmVhNmFlYjU3NDE5NzIyNjllYg&feedId=58083&k=5fef1c87cc9f80e08ac42d2814663b457269d976",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -25428,7 +25410,7 @@ const minedApparelProductsChunk4: ApparelProduct[] = [
         price: 29.19,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249377650&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249377560&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001114018-00-S-M-20260209160833.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODI2MnxpbWFnZS9qcGVnfGFEUXdMMmhoWkM4eE16VTJOekExTkRjME1UVXpOQzl0WldScFlYTmZNVEF3TVRFeE5EQXhPRjh3TUY5VFgwMHRNakF5TmpBeU1Ea3hOakE0TXpNdWFuQm58ZjlhYmFjMDk3MWExZTM5M2VmZmZiYzJlY2M1OTkyM2JlMGQyMWVkMGFlYjBhM2E2OTcyMjBiODk3ZDc1NThmOA&feedId=58083&k=f95f65b3521ef44b6d34a82d0024e84fcd972e6a",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -25473,7 +25455,7 @@ const minedApparelProductsChunk4: ApparelProduct[] = [
         price: 40.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376744&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376867&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113726-00-S-M-20260206161433.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODA4NnxpbWFnZS9qcGVnfGFHVXhMMmcxWXk4eE16VTJNekEwTmpJek1qQTVOQzl0WldScFlYTmZNVEF3TVRFeE16Y3lObDh3TUY5VFgwMHRNakF5TmpBeU1EWXhOakUwTXpNdWFuQm58NzdiNjQ2Y2FjOTA2YTk1ODk3ZmM1ZWM4OGNiZTZjYmQwNTk2ODE3NjY4ZDkzMDFkNTE5NzE1ODhiY2ExNDEwOQ&feedId=58083&k=9fae3006b7a9e59eaa25258b3b363def51f55971",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -25572,7 +25554,7 @@ const minedApparelProductsChunk4: ApparelProduct[] = [
         price: 65.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46453433681&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46386047021&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113541-00-S-M-20260219142151.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDYzNnxpbWFnZS9qcGVnfGFHSmxMMmhoWmk4eE16VTRPVGs1TXpRNE9EUXhOQzl0WldScFlYTmZNVEF3TVRFeE16VTBNVjh3TUY5VFgwMHRNakF5TmpBeU1Ua3hOREl4TlRFdWFuQm58NWY0ZWFhNjg5YTliNGQyYzE1MzA3ZmU1MTk1ZWI0YTZhYzM4YmZiNzc1ZGE2NTI5NDQ3ODQxOWZjNWFhMDEzNA&feedId=58083&k=1cce6e6d148e1e5d784ff19a5d355f6f55e16eb4",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -26475,7 +26457,7 @@ const minedApparelProductsChunk4: ApparelProduct[] = [
         price: 37.04,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376487&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376676&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113716-00-S-M-20260206161433.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODYwMXxpbWFnZS9qcGVnfGFEZ3lMMmhrTUM4eE16VTJNekEwTURRMk5Ea3lOaTl0WldScFlYTmZNVEF3TVRFeE16Y3hObDh3TUY5VFgwMHRNakF5TmpBeU1EWXhOakUwTXpNdWFuQm58ODU4NjhiMmU1ODYyZGY5ZDEyNWFjNjljOWIyOTg5YWQ2NWM5NTk1NWU5NzU0N2E0OGQxMzlkMDM5Y2QwY2NkNw&feedId=58083&k=1a956aa689530726dcc5e982226b363f07363324",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -26520,7 +26502,7 @@ const minedApparelProductsChunk4: ApparelProduct[] = [
         price: 37.04,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376800&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376741&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113720-00-S-M-20260206161433.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Njk1NnxpbWFnZS9qcGVnfGFEQmlMMmd4TkM4eE16VTJNekEwTWprMU5USTVOQzl0WldScFlYTmZNVEF3TVRFeE16Y3lNRjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOakUwTXpNdWFuQm58NjIwNjJhZmQ0NzQ0MjdiMTBjYzUxMmVjMTg1NDM0MjhjOWM0ODQ1ZTU4ZmNkYTgzYmM5MWI4YzcxMmJmYmNiZQ&feedId=58083&k=c25df7ba4bee6fef080e241d24e04e2a1e8a9241",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -26595,7 +26577,7 @@ const minedApparelProductsChunk4: ApparelProduct[] = [
         price: 37.04,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376611&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376799&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113718-00-S-M-20260206161433.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MjcwMHxpbWFnZS9qcGVnfGFEVmlMMmcxWXk4eE16VTJNekEwTVRjM05UWTBOaTl0WldScFlYTmZNVEF3TVRFeE16Y3hPRjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOakUwTXpNdWFuQm58NjE1MmM0ZWVkNDhiMTIzNWNhNGI2MmIxMmI5ZjViZTNiMDA2ZGExMWRmZDRkY2MwZTEzYjNlMTllZjJkMjIzYQ&feedId=58083&k=2b3fcd0bb1e44c10107f4892fa3af89fff62f815",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -30205,7 +30187,7 @@ const minedApparelProductsChunk4: ApparelProduct[] = [
         price: 33.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249372248&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249372331&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001086087-00-S-M-20250811130555.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODc5MnxpbWFnZS9qcGVnfGFHWTRMMmhtTWk4eE16RXhNamN3TWpjMk16QXpPQzl0WldScFlYTmZNVEF3TVRBNE5qQTROMTh3TUY5VFgwMHRNakF5TlRBNE1URXhNekExTlRVdWFuQm58MjMxNTliNzIyODQ1ZmFmZGQ5YTExZmZjMjhiN2Y0ZGRjOTE4YmQzMTFiMjk2MmUyY2M0OGZhMmZlMDA5MWE5Yg&feedId=58083&k=11957b1a59985eaad4993fcbb2195548a71c2f18",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -33867,9 +33849,6 @@ const minedApparelProductsChunk4: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk5: ApparelProduct[] = [
   {
     id: "adidas-veste-de-survetement-femme-adidas-tiro-26-league-bleu",
     brand: "Adidas",
@@ -33915,6 +33894,9 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk5: ApparelProduct[] = [
   {
     id: "adidas-chaqueta-de-chandal-adidas-tiro-26-league-bleu-3",
     brand: "Adidas",
@@ -35022,7 +35004,7 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         price: 55.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249377164&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249377485&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113362-00-S-M-20260206145545.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTg5NXxpbWFnZS9qcGVnfGFHTXpMMmhrT1M4eE16VTJNall4T0Rnd05qTXdNaTl0WldScFlYTmZNVEF3TVRFeE16TTJNbDh3TUY5VFgwMHRNakF5TmpBeU1EWXhORFUxTkRVdWFuQm58NjUxMmZhODljYjMxZjcyNzY3M2Y2NWQ1NGNjNjM0ZjhlMGQ5YWUwZjJmZjRiOTExZGRkNjZlZGQ4ZDczNDVlZQ&feedId=58083&k=b9ab11b4ba5450b5f5fee05692b7e252b2b7a863",
         sizes: ["XS", "S", "M", "L"],
       },
@@ -35527,7 +35509,7 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         price: 70.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47068009418&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=47068009410&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135049-00-S-M-20260618142600.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODk3OXxpbWFnZS9qcGVnfGFEUXlMMmhtTlM4eE16Z3pOekl5TnpBek1qWXdOaTl0WldScFlYTmZNVEF3TVRFek5UQTBPVjh3TUY5VFgwMHRNakF5TmpBMk1UZ3hOREkyTURBdWFuQm58N2UyN2Y4NTM1ZWQxZWI4YWFmMGEwYzQ1Njc3ZmMwYzVhNTUzN2FhZTEzYzFmOWQyZDhmNGY4N2YzMTBkNTc5ZQ&feedId=58083&k=6d2331d3056e65aa1fc734801cfa0f43fe23194f",
         sizes: ["XS", "S", "L", "XL", "XXL", "XXXL"],
       },
@@ -37190,7 +37172,7 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         price: 99.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383668&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46508117720&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135077-00-S-M-20260622152047.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTE3NHxpbWFnZS9qcGVnfGFHUmhMMmhoTmk4eE16ZzBOREEwTkRnd09ESXlNaTl0WldScFlYTmZNVEF3TVRFek5UQTNOMTh3TUY5VFgwMHRNakF5TmpBMk1qSXhOVEl3TkRjdWFuQm58ZjliODdhNDBmZmE3ODIwN2UxZjc3ZjQ2YTBiMmI3YTgzOGZiZWVjOGJhZjMxYWFjMDQ1NGNmYmYxYWU2OTcxOQ&feedId=58083&k=b666b6d3fb89cf14e1b51b291cdaa20ec483aadf",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -37316,7 +37298,7 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         price: 44.65,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45171334488&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45015288536&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001087464-00-S-M-20250811130555.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDA2OXxpbWFnZS9qcGVnfGFERm1MMmhrWXk4eE16RXhORGswTkRZeE9EVXlOaTl0WldScFlYTmZNVEF3TVRBNE56UTJORjh3TUY5VFgwMHRNakF5TlRBNE1URXhNekExTlRVdWFuQm58MzhlNTUzMDI4NDEwNjY5YjRlY2VjMmFlYmU4YWQ3MzQ4ODNmZTZkZDAxNWNlMmJkNzBkNWVhZWM5YTUzZDFmNg&feedId=58083&k=5c8a59294faea08de1fc2d19ee3e8cb7cc421014",
         sizes: ["XS", "M"],
       },
@@ -37689,7 +37671,7 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         price: 92.29,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249382928&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249382795&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135073-00-P-X-20260625102427.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTM2NnxpbWFnZS9qcGVnfGFHTTNMMmd6TkM4eE16ZzFNVFV6TnpBNE1ETTFNQzl0WldScFlYTmZNVEF3TVRFek5UQTNNMTh3TUY5UVgxZ3RNakF5TmpBMk1qVXhNREkwTWpjdWFuQm58OTc1ZDQ0MzFiZDAyYTdiYjJmMTFjZGUzZmM5MTc4OWU2NzQ1NmE5ODVkNTU2YzliMTZiMmFjZmEyOWY2NmU3NQ&feedId=58083&k=8a690b9f05ba756fbfc53ad45aaf847cbc5a97a5",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -38136,9 +38118,9 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         price: 274975.0,
         shipping: 0,
         currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=44882895535&a=3013769&m=79924",
+        url: "https://www.awin1.com/pclick.php?p=44882895536&a=3013769&m=79924",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F7e5bdaf94d164867add2f38801fcb578_9366%2FChaqueta_Anthem_Local_Italia_Azul_JY9602_21_model.jpg&feedId=95017&k=278966662e0c33f12ff2fcb6440c3e2671b3d62c",
-        sizes: ["XS", "S", "M", "L"],
+        sizes: ["S", "M", "L"],
       },
       {
         store: "ForumSport",
@@ -38425,7 +38407,7 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         price: 60.29,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249379610&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249379568&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001121245-00-S-M-20260408121617.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQ4NHxpbWFnZS9qcGVnfGFHVTJMMmd3WWk4eE16WTROVFUwTWpjME9ERTVNQzl0WldScFlYTmZNVEF3TVRFeU1USTBOVjh3TUY5VFgwMHRNakF5TmpBME1EZ3hNakUyTVRjdWFuQm58OTE4NDVjZDhiYjIwNGU3NzEyOGY5MDhjNDBlYzRjYTA0ZDlhMzFmOTQ5ZjVkZmMyYWU5ODljODA3N2Y3OGYzZg&feedId=58083&k=87cbeddc8a8a97937ed9ee10536246c0a791291f",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -38482,15 +38464,6 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=44269450114&a=3013769&m=79922",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F0d287fb9709041529c1e1db326109620_9366%2FChaqueta_Anthem_Visitante_Seleccion_Argentina_Negro_JZ6287_21_model.jpg&feedId=95016&k=945fba369dcb952279319ed2007dc41c94aba408",
         sizes: ["XS", "XL"],
-      },
-      {
-        store: "AdidasCO",
-        price: 274975.0,
-        shipping: 0,
-        currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=44267883044&a=3013769&m=79924",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F0d287fb9709041529c1e1db326109620_9366%2FChaqueta_Anthem_Visitante_Seleccion_Argentina_Negro_JZ6287_21_model.jpg&feedId=95017&k=945fba369dcb952279319ed2007dc41c94aba408",
-        sizes: ["S", "L"],
       },
     ],
   },
@@ -38634,7 +38607,7 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         price: 83.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45151730074&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45193038293&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135273-00-S-M-20260618081627.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODI1NXxpbWFnZS9qcGVnfGFHWTBMMmhtWWk4eE16Z3pOalV4TlRFME56Z3dOaTl0WldScFlYTmZNVEF3TVRFek5USTNNMTh3TUY5VFgwMHRNakF5TmpBMk1UZ3dPREUyTWpjdWFuQm58NzYxZTUwMTllM2I2MGM3ZmRlY2E3MzZlNjVmMmI3M2E5MmMxMTcxOGEyN2MxOTZhNWM4MWExMWIyYmQ2ZDQyOA&feedId=58083&k=b9e2bdef386e3cc800bec200ed2f1c7f2eb414f8",
         sizes: ["XS", "L", "XL"],
       },
@@ -38729,9 +38702,9 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         price: 274975.0,
         shipping: 0,
         currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=44267882720&a=3013769&m=79924",
+        url: "https://www.awin1.com/pclick.php?p=44267882721&a=3013769&m=79924",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F83d8bbcc68f74e63b5e6c34db4d83ad5_9366%2FChaqueta_Anthem_Visitante_Italia_Azul_JY9599_21_model.jpg&feedId=95017&k=e843ce589c926d1b23c7f91d6ede1bf7fe5c80b8",
-        sizes: ["XS", "S", "M", "L", "XL"],
+        sizes: ["S", "M", "L", "XL"],
       },
     ],
   },
@@ -39099,7 +39072,7 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         price: 59.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46691698068&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=42144670655&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001087459-00-S-M-20250805125032.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTQ1MHxpbWFnZS9qcGVnfGFEUmlMMmhqT0M4eE16RXdNRGd5T0RZNE9EUXhOQzl0WldScFlYTmZNVEF3TVRBNE56UTFPVjh3TUY5VFgwMHRNakF5TlRBNE1EVXhNalV3TXpJdWFuQm58ZDI2M2JiMDZkNWY0ZDNiY2U3ZTJlNjFjYzA4ODZkODJhM2EwMDBmOGUyOTg1MDIxZmNiNWY1NTkxNDRiZGQxNw&feedId=58083&k=9679f854f82a4ac7bf31a525ef36345dffc22d05",
         sizes: ["S", "L"],
       },
@@ -39761,7 +39734,7 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         price: 53.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383395&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383586&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135034-00-S-M-20260618142600.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODU2NHxpbWFnZS9qcGVnfGFHVmpMMmhoTUM4eE16Z3pOekl5TVRVeU56VTRNaTl0WldScFlYTmZNVEF3TVRFek5UQXpORjh3TUY5VFgwMHRNakF5TmpBMk1UZ3hOREkyTURBdWFuQm58MjFhMzA1OTU5NTljNjM3MGE5YmUyZDg1NmY0MTIyYmQyZDVmNWQ5NjliN2QwMjgxNjI3ODA0ZTE0YmFjYjQwNA&feedId=58083&k=777dac182d3e6fc195f9bf5e66f0a2b553fd6764",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -40346,7 +40319,7 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         price: 52.35,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383529&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383588&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135052-00-S-M-20260618112157.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTk4N3xpbWFnZS9qcGVnfGFHWTRMMmd6TWk4eE16Z3pOamcxTmpjMU5ESXdOaTl0WldScFlYTmZNVEF3TVRFek5UQTFNbDh3TUY5VFgwMHRNakF5TmpBMk1UZ3hNVEl4TlRjdWFuQm58NDRhZjdlMzE4MDA3ZTM5ODZhMmVjODM3OGU5ZWU4YTFjZWYwM2UzYzhlNGQ1OTM1NDliMDM3YTVkZWYzNjM3Yg&feedId=58083&k=37064501ab55b3dd7df5409198f39538795fa6e8",
         sizes: ["XS", "S"],
       },
@@ -41132,20 +41105,11 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         sizes: ["XS", "S", "M", "L"],
       },
       {
-        store: "AdidasCO",
-        price: 274975.0,
-        shipping: 0,
-        currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=44882896062&a=3013769&m=79924",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F162605f8657b43cd96bc62d1bf6bea8a_9366%2FChaqueta_Anthem_local_Argentina_Blanco_JZ6285_21_model.jpg&feedId=95017&k=7678343471c5042226d23b31b60879451f4339c1",
-        sizes: ["M", "L"],
-      },
-      {
         store: "ForumSport",
         price: 73.19,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249377446&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249377251&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113382-00-S-M-20260423110559.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MDAxNnxpbWFnZS9qcGVnfGFETXpMMmhrWlM4eE16Y3hPRFF6TURVNE1EYzJOaTl0WldScFlYTmZNVEF3TVRFeE16TTRNbDh3TUY5VFgwMHRNakF5TmpBME1qTXhNVEExTlRrdWFuQm58NWJmYWUyNWQyOGQ2ODI4ZjQxNTY4ZTY0Y2RlMDRhZjFlMGUzNTQxMmYzODNkNGZmYzM4NTU2OTIyYTU4OGIwZQ&feedId=58083&k=dd93f143811c1ae79727c3d792f0b4c0247ed40a",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -41199,7 +41163,7 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         price: 62990.0,
         shipping: 0,
         currency: "CLP",
-        url: "https://www.awin1.com/pclick.php?p=44747405648&a=3013769&m=79922",
+        url: "https://www.awin1.com/pclick.php?p=44747405649&a=3013769&m=79922",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F52de395f2c094a69ae81301dbb8af876_9366%2FChaqueta_Anthem_Local_Espana_Azul_JZ2253_21_model.jpg&feedId=95016&k=c807d6f0d51d4b55c48ab4ab4d8de2d124b6949a",
         sizes: ["XS", "S", "M", "L"],
       },
@@ -41901,7 +41865,7 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
         price: 70.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249384163&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249384208&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135111-00-S-M-20260618142600.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTg2MHxpbWFnZS9qcGVnfGFHTTJMMmczTnk4eE16Z3pOekkwT1RNME56WXhOQzl0WldScFlYTmZNVEF3TVRFek5URXhNVjh3TUY5VFgwMHRNakF5TmpBMk1UZ3hOREkyTURBdWFuQm58OGQ2MjFiNGNjYzNhNzU5OTQ2MzM3ZjhiNzM0YjhiMzg2N2ZiYjgzZjUxYjMzZWM1MWE0YmNkNDJlYTVkMzcxYg&feedId=58083&k=35995c7406592c9580b92a4557628bd60bb14153",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -44055,9 +44019,6 @@ const minedApparelProductsChunk5: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk6: ApparelProduct[] = [
   {
     id: "adidas-chaqueta-de-chandal-segunda-equipacion-manchester-united-2024-25-rojo",
     brand: "Adidas",
@@ -44139,6 +44100,9 @@ const minedApparelProductsChunk6: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk6: ApparelProduct[] = [
   {
     id: "adidas-chaqueta-de-chandal-segunda-equipacion-real-madrid-2024-25-azul",
     brand: "Adidas",
@@ -48224,7 +48188,7 @@ const minedApparelProductsChunk6: ApparelProduct[] = [
         price: 79.16,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376876&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376626&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113829-00-S-M-20260206161433.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzIzOHxpbWFnZS9qcGVnfGFHRmtMMmczTVM4eE16VTJNekE1TXpFNE9EWXpPQzl0WldScFlYTmZNVEF3TVRFeE16Z3lPVjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOakUwTXpNdWFuQm58MDU4ZWRhYjk3MWQzNmEyNjQ4NzcwYzEzNTFjZDg0Y2M4OGJlYjNkMzFhNTg2NzA2MjI4OWNiYjRmMjZmMzZhZA&feedId=58083&k=3de8b85f597b6a2f7bfa37941813b9d6268eaa10",
         sizes: ["XS", "S", "M", "XL", "XXL", "XXXL"],
       },
@@ -49806,7 +49770,7 @@ const minedApparelProductsChunk6: ApparelProduct[] = [
         price: 52.35,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383138&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383063&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135080-00-S-M-20260618081627.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQ0MXxpbWFnZS9qcGVnfGFEY3dMMmcwTVM4eE16Z3pOalF3TXpZM01UQTNNQzl0WldScFlYTmZNVEF3TVRFek5UQTRNRjh3TUY5VFgwMHRNakF5TmpBMk1UZ3dPREUyTWpjdWFuQm58ZTJkNzMxNWViMjk2MzZiMGMxZWE4ZmVlMjYxZDViZDkwMmQ0ZmUyMGE1ZmI3NmJjYjlkMWFlZTY1NzA4M2E3Zg&feedId=58083&k=b25cc9fb064af1779115215b2ed4238b61dc8a17",
         sizes: ["XS", "S", "M", "L"],
       },
@@ -51187,7 +51151,7 @@ const minedApparelProductsChunk6: ApparelProduct[] = [
         price: 61.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46792530833&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46792530861&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001114067-00-S-M-20260219142151.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzk2M3xpbWFnZS9qcGVnfGFERXpMMmd5TXk4eE16VTVNREl4T0RRME1EY3pOQzl0WldScFlYTmZNVEF3TVRFeE5EQTJOMTh3TUY5VFgwMHRNakF5TmpBeU1Ua3hOREl4TlRFdWFuQm58NGE5N2Q2ZWM4NmQzMDg1YTA3OTExOWMwNzQ0MDVkZmNiYWE0NGU4NzRmN2YxN2IzZDRkMjljNjgwZjJmNmM1Yg&feedId=58083&k=732aba5f671f91e72679b9b25657f8b504d6a8ca",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -51241,7 +51205,7 @@ const minedApparelProductsChunk6: ApparelProduct[] = [
         price: 63.69,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46792530832&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46792530860&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001114065-00-S-M-20260220125932.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTU2M3xpbWFnZS9qcGVnfGFETm1MMmc0WXk4eE16VTVNVGMzTlRNeE16azFNQzl0WldScFlYTmZNVEF3TVRFeE5EQTJOVjh3TUY5VFgwMHRNakF5TmpBeU1qQXhNalU1TXpJdWFuQm58ZWE5ZjllMzc2YTAyN2M1M2U4MWJkZTgyNDA1MzY1NzJkZTI4YjBiNWI3ZGNjNThmYWJhYWNiZjNhM2U3YTlmMg&feedId=58083&k=c9efdc4dbd0a7da883ba6778f933b4df700b05e1",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -53626,9 +53590,6 @@ const minedApparelProductsChunk6: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk7: ApparelProduct[] = [
   {
     id: "adidas-veste-impermeable-bayern-munich-2024-25-noir",
     brand: "Adidas",
@@ -53674,6 +53635,9 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk7: ApparelProduct[] = [
   {
     id: "adidas-chubasquero-bayern-munich-tiro-2024-25-negro",
     brand: "Adidas",
@@ -53875,15 +53839,6 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjz2824-coupe-vent-zippee-inter-miami-fc-tiro-travel-2026-27-blipnk-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jz2824_1_apparel_photography_front_center_view_white.webp",
         sizes: ["L", "XL"],
-      },
-      {
-        store: "AdidasMX",
-        price: 1759.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=43708675553&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3c139cee08ad417cb19b5a21262b6cbe_9366%2FRompevientos_Tiro_Travel_Inter_Miami_CF_con_Cierre_Frontal_Rosa_JZ2824_21_model.jpg&feedId=95013&k=5b0953bfe534c8a9b89f602afec647b14267f1cc",
-        sizes: ["M", "L"],
       },
     ],
   },
@@ -54581,7 +54536,7 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249374529&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249374590&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001111103-00-S-M-20260206123216.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MzMzNXxpbWFnZS9qcGVnfGFETmpMMmd6Wmk4eE16VTFOelUxTURNNE16RXpOQzl0WldScFlYTmZNVEF3TVRFeE1URXdNMTh3TUY5VFgwMHRNakF5TmpBeU1EWXhNak15TVRZdWFuQm58ZTM5NzA5ZDU3ZTQxMDlkMDc4N2ZkMWFkZGM1NTUxNTYxZTU1MjMyZDhhYzczZmY4NDMxNmQ1NzdiZmEyMjc1ZA&feedId=58083&k=90efa5f416dead9f58e6bead9447a8285242c705",
         sizes: ["XS", "S", "XL", "XXL", "XXXL"],
       },
@@ -55981,7 +55936,7 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         price: 58.49,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46889072164&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383131&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135046-00-S-M-20260618081627.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MzMzN3xpbWFnZS9qcGVnfGFHWXpMMmcxWkM4eE16Z3pOak0xT1RZek1EZzNPQzl0WldScFlYTmZNVEF3TVRFek5UQTBObDh3TUY5VFgwMHRNakF5TmpBMk1UZ3dPREUyTWpjdWFuQm58YzNlMmU3NDIzZTg3NjY0NzAwOGE1NmEwMjhmYmFmZWFiODU3MTIzYzM2MTg1YTZkYjk4MzU3Njc5NzRkN2RlNg&feedId=58083&k=098b8ce2870b7c2640b7c724954dc7b84dc1ecc5",
         sizes: ["XS", "S", "M"],
       },
@@ -56065,7 +56020,7 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         price: 89.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383800&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=47068009468&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135064-00-S-M-20260618081627.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQ2MXxpbWFnZS9qcGVnfGFEUTJMMmhrTlM4eE16Z3pOak0yTmpNNE1UQTROaTl0WldScFlYTmZNVEF3TVRFek5UQTJORjh3TUY5VFgwMHRNakF5TmpBMk1UZ3dPREUyTWpjdWFuQm58NjY4ZjI3OTM2YWY0ZDdkYjY2MDUzNzlhOTlkMjBlZmZhZmM1Y2MyNjhiNTI2MmEyMzU2ZDIwYTY0N2MxM2E3Zg&feedId=58083&k=d341c21b53d55fa301c776827557935afd2fda49",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -57163,7 +57118,7 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383158&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383091&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001134906-00-S-M-20260814141506.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODMyMnxpbWFnZS9qcGVnfGFETXlMMmczTVM4eE16azFORFUxTkRVNU16TXhNQzl0WldScFlYTmZNVEF3TVRFek5Ea3dObDh3TUY5VFgwMHRNakF5TmpBNE1UUXhOREUxTURZdWFuQm58NzVkOTNjOWRiNGE3NTJjNGI3NDMyYTlhZWQwNjUwMGZkYWIxMDBjNDIxMGEwNzY4ZjZhMDA4MGQxY2ZmYzJhZA&feedId=58083&k=75f73781c5c501486c7633e19dd94f12fb9a8714",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -57951,7 +57906,7 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         price: 45.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376737&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376795&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113963-00-S-M-20260223084039.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTMzNXxpbWFnZS9qcGVnfGFHUTVMMmcxWmk4eE16VTVOak14TnpjM056azFNQzl0WldScFlYTmZNVEF3TVRFeE16azJNMTh3TUY5VFgwMHRNakF5TmpBeU1qTXdPRFF3TXprdWFuQm58ZTJiMWUwOGI2YzFjNjEwZWFiN2I0NzEyOWY4MjJkZWJiYjFjZDliOWYwYzJiNTkyYjE5MDFmZDc1OWU1NzlmYg&feedId=58083&k=f2d561ecf086edfa2a4ac0473ca8c2d7c1edfd02",
         sizes: ["XS", "S", "M"],
       },
@@ -58887,7 +58842,7 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         price: 28.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44894572437&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44894572436&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102144-00-P-X-20260513144218.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTI1NHxpbWFnZS9qcGVnfGFHTmtMMmhpWVM4eE16YzJNakEwT0RZMU5UTTVNQzl0WldScFlYTmZNVEF3TVRFd01qRTBORjh3TUY5UVgxZ3RNakF5TmpBMU1UTXhORFF5TVRndWFuQm58OWY4ZTliMjJkZDQ1YmNlMTVlODVkYjE4OWYzYjAwNTZjZTkyZDgwNzM1M2UzMWEyMzE5OWU4NTM4MzkwMmRjMA&feedId=58083&k=d9955acd77f9e27bd7ef77298ae5e9c1e0db4b36",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -59036,7 +58991,7 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         price: 28.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45256847136&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45256847137&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102060-00-P-X-20260525112510.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Mzk4MXxpbWFnZS9qcGVnfGFHVXpMMmc1WWk4eE16YzROamsxTURVNU9EWTROaTl0WldScFlYTmZNVEF3TVRFd01qQTJNRjh3TUY5UVgxZ3RNakF5TmpBMU1qVXhNVEkxTVRBdWFuQm58ZmY4ZmQ2ZGRkZWRkZDZhNDU4MDllMjQ5MDZiMTk4NjdlZTJkNjNjMGE0ZTlmMTVhMjVlMTc3NWEyMDk0ZDM0Zg&feedId=58083&k=54ea22c1afd32005caa2c07ca68e1e2674e4ab03",
         sizes: ["XS", "S", "M", "L"],
       },
@@ -59054,7 +59009,7 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         price: 18.49,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44939688662&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44939688665&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102143-00-P-X-20260525112510.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MjI0M3xpbWFnZS9qcGVnfGFEWmlMMmc0TUM4eE16YzROamsxTnpVeE1qY3pOQzl0WldScFlYTmZNVEF3TVRFd01qRTBNMTh3TUY5UVgxZ3RNakF5TmpBMU1qVXhNVEkxTVRBdWFuQm58ZWQwMDkwOGVmNjZkMWE3NWJmMTllOTk3NmFhZTY3NDllMjhlODMxNDQ4NGM2N2UzMGEwZGIzOTc3NTk3YTcwMA&feedId=58083&k=01814b53b97f0f924ca493fb661fe3d42403b038",
         sizes: ["XS", "S", "M", "L"],
       },
@@ -59108,7 +59063,7 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46508117589&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249382980&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001134985-00-P-X-20260618142600.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Mjc0OXxpbWFnZS9qcGVnfGFEVTRMMmhoWXk4eE16Z3pOekl4TXpjNU5ETXpOQzl0WldScFlYTmZNVEF3TVRFek5EazROVjh3TUY5UVgxZ3RNakF5TmpBMk1UZ3hOREkyTURBdWFuQm58MjcyOTNhNDUzYjc1YjFkOGY0YTI4NjQwZTdmYmQyNmFjODVmMDFmNDYxN2NkMTZiMDJkYjhmOWNmNTJmNjdlMQ&feedId=58083&k=9a1d716967e68d37d1c546a6efb2d9c21f7923df",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -59126,7 +59081,7 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         price: 15.49,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44894572440&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44894572441&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102145-00-P-X-20260525112510.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjU3OHxpbWFnZS9qcGVnfGFEUTFMMmd3WXk4eE16YzROamsxT0RneU16UTFOQzl0WldScFlYTmZNVEF3TVRFd01qRTBOVjh3TUY5UVgxZ3RNakF5TmpBMU1qVXhNVEkxTVRBdWFuQm58YjZhMjc2ZThlNjA0MmY4ZDNlY2VmOWY4MjUxZWMyZmFjNTIzN2NiZjQ2NjVmZTQ4ZDA1ZjI3MDRkNzczOTBlMw&feedId=58083&k=acbf7889bb8d4bd3beb5e34c930738dcf70ea02d",
         sizes: ["XS", "S", "M", "L"],
       },
@@ -59884,7 +59839,7 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         price: 15.49,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39265349853&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=39265349830&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000929566-00-P-X-20240108100816.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODU2M3xpbWFnZS9qcGVnfGFETTNMMmcwWWk4eE1UZzVNVFk0TWpFME9ETTRNaTl0WldScFlYTmZNVEF3TURreU9UVTJObDh3TUY5UVgxZ3RNakF5TkRBeE1EZ3hNREE0TVRZdWFuQm58ZGVlM2UwM2FjNDRhNWNjY2ViZTIzNmViZGJhNjA5NDgxMmNiMDZmZjNlMGY4MTQwMGFlZTYwYTkxZTIxNWQwNg&feedId=58083&k=3f8769d756c4f17814e38781aeb959eb1e49da3d",
         sizes: ["S", "L"],
       },
@@ -60212,7 +60167,7 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         price: 25.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46308966989&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46308966990&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000895368-00-P-X-20230526103921.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODc0MXxpbWFnZS9qcGVnfGFHRXpMMmhtWVM4eE1UUTBNVEE1TkRVMU56Y3lOaTl0WldScFlYTmZNVEF3TURnNU5UTTJPRjh3TUY5UVgxZ3RNakF5TXpBMU1qWXhNRE01TWpFdWFuQm58MGNhMzNjZjZiMWJjN2IzMWI1ZmZjYTQyZGY0MmJmYTc5YzJhZmQ0YTIwNjAzNzk1N2QyYzA3NjIyNDQxNzQ3ZA&feedId=58083&k=5b0a8a85e2ee5918eb5245b61bd4ac01200f4e5b",
         sizes: ["M", "L"],
       },
@@ -61016,7 +60971,7 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249375780&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249375940&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112953-00-S-M-20260206142448.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTc1NnxpbWFnZS9qcGVnfGFEQTNMMmhqTnk4eE16VTJNak0wTURZek9EYzFNQzl0WldScFlYTmZNVEF3TVRFeE1qazFNMTh3TUY5VFgwMHRNakF5TmpBeU1EWXhOREkwTkRndWFuQm58YmYzNzkzNGRiOTJkNDY3Yjg2YWJiZTdiMjgwNDkxYWQ2OGU0Y2FhYmZkNzE0MTVmM2RiMzQwNTI5NDhmZmJlZQ&feedId=58083&k=f079be9abab42e98b4bd083381e9eec98bcfad08",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -61277,7 +61232,7 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249385183&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249385288&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001134806-00-S-M-20260618112157.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTg0N3xpbWFnZS9qcGVnfGFEaGhMMmd6WkM4eE16Z3pOalUzTVRRME16SXpNQzl0WldScFlYTmZNVEF3TVRFek5EZ3dObDh3TUY5VFgwMHRNakF5TmpBMk1UZ3hNVEl4TlRjdWFuQm58ZDQwMGFjMDJjNjYzZWNiYjE0YjUwNjNhNDU5ZWFlMzFjMjllOTQ3ZWEwNWYxMGU1ZDFmMDkyOTVlOGM3MGVmYg&feedId=58083&k=0f1bac193d1547540ecc20f9338dfde63dfac7bd",
         sizes: ["S", "M", "L"],
       },
@@ -61529,7 +61484,7 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
         price: 49.27,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376910&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376847&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113780-00-S-M-20260206161433.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQ1MnxpbWFnZS9qcGVnfGFERTBMMmc0WVM4eE16VTJNekEzTnpZMU5qWXdOaTl0WldScFlYTmZNVEF3TVRFeE16YzRNRjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOakUwTXpNdWFuQm58NDdmNzA4OTBkYTc5NWU3NmU3NjMzY2RlMzgzMzc0ZmYxNTdkZWU3NzNjZTE0MTdiZDQwNDAxNzUyOWQ0NGE2Ng&feedId=58083&k=105259ba408f59225b2801732ef201e18b572371",
         sizes: ["XS", "S", "M", "L"],
       },
@@ -61600,9 +61555,6 @@ const minedApparelProductsChunk7: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk8: ApparelProduct[] = [
   {
     id: "adidas-legging-gardien-de-but-adidas-tiro-24-pro-noir",
     brand: "Adidas",
@@ -61648,6 +61600,9 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk8: ApparelProduct[] = [
   {
     id: "adidas-legging-pour-gardien-de-but-adidas-tiro-24-pro-bleu",
     brand: "Adidas",
@@ -61921,7 +61876,7 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
         price: 12.49,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=40986972343&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=40102645622&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000897526-00-P-X-20230208163840.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTc5NXxpbWFnZS9qcGVnfGFHRTVMMmhrTkM4eE1USTFPREl5TVRrMU16QTFOQzl0WldScFlYTmZNVEF3TURnNU56VXlObDh3TUY5UVgxZ3RNakF5TXpBeU1EZ3hOak00TkRBdWFuQm58MTZlNzIwZjUwYWU5M2IwNGQxZjNjMDY4NmY1NDY3NDliZjRlY2E0Mjk3MWZkOTE0NmM2NmIyZjNiYTUwNzNlNw&feedId=58083&k=6788114a14622cbd9e4e38c3e09555cc4de231af",
         sizes: ["34-36", "40-42"],
       },
@@ -63308,24 +63263,6 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
     ],
   },
   {
-    id: "adidas-mochila-adidas-universidad-de-chile-azul",
-    brand: "Adidas",
-    model: "Mochila adidas Universidad de Chile - Azul",
-    colour: "Azul",
-    type: "bag",
-    offers: [
-      {
-        store: "AdidasCL",
-        price: 22990.0,
-        shipping: 0,
-        currency: "CLP",
-        url: "https://www.awin1.com/pclick.php?p=43716921087&a=3013769&m=79922",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F2e3ee835f7f546c7b5e0c9720c103b37_9366%2FMochila_Universidad_de_Chile_Azul_KR8365_01_00_standard.jpg&feedId=95016&k=5609d5fa26ac233477d06dbc6244a5395ad44c70",
-        sizes: [],
-      },
-    ],
-  },
-  {
     id: "adidas-sac-a-dos-ajax-amsterdam-2023-24-noir",
     brand: "Adidas",
     model: "Mochila Ajax Amsterdam 2023/24 - Negro",
@@ -64048,7 +63985,7 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
         price: 42.77,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43939516074&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249378339&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112627-00-S-M-20260206142448.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQzMHxpbWFnZS9qcGVnfGFEUXlMMmc0T0M4eE16VTJNakl4T0RrM01URTJOaTl0WldScFlYTmZNVEF3TVRFeE1qWXlOMTh3TUY5VFgwMHRNakF5TmpBeU1EWXhOREkwTkRndWFuQm58NTkxNjkzOTM4NTJkMTQ4MzliMTg5ODc3ZDFhZDA3YWNjNGNhZTg3ZTc1Nzg5NTZjNDc4Y2IxOTY4MTkxZTg1Yw&feedId=58083&k=166d2ea134ea1de2d63d4aca56b35e9a5afc4f03",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -65038,7 +64975,7 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
         price: 18.49,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44281365465&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45484233038&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102033-00-S-M-20260206145545.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTU2MXxpbWFnZS9qcGVnfGFEazBMMmhsWVM4eE16VTJNalV6TWpRMk1qWXlNaTl0WldScFlYTmZNVEF3TVRFd01qQXpNMTh3TUY5VFgwMHRNakF5TmpBeU1EWXhORFUxTkRVdWFuQm58N2U4MTE3NzY2ZGVhODhjYjhlZjZiNmVjNzU1YzQ4ZGU2NTRhMzFiM2M1MjQxY2YwMzU5MjQ3ZTlhYTUyOTk3OA&feedId=58083&k=67ca9c9de592b98108452b0a6c9abb46f2b1dead",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -65106,7 +65043,7 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
         price: 18.49,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249373855&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44281365316&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102031-00-S-M-20260206145545.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MjY4M3xpbWFnZS9qcGVnfGFEWmlMMmd6WlM4eE16VTJNalV6TURNMk5UUTNNQzl0WldScFlYTmZNVEF3TVRFd01qQXpNVjh3TUY5VFgwMHRNakF5TmpBeU1EWXhORFUxTkRVdWFuQm58ZTQyNjhhNjcwODIyYjJjMzcxMzI2ZWNjMWIwN2JiYjQwZjczMWJhNjcwZDIxN2JlOTE1M2E0ZjUyYjgzNjk4ZQ&feedId=58083&k=e3cec54a24f740e5eecad7e8aee8c7eab51e4796",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -65310,7 +65247,7 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
         price: 18.49,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44281365306&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44281365317&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102034-00-S-M-20260206145545.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTkyMXxpbWFnZS9qcGVnfGFETmxMMmczWkM4eE16VTJNalV6TXpVM05qY3pOQzl0WldScFlYTmZNVEF3TVRFd01qQXpORjh3TUY5VFgwMHRNakF5TmpBeU1EWXhORFUxTkRVdWFuQm58ZjM2MGFjZjUxZWQwMGRiZDJkYzQ1YmVlMjYyODE4M2ZjZWQ1NmFhOGFiNjEwNDZjZTljM2UzYTNmMWM2ODY4MA&feedId=58083&k=3b23b57657a04ba25e23ce5c59efe413dc47ca8f",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -65805,27 +65742,9 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
         price: 41.38,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46792530761&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46792530787&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112157-00-S-M-20260206163008.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTUxNXxpbWFnZS9qcGVnfGFHUTVMMmc0WkM4eE16VTJNelV4TURVeU1UZzROaTl0WldScFlYTmZNVEF3TVRFeE1qRTFOMTh3TUY5VFgwMHRNakF5TmpBeU1EWXhOak13TURndWFuQm58Y2JiYTY5YjU5MmRhMGIyNmU3MGUxNjc2YjI5NzQxYWRlM2I1Y2VmNTkzYTIwODQ2NzI5OTNlMGZmMzQ2YmZmMg&feedId=58083&k=85146b556dbae5f1a0c2c6eaa978fd1db9a1ed11",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
-      },
-    ],
-  },
-  {
-    id: "adidas-pantalones-cortos-espana-tiro-coupe-du-monde-2026-bleu",
-    brand: "Adidas",
-    model: "Pantalón corto Adidas Espana Mundial 2026 Entrenamiento - Azul (KA3500)",
-    colour: "Azul",
-    type: "shorts",
-    offers: [
-      {
-        store: "ForumSport",
-        price: 30.39,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43939516400&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001114069-00-S-M-20260206161433.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODg4NnxpbWFnZS9qcGVnfGFHUTBMMmhqTlM4eE16VTJNekk1TkRVNE1EYzJOaTl0WldScFlYTmZNVEF3TVRFeE5EQTJPVjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOakUwTXpNdWFuQm58NmVmYzYyMDEzODk5OGU3NDRkODY2ZTU5NWU3MGRhNDY1ZGI4OTBiYjc0OGYwNDMzNGU0NGZkODE4ZTJmYzc3OQ&feedId=58083&k=b99e8fd3d3c06230acef589cd190aa04f467ab74",
-        sizes: ["XS", "XXXL"],
       },
     ],
   },
@@ -65848,6 +65767,24 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
     ],
   },
   {
+    id: "adidas-pantalones-cortos-espana-tiro-coupe-du-monde-2026-bleu",
+    brand: "Adidas",
+    model: "Pantalón corto Adidas Espana Mundial 2026 Entrenamiento - Azul (KA3500)",
+    colour: "Azul",
+    type: "shorts",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 30.39,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46792530848&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001114069-00-S-M-20260206161433.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODg4NnxpbWFnZS9qcGVnfGFHUTBMMmhqTlM4eE16VTJNekk1TkRVNE1EYzJOaTl0WldScFlYTmZNVEF3TVRFeE5EQTJPVjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOakUwTXpNdWFuQm58NmVmYzYyMDEzODk5OGU3NDRkODY2ZTU5NWU3MGRhNDY1ZGI4OTBiYjc0OGYwNDMzNGU0NGZkODE4ZTJmYzc3OQ&feedId=58083&k=b99e8fd3d3c06230acef589cd190aa04f467ab74",
+        sizes: ["XS", "XXXL"],
+      },
+    ],
+  },
+  {
     id: "adidas-pantalon-corto-espana-mundial-2026-primera-equipacion",
     brand: "Adidas",
     model: "Pantalón corto Adidas Espana Mundial 2026 Primera Equipacion",
@@ -65859,7 +65796,7 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
         price: 51.29,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249377482&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249377414&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113311-00-S-M-20260206145545.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODAyMnxpbWFnZS9qcGVnfGFERTVMMmhpWVM4eE16VTJNall3T1RZMk5EQXpNQzl0WldScFlYTmZNVEF3TVRFeE16TXhNVjh3TUY5VFgwMHRNakF5TmpBeU1EWXhORFUxTkRVdWFuQm58YjNiODNiYzUzZTE1OTU5NWM1MDkxOTFmN2M5NjdmMWQ0NDJmMTkwZTdiYjIzMTVmNGM3ODAwZWZmMDBiNDA5MA&feedId=58083&k=ef87cefc138e6b0d958f0e3d1fae5ed0806f9f3e",
         sizes: ["S", "M", "L"],
       },
@@ -66515,7 +66452,7 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249375867&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249375712&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113031-00-S-M-20260206142448.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTYwNnxpbWFnZS9qcGVnfGFEYzVMMmd4WkM4eE16VTJNak01T0RRME1UVXdNaTl0WldScFlYTmZNVEF3TVRFeE16QXpNVjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOREkwTkRndWFuQm58YTg2ZGFmNWI4OGNiYjBiNjhlMDM2MmU3Yzg5NWUzNWQyNGM4MzE2ZmVhZDI1ODQ3N2Q3MTFhYTE3ZjI3Y2UyZA&feedId=58083&k=baa705a5f4462cd3bd62474ddde5af48e51dae95",
         sizes: ["S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -66533,7 +66470,7 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
         price: 66.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376696&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376822&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113842-00-S-M-20260206161433.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTMwMnxpbWFnZS9qcGVnfGFEQTRMMmhrTnk4eE16VTJNekl5TnprNU5qRTVNQzl0WldScFlYTmZNVEF3TVRFeE16ZzBNbDh3TUY5VFgwMHRNakF5TmpBeU1EWXhOakUwTXpNdWFuQm58NjBjNmY0YTBiZWViZmQ3NDAwMDAyNGVjOGFlNDdiMDY3ZTQxMzg0NWQ1YTk3M2I1YzU0MjE3NzI2ZjBmYzM0Yg&feedId=58083&k=475d35ab44e3b1d6c1efd12282288a29cfe1dcb8",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -66551,7 +66488,7 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
         price: 41.38,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376880&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376943&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113840-00-S-M-20260206161433.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQ4MHxpbWFnZS9qcGVnfGFEWXpMMmcxWWk4eE16VTJNekl5TmpReU16TXlOaTl0WldScFlYTmZNVEF3TVRFeE16ZzBNRjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOakUwTXpNdWFuQm58NDI4OGFkM2JjMWZmNWRiMjg0ZDNhMjc1YzgzMzMwMmU1NzQxMjhlZjdjYzg4NDRiNTZkODdjMzJhNTA5NTdiZQ&feedId=58083&k=9b04fa8cc32fe8824c627128aa5e367d6c9a0767",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -66686,7 +66623,7 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
         price: 64.67,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46492359733&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46473250941&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135107-00-S-M-20260618081627.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTI3M3xpbWFnZS9qcGVnfGFEQTFMMmczWmk4eE16Z3pOalF4T1RNd01UUXdOaTl0WldScFlYTmZNVEF3TVRFek5URXdOMTh3TUY5VFgwMHRNakF5TmpBMk1UZ3dPREUyTWpjdWFuQm58MTRiOTIzYzRiNzIzZjdmNzM2NjE5MGIzNjI2YTAyMTIwMmMxZDUwOTE0NGRiZDA2MWQwNWNhYzhlYjVlMDgwMQ&feedId=58083&k=3bdf69a95b88b745827826e69117763f4238120a",
         sizes: ["XS", "S", "M", "L", "XXL"],
       },
@@ -66839,24 +66776,6 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
     ],
   },
   {
-    id: "adidas-pantalon-corto-originals-italia-marino-2",
-    brand: "Adidas",
-    model: "Pantalón corto Adidas Originals Italia - Marino (JY9623)",
-    colour: "Marino",
-    type: "shorts",
-    offers: [
-      {
-        store: "ForumSport",
-        price: 55.79,
-        shipping: 3.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249378336&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112853-00-S-M-20260323165351.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTk0MnxpbWFnZS9qcGVnfGFHVmlMMmd5WVM4eE16WTFOVFkwT0RVek5EVTFPQzl0WldScFlYTmZNVEF3TVRFeE1qZzFNMTh3TUY5VFgwMHRNakF5TmpBek1qTXhOalV6TlRFdWFuQm58ZWVjNWE3Mzc5N2VjOWY2NmFjN2ZjZDg5Y2Y5MTA1M2FkMzhiOGMxNmNiMmU0NDgyYmU2MzhjNmE5YTZiMGM0NQ&feedId=58083&k=a4c11988d4b875ca36150e08012f517410c82f45",
-        sizes: ["XS", "S", "M", "L", "XL", "XXL"],
-      },
-    ],
-  },
-  {
     id: "adidas-pantalon-corto-originals-italia-marino",
     brand: "Adidas",
     model: "Pantalón corto Adidas Originals Italia - Marino (JY9625)",
@@ -66868,9 +66787,27 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
         price: 40.19,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249378509&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44450198693&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112855-00-S-M-20260330145619.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODYwM3xpbWFnZS9qcGVnfGFEWTVMMmhsWlM4eE16WTJPVEV6TURZek16STBOaTl0WldScFlYTmZNVEF3TVRFeE1qZzFOVjh3TUY5VFgwMHRNakF5TmpBek16QXhORFUyTVRrdWFuQm58MDlkNDhmZjE5MjQzZDgxYzQ3YzJjODUxZjFmZWFlMDc4OWY4YzQ4NDg5YzI0ZDA0MjI3MjYxMmRhYTkxNjFiMQ&feedId=58083&k=d1638edea1f0095407a1ff385ac0a6aa6015c772",
         sizes: ["XS", "S", "M", "L", "XL"],
+      },
+    ],
+  },
+  {
+    id: "adidas-pantalon-corto-originals-italia-marino-2",
+    brand: "Adidas",
+    model: "Pantalón corto Adidas Originals Italia - Marino (JY9623)",
+    colour: "Marino",
+    type: "shorts",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 55.79,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46249378682&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112853-00-S-M-20260323165351.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTk0MnxpbWFnZS9qcGVnfGFHVmlMMmd5WVM4eE16WTFOVFkwT0RVek5EVTFPQzl0WldScFlYTmZNVEF3TVRFeE1qZzFNMTh3TUY5VFgwMHRNakF5TmpBek1qTXhOalV6TlRFdWFuQm58ZWVjNWE3Mzc5N2VjOWY2NmFjN2ZjZDg5Y2Y5MTA1M2FkMzhiOGMxNmNiMmU0NDgyYmU2MzhjNmE5YTZiMGM0NQ&feedId=58083&k=a4c11988d4b875ca36150e08012f517410c82f45",
+        sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
     ],
   },
@@ -66904,7 +66841,7 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
         price: 49.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249377821&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249377761&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001114241-00-S-M-20260423110559.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODMyNHxpbWFnZS9qcGVnfGFERXpMMmd5Tnk4eE16Y3hPRFEyTnpJeE5UTTVNQzl0WldScFlYTmZNVEF3TVRFeE5ESTBNVjh3TUY5VFgwMHRNakF5TmpBME1qTXhNVEExTlRrdWFuQm58Y2FhOWM1NGFjZjhjMGEzNWJjNzU2YTFhNWY2MzAzZTY5ZjIyYjRkYjdjMTc5M2Q2NzYzNmVlN2QwY2M1MTM2NA&feedId=58083&k=ae5b3faff2867d00a7e8eac48f57c4abc38ec5eb",
         sizes: ["XS", "XXL"],
       },
@@ -67170,7 +67107,7 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
         price: 31.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249375837&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=43939517595&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113086-00-S-M-20260206145545.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzg5NnxpbWFnZS9qcGVnfGFEZ3dMMmhqT0M4eE16VTJNalV6TnprMk56WTBOaTl0WldScFlYTmZNVEF3TVRFeE16QTRObDh3TUY5VFgwMHRNakF5TmpBeU1EWXhORFUxTkRVdWFuQm58ZmRmYzJlZjZkODAzMGI1OWI5NjIwYzJjM2FiMjFiNTM3MDg4NWE3ZWQwZTVhYjY4NmEyMzI5NmYwNTg2MzU5ZQ&feedId=58083&k=df100b2d44a9202e4e54ca098bf841a0f8fc4023",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -69813,9 +69750,6 @@ const minedApparelProductsChunk8: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk9: ApparelProduct[] = [
   {
     id: "adidas-pantalon-corto-adidas-techfit-tight-rojo",
     brand: "Adidas",
@@ -69906,6 +69840,9 @@ const minedApparelProductsChunk9: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk9: ApparelProduct[] = [
   {
     id: "adidas-pantalon-corto-adidas-tiro-23-club-negro",
     brand: "Adidas",
@@ -69948,24 +69885,6 @@ const minedApparelProductsChunk9: ApparelProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhs9533-short-adidas-tiro-23-club-noir-blanc",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_hs9533_1_apparel_photography_front_view_white.webp",
         sizes: ["S"],
-      },
-      {
-        store: "AdidasMX",
-        price: 549.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=46388183678&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fd417dab9b7794016ac27af1f00eb204e_9366%2FShorts_de_Entrenamiento_Tiro_23_Club_Negro_HS9533_01_laydown.jpg&feedId=95013&k=6cd192542e68ce854052963fb8e2bcf20e75f592",
-        sizes: ["S/T"],
-      },
-      {
-        store: "AdidasCO",
-        price: 89950.0,
-        shipping: 0,
-        currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=46398559116&a=3013769&m=79924",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fd417dab9b7794016ac27af1f00eb204e_9366%2Fshorts_de_Entrenamiento_Tiro_23_Club_Negro_HS9533_01_laydown.jpg&feedId=95017&k=c87c53e6a01b2a6f98cf1df590ab7d9c83a64d23",
-        sizes: ["S", "M", "L"],
       },
     ],
   },
@@ -71978,15 +71897,6 @@ const minedApparelProductsChunk9: ApparelProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F62878a58b8c64f12818bf6eb8e7a5f28_9366%2FShorts_de_Entrenamiento_Tiro_26_League_Azul_JY9718_21_model.jpg&feedId=95013&k=cd3b2c9bde640889cc43c9af46f38bae0b792e44",
         sizes: ["XS", "S", "M", "L", "XL", "2XL"],
       },
-      {
-        store: "AdidasCO",
-        price: 119950.0,
-        shipping: 0,
-        currency: "COP",
-        url: "https://www.awin1.com/pclick.php?p=46343276064&a=3013769&m=79924",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F62878a58b8c64f12818bf6eb8e7a5f28_9366%2FShorts_de_Entrenamiento_Tiro_26_League_Azul_JY9718_21_model.jpg&feedId=95017&k=cd3b2c9bde640889cc43c9af46f38bae0b792e44",
-        sizes: ["S", "XL"],
-      },
     ],
   },
   {
@@ -73968,7 +73878,7 @@ const minedApparelProductsChunk9: ApparelProduct[] = [
         price: 27.19,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249378539&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249378485&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112865-00-S-M-20260206142448.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzE1NXxpbWFnZS9qcGVnfGFHRXlMMmcxWWk4eE16VTJNak13TnpFME9UZzFOQzl0WldScFlYTmZNVEF3TVRFeE1qZzJOVjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOREkwTkRndWFuQm58ZDEzNTA0ZGFkZjljNzAzNTZjYjIxNmY1YjFjM2ZlMmRmYzRjNWRlNzE1Yjg0ODlhMzkxNWNjZjVlNDZhZjNjNw&feedId=58083&k=99fa8e738c95b82c0f89ee8041c27519e51a4aa6",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -74013,7 +73923,7 @@ const minedApparelProductsChunk9: ApparelProduct[] = [
         price: 27.19,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249378423&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249378713&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112862-00-S-M-20260206142448.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjU4OXxpbWFnZS9qcGVnfGFHRmlMMmcyWVM4eE16VTJNak13TlRVeE1UUTFOQzl0WldScFlYTmZNVEF3TVRFeE1qZzJNbDh3TUY5VFgwMHRNakF5TmpBeU1EWXhOREkwTkRndWFuQm58MGNlYmZiMzA2ZjBjNWYwY2VkZmJhMjBhZGE5NjE5NWFhMzM1OWUyOTRhZDdkZjY4MGVmODRjM2Q0ZmRiMzc2Yw&feedId=58083&k=2f256e1335c635bea4ddd54a9cd2fb310fb80589",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -74088,7 +73998,7 @@ const minedApparelProductsChunk9: ApparelProduct[] = [
         price: 27.19,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249378716&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249378370&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112868-00-S-M-20260206142448.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODY2N3xpbWFnZS9qcGVnfGFHWm1MMmhpT0M4eE16VTJNak13T1Rnek5qZ3pNQzl0WldScFlYTmZNVEF3TVRFeE1qZzJPRjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOREkwTkRndWFuQm58MmYzZWQwZGFmNjQ3MTc5OGVlMjc1OGM0ZWYyNWUxOThlNjcyM2Y5M2VmNTA2ZmNiOTg1MzRkYmZiNDJjOWU1ZA&feedId=58083&k=74dafa75b2f621597135be4564fbea105974db9a",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -78910,9 +78820,9 @@ const minedApparelProductsChunk9: ApparelProduct[] = [
         price: 959.0,
         shipping: 0,
         currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=46372483915&a=3013769&m=79918",
+        url: "https://www.awin1.com/pclick.php?p=46049197342&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9aee3e430daa4bab91f32ff5175270f8_9366%2FShorts_Tiro_Travel_Mexico_Verde_JZ6489_21_model.jpg&feedId=95013&k=ccf53537bc8c21167b409a19d233a17052017826",
-        sizes: ["S", "L", "XL"],
+        sizes: ["L"],
       },
     ],
   },
@@ -79231,9 +79141,6 @@ const minedApparelProductsChunk9: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk10: ApparelProduct[] = [
   {
     id: "adidas-pantalon-corto-mujer-adidas-entrada-26-rouge",
     brand: "Adidas",
@@ -79336,6 +79243,9 @@ const minedApparelProductsChunk10: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk10: ApparelProduct[] = [
   {
     id: "adidas-pantalon-corto-mujer-adidas-essentials-tiro-25-gris",
     brand: "Adidas",
@@ -81297,7 +81207,7 @@ const minedApparelProductsChunk10: ApparelProduct[] = [
         price: 31.87,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42811826176&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=38125177148&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000965631-00-S-M-20240606115736.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4ODQzNXxpbWFnZS9qcGVnfGFEVTBMMmhoTUM4eE1qRTRNamM0T1RnME9URXhPQzl0WldScFlYTmZNVEF3TURrMk5UWXpNVjh3TUY5VFgwMHRNakF5TkRBMk1EWXhNVFUzTXpZdWFuQm58MWI0NGQ5NzMyNDY3ZTQzNDI5N2ExMGIyZjkzYjgzNGY3ZTA5NDI1MGFiYTAwMjgyZDIyMTExZDc4NDkzNGJmZA&feedId=58083&k=8485f0657f2280d1c05280de05bc7a1a050def89",
         sizes: ["M", "L", "XL"],
       },
@@ -81679,7 +81589,7 @@ const minedApparelProductsChunk10: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47087125560&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=47087125561&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001134993-00-S-M-20260618142600.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjQ2NHxpbWFnZS9qcGVnfGFHSm1MMmhsWVM4eE16Z3pOekl4TkRjeE1UZ3pPQzl0WldScFlYTmZNVEF3TVRFek5EazVNMTh3TUY5VFgwMHRNakF5TmpBMk1UZ3hOREkyTURBdWFuQm58MmZkYTI5YWMxOGYyMmQ0MGEyN2UyNTE0OTc2OGQ5M2RiYzhmMTdlZjU3NzJkMjdmOTY2N2Y0M2JlY2JhMjE0Mg&feedId=58083&k=24091acb47cf12ed864b05844ff26b6ff54c4375",
         sizes: ["XS", "S", "XL", "XXL"],
       },
@@ -81763,7 +81673,7 @@ const minedApparelProductsChunk10: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383443&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383576&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001134992-00-S-M-20260618112157.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4OTgxOXxpbWFnZS9qcGVnfGFESTVMMmc1TUM4eE16Z3pOamd6TmpZMk56UXlNaTl0WldScFlYTmZNVEF3TVRFek5EazVNbDh3TUY5VFgwMHRNakF5TmpBMk1UZ3hNVEl4TlRjdWFuQm58N2NhYjhiOTgyZTg5OThkYjA5N2ZjNGEzMzYxZDE4ZjQwMDBhY2QxMzcyNzAxZmI5MWMwMDI1ZGU0NGJlZTYzOA&feedId=58083&k=3310b445476c1ade6ca007fd98a5087eb127e47f",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -81856,7 +81766,7 @@ const minedApparelProductsChunk10: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249385323&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249385285&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001134800-00-S-M-20260618112157.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4OTg1NnxpbWFnZS9qcGVnfGFETTFMMmhoWlM4eE16Z3pOalUyT1RBeE9ETTVPQzl0WldScFlYTmZNVEF3TVRFek5EZ3dNRjh3TUY5VFgwMHRNakF5TmpBMk1UZ3hNVEl4TlRjdWFuQm58MTAxNmU2YWVlNjViMzg0NGJiZTI0YWVhODM0MzUzOWJkOWI5MDRkYzkwNTk0NmJjY2IwZTY5MTc1NGY2M2M3NA&feedId=58083&k=4e71fa1b7a44d5f4ac7e5afce13ff0a8de72614a",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -85003,7 +84913,7 @@ const minedApparelProductsChunk10: ApparelProduct[] = [
         currency: "COP",
         url: "https://www.awin1.com/pclick.php?p=46343281223&a=3013769&m=79924",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fc86c7c2beeb24288a548aef500b921a3_9366%2FPantalon_de_Entrenamiento_Tiro_23_League_Azul_HS3492_01_laydown.jpg&feedId=95017&k=57ac984db289be470b1dc6afd6a24d95e0d1304d",
-        sizes: ["XS", "S", "XL"],
+        sizes: ["XS", "S"],
       },
     ],
   },
@@ -88591,7 +88501,7 @@ const minedApparelProductsChunk10: ApparelProduct[] = [
         price: 43.7,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249378517&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249378689&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112678-00-S-M-20260206170528.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTg0NnxpbWFnZS9qcGVnfGFHWm1MMmc1T1M4eE16VTJOVEkwTlRVMU5EY3hPQzl0WldScFlYTmZNVEF3TVRFeE1qWTNPRjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOekExTWpndWFuQm58NDY5MDg3OGRmZjM2ODUyZWEyNGUxNTRlZTgzZGEyZWU0NDk2NTI0NzhiMzU3MTEyMzNiMzU3NGExZjJhNThmZA&feedId=58083&k=a1cdc0179fd775e53d90241c04cd3e8e9e937411",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -88973,7 +88883,7 @@ const minedApparelProductsChunk10: ApparelProduct[] = [
         price: 60.29,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249377127&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249377187&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113385-00-S-M-20260323165351.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTE2N3xpbWFnZS9qcGVnfGFEQTFMMmd5Tmk4eE16WTFOVFkzTWpjeE56TTBNaTl0WldScFlYTmZNVEF3TVRFeE16TTROVjh3TUY5VFgwMHRNakF5TmpBek1qTXhOalV6TlRFdWFuQm58OTI2MDMxNDQ4ZTRlMDM0YzFiNzJlMjk0ZWZmYTJmNDViZTYyYzUwNTczZWExYTQ3MjA0MzA0ODU4MGI4YjE0NA&feedId=58083&k=f5a85b4985adac7542d1d5cc59a9bec1b30987c9",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -89134,9 +89044,6 @@ const minedApparelProductsChunk10: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk11: ApparelProduct[] = [
   {
     id: "adidas-pantalon-de-chandal-arsenal-2022-23-azul",
     brand: "Adidas",
@@ -89251,6 +89158,9 @@ const minedApparelProductsChunk11: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk11: ApparelProduct[] = [
   {
     id: "adidas-pantalon-de-chandal-arsenal-2025-26-azul",
     brand: "Adidas",
@@ -91913,7 +91823,7 @@ const minedApparelProductsChunk11: ApparelProduct[] = [
         price: 40.86,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249382924&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383134&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135061-00-S-M-20260618112157.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTc2MnxpbWFnZS9qcGVnfGFERmpMMmhsWlM4eE16Z3pOamcyTVRZek5qWXpPQzl0WldScFlYTmZNVEF3TVRFek5UQTJNVjh3TUY5VFgwMHRNakF5TmpBMk1UZ3hNVEl4TlRjdWFuQm58MWI5MDA0ZWRhMzZlOGZjMDBjMWYxZDk0ZDUwYzBlY2UyNTY0NzAwOTFkOTI4MThjMDUwOTM0Yjg1NjA0OWVkMg&feedId=58083&k=903bb36db039bf84b4bb90b1037e7b684d5d2335",
         sizes: ["XS", "S", "M", "L", "XL", "XXXL"],
       },
@@ -91958,7 +91868,7 @@ const minedApparelProductsChunk11: ApparelProduct[] = [
         price: 60.29,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46508117622&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383002&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135066-00-S-M-20260814141506.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzc5NnxpbWFnZS9qcGVnfGFEazNMMmd4TXk4eE16azFORFUzTkRZME56TXlOaTl0WldScFlYTmZNVEF3TVRFek5UQTJObDh3TUY5VFgwMHRNakF5TmpBNE1UUXhOREUxTURZdWFuQm58ZTc3NTQzN2NmNDI3OWRhNjNmYzdiNWU4YTc0NjAxMTFmZTM0NjBhYTJiZmViNmJjYmJhZWVkZmQ2NGNlNjdhYw&feedId=58083&k=91d2063122605546781e557c7ed211d12be3b12e",
         sizes: ["XS", "M", "L", "XL", "XXL"],
       },
@@ -92204,7 +92114,7 @@ const minedApparelProductsChunk11: ApparelProduct[] = [
         price: 48.5,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383665&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383533&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135063-00-S-M-20260618142600.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTI5N3xpbWFnZS9qcGVnfGFERmhMMmhsWlM4eE16Z3pOekl6TURnNU9USXpNQzl0WldScFlYTmZNVEF3TVRFek5UQTJNMTh3TUY5VFgwMHRNakF5TmpBMk1UZ3hOREkyTURBdWFuQm58OTlmNDgxMDkyZDcxYjAyNGJmMTA0ZDIyN2MwMTkyYTY4ZGZkMzBjNDJhZjYwYTM3MWM2MGFkMjg4ZTAyOGZhMg&feedId=58083&k=d55261c9fb42b9de0cac235ce2aab702b8727c72",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -92376,7 +92286,7 @@ const minedApparelProductsChunk11: ApparelProduct[] = [
         price: 46.79,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43347874619&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46792530221&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001075345-00-P-X-20251106101601.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4MjI2MnxpbWFnZS9qcGVnfGFEVmlMMmcxTnk4eE16STVOVEV4T0RRMU1EY3hPQzl0WldScFlYTmZNVEF3TVRBM05UTTBOVjh3TUY5UVgxZ3RNakF5TlRFeE1EWXhNREUyTURFdWFuQm58YTdmMGViMjc3MWRjNTdlYjlhYzlmYzViYzg5NDBhOWNiNTEyY2Q0M2UxODgyNjVlNjRlOTNlODI1YTZmNTEzNw&feedId=58083&k=22db52ff26057e98c53bfda9fcd90e43d635dd5e",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -92683,7 +92593,7 @@ const minedApparelProductsChunk11: ApparelProduct[] = [
         price: 66.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249375784&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249375996&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113028-00-S-M-20260206142448.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MTgyNHxpbWFnZS9qcGVnfGFETXdMMmcwWXk4eE16VTJNak01TnpRMU9EUTJNaTl0WldScFlYTmZNVEF3TVRFeE16QXlPRjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOREkwTkRndWFuQm58NTA2NGU2OTYyNjM0YjE2NDQxMTZhY2VmYzRkYTQzMmViYjQ2NDA4NDM3YWJkMGFhMjMwYmI4NWE1ZDczZTEyMQ&feedId=58083&k=f35b7a6f28e3f4e96439300d5158628da4eb93b3",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -92764,7 +92674,7 @@ const minedApparelProductsChunk11: ApparelProduct[] = [
         price: 47.61,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249378513&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249378571&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112640-00-S-M-20260206142448.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjA5NnxpbWFnZS9qcGVnfGFHTTJMMmcyWkM4eE16VTJNakl5TkRBNE1qazNOQzl0WldScFlYTmZNVEF3TVRFeE1qWTBNRjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOREkwTkRndWFuQm58ZGQ5YjQyOTc3YTU4ZDczZGUwNGY0Y2RlYzc1MWM5MTFhODFmMWQ4NWM3MjhiMTUwYTExN2UwYjhjZmIxM2IwMQ&feedId=58083&k=0ad11908ed6bee2b22d5e1f6bae02bc04317b505",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -93216,7 +93126,7 @@ const minedApparelProductsChunk11: ApparelProduct[] = [
         price: 49.27,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383128&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383258&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135033-00-S-M-20260618081627.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODMxOXxpbWFnZS9qcGVnfGFHSmhMMmd4WXk4eE16Z3pOak0xTURRMU5UZ3pPQzl0WldScFlYTmZNVEF3TVRFek5UQXpNMTh3TUY5VFgwMHRNakF5TmpBMk1UZ3dPREUyTWpjdWFuQm58ZjQ0ZGFhZGU5NmQzYTAzMjhkNGMzYzFhOWI1YzY4NWM3N2U3YWEzZGY4MjliNjhlNjk0NTFiYTdiZWIyMzA2OQ&feedId=58083&k=87f8b5fcff9eba5a24bbd948ffefb315bbc6b2fd",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -93365,7 +93275,7 @@ const minedApparelProductsChunk11: ApparelProduct[] = [
         price: 40.86,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383715&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383660&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135037-00-S-M-20260618112157.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4ODI2NnxpbWFnZS9qcGVnfGFEQTRMMmhtTlM4eE16Z3pOamcxTXpjd05qYzRNaTl0WldScFlYTmZNVEF3TVRFek5UQXpOMTh3TUY5VFgwMHRNakF5TmpBMk1UZ3hNVEl4TlRjdWFuQm58ZWQ0ODJlNGFhMzkyMjMzZDY0ZjQ4ZmZhY2UwN2I3ZjkxM2FiYTc4ZGUyZGZlNTQ1ZGRjODExYzY5MjUyYjNkNg&feedId=58083&k=2c6a4e2d6df25f1f37f242127e8c6c65f89a1eb0",
         sizes: ["XS", "S", "M", "XL"],
       },
@@ -95076,9 +94986,9 @@ const minedApparelProductsChunk11: ApparelProduct[] = [
         price: 75.59,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47073467378&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383463&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135076-00-S-M-20260618081627.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTEzOXxpbWFnZS9qcGVnfGFHWTRMMmc1T0M4eE16Z3pOalF3TVRRM05UWXhOQzl0WldScFlYTmZNVEF3TVRFek5UQTNObDh3TUY5VFgwMHRNakF5TmpBMk1UZ3dPREUyTWpjdWFuQm58MDNmMTk0N2QyZTQ2MGQwNmU5OTU3NTlhYjBmNGU0ZGQ1NTViMWMyMWVkYTNkYzZjOGEwMTFlMmQyNWZiNzVkMw&feedId=58083&k=f5489080066f2d4b86ead9100bd44f3a50dfc4d4",
-        sizes: ["XS", "S", "M", "L"],
+        sizes: ["XS", "S", "L"],
       },
     ],
   },
@@ -97847,7 +97757,7 @@ const minedApparelProductsChunk11: ApparelProduct[] = [
         price: 46.19,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46402165982&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249377293&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113365-00-S-M-20260206145545.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjEzN3xpbWFnZS9qcGVnfGFHUXpMMmc0Wmk4eE16VTJNall5TURFeE56QXlNaTl0WldScFlYTmZNVEF3TVRFeE16TTJOVjh3TUY5VFgwMHRNakF5TmpBeU1EWXhORFUxTkRVdWFuQm58OGUwMjI1NTQ5NGNmNzA5NDdkNjU4NTg0OTNiY2RlMjg2MTk4OTdjMzNmY2NiMmUwYzEyNWI0OWJhYmNhNmJlMg&feedId=58083&k=4b7f36ed910524cb363590d36f1ed7769eb07a6a",
         sizes: ["XS", "S", "M", "XXL"],
       },
@@ -97937,9 +97847,9 @@ const minedApparelProductsChunk11: ApparelProduct[] = [
         price: 1079.0,
         shipping: 0,
         currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=43087129917&a=3013769&m=79918",
+        url: "https://www.awin1.com/pclick.php?p=43087129919&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F1466edf6ca974c22a6909ab2a50fb38d_9366%2FPants_Tiro_Travel_Seleccion_Nacional_de_Mexico_Verde_JZ6487_21_model.jpg&feedId=95013&k=16c33fe5c0dee492a2b0e84b4c129b6486479b64",
-        sizes: ["S", "M", "L", "XL"],
+        sizes: ["L"],
       },
     ],
   },
@@ -98713,9 +98623,6 @@ const minedApparelProductsChunk11: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk12: ApparelProduct[] = [
   {
     id: "adidas-short-de-gardien-adidas-tiro-24-pro-violet",
     brand: "Adidas",
@@ -98806,6 +98713,9 @@ const minedApparelProductsChunk12: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk12: ApparelProduct[] = [
   {
     id: "adidas-pantalon-de-presentacion-adidas-entrada-22-negro",
     brand: "Adidas",
@@ -99399,7 +99309,7 @@ const minedApparelProductsChunk12: ApparelProduct[] = [
         price: 44.21,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249375732&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249375994&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112955-00-S-M-20260206142448.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTE0OHxpbWFnZS9qcGVnfGFEVXpMMmczT1M4eE16VTJNak0wTWpBNE1EVTBNaTl0WldScFlYTmZNVEF3TVRFeE1qazFOVjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOREkwTkRndWFuQm58NGNlZjJlYzdhM2FlZWVlMTQ0ZTU2NTAyZDUxMjVhYWU4M2NhYjA2MDVlNzkyNDI4NTQ1YTY2NzI0ZmRkODgzMQ&feedId=58083&k=0620a42e6557f030c6315329d32230f32fade718",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -101239,7 +101149,7 @@ const minedApparelProductsChunk12: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249384514&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249384464&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135254-00-S-M-20260814141506.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTczNnxpbWFnZS9qcGVnfGFHVmtMMmd5WlM4eE16azFORFUzT1RrMU5UYzBNaTl0WldScFlYTmZNVEF3TVRFek5USTFORjh3TUY5VFgwMHRNakF5TmpBNE1UUXhOREUxTURZdWFuQm58MGZhYzFmOWJjYjFmMzlhYWY3NTA1YWY0MjhjYjk5ZGNjYTQxMTBkOGU0ZjI4MzQ5NDZjYjY2NWI4MzZmZDlhNg&feedId=58083&k=e8c2b0121fc37b0a6c85aee125ff4efc850849f7",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -102388,7 +102298,7 @@ const minedApparelProductsChunk12: ApparelProduct[] = [
         price: 49.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46270787568&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46270787631&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135108-00-P-X-20261008150638.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDUwN3xpbWFnZS9qcGVnfGFEUmhMMmd5T1M4eE5EQTJOVGsyTXpNek5UY3hNQzl0WldScFlYTmZNVEF3TVRFek5URXdPRjh3TUY5UVgxZ3RNakF5TmpFd01EZ3hOVEEyTXpndWFuQm58MjIyMzg2YmVlNmQ1NDJiMzQ4ZDI3ZmE0ZjA5MmViOGUwMzA5OTBhNzcxZjdmYmEzMTFiMWU1MTBjYTY5OTQwZQ&feedId=58083&k=4978aafd56bafb9fb73cd5f602de97d8c9d941ca",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -102532,7 +102442,7 @@ const minedApparelProductsChunk12: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45933765631&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44193950587&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001087452-00-S-M-20250811130555.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODU0M3xpbWFnZS9qcGVnfGFEUTBMMmcyWlM4eE16RXhORGt6TnpZek9EazBNaTl0WldScFlYTmZNVEF3TVRBNE56UTFNbDh3TUY5VFgwMHRNakF5TlRBNE1URXhNekExTlRVdWFuQm58YWZlZWRjMGVlNWU1NWQwYzUzZGRjZWJiZjIyMmNiNDUzNmE1MzI0YTFhNDllMTM3OTg2NTNlNDNjMmFhOGU4MQ&feedId=58083&k=410dce60a15b2aab638549cf838b4e65a20087fe",
         sizes: ["XS", "S"],
       },
@@ -102856,7 +102766,7 @@ const minedApparelProductsChunk12: ApparelProduct[] = [
         price: 34.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43939516990&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=43939517141&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113079-00-S-M-20260206145545.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTM1N3xpbWFnZS9qcGVnfGFHUTJMMmd3WXk4eE16VTJNalV6TkRjMU5qTTRNaTl0WldScFlYTmZNVEF3TVRFeE16QTNPVjh3TUY5VFgwMHRNakF5TmpBeU1EWXhORFUxTkRVdWFuQm58NDQ0Y2ZjM2RmNWE0OTY3YTgzM2Y0MjAxNDk3ZjAxODZhNTVhMjJhMTQ2NGFkMGUwMzZjNzliOWY1MzEzYTY1OA&feedId=58083&k=5eb1db54c4cede4de62c7f515850257800500a7a",
         sizes: ["S", "M", "XL"],
       },
@@ -102924,7 +102834,7 @@ const minedApparelProductsChunk12: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249374342&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249374652&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001111104-00-S-M-20260325141310.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODc0M3xpbWFnZS9qcGVnfGFHUmpMMmd4WXk4eE16WTFPVGc0TlRRMk9UY3lOaTl0WldScFlYTmZNVEF3TVRFeE1URXdORjh3TUY5VFgwMHRNakF5TmpBek1qVXhOREV6TVRBdWFuQm58MzhlZGNlM2I5MDgyYjQ5ODJmYzk1YzQ0MjFkZDRiYmIzMDlkMTQzZWMzMTFiMzU1ZWQzODkxNDVmNjcyZTdkYg&feedId=58083&k=bb3fe8ec3a833f2372d53402b60c9a1491b85387",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -103831,7 +103741,7 @@ const minedApparelProductsChunk12: ApparelProduct[] = [
         price: 53.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46508117780&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=47068009413&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135048-00-S-M-20260618142600.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjAyMnxpbWFnZS9qcGVnfGFHRmlMMmcxTWk4eE16Z3pOekl5TlRnMU1qazFPQzl0WldScFlYTmZNVEF3TVRFek5UQTBPRjh3TUY5VFgwMHRNakF5TmpBMk1UZ3hOREkyTURBdWFuQm58MGVhOTNkZDgyNmEwNGJlY2IyNmVkNTQ4ZDIzOWY0MzZhOWU0NzMwMzkzOTEyOWMxOTFiZjYzOGE0NjU5YTc4Nw&feedId=58083&k=9b2c2e9549eefef4e3e1d3809169e1772abed665",
         sizes: ["M", "L", "XL", "XXXL"],
       },
@@ -106413,7 +106323,7 @@ const minedApparelProductsChunk12: ApparelProduct[] = [
         currency: "MXN",
         url: "https://www.awin1.com/pclick.php?p=47050812947&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F717d09f5b271468db7ac9120e8f69306_9366%2FPants_de_Entrenamiento_Tiro_24_Negro_IP1952_21_model.jpg&feedId=95013&k=5af6cf5ed276fdd4003d90be28e0fa4da4822256",
-        sizes: ["XS", "S", "L", "XL"],
+        sizes: ["XS", "S", "M", "L", "XL"],
       },
     ],
   },
@@ -106467,24 +106377,6 @@ const minedApparelProductsChunk12: ApparelProduct[] = [
         currency: "MXN",
         url: "https://www.awin1.com/pclick.php?p=44903085249&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F2e1ff149ac904ace8138bca8679f376e_9366%2FPants_de_Entrenamiento_Tiro_26_League_Blanco_KH1749_21_model.jpg&feedId=95013&k=40a15196fd20e1c6e730b2f1c9a573d682e03251",
-        sizes: ["S", "M", "L", "XL"],
-      },
-    ],
-  },
-  {
-    id: "adidas-pants-de-entrenamiento-adidas-tiro-pro-training-seleccion-nacional-de-mexico-26-negro",
-    brand: "Adidas",
-    model: "Pants de Entrenamiento adidas Tiro Pro Training Selección Nacional de México 26 - Negro",
-    colour: "Negro",
-    type: "pants",
-    offers: [
-      {
-        store: "AdidasMX",
-        price: 1479.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=45732548410&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3818163c76794260bf4ff1d7eedc138a_9366%2FPants_de_Entrenamiento_Tiro_Pro_Training_Seleccion_Nacional_de_Mexico_26_Negro_KB0891_21_model.jpg&feedId=95013&k=1ad07fc3cc758ef2bea199bc010d534562bb3fbe",
         sizes: ["S", "M", "L", "XL"],
       },
     ],
@@ -106591,9 +106483,9 @@ const minedApparelProductsChunk12: ApparelProduct[] = [
         price: 1599.0,
         shipping: 0,
         currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=42096567492&a=3013769&m=79918",
+        url: "https://www.awin1.com/pclick.php?p=42096567494&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F4e5a1722e6df49c5acf3e0b5c9e6b205_9366%2FPants_deportivos_Icons_Tigres_UANL_Azul_JM4858_21_model.jpg&feedId=95013&k=390dde378139623cbc74b9a01fd82168f43f5eda",
-        sizes: ["XS", "S", "M", "L", "XL"],
+        sizes: ["M", "L", "XL"],
       },
     ],
   },
@@ -107092,9 +106984,6 @@ const minedApparelProductsChunk12: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk13: ApparelProduct[] = [
   {
     id: "adidas-parka-arsenal-condivo-stadium-2022-23-blanco",
     brand: "Adidas",
@@ -107294,6 +107183,9 @@ const minedApparelProductsChunk13: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk13: ApparelProduct[] = [
   {
     id: "adidas-parka-juventus-turin-condivo-stadium-2022-23-rosa",
     brand: "Adidas",
@@ -107647,9 +107539,9 @@ const minedApparelProductsChunk13: ApparelProduct[] = [
         price: 959.0,
         shipping: 0,
         currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=42041118073&a=3013769&m=79918",
+        url: "https://www.awin1.com/pclick.php?p=42041118075&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F27fdc252a32f458088e9021c771fcd55_9366%2FPlayera_de_Tigres_UANL_Icons_Azul_JM4862_21_model.jpg&feedId=95013&k=014a5573e277eb7220ef308c7dc54d9ec5a72b51",
-        sizes: ["S", "M", "L", "XL"],
+        sizes: ["L", "XL"],
       },
     ],
   },
@@ -107683,9 +107575,9 @@ const minedApparelProductsChunk13: ApparelProduct[] = [
         price: 909.0,
         shipping: 0,
         currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=42011684720&a=3013769&m=79918",
+        url: "https://www.awin1.com/pclick.php?p=42011684721&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Ff2b200ad1fc34471a247a2ee69b3c9d4_9366%2Fplayera_Graphic_Icons_Tigres_UANL_Blanco_JM4868_21_model.jpg&feedId=95013&k=da7a49851ff726d2b1102702e3f07e2fc1ad046d",
-        sizes: ["S", "M", "L", "XL"],
+        sizes: ["M", "L", "XL"],
       },
     ],
   },
@@ -107812,24 +107704,6 @@ const minedApparelProductsChunk13: ApparelProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=46453436762&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fd6ee969c740c4036b248f9a58edf03d0_9366%2FPlayera_Tercera_Alemania_26_Blanco_KG2651_21_model.jpg&feedId=95013&k=54bf59c389d606c1c055cc3545f43b85209865ce",
         sizes: ["XS", "S", "M", "L", "XL", "2XL"],
-      },
-    ],
-  },
-  {
-    id: "adidas-playera-adidas-tiro-pro-seleccion-nacional-de-mexico-26-verde",
-    brand: "Adidas",
-    model: "Playera adidas Tiro Pro Selección Nacional de México 26 - Verde",
-    colour: "Verde",
-    type: "tshirt",
-    offers: [
-      {
-        store: "AdidasMX",
-        price: 1039.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=44308804141&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F2a40ef6b58eb4476bb87ed51f4679e36_9366%2FPlayera_Tiro_Pro_Seleccion_Nacional_de_Mexico_26_Verde_KB0909_21_model.jpg&feedId=95013&k=64db78cffff88cb8f5cfdf4ae48b63351a1940ac",
-        sizes: ["S", "M", "L"],
       },
     ],
   },
@@ -107989,9 +107863,9 @@ const minedApparelProductsChunk13: ApparelProduct[] = [
         price: 959.0,
         shipping: 0,
         currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=44650141365&a=3013769&m=79918",
+        url: "https://www.awin1.com/pclick.php?p=44851233541&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fc4b2cb1219184389bdfc62c2bf10ed56_9366%2FPlayera_Polo_Tiro25_Competition_Club_America_25-26_Amarillo_KE1172_21_model.jpg&feedId=95013&k=7dd839a6ddd2584b13fefa0681b8924699bd0ed9",
-        sizes: ["XS", "S", "XL"],
+        sizes: ["XL"],
       },
     ],
   },
@@ -108095,7 +107969,7 @@ const minedApparelProductsChunk13: ApparelProduct[] = [
         price: 55.67,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46904506344&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376785&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113763-00-S-M-20260206161433.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MjUxNnxpbWFnZS9qcGVnfGFEWTNMMmcxTnk4eE16VTJNekEzTlRJek1UYzNOQzl0WldScFlYTmZNVEF3TVRFeE16YzJNMTh3TUY5VFgwMHRNakF5TmpBeU1EWXhOakUwTXpNdWFuQm58NjkxOWZkMzliZmE3ZmZjZDg5ODhiNjI1ZWRkMWFjN2FiZDg5MDJiYzMxNmZkYzUyM2JlYTA5NWI3ZTkzNmM4ZA&feedId=58083&k=0cc2fb699f0e92964bd139175e722b5902d85e8c",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -108187,7 +108061,7 @@ const minedApparelProductsChunk13: ApparelProduct[] = [
         price: 55.67,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376592&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376908&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113761-00-S-M-20260206161433.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MzA4NnxpbWFnZS9qcGVnfGFHVTBMMmhsTWk4eE16VTJNekEzTXpZMU9Ea3hNQzl0WldScFlYTmZNVEF3TVRFeE16YzJNVjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOakUwTXpNdWFuQm58YWMwMDZmOTVlODczNmFiMGZiYjU4YmZjM2I3NDg3ZTBlMzIzZjdmYzIwMzgwZDlkNDExN2U0OGYyMGU3ZTdhOA&feedId=58083&k=a52a6d24c96894b1fbb022ca3a09c82512e7fbe9",
         sizes: ["M", "L", "XL", "XXL", "XXXL"],
       },
@@ -110379,7 +110253,7 @@ const minedApparelProductsChunk13: ApparelProduct[] = [
         currency: "MXN",
         url: "https://www.awin1.com/pclick.php?p=41866363945&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F14c3f3a485474cdfbd97fe1b68744421_9366%2FPolo_Tigres_UANL_Tiro_25_Competition_Azul_JP3910_21_model.jpg&feedId=95013&k=0a6d5ad6cd4cba11e629e5a0fec3d524383fd736",
-        sizes: ["S", "M", "L", "XL"],
+        sizes: ["S", "L", "XL"],
       },
     ],
   },
@@ -112933,7 +112807,7 @@ const minedApparelProductsChunk13: ApparelProduct[] = [
         price: 27.19,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249387047&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249387046&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001139130-00-S-M-20260701100443.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MzM1OHxpbWFnZS9qcGVnfGFEZ3dMMmczTWk4eE16ZzJORE13TnpneE9EVXlOaTl0WldScFlYTmZNVEF3TVRFek9URXpNRjh3TUY5VFgwMHRNakF5TmpBM01ERXhNREEwTkRNdWFuQm58NTNkOGYzYzhjNWQ0NDBmNWU2YWNiM2E3ZTRjZDYyYTRhMGYwMTIwYzY4ZWZlYzVjOThmMzAxOGI3MGRhZTYxYg&feedId=58083&k=bd7a90bfb3dc1259114d19c2f3c93b683274032c",
         sizes: ["XS", "S", "M", "XL"],
       },
@@ -113050,7 +112924,7 @@ const minedApparelProductsChunk13: ApparelProduct[] = [
         price: 33.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249386937&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249386869&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001139129-00-S-M-20260701100443.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Mzg5NnxpbWFnZS9qcGVnfGFHVTVMMmd3T0M4eE16ZzJORE13Tmpnek5UUTROaTl0WldScFlYTmZNVEF3TVRFek9URXlPVjh3TUY5VFgwMHRNakF5TmpBM01ERXhNREEwTkRNdWFuQm58MWFiMzhlMzQ4YTIwOGVkMDJkNjIyNDhhYTU0ZjM5ODkyOTAxNTI5MWU2OTFiMWViMDc2NjU3MjQzYjFmYzFiMw&feedId=58083&k=176a0f8b729062c272ff1c3bd837ba27f866fe15",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -113095,7 +112969,7 @@ const minedApparelProductsChunk13: ApparelProduct[] = [
         price: 27.19,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249387006&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249387145&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001139138-00-S-M-20260701100443.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MzQ0MXxpbWFnZS9qcGVnfGFHWmtMMmhrT0M4eE16ZzJORE14TmpnMk1qUTVOQzl0WldScFlYTmZNVEF3TVRFek9URXpPRjh3TUY5VFgwMHRNakF5TmpBM01ERXhNREEwTkRNdWFuQm58MDY4NzViNjNjYTNlMjM4ZjA2Mjc1YWEwYzlkNWEzYTQ2NWJjZGM5ZjRlNjAzNDlhYWIzMzRkZDQ2OTljZGVlNw&feedId=58083&k=38add70c32dce3c63ad6f1c82682015e348d4af7",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -114013,6 +113887,24 @@ const minedApparelProductsChunk13: ApparelProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjd6025-protege-tibias-adidas-league-tiro-25-luclem-white-limbur",
         imageUrl: "https://cdn.blazimg.com/1800/product/2/0/2025_adidas_jd6025_1_hardware_photography_front_center_view_white.webp",
         sizes: ["XL"],
+      },
+    ],
+  },
+  {
+    id: "adidas-rompevientos-adidas-tiro-travel-inter-miami-cf-con-cierre-frontal-rosa",
+    brand: "Adidas",
+    model: "Rompevientos adidas Tiro Travel Inter Miami CF Con Cierre Frontal - Rosa",
+    colour: "Rosa",
+    type: "jacket",
+    offers: [
+      {
+        store: "AdidasMX",
+        price: 1759.0,
+        shipping: 0,
+        currency: "MXN",
+        url: "https://www.awin1.com/pclick.php?p=43708675553&a=3013769&m=79918",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3c139cee08ad417cb19b5a21262b6cbe_9366%2FRompevientos_Tiro_Travel_Inter_Miami_CF_con_Cierre_Frontal_Rosa_JZ2824_21_model.jpg&feedId=95013&k=5b0953bfe534c8a9b89f602afec647b14267f1cc",
+        sizes: ["M"],
       },
     ],
   },
@@ -114979,9 +114871,6 @@ const minedApparelProductsChunk13: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk14: ApparelProduct[] = [
   {
     id: "adidas-short-de-entrenamiento-juventus-de-turin-2025-26-negro",
     brand: "Adidas",
@@ -115133,6 +115022,9 @@ const minedApparelProductsChunk14: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk14: ApparelProduct[] = [
   {
     id: "adidas-pantalon-de-portero-adidas-tiro-24-pro-negro",
     brand: "Adidas",
@@ -115948,7 +115840,7 @@ const minedApparelProductsChunk14: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383334&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383333&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001134842-00-S-M-20260814142834.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODY3N3xpbWFnZS9qcGVnfGFEWTNMMmhqWXk4eE16azFORFUxTVRVM09EWTFOQzl0WldScFlYTmZNVEF3TVRFek5EZzBNbDh3TUY5VFgwMHRNakF5TmpBNE1UUXhOREk0TXpRdWFuQm58NzVkMTI1MjE1ODljNmNhNmFkODY5MjE1ZWYzZjY2ZmU0NjU4ZTc0MGQ4ZGY3ZjI1MTEwNWNjZjk3YTlmZDgxOQ&feedId=58083&k=23a573eb42827b8744bc7f8c1679a7ced78ab50d",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -117091,24 +116983,6 @@ const minedApparelProductsChunk14: ApparelProduct[] = [
     ],
   },
   {
-    id: "adidas-shorts-adidas-visitante-tigres-uanl-25-26-version-jugador-azul",
-    brand: "Adidas",
-    model: "Shorts adidas Visitante Tigres Uanl 25/26 Versión Jugador - Azul",
-    colour: "Azul",
-    type: "shorts",
-    offers: [
-      {
-        store: "AdidasMX",
-        price: 1119.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=44980752088&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Ffcc1fe32d01a44acaf98793d48e460be_9366%2Fshorts_visitante_Tigres_UANL_25-26_Version_Jugador_Azul_JI7396_21_model.jpg&feedId=95013&k=9ca1d9ffa8d76b2faf51592e518d9b0c557ce56e",
-        sizes: ["XS", "M", "L", "XL", "2XL"],
-      },
-    ],
-  },
-  {
     id: "adidas-shorts-adidas-visitante-tigres-uanl-26-27-azul",
     brand: "Adidas",
     model: "Shorts adidas Visitante Tigres Uanl 26/27 - Azul",
@@ -117325,6 +117199,24 @@ const minedApparelProductsChunk14: ApparelProduct[] = [
     ],
   },
   {
+    id: "adidas-shorts-de-entrenamiento-adidas-tiro-23-club-negro",
+    brand: "Adidas",
+    model: "Shorts de Entrenamiento adidas Tiro 23 Club - Negro",
+    colour: "Negro",
+    type: "shorts",
+    offers: [
+      {
+        store: "AdidasMX",
+        price: 549.0,
+        shipping: 0,
+        currency: "MXN",
+        url: "https://www.awin1.com/pclick.php?p=46388183678&a=3013769&m=79918",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fd417dab9b7794016ac27af1f00eb204e_9366%2FShorts_de_Entrenamiento_Tiro_23_Club_Negro_HS9533_01_laydown.jpg&feedId=95013&k=6cd192542e68ce854052963fb8e2bcf20e75f592",
+        sizes: ["S/T"],
+      },
+    ],
+  },
+  {
     id: "adidas-shorts-de-entrenamiento-de-mujer-adidas-tiro-25-competition-cortos-violeta",
     brand: "Adidas",
     model: "Shorts de Entrenamiento de Mujer adidas Tiro 25 Competition Cortos - Violeta",
@@ -117336,7 +117228,7 @@ const minedApparelProductsChunk14: ApparelProduct[] = [
         price: 599.0,
         shipping: 0,
         currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=41884088653&a=3013769&m=79918",
+        url: "https://www.awin1.com/pclick.php?p=41884088654&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fe4341982f28b412799d4ae87ae1f793f_9366%2Fshorts_de_entrenamiento_Tiro_25_Competition_cortos_Violeta_JW4386_21_model.jpg&feedId=95013&k=8fab99d151022528a67b18a597bf7d3c59949788",
         sizes: ["XS", "S", "M", "L"],
       },
@@ -117861,7 +117753,7 @@ const minedApparelProductsChunk14: ApparelProduct[] = [
         price: 59.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383460&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383801&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135069-00-P-X-20260625102427.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzU1NHxpbWFnZS9qcGVnfGFHSTBMMmd4T1M4eE16ZzFNVFV6TmpnNE16YzBNaTl0WldScFlYTmZNVEF3TVRFek5UQTJPVjh3TUY5UVgxZ3RNakF5TmpBMk1qVXhNREkwTWpjdWFuQm58OTY4N2UxZmU3M2JmODI2ZWQ2MGNiMmU0MzZlZWU3OTIwMjIxYWEzYjM4OGE5YTM0NWEwMWYyNzg4ZjQ1NzlkMw&feedId=58083&k=2ca211f385d1b5b53d3e98a6102bcd538e859e15",
         sizes: ["XS", "S", "M", "XXL", "XXXL"],
       },
@@ -118314,7 +118206,7 @@ const minedApparelProductsChunk14: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249377298&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249377167&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113450-00-S-M-20260206145545.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzUyNnxpbWFnZS9qcGVnfGFHSmhMMmcyWWk4eE16VTJNalk0TlRjMU1UTXlOaTl0WldScFlYTmZNVEF3TVRFeE16UTFNRjh3TUY5VFgwMHRNakF5TmpBeU1EWXhORFUxTkRVdWFuQm58YTQ3MTRkMGQxOTY4OGIzZDRmNDA1MjUzNzIyMWJmNmQwY2U5OThjZTRkYTNlZWI3MmE4NDU4ZGMwZjU0ZDgwNQ&feedId=58083&k=5d8b6f2c859666956efcd7b20ea03c48dc08e5f6",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -118725,7 +118617,7 @@ const minedApparelProductsChunk14: ApparelProduct[] = [
         price: 38.39,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249375871&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249375768&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113076-00-S-M-20260206142448.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODgwNXxpbWFnZS9qcGVnfGFEQTFMMmcxWmk4eE16VTJNalF3T1RNNE5qQXhOQzl0WldScFlYTmZNVEF3TVRFeE16QTNObDh3TUY5VFgwMHRNakF5TmpBeU1EWXhOREkwTkRndWFuQm58NmZhYTU5YmE5MDQ5Y2M2NWI4N2NjYTM0ZmFiNWY0YzRhZTIyMzE4NzBmYzgwYzYzMWI1YzVkNmY3YjkwNWUyNQ&feedId=58083&k=1056afc29972fc361ac7c63784705ffe342601de",
         sizes: ["XS", "S", "XXL", "XXXL"],
       },
@@ -120733,9 +120625,9 @@ const minedApparelProductsChunk14: ApparelProduct[] = [
         price: 1279.0,
         shipping: 0,
         currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=43087129922&a=3013769&m=79918",
+        url: "https://www.awin1.com/pclick.php?p=43087129923&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F437346fadbcf4f00845571f9611876ca_9366%2FSudadera_Tiro_Travel_Mexico_Cuello_Redondo_Verde_JZ6488_21_model.jpg&feedId=95013&k=487f17a1f2bbdae1da5b9a5004a322226bc25bab",
-        sizes: ["S", "M", "L", "XL"],
+        sizes: ["M", "L", "XL"],
       },
     ],
   },
@@ -121536,7 +121428,7 @@ const minedApparelProductsChunk14: ApparelProduct[] = [
         price: 44.88,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249382788&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249382922&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135053-00-S-M-20260618081627.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTYwNHxpbWFnZS9qcGVnfGFEYzNMMmhsTmk4eE16Z3pOak0yTVRNMk56VTRNaTl0WldScFlYTmZNVEF3TVRFek5UQTFNMTh3TUY5VFgwMHRNakF5TmpBMk1UZ3dPREUyTWpjdWFuQm58ZTc2NzBjYzdjNTAzZjIwYTVlNTliOWQ4MDVhMjhmODFlYjRmYjViYTI0YTM3OGNjNzhiMzBjMDk3Yzk0ZGM2Mg&feedId=58083&k=05cc0db089a132dfea1724d288ce926eed58c310",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -122374,9 +122266,6 @@ const minedApparelProductsChunk14: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk15: ApparelProduct[] = [
   {
     id: "adidas-sudadera-con-capucha-adidas-entrada-26-gris",
     brand: "Adidas",
@@ -122563,6 +122452,9 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk15: ApparelProduct[] = [
   {
     id: "adidas-sudadera-con-capucha-adidas-entrada-26-noir",
     brand: "Adidas",
@@ -125652,7 +125544,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 89.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45591229746&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45381500136&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102079-00-S-M-20260618081626.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjYzOHxpbWFnZS9qcGVnfGFERXhMMmhpTmk4eE16Z3pOVFV6TlRJeU1EYzJOaTl0WldScFlYTmZNVEF3TVRFd01qQTNPVjh3TUY5VFgwMHRNakF5TmpBMk1UZ3dPREUyTWpZdWFuQm58MzVlOTUwOGJjZjY2ZTkyY2NjMDE1YWQ5ZDliMjQ2ZmE1ZWYwNDcwMTMwM2Y4ZWM4Y2Y0NWY4OTI1OWMyNjI0Ng&feedId=58083&k=94b237086df618b531aeb193370043662f4d9bbc",
         sizes: ["S", "M", "L"],
       },
@@ -126517,7 +126409,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 62.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383267&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383062&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135074-00-S-M-20260708143602.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Njg2NHxpbWFnZS9qcGVnfGFHTmxMMmd5TUM4eE16ZzRNREl6TVRNMk1qVTVNQzl0WldScFlYTmZNVEF3TVRFek5UQTNORjh3TUY5VFgwMHRNakF5TmpBM01EZ3hORE0yTURJdWFuQm58ZmFlZmI5ZTUzMmEyN2UzNzA2YTk1ZjRmOWRiMTM5YWQzYmQ1YmIyMzg4NzUxMmY0MTBhMDQ1Y2M5NDRiNDIwYw&feedId=58083&k=6cb011773a2a24f09ff4d9f3bc064cf1ada336f2",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -126778,7 +126670,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 52.19,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46792530883&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46792530870&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001114071-00-S-M-20260206161433.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjY2MHxpbWFnZS9qcGVnfGFEWmtMMmcxTlM4eE16VTJNekk1TlRjMk1EUXhOQzl0WldScFlYTmZNVEF3TVRFeE5EQTNNVjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOakUwTXpNdWFuQm58ZDEwYWRiNDQyMjg2NDY5ODhhZWI2YzYwMjE4ZDkwOWNjNWY2YmIzM2E5MTA1NDgwYjE2MjlkYzlhMWNkM2M0Ng&feedId=58083&k=3cdaae6302bd74e2f53c99e3387f8b8e16051ca8",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -126832,7 +126724,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 79.16,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376875&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376563&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113822-00-S-M-20260206161433.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzU5OHxpbWFnZS9qcGVnfGFEZGhMMmhpTnk4eE16VTJNekE1TURjMk16Z3dOaTl0WldScFlYTmZNVEF3TVRFeE16Z3lNbDh3TUY5VFgwMHRNakF5TmpBeU1EWXhOakUwTXpNdWFuQm58NWZlOGVlYzBlMThkNDgzNzM1OGJkNzBlNjYzNDJmNWU3MzYwNDJhMjc0OGEwMGY0NzcxNmM3YmNhNjE0NDY4YQ&feedId=58083&k=15a3f849fcfcf25663bdb0f5b6519e7681a14ac6",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -126986,7 +126878,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 80.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45484233035&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45484233036&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102073-00-S-M-20260428093108.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Njc2MnxpbWFnZS9qcGVnfGFHUXhMMmhqWkM4eE16Y3pNakEyT1RBME9ETTFNQzl0WldScFlYTmZNVEF3TVRFd01qQTNNMTh3TUY5VFgwMHRNakF5TmpBME1qZ3dPVE14TURndWFuQm58ODYwOWNjMTFhOGZkYzFkMWEwYTNlYTIwNmEwOTAxNzU1YmQ4NjlmYjQ2YjZmNzVjNjQ1MTkwYWE4MDljMTk0Yw&feedId=58083&k=544b2bbe3ff12aa0c76e5d2bfb78407cfcb9686f",
         sizes: ["M", "L", "XL"],
       },
@@ -128386,7 +128278,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 47.61,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249378322&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249378667&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112725-00-S-M-20260206170528.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODg3MXxpbWFnZS9qcGVnfGFHRTJMMmcwWlM4eE16VTJOVE16TlRFM05URTVPQzl0WldScFlYTmZNVEF3TVRFeE1qY3lOVjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOekExTWpndWFuQm58MTQ1ZTA1NzlkYWY1ZjVjYWY0OTFlYTM0MDg4N2VhYzAxMjU5MjgxZmZhMzlhYWVlZTMwMWRkNWIzODQzZGYwZA&feedId=58083&k=7aadf13da48dfb8af5323ad61a098d7a1a8e7675",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -128404,7 +128296,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 46.19,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249375939&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249375681&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112950-00-S-M-20260206142448.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTk5OXxpbWFnZS9qcGVnfGFESXlMMmcxWVM4eE16VTJNak16T1RNNU16VTJOaTl0WldScFlYTmZNVEF3TVRFeE1qazFNRjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOREkwTkRndWFuQm58ZGQ5YWY4MWExODlhMGI5NTEyOGI5Mzk3ZWNjMjc4NWIwYmRkNmU5ODYwOTM1ZjY4MmFhM2Y3ODQ5MjRkYTVkOA&feedId=58083&k=9a5cceab7bf906d119db41e29b1676b443d4a778",
         sizes: ["M", "L", "XL", "XXL"],
       },
@@ -128539,7 +128431,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 49.59,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249377590&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249377545&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113986-00-S-M-20260310104838.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTk1OHxpbWFnZS9qcGVnfGFEazVMMmc1Tnk4eE16WXlPVGs0TWpnd01UazFNQzl0WldScFlYTmZNVEF3TVRFeE16azRObDh3TUY5VFgwMHRNakF5TmpBek1UQXhNRFE0TXpndWFuQm58MjY1NTQxMzY2ZmJhOGVmNmMwZGM3ZjMyMWM4MTY2ZmYwMTFkMzdiYWYzYWEzMTI4YzE3NWVkNjFlNjA1Y2U0Mg&feedId=58083&k=f570fa6ed2b5e700c409f59cb3c8cc984fd60ce5",
         sizes: ["S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -128575,7 +128467,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 66.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249375864&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249375919&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113023-00-S-M-20260206142448.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MzI2MnxpbWFnZS9qcGVnfGFHVmxMMmhrTmk4eE16VTJNak0yTWpFek5EVTFPQzl0WldScFlYTmZNVEF3TVRFeE16QXlNMTh3TUY5VFgwMHRNakF5TmpBeU1EWXhOREkwTkRndWFuQm58ZGUwZDZhMDY2YjBjYWRkMTJiNGVkM2NmMjM2NTEzOWMzMzAwNGM0NDE5NmYwYWNkMWMxMjcyNTU2MjNhMTZmMA&feedId=58083&k=ebc049e9b36f7bae7ce955c5451c8b38f90daa1a",
         sizes: ["M", "L", "XL"],
       },
@@ -128593,7 +128485,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 99.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376873&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376622&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113815-00-S-M-20260219142151.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Mzg1MnxpbWFnZS9qcGVnfGFERTRMMmhoT1M4eE16VTVNREF3Tnprd05qTXpOQzl0WldScFlYTmZNVEF3TVRFeE16Z3hOVjh3TUY5VFgwMHRNakF5TmpBeU1Ua3hOREl4TlRFdWFuQm58Y2NjMTdhZDQzMzU3NTNhZDdkMDcxMTIyZTM5MzU2ZjI5NjNiNTdjZTVlODU2OGVhYmE0MmNkMDdiYzE1ODY5OQ&feedId=58083&k=10f4e2658c16efdba21dafb5fc77674f73f4b311",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -128611,7 +128503,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 55.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249378481&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249378710&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112857-00-S-M-20260206142448.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDY5MHxpbWFnZS9qcGVnfGFHTTJMMmhpTUM4eE16VTJNak13TXpBeU1UQTROaTl0WldScFlYTmZNVEF3TVRFeE1qZzFOMTh3TUY5VFgwMHRNakF5TmpBeU1EWXhOREkwTkRndWFuQm58NmY0MzJkODE0NjE1ZjNkMjczMmVkOWIyYzY0YjRmNGVlNjQwN2E3NGU4YWE0ZDU0OGMyZGE2YzBiOGU4YmEyYQ&feedId=58083&k=4fdcd843b3cc12d08e5ca4b5066ca46fcca69161",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -128629,7 +128521,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 56.27,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249378653&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249378711&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112860-00-S-M-20260206142448.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODkyOXxpbWFnZS9qcGVnfGFESXpMMmhrWlM4eE16VTJNak13TkRJMk5qSTNNQzl0WldScFlYTmZNVEF3TVRFeE1qZzJNRjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOREkwTkRndWFuQm58MjJmNzc4YTg2M2YxZGI4ZGU4YWNlMmZjOGYzN2Y0OWNkOTQwNDE5YTAwYjQzNmQyMDI4YjBhNmIyOTY2ZTE3Zg&feedId=58083&k=7240d256bf6c75252ab84801edaa779ac94a378f",
         sizes: ["S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -128665,7 +128557,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 119.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249379604&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249379507&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001121233-00-S-M-20260526155306.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTU0NXxpbWFnZS9qcGVnfGFEUXdMMmd3TlM4eE16YzVNRGN5TVRnek5UQXpPQzl0WldScFlYTmZNVEF3TVRFeU1USXpNMTh3TUY5VFgwMHRNakF5TmpBMU1qWXhOVFV6TURZdWFuQm58ZjFjNWQyYTQ2NTI3YTkyNmEzMjYwZDZiNzc0MjcwMjkzMTRkMDc3OWQ1NDczNTBmNTkzZGYzZjNhYzU5MGI3MA&feedId=58083&k=66b7b3380aa9d4038db87c0a0b4ffd81f0f368dc",
         sizes: ["XXS", "XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -128701,7 +128593,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 67.09,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249375706&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249375757&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112949-00-S-M-20260323165351.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODgxMnxpbWFnZS9qcGVnfGFEVTFMMmcyTkM4eE16WTFOVFkxTURBM05EWTFOQzl0WldScFlYTmZNVEF3TVRFeE1qazBPVjh3TUY5VFgwMHRNakF5TmpBek1qTXhOalV6TlRFdWFuQm58MDE2NmZmYzFjMzI1M2IwYzM2ZjMzMTczMGFhYzcyN2YzNjExNmI5ZjRlNjJmN2IwYzM2YzllNGZhM2ZhY2NkMA&feedId=58083&k=3bb60e3188b90c8bd0aa6c809925a4181b0822bb",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -128719,7 +128611,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 84.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376874&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376623&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113819-00-S-M-20260223100033.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODM2OXxpbWFnZS9qcGVnfGFEQTJMMmd6WVM4eE16VTVOalkzTURNNU5ETTVPQzl0WldScFlYTmZNVEF3TVRFeE16Z3hPVjh3TUY5VFgwMHRNakF5TmpBeU1qTXhNREF3TXpNdWFuQm58ZTdhMzRiYzk3NzQyZDZlZTk5MjE2MGIyZTViZmNhNTNkNWFkYzEwOWFjY2M4ZmRlMzIzMTEwMTI1NTZiNjc2Yw&feedId=58083&k=bb781a90c7caffbdb5f640dc6702f89f07dad354",
         sizes: ["XS", "S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -128809,7 +128701,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 89.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46330237071&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46330237070&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102074-00-S-M-20260618081626.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTgzN3xpbWFnZS9qcGVnfGFEZzFMMmc0WVM4eE16Z3pOVFV6TWpFME1EVTNOQzl0WldScFlYTmZNVEF3TVRFd01qQTNORjh3TUY5VFgwMHRNakF5TmpBMk1UZ3dPREUyTWpZdWFuQm58NTJhZjg4ODgwODBlZmNjNzc5NmU1ZjU2MmI4MTkwOWVlMDAwMTI0ZDhlMzgyMmU2MGMxYWJhNTNjZWRlNTVjNg&feedId=58083&k=05cba681808ac15a5a33d6e3cfd8a0acfd431c69",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -128863,7 +128755,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 76.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47003421484&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=47003421486&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001114522-00-S-M-20260209142501.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODc3NHxpbWFnZS9qcGVnfGFEUXdMMmhqWlM4eE16VTJOVGc1TVRrek5qSTROaTl0WldScFlYTmZNVEF3TVRFeE5EVXlNbDh3TUY5VFgwMHRNakF5TmpBeU1Ea3hOREkxTURFdWFuQm58OTAwNzA1MzFkMThjNzczYjllNDkzMmQ3M2JlYTJiMTA1YzQyZTQ1NDg3ZjBkODBhODIyNzdmNDRkZTk0ZWZmNg&feedId=58083&k=dc1b428f45eb4597ab7f0b0bd53151938366fc7a",
         sizes: ["S", "M", "L"],
       },
@@ -129023,24 +128915,6 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
     ],
   },
   {
-    id: "adidas-sudadera-de-entrenamiento-adidas-tiro-pro-seleccion-nacional-de-mexico-26-verde",
-    brand: "Adidas",
-    model: "Sudadera de Entrenamiento adidas Tiro Pro Selección Nacional de México 26 - Verde",
-    colour: "Verde",
-    type: "sweatshirt",
-    offers: [
-      {
-        store: "AdidasMX",
-        price: 1479.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=45721095675&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F88fb97e872e44d64bb96ff5a67fe3381_9366%2FSudadera_de_Entrenamiento_Tiro_Pro_Seleccion_Nacional_de_Mexico_26_Verde_KB0905_21_model.jpg&feedId=95013&k=a072d54bc0e882d41fc2967a97cad774da9e2d11",
-        sizes: ["S", "M", "L", "XL"],
-      },
-    ],
-  },
-  {
     id: "adidas-sudadera-de-entrenamiento-bayern-munich-2023-24-rojo",
     brand: "Adidas",
     model: "Sudadera de entrenamiento Bayern Munich 2023/24 - Rojo",
@@ -129190,7 +129064,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 50.28,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46792530785&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46792530780&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112168-00-S-M-20260206163008.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzI2OXxpbWFnZS9qcGVnfGFHWXpMMmhoWWk4eE16VTJNelV5TURJNE5qYzFNQzl0WldScFlYTmZNVEF3TVRFeE1qRTJPRjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOak13TURndWFuQm58NDk2YTZkNDJkNDkyMDAwNGUyNjVhM2M3NGI5MGNmOWJlMjI4MzIxNzU1OTQ5ZmZlNmE2ODc2OTUyNmQ3MmJhZg&feedId=58083&k=2946f78bc2dd290f985d54de166226ea201d6844",
         sizes: ["M", "L", "XL", "XXL", "XXXL"],
       },
@@ -129244,7 +129118,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 46.19,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46792530762&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46792530763&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112170-00-S-M-20260206163008.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzgzOXxpbWFnZS9qcGVnfGFHSmlMMmd6TkM4eE16VTJNelV5TVRZMk16QXdOaTl0WldScFlYTmZNVEF3TVRFeE1qRTNNRjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOak13TURndWFuQm58ZDA2MjNkMGZjMjZiYjcwNWU5MzcyODgyZWE4NmM5ZGZjZWMyYWFkYzVkMDk1NmEwYjJmODA2NmJjNWNhOGE1Ng&feedId=58083&k=a7514699a86c5f76074a93713982e8176fb57738",
         sizes: ["M", "XL", "XXL", "XXXL"],
       },
@@ -129522,14 +129396,14 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         currency: "COP",
         url: "https://www.awin1.com/pclick.php?p=44882895997&a=3013769&m=79924",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fe434f49b50c4497da39274a914256402_9366%2FChaqueta_Anthem_Local_Alemania_Blanco_JZ9339_21_model.jpg&feedId=95017&k=b013229c94a833376f377ab5c64d98369a44e4a9",
-        sizes: ["S", "M", "L", "XL"],
+        sizes: ["S", "L", "XL"],
       },
       {
         store: "ForumSport",
         price: 73.19,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249376686&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249376750&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001113790-00-S-M-20260518122456.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzc1OHxpbWFnZS9qcGVnfGFHVTBMMmcxTmk4eE16YzNNVGM0TkRRNE5qazBNaTl0WldScFlYTmZNVEF3TVRFeE16YzVNRjh3TUY5VFgwMHRNakF5TmpBMU1UZ3hNakkwTlRZdWFuQm58NGU4OTNkZjlkZjJkZGI3YWQ2MGY5Nzg4ZGExMWEzMmNjMGNkZmE4MTQyMjAwOTViZDlhMmI4YWQ1Y2M4MzAwNw&feedId=58083&k=944593285019d84e4f00a3531c61b4b6a1c36144",
         sizes: ["S", "M"],
       },
@@ -130261,7 +130135,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 50.24,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249383401&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249383191&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135062-00-S-M-20260618112157.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4OTkzMnxpbWFnZS9qcGVnfGFHSmpMMmc1WkM4eE16Z3pOamcyTWprME56TTFPQzl0WldScFlYTmZNVEF3TVRFek5UQTJNbDh3TUY5VFgwMHRNakF5TmpBMk1UZ3hNVEl4TlRjdWFuQm58MWIzYmJkMjlmZGUxYmY1Y2Q0MWRjZjhiN2Y4MjA0YjU2ZTAzY2VhNzVjZjA2YmJiM2Y0YTllOWM2ZWM5YzRjYg&feedId=58083&k=c1b1b6b569af22972be672a1093e8d51504be21d",
         sizes: ["XS", "XXXL"],
       },
@@ -130498,7 +130372,7 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
         price: 38.18,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249386980&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249386914&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001139150-00-S-M-20260702140737.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Njc0NHxpbWFnZS9qcGVnfGFHWXpMMmcyWXk4eE16ZzJOelEzTVRBeE1UZzNNQzl0WldScFlYTmZNVEF3TVRFek9URTFNRjh3TUY5VFgwMHRNakF5TmpBM01ESXhOREEzTXpjdWFuQm58ZTlkMjYwZTJiOTM3MTRmOGM5MjRkMmFjYTg4NTU2NGYzYTQyMTZiNGI5ZTY5MzkxZDFlMzBkMDU0OTY1YTVhMw&feedId=58083&k=7495d3f80b5ef3c00b87be0d1d952a2316b77125",
         sizes: ["XS", "S", "M", "XL", "XXL"],
       },
@@ -130770,9 +130644,6 @@ const minedApparelProductsChunk15: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk16: ApparelProduct[] = [
   {
     id: "adidas-camiseta-allemagne-official-emblem-euro-2024-negro",
     brand: "Adidas",
@@ -130945,6 +130816,9 @@ const minedApparelProductsChunk16: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk16: ApparelProduct[] = [
   {
     id: "adidas-t-shirt-grafico-juventus-turin-blanc",
     brand: "Adidas",
@@ -131428,7 +131302,7 @@ const minedApparelProductsChunk16: ApparelProduct[] = [
         price: 45.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249387548&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249387539&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001143796-00-S-M-20260916091956.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODIwMXxpbWFnZS9qcGVnfGFHWXlMMmhsWVM4eE5EQXlNRGs1TURreU5qZzNPQzl0WldScFlYTmZNVEF3TVRFME16YzVObDh3TUY5VFgwMHRNakF5TmpBNU1UWXdPVEU1TlRZdWFuQm58YTA4ZGE4NWZjNWU5MDg1YjVhN2FhNWFkY2YyNThlODJkN2JhNDllZDlkMzg0N2I2NjRjZDljYmJkMGMzYjVmYQ&feedId=58083&k=3136a586ec7361721821cbd6b25c361233097f84",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -131536,7 +131410,7 @@ const minedApparelProductsChunk16: ApparelProduct[] = [
         price: 30.35,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249384487&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249384513&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135250-00-S-M-20260814142834.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTc1MHxpbWFnZS9qcGVnfGFEVXpMMmhoTkM4eE16azFORFUzTnprNE9UWTJNaTl0WldScFlYTmZNVEF3TVRFek5USTFNRjh3TUY5VFgwMHRNakF5TmpBNE1UUXhOREk0TXpRdWFuQm58YTY3N2QxYWFmM2UxMzU2YWExYzYyMjgzYTMxYWRmNmNjNTYwMjkxZjMyZjNiMWUxY2I5NmFjZjBiMDUwZDBhYw&feedId=58083&k=ec4401276c09aa9e567080d8fbba8a9d26cf3f9b",
         sizes: ["XS", "S", "M", "L", "XL", "XXL"],
       },
@@ -131796,20 +131670,11 @@ const minedApparelProductsChunk16: ApparelProduct[] = [
         ],
       },
       {
-        store: "AdidasMX",
-        price: 1199.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=43087130636&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F6e62932e57174c789c30a0973a3079f9_9366%2FSudadera_de_Entrenamiento_Tiro_Training_Seleccion_Nacional_de_Mexico_26_Negro_JZ0163_21_model.jpg&feedId=95013&k=90b608028897bfa8504fd393a975098e156df639",
-        sizes: ["S", "M", "L", "XL"],
-      },
-      {
         store: "ForumSport",
         price: 47.73,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249375938&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46249375991&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112934-00-S-M-20260206142448.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTc4NnxpbWFnZS9qcGVnfGFEQmlMMmhqT0M4eE16VTJNak16TXpjeU5EY3dNaTl0WldScFlYTmZNVEF3TVRFeE1qa3pORjh3TUY5VFgwMHRNakF5TmpBeU1EWXhOREkwTkRndWFuQm58YzQxYzM4N2EwYjJhOTE3NTQwY2UxMzAwYjBiZGQ3ODExMWJjMzJjMzViN2Y3NjRhYjM3Yzc3NDc3ZTQ0MTY5ZQ&feedId=58083&k=b460b4050a8c363829f495bdfd4ea4969d1f95a2",
         sizes: ["M", "L", "XL"],
       },
@@ -131877,9 +131742,9 @@ const minedApparelProductsChunk16: ApparelProduct[] = [
         price: 1199.0,
         shipping: 0,
         currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=43087130641&a=3013769&m=79918",
+        url: "https://www.awin1.com/pclick.php?p=43132652731&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fda2f3f6d9ac4427d90fb8bd1055f0474_9366%2FSudadera_de_Entrenamiento_Tiro_Training_Seleccion_Nacional_de_Mexico_26_Verde_JZ0162_21_model.jpg&feedId=95013&k=bcd179cf61f0904ad0cfcb2cfbbdb177eca8b1e5",
-        sizes: ["S", "M", "L", "XL"],
+        sizes: ["M", "L", "XL"],
       },
       {
         store: "ForumSport",
@@ -133012,7 +132877,7 @@ const minedApparelProductsChunk16: ApparelProduct[] = [
         price: 41.96,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42927296164&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=42927296198&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095642-00-P-X-20251021155025.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MzI2MHxpbWFnZS9qcGVnfGFEbGxMMmcxWXk4eE16STJNVE0zTXpZd016ZzNNQzl0WldScFlYTmZNVEF3TVRBNU5UWTBNbDh3TUY5UVgxZ3RNakF5TlRFd01qRXhOVFV3TWpVdWFuQm58ZDdjYmM0ZTIyZWY4NDBiOWVjYjBjYTEzY2Y1YTQxYjVlNzg3MjRlN2Y0YWZkYmUxZTZiY2RhZGFlNWRhZWRiMA&feedId=58083&k=d116967c7212d2dfd98c4ec441e70118be1442f4",
         sizes: ["S", "M", "XL"],
       },
@@ -133048,7 +132913,7 @@ const minedApparelProductsChunk16: ApparelProduct[] = [
         price: 52.95,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45865223286&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45865223292&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095610-00-P-X-20251021155025.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjY2N3xpbWFnZS9qcGVnfGFHVXpMMmhpTWk4eE16STJNVE0yTVRRME5qazBNaTl0WldScFlYTmZNVEF3TVRBNU5UWXhNRjh3TUY5UVgxZ3RNakF5TlRFd01qRXhOVFV3TWpVdWFuQm58MjRmYjkwOTA5YWFhNjlmNjhmYTk5NmQzNDBlNGM0YWJiZTM1NDk1MzA0MWIxMjFiZDE2ZTQ4NDkzYTg4Y2RhNA&feedId=58083&k=b60fb6bafcae7e28374435e1d3a6465bf3e11745",
         sizes: ["M", "XL", "XXL"],
       },
@@ -133066,7 +132931,7 @@ const minedApparelProductsChunk16: ApparelProduct[] = [
         price: 52.95,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45865223270&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45865223265&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095609-00-P-X-20251021155025.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODcxMnxpbWFnZS9qcGVnfGFEVTFMMmhoTlM4eE16STJNVE0yTVRBMU16Y3lOaTl0WldScFlYTmZNVEF3TVRBNU5UWXdPVjh3TUY5UVgxZ3RNakF5TlRFd01qRXhOVFV3TWpVdWFuQm58NzQ3NjRjODI4Nzc4NWNmMjUzZDY1NDYyODI0NWNiY2I0YmM5NDE1NTAzMjdkNzEyYTE4NDg4NTBiYzRhZThiOQ&feedId=58083&k=4ffb0203664fcd9ae1250b79d698629663ce8529",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -133102,7 +132967,7 @@ const minedApparelProductsChunk16: ApparelProduct[] = [
         price: 54.95,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42927296194&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=42927296210&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095626-00-P-X-20251021155025.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzg2MnxpbWFnZS9qcGVnfGFERXpMMmhrTmk4eE16STJNVE0yTnpNeE1qUXhOQzl0WldScFlYTmZNVEF3TVRBNU5UWXlObDh3TUY5UVgxZ3RNakF5TlRFd01qRXhOVFV3TWpVdWFuQm58NDVjNTJjMzFlNWRjYjY1NzM3ZTI4ZGZhNWUxM2ZjMzRhZWJlM2QzYTRiZGQ1Mzg2ZmEzYjdiMzlhZThiM2M1Mw&feedId=58083&k=f93da4547fe4772a4a519c9150fa8f1a78241f3e",
         sizes: ["L", "XL", "XXL"],
       },
@@ -133192,7 +133057,7 @@ const minedApparelProductsChunk16: ApparelProduct[] = [
         price: 76.0,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45083827153&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45083827221&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001126726-00-P-X-20260616152801.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MTIzM3xpbWFnZS9qcGVnfGFHTXdMMmd4TUM4eE16Z3pNVE0wTVRNM05UVXhPQzl0WldScFlYTmZNVEF3TVRFeU5qY3lObDh3TUY5UVgxZ3RNakF5TmpBMk1UWXhOVEk0TURFdWFuQm58YmJkNGRlNzNlZjE4Zjc0YmU1NGJkOTU2OGM1YTM0ZGY2YzMwODgwOTNkNWQ2Y2Y2ZjI1ZmZiOGE1OTQwODdjZg&feedId=58083&k=1aabf874fcf1116b11e7a803294d9ae835048fbc",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -133228,7 +133093,7 @@ const minedApparelProductsChunk16: ApparelProduct[] = [
         price: 76.0,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45083826886&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45083827287&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001126727-00-P-X-20260616152801.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTk3M3xpbWFnZS9qcGVnfGFETXlMMmd3TXk4eE16Z3pNVE0wTVRjMk9EY3pOQzl0WldScFlYTmZNVEF3TVRFeU5qY3lOMTh3TUY5UVgxZ3RNakF5TmpBMk1UWXhOVEk0TURFdWFuQm58ZTE4OTExNWFlMWRjMzA4ZDcwODczNTI3MTExMDExZDE0MTM4OWQyZmQ1YTYzMmM5ZTI5ZGNkMDc4NTgzM2ZjNw&feedId=58083&k=98a2ef1c35e1f4a532a4b3676b64737d113a33e6",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -133354,7 +133219,7 @@ const minedApparelProductsChunk16: ApparelProduct[] = [
         price: 76.0,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41900966654&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=43477380549&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001068879-00-P-X-20250403145541.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MTA3OXxpbWFnZS9qcGVnfGFHWXpMMmd6WWk4eE1qZzBNemc1T1RVNE5EVTBNaTl0WldScFlYTmZNVEF3TVRBMk9EZzNPVjh3TUY5UVgxZ3RNakF5TlRBME1ETXhORFUxTkRFdWFuQm58Nzk3ZTU4NmI5ODA2ZGQ4ZTE5MjE3ZDdmZGMzYTExYTA0YWQ4Yjg2ZjBkNGZmMmQxMTMwYWMyOTU1YWNhN2Y2Yg&feedId=58083&k=71fc95d0e673d6f7a718cfb0205a4513c613737d",
         sizes: ["XS", "M", "XL", "XXL"],
       },
@@ -133921,7 +133786,7 @@ const minedApparelProductsChunk16: ApparelProduct[] = [
         price: 35.69,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41360535577&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41360535573&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001048715-00-P-X-20250514120428.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MjkyMnxpbWFnZS9qcGVnfGFHUmxMMmcxT0M4eE1qa3lNelV3TnpRME1UWTVOQzl0WldScFlYTmZNVEF3TVRBME9EY3hOVjh3TUY5UVgxZ3RNakF5TlRBMU1UUXhNakEwTWpndWFuQm58MDgzNDJhZmNkZTExNzM2NjJlZGIxY2U3NGJmZTc4NDRkYzA1NmYzYjg5NTFiZWMwOGFlYzY1NjM0MWM4Y2RhNQ&feedId=58083&k=1e195d2945bbee66bf290bfebb734f415cae5f2f",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -133939,7 +133804,7 @@ const minedApparelProductsChunk16: ApparelProduct[] = [
         price: 44.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44947301143&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44947301142&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001095565-00-P-X-20260605113821.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODk0OHxpbWFnZS9qcGVnfGFETTNMMmczTUM4eE16Z3hNVEE1T1RneU9ESTFOQzl0WldScFlYTmZNVEF3TVRBNU5UVTJOVjh3TUY5UVgxZ3RNakF5TmpBMk1EVXhNVE00TWpFdWFuQm58N2JiZmFmMWI0MTQ2Mzg0OGJjZTlhNTcyMmU4YTIwODM3Y2EzMjczN2JhOTQ0NDNjODAyMzFmZjZjMDgyOWIyNA&feedId=58083&k=7db39b6fd29f70ca251d21fee2953bc2f0138f2b",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -136843,9 +136708,6 @@ const minedApparelProductsChunk16: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk17: ApparelProduct[] = [
   {
     id: "copa-football-camiseta-copa-football-headbutt-rojo",
     brand: "Copa Football",
@@ -137035,6 +136897,9 @@ const minedApparelProductsChunk17: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk17: ApparelProduct[] = [
   {
     id: "copa-football-camiseta-copa-football-preston-north-end-terraces-blanco",
     brand: "Copa Football",
@@ -143259,9 +143124,6 @@ const minedApparelProductsChunk17: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk18: ApparelProduct[] = [
   {
     id: "craft-chaussettes-craft-squad-contrast-blanc-4",
     brand: "Craft",
@@ -143334,6 +143196,9 @@ const minedApparelProductsChunk18: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk18: ApparelProduct[] = [
   {
     id: "craft-chaussettes-craft-squad-contrast-jaune",
     brand: "Craft",
@@ -147486,9 +147351,6 @@ const minedApparelProductsChunk18: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk19: ApparelProduct[] = [
   {
     id: "erima-calcetines-erima-wings-x3-blanc-2",
     brand: "Erima",
@@ -147633,6 +147495,9 @@ const minedApparelProductsChunk19: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk19: ApparelProduct[] = [
   {
     id: "erima-camiseta-de-mujer-erima-fonctionnel-teamsport-azul-2",
     brand: "Erima",
@@ -155315,9 +155180,6 @@ const minedApparelProductsChunk19: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk20: ApparelProduct[] = [
   {
     id: "errea-chaqueta-errea-dwyn-azul-2",
     brand: "Errea",
@@ -155498,6 +155360,9 @@ const minedApparelProductsChunk20: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk20: ApparelProduct[] = [
   {
     id: "errea-chaqueta-errea-garric-negro",
     brand: "Errea",
@@ -162926,9 +162791,6 @@ const minedApparelProductsChunk20: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk21: ApparelProduct[] = [
   {
     id: "errea-sudadera-de-mujer-errea-wita-negro",
     brand: "Errea",
@@ -163073,6 +162935,9 @@ const minedApparelProductsChunk21: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk21: ApparelProduct[] = [
   {
     id: "errea-sudor-errea-warren-3-0-azul-2",
     brand: "Errea",
@@ -170326,9 +170191,6 @@ const minedApparelProductsChunk21: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk22: ApparelProduct[] = [
   {
     id: "hummel-calcetines-de-futbol-hummel-element-rojo-2",
     brand: "Hummel",
@@ -170482,6 +170344,9 @@ const minedApparelProductsChunk22: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk22: ApparelProduct[] = [
   {
     id: "hummel-calcetines-de-futbol-hummel-essential-azul",
     brand: "Hummel",
@@ -177882,9 +177747,6 @@ const minedApparelProductsChunk22: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk23: ApparelProduct[] = [
   {
     id: "hummel-short-domicilio-mujer-asse-2023-24-blanco",
     brand: "Hummel",
@@ -178038,6 +177900,9 @@ const minedApparelProductsChunk23: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk23: ApparelProduct[] = [
   {
     id: "hummel-veste-travel-con-cremallera-asse-2026-27-gris",
     brand: "Hummel",
@@ -185340,9 +185205,6 @@ const minedApparelProductsChunk23: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk24: ApparelProduct[] = [
   {
     id: "jako-medias-jako-sans-pied-roma-azul-3",
     brand: "Jako",
@@ -185487,6 +185349,9 @@ const minedApparelProductsChunk24: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk24: ApparelProduct[] = [
   {
     id: "jako-medias-jako-sans-pied-roma-verde",
     brand: "Jako",
@@ -192581,9 +192446,6 @@ const minedApparelProductsChunk24: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk25: ApparelProduct[] = [
   {
     id: "jako-chubasquero-jako-team-2-0-rojo",
     brand: "Jako",
@@ -192674,6 +192536,9 @@ const minedApparelProductsChunk25: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk25: ApparelProduct[] = [
   {
     id: "joma-bolsa-de-deporte-joma-training-iii-negro-3",
     brand: "Joma",
@@ -193539,7 +193404,7 @@ const minedApparelProductsChunk25: ApparelProduct[] = [
         price: 23.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39265333015&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=39265333011&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000725721-00-P-X-20210407164432.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzkzN3xpbWFnZS9qcGVnfGFXMWhaMlZ6TDJobU1pOW9NelV2TVRBd09EQTNOekkxTWpJd01UUXVhbkJufGQ2ZWM0MDVlZTUxOWNjMmFlZTZlYjc0YmJkZmFkMmVlYjFiMTAyZTkxZjQzNTNmZWNlZjMwY2ExNTRjNDQzMzc&feedId=58083&k=462ba5a7b5cba518a70ea76172a9642b8d366e9e",
         sizes: ["S-M", "L-XL"],
       },
@@ -193575,7 +193440,7 @@ const minedApparelProductsChunk25: ApparelProduct[] = [
         price: 11.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39265327171&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=39265327167&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000428587-00-S-M-20180927210103.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3wyNDYxNzd8aW1hZ2UvanBlZ3xhVzFoWjJWekwyaGhOUzlvT1dNdk9EZzVNekE0TXpReE9EWTFOQzVxY0djfDNlMWY4YjFmNDAxZTZhZDRkYTY2NmRmYTU4ZGMwYTE5NDM5YjMyMjczNDgwM2RmOWE3MzNiNDE0YjMzZTFkMTA&feedId=58083&k=95922f14d49ae343c1298f7a7462ec7ae2d5c92e",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -198600,7 +198465,7 @@ const minedApparelProductsChunk25: ApparelProduct[] = [
         price: 19.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46441357308&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=39101232620&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000428532-00-S-M-20180927210103.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3wyNTYzNTN8aW1hZ2UvanBlZ3xhVzFoWjJWekwyZzNZaTlvT1dVdk9EZzVNekEyTXpJNU9URXdNaTVxY0djfDAwMzI3YmE2MWQyZThjNTg3NGRjODlhZjhlMmRiNzUyODAxZDc3YTFjZmMzMjdjOTQyN2YzNjgyNDZhMzg3MjE&feedId=58083&k=c4beca3f41b9cab368a44c34bcf1ab3c2c1eb84d",
         sizes: ["XXS", "XS", "S", "M", "L", "XL"],
       },
@@ -200522,9 +200387,6 @@ const minedApparelProductsChunk25: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk26: ApparelProduct[] = [
   {
     id: "joma-conjunto-de-camiseta-pantalon-corto-y-calcetas-joma-zamora-xi-orange",
     brand: "Joma",
@@ -200669,6 +200531,9 @@ const minedApparelProductsChunk26: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk26: ApparelProduct[] = [
   {
     id: "joma-conjunto-de-camiseta-pantalon-corto-y-calcetas-joma-zamora-xi-vert-2",
     brand: "Joma",
@@ -205238,7 +205103,7 @@ const minedApparelProductsChunk26: ApparelProduct[] = [
         price: 8.49,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39265326688&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=39265326684&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000385319-00-P-X-20180925234551.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3wxMDMyNzV8aW1hZ2UvanBlZ3xhVzFoWjJWekwyZ3dOeTlvWW1Rdk9EZzNORGt4TkRJMU1EYzRNaTVxY0djfDQxMDA3YTcyM2Q0MjZiZTc3ZWRmNWMwYjMwYjRjODg3YzU4Y2Y0NWY0MDBjMjJiNTU1ZGQ5NDRkMDQ5ODljYjY&feedId=58083&k=e92dde22009baed0998580d5bc7128f52c825dc5",
         sizes: ["S", "M", "L"],
       },
@@ -207553,9 +207418,6 @@ const minedApparelProductsChunk26: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk27: ApparelProduct[] = [
   {
     id: "joma-pantalon-corto-joma-liga-negro-3",
     brand: "Joma",
@@ -207718,6 +207580,9 @@ const minedApparelProductsChunk27: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk27: ApparelProduct[] = [
   {
     id: "joma-pantalon-corto-joma-maxi-azul-2",
     brand: "Joma",
@@ -207802,7 +207667,7 @@ const minedApparelProductsChunk27: ApparelProduct[] = [
         price: 12.49,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45126097345&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45126097344&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000727283-00-P-X-20210408165947.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODA4N3xpbWFnZS9qcGVnfGFXMWhaMlZ6TDJnMk1pOW9aV1F2TVRBd09ESTJOekkzTnpFeE1ESXVhbkJufGI1NDY5MTQ1ZDZiMzk0YjEzYWNjYzM0MjIyOTRiYTgwMDRmMjA2NGQ2NTNiOTA4NGM1ODlmZGU0ZDI1YjE1OTM&feedId=58083&k=f13f07897efe4d8c9698ede87b7aee898a00c888",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -211633,7 +211498,7 @@ const minedApparelProductsChunk27: ApparelProduct[] = [
         price: 18.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41588338419&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41469784955&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000725513-00-P-X-20210514145350.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4NTUwMHxpbWFnZS9qcGVnfGFXMWhaMlZ6TDJneU1TOW9OV1V2TVRBeE16a3hNVGt3T1RFM05ESXVhbkJufDExZTNiNGViYzRkOTQ2OWI4NDU2YjYzNzIwN2MyMDc2YTBkYmY2NzNlNTdiYWNhNDViOWUyZmRmMTEyMThkNjc&feedId=58083&k=0822b4817f5d7adca169ba6bd7e4ba1a15482efe",
         sizes: ["S-M", "L-XL"],
       },
@@ -214946,9 +214811,6 @@ const minedApparelProductsChunk27: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk28: ApparelProduct[] = [
   {
     id: "joma-sudadera-joma-championship-vii-amarillo",
     brand: "Joma",
@@ -215102,6 +214964,9 @@ const minedApparelProductsChunk28: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk28: ApparelProduct[] = [
   {
     id: "joma-sudadera-joma-championship-vii-azul-4",
     brand: "Joma",
@@ -215985,7 +215850,7 @@ const minedApparelProductsChunk28: ApparelProduct[] = [
         price: 23.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44939682894&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44939682897&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001091667-00-P-X-20260604114749.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODgwNXxpbWFnZS9qcGVnfGFHUXpMMmcyWXk4eE16Z3dPVEU0T0RZMk56UXlNaTl0WldScFlYTmZNVEF3TVRBNU1UWTJOMTh3TUY5UVgxZ3RNakF5TmpBMk1EUXhNVFEzTkRrdWFuQm58YTQ2MzIzNDIyYjY2NmEzY2VkOTQ3Yjk4MDNiYTNhMzAwMmU1NjM2ODFhNTQ5ZGJkY2NhNDU5NzBhNDJmNTBhNg&feedId=58083&k=7f1fa4aa45490569a781b5106ace2460e6474e67",
         sizes: ["S", "M", "L"],
       },
@@ -218764,6 +218629,24 @@ const minedApparelProductsChunk28: ApparelProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=39120402213&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000923169-00-P-X-20241017141226.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODQwN3xpbWFnZS9qcGVnfGFHUmlMMmcwWkM4eE1qUXpOakV3TnpRNU16UXdOaTl0WldScFlYTmZNVEF3TURreU16RTJPVjh3TUY5UVgxZ3RNakF5TkRFd01UY3hOREV5TWpZdWFuQm58NmUxNDMxYTE3ZGZmY2M4ZjZlNGNlYTQxYTI4YTJhMDE2MmNjYjBiMDVhOTBhMGRhZWU5MTc0MGU3MTFmOWY1NA&feedId=58083&k=cde34067b54c26093508cda631fdbe01081373e6",
+        sizes: ["S", "L"],
+      },
+    ],
+  },
+  {
+    id: "kappa-camiseta-bugo-azul",
+    brand: "Kappa",
+    model: "Camiseta Kappa Bugo - Azul",
+    colour: "Azul",
+    type: "tshirt",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 28.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46258194578&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000923160-00-P-X-20230331150419.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODgwNHxpbWFnZS9qcGVnfGFHSTBMMmczTnk4eE1UTTBOell4T0RRMk16YzNOQzl0WldScFlYTmZNVEF3TURreU16RTJNRjh3TUY5UVgxZ3RNakF5TXpBek16RXhOVEEwTVRrdWFuQm58ZGZjZjU0ZjZhZDVhODc2MjdjN2E4OWNmMDRmNDhlM2FmZTVmZWFlNmM1ZGFlZDVhNGU3NjA1YWU5YzZiZTgyZg&feedId=58083&k=00a7a4b0432dcb7ac172d1b6747ea80f5d54132c",
         sizes: ["S"],
       },
     ],
@@ -218801,6 +218684,15 @@ const minedApparelProductsChunk28: ApparelProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F304pdq0-912-t-shirt-kappa-castolo-blanc",
         imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa_304pdq0-912_0-nw010624.webp",
         sizes: ["M", "L"],
+      },
+      {
+        store: "ForumSport",
+        price: 27.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46441359122&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000922532-00-P-X-20230331150419.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MzMzOXxpbWFnZS9qcGVnfGFHSmhMMmhtTmk4eE1UTTBOelU0TXpjMk1qUTJNaTl0WldScFlYTmZNVEF3TURreU1qVXpNbDh3TUY5UVgxZ3RNakF5TXpBek16RXhOVEEwTVRrdWFuQm58M2E3MGU3YzllMjMxNjIxMWJjY2I5ZTkwZDQzOTM3ODczM2JlYzY5Nzg3NjAxOTZhYTFkOTQ4ODU0MThiYjE3Nw&feedId=58083&k=a0378d9bb179f75ba58d805c749708ca5be8f207",
+        sizes: ["L"],
       },
     ],
   },
@@ -218942,9 +218834,9 @@ const minedApparelProductsChunk28: ApparelProduct[] = [
         price: 22.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46258194580&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46258194579&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000923451-00-P-X-20230330150613.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MjUzM3xpbWFnZS9qcGVnfGFESmlMMmd5WkM4eE1UTTBOREU0TnpFeU9UZzROaTl0WldScFlYTmZNVEF3TURreU16UTFNVjh3TUY5UVgxZ3RNakF5TXpBek16QXhOVEEyTVRNdWFuQm58OTk5N2IyNjE5ZjdkZjg2NDI4OGI3MzQyMjgxNzMzYmY4ZDFkMzA0YjY2ZmQ4ZWMwYmEwNzBkYTQwNTg0MjZiNw&feedId=58083&k=c51ff1661c69b6bd42d84d8c6add4f485bc3ee79",
-        sizes: ["S", "L"],
+        sizes: ["S", "L", "XXL"],
       },
     ],
   },
@@ -218978,7 +218870,7 @@ const minedApparelProductsChunk28: ApparelProduct[] = [
         price: 32.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46233966248&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46233966245&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000923393-00-P-X-20230330150613.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODM1NHxpbWFnZS9qcGVnfGFERmhMMmc1WWk4eE1UTTBOREU0TXpjNE56VTFNQzl0WldScFlYTmZNVEF3TURreU16TTVNMTh3TUY5UVgxZ3RNakF5TXpBek16QXhOVEEyTVRNdWFuQm58ZGFhMGE2MmNkMzBiMzY4N2ZhODY0ZTE3OWZlMWQwOWU5NjcyMTRiOTI2ODFhMjM4Njc4NjcyN2QyZTMwNGI5NQ&feedId=58083&k=005b04f1afd47c964e96976afecf420024ff03dc",
         sizes: ["S", "M", "XL", "XXL"],
       },
@@ -222062,9 +221954,6 @@ const minedApparelProductsChunk28: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk29: ApparelProduct[] = [
   {
     id: "kappa-chubasquero-sm-caen-revertis-2024-25-azul",
     brand: "Kappa",
@@ -222164,6 +222053,9 @@ const minedApparelProductsChunk29: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk29: ApparelProduct[] = [
   {
     id: "kappa-calcetines-kappa-penao-x3-violeta",
     brand: "Kappa",
@@ -225913,7 +225805,7 @@ const minedApparelProductsChunk29: ApparelProduct[] = [
         price: 42.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44180068175&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41164516966&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069641-00-P-X-20250429123445.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4NDEzOHxpbWFnZS9qcGVnfGFHSXhMMmhoWkM4eE1qZzVNVGMwTlRJeU1qWTROaTl0WldScFlYTmZNVEF3TVRBMk9UWTBNVjh3TUY5UVgxZ3RNakF5TlRBME1qa3hNak0wTkRVdWFuQm58NmIwM2Q2ODM1Y2U5ZTEwZmQyNDg5NTliMDdiYzQ3ODliYzZjNDM4NzcyYzE3YWMyY2JlYTVjYTVjYTQ1MGQ2ZA&feedId=58083&k=0f8c053b6f1dca6ef49e0f7f18cb79906ae01c0a",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -225931,7 +225823,7 @@ const minedApparelProductsChunk29: ApparelProduct[] = [
         price: 36.11,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41368576571&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41368576589&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069640-00-P-X-20250520133933.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w3NzUzN3xpbWFnZS9qcGVnfGFEVXhMMmd3T1M4eE1qa3pOekl6TWpReE5qYzVPQzl0WldScFlYTmZNVEF3TVRBMk9UWTBNRjh3TUY5UVgxZ3RNakF5TlRBMU1qQXhNek01TXpNdWFuQm58NThjZmQ0MWNlZmIxMGRlZmQ4NGFmNmM1NjE1OGYyM2NjOWUxNjEyNGEzM2Y3NDVmMjk3MDIzNzc0NTJjZmNkOA&feedId=58083&k=8bad1f3ec392abb3bfb82ab2c39146fa1b23a362",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -225949,7 +225841,7 @@ const minedApparelProductsChunk29: ApparelProduct[] = [
         price: 39.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41209870805&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41209870778&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069645-00-P-X-20250403145541.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTc0OXxpbWFnZS9qcGVnfGFERmpMMmhrWmk4eE1qZzBNemt3TWpBM05Ea3hNQzl0WldScFlYTmZNVEF3TVRBMk9UWTBOVjh3TUY5UVgxZ3RNakF5TlRBME1ETXhORFUxTkRFdWFuQm58NDE0N2UxOTgyMzI1NTc5MzQyMTg4NTg1NjljNzBiYjEzYjQyYTNiZDBlM2MxNzcwNWE5ZWNkMWI5MTlhMzcxNg&feedId=58083&k=cf37d3dca582e7bba96b6e3824f729bfd1815588",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -226003,7 +225895,7 @@ const minedApparelProductsChunk29: ApparelProduct[] = [
         price: 39.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41368576551&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44620486159&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069642-00-P-X-20250520133933.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4MTExM3xpbWFnZS9qcGVnfGFERTVMMmcyT1M4eE1qa3pOekl6TXpFek56WTVOQzl0WldScFlYTmZNVEF3TVRBMk9UWTBNbDh3TUY5UVgxZ3RNakF5TlRBMU1qQXhNek01TXpNdWFuQm58NjhhZGQ1NmY4MTBiNWMwOTkwZmJlYjRkOTE2YmQ3NDU3MjQ3OTM2ZjBkYWIyMTI0MWEwODRhMTA2YWU3ZjAyNw&feedId=58083&k=0273a7ceb311ef7f43b07ec6f0300b6e270cc0c2",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229204,9 +229096,6 @@ const minedApparelProductsChunk29: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk30: ApparelProduct[] = [
   {
     id: "kappa-sudadera-con-capucha-ogc-nice-gris",
     brand: "Kappa",
@@ -229315,6 +229204,9 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk30: ApparelProduct[] = [
   {
     id: "kappa-sudadera-con-capucha-y-cremallera-kappa-dolve-negro",
     brand: "Kappa",
@@ -229621,7 +229513,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 34.95,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41248861469&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41248861492&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069631-00-P-X-20250507163133.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Njg1MnxpbWFnZS9qcGVnfGFHUXhMMmd6TXk4eE1qa3hNakF5TURNNE9Ua3hPQzl0WldScFlYTmZNVEF3TVRBMk9UWXpNVjh3TUY5UVgxZ3RNakF5TlRBMU1EY3hOak14TXpNdWFuQm58Zjk0ZmEzODU2ZGZiNDNjMWQ0MDk2ODQ2YWE0Y2FlZTc1YWZiODFmYmYwNTI1N2QyMmZjYjMwNDgxYjQ0OTAzMw&feedId=58083&k=b07f84123a1ba821ad158244e44d5d55987b213d",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229639,7 +229531,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 45.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41940664702&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41351188699&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069630-00-P-X-20250507163133.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MzY2NHxpbWFnZS9qcGVnfGFHUmpMMmhpTlM4eE1qa3hNakF4T0RRNE9UTTNOQzl0WldScFlYTmZNVEF3TVRBMk9UWXpNRjh3TUY5UVgxZ3RNakF5TlRBMU1EY3hOak14TXpNdWFuQm58ODAwOGI2Mzk4Njk1ZGU4NTE5MWIyOTI1MDFmMjdjNWJkM2NlMmM2ZjBiMThjZWIzNjcyMDFjM2NkNzMxNGJkNg&feedId=58083&k=c41081d4126760cd38b3f1743b64f038e6ec963a",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229657,7 +229549,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 34.95,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44413897063&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41940664616&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069632-00-P-X-20250507163133.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODYwMXxpbWFnZS9qcGVnfGFEZGlMMmc1WkM4eE1qa3hNakF5TVRNM01qazFPQzl0WldScFlYTmZNVEF3TVRBMk9UWXpNbDh3TUY5UVgxZ3RNakF5TlRBMU1EY3hOak14TXpNdWFuQm58YWM5YTk4N2ZhNmIyZTdiOTdjYWY3ODcwMTcxZjE4MmYyYTY1YmRhYjE1MTc3YjU2YmM5ZWY1MmQyNzM1Y2U2Yw&feedId=58083&k=324ef4136c28a6cca9977976fe362fc22de5a02b",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229675,7 +229567,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 34.95,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44787259545&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44787259539&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069629-00-P-X-20250507163133.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjI0NHxpbWFnZS9qcGVnfGFESmtMMmcwWWk4eE1qa3hNakF4TnpRd09EQXpNQzl0WldScFlYTmZNVEF3TVRBMk9UWXlPVjh3TUY5UVgxZ3RNakF5TlRBMU1EY3hOak14TXpNdWFuQm58NjUxYjczZjExYWFiMTkzYTk0MzVlNmRiMTUzYTlkNjNjZjE4ZTQwZjk4YmRiZmVmMzc4MjJiOGRjYzdiNTFkYQ&feedId=58083&k=67e4bb19798a7126466a4a7bfb6a1a3026f8e379",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229693,7 +229585,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 34.95,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44787259560&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44787259556&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069635-00-P-X-20250507163133.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDY4NnxpbWFnZS9qcGVnfGFETTNMMmczWVM4eE1qa3hNakF5TXprNU5ETTVPQzl0WldScFlYTmZNVEF3TVRBMk9UWXpOVjh3TUY5UVgxZ3RNakF5TlRBMU1EY3hOak14TXpNdWFuQm58ZmZjMGE5YmZiNzVlZDIzZWM5Yjg2MzJjMjM5MmU2ZmY5Mzc1MmRiNGVhZjRlZTU4MTNlOWJiMGIzMTU1YTdmZA&feedId=58083&k=926c467bcc933524d41c7832cb9dc2d8f3cdd6a6",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229729,7 +229621,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 34.95,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41368576556&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=42280693973&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069639-00-P-X-20250520133933.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MzA0N3xpbWFnZS9qcGVnfGFEYzBMMmcxT1M4eE1qa3pOekl6TVRZek1ETTJOaTl0WldScFlYTmZNVEF3TVRBMk9UWXpPVjh3TUY5UVgxZ3RNakF5TlRBMU1qQXhNek01TXpNdWFuQm58N2E2ODRjZjZjMDVlYjc3NjNhMTY5MjhlMjI1NDU5MzA3MmVmZTYzOGZiZmUwM2NjMTZmZTE1NjM1ODU0NDJkMw&feedId=58083&k=750f66458ea2cc1c0afd1f0e2549084dce8b9e43",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -229747,7 +229639,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 34.95,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42280694462&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44413897064&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069638-00-P-X-20250507163133.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODYzM3xpbWFnZS9qcGVnfGFHSTJMMmhtTWk4eE1qa3hNakF5TnpBd09UQTFOQzl0WldScFlYTmZNVEF3TVRBMk9UWXpPRjh3TUY5UVgxZ3RNakF5TlRBMU1EY3hOak14TXpNdWFuQm58MGVmZmE1ZDRiMzQyODc0MDY3NTkzZTYyYjYwZDIyODEzODNjOTY1ODgxYTZhOTUwYzYyNGE3NDA0MWE2YmJiMQ&feedId=58083&k=5d706978d7048e377d64e72a9759d03581fd6f43",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229765,7 +229657,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 34.95,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42378116216&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44620486171&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069633-00-P-X-20250507163133.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MTIwNXxpbWFnZS9qcGVnfGFHVmlMMmhtWWk4eE1qa3hNakF5TWpJNU1EUTJNaTl0WldScFlYTmZNVEF3TVRBMk9UWXpNMTh3TUY5UVgxZ3RNakF5TlRBMU1EY3hOak14TXpNdWFuQm58M2I1YWI5ZDYwZWVlNjQzZmI3M2MzMTlkNjBhNDc2Mzg1ODI4NDYzOTE2ZDRjY2I4MDdhOGE2MGMxOTk1Zjg3Mg&feedId=58083&k=2377b4b2dcad215618d801555ecd781f03c31676",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229783,7 +229675,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 34.95,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41248861536&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41248861532&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069634-00-P-X-20250507163133.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDU1OHxpbWFnZS9qcGVnfGFERTJMMmc1TXk4eE1qa3hNakF5TXpJd056azJOaTl0WldScFlYTmZNVEF3TVRBMk9UWXpORjh3TUY5UVgxZ3RNakF5TlRBMU1EY3hOak14TXpNdWFuQm58NWUwMWZkZWY3ZWVhZDM2YzRhNWViNGMzY2VlZWU3YmI3YzQxYjFlYTFjODhkZDE4MWEzZjE5ZDhjODIxMzQ3Ng&feedId=58083&k=58fbcb54702eb041cc138f3da46e8fc1307ccd99",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -229801,7 +229693,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 45.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43576612371&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41248861514&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069636-00-P-X-20250507163133.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTgxM3xpbWFnZS9qcGVnfGFERmlMMmd6WVM4eE1qa3hNakF5TlRBME1qazNOQzl0WldScFlYTmZNVEF3TVRBMk9UWXpObDh3TUY5UVgxZ3RNakF5TlRBMU1EY3hOak14TXpNdWFuQm58ZDVjNTcwZDg4YTQzNTkyNjgxYjEzNWRjMTg3M2U3YzRkNTg5YWMyZmNhY2Q0YjQ2MWIzMzBiMTJiMzMxMWQwNQ&feedId=58083&k=b098787ccaf98cb0d79a85a626f35783eeff6b4f",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229819,7 +229711,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 35.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45865218520&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45624391290&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069616-00-P-X-20250520133933.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjE5OXxpbWFnZS9qcGVnfGFEQTJMMmd4WlM4eE1qa3pOekl5T1RRd01qRTBNaTl0WldScFlYTmZNVEF3TVRBMk9UWXhObDh3TUY5UVgxZ3RNakF5TlRBMU1qQXhNek01TXpNdWFuQm58MDY3MDYwOGZlNTYyMGI4Y2M1MTg3NWViM2VjYTU1NzI5MzJmYTg2ZWJjMmQ5ODAzMjEwMDZkZGI0ZDdiOTIyMQ&feedId=58083&k=d575d812b6eb7c1e229488d44525a5abdcbe672a",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229837,7 +229729,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 39.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41368576582&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41368576587&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069617-00-P-X-20250520133933.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4OTc0NXxpbWFnZS9qcGVnfGFERXpMMmd6TUM4eE1qa3pOekl5T1RrNU1UazJOaTl0WldScFlYTmZNVEF3TVRBMk9UWXhOMTh3TUY5UVgxZ3RNakF5TlRBMU1qQXhNek01TXpNdWFuQm58ZDI5ZjI0OWY0ODYwNDBhNjNjZWQ1YjAwYzU2MDJkMjA0NGY4NDU5MTkxMzY1NDgxMmI0ZWNmZDg3YzVjOTNlZg&feedId=58083&k=0cc35f8428f009b863502aa8dd818a40e3225f0c",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229855,7 +229747,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 39.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41164516963&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41164516923&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069618-00-P-X-20250429123445.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzgwNXxpbWFnZS9qcGVnfGFHVTRMMmd6TUM4eE1qZzVNVGN6T1RRMU5UVXhPQzl0WldScFlYTmZNVEF3TVRBMk9UWXhPRjh3TUY5UVgxZ3RNakF5TlRBME1qa3hNak0wTkRVdWFuQm58MTJjMzAyNmExNTk5NGExMGNiMmE0NjZjMzhmZDU0NjFkODQ5OWM5YzczMDc5ZWU4ZWU2NmU4ZjM5MjI5MDU1NA&feedId=58083&k=b8256ce05931d7698b6c9feb7736a0ae4e46aaa5",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229873,7 +229765,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 42.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42053819677&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=43630605699&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069623-00-P-X-20250429123445.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODcxOHxpbWFnZS9qcGVnfGFEbGhMMmc0WXk4eE1qZzVNVGMwTXpZME9UZ3lNaTl0WldScFlYTmZNVEF3TVRBMk9UWXlNMTh3TUY5UVgxZ3RNakF5TlRBME1qa3hNak0wTkRVdWFuQm58Y2Y2NDkyNmVmMGUyMDg2NDc5ZTQ5MjExOGVkMjliYzNiNDQzZGM1NDlkZGVlYWUyNWI5NWE2ZDhhNzc5ZjRlMw&feedId=58083&k=96db464cb46d8422bd7302d12fe6e9baed450803",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229891,7 +229783,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 42.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44787259546&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=43630607217&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069620-00-P-X-20250429123445.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzExOXxpbWFnZS9qcGVnfGFHVXhMMmcxTkM4eE1qZzVNVGMwTVRJeU5EazVNQzl0WldScFlYTmZNVEF3TVRBMk9UWXlNRjh3TUY5UVgxZ3RNakF5TlRBME1qa3hNak0wTkRVdWFuQm58ZTI5ZTljNjAzNjRiZjY1MjFjNzFjYjg3MzNhOGJiYWVkNzU4MWJmMTQxMTdhNjI5MzdiZGE5YzcxM2E5MjA4Mw&feedId=58083&k=c5f94d4d17b05b4255783e0f2b4791f833b6bb4b",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229909,7 +229801,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 42.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41368576574&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41368576588&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069628-00-P-X-20250520133933.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzE0NXxpbWFnZS9qcGVnfGFEUmxMMmhpWXk4eE1qa3pOekl6TURnME16a3pOQzl0WldScFlYTmZNVEF3TVRBMk9UWXlPRjh3TUY5UVgxZ3RNakF5TlRBMU1qQXhNek01TXpNdWFuQm58ZTUxNTNiNjM2ZDMxYTExOWYyMjg1MWEyZTFlMTBiMmM2MDRjM2IxODhiNGUzZGZlODkyZWVlODM0MGExZGJmNw&feedId=58083&k=a5a36dbf461395be38ae3e3162be6991910eb1f1",
         sizes: ["M", "L", "XL", "XXL"],
       },
@@ -229927,7 +229819,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 32.67,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44620486133&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45841249093&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069621-00-P-X-20250429123445.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQyNXxpbWFnZS9qcGVnfGFHSTFMMmd4TkM4eE1qZzVNVGMwTWpJd09EQXpNQzl0WldScFlYTmZNVEF3TVRBMk9UWXlNVjh3TUY5UVgxZ3RNakF5TlRBME1qa3hNak0wTkRVdWFuQm58ZDA1NzY4YWJiMjE4ZjBiNTQzOGQ1MjI0MDgxZDllYzY0ODY3YjY3YjVhYjkyZThjZTRkMTdlZGE3Yjg3OTNmZg&feedId=58083&k=bde142868f6da40b66068d1b72b2b04df4d4a32c",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229945,7 +229837,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 42.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44787259549&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44787259554&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069626-00-P-X-20250507163133.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTIwMHxpbWFnZS9qcGVnfGFEVXdMMmczTkM4eE1qa3hNVGs0TWpZM016azFNQzl0WldScFlYTmZNVEF3TVRBMk9UWXlObDh3TUY5UVgxZ3RNakF5TlRBMU1EY3hOak14TXpNdWFuQm58ZjA4MzZjODEwZjI2NzQ2MWNhOTg2OTY1ODA4NDkyN2MyZGYwNjY5MmQ3ZmQwNTc2M2E0MWUyMzE2MTI3NWE4Yg&feedId=58083&k=42961bee15a2e289fbfdcd911a0aae88888e9365",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229963,7 +229855,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 42.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44620486111&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=42378116212&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069627-00-P-X-20250507163133.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MTM2MXxpbWFnZS9qcGVnfGFHRTRMMmd4WkM4eE1qa3hNakF4TmpRNU1EVXlOaTl0WldScFlYTmZNVEF3TVRBMk9UWXlOMTh3TUY5UVgxZ3RNakF5TlRBMU1EY3hOak14TXpNdWFuQm58Y2Q3OWZmNzc2ZjNiMzM2NDhhNjk0Y2ViMGJjMDYxYWNiMzYwNWViYTUyZmExNTlmNDlkNTQzNzVhZmQwNDM4NQ&feedId=58083&k=3ec2fbc91441e3818054b6756d5b3d8d5fb43c4f",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229981,7 +229873,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 42.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44620486128&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45841249082&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069622-00-P-X-20250429123445.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4Mzc5MHxpbWFnZS9qcGVnfGFHTXpMMmd5Tmk4eE1qZzVNVGMwTWpjNU56ZzFOQzl0WldScFlYTmZNVEF3TVRBMk9UWXlNbDh3TUY5UVgxZ3RNakF5TlRBME1qa3hNak0wTkRVdWFuQm58OGZkZDVmODI5YmRiMjEyNzdiODkzNjFkZWUzMGY5MGVkNWI3YTQwYTYxYTI2NmRiOWYxOTI2M2ZjMGZkMzljMQ&feedId=58083&k=424565d9e58ddbf8e167d391f1ae86ae9bcf1247",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -229999,7 +229891,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 36.09,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45841249073&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45841249092&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069619-00-P-X-20250429123445.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Mjk2MXxpbWFnZS9qcGVnfGFHSmhMMmhpTnk4eE1qZzVNVGMwTURRek9EVTFPQzl0WldScFlYTmZNVEF3TVRBMk9UWXhPVjh3TUY5UVgxZ3RNakF5TlRBME1qa3hNak0wTkRVdWFuQm58MmMwOWM1YTBkNmRhYjlkZWZmNTg4M2JjMjYwMGRlOGViMzllODIwMzZjNWVhOTU4ODQwY2RjYzM0M2NhMjFiYg&feedId=58083&k=e91f578da557abf174ec2da381d648b572301963",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -230017,7 +229909,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 32.67,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41248861518&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41248861524&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069625-00-P-X-20250507163133.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODYyMXxpbWFnZS9qcGVnfGFHVTNMMmd3Tmk4eE1qa3hNVGs0TVRVMU9UZ3pPQzl0WldScFlYTmZNVEF3TVRBMk9UWXlOVjh3TUY5UVgxZ3RNakF5TlRBMU1EY3hOak14TXpNdWFuQm58YmRjYTNiYWU1YmYzZmNiZDc0ODE3OWMyY2Y2MDMzOWVmYzAyMjQzMjc5ZjMwMjkxOTVmNDlhZTE1NTk4NTE5NQ&feedId=58083&k=57b642d30ed051e82d5641b35594872080e9d2f7",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -230035,7 +229927,7 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
         price: 32.67,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44787259547&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=42378116213&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001069624-00-P-X-20250429123445.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTA1OHxpbWFnZS9qcGVnfGFEYzBMMmhsWmk4eE1qZzVNVGMwTkRRek5qSTFOQzl0WldScFlYTmZNVEF3TVRBMk9UWXlORjh3TUY5UVgxZ3RNakF5TlRBME1qa3hNak0wTkRVdWFuQm58NmNiMDQ4NmVlNTg3MTFlMzkxNjRlNmI4ZjhlYzE2OWJhNzU5NzE4OGFkZTJiNzZlYWI5N2UyY2EzZWY3YjhkYw&feedId=58083&k=7f8e6449aa89b60d9467d1e4f038fc6b2190a1e7",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
@@ -234967,9 +234859,6 @@ const minedApparelProductsChunk30: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk31: ApparelProduct[] = [
   {
     id: "macron-short-club-atletico-osasuna-travel-staff-2024-bleu",
     brand: "Macron",
@@ -235051,6 +234940,9 @@ const minedApparelProductsChunk31: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk31: ApparelProduct[] = [
   {
     id: "macron-short-domicile-crystal-palace-2024-25-bleu",
     brand: "Macron",
@@ -239827,7 +239719,7 @@ const minedApparelProductsChunk31: ApparelProduct[] = [
         price: 60.77,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=36657763060&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44926358139&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000926064-00-P-X-20230921121318.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDQ2M3xpbWFnZS9qcGVnfGFHWTNMMmcyTVM4eE1UWTBOalF5TVRjNU5EZzBOaTl0WldScFlYTmZNVEF3TURreU5qQTJORjh3TUY5UVgxZ3RNakF5TXpBNU1qRXhNakV6TVRndWFuQm58YzBhNzYyMzYzYTkxZjAxZjdmMmU0NTI4NWJjZWEyODcwNzU4NTVlNDY5YTc1YzkxMDNhZjllNmI2NWY4YmIxMw&feedId=58083&k=f976fecb695d354207df9571766d0887f00d3129",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -240118,7 +240010,7 @@ const minedApparelProductsChunk31: ApparelProduct[] = [
         price: 62.01,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43034114185&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=43628413478&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000926065-00-P-X-20231128095143.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODgxMnxpbWFnZS9qcGVnfGFEUmlMMmczTWk4eE1UYzRNemczTnpBMk5qYzRNaTl0WldScFlYTmZNVEF3TURreU5qQTJOVjh3TUY5UVgxZ3RNakF5TXpFeE1qZ3dPVFV4TkRNdWFuQm58M2MwNzU2MGVhZTE0NzBhMGI0ZDMwOTk2N2I2Y2IxMjVmMDQwZjQ1MDdjZGY4ZjRhOWFjODI3N2UwYmU2OWQwMw&feedId=58083&k=2bb82b1d806782fdf3c1841b226e1475b2b391f0",
         sizes: ["S", "L", "XL"],
       },
@@ -240274,7 +240166,7 @@ const minedApparelProductsChunk31: ApparelProduct[] = [
         price: 41.96,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46423301855&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46423301857&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000925793-00-S-M-20230915110439.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTgzNXxpbWFnZS9qcGVnfGFEaGpMMmd5TXk4eE1UWXpOVE00T0RNNE16STJNaTl0WldScFlYTmZNVEF3TURreU5UYzVNMTh3TUY5VFgwMHRNakF5TXpBNU1UVXhNVEEwTXprdWFuQm58M2Q2Njc5Y2QzZmIzMzlkYTIzNzgwMmI0YWI5OGQ0NjkwNDdmNGVmNzJlZWRiOWQzYjQyOTIzZTUyMzI2NWIwZg&feedId=58083&k=713d251d5b95114d8988d00113478250c76949db",
         sizes: ["S", "XL"],
       },
@@ -240316,9 +240208,6 @@ const minedApparelProductsChunk31: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk32: ApparelProduct[] = [
   {
     id: "mcdavid-pantalon-de-calentamiento-hex-thudd-5-pad-3-4-tight-blanco",
     brand: "McDavid",
@@ -240373,6 +240262,9 @@ const minedApparelProductsChunk32: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk32: ApparelProduct[] = [
   {
     id: "mcdavid-pantalon-de-compresion-mcdavid-recovery-max-negro",
     brand: "McDavid",
@@ -245374,7 +245266,7 @@ const minedApparelProductsChunk32: ApparelProduct[] = [
         price: 12.49,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39265326934&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=39265326935&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000404097-00-P-X-20180925234551.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4ODQ0OHxpbWFnZS9qcGVnfGFXMWhaMlZ6TDJnelpDOW9OV1l2T0RnNE1qQXdNamMxTlRZeE5DNXFjR2N8ZmUxNjVmNDM2NmI5Mjc0Mjc2YTJlNmE3OWU4ODlkODJkZTEzMTA3MTFiNjAwMTc0YzJiYTRmNmFkNDM2OTUzNw&feedId=58083&k=38b9b24b89be64aaa069b705126c606f9a6a7806",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -245763,7 +245655,7 @@ const minedApparelProductsChunk32: ApparelProduct[] = [
         price: 12.49,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39265326927&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=39634981856&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000404096-00-P-X-20180925234551.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4NDI4MXxpbWFnZS9qcGVnfGFXMWhaMlZ6TDJnNFl5OW9OVFF2T0RnNE1qQXdNak0yTWpNNU9DNXFjR2N8MDA3NjI1MTExOTk3MmZhMjU1MGUxOWExM2IzZjcyMmUyMjIwNWU4YWM4OGQzYWIzNWQzN2IwODBlYzZmYjJjYQ&feedId=58083&k=9b92c36c25275dffa70e196227c4aae044008e43",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -246504,9 +246396,6 @@ const minedApparelProductsChunk32: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk33: ApparelProduct[] = [
   {
     id: "nike-calcetines-nike-strike-dri-fit-azul-2",
     brand: "Nike",
@@ -246620,6 +246509,9 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk33: ApparelProduct[] = [
   {
     id: "nike-calcetines-nike-strike-dri-fit-blanco-2",
     brand: "Nike",
@@ -248177,7 +248069,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 47.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45380735350&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45380735353&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001103710-00-P-X-20260724091845.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODU0N3xpbWFnZS9qcGVnfGFEWTBMMmczT0M4eE16a3hNVGc1TVRRME16YzBNaTl0WldScFlYTmZNVEF3TVRFd016Y3hNRjh3TUY5UVgxZ3RNakF5TmpBM01qUXdPVEU0TkRVdWFuQm58NzA5YzFhZTg3NWVjNmZhMGRmYTk5MTlmYzUxNGJlZWVhM2IxM2NlNzIwY2MxZDlmZDU1ZmQ5NDdkOTdjNWQ1NA&feedId=58083&k=d4d4211d44c9e82e0f6ea1033752ec58b1421e5d",
         sizes: ["S", "M", "L"],
       },
@@ -248735,7 +248627,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 28.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47018313254&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=47018313250&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000939156-00-P-X-20260817120239.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzkzNnxpbWFnZS9qcGVnfGFEWTJMMmhsWXk4eE16azFPRFUzTWprek16RTFNQzl0WldScFlYTmZNVEF3TURrek9URTFObDh3TUY5UVgxZ3RNakF5TmpBNE1UY3hNakF5TXprdWFuQm58ODI0OTk5NTM4NWNiZWNiYmQwNmExMTkwMmFjODFkYzQ5ZjA3ZjU1OGNmZWM4NmQ5YTA4NDk5MDdlODY3NjRjYQ&feedId=58083&k=51318468442ea5b1676b40098c06c7ba0afc2a9c",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -248753,7 +248645,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 28.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47018313258&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=47018313255&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000939145-00-P-X-20260702112700.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MTk2NHxpbWFnZS9qcGVnfGFHWmlMMmcyWkM4eE16ZzJOamMwTVRFd05EWTNNQzl0WldScFlYTmZNVEF3TURrek9URTBOVjh3TUY5UVgxZ3RNakF5TmpBM01ESXhNVEkzTURBdWFuQm58ZTE1ZjZjMjFiMmM2ZjAyZmMxOTgxMjBjNWRjMWJiMjdhM2I1M2E1NWY0YWViNjZjNGM2NTFhYWU2MGM1MDc4OQ&feedId=58083&k=cb276c0d846477a1e9a41a9e2e20d0c186668271",
         sizes: ["M", "L", "XL"],
       },
@@ -248807,7 +248699,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 28.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47018313293&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=47018313285&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000939164-00-S-M-20240510155421.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzUzNXxpbWFnZS9qcGVnfGFERTRMMmhrWWk4eE1qRXpNalV6TmpRNE16ZzNNQzl0WldScFlYTmZNVEF3TURrek9URTJORjh3TUY5VFgwMHRNakF5TkRBMU1UQXhOVFUwTWpFdWFuQm58ZGQ1ODVjMjVlMmRjMmE5Y2MyMzMzYzZkMDc1YzEwMzVmYTI5ZjhiY2FmOTdmMWY1NGVjODA1ZTU0YTFjYjdhYQ&feedId=58083&k=3bc49f866ebf3ef7ae03d1766e86fa0006e64801",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -248825,7 +248717,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 28.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47018313275&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=47018313282&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000939162-00-S-M-20260702112700.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzYzOHxpbWFnZS9qcGVnfGFHUmxMMmcxTlM4eE16ZzJOamMwTVRneU5UVTJOaTl0WldScFlYTmZNVEF3TURrek9URTJNbDh3TUY5VFgwMHRNakF5TmpBM01ESXhNVEkzTURBdWFuQm58YzRhMjM5Zjg1OTZlMTBjYTcxNGFkZTU3MGU3MzU4YjZhZmI5OWFhNDY2MjA2YzUyZGI0YjE4ODgwMmFhOTQxOQ&feedId=58083&k=b183bd705f8bd5221d742937a2ea0f49f9e27ea9",
         sizes: ["S", "L", "XL"],
       },
@@ -249005,7 +248897,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 42.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46181938476&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46181938475&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000939085-00-P-X-20240326132920.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MTEwM3xpbWFnZS9qcGVnfGFESXpMMmcwWlM4eE1qQTFNREl4T1RFM01UZzNNQzl0WldScFlYTmZNVEF3TURrek9UQTROVjh3TUY5UVgxZ3RNakF5TkRBek1qWXhNekk1TWpBdWFuQm58MzQyNjk2M2Q4MGRlNjE0ZDI0ZjI0NWVkNWRiNWRlMzI4MTM0MzgyZTQ5MjRmYWQ3ZDY4MDQzM2YzZTNhYTJjNg&feedId=58083&k=aa2bbb47fe5245cf20a0f6ad59b41562d0d28469",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -250623,7 +250515,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 33.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45380735396&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45380735394&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001103734-00-P-X-20260724091845.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODU5NHxpbWFnZS9qcGVnfGFHTmhMMmd4TVM4eE16a3hNVGc1TWpNMk1USTBOaTl0WldScFlYTmZNVEF3TVRFd016Y3pORjh3TUY5UVgxZ3RNakF5TmpBM01qUXdPVEU0TkRVdWFuQm58MGVlZTA1MTVmYmQzM2U3MDZlMjVjMzJhZGFlZmI0YjQxYzRmNzk1ZDBmNjUwYTM1NjUyNmJkYThlMTY5YjI5NQ&feedId=58083&k=e425fa9e31025336926f0f6e8c03ce70464e1ac6",
         sizes: ["M", "L", "XL"],
       },
@@ -250641,7 +250533,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 33.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47023287809&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45611207262&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001103733-00-P-X-20260813155718.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTUzN3xpbWFnZS9qcGVnfGFHWmlMMmd5TWk4eE16azFNall6T0RreE1EUTVOQzl0WldScFlYTmZNVEF3TVRFd016Y3pNMTh3TUY5UVgxZ3RNakF5TmpBNE1UTXhOVFUzTVRndWFuQm58YzFlYzVhMzc4ZGE0ZjNkNzk5ZDg4MGVhMWQ5MmU3MGQ2YTVlODQzYjE5N2Q4ZjFlMTQyMDQ1YWI1MjAzYWYwMg&feedId=58083&k=70128575dac44283fe0d03d53ed3ade82096eb8d",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -250659,7 +250551,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 22.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=40162773924&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45643300362&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001021093-00-P-X-20250116162527.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4NzgzMHxpbWFnZS9qcGVnfGFESTNMMmd5Tmk4eE1qWTRNRGd4T0RZNE9EQXpNQzl0WldScFlYTmZNVEF3TVRBeU1UQTVNMTh3TUY5UVgxZ3RNakF5TlRBeE1UWXhOakkxTWpjdWFuQm58MjdjZTQwOWIzZDQ4YzhjMjUxMTA5ZTdjYjVhZGQ1MDRhZDE5NjE2ZWM1NzQxMzc3ODI3Y2FiOTI4ZmEwNGY0Mw&feedId=58083&k=95cc39e16a78011eb0e94080376d0a3c0930d00c",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -250677,7 +250569,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 22.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=40115545766&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=40110802950&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001021095-00-P-X-20250109155244.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MjQxN3xpbWFnZS9qcGVnfGFETXpMMmhpTkM4eE1qWTJNVGcwTmpNeE1EazBNaTl0WldScFlYTmZNVEF3TVRBeU1UQTVOVjh3TUY5UVgxZ3RNakF5TlRBeE1Ea3hOVFV5TkRRdWFuQm58MGVjMTVmNDNiYzJjNzZlNWRkYzM5OGRiNjk1NWUxMWMyNTg3OGQ3MWQ5ZWViMTBmNzA0Y2IzNjZjZGFkY2FlMQ&feedId=58083&k=d4f56bf273844555a008dc0af9d3ef9e413fa4fc",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -250695,7 +250587,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 22.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=40915899258&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41104340518&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001053765-00-P-X-20250108150333.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjgxNXxpbWFnZS9qcGVnfGFETTRMMmd6WlM4eE1qWTFOelF5TnpRNE1EWXdOaTl0WldScFlYTmZNVEF3TVRBMU16YzJOVjh3TUY5UVgxZ3RNakF5TlRBeE1EZ3hOVEF6TXpNdWFuQm58MTk4YWRhMDQyNDg3ZmY0ZmVmZDI1MGQ2NmJiZTNjMDhlNTNiNmFlMWU0OTIwYjk4MTAxZWIzNmU2M2ExYjg3NQ&feedId=58083&k=beb854d1b899ee8eb6469da7023666744c6c0e18",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -250758,7 +250650,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 25.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=40146841874&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=40165196221&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001021092-00-P-X-20250113155655.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODczOHxpbWFnZS9qcGVnfGFEWm1MMmd5TVM4eE1qWTNNakUzTkRNMU9EVTFPQzl0WldScFlYTmZNVEF3TVRBeU1UQTVNbDh3TUY5UVgxZ3RNakF5TlRBeE1UTXhOVFUyTlRVdWFuQm58Mzc5NmM5MGU2NTY4NGRlMjRjNDc4ODEwYmRkNWQ3NjRkNDE5OGFkZTE5ZjAxMDhiNGMxNGNkZmI3NTRkNzcyMQ&feedId=58083&k=aaa086abb2f2be4c7eaaeb8db27a0ab3b65715a7",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -250776,7 +250668,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 22.79,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44786073368&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44786073366&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001126250-00-P-X-20260518124900.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTA3MXxpbWFnZS9qcGVnfGFEZzNMMmhqTVM4eE16YzNNVGsxTWpjNE16TTVNQzl0WldScFlYTmZNVEF3TVRFeU5qSTFNRjh3TUY5UVgxZ3RNakF5TmpBMU1UZ3hNalE1TURBdWFuQm58NTMxZTM4OTAyZjUwYWExYzQ4ZDAwZTliZjVjYmU5NmM2MDNlZDE2NGM0YjU4M2Q0YzMyYWE2YWU2YWI3ZDJjNA&feedId=58083&k=0fe99c8eeff2857b67c0cb31502b494b0c81f188",
         sizes: ["XS", "S", "M", "L"],
       },
@@ -250812,7 +250704,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 25.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46196973053&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46196973010&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001091607-00-P-X-20260407135258.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTUwOXxpbWFnZS9qcGVnfGFESm1MMmc1WVM4eE16WTRNamt3T1RjM016ZzFOQzl0WldScFlYTmZNVEF3TVRBNU1UWXdOMTh3TUY5UVgxZ3RNakF5TmpBME1EY3hNelV5TlRndWFuQm58MWEwM2IyZTIzNjYzOTQ5YjI1OTM5OWVlZWFiNTU4NjYzMzQyMzVhMGE2N2IyMmZhOTgwNjhmNDkxZTA3ZjQxOQ&feedId=58083&k=138e74d7187574cbc52cd4291d015465fa68d0a4",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -250830,7 +250722,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 56.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46473250620&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46473250625&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001124700-00-P-X-20261027101051.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzA3MHxpbWFnZS9qcGVnfGFEWTRMMmhtTWk4eE5ERXdOVGc0TWpFNU9EQTBOaTl0WldScFlYTmZNVEF3TVRFeU5EY3dNRjh3TUY5UVgxZ3RNakF5TmpFd01qY3hNREV3TlRFdWFuQm58OGJmZDliNzIyYjdmOTVhZGUzZmMwMWYxMDVkNzE3Mjc3NjdlY2JlYWMzODhlZTlmMTRhN2MyMDRiNzU1YjE2NQ&feedId=58083&k=6fb6e928ff310bf5e020c3784076b48fd0113b10",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -250848,7 +250740,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 33.2,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45944624777&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45944624782&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001103682-00-P-X-20260727160640.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjgyN3xpbWFnZS9qcGVnfGFEa3hMMmd3WkM4eE16a3hOekkwTmpVMU5ERTBNaTl0WldScFlYTmZNVEF3TVRFd016WTRNbDh3TUY5UVgxZ3RNakF5TmpBM01qY3hOakEyTkRBdWFuQm58ZjdiY2M4ZDg3OWIzYjA5OTNmM2VjNWYxYWIyZWQ1OGQ4OWQ2MmZkNWY2YTY4N2M1YWU4Y2I5YzIyYmUwMDdmOQ&feedId=58083&k=b41ebb995e50ef6ae720bd74b0d67723d8370786",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -250920,7 +250812,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 27.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43503028714&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=43503028706&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001037707-00-P-X-20250513163354.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODY2M3xpbWFnZS9qcGVnfGFEbGpMMmhqTUM4eE1qa3lNVGsyTlRjM01qZ3pNQzl0WldScFlYTmZNVEF3TVRBek56Y3dOMTh3TUY5UVgxZ3RNakF5TlRBMU1UTXhOak16TlRRdWFuQm58NjYyZDVhNjE1MWIyMWVmMjI4M2FjYTA5YTg5NTMwMDhlMzU2MzNkNTE2ZmQzMjY4Y2Y5M2NmOTA1M2RlODBjZA&feedId=58083&k=6b6e9522e6a694621cc5f32be27e08007956d29a",
         sizes: ["M", "L", "XL"],
       },
@@ -250938,7 +250830,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 38.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44544580513&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44538941868&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001091635-00-P-X-20260420130559.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzc5OHxpbWFnZS9qcGVnfGFHVTBMMmhqT0M4eE16Y3dPVFl3T1RVNU9UQXdOaTl0WldScFlYTmZNVEF3TVRBNU1UWXpOVjh3TUY5UVgxZ3RNakF5TmpBME1qQXhNekExTlRrdWFuQm58YTVjYmNjNjk4MWFhNGFiODIxMGYyZGFkMzAxZWNmZWE1MzY1MTY3ODczNjUzOTY4OTYwMzhlMTMzZDg2OGU2Ng&feedId=58083&k=e534178f3e48c3bdb87198238dddbd85db561b72",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -251526,7 +251418,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 33.11,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46258196599&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46258196602&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001118844-00-P-X-20261006132749.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzE0MXxpbWFnZS9qcGVnfGFEQTVMMmhrWlM4eE5EQTJNVEV4TXpJME5UY3lOaTl0WldScFlYTmZNVEF3TVRFeE9EZzBORjh3TUY5UVgxZ3RNakF5TmpFd01EWXhNekkzTkRrdWFuQm58NTYwMDU3MGIzZGM1Y2RiNjFjNjM1NTgxYWZhMDBmNDUzYTdhM2I3M2JjOGNjZTVhYWU4Y2VkN2U2MTNjZDY2OA&feedId=58083&k=96d9e4f02b63aed73b295e5cb4efc26569447f22",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -251544,7 +251436,7 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
         price: 55.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=39409902061&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=39409902026&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001014844-00-P-X-20241115123025.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjMzOXxpbWFnZS9qcGVnfGFHSXlMMmhtWmk4eE1qUTVORE0xTlRNNU9EWTROaTl0WldScFlYTmZNVEF3TVRBeE5EZzBORjh3TUY5UVgxZ3RNakF5TkRFeE1UVXhNak13TWpVdWFuQm58YWVlNWExM2RkYTE0ZjI0ZGRhNWYzOTc3NTM0ZjliMGVhNjUxOTM1MzliNDcyMDQwMzRlNzBjNjllYzZkZDkwYw&feedId=58083&k=dc46ff51fdc66f629d0ab82f9e005bfd659e77e5",
         sizes: ["S", "M", "XL"],
       },
@@ -251688,9 +251580,6 @@ const minedApparelProductsChunk33: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk34: ApparelProduct[] = [
   {
     id: "nike-camiseta-paises-bajos-coupe-du-monde-2026-gris",
     brand: "Nike",
@@ -251772,6 +251661,9 @@ const minedApparelProductsChunk34: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk34: ApparelProduct[] = [
   {
     id: "nike-camiseta-paises-bajos-futura-coupe-du-monde-2026-noir",
     brand: "Nike",
@@ -257025,9 +256917,6 @@ const minedApparelProductsChunk34: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk35: ApparelProduct[] = [
   {
     id: "nike-chaqueta-full-zip-fc-barcelone-2026-27-rouge",
     brand: "Nike",
@@ -257159,6 +257048,9 @@ const minedApparelProductsChunk35: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk35: ApparelProduct[] = [
   {
     id: "nike-chaqueta-impermeable-chelsea-2025-26-azul",
     brand: "Nike",
@@ -259585,7 +259477,7 @@ const minedApparelProductsChunk35: ApparelProduct[] = [
         price: 14.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45347695147&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=43797075309&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000940641-00-P-X-20241030132030.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MzgyMnxpbWFnZS9qcGVnfGFETm1MMmcxTVM4eE1qUTJNVEF4T0RRNE1EWTNNQzl0WldScFlYTmZNVEF3TURrME1EWTBNVjh3TUY5UVgxZ3RNakF5TkRFd016QXhNekl3TXpBdWFuQm58MTViOWFiMWM0ZWUzODgzYjRkNGU4NTlmY2I3ZmUwYmM1Y2QyNzA5NGQ0MjE5NzhlMWMxNzZjYjc5MmFkOGVmNg&feedId=58083&k=2d11a69b72a402f3d52eb31ff6d24a7e42d41ba9",
         sizes: ["S", "M", "L"],
       },
@@ -259639,7 +259531,7 @@ const minedApparelProductsChunk35: ApparelProduct[] = [
         price: 26.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43782448111&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41899636279&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000829886-00-P-X-20220429092309.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTQxMXxpbWFnZS9qcGVnfGFXMWhaMlZ6TDJoa05TOW9Nell2TVRBM01EVXlNRFF4TlRBek1ESXVhbkJufDhjZjJhMDEyNDUxYTIzMjdjZTNlMzZiMmFhNzRiZWVlNzExZWYyOWYxNjMzMWNhNTE1NzNhOGFmZjY5NjI5MWU&feedId=58083&k=f08741f7b20daf47ac438159380e3a38d46f1c6a",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -259675,7 +259567,7 @@ const minedApparelProductsChunk35: ApparelProduct[] = [
         price: 59.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45147210854&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45147210851&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001103633-00-P-X-20260625085135.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQ2NHxpbWFnZS9qcGVnfGFHTXhMMmcxTmk4eE16ZzFNVEkyTlRBM016RTRNaTl0WldScFlYTmZNVEF3TVRFd016WXpNMTh3TUY5UVgxZ3RNakF5TmpBMk1qVXdPRFV4TXpVdWFuQm58MTI2NDEyY2RkNjI5NDJiOWM0YTdlNWYwODRmOGY3ZTY1NGMzMDI5MzU3YWQwODU0YTJkMzJiODBhZDA0MjhlMA&feedId=58083&k=14138da97ae7619e02354477eed8e0b24f5166be",
         sizes: ["S", "M", "L"],
       },
@@ -259756,7 +259648,7 @@ const minedApparelProductsChunk35: ApparelProduct[] = [
         price: 29.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45237586948&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45237586951&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001103636-00-P-X-20260706140715.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzU2NHxpbWFnZS9qcGVnfGFEbG1MMmcyWkM4eE16ZzNOVEF5T1RNME5ESTROaTl0WldScFlYTmZNVEF3TVRFd016WXpObDh3TUY5UVgxZ3RNakF5TmpBM01EWXhOREEzTVRVdWFuQm58YzE5ZjcyZTA4YzRjNTFmMGI2NjMwNWJjMjU4ZjMzNjkxNTdkMDM1ZGY3MGIzNjA4ZDgxOGY2NzUwNGM4NWQxNg&feedId=58083&k=9cced1206ff49c08558e6fef8c8914dbbd95c2b1",
         sizes: ["XS", "S", "M", "L"],
       },
@@ -259801,7 +259693,7 @@ const minedApparelProductsChunk35: ApparelProduct[] = [
         price: 24.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45854596683&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45854596677&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001053758-00-P-X-20250703160045.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTk2OXxpbWFnZS9qcGVnfGFEZzJMMmhpTlM4eE16QXpNVEUyTnpjeU1UVXdNaTl0WldScFlYTmZNVEF3TVRBMU16YzFPRjh3TUY5UVgxZ3RNakF5TlRBM01ETXhOakF3TkRVdWFuQm58MzZkM2E5OTM3MTU0OTMyMWIzMGE0OTAwYWEyNGM4ZmE1M2IxNGQ1MGI1YWM5MzU4NTg0ZjE2YTM2MTBkNGJlMQ&feedId=58083&k=a75d56c8e89403d37d6bfd95ef2ff0bca2ab1f21",
         sizes: ["XS", "M", "L"],
       },
@@ -260170,7 +260062,7 @@ const minedApparelProductsChunk35: ApparelProduct[] = [
         price: 26.23,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45220142849&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45220142848&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001103635-00-P-X-20260702112701.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Njc0NnxpbWFnZS9qcGVnfGFERTFMMmd3Wmk4eE16ZzJOamcxTWpBeU5ETTFNQzl0WldScFlYTmZNVEF3TVRFd016WXpOVjh3TUY5UVgxZ3RNakF5TmpBM01ESXhNVEkzTURFdWFuQm58YThiOTI5NDBlZTA5ZmY4YTM1NGE0NjdhNzhjNzhmZWYyNzQ4OTY1MDhlNDQ3NmEwZDU3ZTRiMjVkYjlkZmI3NQ&feedId=58083&k=f4030e38a541039d70148e4653aa55c19f60aeb1",
         sizes: ["XS", "S", "M", "L"],
       },
@@ -260340,7 +260232,7 @@ const minedApparelProductsChunk35: ApparelProduct[] = [
         price: 30.79,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45220142845&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45147210852&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001103634-00-P-X-20260625085135.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTA1OXxpbWFnZS9qcGVnfGFEZGxMMmcxWkM4eE16ZzFNVEkyTlRJMk9UYzVNQzl0WldScFlYTmZNVEF3TVRFd016WXpORjh3TUY5UVgxZ3RNakF5TmpBMk1qVXdPRFV4TXpVdWFuQm58ZGUzOTc3NzRlNzU3NjZiYWU5YzNhOTU5ZjQ4ZGY0OTdhNGI0ZDJlNmFkYTZjY2MwNGRmZTU1YzliMWI4Y2IyYw&feedId=58083&k=53635ac278e28268ead3c4a7663db4b26b5d6605",
         sizes: ["S", "M", "L"],
       },
@@ -262347,9 +262239,6 @@ const minedApparelProductsChunk35: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk36: ApparelProduct[] = [
   {
     id: "nike-pantalon-corto-liverpool-fc-strike-2023-24-negro",
     brand: "Nike",
@@ -262453,6 +262342,9 @@ const minedApparelProductsChunk36: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk36: ApparelProduct[] = [
   {
     id: "nike-pantalon-corto-mujer-nike-dri-fit-strike-np-rojo",
     brand: "Nike",
@@ -263284,7 +263176,7 @@ const minedApparelProductsChunk36: ApparelProduct[] = [
         price: 22.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46196973784&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46196973785&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001053766-00-P-X-20250718123444.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTYyMXxpbWFnZS9qcGVnfGFHRXhMMmhrTmk4eE16QTJNamMyTlRrd016a3dNaTl0WldScFlYTmZNVEF3TVRBMU16YzJObDh3TUY5UVgxZ3RNakF5TlRBM01UZ3hNak0wTkRRdWFuQm58NjE1OTYyZDgzODRhMWVjYWFjN2NlOGI0NDI2ZDMxMmU2ZTgxNmU2NGUyODM4ZDA3YzhmNmE0YjEwNzBjOWQyMQ&feedId=58083&k=fb055340cdd3d1ee51dda1d18dfe521a23906a1e",
         sizes: ["L", "XL"],
       },
@@ -263464,7 +263356,7 @@ const minedApparelProductsChunk36: ApparelProduct[] = [
         price: 25.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46548430161&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45183972965&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001118843-00-P-X-20260313132302.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzQ2MnxpbWFnZS9qcGVnfGFHTmtMMmd5Tmk4eE16WXpOekEzTlRFd056ZzNNQzl0WldScFlYTmZNVEF3TVRFeE9EZzBNMTh3TUY5UVgxZ3RNakF5TmpBek1UTXhNekl6TURJdWFuQm58YWQ4NDg1NzNkOWJmNjAzNGEwZmM0OGI4Mzc3NzY2ZWFmM2IzNTQ2ZjczNDZmOGJjOTdlYzlhN2U2ZTExMjEzZA&feedId=58083&k=5ce5859d9392269412d229bc357e6b5a5b5f427c",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -263533,7 +263425,7 @@ const minedApparelProductsChunk36: ApparelProduct[] = [
         price: 25.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43884295206&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=43879355240&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001079014-00-P-X-20260129161336.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTI5N3xpbWFnZS9qcGVnfGFHTTVMMmhqWlM4eE16VXpNVEEzTmpVNU1UWTBOaTl0WldScFlYTmZNVEF3TVRBM09UQXhORjh3TUY5UVgxZ3RNakF5TmpBeE1qa3hOakV6TXpZdWFuQm58NGNmZThkYWMzOTFkMDhlODU0NDYwZDkxNGIyMmIxOThjMjhkNzA3OTI1ZGRiYjVjOWMxYjUyNGU3ZGNkMjllNA&feedId=58083&k=db72ce23679cc00814c193322508d450d31a732f",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -265377,7 +265269,7 @@ const minedApparelProductsChunk36: ApparelProduct[] = [
         price: 29.19,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47053835797&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=46527257187&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001118845-00-P-X-20261015075221.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODI1N3xpbWFnZS9qcGVnfGFEZ3pMMmhtTXk4eE5EQTNOelF5TmpVMk5URTFNQzl0WldScFlYTmZNVEF3TVRFeE9EZzBOVjh3TUY5UVgxZ3RNakF5TmpFd01UVXdOelV5TWpFdWFuQm58ZGZlODViODdiMWM5ZWU5ODI2NGMxZGNjNGFiNWVkMzhkZDIxMDc4YzlkMzgyZDMwMDEwOGZhM2IzMzIxMjJlMg&feedId=58083&k=1aef84c6da1bee27b4fd46e90f68c8b2fd904e94",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -266156,7 +266048,7 @@ const minedApparelProductsChunk36: ApparelProduct[] = [
         price: 39.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43833952911&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44027341355&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001101588-00-P-X-20260128110002.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4ODM0OHxpbWFnZS9qcGVnfGFEY3hMMmcyTXk4eE16VXlPRFk0TlRnd05UVTVPQzl0WldScFlYTmZNVEF3TVRFd01UVTRPRjh3TUY5UVgxZ3RNakF5TmpBeE1qZ3hNVEF3TURJdWFuQm58MjVkODY0NmE0NTUxZGIzZTNjNDczMTY0ZDUxMzQwZDlmYmQ0NWJlNWRiNzExMDViNzUyYTkzMzI4ZmIwMGJjOQ&feedId=58083&k=81c6f152062c1971151f27b1c3b133de95ae2320",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -267760,9 +267652,6 @@ const minedApparelProductsChunk36: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk37: ApparelProduct[] = [
   {
     id: "nike-pantalon-de-chandal-liverpool-fc-strike-2022-23-rojo",
     brand: "Nike",
@@ -267874,6 +267763,9 @@ const minedApparelProductsChunk37: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk37: ApparelProduct[] = [
   {
     id: "nike-pantalon-de-survetement-femme-fc-barcelone-nsw-tech-fleece-mr-2024-25-noir",
     brand: "Nike",
@@ -269853,7 +269745,7 @@ const minedApparelProductsChunk37: ApparelProduct[] = [
         price: 42.83,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45944631201&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45944631207&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001068857-00-P-X-20251030140018.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODU0M3xpbWFnZS9qcGVnfGFETXlMMmhqWmk4eE16STRNVEF5TnpZeU1EZzVOQzl0WldScFlYTmZNVEF3TVRBMk9EZzFOMTh3TUY5UVgxZ3RNakF5TlRFd016QXhOREF3TVRndWFuQm58ZDA5YjJiNWI3NjMyOTRiNWVmOGYwYTk3ZjhkMjUwMTUyMmJlMjMxYmFlMGRiYWJlMzhjYmQyYTQwMzE5MzFjYg&feedId=58083&k=7249c3e7ee5d9e9d3bcb275f4a0889185413457d",
         sizes: ["M", "L", "XL"],
       },
@@ -271804,7 +271696,7 @@ const minedApparelProductsChunk37: ApparelProduct[] = [
         price: 67.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45466191645&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45466191658&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001103772-00-P-X-20260803133427.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4ODk4M3xpbWFnZS9qcGVnfGFETTJMMmhtTmk4eE16a3pNVGt4TnpFME9ERTVNQzl0WldScFlYTmZNVEF3TVRFd016YzNNbDh3TUY5UVgxZ3RNakF5TmpBNE1ETXhNek0wTWpjdWFuQm58Y2U0ZDlhOTQyMjczY2RlMDA3OGRiMzcwYWI3ZjdiMjUyNTEzYTgyYzQ0N2E2ZjlhMjQzYjI4MWJiNTcxODlkMw&feedId=58083&k=ddcc7024c69a97dafe025485488cb9f0e23db072",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -273086,9 +272978,6 @@ const minedApparelProductsChunk37: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk38: ApparelProduct[] = [
   {
     id: "nike-pantalones-de-chandal-liverpool-fc-cts-2022-23-turquesa",
     brand: "Nike",
@@ -273193,6 +273082,9 @@ const minedApparelProductsChunk38: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk38: ApparelProduct[] = [
   {
     id: "nike-pantalones-de-chandal-liverpool-fc-tech-2023-24-gris",
     brand: "Nike",
@@ -275936,7 +275828,7 @@ const minedApparelProductsChunk38: ApparelProduct[] = [
         price: 59.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45656102818&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45656102864&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001127175-00-P-X-20260817150620.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Mzk2N3xpbWFnZS9qcGVnfGFEVTBMMmcxTVM4eE16azFPVEUxTURRek5qTTRNaTl0WldScFlYTmZNVEF3TVRFeU56RTNOVjh3TUY5UVgxZ3RNakF5TmpBNE1UY3hOVEEyTWpBdWFuQm58MjlhYTI4MzdlNTFmYjJiNzZmMDU0MjY1ZmVkNGMxY2Q5ZWFhZWU5MmRiY2Y2ZjAyNTc3Y2RhMTU0MzY3ZDIzNA&feedId=58083&k=95e91b4b82a47505405fea66ce8e833b48f04dc9",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -276825,7 +276717,7 @@ const minedApparelProductsChunk38: ApparelProduct[] = [
         price: 33.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45611209767&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=47045031954&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001103735-00-P-X-20260818144456.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODY4M3xpbWFnZS9qcGVnfGFETTBMMmcwWmk4eE16azJNVE00T0RnNE16azVPQzl0WldScFlYTmZNVEF3TVRFd016Y3pOVjh3TUY5UVgxZ3RNakF5TmpBNE1UZ3hORFEwTlRZdWFuQm58ZDVhYmUzYTVjMDQ0ODg0ODhiNmQ5MDEyMGE4ZmNkNmQ3OTc5MjRlMTVjYzllMDhhODFhMjgzMTgzMWI5ZmYwYg&feedId=58083&k=a1737a17c4ab64d97cf336ea4fefd7ae3b7a8a99",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -277993,7 +277885,7 @@ const minedApparelProductsChunk38: ApparelProduct[] = [
         price: 139.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46950607990&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=47002263318&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001118847-00-P-X-20261020112811.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTQ2MHxpbWFnZS9qcGVnfGFEazJMMmd6TlM4eE5EQTVNalk0T0RFek1EQTNPQzl0WldScFlYTmZNVEF3TVRFeE9EZzBOMTh3TUY5UVgxZ3RNakF5TmpFd01qQXhNVEk0TVRFdWFuQm58YzRkYmYxNzYxMjU1ZjI2OWNkOWU1NmU0NjM0YmYyODEwZTVmNWM0NmZhZTAwNWU1N2Y3ZTY5NDgxYWY1NzE4MQ&feedId=58083&k=2b3186f890d964620e43593788012b3b9e0aca71",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -278624,9 +278516,6 @@ const minedApparelProductsChunk38: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk39: ApparelProduct[] = [
   {
     id: "nike-sudadera-con-capucha-nike-fleece-negro",
     brand: "Nike",
@@ -278719,6 +278608,9 @@ const minedApparelProductsChunk39: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk39: ApparelProduct[] = [
   {
     id: "nike-sudadera-con-capucha-nike-fleece-park20-azul-2",
     brand: "Nike",
@@ -280012,7 +279904,7 @@ const minedApparelProductsChunk39: ApparelProduct[] = [
         price: 89.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46665117131&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=47018323223&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001103759-00-P-X-20261006120914.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTU3MXxpbWFnZS9qcGVnfGFEVXdMMmhoTUM4eE5EQTJNRGt3TmpBeU1EZzVOQzl0WldScFlYTmZNVEF3TVRFd016YzFPVjh3TUY5UVgxZ3RNakF5TmpFd01EWXhNakE1TVRRdWFuQm58YzljMjJjMGJlYWFkZjBhNjY3Y2JjNjA1OWVlNjNmNTg5MmJlZGE1ZTE2MWExYzRiMmVlYzQ0MTFlZTA3MGE0MA&feedId=58083&k=fe8a2968de29fa51d37e1b85dd8fc3732ef94051",
         sizes: ["XS", "S", "M", "L", "XL"],
       },
@@ -283962,9 +283854,6 @@ const minedApparelProductsChunk39: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk40: ApparelProduct[] = [
   {
     id: "precision-calcetines-de-3-rayas-precision-precision-pro-azul-3",
     brand: "Precision",
@@ -284019,6 +283908,9 @@ const minedApparelProductsChunk40: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk40: ApparelProduct[] = [
   {
     id: "precision-calcetines-de-3-rayas-precision-precision-pro-azul-6",
     brand: "Precision",
@@ -287696,7 +287588,7 @@ const minedApparelProductsChunk40: ApparelProduct[] = [
         price: 10.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45117775355&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45117775356&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000833987-00-P-X-20250618113716.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MjU0NXxpbWFnZS9qcGVnfGFHRmlMMmcxWVM4eE1qazVOelV3TVRRNE5UQTROaTl0WldScFlYTmZNVEF3TURnek16azROMTh3TUY5UVgxZ3RNakF5TlRBMk1UZ3hNVE0zTVRZdWFuQm58ZjQ3NDE2NzJkYzhkNDA1MTFiMmMzYWNmNjBjZDFhNmFjYTZiNjhiZjVkNDExZjJmNzFhYTA4Y2ZkNDdlNjRiMw&feedId=58083&k=ab8e055399f93b340031dc1b96acbcc776a1d5f2",
         sizes: ["1", "3"],
       },
@@ -288317,7 +288209,7 @@ const minedApparelProductsChunk40: ApparelProduct[] = [
         price: 10.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45117775384&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45117775353&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000833963-00-P-X-20250611103351.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDg3OHxpbWFnZS9qcGVnfGFEUTRMMmd4TVM4eE1qazRNakF4TVRJMk5UQTFOQzl0WldScFlYTmZNVEF3TURnek16azJNMTh3TUY5UVgxZ3RNakF5TlRBMk1URXhNRE16TlRFdWFuQm58YmFmZjkxYmM0YWU4NjEyN2ExOTgxODhjZTc1ZjRiNDI5NmIwZWQ4NjliNWZmYTZkMzY3MTZhYjM5OTQ4MzcyOQ&feedId=58083&k=0fc4bb51329d85c1b6fad6d1000c4b3a510b3df5",
         sizes: ["0", "1", "2", "3", "4", "5"],
       },
@@ -288386,7 +288278,7 @@ const minedApparelProductsChunk40: ApparelProduct[] = [
         price: 9.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44812896112&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44812896110&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000833971-00-P-X-20260521114854.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Njk5NHxpbWFnZS9qcGVnfGFEUTNMMmhrWVM4eE16YzNPVGt6TkRFNE16UTFOQzl0WldScFlYTmZNVEF3TURnek16azNNVjh3TUY5UVgxZ3RNakF5TmpBMU1qRXhNVFE0TlRRdWFuQm58ZTAzNmFjNTNkYjUzNGUwODI4NDEzNWIzYTI0OGRlOTg0NDU4MTMwMGI1Yzk5MDZkMDllNjVkNWY1ZmMwZjA1MA&feedId=58083&k=704acbd32a752871d4dd63862ca8df30e15636bc",
         sizes: ["1", "2", "3"],
       },
@@ -290305,15 +290197,12 @@ const minedApparelProductsChunk40: ApparelProduct[] = [
         price: 27.44,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45295252892&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45295250468&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001141410-00-S-M-20260714102614.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzY3OXxpbWFnZS9qcGVnfGFHSTJMMmhoWlM4eE16ZzVNalE1TkRZMU5UVXhPQzl0WldScFlYTmZNVEF3TVRFME1UUXhNRjh3TUY5VFgwMHRNakF5TmpBM01UUXhNREkyTVRRdWFuQm58NGVlNDg3YzFiZjA0NTM1MjkwMTQ4OTdiZDAwNGRlNzE4OTRiMmU2MDdhYWEwODM0MmUxZjdlYTA0NGVlZmQ1ZQ&feedId=58083&k=c0afed1fea998336e17ff5d8ee035e8aa6b6f5d1",
         sizes: ["S", "M", "L", "XL", "XXL"],
       },
     ],
   },
-];
-
-const minedApparelProductsChunk41: ApparelProduct[] = [
   {
     id: "puma-camiseta-corta-del-manchester-city-2026-27-noir",
     brand: "Puma",
@@ -290362,7 +290251,7 @@ const minedApparelProductsChunk41: ApparelProduct[] = [
         price: 27.44,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45494296728&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45494296729&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001141408-00-S-M-20260818144456.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzI1NnxpbWFnZS9qcGVnfGFEWXpMMmhrWmk4eE16azJNVFF3TlRreU16TTFPQzl0WldScFlYTmZNVEF3TVRFME1UUXdPRjh3TUY5VFgwMHRNakF5TmpBNE1UZ3hORFEwTlRZdWFuQm58NTQ1MWZhZmQxM2U1YzhkNzg4OWZhNTM3OTE0Nzk0OWY5NzBkZWNlNzFkZmU2M2M3NGRjNWE5MGI5N2JhMTU4Ng&feedId=58083&k=8d35e7c763d363564c18ab44a8a3ec1b2f28472d",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -290440,6 +290329,9 @@ const minedApparelProductsChunk41: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk41: ApparelProduct[] = [
   {
     id: "puma-camiseta-corta-manchester-city-2026-27-gris",
     brand: "Puma",
@@ -292294,7 +292186,7 @@ const minedApparelProductsChunk41: ApparelProduct[] = [
         price: 19.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=41962876824&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=41962876823&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001048143-00-P-X-20250618113716.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjYwOXxpbWFnZS9qcGVnfGFESmpMMmczTkM4eE1qazVOemd3TWpVMU56UTNNQzl0WldScFlYTmZNVEF3TVRBME9ERTBNMTh3TUY5UVgxZ3RNakF5TlRBMk1UZ3hNVE0zTVRZdWFuQm58ZGExNDM1NGYzYjU3NDYzZDBmN2U1OTIyMDUyY2M0NWQyOGM0YzRlOTFhZjZmMzg1YzA0NGE1OWNkYTg2OTQyYw&feedId=58083&k=55faf52da654e98874fea15b345374e00db07172",
         sizes: ["M", "L"],
       },
@@ -296476,7 +296368,7 @@ const minedApparelProductsChunk41: ApparelProduct[] = [
         price: 30.14,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45295250863&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45295250835&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001141395-00-S-M-20260713105314.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODg0OXxpbWFnZS9qcGVnfGFHTXpMMmd4WlM4eE16ZzRPVFUxTVRFM01UWXhOQzl0WldScFlYTmZNVEF3TVRFME1UTTVOVjh3TUY5VFgwMHRNakF5TmpBM01UTXhNRFV6TVRRdWFuQm58MDZmNzQ0ZTI2MGY1YjBmOGIyNDk4ODQ3MDY1YmQzMjJiMWIwMmRjODdkYzBlZjZiMmNhZmJhMWIwMGEwNjk5Yg&feedId=58083&k=74268bc47b501a67dcf42e723791240e807bafc0",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -297238,7 +297130,7 @@ const minedApparelProductsChunk41: ApparelProduct[] = [
         price: 28.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45687856087&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45909930808&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102152-00-P-X-20260427090900.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MzU1NnxpbWFnZS9qcGVnfGFEbG1MMmhpTmk4eE16Y3lPRE16TVRVNU5UZ3dOaTl0WldScFlYTmZNVEF3TVRFd01qRTFNbDh3TUY5UVgxZ3RNakF5TmpBME1qY3dPVEE1TURBdWFuQm58MDg5MTM1N2NkOGRlNjA2NzMzZTQxZTY4OTQ0MjVkODZmMTk3MzgzY2VkOTE5YzQ2ODdmNmNiY2Q1OGIyODY2NA&feedId=58083&k=f020cbc440f8d58bca2ead42da753133a2c582cb",
         sizes: ["XS", "S", "M", "L"],
       },
@@ -297406,9 +297298,6 @@ const minedApparelProductsChunk41: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk42: ApparelProduct[] = [
   {
     id: "puma-mallas-para-mujer-puma-bleu",
     brand: "Puma",
@@ -297517,6 +297406,9 @@ const minedApparelProductsChunk42: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk42: ApparelProduct[] = [
   {
     id: "puma-medias-de-portero-om-graphic-2026-27-jaune",
     brand: "Puma",
@@ -297619,7 +297511,7 @@ const minedApparelProductsChunk42: ApparelProduct[] = [
         price: 10.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45117775382&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45117775380&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000833983-00-P-X-20250618113716.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MzYxOHxpbWFnZS9qcGVnfGFEZzFMMmhpWkM4eE1qazVOelV3TURZNU9EWTFOQzl0WldScFlYTmZNVEF3TURnek16azRNMTh3TUY5UVgxZ3RNakF5TlRBMk1UZ3hNVE0zTVRZdWFuQm58NTlhYjVjZjdjZmQwODNmNGI1MTg2NTc0NzQ0ZGVmOWIxMmIxYjc2Y2RmNjIyNWU5MDcyMGQwNjhlZjBjNmI4NA&feedId=58083&k=e07d09f6486e720489a51c9e5a024ff8be290347",
         sizes: ["1", "5"],
       },
@@ -297637,7 +297529,7 @@ const minedApparelProductsChunk42: ApparelProduct[] = [
         price: 10.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45117775361&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45117775365&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000833972-00-P-X-20250618113716.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTgwMnxpbWFnZS9qcGVnfGFEQmxMMmcxTXk4eE1qazVOelE1TnpnNE1EWXdOaTl0WldScFlYTmZNVEF3TURnek16azNNbDh3TUY5UVgxZ3RNakF5TlRBMk1UZ3hNVE0zTVRZdWFuQm58NjdiNTVjZmQxNWIyMjAyNTMxOWFmNjAzYzU4M2U3MDhmNjIyMjE3N2M2MWVlY2NlNjUzYjUwYTBiZGU2OTIyMw&feedId=58083&k=ed88a9956ed41f50c05452d2ea3d1013863c962e",
         sizes: ["0", "1", "2", "5"],
       },
@@ -297673,7 +297565,7 @@ const minedApparelProductsChunk42: ApparelProduct[] = [
         price: 10.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45117775369&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45117775374&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000833967-00-P-X-20230105153405.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjU3N3xpbWFnZS9qcGVnfGFESXpMMmcyTWk4eE1URTRNVFkwTkRnME1EazVNQzl0WldScFlYTmZNVEF3TURnek16azJOMTh3TUY5UVgxZ3RNakF5TXpBeE1EVXhOVE0wTURVdWFuQm58OTNhZWRkYjU4MDYzYzk3MTM1MDk4MGYzNTcyMjBlMmU0NzMzOGNjMTI5NTJjZDAwYWZlOGRlYmUxOTA3MDViMw&feedId=58083&k=5b500e6f65e97fe7b32b322d9cd57ad008bb2ab1",
         sizes: ["1", "2", "3", "4", "5"],
       },
@@ -298794,7 +298686,7 @@ const minedApparelProductsChunk42: ApparelProduct[] = [
         price: 25.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45494296741&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45494296717&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001141433-00-S-M-20260805135047.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODc1NnxpbWFnZS9qcGVnfGFEQmxMMmhtTnk4eE16a3pOelF4TXpZMU1qVXhNQzl0WldScFlYTmZNVEF3TVRFME1UUXpNMTh3TUY5VFgwMHRNakF5TmpBNE1EVXhNelV3TkRjdWFuQm58ODlkYTkzZjlkMzk0YTY4ZmQ4Y2JhZmUyYjA5ZTBjOTU2ZGNhNmFjNDlmYjNkNTllODIxNmJlMWI4ZDQ4NzYyMw&feedId=58083&k=50be9ed1c9688b0142721d7dd940a58e322b4064",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -298812,7 +298704,7 @@ const minedApparelProductsChunk42: ApparelProduct[] = [
         price: 25.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45318480722&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45318480720&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001141435-00-S-M-20260714082042.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MjU3M3xpbWFnZS9qcGVnfGFEZGlMMmhtWkM4eE16ZzVNakE1TURNek1URTJOaTl0WldScFlYTmZNVEF3TVRFME1UUXpOVjh3TUY5VFgwMHRNakF5TmpBM01UUXdPREl3TkRJdWFuQm58MDkyZmVjYjQyYWIyNThlYmNkMWEwMGQyZWM5Mzk2M2QzYTk0NDhhZTM1NzYwMGRlY2FjOTYzNjNkNTI4NDBhOQ&feedId=58083&k=622a98e2f152f4c2bd8603104e7df5f669d057ea",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -299706,7 +299598,7 @@ const minedApparelProductsChunk42: ApparelProduct[] = [
         price: 45.74,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43797080844&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=43797080339&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001109391-00-P-X-20260122154640.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDIwMXxpbWFnZS9qcGVnfGFEYzJMMmc0TVM4eE16VXhORGc1TWprek5URTVPQzl0WldScFlYTmZNVEF3TVRFd09UTTVNVjh3TUY5UVgxZ3RNakF5TmpBeE1qSXhOVFEyTkRBdWFuQm58ZDI2ODhiZjgzNGRjNGExNmY4OWY3NDMyNjE3MzI3NzhiMmMxMGM5YmQzODU0MTg0NTIwZTRjZjgxNGUxNTAyNA&feedId=58083&k=53d3462110bc42045fc3031e357148c08ca21c15",
         sizes: ["S", "M", "L"],
       },
@@ -299832,7 +299724,7 @@ const minedApparelProductsChunk42: ApparelProduct[] = [
         price: 45.74,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44326235647&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44326235646&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001109515-00-S-M-20260326084724.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTY3NXxpbWFnZS9qcGVnfGFHTXlMMmhoTmk4eE16WTJNVE14TnpNMk5UYzVNQzl0WldScFlYTmZNVEF3TVRFd09UVXhOVjh3TUY5VFgwMHRNakF5TmpBek1qWXdPRFEzTWpRdWFuQm58MWVmMWQwNTUzZWUzYzA1NzU4YzVmMjc1MTliMzJhYTJiN2MwM2JiYjcxMjFiNGVlZWNkMzM3NDY5ZTkzYjFkOA&feedId=58083&k=ba56be25e3f9cba09074513776665c4a4e676f60",
         sizes: ["S", "M", "L"],
       },
@@ -299886,7 +299778,7 @@ const minedApparelProductsChunk42: ApparelProduct[] = [
         price: 39.99,
         shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43926447577&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=43926447575&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001081760-00-P-X-20260205155057.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w4OTk4OXxpbWFnZS9qcGVnfGFEQXhMMmhrWVM4eE16VTFNREEzTlRnM01USTJNaTl0WldScFlYTmZNVEF3TVRBNE1UYzJNRjh3TUY5UVgxZ3RNakF5TmpBeU1EVXhOVFV3TlRjdWFuQm58MDM4OTEyNDMyYmU4ZTA2YWU5MzY1MTNkYmZlY2UzZWVlNjIxNzlmODZjNGZkZWFlODg5YWU1ZmUwNGU0ODczYg&feedId=58083&k=6d02759768fcb9c78804b0ed00137cc7a1b7f7b4",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -303571,7 +303463,7 @@ const minedApparelProductsChunk42: ApparelProduct[] = [
         price: 39.59,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45117775246&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45117775249&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000761674-00-S-M-20230105153405.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODAyN3xpbWFnZS9qcGVnfGFEaG1MMmc0TkM4eE1URTRNVFl4TXpRME9USTBOaTl0WldScFlYTmZNVEF3TURjMk1UWTNORjh3TUY5VFgwMHRNakF5TXpBeE1EVXhOVE0wTURVdWFuQm58ZmJhZWIyNmY2MTRjMzY5NGNkODE4NDQ4N2M2YTEzNGI3ZTA5ZDBkYzg4NWM2MWUyMTkyZjBlYmQxZjAwZDgzYw&feedId=58083&k=7f3f8fd930645c2f9c827cbe2e5ee56e42b33db0",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -303607,7 +303499,7 @@ const minedApparelProductsChunk42: ApparelProduct[] = [
         price: 41.99,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43698237896&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=43698237935&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001062394-00-S-M-20250410124237.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTU4OXxpbWFnZS9qcGVnfGFHTTVMMmd4TlM4eE1qZzFOamMzT0RRNE9UZzROaTl0WldScFlYTmZNVEF3TVRBMk1qTTVORjh3TUY5VFgwMHRNakF5TlRBME1UQXhNalF5TXpjdWFuQm58MDZjZTc3N2M0NDgzYzBiN2VjNTY4NzhjNjg2YmMzMTA2OTExNzMwZWJkOGE2ZWIyYWI0NTVkNGU4NzdlYWUxYw&feedId=58083&k=e9e2e0033495e067644c4b6194f8775c0cbaf0fc",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -304744,9 +304636,6 @@ const minedApparelProductsChunk42: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk43: ApparelProduct[] = [
   {
     id: "puma-polo-puma-teamgoal-casuals-azul-2",
     brand: "Puma",
@@ -304885,6 +304774,9 @@ const minedApparelProductsChunk43: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk43: ApparelProduct[] = [
   {
     id: "puma-polo-puma-teamgoal-casuals-rojo",
     brand: "Puma",
@@ -306721,7 +306613,7 @@ const minedApparelProductsChunk43: ApparelProduct[] = [
         price: 39.64,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45343195858&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=45343195866&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001109452-00-S-M-20260218164639.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTAzOXxpbWFnZS9qcGVnfGFHRTRMMmhqTVM4eE16VTROemd3TlRVd016VXhPQzl0WldScFlYTmZNVEF3TVRFd09UUTFNbDh3TUY5VFgwMHRNakF5TmpBeU1UZ3hOalEyTXprdWFuQm58ODMwNjRhNzQzMGMyYTQ2NDgwYmY1Y2FhZjQwMjVhMDM4ZTkxM2UyZmM3ZmRjYjU2NDliZGE4NjVkZGQwMjdkMQ&feedId=58083&k=e2ea4367ce07fb62d989b7c88db31d5943eae2b6",
         sizes: ["M", "L"],
       },
@@ -306757,7 +306649,7 @@ const minedApparelProductsChunk43: ApparelProduct[] = [
         price: 42.69,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43879358594&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=43879358591&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001109396-00-S-M-20260203135358.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MzQzMHxpbWFnZS9qcGVnfGFETTFMMmcwTWk4eE16VTBNakF5TnpjeU1qYzRNaTl0WldScFlYTmZNVEF3TVRFd09UTTVObDh3TUY5VFgwMHRNakF5TmpBeU1ETXhNelV6TlRndWFuQm58MGI0YzY4OTJmZWFhMThkMjEyODNiZmNhOGM2ZmNmZWEyNGMzMzAwNmQ0NTExMWZhMzc0MmNhNjVkMzIzYjY1MQ&feedId=58083&k=37dca0c5c00b397874f8fbd27220a7fe1e48faf6",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -306793,7 +306685,7 @@ const minedApparelProductsChunk43: ApparelProduct[] = [
         price: 49.59,
         shipping: 3.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44326235540&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44326235549&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001109490-00-S-M-20260326084724.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzAyOHxpbWFnZS9qcGVnfGFHSmtMMmd4TXk4eE16WTJNVEk1TlRnMk9UazRNaTl0WldScFlYTmZNVEF3TVRFd09UUTVNRjh3TUY5VFgwMHRNakF5TmpBek1qWXdPRFEzTWpRdWFuQm58OTM1YjMyNjRmMDRhMzE2ZjM2OGRmYWM4ZTcxN2IwMjk5MjMxYTM2ZTYyYzZiZmI2MjY2MDE1YjJmM2M5ODE1Yw&feedId=58083&k=09020aae94f72846776819727ded41b0dcf374ca",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -309784,7 +309676,7 @@ const minedApparelProductsChunk43: ApparelProduct[] = [
         price: 14.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42039325666&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=42039325665&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001075981-00-P-X-20250807143431.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTMzMHxpbWFnZS9qcGVnfGFESTVMMmd3Wmk4eE16RXdOakkxTXpRMk16VTRNaTl0WldScFlYTmZNVEF3TVRBM05UazRNVjh3TUY5UVgxZ3RNakF5TlRBNE1EY3hORE0wTXpFdWFuQm58Mzk1OTNjMWUzYWVhYzU0YWNmNjg1YmY3N2RjNWVjMzE0MmMwODQwYWJhZjY1YzY0YTliNjkzMGNjM2RhZjRkMQ&feedId=58083&k=a2ca276de2188e88a01d7e42733695c53b6d7823",
         sizes: ["S/M", "L/XL"],
       },
@@ -311932,9 +311824,6 @@ const minedApparelProductsChunk43: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk44: ApparelProduct[] = [
   {
     id: "softee-calcetines-de-futbol-softee-rojo",
     brand: "Softee",
@@ -312025,6 +311914,9 @@ const minedApparelProductsChunk44: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk44: ApparelProduct[] = [
   {
     id: "softee-un-par-de-calcetines-sin-pies-softee-negro",
     brand: "Softee",
@@ -314056,7 +313948,7 @@ const minedApparelProductsChunk44: ApparelProduct[] = [
         price: 22.95,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=37161259633&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=37161259632&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000840642-00-P-X-20220527162218.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDYzNHxpbWFnZS9qcGVnfGFXMWhaMlZ6TDJoa01DOW9NR1l2TVRBM05EZzFOVGswT1RFeE1ESXVhbkJufGZlOThkZDc5MGQxODViZGFjZDAxMjEwZjEyY2YzM2JiNWJhNjE5NjQ4ZjNjNjljN2EyYzU1MGRiMTE1NmYzYzI&feedId=58083&k=622fa7128dececee24e3f5f5e7c9d676c65f70cd",
         sizes: ["S", "M", "L", "XL"],
       },
@@ -317461,9 +317353,6 @@ const minedApparelProductsChunk44: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk45: ApparelProduct[] = [
   {
     id: "stanno-pantalon-corto-stanno-focus-ii-negro",
     brand: "Stanno",
@@ -317596,6 +317485,9 @@ const minedApparelProductsChunk45: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk45: ApparelProduct[] = [
   {
     id: "stanno-pantalon-de-chandal-stanno-plaza-brush-gris",
     brand: "Stanno",
@@ -324669,9 +324561,6 @@ const minedApparelProductsChunk45: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk46: ApparelProduct[] = [
   {
     id: "uhlsport-camiseta-uhlsport-teamsport-azul-2",
     brand: "Uhlsport",
@@ -324840,6 +324729,9 @@ const minedApparelProductsChunk46: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk46: ApparelProduct[] = [
   {
     id: "uhlsport-camiseta-uhlsport-teamsport-rojo",
     brand: "Uhlsport",
@@ -332814,9 +332706,6 @@ const minedApparelProductsChunk46: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk47: ApparelProduct[] = [
   {
     id: "uhlsport-manguito-para-pierna-uhlsport-blanco",
     brand: "Uhlsport",
@@ -332957,6 +332846,9 @@ const minedApparelProductsChunk47: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk47: ApparelProduct[] = [
   {
     id: "uhlsport-manguito-para-pierna-uhlsport-rojo",
     brand: "Uhlsport",
@@ -334799,7 +334691,7 @@ const minedApparelProductsChunk47: ApparelProduct[] = [
         price: 22.99,
         shipping: 5.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45998521717&a=3013769&m=23805",
+        url: "https://www.awin1.com/pclick.php?p=44874109864&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1000735274-00-P-X-20210429164942.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjcyOHxpbWFnZS9qcGVnfGFXMWhaMlZ6TDJnd015OW9NVEF2TVRBeE1UWXlOREkxTnpFeU9UUXVhbkJufDM3NzkwYjkxYWE1NGNhZDAzMTYyMWU0NDQ4MjM5YWY2ODRlOWI2NTRmODBhZjEwM2IzMjk1YmY5NjA5MTNhOGM&feedId=58083&k=99aacc5fafd87180d2f0147a7f363d486f9f3ed3",
         sizes: ["S", "M", "L", "XL", "XXL", "XXXL"],
       },
@@ -340284,9 +340176,6 @@ const minedApparelProductsChunk47: ApparelProduct[] = [
       },
     ],
   },
-];
-
-const minedApparelProductsChunk48: ApparelProduct[] = [
   {
     id: "uhlsport-sudadera-1-4-cremallera-uhlsport-offense-23-rojo",
     brand: "Uhlsport",
@@ -340404,6 +340293,9 @@ const minedApparelProductsChunk48: ApparelProduct[] = [
       },
     ],
   },
+];
+
+const minedApparelProductsChunk48: ApparelProduct[] = [
   {
     id: "uhlsport-sudadera-con-capucha-uhlsport-essential-azul-2",
     brand: "Uhlsport",
