@@ -66358,20 +66358,6 @@ const productsData = [
     ],
   },
 {
-    id: "arsenal-third-women",
-    teamKey: "arsenal",
-    season: "2025/26",
-    typeKey: "third",
-    colorHex: "#EF0107",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    ageGroup: "women",
-    offers: [
-      { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Farsenal-womens-third-away-soccer-jersey-2025-26%3Fvariant%3D43243767857257", title: "Arsenal Women's Third Away Soccer Jersey 2025/26", inStock: false, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Women_sArsenalThirdJersey202526_12.webp?v=1779702052" },
-      { store: "AdidasCO", price: 171980.0, shipping: 0.0, currency: "COP", url: "https://www.awin1.com/pclick.php?p=46786014254&a=3013769&m=79924", title: "Tercera camiseta Arsenal 25/26", inStock: false, sizes: ["S", "M"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F512f323efa324128be9fb339f906bf21_9366%2FTercera_camiseta_Arsenal_25-26_Blanco_JI9545_21_model.jpg&feedId=95017&k=5cf3fe35f15e51608f21d9ece079c30a5914872c" },
-    ],
-  },
-{
     id: "brasil-away-women",
     teamKey: "brasil",
     season: "2026",
@@ -70447,20 +70433,6 @@ const productsData = [
     ],
   },
 {
-    id: "udechile-home-women",
-    teamKey: "udechile",
-    season: "2026",
-    typeKey: "home",
-    colorHex: "#0B3C8C",
-    colorHexSecondary: "#D31E2B",
-    jerseyPattern: "solid",
-    brand: "adidas",
-    ageGroup: "women",
-    offers: [
-      { store: "AdidasCL", price: 32990.0, shipping: 0.0, currency: "CLP", url: "https://www.awin1.com/pclick.php?p=43716921050&a=3013769&m=79922", title: "Camiseta Local Universidad de Chile 26", inStock: false, sizes: ["M", "L"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F687fbfcce3ea4797923d0f339884e42f_9366%2FCamiseta_Local_Universidad_de_Chile_26_Azul_JW6788_21_model.jpg&feedId=95016&k=89e5f76703993b4abfcdfe908d7fc30b801f5966" },
-    ],
-  },
-{
     id: "udechile-third-women",
     teamKey: "udechile",
     season: "2026/27",
@@ -74057,20 +74029,6 @@ const productsData = [
     brand: "adidas",
     offers: [
       { store: "Futbol Emotion", price: 51.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fmanchester-united-tercera-equipacion-2026-2027-nino-ivory", title: "Camiseta adidas Manchester United Tercera Equipación 2026-2027 Niño", inStock: true, sizes: ["7-8", "9-10", "11-12", "13-14", "15-16"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332381/750/camiseta-adidas-manchester-united-tercera-equipacion-2026-2027-nino-beige-1.jpg" },
-    ],
-  },
-{
-    id: "manutd-training-kids",
-    teamKey: "manutd",
-    season: "2025/26",
-    typeKey: "training",
-    colorHex: "#DA020E",
-    colorHexSecondary: "#000000",
-    jerseyPattern: "solid",
-    ageGroup: "kids",
-    brand: "adidas",
-    offers: [
-      { store: "Futbol Emotion", price: 24.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fmanchester-united-training-2025-2026-nino-aurora-plum-white-black", title: "Camiseta adidas Manchester United Training 2025-2026 Niño", inStock: false, sizes: ["9-10"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/264837/750/camiseta-adidas-manchester-united-training-2025-2026-nino-aurora-plum-white-black-1.jpg" },
     ],
   },
 {
