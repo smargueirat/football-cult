@@ -12,6 +12,18 @@ change between mining runs.
 """
 
 MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
+    "/itm/323669309812",  # 2026-12-10 eBay ES retro: Netherlands 18/19 'home' is the light-blue away (893881-483)
+    "/itm/287603243991",  # 2026-12-10 eBay ES current: player print / long sleeve / template seller / outlier price
+    "/itm/176596898392",  # 2026-12-10 eBay ES current: player print / long sleeve / template seller / outlier price
+    "/itm/880189096813",  # 2026-12-10 eBay ES current: player print / long sleeve / template seller / outlier price
+    "/itm/880189095604",  # 2026-12-10 eBay ES current: player print / long sleeve / template seller / outlier price
+    "/itm/960241637721",  # 2026-12-10 eBay ES current: player print / long sleeve / template seller / outlier price
+    "/itm/137970663080",  # 2026-12-10 eBay ES current: player print / long sleeve / template seller / outlier price
+    "/itm/407129654527",  # 2026-12-10 eBay ES current: player print / long sleeve / template seller / outlier price
+    "/itm/147718712297",  # 2026-12-10 eBay ES current: player print / long sleeve / template seller / outlier price
+    "/itm/227652051989",  # 2026-12-10 eBay ES current: player print / long sleeve / template seller / outlier price
+    "/itm/117543092163",  # 2026-12-10 eBay ES: photo is a different design from the ficha (Man Utd away checkered / Liverpool home diamond)
+    "/itm/820454610302",  # 2026-12-10 eBay ES: photo is a different design from the ficha (Man Utd away checkered / Liverpool home diamond)
     # --- Daily pass 2026-12-09 ---
     "/itm/307325111973",  # 2026-12-09 eBay retro: seller ad collage / 322 EUR outlier, ficha removed
     "/itm/820183702857",  # 2026-12-09 eBay retro: seller ad collage / 322 EUR outlier, ficha removed

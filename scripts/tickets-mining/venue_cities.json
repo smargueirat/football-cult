@@ -841,6 +841,11 @@
   "qid": "Q1968221"
  },
  "Stade de Luxembourg": null,
+ "Stade de Suisse": {
+  "city": "Bern",
+  "desc": "association football stadium in Bern, Switzerland",
+  "qid": "Q194479"
+ },
  "Stade de l'Abbe-Deschamps": {
   "city": "Auxerre",
   "desc": "Stadium in Auxerre, France",
