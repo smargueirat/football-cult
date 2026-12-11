@@ -10,6 +10,32 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-11: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "leeds-retro-197781-home": "leeds-retro-1977-home",
+  "marseille-retro-201516-home": "marseille-retro-201314-home",
+  "benfica-retro-201617-away": "benfica-retro-202324-away",
+  "leon-away-202526": "leon-retro-202425-away",
+  "serbia-retro-202223-away": "serbia-retro-2022-away",
+  "croacia-retro-201618-home": "croacia-retro-201415-home",
+  "boca-retro-199900-home": "boca-retro-2000-home",
+  "acmilan-training-amarillo-202526": "acmilan-training-202526",
+  "westbrom-third-202627": "westbrom-retro-2020-third",
+  "arsenal-retro-202021-away": "arsenal-retro-202122-away",
+  "realvalladolid-retro-202425-home": "realvalladolid-home-202526",
+  "suecia-retro-202223-home": "suecia-retro-202324-home",
+  "vancouverwhitecaps-retro-2019-home": "vancouverwhitecaps-retro-201920-home",
+  "costamarfil-away-2025": "costamarfil-away-2026",
+  "intermiami-retro-2024-third": "intermiami-retro-202425-third",
+  "atleticonacional-retro-2024-away": "atleticonacional-away-202627",
+  "croacia-retro-2012-home": "croacia-retro-201415-home",
+  "lecco-home-202526": "lecco-home-202627",
+  "tunez-retro-202223-home": "tunez-home-202526",
+  "grecia-retro-2018-away": "grecia-retro-201415-away",
+  "oaklandroots-retro-2024-home": "oaklandroots-retro-2019-home",
+  "nycfc-retro-201921-home": "nycfc-retro-2019-home",
+  "tunez-retro-2022-third": "tunez-third-202526",
+  "lagalaxy-retro-199899-home": "lagalaxy-retro-2005-home",
   // 2026-12-10: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "arsenal-third-women": "arsenal-third-202627-women",
@@ -889,7 +915,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // 2026-10-26: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "gremio-home-2026": "gremio-retro-202324-home",
-  "lagalaxy-retro-200002-home": "lagalaxy-retro-199899-home",
+  "lagalaxy-retro-200002-home": "lagalaxy-retro-2005-home",
   "orlandocity-retro-202223-away": "orlandocity-retro-202324-away",
   "celtic-retro-198889-home": "celtic-retro-1995-home",
   "sampdoria-away-202526": "sampdoria-away-202627",
@@ -1107,7 +1133,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "clubamerica-retro-201112-home": "clubamerica-retro-200809-home",
   "polonia-retro-202425-home": "polonia-home-2026",
   "galatasaray-retro-199697-home": "galatasaray-retro-199899-home",
-  "tunez-retro-202122-home": "tunez-retro-202223-home",
+  "tunez-retro-202122-home": "tunez-retro-201819-home",
   "birminghamcity-retro-202425-home": "birminghamcity-retro-202223-home",
   "gremio-retro-202223-home": "gremio-retro-202324-home",
   "tunez-retro-2024-third": "tunez-third-202526",
@@ -1207,7 +1233,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "corinthians-retro-2021-away": "corinthians-retro-202122-away",
   "chelsea-retro-201617-home": "chelsea-home-kids",
   "juventus-training-jacket-202526": "juventus-training-202526",
-  "leon-retro-2024-away": "leon-away-202526",
+  "leon-retro-2024-away": "leon-retro-202425-away",
   "escocia-retro-199193-away": "escocia-retro-1991-away",
   "iran-home-2026": "iran-retro-201011-home",
   "bahia-retro-2021-home": "bahia-retro-2024-home",
