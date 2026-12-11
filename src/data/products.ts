@@ -17582,6 +17582,7 @@ const productsData = [
     offers: [
       { store: "FootStoreES", price: 64.38, shipping: 11.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44301926328&a=3013769&m=65912", title: "Camiseta de visitante para niño Inglaterra Coupe du monde 2026", inStock: true, sizes: ["8-10", "10-12", "12-13", "13-15"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_ib5197-624_01.webp&feedId=89032&k=93e21f4ddcbc8cee58456cbcf4d229ba2f69775c" },
       { store: "Futbol Emotion", price: 46.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Finglaterra-segunda-equipacion-mundial-2026-nino-red", title: "Camiseta Nike Inglaterra Segunda Equipación Mundial 2026 Niño", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/323341/750/camiseta-nike-inglaterra-segunda-equipacion-mundial-2026-nino-red-1.jpg" },
+      { store: "eBay FR", price: 62.91, shipping: 6.9, currency: "EUR", url: "https://www.ebay.fr/itm/920068530431?_skw=England+maillot+ext%C3%A9rieur+enfant&hash=itemd6385ba0ff%3Ag%3AiRYAAeSwOkpq24OF&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot extérieur Nike England 2026 enfants football Dri-FIT Stadium taille 1...", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/iRYAAeSwOkpq24OF/s-l1600.jpg" },
     ],
   },
 {
@@ -33074,6 +33075,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 34.95, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/287635196728?_skw=Newcastle+United+third+soccer+jersey+kids+youth&hash=item42f864cb38%3Ag%3AT8kAAeSwS%7EJqUF0k&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas Newcastle United Jersey Blue 25/26 Third Home Soccer Kids Small (9-10Y)", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/T8kAAeSwS~JqUF0k/s-l1600.jpg" },
       { store: "eBay ES", price: 43.2, shipping: 15.52, currency: "EUR", url: "https://www.ebay.es/itm/117336251084?_skw=Newcastle+United+third+soccer+jersey+kids+youth&hash=item1b51c91acc%3Ag%3Aa48AAeSwvdxqbyZ3&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta Adidas Newcastle United Azul 25/26 Tercera Casa Fútbol Niños Grande JJ2228", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/a48AAeSwvdxqbyZ3/s-l1600.jpg" },
+      { store: "eBay IT", price: 77.07, shipping: 27.16, currency: "EUR", url: "https://www.ebay.it/itm/227584552953?_skw=Newcastle+United+third+soccer+jersey+kids+youth&hash=item34fd18aff9%3Ag%3Awh4AAeSwmJNq35aB&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas 2025-26 Newcastle Youth Stadium Third Soccer Jersey ProSoccer Apparel", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/wh4AAeSwmJNq35aB/s-l1600.jpg" },
     ],
   },
 {
@@ -70911,6 +70913,7 @@ const productsData = [
     brand: "puma",
     offers: [
       { store: "Futbol Emotion", price: 79.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fac-milan-segunda-equipacion-2026-2027-nino-puma-white-victory-gold", title: "Camiseta Puma Ac Milan Segunda Equipación 2026-2027 Niño", inStock: true, sizes: ["7-8", "9-10", "11-12", "13-14", "15-16"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332008/750/camiseta-puma-ac-milan-segunda-equipacion-2026-2027-nino-puma-white-victory-gold-1.jpg" },
+      { store: "eBay", price: 79.99, shipping: 8.0, currency: "USD", url: "https://www.ebay.com/itm/267756625382?_skw=AC+Milan+away+soccer+jersey+kids+youth&hash=item3e5789dde6%3Ag%3A5GsAAeSw0T1rFHeM&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma 2026-27 AC Milan Youth Stadium Away Soccer Jersey", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/5GsAAeSw0T1rFHeM/s-l1600.jpg" },
     ],
   },
 {
@@ -91089,6 +91092,7 @@ const productsData = [
     brand: "nike",
     offers: [
       { store: "eBay", price: 46.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/257684085247?_skw=Tottenham+Hotspur+away+soccer+jersey+kids+youth&hash=item3bff2b19ff%3Ag%3AffAAAeSwvLhqgc0t&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Tottenham Hotspur 25/26 Away Stadium Jersey Black HJ5296-011 Youth Size L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/ffAAAeSwvLhqgc0t/s-l1600.jpg" },
+      { store: "eBay IT", price: 73.68, shipping: 24.26, currency: "EUR", url: "https://www.ebay.it/itm/137359083633?_skw=Tottenham+Hotspur+away+soccer+jersey+kids+youth&hash=item1ffb3d4871%3Ag%3A06MAAeSwToJqGhkq&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Tottenham Hotspur 2025/26 Stadium Away Youth Soccer Jersey HJ5296-011 New M", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/06MAAeSwToJqGhkq/s-l1600.jpg" },
     ],
   },
 {
