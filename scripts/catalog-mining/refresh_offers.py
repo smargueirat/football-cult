@@ -56,6 +56,8 @@ SEEN_STATE = os.path.join(HERE, "offer_seen.json")
 MAX_AGE_H = float(os.environ.get("FEED_MAX_AGE_H", "20"))
 MIN_RATIO = 0.8
 AMAZON_MAX_DAYS = int(os.environ.get("AMAZON_MAX_DAYS", "14"))
+SOICOS_MAX_DAYS = 7  # mismo número en SOICOS_MAX_DAYS de src/data/boots.ts
+BOOTS_TS = os.path.join(REPO, "src", "data", "boots.ts")
 TODAY = datetime.date.today().isoformat()
 
 # Etiqueta de tienda en products.ts -> (archivo en FEED_DIR sin .csv, formato)
@@ -139,7 +141,10 @@ def size_of(raw, title=""):
         return ADULT_MAP[first]
     # Niño en Futbol Emotion: altura ("140 cm") o "T 10" (años), a la escala de
     # edades del catálogo (tabla estándar de adidas/Nike: 140 cm = 9-10 años).
-    m = re.match(r"^(\d{3})\s*CM$", s) or re.match(r"^T\s*(\d{1,2})$", s)
+    # 2026-12-11: también la altura sola ("128", adidas/ForumSport) y la edad
+    # suelta ("6 ANS", FootStore/Sport is Good).
+    m = (re.match(r"^(\d{3})(?:\s*CM)?$", s) or re.match(r"^T\s*(\d{1,2})$", s)
+         or re.match(r"^(\d{1,2})\s*(?:ANS|AÑOS|ANOS|YEARS|Y)$", s))
     if m:
         n = int(m.group(1))
         n = n if n < 100 else {116: 6, 128: 8, 140: 10, 152: 12, 164: 14, 176: 16}.get(n, 0)
@@ -499,6 +504,30 @@ def main(argv):
                   f"(comprobar precio y: python3 scripts/catalog-mining/refresh_offers.py --apply --no-net --only Amazon --verified <url>; abrir cada enlace antes: --verified no lee precios):")
             for u in soon:
                 print("   ", u)
+
+    # Soicos (Nike CL/AR, Puma AR): sin feed y con bloqueo anti-robot, solo se
+    # refrescan desde Chrome con soicos_apply.py, que escribe SOICOS_VERIFIED en
+    # boots.ts. Pasados SOICOS_MAX_DAYS sin eso, sus camisetas pasan a agotadas
+    # (boots.ts deja de publicar sus botas con la misma fecha). 2026-12-11: estaban
+    # "en stock" con precio de agosto.
+    soicos = [s for s in ("NikeCL", "NikeAR", "PumaAR") if s in by_store]
+    if soicos:
+        ver = re.search(r'SOICOS_VERIFIED = "([\d-]+)"', open(BOOTS_TS, encoding="utf-8").read())
+        age = (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(ver.group(1))).days if ver else 999
+        st = dict(ofertas=sum(len(by_store[s]) for s in soicos), caducadas=0, dias_sin_refrescar=age)
+        stats["Soicos"] = st
+        if age > SOICOS_MAX_DAYS:
+            for s in soicos:
+                for i in by_store[s]:
+                    m = LINE_RE.match(lines[i])
+                    if m and m["stock"] == "true":
+                        lines[i] = apply_new(m, dict(stock="false"))
+                        st["caducadas"] += 1
+                        changed += 1
+        print(f"{'Soicos':16} {json.dumps(st, ensure_ascii=False)}")
+        if age > SOICOS_MAX_DAYS - 2:
+            print(f"AVISO soicos: {age} días sin refrescar Nike CL/AR y Puma AR (a los {SOICOS_MAX_DAYS} se apagan); "
+                  f"hace falta una sesión con Chrome: ver soicos_apply.py")
 
     tot = {k: sum(s.get(k, 0) for s in stats.values() if isinstance(s.get(k, 0), int))
            for k in ("ofertas", "vistas", "agotadas", "reactivadas", "precio", "enlace", "caducadas")}

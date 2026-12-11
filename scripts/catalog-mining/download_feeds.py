@@ -19,7 +19,7 @@ descargado hoy" y no toca esa tienda). Nunca deja un archivo a medias.
 
 Uso: python3 scripts/catalog-mining/download_feeds.py [NOMBRE ...]
 """
-import concurrent.futures, csv, glob, gzip, os, re, shutil, sys, time, urllib.parse, urllib.request
+import concurrent.futures, csv, glob, gzip, http.client, os, re, shutil, sys, time, urllib.error, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
@@ -155,8 +155,17 @@ def download(name, url):
         with open(tmp, "w+b") as out:
             for part in url.split():
                 req = urllib.request.Request(part, headers={"User-Agent": "Mozilla/5.0"})
-                with urllib.request.urlopen(req, timeout=900) as r, open(tmp + ".raw", "wb") as f:  # Awin tarda en generar un feed grande
-                    shutil.copyfileobj(r, f, 1 << 20)
+                # 3 intentos: las partes de ~1 GB de Sport is Good FR se cortan a veces
+                # (IncompleteRead 12-11, DNS 12-07) y un corte dejaba el feed 1 día viejo.
+                for intento in range(3):
+                    try:
+                        with urllib.request.urlopen(req, timeout=900) as r, open(tmp + ".raw", "wb") as f:  # Awin tarda en generar un feed grande
+                            shutil.copyfileobj(r, f, 1 << 20)
+                        break
+                    except (http.client.IncompleteRead, urllib.error.URLError, ConnectionError, TimeoutError):
+                        if intento == 2:
+                            raise
+                        time.sleep(60)
                 gz = open(tmp + ".raw", "rb").read(2) == b"\x1f\x8b"
                 # gzip.open lee los gzip de varios miembros (Awin los manda así) y
                 # lanza EOFError si el archivo viene cortado.

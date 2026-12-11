@@ -2123,6 +2123,32 @@ and does not fit the CSV-feed pattern:**
   before assuming there's nothing else there. This pass covered one
   category page's worth by hand on each site, not everything available.
 
+### Refresh + 7-day expiry (2026-12-11)
+
+The 141 Soicos offers (16 jerseys in products.ts, 125 boots in the
+`browserMinedBootProducts` section of boots.ts) had not been refreshed since
+~08-31: every daily scan logged "Soicos skipped" because the scan has no
+Chrome. ar.puma.com also started requiring `?color=XX` on `/pd/...` URLs
+(502 without it, even in a real browser), so every Puma link was broken.
+
+- **Refresh (interactive session with claude-in-chrome, ~5 min):** from a
+  nike.cl / nike.com.ar tab, call the store's own VTEX API from the page
+  (`/api/catalog_system/pub/products/search/<slug>/p`, fallback
+  `?ft=<style code>`). From an ar.puma.com tab, fetch
+  `/pd/x/<id>.html?color=<cc>` (`cc` comes from the imageUrl path
+  `/global/<id>/<cc>/`) and read the JSON-LD plus the `orderable` variants.
+  Save as `{"NikeCL": {code: 0|[moved_path|0, "S|M", price]}, "NikeAR": {...},
+  "PumaAR": {id: 0|[canonical_path, price, "S|M"]}}` (0 = gone), then run
+  `python3 soicos_apply.py data.json --apply`. It updates price/sizes/stock/url
+  on the jerseys, drops sold-out boot offers (and fichas left empty), and
+  stamps `SOICOS_VERIFIED` in boots.ts.
+- **Expiry (daily, no browser needed):** if `SOICOS_VERIFIED` is more than 7
+  days old, refresh_offers.py marks the Soicos jersey lines `inStock: false`
+  and boots.ts stops publishing `browserMinedBootProducts`. That way stock we
+  can't verify is never shown. From day 5 onwards refresh_offers prints
+  `AVISO soicos`.
+- Don't try curl/Playwright again: nike = Cloudflare 403, puma = 502.
+
 ## Daily pass (2026-09-11) -- Awin `pclick.php?p=` ids are not stable, and eBay files club shirts under national-team keys
 
 Ran the full daily pass: all 14 Awin feeds, MysteryShirtClub, the 5 Rakuten
