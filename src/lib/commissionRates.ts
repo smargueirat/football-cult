@@ -42,6 +42,14 @@
 // Cambios: Foot-Store 5->4 % (su EPC se partió a la mitad), Sport is Good
 // 3->2 % (ahora empata con Decimas), Forum Sport 4->5 % (dobla a Foot-Store).
 //
+// Tarifas PUBLICADAS en Awin > Commission Rates (timeline, 2026-12-11):
+//   Foot-Store ES/FR 7 | Sport is good ES/FR 7 | Deporte Outlet 8 | PlanetFoot 10
+//   FansJerseyHub 10-15 | Clovis 8 | Como 2-12 | BSTN 0-8 | Reebok 0-8,23
+//   adidas ES/PT/MX/CO 0-10, CL 0-15 | Forum Sport 0,1-5 | TicketNet UK/US 5
+//   Decathlon IE 1,5 | Sportsafe UK 2 | Subside 2
+// Donde hay EPC medido manda el EPC (refleja conversión y anulaciones: Foot-Store
+// y Sport is Good publican 7 % pero dejan poco por clic). Sin EPC, la publicada.
+//
 // OJO con el EPC: es el promedio de la red, no el nuestro. Nuestro
 // tráfico puede convertir distinto. Sirve para ordenar, que es para lo
 // que se usa.
@@ -79,7 +87,7 @@ const RATES: Record<string, number> = {
   // Estaba en 0.06.
   SportIsGoodES: 0.02,
   SportIsGoodFR: 0.02,
-  PlanetFoot: 0.06,
+  PlanetFoot: 0.1,
   // Medido: EPC EUR 0,01 y 0,51% de conversión, lo más bajo de toda
   // nuestra lista. Estaba en 0.06, que era una sobreestimación grande.
   DeporteOutlet: 0.02,
@@ -97,7 +105,7 @@ const RATES: Record<string, number> = {
   // Igual que AdidasCL (28-10): 6 % PROVISIONAL, sin dato publicado para MX/CO; revisar el EPC real en Awin.
   AdidasMX: 0.06,
   AdidasCO: 0.06,
-  DecathlonIE: 0.03,
+  DecathlonIE: 0.015,
   // Publicado en sus propios términos: 8% a precio completo, 5% en
   // rebajas. Casi todo lo que mostramos de ellos está rebajado.
   BSTNIT: 0.05,
@@ -110,7 +118,7 @@ const RATES: Record<string, number> = {
   "Futbol Emotion": 0.035,
   ForumSport: 0.05,
   "Futbol Factory": 0.035,
-  ClovisCalcadosBR: 0.05,
+  ClovisCalcadosBR: 0.08,
   // Awin aid 121508, aprobado 2026-10-04: 8,23% publicado.
   "Reebok DE": 0.08,
   // Awin aid 121516, aprobado 2026-10-25: 8,23% publicado.
@@ -121,12 +129,12 @@ const RATES: Record<string, number> = {
   "Subside Sports": 0.02,
   // Sportsafe UK (Awin 118941, aprobado 2026-10-27): PROVISIONAL, sin tarifa
   // publicada ni EPC medido todavía; la de por defecto. Revisar en Awin.
-  "Sportsafe UK": 0.03,
+  "Sportsafe UK": 0.02,
 
   // Entradas: porcentaje parecido al retail pero sobre un ticket medio de
   // €91, así que por clic paga más que una camiseta.
-  FootballTicketNetUK: 0.04,
-  FootballTicketNetUS: 0.04,
+  FootballTicketNetUK: 0.05,
+  FootballTicketNetUS: 0.05,
   // Gigsberg ES: EPC EUR 0,11 con 0,47 % de conversión (Awin, 2026-09-28)
   // => EPC/conversión = ~EUR 23 de comisión por pedido. Con la entrada
   // mediana de Gigsberg en EUR 103 (tickets.ts, 2026-10-09) y pedidos de ~2
