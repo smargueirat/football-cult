@@ -16,7 +16,7 @@ Tres trampas de Shopify, todas medidas ese día:
   (Argelia): se descartan si la descripción dice prepartido y el título no.
 
 Envío: 3,62 EUR estándar a ES/IT/FR/DE, medido con el estimador de Shopify.
-Tarda ~30 min (~2,4 s por producto, con pausa para no molestar a la tienda).
+Diario desde 2026-12-11 (antes semanal): ~2 min, ver main().
 
 Uso: python3 -u prodirect_es_feed.py /tmp/feeds/PRODIRECT_ES.csv
      python3 -u prodirect_es_feed.py --uk /tmp/feeds/PRODIRECT_UK.csv
@@ -29,15 +29,15 @@ en libras, y no envía ni a la UE ni a EE.UU.: sirve para los visitantes de
 Reino Unido. Envío estándar a Reino Unido 4,99 GBP. Los títulos vienen en
 inglés, que pick.py ya entiende.
 """
-import csv, json, os, re, shutil, sys, time, urllib.error, urllib.request
+import csv, os, re, shutil, sys
 
 sys.path.insert(0, __import__("os").path.dirname(__import__("os").path.abspath(__file__)))
 import extract
-from shopify_feed_to_csv import curl_get, parse_size
+import shopify_feed_to_csv as shop
+from shopify_feed_to_csv import parse_size
 
 SITES = {"es": ("www.prodirectsport.es", "3.62"), "uk": ("www.prodirectsport.com", "4.99")}
 DOM, SHIP = SITES["es"]
-UA = {"User-Agent": "Mozilla/5.0"}
 KIT = re.compile(r"\b(shirt|jersey|camiseta)\b")
 BAD = re.compile(r"\b(t shirt|tee|training|pre match|prematch|warm up|gk|goalkeeper|polo|base layer|baselayer|"
                  r"rugby|cricket|tennis|running|baby|infant|kids|junior|youth|womens|women|ls)\b")
@@ -49,71 +49,48 @@ PREMATCH = re.compile(r"pre.?partido|pre.?match")
 STATE_DIR = os.path.expanduser("~/.local/state/fc-feeds")  # fuera de /tmp (tmpfs, se vacía al reiniciar)
 
 
-def get(url, tries=3):
-    # Por curl, no urllib: el Cloudflare de Pro:Direct da 429 a urllib desde la
-    # primera consulta (2026-10-27; ver curl_get). None = 404 o fallo.
-    return curl_get(url, tries)[1]
-
-
-def handles():
-    index = (get(f"https://{DOM}/sitemap.xml") or b"").decode()
-    out = []
-    for sm in re.findall(r"<loc>([^<]*sitemap_products_[^<]*)</loc>", index):
-        xml = (get(sm.replace("&amp;", "&")) or b"").decode()
-        out += re.findall(rf"<loc>https://{re.escape(DOM)}/products/([^<]+)</loc>", xml)
-        time.sleep(0.5)
-    return out
-
-
 def main(out_path):
+    """Desde 2026-12-11 sale de la colección football-kits por products.json
+    (~50 pedidos de 250, con caché compartido con refresh_offers.py) en vez de
+    un .js por camiseta (~820 pedidos): desde noviembre Pro:Direct cortaba con
+    429 a los ~100 .js y el CSV semanal no se renovaba (ES 02-12, UK 29-11)."""
     teams = extract.team_re_all()
-    hs = handles()
-    keep = [h for h in hs
-            if KIT.search(h.replace("-", " ")) and not BAD.search(h.replace("-", " "))
-            and CURRENT.search(h) and extract.match_team(h.replace("-", " "), teams)]
-    print(f"sitemap: {len(hs)} productos, {len(keep)} camisetas de adulto de temporada actual de equipos nuestros", flush=True)
-    if len(hs) < 10000:
-        sys.exit(f"el sitemap devolvió solo {len(hs)} productos: algo cambió en la tienda, no sigo")
+    cat = shop.catalog(DOM, "football-kits", cache_h=20)
+    if cat is None or len(cat) < 1000:
+        sys.exit(f"football-kits: {'falló' if cat is None else f'solo {len(cat)} productos'}: no piso {out_path}")
+    keep = [p for p in cat
+            if KIT.search(p["handle"].replace("-", " ")) and not BAD.search(p["handle"].replace("-", " "))
+            and CURRENT.search(p["handle"]) and extract.match_team(p["handle"].replace("-", " "), teams)]
+    print(f"football-kits: {len(cat)} productos, {len(keep)} camisetas de adulto de temporada actual de equipos nuestros", flush=True)
 
     tmp = out_path + ".tmp"  # se publica con os.replace al final: nunca queda un CSV a medias
-    failed = 0
     with open(tmp, "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=["product_name", "price", "delivery_cost", "custom_1",
                                           "aw_deep_link", "aw_image_url", "brand"])
         w.writeheader()
         ok = rows = 0
-        for i, h in enumerate(keep, 1):
-            url = f"https://{DOM}/products/{h}"
-            raw = get(url + ".js", tries=2)
-            time.sleep(0.5)
-            if not raw:
-                failed += 1
-                continue
-            p = json.loads(raw)
-            desc = re.sub(r"<[^>]+>", " ", p.get("description") or "").lower()
+        for p in keep:
+            desc = re.sub(r"<[^>]+>", " ", p.get("body_html") or "").lower()
             if PREMATCH.search(desc) and not PREMATCH.search(p["title"].lower()):
                 continue
-            img = (p.get("images") or [""])[0]
+            img = (p.get("images") or [{}])[0].get("src", "")
             if img.startswith("//"):
                 img = "https:" + img
+            url = f"https://{DOM}/products/{p['handle']}"
             for v in p.get("variants", []):
                 if v.get("available"):
-                    w.writerow({"product_name": p["title"], "price": f"{v['price'] / 100:.2f}",
+                    w.writerow({"product_name": p["title"], "price": f"{float(v['price']):.2f}",
                                 "delivery_cost": SHIP, "custom_1": parse_size(v.get("option1")),
                                 "aw_deep_link": url, "aw_image_url": img, "brand": p.get("vendor", "")})
                     rows += 1
             ok += 1
-            if i % 100 == 0:
-                print(f"  {i}/{len(keep)} productos, {rows} filas", flush=True)
-    # Un 404 también cuenta aquí (retirado); más de un 25 % sin respuesta es la tienda
-    # limitando (429) o caída: mejor dejar el archivo de la semana pasada que uno mutilado.
-    if failed > 0.25 * len(keep) or rows < 50:
+    if rows < 50:
         os.remove(tmp)
-        sys.exit(f"{failed}/{len(keep)} productos sin respuesta, {rows} filas: no piso {out_path}")
+        sys.exit(f"solo {rows} filas en stock: no piso {out_path}")
     os.replace(tmp, out_path)
     os.makedirs(STATE_DIR, exist_ok=True)
     shutil.copy2(out_path, STATE_DIR)  # download_feeds.py lo restaura si /tmp se vacía
-    print(f"listo: {ok}/{len(keep)} productos, {rows} filas en stock -> {out_path}", flush=True)
+    print(f"listo: {ok} productos, {rows} filas en stock -> {out_path}", flush=True)
 
 
 if __name__ == "__main__":

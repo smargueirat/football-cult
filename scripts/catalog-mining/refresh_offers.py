@@ -440,7 +440,7 @@ def main(argv):
         # Una pasada por products.json (250 por pedido) en vez de un .js por
         # oferta: desde oct-2026 Pro:Direct corta con 429 tras 3-4 .js seguidos.
         dom = PRODIRECT_DOM[store]
-        cat = shop.catalog(dom, "football-kits")
+        cat = shop.catalog(dom, "football-kits", cache_h=20)  # reusa la bajada de prodirect_es_feed.py
         key = f"PRODIRECT:{dom}"
         prev = last_rows.get(key)
         if cat is None or len(cat) < 1000 or (prev and len(cat) < MIN_RATIO * prev):

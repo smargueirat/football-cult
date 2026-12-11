@@ -8,7 +8,7 @@ Usage:
     python3 shopify_feed_to_csv.py <domain> <awinmid> <out_csv>
     # e.g. python3 shopify_feed_to_csv.py mysteryshirtclub.com 124324 /tmp/msc.csv
 """
-import csv, re, subprocess, sys, time, urllib.parse, urllib.request, json
+import csv, json, os, re, subprocess, sys, time, urllib.parse, urllib.request
 
 AWINAFFID = "3013769"
 def curl_get(url, tries=3):
@@ -33,11 +33,33 @@ def curl_get(url, tries=3):
     return code, None
 
 
-def catalog(domain, collection, pause=1.5):
+CACHE_DIR = os.path.expanduser("~/.local/state/fc-feeds")
+
+
+def catalog(domain, collection, pause=1.5, cache_h=0):
     """Toda una colección por /collections/<c>/products.json, 250 productos por
     pedido (un .js por producto ya no pasa: Pro:Direct limita, oct-2026). None si
     alguna página falló o se llegó al tope de Shopify (página 100 = 25.000): un
-    catálogo a medias haría pasar por agotado lo que no se llegó a leer."""
+    catálogo a medias haría pasar por agotado lo que no se llegó a leer.
+
+    cache_h > 0 (2026-12-11): guarda la colección entera en CACHE_DIR y la
+    reutiliza si tiene menos de cache_h horas. Así prodirect_es_feed.py (04:00)
+    y refresh_offers.py (scan de las 06:07) bajan football-kits UNA vez por
+    noche entre los dos, y si la de las 04:00 falla la del scan lo reintenta."""
+    cache = os.path.join(CACHE_DIR, f"shopify_{domain}_{collection}.json")
+    if cache_h and os.path.exists(cache) and time.time() - os.path.getmtime(cache) < cache_h * 3600:
+        with open(cache) as f:
+            return json.load(f)
+    out = _catalog_pages(domain, collection, pause)
+    if out is not None and cache_h:
+        os.makedirs(CACHE_DIR, exist_ok=True)
+        with open(cache + ".tmp", "w") as f:
+            json.dump(out, f)
+        os.replace(cache + ".tmp", cache)
+    return out
+
+
+def _catalog_pages(domain, collection, pause):
     out = []
     for page in range(1, 101):
         code, body = curl_get(f"https://{domain}/collections/{collection}/products.json?limit=250&page={page}")

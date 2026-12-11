@@ -236,12 +236,14 @@ def main(only):
         age = time.time() - os.path.getmtime(p) if os.path.exists(p) else 0
         if age > 48 * 3600:
             print(f"STALE {name} {int(age // 86400)} días")
-    # Pro:Direct ES va por cron semanal (sáb botas, mié camisetas) y Cloudflare nos da 429:
-    # más de 9 días sin renovarse = otra semana perdida, mismo aviso.
-    for p in glob.glob(os.path.join(FEED_DIR, "PRODIRECT_ES*")):
+    # Pro:Direct: camisetas ES/UK por cron DIARIO desde 2026-12-11 (aviso a los 2
+    # días); botas por cron semanal del sábado (aviso a los 9). Cloudflare a veces da 429.
+    for p in glob.glob(os.path.join(FEED_DIR, "PRODIRECT_*")):
+        if p.endswith(".tmp"):
+            continue
         age = time.time() - os.path.getmtime(p)
-        if age > 9 * 86400:
-            print(f"STALE {os.path.basename(p)} {int(age // 86400)} días (crontab semanal; motivo en scripts/prodirect_es*.log)")
+        if age > (9 if "BOOTS" in p else 2) * 86400:
+            print(f"STALE {os.path.basename(p)} {int(age // 86400)} días (motivo en scripts/prodirect_*.log)")
     return 0
 
 
