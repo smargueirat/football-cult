@@ -51,6 +51,7 @@ resume support does -- safe to call this repeatedly against the same
 out_dir within one day if a run gets interrupted.
 """
 import json, os, re, sys
+from datetime import datetime, timedelta, timezone
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extract import TEAM_PATTERNS
@@ -125,8 +126,22 @@ def drop_excluded(picks):
     }
 
 
-def mine_batch(out_dir, batch_size=DEFAULT_BATCH_SIZE, marketplace_id="EBAY_US"):
+def quota_window():
+    """Día de cuota de la Browse API: se reinicia a las 08:00 UTC (visto en
+    rate_limit/), así que el scan de las 05:07 UTC gasta la ventana que empezó
+    el día anterior a las 08:00."""
+    return (datetime.now(timezone.utc) - timedelta(hours=8)).date().isoformat()
+
+
+def mine_batch(out_dir, batch_size=DEFAULT_BATCH_SIZE, marketplace_id="EBAY_US", force=False):
     state = load_state(marketplace_id)
+    # Una sola pasada por ventana de cuota (2026-12-11). La segunda pasada del
+    # 09-12 por la tarde dejó al scan del 10-12 sin cuota en los 6 mercados.
+    window = quota_window()  # al arrancar: una corrida que cruza las 08:00 UTC no marca la ventana siguiente
+    if state.get("quota_window") == window and not force:
+        print(f"[{marketplace_id}] ya minado en la ventana de cuota {window} -- "
+              f"se salta para no dejar sin cuota al próximo scan (--force para forzar)")
+        return
     current_only = marketplace_id == "EBAY_GB"
     all_teams = list(TEAM_PATTERNS.keys())
     if current_only:
@@ -212,6 +227,8 @@ def mine_batch(out_dir, batch_size=DEFAULT_BATCH_SIZE, marketplace_id="EBAY_US")
             break
 
     state["done_teams"] = sorted(done | set(newly_done))
+    if newly_done:
+        state["quota_window"] = window
     save_state(state, marketplace_id)
     print(f"\n[{marketplace_id}] Done. current={len(picks['current'])} kids={len(picks['kids'])} "
           f"retro={len(picks['retro'])} -- {len(newly_done)} teams newly completed this run, "
@@ -222,4 +239,4 @@ if __name__ == "__main__":
     out_dir = sys.argv[1]
     batch_size = int(sys.argv[2]) if len(sys.argv) > 2 else DEFAULT_BATCH_SIZE
     marketplace_id = sys.argv[3] if len(sys.argv) > 3 else "EBAY_US"
-    mine_batch(out_dir, batch_size, marketplace_id)
+    mine_batch(out_dir, batch_size, marketplace_id, force="--force" in sys.argv)

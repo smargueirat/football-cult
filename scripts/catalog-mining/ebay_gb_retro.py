@@ -22,8 +22,8 @@ mercados, así que trabaja por tandas con un cursor persistente, igual que
 ebay_mine_cycle.py, y se corta sola si eBay empieza a devolver 429.
 
 Uso:
-    python3 ebay_gb_retro.py [tanda]            # busca y deja los picks en el estado
-    python3 ebay_gb_retro.py [tanda] --apply    # además los inserta en products.ts
+    python3 ebay_gb_retro.py [tanda]            # busca y solo informa
+    python3 ebay_gb_retro.py [tanda] --apply    # además inserta los picks de ESTA corrida
 """
 import json, os, re, sys, time
 
@@ -217,11 +217,22 @@ def esc(s):
     return (s or "").replace("\\", "\\\\").replace('"', '\\"')
 
 
+ITM_RE = re.compile(r"/itm/(?:[^/\s\"]*/)?(\d{9,})")
+
+
 def apply(picks):
     """Inserta cada pick en SU ficha, por id. Por id y no por equipo|tipo:
     en retro decenas de fichas comparten equipo y tipo "retro", así que
-    refresh.py las marcaría ambiguas y no tocaría ninguna."""
+    refresh.py las marcaría ambiguas y no tocaría ninguna.
+
+    Solo recibe los picks de ESTA corrida (2026-12-11). Antes recibía el
+    caché acumulado de todas las corridas y lo reinsertaba entero cada noche:
+    el 10-12, con "sin revisar: 0", reescribió 91 líneas ya existentes, y en
+    octubre-diciembre casi todas las noches 55-90 "insertadas" eran el mismo
+    /itm/ ya cargado como eBay ES/US/IT. Además se salta cualquier /itm/ que
+    ya esté en products.ts bajo CUALQUIER tienda eBay: el id es global."""
     content = open(PRODUCTS_TS, encoding="utf-8").read()
+    on_file = set(ITM_RE.findall(content))
     head, blocks, tail = split_blocks(content)
     done = 0
     for i, b in enumerate(blocks):
@@ -234,7 +245,8 @@ def apply(picks):
         # antes de que lo bloquearan volvía a insertarse en cada corrida, para
         # siempre (22 reaparecidos el 2026-10-05, todos WRONG_KIT/NOT_JERSEY de
         # pasadas anteriores). Revisar acá hace la lista negra retroactiva.
-        if is_manually_excluded(d["link"]):
+        m_itm = ITM_RE.search(d["link"])
+        if is_manually_excluded(d["link"]) or (m_itm and m_itm.group(1) in on_file):
             continue
         sizes = ", ".join(f'"{s}"' for s in d["sizes"])
         line = (
@@ -251,8 +263,10 @@ def apply(picks):
 
 
 def main(batch, do_apply):
-    state = json.load(open(STATE)) if os.path.exists(STATE) else {"checked": [], "picks": {}}
-    checked = set(state["checked"])
+    state = json.load(open(STATE)) if os.path.exists(STATE) else {}
+    state.pop("picks", None)  # el caché viejo de picks reinsertaba líneas cada noche
+    checked = set(state.get("checked", []))
+    picks = {}
     content = open(PRODUCTS_TS, encoding="utf-8").read()
     todo = [t for t in retro_targets(content) if t["id"] not in checked]
     print(f"fichas retro con una sola tienda sin revisar: {len(todo)}", flush=True)
@@ -270,7 +284,7 @@ def main(batch, do_apply):
                 print("eBay devolvió 429: se corta la tanda para no gastar la cuota de mañana", flush=True)
                 break
             if pick:
-                state["picks"][t["id"]] = pick
+                picks[t["id"]] = pick
                 found += 1
         checked.add(t["id"])
         if n % 50 == 0:
@@ -283,7 +297,7 @@ def main(batch, do_apply):
     print(f"tanda: {found} fichas con el mismo modelo en eBay UK", flush=True)
 
     if do_apply:
-        n = apply(state["picks"])
+        n = apply(picks)
         print(f"insertadas en products.ts: {n}", flush=True)
 
 
