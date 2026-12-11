@@ -34,6 +34,14 @@
 // 4% a sitios de cupones). Como casi todo lo que mostramos de ellos está
 // rebajado, 5% es el número que corresponde.
 //
+// RE-LEÍDO EL 2026-12-11 (mismo lugar, 12 programas ES unidos):
+//   adidas ES 4,68% EUR 0,24 | FansJerseyHub 8,24% USD 0,35 | DAZN 1,60% EUR 0,14
+//   BSTN ES 1,79% EUR 0,10 | Forum Sport 2,89% EUR 0,08 | Gigsberg 0,45% EUR 0,08
+//   Movistar 1,43% EUR 0,06 | Foot-Store ES 1,15% EUR 0,04 (era 0,08)
+//   Sport is good 0,44% EUR 0,02 | Decimas 1,05% EUR 0,02 | Deporte Outlet 0,46% EUR 0,01
+// Cambios: Foot-Store 5->4 % (su EPC se partió a la mitad), Sport is Good
+// 3->2 % (ahora empata con Decimas), Forum Sport 4->5 % (dobla a Foot-Store).
+//
 // OJO con el EPC: es el promedio de la red, no el nuestro. Nuestro
 // tráfico puede convertir distinto. Sirve para ordenar, que es para lo
 // que se usa.
@@ -65,12 +73,12 @@ const RATES: Record<string, number> = {
   // Awin, tiendas de fútbol especializadas.
   // Medido: EPC EUR 0,08. Las dos tiendas son el mismo minorista en dos
   // países, así que comparten tarifa.
-  FootStoreES: 0.05,
-  FootStoreFR: 0.05,
+  FootStoreES: 0.04,
+  FootStoreFR: 0.04,
   // Medido: EPC EUR 0,03 y 0,74% de conversión -- de los más flojos.
   // Estaba en 0.06.
-  SportIsGoodES: 0.03,
-  SportIsGoodFR: 0.03,
+  SportIsGoodES: 0.02,
+  SportIsGoodFR: 0.02,
   PlanetFoot: 0.06,
   // Medido: EPC EUR 0,01 y 0,51% de conversión, lo más bajo de toda
   // nuestra lista. Estaba en 0.06, que era una sobreestimación grande.
@@ -99,7 +107,7 @@ const RATES: Record<string, number> = {
   GigasportFR: 0.05,
   FutbolEmotion: 0.04,
   "Futbol Emotion": 0.04,
-  ForumSport: 0.04,
+  ForumSport: 0.05,
   "Futbol Factory": 0.05,
   ClovisCalcadosBR: 0.05,
   // Awin aid 121508, aprobado 2026-10-04: 8,23% publicado.
