@@ -52,6 +52,10 @@ export interface ExtraUi {
   ticketByTeam: string;
   ticketsAll: string;
   ticketsOf: (team: string) => string;
+  /** Bloque de próximos partidos en fichas y hubs (D4, 2026-12-11). */
+  nextMatches: (team: string) => string;
+  leagueMatches: (league: string) => string;
+  allMatches: (n: number) => string;
   explore: string;
 }
 
@@ -89,6 +93,9 @@ export const EXTRA: Record<HubLocale, ExtraUi> = {
     ticketByTeam: "Entradas por equipo",
     ticketsAll: "Todas las entradas",
     ticketsOf: (team) => `Entradas ${team}`,
+    nextMatches: (team) => `Entradas para los próximos partidos de ${team}`,
+    leagueMatches: (league) => `Próximos partidos de ${league} con entradas`,
+    allMatches: (n) => `Ver los ${n} partidos con entradas`,
     explore: "Explorar",
   },
   en: {
@@ -127,6 +134,9 @@ export const EXTRA: Record<HubLocale, ExtraUi> = {
     ticketByTeam: "Tickets by team",
     ticketsAll: "All tickets",
     ticketsOf: (team) => `${team} tickets`,
+    nextMatches: (team) => `Tickets for ${team}'s next matches`,
+    leagueMatches: (league) => `Upcoming ${league} matches with tickets`,
+    allMatches: (n) => `See all ${n} matches with tickets`,
     explore: "Explore",
   },
   pt: {
@@ -162,6 +172,9 @@ export const EXTRA: Record<HubLocale, ExtraUi> = {
     ticketByTeam: "Ingressos por time",
     ticketsAll: "Todos os ingressos",
     ticketsOf: (team) => `Ingressos ${team}`,
+    nextMatches: (team) => `Ingressos para os próximos jogos de ${team}`,
+    leagueMatches: (league) => `Próximos jogos de ${league} com ingressos`,
+    allMatches: (n) => `Ver os ${n} jogos com ingressos`,
     explore: "Explorar",
   },
   fr: {
@@ -197,6 +210,9 @@ export const EXTRA: Record<HubLocale, ExtraUi> = {
     ticketByTeam: "Billets par équipe",
     ticketsAll: "Tous les billets",
     ticketsOf: (team) => `Billets ${team}`,
+    nextMatches: (team) => `Billets pour les prochains matchs de ${team}`,
+    leagueMatches: (league) => `Prochains matchs de ${league} avec billets`,
+    allMatches: (n) => `Voir les ${n} matchs avec billets`,
     explore: "Explorer",
   },
   it: {
@@ -232,6 +248,9 @@ export const EXTRA: Record<HubLocale, ExtraUi> = {
     ticketByTeam: "Biglietti per squadra",
     ticketsAll: "Tutti i biglietti",
     ticketsOf: (team) => `Biglietti ${team}`,
+    nextMatches: (team) => `Biglietti per le prossime partite di ${team}`,
+    leagueMatches: (league) => `Prossime partite di ${league} con biglietti`,
+    allMatches: (n) => `Vedi tutte le ${n} partite con biglietti`,
     explore: "Esplora",
   },
 };

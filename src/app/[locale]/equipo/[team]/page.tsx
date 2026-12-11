@@ -9,13 +9,13 @@ import { leagueName, leagueOfTeam } from "@/data/teamMeta";
 import { SEASON_UI } from "@/lib/seasonStrings";
 import { seasonList, seasonSlug } from "@/lib/seasonHubs";
 import { formatOfferMoney } from "@/lib/offerMoney";
-import { Crumbs, HubHeader, JerseyGrid, JsonLd, Section, TeamLinks } from "@/components/hubs/HubParts";
+import { Crumbs, HubHeader, JerseyGrid, JsonLd, NextMatches, Section, TeamLinks } from "@/components/hubs/HubParts";
 import HubFaq from "@/components/hubs/HubFaq";
 import { hubFacts } from "@/lib/hubFaq";
 import { botDeepLink } from "@/lib/telegramBot";
 import { classicTeamFacets, retroTeamFacets } from "@/lib/extraHubs";
 import { CLASSIC } from "@/lib/classicStrings";
-import { ticketTeamSlugForKey } from "@/lib/ticketHubs";
+import { matchLinks, ticketTeamItems, ticketTeamSlugForKey, upcomingTeamTickets } from "@/lib/ticketHubs";
 import { EXTRA } from "@/lib/extraHubStrings";
 import { teamCategory } from "@/lib/productMeta";
 import type { TeamKey } from "@/data/products";
@@ -141,6 +141,12 @@ export default async function TeamHub({ params }: P) {
           )}
         </p>
       )}
+      <NextMatches
+        locale={locale}
+        title={EXTRA[locale].nextMatches(name)}
+        items={matchLinks(upcomingTeamTickets(new Set([team]), 6), locale)}
+        all={ticketSlug ? { href: `/${locale}/tickets/equipo/${ticketSlug}`, label: EXTRA[locale].allMatches(ticketTeamItems(ticketSlug).length) } : undefined}
+      />
       {seasons.map(({ season, list }) => (
         <section key={season} id={`s-${seasonSlug(season)}`} className="mb-10 scroll-mt-24">
           <h2 className="font-vintage mb-4 text-xl text-[#1B3B2B] sm:text-2xl">

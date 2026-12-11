@@ -13,6 +13,7 @@ import { mainPhoto } from "@/lib/officialStores";
 import { countDistinctRetailers } from "@/lib/retailerFamily";
 import SeasonalBanner from "@/components/SeasonalBanner";
 import { todayIso } from "@/lib/seasonal";
+import { shortDate } from "@/lib/newStrings";
 // Piezas de servidor de las páginas hub: HTML puro con <a> reales para
 // que Google siga los enlaces sin ejecutar JavaScript.
 
@@ -164,6 +165,45 @@ export function LinkChips({ items, locale, countLabel }: { items: TeamLink[]; lo
         </li>
       ))}
     </ul>
+  );
+}
+
+export interface MatchLink {
+  href: string;
+  event: string;
+  date: string; // "YYYY-MM-DD"
+  price: string;
+}
+
+/** Próximos partidos con entradas (D4, 2026-12-11): fichas y hubs de
+ *  equipo/liga. Filas con el mismo aspecto que TeamLinks; nada si no hay partidos. */
+export function NextMatches({ title, items, all, locale }: { title: string; items: MatchLink[]; all?: { href: string; label: string }; locale: HubLocale }) {
+  if (!items.length) return null;
+  return (
+    <Section title={title}>
+      <ul className="grid grid-cols-1 gap-2 sm:grid-cols-2 lg:grid-cols-3">
+        {items.map((m) => (
+          <li key={m.href}>
+            <Link
+              href={m.href}
+              className="flex items-center justify-between gap-3 rounded-xl border border-[#C9A24B]/35 bg-[#fffdf8] px-4 py-3 text-sm text-[#1B3B2B] transition-colors hover:border-[#C9A24B] hover:bg-[#f6efdd]"
+            >
+              <span className="font-medium">{m.event}</span>
+              <span className="shrink-0 text-xs text-[#675c44]">
+                {shortDate(m.date, locale)} · {HUB[locale].from} {m.price}
+              </span>
+            </Link>
+          </li>
+        ))}
+      </ul>
+      {all && (
+        <p className="mt-3 text-sm">
+          <Link className="font-medium text-[#1B3B2B] underline decoration-[#C9A24B] underline-offset-2" href={all.href}>
+            {all.label} →
+          </Link>
+        </p>
+      )}
+    </Section>
   );
 }
 

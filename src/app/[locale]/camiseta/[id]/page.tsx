@@ -14,6 +14,9 @@ import { offerTotalInEUR } from "@/lib/offerMoney";
 import { OG_LOCALE, SITE_URL, aggregateOfferLd, itemPageLd, jerseyBrand, jerseyDescription, jerseyName, jerseyTitle, ldImage, ogImages } from "@/lib/seoMeta";
 import { jerseyRelated, jerseyTrail } from "@/lib/detailLinks";
 import { DetailCrumbs, RelatedLinks } from "@/components/DetailNav";
+import { NextMatches } from "@/components/hubs/HubParts";
+import { matchLinks, ticketTeamItems, ticketTeamSlugForKey, upcomingTeamTickets } from "@/lib/ticketHubs";
+import { EXTRA } from "@/lib/extraHubStrings";
 
 import { countDistinctRetailers } from "@/lib/retailerFamily";
 
@@ -200,6 +203,15 @@ export default async function JerseyDetailPage({
     )
     .slice(0, 10);
 
+  // Entradas del club (D4, 2026-12-11): Football TicketNet UK es la tienda que
+  // más clics recibe cada semana después de las de camisetas.
+  const teamName = teamNames[product.teamKey]?.[locale] ?? product.teamKey;
+  const matches = matchLinks(upcomingTeamTickets(new Set([product.teamKey]), 3), locale);
+  const ticketSlug = ticketTeamSlugForKey(product.teamKey);
+  const ticketsAll = ticketSlug
+    ? { href: `/${locale}/tickets/equipo/${ticketSlug}`, label: EXTRA[locale].allMatches(ticketTeamItems(ticketSlug).length) }
+    : undefined;
+
   return (
     <>
       <script
@@ -217,6 +229,11 @@ export default async function JerseyDetailPage({
         canonicalName={jerseyName(product, locale)}
         alternatives={jerseyAlternatives(sameTeamProducts, locale)}
       />
+      {matches.length > 0 && (
+        <div className="mx-auto w-full max-w-6xl px-3 pt-6 sm:px-6">
+          <NextMatches locale={locale} title={EXTRA[locale].nextMatches(teamName)} items={matches} all={ticketsAll} />
+        </div>
+      )}
       <JerseyFaq product={product} locale={locale} />
       <RelatedLinks related={jerseyRelated(product, locale)} />
     </>

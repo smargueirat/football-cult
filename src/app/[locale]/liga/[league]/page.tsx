@@ -8,7 +8,10 @@ import { cheapest, leagueTeams, statsOf, teamItems, teamName } from "@/lib/hubs"
 import { LEAGUES, leagueName } from "@/data/teamMeta";
 import { formatOfferMoney } from "@/lib/offerMoney";
 import DaznLayout from "@/components/hubs/DaznLayout";
-import { Crumbs, HubHeader, JerseyGrid, JsonLd, Section, TeamLinks } from "@/components/hubs/HubParts";
+import { Crumbs, HubHeader, JerseyGrid, JsonLd, NextMatches, Section, TeamLinks } from "@/components/hubs/HubParts";
+import { matchLinks, ticketCompetitionFacets, upcomingTeamTickets } from "@/lib/ticketHubs";
+import { retroTeamFacets } from "@/lib/extraHubs";
+import { EXTRA } from "@/lib/extraHubStrings";
 import HubFaq from "@/components/hubs/HubFaq";
 import { hubFacts } from "@/lib/hubFaq";
 
@@ -55,6 +58,18 @@ export default async function LeagueHub({ params }: P) {
       return { href: `/${locale}/equipo/${k}`, name: teamName(k, locale), count: items.length, price: money(statsOf(items).minOffer, locale) };
     })
     .sort((a, b) => a.name.localeCompare(b.name, locale));
+  const x = EXTRA[locale];
+  // Entradas (D4) y retro (D3) de los equipos de esta liga, 2026-12-11.
+  const matches = upcomingTeamTickets(new Set(d.teams), Infinity);
+  const compCount = new Map<string, number>();
+  for (const t of matches) compCount.set(t.competition, (compCount.get(t.competition) ?? 0) + 1);
+  const topComp = [...compCount].sort((a, b) => b[1] - a[1])[0]?.[0];
+  const comp = ticketCompetitionFacets().find((c) => c.name === topComp);
+  const leagueSet = new Set(d.teams);
+  const retroTeams = retroTeamFacets()
+    .filter((f) => leagueSet.has(f.team))
+    .map((f) => ({ href: `/${locale}/retro/${f.team}`, name: x.retroTeamH1(teamName(f.team, locale), false), count: f.count }))
+    .sort((a, b) => b.count - a.count);
 
   return (
     <div className="mx-auto w-full max-w-[1800px] px-4 py-6 sm:px-8">
@@ -91,6 +106,17 @@ export default async function LeagueHub({ params }: P) {
         <Section title={s.bestDeals}>
           <JerseyGrid items={cheapest(d.items, 12)} locale={locale} showTeam />
         </Section>
+        <NextMatches
+          locale={locale}
+          title={x.leagueMatches(name)}
+          items={matchLinks(matches.slice(0, 9), locale)}
+          all={comp ? { href: `/${locale}/tickets/competicion/${comp.slug}`, label: x.allMatches(comp.count) } : undefined}
+        />
+        {retroTeams.length > 0 && (
+          <Section title={x.retroByTeam}>
+            <TeamLinks items={retroTeams} locale={locale} />
+          </Section>
+        )}
         <HubFaq locale={locale} subject={name} facts={hubFacts(d.items)} />
       </DaznLayout>
     </div>

@@ -1,7 +1,10 @@
 import type { TeamKey } from "@/data/products";
 import { ticketProducts, type TicketProduct } from "@/data/tickets";
 import { teamNames } from "@/lib/productMeta";
-import { ticketOfferTotalInEUR, ticketSellers } from "@/lib/offerMoney";
+import { formatOfferMoney, ticketOfferTotalInEUR, ticketSellers } from "@/lib/offerMoney";
+import { todayIso } from "@/lib/seasonal";
+import type { HubLocale } from "@/data/teamMeta";
+import type { MatchLink } from "@/components/hubs/HubParts";
 
 // Hubs de entradas (2026-10-09): por equipo y por competición. Aparte de
 // extraHubs.ts a propósito: solo carga el catálogo de entradas, no el de
@@ -63,6 +66,25 @@ export const ticketCompetitionFacets = () => (compFacetCache ??= ticketFacets((t
 export const byDate = (a: TicketProduct, b: TicketProduct) => `${a.date}T${a.time}`.localeCompare(`${b.date}T${b.time}`);
 export const ticketTeamItems = (slug: string) => ticketProducts.filter((t) => ticketTeams(t.event).some((n) => slugify(n) === slug)).sort(byDate);
 export const ticketCompetitionItems = (slug: string) => ticketProducts.filter((t) => slugify(t.competition) === slug).sort(byDate);
+
+/** Partidos de hoy en adelante de estos equipos del catálogo, por fecha
+ *  (D4, 2026-12-11: bloque de entradas en fichas y hubs de equipo/liga). El
+ *  nocturno ya retira los pasados; el filtro de fecha cubre el día de por medio. */
+export function upcomingTeamTickets(keys: ReadonlySet<string>, n: number): TicketProduct[] {
+  const today = todayIso();
+  return ticketProducts
+    .filter((t) => t.date >= today && t.offers.length > 0 && ticketTeams(t.event).some((x) => keys.has(teamKeyForTicketName(x) ?? "")))
+    .sort(byDate)
+    .slice(0, n);
+}
+
+/** Partido -> fila del bloque: la oferta más barata (en EUR) en su propia moneda. */
+export function matchLinks(items: TicketProduct[], locale: HubLocale): MatchLink[] {
+  return items.map((t) => {
+    const o = t.offers.reduce((a, b) => (ticketOfferTotalInEUR(b) < ticketOfferTotalInEUR(a) ? b : a));
+    return { href: `/${locale}/tickets/${t.id}`, event: t.event, date: t.date, price: formatOfferMoney(o.price, o.currency, locale) };
+  });
+}
 
 export function ticketTeamSlugForKey(key: string): string | undefined {
   return ticketTeamFacets().find((f) => teamKeyForTicketName(f.name) === key)?.slug;
