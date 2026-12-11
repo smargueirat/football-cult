@@ -105,10 +105,11 @@ const RATES: Record<string, number> = {
   GigasportDE: 0.05,
   GigasportCH: 0.05,
   GigasportFR: 0.05,
-  FutbolEmotion: 0.04,
-  "Futbol Emotion": 0.04,
+  // TradeTracker, publicado en cada campaña (leído 2026-12-11): 3,5 % en las tres.
+  FutbolEmotion: 0.035,
+  "Futbol Emotion": 0.035,
   ForumSport: 0.05,
-  "Futbol Factory": 0.05,
+  "Futbol Factory": 0.035,
   ClovisCalcadosBR: 0.05,
   // Awin aid 121508, aprobado 2026-10-04: 8,23% publicado.
   "Reebok DE": 0.08,
@@ -136,7 +137,7 @@ const RATES: Record<string, number> = {
   SantosStore: 0.05,
   ComoFCShop: 0.05,
   InterStore: 0.05,
-  "Shop Real Betis": 0.05,
+  "Shop Real Betis": 0.035,
   CruzeiroStore: 0.05,
   LojaPST: 0.05,
   ShopTimao: 0.05,
