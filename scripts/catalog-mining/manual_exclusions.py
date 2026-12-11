@@ -242,6 +242,25 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/377598072764",  # 2026-11-19 removed: eBay ES current: player print / $31.95 template / outlier / not-same-type
     "/itm/366798483883",  # 2026-11-19 removed: eBay ES current: player print / $31.95 template / outlier / not-same-type
     # --- Daily pass 2026-11-16 ---
+    "psg-womens-home-soccer-jersey-2026-27",  # 2026-12-11 FansJerseyHub psg-home-women: AI-generated render (same model as the 11-16 set)
+    "tottenham-hotspur-womens-away-soccer-jersey-2026-27",  # 2026-12-11 FansJerseyHub tottenham-away-women: AI-generated render (same model as the 11-16 set)
+    "tottenham-hotspur-womens-home-soccer-jersey-2026-27",  # 2026-12-11 FansJerseyHub tottenham-home-women: AI-generated render (same model as the 11-16 set)
+    "womens-los-blancos-third-away-soccer-jersey-2026-27",  # 2026-12-11 FansJerseyHub realmadrid-third-women: AI-generated render (same model as the 11-16 set)
+    "womens-ac-milan-home-soccer-jersey-2026-27",  # 2026-12-11 FansJerseyHub acmilan-home-202627-women: AI-generated render (same model as the 11-16 set)
+    "womens-los-blancos-away-soccer-jersey-2026-27",  # 2026-12-11 FansJerseyHub realmadrid-away-women: AI-generated render (same model as the 11-16 set)
+    "womens-los-blancos-home-soccer-jersey-2026-27",  # 2026-12-11 FansJerseyHub realmadrid-home-202627-women: AI-generated render (same model as the 11-16 set)
+    "tigres-uanl-womens-home-soccer-jersey-2026-27",  # 2026-12-11 FansJerseyHub tigresuanl-home-women: AI-generated render (same model as the 11-16 set)
+    "club-america-womens-away-soccer-jersey-2026-27",  # 2026-12-11 FansJerseyHub clubamerica-away-women: AI-generated render (same model as the 11-16 set)
+    "womens-sporting-cp-home-soccer-jersey-2026-27",  # 2026-12-11 FansJerseyHub women sportingcp|home: AI-generated render (same model as the 11-16 set)
+    "manchester-city-womens-away-soccer-jersey-2026-27-black",  # 2026-12-11 FansJerseyHub women mancity|away: AI-generated render (same model as the 11-16 set)
+    "womens-germany-third-away-soccer-jersey-2026-27",  # 2026-12-11 FansJerseyHub women alemania|third: AI-generated render (same model as the 11-16 set)
+    "womens-inter-milan-away-soccer-jersey-2026-27",  # 2026-12-11 FansJerseyHub women intermilan|away: AI-generated render (same model as the 11-16 set)
+    "liverpool-womens-third-away-soccer-jersey-2026-27",  # 2026-12-11 FansJerseyHub women liverpool|third: AI-generated render (same model as the 11-16 set)
+    "jd7410",  # 2026-12-11 FootStore/SIG ES "Camiseta corta Domicilio Paris FC 2025/26" = SHORTS (FootStore ES "corta" = short)
+    "kf6888",  # 2026-12-11 FootStore/SIG ES "Camiseta corta Domicilio Paris FC 2026/27" = SHORTS
+    "kc2288",  # 2026-12-11 FootStore ES "Camiseta corta Domicilio Juventus 2026/27" = SHORTS
+    "278198516068",  # 2026-12-11 eBay GB retro: Man City 12/13 leisure polo, not the shirt
+    "406661420321",  # 2026-12-11 eBay GB retro: Italy 2014 away LONG SLEEVE
     "womens-atletico-madrid-home-soccer-jersey-2026-27",  # 2026-11-20 FansJerseyHub women atleticomadrid|home: AI-generated render
     "chivas-womens-third-away-soccer-jersey-2026-27",  # 2026-11-16 FansJerseyHub women chivas|third: AI-generated render
     "womens-monterrey-home-soccer-jersey-2026-27",  # 2026-11-16 FansJerseyHub women monterrey|home: AI-generated render
