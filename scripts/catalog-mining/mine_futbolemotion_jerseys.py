@@ -48,7 +48,12 @@ MPNS = os.path.join(HERE, "..", "..", "src", "data", "offerMpns.json")
 META = os.path.join(HERE, "..", "..", "src", "lib", "productMeta.ts")
 EXTRA_EXCLUDE = re.compile(
     r"sin manga|tirantes|sleeveless|kombat|edici[oó]n (especial|limitada)|special edition|aniversario|"
-    r"fanswear|\btravel\b|warm ?up|\bcuarta\b|\bfourth\b|\bretro\b|\d0[´'’]?s\b|\+|\s[xX]\s+\w", re.I)
+    r"fanswear|\btravel\b|warm ?up|\bcuarta\b|\bfourth\b|\bretro\b|\d0[´'’]?s\b|\+|\s[xX]\s+(?!kobe\b)\w", re.I)
+# "x Kobe" NO es colaboración aparte: es la segunda oficial del Barça 25/26 y 26/27
+# (Pro:Direct la titula "Kobe Bryant x FC Barcelona Away"), 2026-12-11.
+# Las demás prendas "x Kobe" (training, pre-match, portero, niño) siguen fuera: su clase
+# sale mal ("Segunda Equipación" gana a "Training") y las de niño caen en la ficha genérica.
+KOBE_SKIP = re.compile(r"(?=.*\bkobe\b)(?=.*(training|pre-?match|portero|ni[ñn]o|\bjr\b))", re.I)
 # Lo que puede ir después de la temporada sin que sea otra prenda (dorsal, parche).
 TAIL_OK = re.compile(r"^(?:\s|ni[ñn][oa]s?|jr|junior|juvenil|kids?|mujer|women|m/l|authentic|portero)*$", re.I)
 PRE_OK = re.compile(r"^(?:\s|authentic|porteros?|pre-?match|training|fc|cf|club|sd|cd|ud|ac|as|ca|rc|rcd|vfl|sl|slb|uc|us|olympique|glasgow|borussia|stade|sociedad|deportiva)*$", re.I)
@@ -158,7 +163,7 @@ def classify(rows, teams, types, known_teams):
     kids = bool(KIDS_SIGNAL_RE.search(name)) or bool(sizes) and all("-" in s for s in sizes)
     women = not kids and (bool(WOMEN_SIGNAL_RE.search(name)) or (r0.get("gender") or "") == "female")
     age = "kids" if kids else "women" if women else None
-    if (KIDS_EXCLUDE_RE if kids else WOMEN_EXCLUDE_RE if women else EXCLUDE_RE).search(name) or EXTRA_EXCLUDE.search(name) \
+    if (KIDS_EXCLUDE_RE if kids else WOMEN_EXCLUDE_RE if women else EXCLUDE_RE).search(name) or EXTRA_EXCLUDE.search(name) or KOBE_SKIP.search(name) \
             or re.search(r"sin mangas|sleeveless", slug) \
             or re.search(r"/comprar/pantalon", tt_key(r0.get("productURL"))):  # pantalón en "Camisetas oficiales" (Málaga training niño, 10-17)
         return None, "excluida"
