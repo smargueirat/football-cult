@@ -10,6 +10,18 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-12: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "vflbochum-retro-202425-home": "vflbochum-home-202526",
+  "cadiz-home-202526": "cadiz-home-202627",
+  "lyon-prematch-202526": "lyon-prematch-202627",
+  "huddersfield-retro-202425-third": "huddersfield-retro-202223-third",
+  "romania-retro-201820-home": "romania-retro-201516-home",
+  "intermilan-retro-1995-home": "intermilan-retro-1996-home",
+  "independiente-home-2025": "independiente-retro-2024-home",
+  "hannover96-retro-202425-home": "hannover96-home-202526",
+  "sevilla-retro-2008-home": "sevilla-retro-200405-home",
+  "brighton-home-202526": "brighton-home-202627",
   // 2026-12-12: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
   "liverpool-retro-1993-home": "liverpool-retro-199293-home",
@@ -802,7 +814,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "iran-retro-1998-away": "iran-retro-201011-away",
   "barcelona-retro-199697-home": "barcelona-retro-199597-home",
   "tailandia-retro-1984-home": "tailandia-retro-2010-home",
-  "romania-retro-1994-home": "romania-retro-201820-home",
+  "romania-retro-1994-home": "romania-retro-201516-home",
   "holsteinkiel-retro-202223-away": "holsteinkiel-retro-202425-away",
   "barcelona-retro-198082-home": "barcelona-retro-199316-home",
   "celtic-retro-1980-home": "celtic-retro-1995-home",
@@ -1286,7 +1298,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "pumasunam-away-202627": "pumasunam-retro-202425-away",
   // 2026-10-21: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
-  "romania-retro-2018-home": "romania-retro-201820-home",
+  "romania-retro-2018-home": "romania-retro-201516-home",
   // 2026-10-20: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
   "chequia-retro-2018-home": "chequia-retro-201819-home",
