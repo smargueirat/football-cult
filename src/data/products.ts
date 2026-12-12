@@ -92645,17 +92645,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay FR", price: 237.5, shipping: 12.02, currency: "EUR", url: "https://www.ebay.fr/itm/960289398401?_skw=Liverpool+maillot+domicile&hash=itemdf95b55e81%3Ag%3AC6oAAOSwIn5mensi&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "LIVERPOOL ENGLAND 1992 1993 MAILLOT DOMICILE ADIDAS TAILLE L ADULTE", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/C6oAAOSwIn5mensi/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "liverpool-retro-1993-home",
-    teamKey: "liverpool",
-    season: "1993",
-    typeKey: "retro",
-    colorHex: "#C8102E",
-    colorHexSecondary: "#F6EB61",
-    jerseyPattern: "solid",
-    offers: [
       { store: "eBay FR", price: 266.39, shipping: 11.87, currency: "EUR", url: "https://www.ebay.fr/itm/960289369709?_skw=Liverpool+maillot+domicile&hash=itemdf95b4ee6d%3Ag%3AczIAAeSwQeBrGLtq&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lTyroF1Jk7YHdY4gFK4uuRoSac20Nkq3fzUpPzXJklCQxx8iuNoKU4tT2qWbg%2B12XWf7hP%2Bw5wNTvN12d8MfczezJOqoB9PwOeKN8074sUEyvjgBoIMkYl82wJHQSxe6FuRiWYpqzXQa8WsLoPiw9UkFLI7J8IvrAFT1Rs4zAS%2FOEJkBJWS1KixlCuCD28ycpTPE3GNz7l3FrVfkPNCUm9o%2BE%2BnEeiNsceWUxnN0IhxoFrI7HbuHFE9opOm5ytRluKBw0Ec2BDTCvvOYLtH%2FUTt%2FyRL9OdbSKzBfPpg0GNiYEdK2Xgu%2BbUP%2FmSP1XO4wc%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "LIVERPOOL 1993 1995 MAILLOT DE FOOTBALL DOMICILE ADIDAS TAILLE L ADULTE", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/czIAAeSwQeBrGLtq/s-l1600.jpg" },
     ],
   },
