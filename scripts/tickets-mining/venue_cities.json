@@ -376,6 +376,7 @@
   "desc": "football stadium in Falkirk, Scotland, UK",
   "qid": "Q1027157"
  },
+ "Farum Park": null,
  "Fir Park Stadium": {
   "city": "North Lanarkshire",
   "desc": "football stadium in North Lanarkshire, Scotland, UK",
@@ -615,6 +616,7 @@
   "desc": "football stadium in Girona, Spain",
   "qid": "Q2097709"
  },
+ "Municipal Adolfo Suarez": null,
  "National Arena": {
   "city": "Bucharest",
   "desc": "football stadium in Bucharest, Romania",
@@ -1072,6 +1074,11 @@
   "city": "Oslo",
   "desc": "sports ground in Oslo, Norway",
   "qid": "Q680291"
+ },
+ "Valley Parade": {
+  "city": "Bradford",
+  "desc": "Football stadium in Bradford, home to Bradford City A.F.C.",
+  "qid": "Q969279"
  },
  "Vasil Levski National Stadium": {
   "city": "Sofia",

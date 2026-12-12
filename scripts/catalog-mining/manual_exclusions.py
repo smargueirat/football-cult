@@ -12,6 +12,115 @@ change between mining runs.
 """
 
 MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
+    "/itm/820395915434",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/377559081948",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/920116070816",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/398397714678",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/800981103788",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/820413354625",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/158169219860",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/366664636804",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/407411486685",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/298722747044",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/860062428596",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/820413321729",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/366712662823",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/366817468777",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/366631620480",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/158330826990",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/198836024828",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/398363517875",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/800755662146",  # 2026-12-12 eBay FR kids-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/257652958824",  # 2026-12-12 eBay FR kids-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/206619553219",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/840122465632",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/960289375375",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/960179516096",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/407284483449",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/920239407872",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/198733547333",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/355111437906",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/840079663680",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/318484231418",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/880172807340",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/860221894964",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/366870198827",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/366807065673",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/137714232084",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/880079030136",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/960289398074",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/960176093675",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/127400090807",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/800231630381",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/920239502013",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/327338237295",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/800324004006",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/287586241117",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/206542128279",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/398425135031",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/358916840376",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/820278773970",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/800321707263",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/206623924738",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/960246862379",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/318904402778",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/397853277562",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/820003645274",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/206700731841",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/801009749740",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/128160080814",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/800728522435",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/206698192214",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/206542073311",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/880157299546",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/336861192147",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/188861786089",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/960126600726",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/227498016501",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/940150500823",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/206542347299",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/920131513786",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/900114623745",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/336793682949",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/387645502588",  # 2026-12-12 eBay FR retro-merge: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/366638436986",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/960109841406",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/960126599058",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/168914483324",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/960126606100",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/820278765110",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/168914481215",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/960289754464",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/960289385852",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/940158223353",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/860131136747",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/800728306465",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/237128661269",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/227286824223",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/237165826328",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/168914466975",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/237242273388",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/168914488011",  # 2026-12-12 eBay FR retro-new: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
+    "/itm/267868379943",  # 2026-12-12 eBay cur-add: design mismatch vs ficha, outlier price, player print, reproduction or bag-only photo
+    "/itm/257892379359",  # 2026-12-12 eBay cur-add: design mismatch vs ficha, outlier price, player print, reproduction or bag-only photo
+    "/itm/840185761271",  # 2026-12-12 eBay cur-new: design mismatch vs ficha, outlier price, player print, reproduction or bag-only photo
+    "/itm/227623394385",  # 2026-12-12 eBay kids-add: design mismatch vs ficha, outlier price, player print, reproduction or bag-only photo
+    "/itm/920220357816",  # 2026-12-12 eBay retro-merge: design mismatch vs ficha, outlier price, player print, reproduction or bag-only photo
+    "/itm/267858077512",  # 2026-12-12 eBay retro-new: design mismatch vs ficha, outlier price, player print, reproduction or bag-only photo
+    "/itm/128211732148",  # 2026-12-12 eBay retro-new: design mismatch vs ficha, outlier price, player print, reproduction or bag-only photo
+    "/itm/307304118808",  # 2026-12-12 eBay retro-new: design mismatch vs ficha, outlier price, player print, reproduction or bag-only photo
+    "/itm/128144964983",  # 2026-12-12 eBay ES retro-merge: player print / mislabelled type (white home sold as 97-99 away)
+    "/itm/128218825459",  # 2026-12-12 eBay ES retro-new: player print / mislabelled type (white home sold as 97-99 away)
+    "/itm/389826514598",  # 2026-12-12 eBay IT cur-add: design/team mismatch, outlier price, low-price reproduction or bag-only photo
+    "/itm/900051858159",  # 2026-12-12 eBay IT cur-add: design/team mismatch, outlier price, low-price reproduction or bag-only photo
+    "/itm/960269648760",  # 2026-12-12 eBay IT cur-add: design/team mismatch, outlier price, low-price reproduction or bag-only photo
+    "/itm/366777350652",  # 2026-12-12 eBay IT cur-new: design/team mismatch, outlier price, low-price reproduction or bag-only photo
+    "/itm/358873603582",  # 2026-12-12 eBay IT cur-conflict: design/team mismatch, outlier price, low-price reproduction or bag-only photo
+    "/itm/900160378732",  # 2026-12-12 eBay IT retro-merge: design/team mismatch, outlier price, low-price reproduction or bag-only photo
+    "/itm/287708719938",  # 2026-12-12 eBay IT retro-new: design/team mismatch, outlier price, low-price reproduction or bag-only photo
+    "/itm/198712568894",  # 2026-12-12 eBay IT retro-new: design/team mismatch, outlier price, low-price reproduction or bag-only photo
+    "/itm/137904082551",  # 2026-12-12 eBay IT retro-new: design/team mismatch, outlier price, low-price reproduction or bag-only photo
+    "/itm/307304133080",  # 2026-12-12 eBay IT retro-new: design/team mismatch, outlier price, low-price reproduction or bag-only photo
     "/itm/323669309812",  # 2026-12-10 eBay ES retro: Netherlands 18/19 'home' is the light-blue away (893881-483)
     "/itm/287603243991",  # 2026-12-10 eBay ES current: player print / long sleeve / template seller / outlier price
     "/itm/176596898392",  # 2026-12-10 eBay ES current: player print / long sleeve / template seller / outlier price
