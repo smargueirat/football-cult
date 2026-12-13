@@ -10,6 +10,18 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-13: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "brighton-away-202627": "brighton-away-202526",
+  "deportivo-retro-202425-third": "deportivo-third-202526",
+  "perugia-retro-2017-away": "perugia-retro-201011-away",
+  "athleticbilbao-goalkeeper-away-202526": "athleticbilbao-goalkeeper-202526",
+  "parmacalcio-retro-202324-away": "parmacalcio-retro-202425-away",
+  "estadosunidos-retro-202425-away": "estadosunidos-retro-2024-away",
+  "roma-retro-2018-home": "roma-retro-201819-home",
+  "ucrania-retro-202425-home": "ucrania-home-2026",
+  "arsenal-prematch-kids": "arsenal-prematch-202627-kids",
+  "nycfc-retro-202324-home": "nycfc-home-202526",
   // 2026-12-12: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "vflbochum-retro-202425-home": "vflbochum-home-202526",
@@ -1306,7 +1318,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "sassuolo-retro-2021-away": "sassuolo-retro-202122-away",
   "sassuolo-retro-2017-home": "sassuolo-retro-201718-home",
   "hellasverona-retro-2016-home": "hellasverona-retro-201617-home",
-  "parmacalcio-retro-2023-away": "parmacalcio-retro-202324-away",
+  "parmacalcio-retro-2023-away": "parmacalcio-retro-202425-away",
   "schalke04-retro-2022-away": "schalke04-retro-202223-away",
   "schalke04-retro-2022-third": "schalke04-retro-202223-third",
   // 2026-10-19: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
