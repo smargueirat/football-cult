@@ -16,7 +16,7 @@ export interface HubItem {
   eur: number;
 }
 
-const TYPE_ORDER: TypeKey[] = ["home", "away", "third", "goalkeeper", "training", "prematch", "retro"];
+const TYPE_ORDER: TypeKey[] = ["home", "away", "third", "fourth", "goalkeeper", "training", "prematch", "retro"];
 
 let cache: Map<string, HubItem[]> | null = null;
 

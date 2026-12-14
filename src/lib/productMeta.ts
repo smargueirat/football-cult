@@ -655,6 +655,7 @@ export const typeNames: Record<TypeKey, Record<Locale, string>> = {
   home: { es: "Primera equipación", en: "Home", pt: "Titular", fr: "Domicile", it: "Casa" },
   away: { es: "Segunda equipación", en: "Away", pt: "Reserva", fr: "Extérieur", it: "Trasferta" },
   third: { es: "Tercera equipación", en: "Third", pt: "Terceira", fr: "Troisième", it: "Terza" },
+  fourth: { es: "Cuarta equipación", en: "Fourth", pt: "Quarta", fr: "Quatrième", it: "Quarta" },
   goalkeeper: { es: "Portero", en: "Goalkeeper", pt: "Goleiro", fr: "Gardien", it: "Portiere" },
   training: { es: "Entrenamiento", en: "Training", pt: "Treino", fr: "Entraînement", it: "Allenamento" },
   prematch: { es: "Prepartido", en: "Pre-Match", pt: "Pré-Jogo", fr: "Avant-Match", it: "Pre-Partita" },
@@ -683,7 +684,7 @@ export const typeNames: Record<TypeKey, Record<Locale, string>> = {
 // reemplazarla: sin ella, "bayern-retro-202425-training" pasaría a
 // llamarse igual que el "bayern-training-*" real de esa temporada, o
 // sea cambiaríamos un duplicado por otro.
-const RETRO_KIT = /-(home|away|third|goalkeeper|training|prematch)(?:-|$)/;
+const RETRO_KIT = /-(home|away|third|fourth|goalkeeper|training|prematch)(?:-|$)/;
 
 /** Equipación real de la ficha: la del typeKey o, en las retro, la del id. */
 export function kitOf(product: Product): Exclude<TypeKey, "retro"> | undefined {

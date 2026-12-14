@@ -5,6 +5,7 @@ const TYPE_PLURAL: Record<TypeKey, Record<HubLocale, string>> = {
   home: { es: "Primeras equipaciones", en: "Home shirts", pt: "Camisas titulares", fr: "Maillots domicile", it: "Maglie casa" },
   away: { es: "Segundas equipaciones", en: "Away shirts", pt: "Camisas reservas", fr: "Maillots extérieur", it: "Maglie trasferta" },
   third: { es: "Terceras equipaciones", en: "Third shirts", pt: "Terceiras camisas", fr: "Maillots third", it: "Terze maglie" },
+  fourth: { es: "Cuartas equipaciones", en: "Fourth shirts", pt: "Quartas camisas", fr: "Maillots quatrième", it: "Quarte maglie" },
   goalkeeper: { es: "Camisetas de portero", en: "Goalkeeper shirts", pt: "Camisas de goleiro", fr: "Maillots de gardien", it: "Maglie da portiere" },
   training: { es: "Camisetas de entrenamiento", en: "Training shirts", pt: "Camisas de treino", fr: "Maillots d'entraînement", it: "Maglie da allenamento" },
   prematch: { es: "Camisetas prepartido", en: "Pre-match shirts", pt: "Camisas pré-jogo", fr: "Maillots d'avant-match", it: "Maglie pre-partita" },

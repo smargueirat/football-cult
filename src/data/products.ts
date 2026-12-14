@@ -476,7 +476,7 @@ export type TeamKey =
   | "slaviaprague"
   | "fczurich";
 
-export type TypeKey = "home" | "away" | "third" | "goalkeeper" | "training" | "prematch" | "retro";
+export type TypeKey = "home" | "away" | "third" | "fourth" | "goalkeeper" | "training" | "prematch" | "retro";
 export type CategoryKey = "national" | "club";
 export type AgeGroup = "men" | "women" | "kids";
 export type Brand =
@@ -93274,6 +93274,142 @@ const productsData = [
     ],
   },
 
+  {
+    id: "atalanta-fourth-202627",
+    teamKey: "atalanta",
+    season: "2026/27",
+    typeKey: "fourth",
+    colorHex: "#1E71B8",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    brand: "newbalance",
+    offers: [
+      { store: "Futbol Emotion", price: 95.0, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnew-balance%2Fatalanta-4th-kit-2026-2027", title: "Camiseta New Balance Atalanta 4th Kit 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/324754/750/camiseta-new-balance-atalanta-4th-kit-2026-2027-1.jpg" },
+    ],
+  },
+  {
+    id: "intermilan-fourth-202526",
+    teamKey: "intermilan",
+    season: "2025/26",
+    typeKey: "fourth",
+    colorHex: "#010E80",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    brand: "nike",
+    offers: [
+      { store: "Futbol Emotion", price: 59.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Finter-milan-cuarta-equipacion-2025-2026-blue", title: "Camiseta Nike Inter Milan Cuarta Equipación 2025-2026", inStock: true, sizes: ["S"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/300413/750/camiseta-nike-inter-milan-cuarta-equipacion-2025-2026-blue-1.jpg" },
+      { store: "Futbol Emotion", price: 74.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Finter-milan-cuarta-equipacion-authentic-2025-2026-blue", title: "Camiseta Nike Authentic Inter Milan Cuarta Equipación 2025-2026", inStock: true, sizes: ["M"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/300417/750/camiseta-nike-inter-milan-cuarta-equipacion-authentic-2025-2026-blue-1.jpg" },
+    ],
+  },
+  {
+    id: "mancity-fourth-202526",
+    teamKey: "mancity",
+    season: "2025/26",
+    typeKey: "fourth",
+    colorHex: "#6CABDD",
+    colorHexSecondary: "#1C2C5B",
+    jerseyPattern: "solid",
+    brand: "puma",
+    offers: [
+      { store: "Futbol Emotion", price: 44.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fmanchester-city-cuarta-equipacion-2025-2026-green-terrain", title: "Camiseta Puma Manchester City Cuarta Equipación 2025-2026", inStock: true, sizes: ["L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/264047/750/camiseta-puma-manchester-city-cuarta-equipacion-2025-2026-green-terrain-1.jpg" },
+      { store: "Futbol Emotion", price: 63.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fauthentic-manchester-city-cuarta-equipacion-2025-2026-green-terrain", title: "Camiseta Puma Authentic Manchester City Cuarta Equipación 2025-2026", inStock: true, sizes: ["S", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/264036/750/camiseta-puma-authentic-manchester-city-cuarta-equipacion-2025-2026-green-terrain-1.jpg" },
+    ],
+  },
+  {
+    id: "mancity-fourth-kids",
+    teamKey: "mancity",
+    season: "2025/26",
+    typeKey: "fourth",
+    colorHex: "#6CABDD",
+    colorHexSecondary: "#1C2C5B",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    brand: "puma",
+    offers: [
+      { store: "Futbol Emotion", price: 31.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fmanchester-city-cuarta-equipacion-2025-2026-nino-green-terrain", title: "Camiseta Puma Manchester City Cuarta Equipación 2025-2026 Niño", inStock: true, sizes: ["9-10"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/264048/750/camiseta-puma-manchester-city-cuarta-equipacion-2025-2026-nino-green-terrain-1.jpg" },
+    ],
+  },
+  {
+    id: "mancity-fourth-202627",
+    teamKey: "mancity",
+    season: "2026/27",
+    typeKey: "fourth",
+    colorHex: "#6CABDD",
+    colorHexSecondary: "#1C2C5B",
+    jerseyPattern: "solid",
+    brand: "puma",
+    offers: [
+      { store: "Futbol Emotion", price: 109.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fmanchester-city-edicion-especial-2026-2027-maple-syrup-black", title: "Camiseta Puma Manchester City x C.P. Company Cuarta equipación 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/353851/750/camiseta-puma-manchester-city-edicion-especial-2026-2027-maple-syrup-black-1.jpg" },
+      { store: "Futbol Emotion", price: 169.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fmanchester-city-primera-equipacion-authentic-2026-2027-maple-syrup-black", title: "Camiseta Puma Authentic Manchester City x C.P. Company Cuarta Equipación 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/353850/750/camiseta-puma-authentic-manchester-city-cuarta-equipacion-2026-2027-maple-syrup-black-1.jpg" },
+    ],
+  },
+  {
+    id: "porto-fourth-202526",
+    teamKey: "porto",
+    season: "2025/26",
+    typeKey: "fourth",
+    colorHex: "#003C7D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    brand: "newbalance",
+    offers: [
+      { store: "Futbol Emotion", price: 53.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnew-balance%2Ffc-porto-cuarta-equipacion-2025-2026-dark-blue", title: "Camiseta New Balance Fc Porto Cuarta Equipación 2025-2026", inStock: true, sizes: ["S", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/273732/750/camiseta-new-balance-fc-porto-cuarta-equipacion-2025-2026-dark-blue-1.jpg" },
+    ],
+  },
+  {
+    id: "porto-fourth-kids",
+    teamKey: "porto",
+    season: "2025/26",
+    typeKey: "fourth",
+    colorHex: "#003C7D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    brand: "newbalance",
+    offers: [
+      { store: "Futbol Emotion", price: 33.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnew-balance%2Ffc-porto-cuarta-equipacion-2025-2026-nino-dark-blue", title: "Camiseta New Balance Fc Porto Cuarta Equipación 2025-2026 Niño", inStock: true, sizes: ["XS", "S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/273729/750/camiseta-new-balance-fc-porto-cuarta-equipacion-2025-2026-nino-dark-blue-1.jpg" },
+    ],
+  },
+  {
+    id: "porto-fourth-202627",
+    teamKey: "porto",
+    season: "2026/27",
+    typeKey: "fourth",
+    colorHex: "#003C7D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    brand: "newbalance",
+    offers: [
+      { store: "Futbol Emotion", price: 94.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnew-balance%2Ffc-porto-cuarta-equipacion-2026-2027-black", title: "Camiseta New Balance Fc Porto Cuarta Equipación 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/323797/750/camiseta-new-balance-fc-porto-cuarta-equipacion-2026-2027-black-1.jpg" },
+    ],
+  },
+  {
+    id: "porto-fourth-negro-202627-kids",
+    teamKey: "porto",
+    season: "2026/27",
+    typeKey: "fourth",
+    colorHex: "#003C7D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    brand: "newbalance",
+    offers: [
+      { store: "Futbol Emotion", price: 74.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnew-balance%2Ffc-porto-cuarta-equipacion-2026-2027-nino-black", title: "Camiseta New Balance Fc Porto Cuarta Equipación 2026-2027 Niño", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/323796/750/camiseta-new-balance-fc-porto-cuarta-equipacion-2026-2027-nino-black-1.jpg" },
+    ],
+  },
+  {
+    id: "rangers-fourth-202526",
+    teamKey: "rangers",
+    season: "2025/26",
+    typeKey: "fourth",
+    colorHex: "#1D3E7C",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    brand: "umbro",
+    offers: [
+      { store: "Futbol Emotion", price: 51.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fumbro%2Fglasgow-rangers-cuarta-equipacion-2025-2026-naranja", title: "Camiseta Umbro Glasgow Rangers Cuarta Equipación 2025-2026", inStock: true, sizes: ["S", "M"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/292765/750/camiseta-umbro-glasgow-rangers-cuarta-equipacion-2025-2026-naranja-1.jpg" },
+    ],
+  },
 ];
 
 // El array de arriba (sin anotación de tipo explícita) evita TS2590

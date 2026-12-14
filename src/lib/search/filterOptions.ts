@@ -8,6 +8,7 @@ export const TYPE_FILTERS: TypeKey[] = [
   "home",
   "away",
   "third",
+  "fourth",
   "goalkeeper",
   "training",
   "prematch",

@@ -22,7 +22,7 @@ export default function JerseyFaq({ product, locale }: { product: Product; local
     store: best?.store ?? "",
     stores,
     sizes,
-    showVersionQ: ["home", "away", "third", "goalkeeper"].includes(product.typeKey),
+    showVersionQ: ["home", "away", "third", "fourth", "goalkeeper"].includes(product.typeKey),
   });
   const links = FAQ_LINKS[locale];
 

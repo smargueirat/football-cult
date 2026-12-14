@@ -73,6 +73,7 @@ const TYPE_SEARCH_ALIASES: Partial<Record<TypeKey, string>> = {
   home: "titular local",
   away: "suplente visitante alternativa",
   third: "alternativa",
+  fourth: "cuarta 4th",
   goalkeeper: "arquero",
   prematch: "pre-match",
 };

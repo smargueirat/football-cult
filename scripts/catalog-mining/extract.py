@@ -481,6 +481,11 @@ TYPE_PATTERNS = {
     # Soccer Jersey 2025/26"), y como away se evaluaba antes, 355 títulos de
     # ese feed entraban al catálogo como si fueran la suplente. Un título que
     # dice "third" es la tercera, aunque además diga "away".
+    # fourth (2026-12-14, pedido del dueño): cuartas equipaciones (Man City x
+    # C.P. Company, Inter, Porto, Rangers, Atalanta "4th Kit"). Antes no tenían
+    # tipo y se descartaban. Va antes de third por la misma razón que third va
+    # antes de away.
+    "fourth": r"\bcuart[ao]\b|\bfourth\b|\b4th\b|quatri[eè]me|\bquart[ao]\b|\b4[ºª]?\s*equipaci[oó]n|\bvierte[sr]?\b",
     "third": r"\btercer[ao]?\b|\bthird\b|troisi[eè]me|3[ºª]?\s*equipaci[oó]n|\bterceiro\b|\bdritte[sr]?\b|ausweich",
     # "Domicilio" y "de casa" (2026-10-02): FootStore/SportIsGood ES traducen
     # el "Domicile" del feed frances literal, y el patron solo conocia la
