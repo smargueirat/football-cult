@@ -1040,7 +1040,7 @@ const legacyBootProducts: BootProduct[] = [
 // Soicos (Nike CL/AR, Puma AR): sus tiendas bloquean al scan (sin navegador), así que esta sección
 // solo se refresca desde Chrome con scripts/catalog-mining/soicos_apply.py, que pone la fecha acá.
 // Pasados SOICOS_MAX_DAYS sin refrescar no se publica: stock sin verificar (ver README "Soicos").
-export const SOICOS_VERIFIED = "2026-12-11";
+export const SOICOS_VERIFIED = "2026-12-14";
 const SOICOS_MAX_DAYS = 7;
 
 const browserMinedBootProducts: BootProduct[] = [
@@ -1249,40 +1249,6 @@ const browserMinedBootProducts: BootProduct[] = [
     ],
   },
   {
-    id: "nikecl-nike-nike-mercurial-vapor-17-club-tf",
-    brand: "Nike",
-    model: "Nike Mercurial Vapor 17 Club",
-    groundType: "TF",
-    offers: [
-      {
-        store: "NikeCL",
-        price: 45990.0,
-        shipping: 0,
-        currency: "CLP",
-        url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fiq6853-900-nike-mercurial-vapor-17-club%2Fp",
-        imageUrl: "https://nikeclprod.vtexassets.com/arquivos/ids/1773552-800-800",
-        sizes: [],
-      },
-    ],
-  },
-  {
-    id: "nikecl-nike-nike-phantom-6-high-elite-fg-2",
-    brand: "Nike",
-    model: "Nike Phantom 6 High Elite FG",
-    groundType: "",
-    offers: [
-      {
-        store: "NikeCL",
-        price: 119990.0,
-        shipping: 0,
-        currency: "CLP",
-        url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fih1779-900-nike-phantom-6-high-elite-fg%2Fp",
-        imageUrl: "https://nikeclprod.vtexassets.com/arquivos/ids/1720580-800-800",
-        sizes: [],
-      },
-    ],
-  },
-  {
     id: "nikecl-nike-nike-phantom-6-low-academy-erling-haaland",
     brand: "Nike",
     model: "Nike Phantom 6 Low Academy \"Erling Haaland\"",
@@ -1312,23 +1278,6 @@ const browserMinedBootProducts: BootProduct[] = [
         currency: "CLP",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fio8457-201-nike-united-tiempo-maestro-elite-1%2Fp",
         imageUrl: "https://nikeclprod.vtexassets.com/arquivos/ids/1649904-800-800",
-        sizes: [],
-      },
-    ],
-  },
-  {
-    id: "nikecl-nike-nike-mercurial-superfly-10-club-tf",
-    brand: "Nike",
-    model: "Nike Mercurial Superfly 10 Club",
-    groundType: "TF",
-    offers: [
-      {
-        store: "NikeCL",
-        price: 63990.0,
-        shipping: 0,
-        currency: "CLP",
-        url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Ffq8317-446-nike-mercurial-superfly-10-club%2Fp",
-        imageUrl: "https://nikeclprod.vtexassets.com/arquivos/ids/1564050-800-800",
         sizes: [],
       },
     ],
@@ -1902,7 +1851,7 @@ const browserMinedBootProducts: BootProduct[] = [
     offers: [
       {
         store: "PumaAR",
-        price: 79999.0,
+        price: 69999.0,
         shipping: 0,
         currency: "ARS",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14084&dl=https%3A%2F%2Far.puma.com%2Fpd%2Fbotines-de-futbol-future-9-play-fg-ag-unisex%2F108715.html%3Fcolor%3D01",
@@ -1919,7 +1868,7 @@ const browserMinedBootProducts: BootProduct[] = [
     offers: [
       {
         store: "PumaAR",
-        price: 239999.0,
+        price: 219999.0,
         shipping: 0,
         currency: "ARS",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14084&dl=https%3A%2F%2Far.puma.com%2Fpd%2Fbotines-de-futbol-ultra-6-ultimate-fg-unisex%2F108699.html%3Fcolor%3D05",
@@ -2191,7 +2140,7 @@ const browserMinedBootProducts: BootProduct[] = [
     offers: [
       {
         store: "PumaAR",
-        price: 89999.0,
+        price: 82499.0,
         shipping: 0,
         currency: "ARS",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14084&dl=https%3A%2F%2Far.puma.com%2Fpd%2Fbotines-de-futbol-future-8-match-tt%2F108662.html%3Fcolor%3D03",
@@ -2208,7 +2157,7 @@ const browserMinedBootProducts: BootProduct[] = [
     offers: [
       {
         store: "PumaAR",
-        price: 60000.0,
+        price: 52500.0,
         shipping: 0,
         currency: "ARS",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14084&dl=https%3A%2F%2Far.puma.com%2Fpd%2Fbotines-de-futbol-future-8-match-fg-ag%2F108140.html%3Fcolor%3D03",
@@ -2293,7 +2242,7 @@ const browserMinedBootProducts: BootProduct[] = [
     offers: [
       {
         store: "PumaAR",
-        price: 92500.0,
+        price: 83250.0,
         shipping: 0,
         currency: "ARS",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14084&dl=https%3A%2F%2Far.puma.com%2Fpd%2Fbotines-de-futbol-future-8-match-mxsg-unisex%2F108594.html%3Fcolor%3D03",
