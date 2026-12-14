@@ -24,6 +24,16 @@ import { retailerCountText } from "@/lib/retailerFamily";
 import BestOfferBox, { proofLine } from "@/components/BestOfferBox";
 import ReturnCapture from "@/components/ReturnCapture";
 import { CONV } from "@/lib/convStrings";
+import { useSearchFilter } from "@/lib/search/SearchFilterContext";
+
+// Aviso cuando la ficha viene del catálogo con talla filtrada.
+const SIZE_SCOPE: Record<string, { only: string; all: string; back: string }> = {
+  es: { only: "Solo tiendas con talla {s}", all: "Ver todas las tiendas", back: "Solo talla {s}" },
+  en: { only: "Only stores with size {s}", all: "Show all stores", back: "Only size {s}" },
+  pt: { only: "Só lojas com tamanho {s}", all: "Ver todas as lojas", back: "Só tamanho {s}" },
+  fr: { only: "Seulement les boutiques avec la pointure {s}", all: "Voir toutes les boutiques", back: "Pointure {s} seulement" },
+  it: { only: "Solo negozi con la taglia {s}", all: "Vedi tutti i negozi", back: "Solo taglia {s}" },
+};
 export default function BootDetailClient({
   boot,
   archiveStats = {},
@@ -42,7 +52,15 @@ export default function BootDetailClient({
   // (±1 %), comisión (offerOrder.ts). Las que no envían van aparte, al final,
   // y nunca son "mejor precio": si ninguna envía, no hay mejor precio.
   const ships = (o: BootOffer) => offerShipsTo(o.store, countryCode);
-  const sortedOffers = rankOffers(boot.offers, bootOfferTotalInEUR, ships, (o) => !shippingNotMeasured(o, countryCode));
+  // Si se llegó desde el catálogo filtrando talla, "mejor precio" y la lista
+  // salen solo de las tiendas que tienen esa talla (antes: filtro 40 y mejor
+  // precio en una tienda que solo tenía la 36). Se puede ver el resto.
+  const { bootSizeFilter } = useSearchFilter();
+  const [showAllSizes, setShowAllSizes] = useState(false);
+  const fitsSize = (o: BootOffer) => o.sizes.some((s) => bootSizeFilter.includes(s));
+  const sizeFilterApplies = bootSizeFilter.length > 0 && boot.offers.some(fitsSize);
+  const offers = sizeFilterApplies && !showAllSizes ? boot.offers.filter(fitsSize) : boot.offers;
+  const sortedOffers = rankOffers(offers, bootOfferTotalInEUR, ships, (o) => !shippingNotMeasured(o, countryCode));
   const shippable = sortedOffers.filter(ships);
   const elsewhere = sortedOffers.filter((o) => !ships(o));
   const cheapestOffer: BootOffer | undefined = shippable[0];
@@ -76,7 +94,7 @@ export default function BootDetailClient({
   // su oferta -- mismo dato que ya se mostraba, solo se lo conecta a la
   // foto grande.
   const [selectedOffer, setSelectedOffer] = useState<BootOffer>(leadOffer);
-  const hasDistinctPhotos = new Set(boot.offers.map((o) => o.imageUrl)).size > 1;
+  const hasDistinctPhotos = new Set(offers.map((o) => o.imageUrl)).size > 1;
 
   // Selector de talla real: algunas tiendas (ver el comentario largo de
   // sizePrices en boots.ts) cobran distinto según la talla dentro del
@@ -321,6 +339,15 @@ export default function BootDetailClient({
 
           {hasDistinctPhotos && (
             <p className="mt-4 text-xs text-[#675c44]">{t.botas.differentPhotosNote}</p>
+          )}
+
+          {sizeFilterApplies && (
+            <p className="mt-4 text-xs text-[#675c44]">
+              {(showAllSizes ? "" : SIZE_SCOPE[locale].only.replace("{s}", bootSizeFilter.join(", ")) + " · ")}
+              <button type="button" className="font-semibold underline" onClick={() => setShowAllSizes((v) => !v)}>
+                {showAllSizes ? SIZE_SCOPE[locale].back.replace("{s}", bootSizeFilter.join(", ")) : SIZE_SCOPE[locale].all}
+              </button>
+            </p>
           )}
 
           <div className="mt-3 flex flex-col gap-3">

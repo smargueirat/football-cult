@@ -444,7 +444,16 @@ export default function SearchExplorer({
   const filteredBoots = useMemo(() => {
     if (effectiveSection === "jerseys") return [];
     const queryWords = normalizeSearchText(deferredQuery.trim()).split(/\s+/).filter(Boolean);
-    const filtered = bootProducts.filter((b) => {
+    // Con talla filtrada, cada bota se queda solo con las tiendas que tienen
+    // esa talla: si no, la tarjeta (precio, "N tiendas") y el orden salían
+    // de una oferta sin la talla (reportado: filtro 40, mejor precio en
+    // Pro:Direct que solo tenía la 36).
+    const pool = bootSizeFilter.length === 0
+      ? bootProducts
+      : bootProducts
+          .map((b) => ({ ...b, offers: b.offers.filter((o) => o.sizes.some((s) => bootSizeFilter.includes(s))) }))
+          .filter((b) => b.offers.length > 0);
+    const filtered = pool.filter((b) => {
       // Niño o adulto, nunca mezclados: otras tallas, y "más baratas
       // primero" abría con botas de niño a 20 EUR.
       if (isKidsBoot(b) !== effectiveBootKids) return false;
@@ -455,9 +464,6 @@ export default function SearchExplorer({
         queryWords.every((w) => normalizeSearchText(`${b.brand} ${b.model}`).includes(w));
       const matchesBrand =
         brandFilter.length === 0 || brandFilter.some((bf) => bf.toLowerCase() === b.brand.toLowerCase());
-      const matchesBootSize =
-        bootSizeFilter.length === 0 ||
-        b.offers.some((o) => o.sizes.some((s) => bootSizeFilter.includes(s)));
       const matchesColor = (() => {
         if (colorFilter.length === 0) return true;
         const key = bootColorKey(b.id);
@@ -495,7 +501,6 @@ export default function SearchExplorer({
       return (
         matchesQuery &&
         matchesBrand &&
-        matchesBootSize &&
         matchesColor &&
         matchesTier &&
         matchesGroundType &&
