@@ -64,6 +64,10 @@ interface SearchFilterValue {
   bootSizeFilter: string[];
   toggleBootSizeFilter: (s: string) => void;
   setBootSizeFilter: (s: string[]) => void;
+  // Talla elegida en guantes/pelotas/ropa/entrenamiento, por sección: vive
+  // acá para que la ficha sepa con qué talla se llegó (sizeScope.ts).
+  gearSize: Record<string, string>;
+  setGearSize: (section: string, size: string) => void;
   colorFilter: ColorKey[];
   toggleColorFilter: (c: ColorKey) => void;
   setColorFilter: (c: ColorKey[]) => void;
@@ -123,6 +127,7 @@ export function SearchFilterProvider({ children }: { children: ReactNode }) {
   const [brandFilter, setBrandFilter] = useState<Brand[]>([]);
   const [sizeFilter, setSizeFilter] = useState<Size[]>([]);
   const [bootSizeFilter, setBootSizeFilter] = useState<string[]>([]);
+  const [gearSize, setGearSizeMap] = useState<Record<string, string>>({});
   const [colorFilter, setColorFilter] = useState<ColorKey[]>([]);
   const [bootTierFilter, setBootTierFilter] = useState<string[]>([]);
   const [bootGroundTypeFilter, setBootGroundTypeFilter] = useState<string[]>([]);
@@ -174,6 +179,8 @@ export function SearchFilterProvider({ children }: { children: ReactNode }) {
         bootSizeFilter,
         toggleBootSizeFilter: (s) => setBootSizeFilter((cur) => toggle(cur, s)),
         setBootSizeFilter,
+        gearSize,
+        setGearSize: (section, size) => setGearSizeMap((cur) => ({ ...cur, [section]: size })),
         colorFilter,
         toggleColorFilter: (c) => setColorFilter((cur) => toggle(cur, c)),
         setColorFilter,

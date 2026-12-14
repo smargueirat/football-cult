@@ -5,16 +5,16 @@ import { teamNames } from "@/lib/productMeta";
 // Versión liviana de una ficha de equipamiento para los listados: el
 // servidor la arma y la pasa como prop, en vez de que el cliente importe
 // el array entero (apparel.ts pesaba 1,07 MB gzip en el chunk de /ropa).
-// Fuera: sizePrices, la URL de cada oferta (va su hash de /go/) y una
+// Fuera: la URL por talla de sizePrices, la URL de cada oferta (va su hash de /go/) y una
 // foto por oferta (las ofertas de una ficha son el mismo producto, ya
 // fundido por EAN/foto: alcanza una).
 type Currency = "EUR" | "GBP" | "CLP" | "MXN" | "COP";
-type FullOffer = { store: string; price: number; priceMax?: number; shipping: number; currency: Currency; url: string; imageUrl: string; sizes: string[] };
+type FullOffer = { store: string; price: number; priceMax?: number; shipping: number; currency: Currency; url: string; imageUrl: string; sizes: string[]; sizePrices?: { size: string; price: number }[] };
 type FullItem = { id: string; brand: string; model: string; colour: string; type?: string; offers: FullOffer[] };
 export type SlimGearItem = Omit<FullItem, "offers" | "type"> & {
   type: string;
   img: string;
-  offers: { store: string; price: number; priceMax?: number; shipping: number; currency: Currency; sizes: string[]; h: string }[];
+  offers: { store: string; price: number; priceMax?: number; shipping: number; currency: Currency; sizes: string[]; sizePrices?: { size: string; price: number }[]; h: string }[];
 };
 
 export function slimGear(items: readonly FullItem[], section?: GearListSection): SlimGearItem[] {
@@ -32,6 +32,9 @@ export function slimGear(items: readonly FullItem[], section?: GearListSection):
       shipping: o.shipping,
       currency: o.currency,
       sizes: o.sizes,
+      // Sin la URL por talla: solo el precio, para que con talla filtrada la
+      // tarjeta muestre el de esa talla y no "Desde" la más barata (+8 % gzip).
+      ...(o.sizePrices && { sizePrices: o.sizePrices.map(({ size, price }) => ({ size, price })) }),
       h: offerHash(o.url),
     })),
   }));

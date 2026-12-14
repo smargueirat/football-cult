@@ -13,6 +13,8 @@ import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { localizeGearColour } from "@/lib/gearText";
 import { offerTotalInEUR } from "@/lib/offerMoney";
 import { markCatalogVisited } from "@/lib/search/catalogVisit";
+import { useSearchFilter } from "@/lib/search/SearchFilterContext";
+import { offersWithSize, sortedSizes } from "@/lib/sizeScope";
 
 // Listado para guantes y pelotas. No se integró en SearchExplorer.tsx a
 // propósito -- es un componente grande y compartido con camisetas/botas,
@@ -66,7 +68,10 @@ export default function GearListClient({
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [sortBy, setSortBy] = useState<SortKey>("priceAsc");
   const [brandFilter, setBrandFilter] = useState("");
-  const [sizeFilter, setSizeFilter] = useState("");
+  // En el contexto (por sección) para que la ficha sepa con qué talla se llegó.
+  const { gearSize, setGearSize } = useSearchFilter();
+  const sizeFilter = gearSize[basePath] ?? "";
+  const setSizeFilter = (s: string) => setGearSize(basePath, s);
   const [colourFilter, setColourFilter] = useState("");
 
   useEffect(() => {
@@ -91,9 +96,8 @@ export default function GearListClient({
   );
   const sizes = useMemo(
     () =>
-      [...new Set(items.flatMap((i) => i.offers.flatMap((o) => o.sizes)))].sort(
-        (a, b) => parseFloat(a) - parseFloat(b) || a.localeCompare(b),
-      ),
+      // Una chip por talla aunque cada tienda la escriba distinto ("Talla 8"/"8").
+      sortedSizes(items.flatMap((i) => i.offers.flatMap((o) => o.sizes))),
     [items],
   );
   const colours = useMemo(
@@ -106,12 +110,16 @@ export default function GearListClient({
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    const base = items.filter((i) => {
+    // Con talla filtrada, cada ficha se queda solo con las tiendas que la
+    // tienen: precio, orden y "mejor oferta" salen de ellas (sizeScope.ts).
+    const pool = sizeFilter
+      ? items.map((i) => ({ ...i, offers: offersWithSize(i.offers, [sizeFilter]) })).filter((i) => i.offers.length > 0)
+      : items;
+    const base = pool.filter((i) => {
       if (q && !`${i.brand} ${i.model}`.toLowerCase().includes(q)) return false;
       if (!shipsAnywhere(i.offers, countryCode)) return false;
       if (brandFilter && i.brand !== brandFilter) return false;
       if (colourFilter && i.colour !== colourFilter) return false;
-      if (sizeFilter && !i.offers.some((o) => o.sizes.includes(sizeFilter))) return false;
       return true;
     });
     const total = (p: GearProductLike) => Math.min(...offersForCountry(p.offers, countryCode).map(offerTotalInEUR));

@@ -20,6 +20,8 @@ import BestOfferBox, { proofLine } from "./BestOfferBox";
 import ReturnCapture from "./ReturnCapture";
 import { CONV } from "@/lib/convStrings";
 import { retailerCountText } from "@/lib/retailerFamily";
+import { useSearchFilter } from "@/lib/search/SearchFilterContext";
+import { offersWithSize, SIZE_SCOPE, sortedSizes } from "@/lib/sizeScope";
 
 // Mismo patrón que BootDetailClient.tsx (foto grande + selector de
 // oferta + selector de talla real por oferta), generalizado para
@@ -70,7 +72,14 @@ export default function GearDetailClient({
   // (±1 %), comisión (offerOrder.ts). Las que no envían van aparte, al final,
   // y nunca son "mejor precio": si ninguna envía, no hay mejor precio.
   const ships = (o: GearOffer) => offerShipsTo(o.store, countryCode);
-  const sortedOffers = rankOffers(item.offers, offerTotalInEUR, ships, (o) => !shippingNotMeasured(o, countryCode));
+  // Con talla filtrada en el listado, "mejor precio" y la lista salen solo
+  // de las tiendas que la tienen, a su precio de esa talla (sizeScope.ts).
+  const sizeFilter = useSearchFilter().gearSize[basePath] ?? "";
+  const [showAllSizes, setShowAllSizes] = useState(false);
+  const sized = sizeFilter ? offersWithSize(item.offers, [sizeFilter]) : [];
+  const sizeFilterApplies = sized.length > 0;
+  const offers = sizeFilterApplies && !showAllSizes ? sized : item.offers;
+  const sortedOffers = rankOffers(offers, offerTotalInEUR, ships, (o) => !shippingNotMeasured(o, countryCode));
   const shippable = sortedOffers.filter(ships);
   const elsewhere = sortedOffers.filter((o) => !ships(o));
   const cheapestOffer: GearOffer | undefined = shippable[0];
@@ -78,7 +87,7 @@ export default function GearDetailClient({
   const cheapestTotal = leadOffer.price + leadOffer.shipping;
 
   const [selectedOffer, setSelectedOffer] = useState<GearOffer>(leadOffer);
-  const hasDistinctPhotos = new Set(item.offers.map((o) => o.imageUrl)).size > 1;
+  const hasDistinctPhotos = new Set(offers.map((o) => o.imageUrl)).size > 1;
 
   const [selectedSize, setSelectedSize] = useState<Record<string, string>>({});
   function cheapestSize(offer: GearOffer) {
@@ -152,7 +161,7 @@ export default function GearDetailClient({
             </div>
             {offer.sizes.length > 0 && (
               <p className="text-xs text-[#675c44]">
-                {sizeLabel}: {offer.sizes.length === 1 ? offer.sizes[0] : `${offer.sizes[0]}–${offer.sizes[offer.sizes.length - 1]}`}
+                {sizeLabel}: {((ss) => (ss.length === 1 ? ss[0] : `${ss[0]}–${ss[ss.length - 1]}`))(sortedSizes(offer.sizes))}
               </p>
             )}
             {offer.sizePrices && (
@@ -286,6 +295,15 @@ export default function GearDetailClient({
 
           {hasDistinctPhotos && (
             <p className="mt-4 text-xs text-[#675c44]">{t.botas.differentPhotosNote}</p>
+          )}
+
+          {sizeFilterApplies && (
+            <p className="mt-4 text-xs text-[#675c44]">
+              {(showAllSizes ? "" : SIZE_SCOPE[locale].only.replace("{s}", sizeFilter) + " · ")}
+              <button type="button" className="font-semibold underline" onClick={() => setShowAllSizes((v) => !v)}>
+                {showAllSizes ? SIZE_SCOPE[locale].back.replace("{s}", sizeFilter) : SIZE_SCOPE[locale].all}
+              </button>
+            </p>
           )}
 
           <div className="mt-3 flex flex-col gap-3">

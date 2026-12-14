@@ -20,6 +20,7 @@ import { approxPriceLabel, formatOfferMoney, isEbayStore, offerTotal, offerTotal
 import { trackOfferClick } from "@/lib/analytics";
 import { goHref } from "@/lib/go";
 import { rankOffers } from "@/lib/offerOrder";
+import { useSearchFilter } from "@/lib/search/SearchFilterContext";
 import ApproxPrice from "./ApproxPrice";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { translateTitleVocabulary } from "@/lib/i18n/titleGlossary";
@@ -104,14 +105,18 @@ export default function JerseyDetailClient({
   const { country, countryCode } = useCountry();
   const { isComparing, toggleCompare, maxReached } = useCompare();
   const { isFavorite, toggleFavorite } = useFavorites();
-  const [selectedSize, setSelectedSize] = useState<Size | null>(null);
+  const sizes = availableSizesForCountry(product, countryCode);
+  // Llegando del catálogo con talle filtrado, la ficha arranca con ese talle
+  // elegido: "mejor precio" sale de una tienda que lo tiene (antes: filtro M
+  // y destacada una tienda sin M). Se puede deseleccionar.
+  const { sizeFilter } = useSearchFilter();
+  const [selectedSize, setSelectedSize] = useState<Size | null>(() => sizeFilter.find((s) => sizes.includes(s)) ?? null);
   const [shareCopied, setShareCopied] = useState(false);
   const [reportOpen, setReportOpen] = useState(false);
   const favorite = isFavorite(product.id);
 
   const team = teamNames[product.teamKey][locale];
   const type = kitTypeName(product, locale);
-  const sizes = availableSizesForCountry(product, countryCode);
   const ageGroup = getAgeGroup(product);
 
   // eBay no puede calcular el envío sin saber el destino (su propia API

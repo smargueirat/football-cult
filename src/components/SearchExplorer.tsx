@@ -32,6 +32,7 @@ import { BootProduct, bootProducts } from "@/data/boots";
 import { bootOfferTotalInEUR } from "@/lib/offerMoney";
 import { offerShipsTo, offersForCountry, shipsAnywhere } from "@/lib/productMeta";
 import BootCard from "./BootCard";
+import { offersWithSize } from "@/lib/sizeScope";
 import {
   AGE_GROUP_FILTERS,
   BOOT_SIZES,
@@ -269,7 +270,13 @@ export default function SearchExplorer({
       .split(/\s+/)
       .filter(Boolean);
 
-    const filtered = products.filter((p) => {
+    // Mismo recorte que en botas (más abajo): con talle filtrado, precio,
+    // orden, envío y "mejor oferta" salen solo de las tiendas que lo tienen
+    // (antes: filtro M y la tarjeta mostraba una tienda sin el M).
+    const pool = sizeFilter.length === 0
+      ? products
+      : products.map((p) => ({ ...p, offers: p.offers.filter((o) => o.sizes.some((s) => sizeFilter.includes(s))) }));
+    const filtered = pool.filter((p) => {
       // Cada palabra de la búsqueda tiene que aparecer en algún lado del
       // texto del producto (no las tres seguidas como una sola frase) --
       // así "boca 1993" encuentra "Boca Juniors 1993-95 Home Retro
@@ -451,7 +458,7 @@ export default function SearchExplorer({
     const pool = bootSizeFilter.length === 0
       ? bootProducts
       : bootProducts
-          .map((b) => ({ ...b, offers: b.offers.filter((o) => o.sizes.some((s) => bootSizeFilter.includes(s))) }))
+          .map((b) => ({ ...b, offers: offersWithSize(b.offers, bootSizeFilter) }))
           .filter((b) => b.offers.length > 0);
     const filtered = pool.filter((b) => {
       // Niño o adulto, nunca mezclados: otras tallas, y "más baratas

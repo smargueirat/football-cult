@@ -25,6 +25,7 @@ import BestOfferBox, { proofLine } from "@/components/BestOfferBox";
 import ReturnCapture from "@/components/ReturnCapture";
 import { CONV } from "@/lib/convStrings";
 import { useSearchFilter } from "@/lib/search/SearchFilterContext";
+import { offersWithSize } from "@/lib/sizeScope";
 
 // Aviso cuando la ficha viene del catálogo con talla filtrada.
 const SIZE_SCOPE: Record<string, { only: string; all: string; back: string }> = {
@@ -57,9 +58,9 @@ export default function BootDetailClient({
   // precio en una tienda que solo tenía la 36). Se puede ver el resto.
   const { bootSizeFilter } = useSearchFilter();
   const [showAllSizes, setShowAllSizes] = useState(false);
-  const fitsSize = (o: BootOffer) => o.sizes.some((s) => bootSizeFilter.includes(s));
-  const sizeFilterApplies = bootSizeFilter.length > 0 && boot.offers.some(fitsSize);
-  const offers = sizeFilterApplies && !showAllSizes ? boot.offers.filter(fitsSize) : boot.offers;
+  const sized = offersWithSize(boot.offers, bootSizeFilter);
+  const sizeFilterApplies = bootSizeFilter.length > 0 && sized.length > 0;
+  const offers = sizeFilterApplies && !showAllSizes ? sized : boot.offers;
   const sortedOffers = rankOffers(offers, bootOfferTotalInEUR, ships, (o) => !shippingNotMeasured(o, countryCode));
   const shippable = sortedOffers.filter(ships);
   const elsewhere = sortedOffers.filter((o) => !ships(o));

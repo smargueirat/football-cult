@@ -13,6 +13,8 @@ import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { localizeGearColour } from "@/lib/gearText";
 import { offerTotalInEUR } from "@/lib/offerMoney";
 import { markCatalogVisited } from "@/lib/search/catalogVisit";
+import { useSearchFilter } from "@/lib/search/SearchFilterContext";
+import { offersWithSize, sortedSizes } from "@/lib/sizeScope";
 
 // Variante de GearListClient para ropa: misma UI (grilla + búsqueda +
 // filtros de Tipo/Marca/Talla/Color, reusando GearCard/FilterSheet/
@@ -22,27 +24,13 @@ import { markCatalogVisited } from "@/lib/search/catalogVisit";
 // balls no tienen. No se generalizó GearListClient para aceptar un
 // `type` opcional porque las tallas también cambian de forma real:
 // shorts/chaquetas/pantalones usan XS-4XL (letras), medias usan rangos
-// numéricos ("39/42") -- el sort por talla de GearListClient asume
-// números sueltos (parseFloat) y rompería con letras, así que hace
-// falta su propio comparador acá en vez de forzar uno solo para los 3
-// tipos de producto.
+// numéricos ("39/42") -- el orden de las chips (letras primero) está en
+// sizeSortKey de src/lib/sizeScope.ts, compartido con guantes/pelotas.
 // La lista de tipos ya NO es fija acá: entra por prop, porque este mismo
 // componente sirve la sección Ropa y la sección Entrenamiento (2026-09-24),
 // que tienen tipos propios. Duplicar 270 líneas para cambiar una lista de
 // chips no tenía sentido.
 export const APPAREL_TYPES = ["shorts", "jacket", "pants", "socks", "sweatshirt", "polo", "set", "tshirt", "shinguards", "bag", "armband", "baselayer"] as const;
-
-const LETTER_SIZE_ORDER = ["XXS", "XS", "S", "M", "L", "XL", "XXL", "2XL", "3XL", "4XL", "5XL"];
-function sizeSortKey(s: string): number {
-  const i = LETTER_SIZE_ORDER.indexOf(s.toUpperCase());
-  if (i !== -1) return i;
-  const n = parseFloat(s);
-  // Tallas numéricas (medias en rango "39/42", pantalón de mujer "38")
-  // ordenan después de las de letra, por su propio valor -- separar los
-  // dos mundos evita que un "40" se intercale entre "S" y "M" por una
-  // comparación numérica que no tiene sentido para talla de letra.
-  return Number.isNaN(n) ? 100 + LETTER_SIZE_ORDER.length : LETTER_SIZE_ORDER.length + n;
-}
 
 interface ApparelOffer {
   store: string;
@@ -99,7 +87,10 @@ export default function ApparelListClient({
   const [sortBy, setSortBy] = useState<SortKey>(relevance ? "relevance" : "priceAsc");
   const [typeFilter, setTypeFilter] = useState<string>("");
   const [brandFilter, setBrandFilter] = useState("");
-  const [sizeFilter, setSizeFilter] = useState("");
+  // En el contexto (por sección) para que la ficha sepa con qué talla se llegó.
+  const { gearSize, setGearSize } = useSearchFilter();
+  const sizeFilter = gearSize[basePath] ?? "";
+  const setSizeFilter = (s: string) => setGearSize(basePath, s);
   const [colourFilter, setColourFilter] = useState("");
 
   useEffect(() => {
@@ -129,9 +120,8 @@ export default function ApparelListClient({
   );
   const sizes = useMemo(
     () =>
-      [...new Set(scopedByType.flatMap((i) => i.offers.flatMap((o) => o.sizes)))].sort(
-        (a, b) => sizeSortKey(a) - sizeSortKey(b),
-      ),
+      // Una chip por talla aunque cada tienda la escriba distinto ("XXL"/"2XL").
+      sortedSizes(scopedByType.flatMap((i) => i.offers.flatMap((o) => o.sizes))),
     [scopedByType],
   );
   const colours = useMemo(
@@ -144,13 +134,17 @@ export default function ApparelListClient({
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
-    const base = items.filter((i) => {
+    // Con talla filtrada, cada ficha se queda solo con las tiendas que la
+    // tienen: precio, orden y "mejor oferta" salen de ellas (sizeScope.ts).
+    const pool = sizeFilter
+      ? items.map((i) => ({ ...i, offers: offersWithSize(i.offers, [sizeFilter]) })).filter((i) => i.offers.length > 0)
+      : items;
+    const base = pool.filter((i) => {
       if (q && !`${i.brand} ${i.model}`.toLowerCase().includes(q)) return false;
       if (typeFilter && i.type !== typeFilter) return false;
       if (!shipsAnywhere(i.offers, countryCode)) return false;
       if (brandFilter && i.brand !== brandFilter) return false;
       if (colourFilter && i.colour !== colourFilter) return false;
-      if (sizeFilter && !i.offers.some((o) => o.sizes.includes(sizeFilter))) return false;
       return true;
     });
     const total = (p: ApparelProductLike) => Math.min(...offersForCountry(p.offers, countryCode).map(offerTotalInEUR));

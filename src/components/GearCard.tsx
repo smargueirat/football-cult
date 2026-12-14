@@ -15,6 +15,7 @@ import { useCompare } from "@/lib/compare/CompareContext";
 import { getDisplaySrc, prefetchDetailPhoto } from "@/lib/images";
 
 import { retailerCountText } from "@/lib/retailerFamily";
+import { sortedSizes } from "@/lib/sizeScope";
 // Mismo "chrome" visual que BootCard/ProductCard3D -- guantes y pelotas
 // comparten exactamente la misma forma de datos (brand/model/offers con
 // store/price/shipping/currency/sizes, siempre EUR, sin groundType), así
@@ -60,7 +61,7 @@ export default function GearCard({
   const favorite = isFavorite(item.id);
   // Un envío sin dato para este país no cuenta como 0 € (offerOrder.ts).
   const cheapest = rankOffers(offersForCountry(item.offers, countryCode), offerTotalInEUR, undefined, (o) => !shippingNotMeasured(o, countryCode))[0];
-  const sizes = [...new Set(item.offers.flatMap((o) => o.sizes))];
+  const sizes = sortedSizes(item.offers.flatMap((o) => o.sizes));
   const sizeRange = sizes.length > 0 ? (sizes.length === 1 ? sizes[0] : `${sizes[0]}–${sizes[sizes.length - 1]}`) : "";
   const photo = cheapest.imageUrl ?? item.img ?? "";
   const [imageLoaded, setImageLoaded] = useState(false);
