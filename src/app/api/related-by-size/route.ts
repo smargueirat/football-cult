@@ -25,7 +25,9 @@ export async function GET(req: NextRequest) {
 
   const related = products
     .filter((p) => p.id !== productId && availableSizesForCountry(p, country).includes(size))
-    .slice(0, 10);
+    .slice(0, 10)
+    // La tarjeta toma precio y mejor oferta de estas: solo tiendas con la talla.
+    .map((p) => ({ ...p, offers: p.offers.filter((o) => o.sizes.includes(size)) }));
 
   return NextResponse.json({ products: related });
 }
