@@ -93234,6 +93234,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 44.9, shipping: 14.49, currency: "EUR", url: "https://www.ebay.es/itm/960249999460?_skw=TSG+Hoffenheim+home+soccer+jersey&hash=itemdf935c3064%3Ag%3ApekAAeSwe3trCu4w&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta local TSG Hoffenheim 2024/25 Joma XL nueva etiqueta sin patrocinador", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/pekAAeSwe3trCu4w/s-l1600.jpg" },
+      { store: "eBay GB", price: 25.0, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/960257740619?_skw=TSG+Hoffenheim+2024+home+shirt&hash=itemdf93d24f4b%3Ag%3AcPkAAeSwLItrDaFs&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mWxkGVtNGu6woDM5uto7pXMHINOCYyBTcAEzLEYVtsyfYv%2BniMfxIb5pu751goH7OE09V%2BtJ17CYyyTJ0KTpnocpvm8EUmRQ3fqZUati7htJAblTzyJ0w6zKOcjHNbyVZSd%2BF6BOk12IxnscYzpFLtVUEV%2F2hJnTyDRqHufnjZj3Mn5mOcK0jnP74sVfXnlP9d9EqnwYkiYmRldA%2FPWuWqBostNym%2FE79%2Fc%2BhDb54pnADsHZrGLiF9xn%2Bt4%2FbhSQ7D4rLttKLoQTgLgEAN8wm8k3YaHEOtwDsriqxuZr%2FU7i2BdmE5XC2Wsvr8xFJasRQ%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "TSG 1899 Hoffenheim 2024/25 Home Football Shirt Joma Size S BNWT AX10601B0401", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/cPkAAeSwLItrDaFs/s-l1600.jpg" },
     ],
   },
 
@@ -93271,6 +93272,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay FR", price: 48.95, shipping: 16.9, currency: "EUR", url: "https://www.ebay.fr/itm/407406084076?_skw=Atalanta+maillot+ext%C3%A9rieur&hash=item5edb4b7fec%3Ag%3AtIUAAOSwk69fT8Oi&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "0020 ERREA ATALANTA Maillot Exterieur 2009-10 T-shirt DAIHATSU", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/tIUAAOSwk69fT8Oi/s-l1600.jpg" },
+      { store: "eBay GB", price: 40.96, shipping: 13.91, currency: "GBP", url: "https://www.ebay.co.uk/itm/366866653203?_skw=Atalanta+2009+away+shirt&hash=item556af4e013%3Ag%3AtIUAAOSwk69fT8Oi&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Errea Atalanta Away 2009-10 Shirt Daihatsu", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/tIUAAOSwk69fT8Oi/s-l1600.jpg" },
     ],
   },
 {
@@ -93295,6 +93297,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay FR", price: 69.24, shipping: 16.9, currency: "EUR", url: "https://www.ebay.fr/itm/366864723533?_skw=Lazio+maillot+ext%C3%A9rieur&hash=item556ad76e4d%3Ag%3AEh4AAOSwQnJkqB1g&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "4800/324 MIZUNO SS Lazio Maillot Extérieur 2023/2024 GARA Aquila P2GAAX80 14", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/Eh4AAOSwQnJkqB1g/s-l1600.jpg" },
+      { store: "eBay GB", price: 47.5, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/336727692800?_skw=Lazio+2023+away+shirt&hash=item4e6688d600%3Ag%3A%7EXwAAeSwflRqc0NU&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Lazio away shirt 2023-24 VGC, Large", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/~XwAAeSwflRqc0NU/s-l1600.jpg" },
     ],
   },
 {
@@ -93307,6 +93310,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay FR", price: 100.75, shipping: 14.0, currency: "EUR", url: "https://www.ebay.fr/itm/960289387722?_skw=Lazio+maillot+domicile&hash=itemdf95b534ca%3Ag%3A3hwAAeSwlGFrGMmc&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot de football domicile SS Lazio Italie 2002/2003 Puma taille L adulte...", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/3hwAAeSwlGFrGMmc/s-l1600.jpg" },
+      { store: "eBay GB", price: 95.88, shipping: 15.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/235906967155?_skw=Lazio+2002+home+shirt&hash=item36ed26a673%3Ag%3AqcoAAOSwNClnf%7Ere&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "SS Lazio - Puma vintage 2002/03 Home Football Jersey size L kit", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/qcoAAOSwNClnf~re/s-l1600.jpg" },
     ],
   },
 {
@@ -93319,6 +93323,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay FR", price: 69.86, shipping: 16.9, currency: "EUR", url: "https://www.ebay.fr/itm/940092629687?_skw=Lazio+maillot+domicile&hash=itemdae1e322b7%3Ag%3AAKQAAOSwzd9jhi%7Ea&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "7443 PUMA SS Lazio 1900 Maillot Domicile Home 2010/2011 Manches Courtes", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/AKQAAOSwzd9jhi~a/s-l1600.jpg" },
+      { store: "eBay GB", price: 58.26, shipping: 13.86, currency: "GBP", url: "https://www.ebay.co.uk/itm/366856055251?_skw=Lazio+2010+home+shirt&hash=item556a5329d3%3Ag%3AAKQAAOSwzd9jhi%7Ea&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "7443 PUMA SS LAZIO 1900 Home Match Jersey 2010/2011 Historic T-Shirt", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/AKQAAOSwzd9jhi~a/s-l1600.jpg" },
     ],
   },
 {
@@ -93331,6 +93336,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay FR", price: 69.24, shipping: 16.9, currency: "EUR", url: "https://www.ebay.fr/itm/407409001054?_skw=Lazio+maillot+third&hash=item5edb78025e%3Ag%3A-VUAAOSwOGdkv6LF&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "MIZUNO SS Lazio Maillot Third 2023/2024 Blanc GARA P2GAAX84 01", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/-VUAAOSwOGdkv6LF/s-l1600.jpg" },
+      { store: "eBay GB", price: 57.76, shipping: 13.87, currency: "GBP", url: "https://www.ebay.co.uk/itm/366812624442?_skw=Lazio+2023+third+shirt&hash=item5567bc763a%3Ag%3A-VUAAOSwOGdkv6LF&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "7462 Mizuno Ss Lazio Third Jersey 2023/2024 Match T-Shirt P2GaAx84 01", inStock: true, sizes: ["4XL"], imageUrl: "https://i.ebayimg.com/images/g/-VUAAOSwOGdkv6LF/s-l1600.jpg" },
     ],
   },
 {
@@ -93476,6 +93482,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay DE", price: 92.66, shipping: 16.97, currency: "EUR", url: "https://www.ebay.de/itm/307258897644?_skw=Tottenham+Hotspur+Ausweichtrikot&hash=item478a0eb4ec%3Ag%3A%7ERkAAeSwfmdq5gYb&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Tottenham Hotspur Spurs Puma 2011/2012 Away Third 3rd Shirt Jersey - Large - New", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/~RkAAeSwfmdq5gYb/s-l1600.jpg" },
+      { store: "eBay GB", price: 52.7, shipping: 3.38, currency: "GBP", url: "https://www.ebay.co.uk/itm/147399094280?_skw=Tottenham+Hotspur+2011+third+shirt&hash=item2251abb008%3Ag%3APtwAAeSwlnZqPmqB&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma Tottenham Hotspur Spurs 2011/2012 Third Shirt - SZ XL", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/PtwAAeSwlnZqPmqB/s-l1600.jpg" },
     ],
   },
 {
