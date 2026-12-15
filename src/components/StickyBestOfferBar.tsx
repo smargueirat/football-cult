@@ -66,7 +66,8 @@ export default function StickyBestOfferBar({
           <p className="text-[10px] uppercase tracking-wide text-[#a8926a]">{fromLabel}</p>
           <p className="truncate text-lg font-semibold leading-tight text-[#B45309]">{total}</p>
           <p className="truncate text-[11px] leading-tight text-[#675c44]">
-            {store} <NoCommissionTag store={store} />
+            {store}
+            <NoCommissionTag store={store} plain />
             {badge ? ` · ${badge}` : ""}
             {approx ? ` · ${approx}` : ""}
           </p>

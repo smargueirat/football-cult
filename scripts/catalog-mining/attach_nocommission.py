@@ -25,6 +25,7 @@ from collections import defaultdict
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from extract import match_team, team_re_all
+from mine_futbolemotion_jerseys import variant
 from refresh import split_blocks
 from refresh_offers import PRODUCTS_TS, js_ok, load_json
 
@@ -113,7 +114,7 @@ def attach(src, mpn_of, snaps, verbose=False):
     for u, c in mpn_of.items():
         if u in url_ficha and c:
             fichas[c.strip().upper()].add(url_ficha[u])
-    stats, add = defaultdict(int), defaultdict(list)
+    stats, add = defaultdict(int), defaultdict(dict)
     for store, items in snaps.items():
         _, cur, ship = STORES[store]
         for code, it in items.items():
@@ -148,14 +149,24 @@ def attach(src, mpn_of, snaps, verbose=False):
             if "inStock: true" not in b:
                 stats[st + "ficha sin otra oferta en stock"] += 1
                 continue
-            add[i].append(offer_line(store, cur, it["price"], ship(it["price"]), it["url"],
-                                     clean_title(it["name"], code), sizes))
-            stats[st + "añadidas"] += 1
+            # Una oferta por tienda y variante (jugador/manga) en cada ficha: dos
+            # códigos de la misma prenda (otra talla de niño, otro dorsal) se
+            # quedan en la más barata. La web identifica las filas por tienda.
+            k = (store, variant(it["name"]))
+            prev = add[i].get(k)
+            if prev:
+                stats[st + "dudosa (misma tienda y variante en la ficha)"] += 1
+                if prev[0] <= it["price"]:
+                    continue
+            else:
+                stats[st + "añadidas"] += 1
+            add[i][k] = (it["price"], offer_line(store, cur, it["price"], ship(it["price"]), it["url"],
+                                                 clean_title(it["name"], code), sizes))
             if verbose:
                 print(f"  + {fld(b, 'id'):40} {it['price']:>7} {it['name']}")
-    for i, lines in add.items():
+    for i, by_key in add.items():
         cut = blocks[i].rindex("    ],\n")
-        blocks[i] = blocks[i][:cut] + "".join(lines) + blocks[i][cut:]
+        blocks[i] = blocks[i][:cut] + "".join(line for _, line in by_key.values()) + blocks[i][cut:]
     return head + "".join(blocks) + tail, dict(stats)
 
 
@@ -188,14 +199,15 @@ def _test():
     assert clean_title("Camiseta adidas España 26 JN4390", "JN4390") == "Camiseta adidas España 26"
     src = ("x\nconst productsData = [\n"
            '  {\n    id: "a",\n    teamKey: "boca",\n    typeKey: "home",\n    brand: "adidas",\n    offers: [\n'
-           '      { store: "X", price: 90, url: "u1", inStock: true },\n'
+           '      { store: "X", price: 90, url: "u1", inStock: true },\n      { store: "Y", price: 95, url: "u1b", inStock: true },\n'
            '      { store: "Futbolmania", price: 1, url: "old", inStock: true, sizes: [] },\n    ],\n  },\n'
            '  {\n    id: "b",\n    teamKey: "boca",\n    offers: [\n      { store: "X", price: 90, url: "u2", inStock: false },\n    ],\n  },\n'
            "];\n")
     it = dict(inStock=True, sizes=["M"], price=80.0, brand="adidas", url="fm", name="Cam Boca Juniors JN1")
-    out, st = attach(src, {"u1": "JN1", "u2": "JN2"}, {"Futbolmania": {"JN1": it, "JN2": it}})
+    out, st = attach(src, {"u1": "JN1", "u2": "JN2", "u1b": "JN3"}, {"Futbolmania": {"JN1": it, "JN2": it, "JN3": {**it, "price": 70.0}}})
     assert 'url: "old"' not in out and out.count('store: "Futbolmania"') == 1, out
-    assert 'price: 80.0, shipping: 5.99' in out and 'title: "Cam Boca Juniors"' in out, out
+    assert 'price: 70.0, shipping: 5.99' in out and out.count('store: "Futbolmania"') == 1, out
+    assert clean_title("Cam Boca Juniors JN1", "JN1") == "Cam Boca Juniors"
     assert st["Futbolmania: ficha sin otra oferta en stock"] == 1, st
     print("ok")
 

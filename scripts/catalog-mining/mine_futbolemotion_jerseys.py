@@ -142,7 +142,7 @@ def team_colors():
 def variant(title):
     """Misma clave que variantKey() de jerseyVersion.ts (jugador/hincha + manga)."""
     t = title.lower()
-    player = bool(re.search(r"\b(authentic|aut[eé]ntic[ao]|player version|match version|heat[ .-]*rdy|dri[ .-]*fit[ .-]*adv)\b", t))
+    player = bool(re.search(r"\b(authentic|aut[eé]ntic[ao]|jugador|player version|match version|heat[ .-]*rdy|dri[ .-]*fit[ .-]*adv)\b", t))
     long_ = bool(re.search(r"\b(manga larga|long sleeves?|ml)\b|m/l", t))
     return ("player" if player else "fan", "long" if long_ else "short")
 

@@ -13,9 +13,11 @@ const TITLE = {
   it: "Questo negozio non ci paga commissioni. Lo mostriamo solo per confrontare.",
 };
 
-export default function NoCommissionTag({ store }: { store: string }) {
+export default function NoCommissionTag({ store, plain }: { store: string; plain?: boolean }) {
   const { locale } = useLanguage();
   if (!isNoCommissionStore(store)) return null;
+  // plain: dentro de una línea de texto corta (barra fija), sin chip.
+  if (plain) return <span title={TITLE[locale]}>{` · ${LABEL[locale]}`}</span>;
   return (
     <span
       title={TITLE[locale]}
