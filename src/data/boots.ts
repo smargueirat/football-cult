@@ -1040,7 +1040,7 @@ const legacyBootProducts: BootProduct[] = [
 // Soicos (Nike CL/AR, Puma AR): sus tiendas bloquean al scan (sin navegador), así que esta sección
 // solo se refresca desde Chrome con scripts/catalog-mining/soicos_apply.py, que pone la fecha acá.
 // Pasados SOICOS_MAX_DAYS sin refrescar no se publica: stock sin verificar (ver README "Soicos").
-export const SOICOS_VERIFIED = "2026-12-14";
+export const SOICOS_VERIFIED = "2026-12-15";
 const SOICOS_MAX_DAYS = 7;
 
 const browserMinedBootProducts: BootProduct[] = [
@@ -1732,7 +1732,7 @@ const browserMinedBootProducts: BootProduct[] = [
     offers: [
       {
         store: "PumaAR",
-        price: 367999.0,
+        price: 344999.0,
         shipping: 0,
         currency: "ARS",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14084&dl=https%3A%2F%2Far.puma.com%2Fpd%2Fbotines-de-futbol-ultra-nitrotm-7-ultimate-mxsg-unisex%2F109229.html%3Fcolor%3D01",
