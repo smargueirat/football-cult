@@ -2139,6 +2139,9 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/205763308754",  # kids (giovane); Maglia home Nike Pumas UNAM 2018 nuova con etichette giovane media pre
     "/itm/175885826862",  # kids (giovane); Maglia calcio Nike Dri-Fit Pumas UNAM 20/21 Home Futbol nuova con etic
     "/itm/198619561215",  # kids (giovane); PUMA Pumas UNAM 2013/2014 maglia home giovane grande
+    # --- Daily pass 2026-12-15, ebay_gb_retro ---
+    "/itm/257281400127",  # player print (Ibrahimovic 10) on suecia-retro-2016-home
+    "/itm/960245919969",  # Bloemfontein Celtic (South Africa) on celtic-retro-201819-away
 ]
 
 
