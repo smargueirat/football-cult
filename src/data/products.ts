@@ -32027,6 +32027,7 @@ const productsData = [
       { store: "eBay", price: 26.17, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/198389702449?_skw=Bosnia+and+Herzegovina+home+soccer+jersey&hash=item2e30f29f31%3Ag%3AZPcAAeSw72lqG5Xu&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bosnia and Herzegovina 2026 Home jersey", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/ZPcAAeSw72lqG5Xu/s-l1600.jpg" },
       { store: "eBay ES", price: 37.18, shipping: 21.54, currency: "EUR", url: "https://www.ebay.es/itm/398247827151?_skw=Bosnia+and+Herzegovina+home+soccer+jersey&hash=item5cb96b96cf%3Ag%3Ab34AAeSwoi5qcZFA&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta local Kelme Bosnia y Herzegovina 2026 Copa Mundial (Džeko #11) - Mediana", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/b34AAeSwoi5qcZFA/s-l1600.jpg" },
       { store: "eBay IT", price: 39.43, shipping: 15.93, currency: "EUR", url: "https://www.ebay.it/itm/327222755735?_skw=Bosnia+and+Herzegovina+home+soccer+jersey&hash=item4c2fff0197%3Ag%3ANGEAAeSwkXBqFx%7Eq&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7m38IlB1VjEds1I%2FZi4OjWGbEMWPlBVJ4pf8b3UEmWgcySaoWwQqYFKn9VKVxm%2BR6C5yimnKqJwZGiEUUHVvWYKb3e5X8Hrl4kSjW0s4Wm7XC5OA8lbTidvkdQnhdzWUxkxaK9DJZDDYnuQIr5EgxtENWwlq2%2FFi3AZOsyQl81yAZSv1l5JZvCR3Ba1UVLpXxLGXvVMkDWT%2BZp8T%2FoQ6bhHfE650abgZS2yfKLCfEncuY5qT0pu%2FeUIGSq%2FC4YzsalTEEl2DopCPImTwNnnDZPbY6GArP%2BybQKbPp62Cs5wStls4se1xKC4xNcSR%2FuvespUIiDOpfX%2BYJoCVKQ3Pk0c&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "MAGLIA CALCIO BOSNIA KELME 2026 HOME disponibile UPS GIORNO SUCCESSIVO - Spedito dalla Florida", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/NGEAAeSwkXBqFx~q/s-l1600.jpg" },
+      { store: "Subside Sports", price: 99.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46920768742&a=3013769&m=130968", title: "Kelme Bosnia and Herzegovina Authentic Home Shirt 2026", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/BosniaHSS2627_auth_a.jpg?height=8000" },
     ],
   },
 {
@@ -94166,6 +94167,19 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay DE", price: 27.95, shipping: 1.85, currency: "EUR", url: "https://www.ebay.de/itm/407205161300?_skw=Udinese+Ausweichtrikot&hash=item5ecf51a954%3Ag%3A-IMAAeSw-C9qob8X&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Third Ausweich  Trikot Jersey  UDINESE CALCIO Italien  2013  L neu mit Etikett ", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/-IMAAeSw-C9qob8X/s-l1600.jpg" },
+    ],
+  },
+
+{
+    id: "napoli-home-202627",
+    teamKey: "napoli",
+    season: "2026/27",
+    typeKey: "home",
+    colorHex: "#12A0D7",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 183.57, shipping: 21.43, currency: "EUR", url: "https://www.ebay.de/itm/278420726694?_skw=Napoli+Heimtrikot&hash=item40d32b23a6%3Ag%3ApdgAAeSw-U5qvAFa&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "SSC Napoli EA7 2026/27 Centenary Home Authentic Shirt Größe L neu mit Etikett 100 Jahre", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/pdgAAeSw-U5qvAFa/s-l1600.jpg" },
     ],
   },
 
