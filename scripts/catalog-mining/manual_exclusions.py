@@ -12,6 +12,11 @@ change between mining runs.
 """
 
 MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
+    # 2026-12-15: Foot-Store ES/FR titulan "Segunda Equipación FC Barcelona 2026/27"
+    # a la camiseta de ENTRENAMIENTO Kobe/Strike morada (IQ1304-505, confirmado
+    # por foto y por Futbolmania); caía en barcelona-away-202627 a 47 EUR.
+    "pclick.php?p=45443804119&",
+    "iq1304-505",
     "/itm/820395915434",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
     "/itm/377559081948",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
     "/itm/920116070816",  # 2026-12-12 eBay FR cur-add: eBay FR: low-price fake/print seller, reproduction, long sleeve, or design/season mismatch vs ficha
