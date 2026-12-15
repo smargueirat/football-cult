@@ -75917,6 +75917,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay GB", price: 52.7, shipping: 2.89, currency: "GBP", url: "https://www.ebay.co.uk/itm/366680760117?_skw=Birmingham+City+home+soccer+jersey&hash=item555fe05f35%3Ag%3Aap4AAeSw4ptqr-5r&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Royal Blue Nike Birmingham City FC 2026/27 Home Jersey Shirt UK L", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/ap4AAeSw4ptqr-5r/s-l1600.jpg" },
+      { store: "Subside Sports", price: 109.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=47138403927&a=3013769&m=130968", title: "Nike Birmingham City Home Shirt 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/BirminghamCityHSS2627_a.jpg?height=8000" },
     ],
   },
 {
@@ -84464,6 +84465,7 @@ const productsData = [
     offers: [
       { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fbrighton-seagulls-home-soccer-jersey-2026-27%3Fvariant%3D68021002829929", title: "Brighton Seagulls Home Soccer Jersey 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Brighton_HoveAlbionHomeJersey202627_2.webp?v=1794281157" },
       { store: "eBay GB", price: 89.99, shipping: 3.75, currency: "GBP", url: "https://www.ebay.co.uk/itm/960237804765?_skw=Brighton+home+soccer+jersey&hash=itemdf92a21cdd%3Ag%3ASlsAAeSwR7drBUUE&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "2026-2027 Brighton Home Shirt Nike", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/SlsAAeSwR7drBUUE/s-l1600.jpg" },
+      { store: "Subside Sports", price: 109.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=47138403948&a=3013769&m=130968", title: "Nike Brighton & Hove Albion Home Shirt 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/BrightonHSS2627_a.jpg?height=8000" },
     ],
   },
 {
@@ -84477,6 +84479,7 @@ const productsData = [
     offers: [
       { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fbrighton-seagulls-third-away-soccer-jersey-2026-27%3Fvariant%3D68021007810665", title: "Brighton Seagulls Third Away Soccer Jersey 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Brighton_HoveAlbionThirdJersey202627_1.webp?v=1794281422" },
       { store: "eBay GB", price: 89.99, shipping: 3.75, currency: "GBP", url: "https://www.ebay.co.uk/itm/168884062825?_skw=Brighton+third+soccer+jersey&hash=item2752464a69%3Ag%3AtDQAAeSwCKxrBYRF&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "2026-2027 Brighton Third Shirt Nike", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/tDQAAeSwCKxrBYRF/s-l1600.jpg" },
+      { store: "Subside Sports", price: 109.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=47138403926&a=3013769&m=130968", title: "Nike Brighton & Hove Albion Third Shirt 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/Brighton3rdSS2627_a.jpg?height=8000" },
     ],
   },
 {
@@ -93274,7 +93277,7 @@ const productsData = [
     ],
   },
 
-  {
+{
     id: "atalanta-fourth-202627",
     teamKey: "atalanta",
     season: "2026/27",
@@ -93287,7 +93290,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 95.0, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnew-balance%2Fatalanta-4th-kit-2026-2027", title: "Camiseta New Balance Atalanta 4th Kit 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/324754/750/camiseta-new-balance-atalanta-4th-kit-2026-2027-1.jpg" },
     ],
   },
-  {
+{
     id: "intermilan-fourth-202526",
     teamKey: "intermilan",
     season: "2025/26",
@@ -93299,9 +93302,12 @@ const productsData = [
     offers: [
       { store: "Futbol Emotion", price: 59.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Finter-milan-cuarta-equipacion-2025-2026-blue", title: "Camiseta Nike Inter Milan Cuarta Equipación 2025-2026", inStock: true, sizes: ["S"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/300413/750/camiseta-nike-inter-milan-cuarta-equipacion-2025-2026-blue-1.jpg" },
       { store: "Futbol Emotion", price: 74.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Finter-milan-cuarta-equipacion-authentic-2025-2026-blue", title: "Camiseta Nike Authentic Inter Milan Cuarta Equipación 2025-2026", inStock: true, sizes: ["M"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/300417/750/camiseta-nike-inter-milan-cuarta-equipacion-authentic-2025-2026-blue-1.jpg" },
+      { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Finter-milan-acg-fourth-away-soccer-jersey-2025-26%3Fvariant%3D42881002733673", title: "Inter Milan ACG Fourth Away Soccer Jersey 2025/26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/InterMilanFourthJersey202526_2.webp?v=1773643239" },
+      { store: "FootStoreES", price: 53.67, shipping: 11.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=43745921508&a=3013769&m=65912", title: "Camiseta Cuarta Equipación Inter de Milán ACG 2025/26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_im6998-413_01.webp&feedId=89032&k=af9cf99f26ee3c8c71ea04fb17fe8642db44e890" },
+      { store: "FootStoreFR", price: 53.81, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fim6998-413-maillot-fourth-inter-milan-acg-2025-26-hyper-blue-black-safety-orange", title: "Maillot Fourth Inter Milan ACG 2025/26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_im6998-413_01.webp" },
     ],
   },
-  {
+{
     id: "mancity-fourth-202526",
     teamKey: "mancity",
     season: "2025/26",
@@ -93313,9 +93319,16 @@ const productsData = [
     offers: [
       { store: "Futbol Emotion", price: 44.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fmanchester-city-cuarta-equipacion-2025-2026-green-terrain", title: "Camiseta Puma Manchester City Cuarta Equipación 2025-2026", inStock: true, sizes: ["L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/264047/750/camiseta-puma-manchester-city-cuarta-equipacion-2025-2026-green-terrain-1.jpg" },
       { store: "Futbol Emotion", price: 63.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fauthentic-manchester-city-cuarta-equipacion-2025-2026-green-terrain", title: "Camiseta Puma Authentic Manchester City Cuarta Equipación 2025-2026", inStock: true, sizes: ["S", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/264036/750/camiseta-puma-authentic-manchester-city-cuarta-equipacion-2025-2026-green-terrain-1.jpg" },
+      { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fmanchester-city-ea-sports-fourth-jersey-2025-26%3Fvariant%3D42663744864361", title: "Manchester City EA Sports Fourth Jersey 2025/26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Manchester_City_EA_Sports_Fourth_Jersey_202526.png?v=1762409499" },
+      { store: "FootStoreES", price: 75.0, shipping: 11.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=43945466851&a=3013769&m=65912", title: "Camiseta Cuarta Equipación Manchester City 2025/26", inStock: true, sizes: ["L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2Fu%2Fpuma-782692-04-green-1.webp&feedId=89032&k=a54f721a7e4c94e4bd02aeaf63dc57e2bbb808a2" },
+      { store: "FootStoreFR", price: 75.0, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F782692-04-maillot-fourth-manchester-city-2025-26-green", title: "Maillot Fourth Manchester City 2025/26", inStock: true, sizes: ["L", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma-782692-04-green-1.webp" },
+      { store: "SportIsGoodES", price: 75.0, shipping: 11.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46878047350&a=3013769&m=65906", title: "Camiseta Cuarta Equipación Manchester City 2025/26", inStock: true, sizes: ["L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2Fu%2Fpuma-782692-04-green-1.webp&feedId=119546&k=a54f721a7e4c94e4bd02aeaf63dc57e2bbb808a2" },
+      { store: "SportIsGoodFR", price: 75.0, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F782692-04-maillot-fourth-manchester-city-2025-26-green", title: "Maillot Fourth Manchester City 2025/26", inStock: true, sizes: ["L", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma-782692-04-green-1.webp" },
+      { store: "ForumSport", price: 95.99, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=43698238087&a=3013769&m=23805", title: "Puma manchester city 25/26 cuarta equipacion authentic camiseta de fútbol oficiales", inStock: true, sizes: ["S"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001080498-00-S-M-20251020153911.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjIxMXxpbWFnZS9qcGVnfGFHWTRMMmhoWVM4eE16STFPRGszTmpBd01qQTNPQzl0WldScFlYTmZNVEF3TVRBNE1EUTVPRjh3TUY5VFgwMHRNakF5TlRFd01qQXhOVE01TVRFdWFuQm58NGM5ZGU0MTFjY2IyZmViYTQwNTE3MWViMzRhNGQxZTY4MGU2MmQyMjNiNDJkNTg0NDIyMWE4MTUwNjNjZTNiYw&feedId=58083&k=3716a60d8e5353625003eef0f97be16a7ea6af49" },
+      { store: "Pro:Direct Soccer", price: 35.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/puma-manchester-city-25-26-fourth-shirt-green-terrain-mens-replica-1034140", title: "Puma Manchester City 25/26 Fourth Shirt", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/1034140_main.jpg?v=1796202488" },
     ],
   },
-  {
+{
     id: "mancity-fourth-kids",
     teamKey: "mancity",
     season: "2025/26",
@@ -93329,7 +93342,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 31.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fmanchester-city-cuarta-equipacion-2025-2026-nino-green-terrain", title: "Camiseta Puma Manchester City Cuarta Equipación 2025-2026 Niño", inStock: false, sizes: ["9-10"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/264048/750/camiseta-puma-manchester-city-cuarta-equipacion-2025-2026-nino-green-terrain-1.jpg" },
     ],
   },
-  {
+{
     id: "mancity-fourth-202627",
     teamKey: "mancity",
     season: "2026/27",
@@ -93343,7 +93356,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 169.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fmanchester-city-primera-equipacion-authentic-2026-2027-maple-syrup-black", title: "Camiseta Puma Authentic Manchester City x C.P. Company Cuarta Equipación 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/353850/750/camiseta-puma-authentic-manchester-city-cuarta-equipacion-2026-2027-maple-syrup-black-1.jpg" },
     ],
   },
-  {
+{
     id: "porto-fourth-202526",
     teamKey: "porto",
     season: "2025/26",
@@ -93356,7 +93369,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 53.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnew-balance%2Ffc-porto-cuarta-equipacion-2025-2026-dark-blue", title: "Camiseta New Balance Fc Porto Cuarta Equipación 2025-2026", inStock: true, sizes: ["S", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/273732/750/camiseta-new-balance-fc-porto-cuarta-equipacion-2025-2026-dark-blue-1.jpg" },
     ],
   },
-  {
+{
     id: "porto-fourth-kids",
     teamKey: "porto",
     season: "2025/26",
@@ -93370,7 +93383,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 33.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnew-balance%2Ffc-porto-cuarta-equipacion-2025-2026-nino-dark-blue", title: "Camiseta New Balance Fc Porto Cuarta Equipación 2025-2026 Niño", inStock: true, sizes: ["XS", "S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/273729/750/camiseta-new-balance-fc-porto-cuarta-equipacion-2025-2026-nino-dark-blue-1.jpg" },
     ],
   },
-  {
+{
     id: "porto-fourth-202627",
     teamKey: "porto",
     season: "2026/27",
@@ -93381,9 +93394,11 @@ const productsData = [
     brand: "newbalance",
     offers: [
       { store: "Futbol Emotion", price: 94.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnew-balance%2Ffc-porto-cuarta-equipacion-2026-2027-black", title: "Camiseta New Balance Fc Porto Cuarta Equipación 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/323797/750/camiseta-new-balance-fc-porto-cuarta-equipacion-2026-2027-black-1.jpg" },
+      { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Ffc-porto-fourth-away-soccer-jersey-2026-27%3Fvariant%3D68205969539177", title: "FC Porto Fourth Away Soccer Jersey 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/FCPortoFourthJersey202627_3.webp?v=1796117033" },
+      { store: "Pro:Direct Soccer", price: 85.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/new-balance-fc-porto-26-27-fourth-shirt-black-orange-mens-replica-4007265", title: "New Balance FC Porto 26/27 Fourth Shirt", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/4007265_main.jpg?v=1796209170" },
     ],
   },
-  {
+{
     id: "porto-fourth-negro-202627-kids",
     teamKey: "porto",
     season: "2026/27",
@@ -93397,7 +93412,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 74.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnew-balance%2Ffc-porto-cuarta-equipacion-2026-2027-nino-black", title: "Camiseta New Balance Fc Porto Cuarta Equipación 2026-2027 Niño", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/323796/750/camiseta-new-balance-fc-porto-cuarta-equipacion-2026-2027-nino-black-1.jpg" },
     ],
   },
-  {
+{
     id: "rangers-fourth-202526",
     teamKey: "rangers",
     season: "2025/26",
@@ -93408,6 +93423,140 @@ const productsData = [
     brand: "umbro",
     offers: [
       { store: "Futbol Emotion", price: 51.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fumbro%2Fglasgow-rangers-cuarta-equipacion-2025-2026-naranja", title: "Camiseta Umbro Glasgow Rangers Cuarta Equipación 2025-2026", inStock: true, sizes: ["S", "M"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/292765/750/camiseta-umbro-glasgow-rangers-cuarta-equipacion-2025-2026-naranja-1.jpg" },
+    ],
+  },
+{
+    id: "como-fourth-202526",
+    teamKey: "como",
+    season: "2025/26",
+    typeKey: "fourth",
+    colorHex: "#0F3460",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "ComoFCShop", price: 275.0, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=128133&awinaffid=3013769&ued=https%3A%2F%2Fshop.comofootball.com%2Fproducts%2Fcomo-rhude-fourth-jersey%3Fvariant%3D57290056237438", title: "Como 1907 x RHUDE x Adidas Fourth Jersey 2025/26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0842/2899/7401/files/Image_1_7.jpg?v=1778922724" },
+    ],
+  },
+{
+    id: "barcelona-fourth-202526",
+    teamKey: "barcelona",
+    season: "2025/26",
+    typeKey: "fourth",
+    colorHex: "#004D98",
+    colorHexSecondary: "#A50044",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "FootStoreES", price: 53.67, shipping: 11.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=43288561413&a=3013769&m=65912", title: "Camiseta Cuarta Equipación FC Barcelona 2025/26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F2%2F0%2F2025_11_nike_fz1304-432_0.webp&feedId=89032&k=925d3e39d69b4ffcf6280c6db562410fba8386ce" },
+      { store: "FootStoreFR", price: 53.81, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffz1304-432-maillot-fourth-fc-barcelone-2025-26-gym-blue-gym-blue-salsa-red-opti-yellow", title: "Maillot Fourth FC Barcelone 2025/26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/2/0/2025_11_nike_fz1304-432_0.webp" },
+      { store: "ForumSport", price: 78.39, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=43262751690&a=3013769&m=23805", title: "Nike barcelona 25/26 cuarta equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001068858-00-S-M-20251114103519.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTY1M3xpbWFnZS9qcGVnfGFETmlMMmc0T1M4eE16TXhNRFkxT0RBeE9UTTFPQzl0WldScFlYTmZNVEF3TVRBMk9EZzFPRjh3TUY5VFgwMHRNakF5TlRFeE1UUXhNRE0xTVRrdWFuQm58YWIzZmVmNzA0MDM5ZDY2YTMxN2U0ODFjYmFiODQ3YWI4YjAwMWVhNTc2YjBlZjg5ZWE1ODAzZTgxYmUxYzVhZg&feedId=58083&k=c91cca9929cc0e9c6be9f6fb65cf6a6530333e3b" },
+    ],
+  },
+{
+    id: "costamarfil-away-2025",
+    teamKey: "costamarfil",
+    season: "2025",
+    typeKey: "away",
+    colorHex: "#F77F00",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "FootStoreES", price: 77.5, shipping: 11.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46917478322&a=3013769&m=65912", title: "Camiseta 2ª Equipación Côte d'Ivoire CAN 2025", inStock: true, sizes: ["XS", "S", "L", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2Fu%2Fpuma_777210-02_1-nw111924.webp&feedId=89032&k=8c720f419b044118211581ee8238756a0012a21e" },
+      { store: "FootStoreFR", price: 77.08, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F777210-02-maillot-exterieur-cote-d-ivoire-can-2025-white", title: "Maillot Exterieur Côte d'Ivoire CAN 2025", inStock: true, sizes: ["XS", "S", "L", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma_777210-02_1-nw111924.webp" },
+      { store: "SportIsGoodFR", price: 78.59, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F777210-02-maillot-exterieur-cote-d-ivoire-can-2025-white", title: "Maillot Exterieur Côte d'Ivoire CAN 2025", inStock: true, sizes: ["XS", "S", "L", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma_777210-02_1-nw111924.webp" },
+    ],
+  },
+{
+    id: "versailles78-fourth-202526",
+    teamKey: "versailles78",
+    season: "2025/26",
+    typeKey: "fourth",
+    colorHex: "#00843D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "FootStoreES", price: 75.74, shipping: 11.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44291088753&a=3013769&m=65912", title: "Camiseta Cuarta Equipación FC Versailles 78 2025/26", inStock: true, sizes: ["S", "XL", "XXL", "3XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fk%2Fa%2Fkappa-372c33w-a02-yellow-gold-rich-blue-iris-white-69c250b67ba54-1.webp&feedId=89032&k=728e0fdd24da0a912f4a1b8d2600743bb270535a" },
+      { store: "FootStoreFR", price: 75.8, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F372c33w-a02-maillot-fourth-fc-versailles-78-2025-26-yellow-gold-rich-blue-iris-white", title: "Maillot Fourth FC Versailles 78 2025/26", inStock: true, sizes: ["S", "XL", "XXL", "3XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-372c33w-a02-yellow-gold-rich-blue-iris-white-69c250b67ba54-1.webp" },
+      { store: "SportIsGoodFR", price: 75.8, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F372c33w-a02-maillot-fourth-fc-versailles-78-2025-26-yellow-gold-rich-blue-iris-white", title: "Maillot Fourth FC Versailles 78 2025/26", inStock: true, sizes: ["S", "XL", "XXL", "3XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-372c33w-a02-yellow-gold-rich-blue-iris-white-69c250b67ba54-1.webp" },
+    ],
+  },
+{
+    id: "frankfurt-fourth-202526",
+    teamKey: "frankfurt",
+    season: "2025/26",
+    typeKey: "fourth",
+    colorHex: "#E1000F",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "PlanetFoot", price: 69.95, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fmaillot-eintracht-frankfurt-fourth-special-edition-homme-2025-26-noir%3Fvariant%3D51325539352917", title: "Maillot Eintracht Frankfurt Fourth Special Edition Homme 2025/26 Noir", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/maillot-special-edition-eintracht-frankfurt-25-26-adulte-adidas-planetfoot1.avif?v=1756552717" },
+    ],
+  },
+{
+    id: "benfica-fourth-202526",
+    teamKey: "benfica",
+    season: "2025/26",
+    typeKey: "fourth",
+    colorHex: "#E30613",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "Pro:Direct ES", price: 60.0, shipping: 3.62, currency: "EUR", url: "https://www.prodirectsport.es/products/camiseta-cuarta-de-adidas-del-benfica-25-26-azul-marino-collegiate-replica-para-hombre-1043276", title: "adidas Benfica 25/26 Fourth Shirt", inStock: true, sizes: ["XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/1043276_list.jpg?v=1796239196" },
+      { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fbenfica-fourth-away-soccer-jersey-2025-26%3Fvariant%3D43042236891241", title: "Benfica Fourth Away Soccer Jersey 2025/26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/benficafourthaway202526_1.webp?v=1774336108" },
+      { store: "Pro:Direct Soccer", price: 85.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/adidas-benfica-25-26-fourth-shirt-collegiate-navy-mens-replica-1043276", title: "adidas Benfica 25/26 Fourth Shirt", inStock: true, sizes: ["XS", "S", "XXL", "3XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/1043276_list.jpg?v=1796238942" },
+    ],
+  },
+{
+    id: "leverkusen-fourth-202526",
+    teamKey: "leverkusen",
+    season: "2025/26",
+    typeKey: "fourth",
+    colorHex: "#E32221",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "Pro:Direct ES", price: 45.0, shipping: 3.62, currency: "EUR", url: "https://www.prodirectsport.es/products/camiseta-cuarta-de-new-balance-del-bayer-leverkusen-para-la-temporada-25-26-de-primavera-verano-estampado-diseno-varios-replica-para-hombre-1027695", title: "New Balance Bayer Leverkusen 25/26 SS Fourth Shirt", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/1027695_main.jpg?v=1795099655" },
+      { store: "Pro:Direct Soccer", price: 40.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/new-balance-bayer-leverkusen-25-26-ss-fourth-shirt-print-pattern-misc-mens-replica-1027695", title: "New Balance Bayer Leverkusen 25/26 SS Fourth Shirt", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/1027695_main.jpg?v=1795099658" },
+    ],
+  },
+{
+    id: "lille-fourth-202627",
+    teamKey: "lille",
+    season: "2026/27",
+    typeKey: "fourth",
+    colorHex: "#E0122A",
+    colorHexSecondary: "#004A94",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "Pro:Direct ES", price: 95.0, shipping: 3.62, currency: "EUR", url: "https://www.prodirectsport.es/products/camiseta-cuarta-de-new-balance-del-losc-lille-26-27-negro-amarillo-replica-para-hombre-4007275", title: "New Balance LOSC Lille 26/27 Fourth Shirt", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/4007275_main.jpg?v=1795171119" },
+      { store: "Pro:Direct Soccer", price: 85.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/new-balance-losc-lille-26-27-fourth-shirt-black-yellow-mens-replica-4007275", title: "New Balance LOSC Lille 26/27 Fourth Shirt", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/4007275_main.jpg?v=1795170257" },
+    ],
+  },
+{
+    id: "brighton-away-202627",
+    teamKey: "brighton",
+    season: "2026/27",
+    typeKey: "away",
+    colorHex: "#0057B8",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "Subside Sports", price: 109.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=47138403928&a=3013769&m=130968", title: "Nike Brighton & Hove Albion Away Shirt 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/BrightonASS2627_a.jpg?height=8000" },
+      { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fbrighton-seagulls-away-soccer-jersey-2026-27%3Fvariant%3D68021007548521", title: "Brighton Seagulls Away Soccer Jersey 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Brighton_HoveAlbionAwayJersey202627_2.webp?v=1794281305" },
+    ],
+  },
+
+{
+    id: "barcelona-fourth-women",
+    teamKey: "barcelona",
+    season: "2025/26",
+    typeKey: "fourth",
+    colorHex: "#004D98",
+    colorHexSecondary: "#A50044",
+    jerseyPattern: "solid",
+    ageGroup: "women",
+    offers: [
+      { store: "FootStoreES", price: 70.63, shipping: 11.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=43288561419&a=3013769&m=65912", title: "Camiseta Cuarta Equipación Mujer FC Barcelona 2025/26", inStock: true, sizes: ["XS", "S", "M", "L"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F2%2F0%2F2025_11_nike_fz1308-432_0.webp&feedId=89032&k=b1a5f0aea8b177f3f8d95180d2693dc69682c56b" },
+      { store: "FootStoreFR", price: 70.45, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffz1308-432-maillot-fourth-femme-fc-barcelone-2025-26-gym-blue-salsa-red-opti-yellow", title: "Maillot Fourth femme FC Barcelone 2025/26", inStock: true, sizes: ["XS", "S", "M"], imageUrl: "https://cdn.blazimg.com/1800/product/2/0/2025_11_nike_fz1308-432_0.webp" },
     ],
   },
 ];

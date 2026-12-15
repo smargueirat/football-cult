@@ -377,6 +377,11 @@
   "qid": "Q1027157"
  },
  "Farum Park": null,
+ "Field Mill": {
+  "city": "Mansfield",
+  "desc": "house in Mansfield, Nottinghamshire, England, UK",
+  "qid": "Q26576749"
+ },
  "Fir Park Stadium": {
   "city": "North Lanarkshire",
   "desc": "football stadium in North Lanarkshire, Scotland, UK",
@@ -475,6 +480,11 @@
   "city": "Vratsa",
   "desc": "sports venue in Vratsa, Bulgaria",
   "qid": "Q2984648"
+ },
+ "Ibercaja Estadio": {
+  "city": "Zaragoza",
+  "desc": "football stadium in Zaragoza, Spain",
+  "qid": "Q135682568"
  },
  "Ibrox Stadium": {
   "city": "Glasgow",

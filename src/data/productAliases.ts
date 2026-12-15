@@ -23,7 +23,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "frankfurt-retro-2000-home": "frankfurt-retro-1999-home",
   // 2026-12-13: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
-  "brighton-away-202627": "brighton-away-202526",
   "deportivo-retro-202425-third": "deportivo-third-202526",
   "perugia-retro-2017-away": "perugia-retro-201011-away",
   "athleticbilbao-goalkeeper-away-202526": "athleticbilbao-goalkeeper-202526",
@@ -63,7 +62,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "realvalladolid-retro-202425-home": "realvalladolid-home-202526",
   "suecia-retro-202223-home": "suecia-retro-202324-home",
   "vancouverwhitecaps-retro-2019-home": "vancouverwhitecaps-retro-201920-home",
-  "costamarfil-away-2025": "costamarfil-away-2026",
   "intermiami-retro-2024-third": "intermiami-retro-202425-third",
   "atleticonacional-retro-2024-away": "atleticonacional-away-202627",
   "croacia-retro-2012-home": "croacia-retro-201415-home",
