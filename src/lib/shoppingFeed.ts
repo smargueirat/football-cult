@@ -12,6 +12,7 @@ import { ColorKey, productColorKey } from "@/lib/colorClassify";
 import { HUB } from "@/lib/hubStrings";
 import type { HubLocale } from "@/data/teamMeta";
 import { gtinFor, mpnFor } from "@/lib/offerGtin";
+import { isNoCommissionStore } from "@/lib/commissionRates";
 
 // Mismo bucketeo de color que ya usa el filtro del catálogo (ColorKey),
 // solo traducido a texto plano para el feed -- no es un dato nuevo.
@@ -121,7 +122,7 @@ export function buildShoppingFeedXml(
   const items = products
     .map((product) => {
       const offer = bestOfferForCurrencyAndCountry(
-        product.offers,
+        product.offers.filter((o) => !isNoCommissionStore(o.store)),
         currency,
         country,
         requireExplicitWorldwide

@@ -26,7 +26,9 @@ const PLAYER_STRONG =
 // 428 títulos de eBay lo usan así, contra ~34 de tiendas oficiales.
 // Tomarlo como versión jugador ahí habría etiquetado mal cientos de
 // ofertas, así que solo cuenta fuera de los marketplaces.
-const PLAYER_BRAND_LINE = /\b(authentic|authentique|aut[eé]ntic[ao])\b/;
+// "Jugador" suelto: así titulan las tiendas argentinas ("Titular Jugador",
+// Newsport, 2026-12-15); en marketplaces no cuenta, igual que Authentic.
+const PLAYER_BRAND_LINE = /\b(authentic|authentique|aut[eé]ntic[ao]|jugador)\b/;
 
 const MARKETPLACES = new Set([
   "eBay",

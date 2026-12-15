@@ -22,6 +22,7 @@ import { CONV } from "@/lib/convStrings";
 import { retailerCountText } from "@/lib/retailerFamily";
 import { useSearchFilter } from "@/lib/search/SearchFilterContext";
 import { offersWithSize, SIZE_SCOPE, sortedSizes } from "@/lib/sizeScope";
+import NoCommissionTag from "@/components/NoCommissionTag";
 
 // Mismo patrón que BootDetailClient.tsx (foto grande + selector de
 // oferta + selector de talla real por oferta), generalizado para
@@ -134,6 +135,7 @@ export default function GearDetailClient({
                   </span>
                 )}
               </p>
+              <NoCommissionTag store={offer.store} />
               <button
                 type="button"
                 onClick={(e) => {

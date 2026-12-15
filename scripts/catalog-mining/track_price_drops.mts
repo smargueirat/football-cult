@@ -36,6 +36,7 @@ import { ballProducts } from "../../src/data/balls";
 import { trainingProducts } from "../../src/data/training";
 import { appendChanges, loadArchive, massDropDays, verifiedDrop } from "../../src/lib/priceArchive";
 import { ticketTemplatePrices } from "../../src/lib/offerMoney";
+import { isNoCommissionStore } from "../../src/lib/commissionRates";
 
 const HERE = import.meta.dirname;
 const REPO_ROOT = path.join(HERE, "..", "..");
@@ -108,6 +109,9 @@ function main() {
       current[o.url] = { price: o.price, currency: o.currency };
       const d = verifiedDrop(o.url, o.price, o.currency, arch);
       if (!d || mass.has(`${o.store}|${d.since}`)) continue;
+      // Tiendas sin comisión: solo para comparar en la ficha, nunca se
+      // promocionan (Ofertas, Telegram). Su historial sí se guarda arriba.
+      if (o.store && isNoCommissionStore(o.store)) continue;
       // Entradas: ni precio de plantilla (antes o ahora) ni un precio visto
       // una sola vez; la reventa cambia cada día.
       if (section === "entradas") {

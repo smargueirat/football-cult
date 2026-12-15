@@ -21,6 +21,7 @@ import { bootOfferTotalInEUR, offerTotalInEUR, type BootCurrencyCode, type Offer
 import { gearName, jerseyName, type GearLike } from "@/lib/seoMeta";
 import { productImage } from "@/lib/productPhoto";
 import { CONV } from "@/lib/convStrings";
+import { isNoCommissionStore } from "@/lib/commissionRates";
 
 export interface DealOffer {
   store: string;
@@ -237,6 +238,7 @@ export function todaysDeals(
     (!category || (r.section === "camiseta" && teamCategory[(r.item as unknown as Product).teamKey] === category)) &&
     (r.section !== "camiseta" || seasonSortValue((r.item as unknown as Product).season) >= 2025) &&
     isComparableStore(r.store) &&
+    !isNoCommissionStore(r.store) &&
     r.pct >= 5 &&
     r.eur <= 1000;
   const seen = new Set<string>();

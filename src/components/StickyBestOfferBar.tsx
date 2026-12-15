@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import NoCommissionTag from "@/components/NoCommissionTag";
 
 // Barra fija inferior del celular: UN toque lleva a la mejor tienda. Muestra
 // la tienda y el total, así que el botón dice adónde va y cuánto cuesta.
@@ -65,7 +66,7 @@ export default function StickyBestOfferBar({
           <p className="text-[10px] uppercase tracking-wide text-[#a8926a]">{fromLabel}</p>
           <p className="truncate text-lg font-semibold leading-tight text-[#B45309]">{total}</p>
           <p className="truncate text-[11px] leading-tight text-[#675c44]">
-            {store}
+            {store} <NoCommissionTag store={store} />
             {badge ? ` · ${badge}` : ""}
             {approx ? ` · ${approx}` : ""}
           </p>

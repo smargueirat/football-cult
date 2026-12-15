@@ -6,6 +6,7 @@ import { useCountry } from "@/lib/country/CountryContext";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { trackOfferClick } from "@/lib/analytics";
 import { goHref, type GoKind } from "@/lib/go";
+import NoCommissionTag from "@/components/NoCommissionTag";
 
 // Mismo layout visual que CompareOfferRow.tsx, pero para una BootOffer
 // real en vez de una Offer de camiseta: sin useLiveOfferCosts (esa
@@ -47,7 +48,10 @@ export default function CompareBootOfferRow({
       }`}
     >
       <div className="flex items-center justify-between gap-2">
-        <span className="text-sm font-semibold text-[#1a1a1a]">{offer.store}</span>
+        <span className="flex flex-wrap items-center gap-2">
+          <span className="text-sm font-semibold text-[#1a1a1a]">{offer.store}</span>
+          <NoCommissionTag store={offer.store} />
+        </span>
         {isBest && (
           <span className="rounded-full bg-[#1B3B2B] px-2 py-0.5 text-[10px] font-semibold text-[#F3E9C9]">
             {t.product.bestPrice}

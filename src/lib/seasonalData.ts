@@ -13,6 +13,7 @@ import { countDistinctRetailers } from "@/lib/retailerFamily";
 import { MARKET } from "@/lib/seoMeta";
 import { bootLinesOf } from "@/lib/bootLines";
 import { currentGiftSeason, todayIso } from "@/lib/seasonal";
+import { isNoCommissionStore } from "@/lib/commissionRates";
 
 // Datos de /black-friday y /regalos-futbol. SOLO servidor. Todo sale de lo
 // que ya usan /bajadas-de-precio y /minimos-historicos (dealsData.ts) y del
@@ -68,7 +69,10 @@ export function bfReference(locale: HubLocale, section: RefRow["section"], n: nu
     const live = item.offers.filter((o) => o.inStock !== false && o.price > 0 && offerShipsTo(o.store, country));
     const stores = countDistinctRetailers(live);
     if (stores < 2) continue;
-    const o = live.reduce((b, x) => (eurOf(section, x) < eurOf(section, b) ? x : b));
+    // Lo que se destaca es siempre de una tienda que paga; las sin comisión solo cuentan como tienda comparada.
+    const paid = live.filter((x) => !isNoCommissionStore(x.store));
+    if (!paid.length) continue;
+    const o = paid.reduce((b, x) => (eurOf(section, x) < eurOf(section, b) ? x : b));
     const s = offerPriceStats(o.url, a);
     if (!s || s.current !== o.price || s.currency !== o.currency) continue;
     rows.push({ section, item, store: o.store, price: o.price, currency: o.currency, offerUrl: o.url, min: s.min, minDate: s.minDate, days: s.coverageDays, stores });

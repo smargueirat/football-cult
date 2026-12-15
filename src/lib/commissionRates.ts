@@ -166,6 +166,14 @@ const RATES: Record<string, number> = {
   // programa en Awin (ID 6667) figura inactivo al 2026-09-29.
   "Pro:Direct ES": 0.02,
   "Pro:Direct Soccer": 0.02,
+  // Tiendas SIN acuerdo (2026-12-15, decisión del dueño): se muestran
+  // siempre, solo para comparar, con la etiqueta "Sin comisión"
+  // (NoCommissionTag). 0 explícito: el 3 % por defecto les haría ganar
+  // desempates contra tiendas que sí pagan.
+  Futbolmania: 0,
+  Newsport: 0,
+  "Tienda River": 0,
+  "Boca Shop": 0,
   // Enlaces sovrn.co (Sovrn Commerce): SÍ monetizan (estaban en 0); tarifa
   // no publicada, se usa la de por defecto.
   "Classic Football Shirts": 0.03,
@@ -175,6 +183,11 @@ const RATES: Record<string, number> = {
 // Conservador a propósito: una tienda que no está en la tabla no debería
 // ganarle el primer puesto a una que sí conocemos.
 const DEFAULT_RATE = 0.03;
+
+/** Tienda que no nos paga nada (tarifa 0 explícita): se marca en la web. */
+export function isNoCommissionStore(store: string): boolean {
+  return RATES[store] === 0;
+}
 
 export function commissionRate(store: string): number {
   return RATES[store] ?? DEFAULT_RATE;

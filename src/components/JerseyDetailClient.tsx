@@ -45,6 +45,7 @@ import type { OfferPriceStats } from "@/lib/priceArchive";
 import ReportProductModal from "./ReportProductModal";
 
 import { bestPerRetailer, countDistinctRetailers, retailerCountText } from "@/lib/retailerFamily";
+import NoCommissionTag from "@/components/NoCommissionTag";
 const BADGE_COLORS = ["#1F6F4C", "#B45309", "#2563EB", "#7C3AED", "#DB2777", "#0891B2"];
 
 function badgeColor(store: string) {
@@ -461,6 +462,7 @@ export default function JerseyDetailClient({
             <div>
               <div className="flex flex-wrap items-center gap-2">
                 <p className="font-card-title text-base tracking-wide text-[#1B3B2B]">{offer.store}</p>
+                <NoCommissionTag store={offer.store} />
                 {/* La versión se muestra SIEMPRE que la ficha
                     tenga las dos: si no se ve, el usuario cree
                     que la de jugador a 150 EUR y la de hincha a

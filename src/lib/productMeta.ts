@@ -486,6 +486,16 @@ export const storeShipping: Record<string, CountryCode[] | "all"> = {
   // EE.UU. Envío estándar a Reino Unido 4,99 GBP; al resto del mundo cobra
   // otra tarifa (~11 GBP) que la oferta no refleja, así que solo Reino Unido.
   "Pro:Direct Soccer": ["GB"],
+  // Futbolmania (futbolmania.com, Barcelona; SIN comisión, solo para comparar):
+  // 5,99 EUR a la península, gratis desde 100 EUR (futbolmania.zendesk.com,
+  // art. 4.1/4.2, leído 2026-12-15). Al extranjero el coste solo sale en el
+  // checkout, así que solo España. Baleares/Canarias cuestan más (9,30/17 EUR).
+  Futbolmania: ["ES"],
+  // Newsport, Tienda River y Boca Shop (VTEX, SIN comisión): tiendas
+  // argentinas, solo envían dentro de Argentina. Envío sin medir.
+  Newsport: ["AR"],
+  "Tienda River": ["AR"],
+  "Boca Shop": ["AR"],
   // Reebok (reebok.eu, feed Awin "Reebok DE"): selector de país de la tienda
   // cruzado con los países del sitio. Envío estándar 5,99 EUR por debajo de
   // 50 EUR (9,95 a CZ/CH, 5,99 GBP a GB), gratis desde 50 -- medido en

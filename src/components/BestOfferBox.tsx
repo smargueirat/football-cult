@@ -1,4 +1,5 @@
 import type { OfferPriceStats } from "@/lib/priceArchive";
+import NoCommissionTag from "@/components/NoCommissionTag";
 
 /** Prueba social que se puede comprobar: tiendas comparadas y, solo si el
  *  precio de hoy ES el mínimo de nuestro archivo (14+ días, con cambios),
@@ -49,7 +50,7 @@ export default function BestOfferBox({
           {approx && <span className="ml-2 text-sm font-normal text-[#675c44]">{approx}</span>}
         </p>
         <p className="truncate text-sm text-[#675c44]">
-          {store}
+          {store} <NoCommissionTag store={store} />
           {badge && (
             <span className="ml-2 rounded-full bg-[#B45309]/15 px-2 py-0.5 align-middle text-[10px] font-semibold uppercase tracking-wide text-[#B45309]">
               {badge}

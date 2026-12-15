@@ -26,6 +26,7 @@ import ReturnCapture from "@/components/ReturnCapture";
 import { CONV } from "@/lib/convStrings";
 import { useSearchFilter } from "@/lib/search/SearchFilterContext";
 import { offersWithSize } from "@/lib/sizeScope";
+import NoCommissionTag from "@/components/NoCommissionTag";
 
 // Aviso cuando la ficha viene del catálogo con talla filtrada.
 const SIZE_SCOPE: Record<string, { only: string; all: string; back: string }> = {
@@ -153,6 +154,7 @@ export default function BootDetailClient({
                   </span>
                 )}
               </p>
+              <NoCommissionTag store={offer.store} />
               <button
                 type="button"
                 onClick={(e) => {

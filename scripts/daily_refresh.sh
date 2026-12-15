@@ -23,6 +23,11 @@ python3 -u scripts/catalog-mining/refresh_offers.py --apply
 # Camisetas nuevas de Futbol Emotion (2026-10-09): mismo feed y misma guarda;
 # solo añade ofertas/fichas, el precio y stock de mañana los pone refresh_offers.
 python3 -u scripts/catalog-mining/mine_futbolemotion_jerseys.py --apply
+# Tiendas SIN comisión (2026-12-15): Futbolmania y Newsport/Tienda River/Boca
+# Shop, solo para comparar. Sus snapshots los bajan futbolmania_feed.py y
+# vtex_ar_feed.py desde su propio crontab; esto solo los cuelga de las fichas
+# existentes por código de fabricante (y los caduca a los 3 días).
+python3 -u scripts/catalog-mining/attach_nocommission.py --apply
 python3 -u scripts/boots-mining/refresh_boots.py 2>&1 | grep -E "WARNING|ABORT|Error|===|^(total|new|products|existing|legacy|fichas)" || true
 python3 -u scripts/gear-mining/refresh_gear.py 2>&1 | tail -8
 if ! python3 scripts/gear-mining/check_gear_ids.py; then
