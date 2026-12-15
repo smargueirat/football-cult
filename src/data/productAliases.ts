@@ -17,7 +17,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "realmadrid-goalkeeper-third-202526-kids": "realmadrid-goalkeeper-kids",
   "monaco-away-202526": "monaco-away-202627",
   "como-retro-202324-away": "como-retro-202425-away",
-  "penarol-home-2026": "penarol-retro-2023-home",
   "barcelona-retro-202425-away": "bar-away-2025",
   "coventry-retro-201012-home": "coventry-retro-201011-home",
   "frankfurt-retro-2000-home": "frankfurt-retro-1999-home",
@@ -52,7 +51,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "leeds-retro-197781-home": "leeds-retro-1977-home",
   "marseille-retro-201516-home": "marseille-retro-201314-home",
   "benfica-retro-201617-away": "benfica-retro-202324-away",
-  "leon-away-202526": "leon-retro-202425-away",
   "serbia-retro-202223-away": "serbia-retro-2022-away",
   "croacia-retro-201618-home": "croacia-retro-201415-home",
   "boca-retro-199900-home": "boca-retro-2000-home",
@@ -2104,7 +2102,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // 2026-09-30: misma camiseta en dos fichas (temporada o variante mal
   // asignada por el refresco nocturno, ver refresh.py); la vacía redirige.
   "costamarfil-home-2025": "costamarfil-home-2026",
-  "chivas-away-202526": "chivas-away-202627",
   "sunderland-away-202526": "sunderland-away-202627",
   "realmadrid-prematch-202627": "realmadrid-prematch-202526",
   "newcastle-home-202627": "newcastle-home-202526",
