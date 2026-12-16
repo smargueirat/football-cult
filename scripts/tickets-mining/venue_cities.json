@@ -234,6 +234,11 @@
   "desc": "football stadium in Estoril, Portugal",
   "qid": "Q1370647"
  },
+ "Estadio Beira-Rio": {
+  "city": "Porto Alegre",
+  "desc": "football stadium in Porto Alegre, Brazil",
+  "qid": "Q1050224"
+ },
  "Estadio Carlos Belmonte": null,
  "Estadio Carlos Tartiere": {
   "city": "Oviedo",
@@ -634,6 +639,11 @@
  },
  "Nou Estadi Encamp": null,
  "Nuevo Arcangel": null,
+ "Nuevo Estadio de Los Carmenes": {
+  "city": "Granada",
+  "desc": "football stadium in Granada, Spain",
+  "qid": "Q574565"
+ },
  "Old Trafford": {
   "city": "Manchester",
   "desc": "football stadium in Manchester, England",
@@ -873,6 +883,7 @@
   "desc": "multi-use stadium in Troyes, France",
   "qid": "Q2001732"
  },
+ "Stade de la Foret": null,
  "Stade de la Meinau": {
   "city": "Strasbourg",
   "desc": "football stadium in Strasbourg, France",
