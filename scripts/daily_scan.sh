@@ -121,11 +121,9 @@ if [[ $CLAUDE_EXIT -ne 0 ]]; then
 fi
 rm -f "$SCAN_MARK"
 
-if printf '%s' "$REFRESH_OUT" | grep -q '^AVISO amazon:'; then
-  send_alert "Amazon: ofertas sin verificar a punto de caducar" "$(printf '%s' "$REFRESH_OUT" | grep -A200 '^AVISO amazon:' | grep -E '^(AVISO|    )')
-
-Sin PA-API no se puede leer el precio de Amazon en bloque: cada oferta caduca (inStock:false) a los 14 días sin verificar. Abrir cada enlace, corregir el precio en src/data/products.ts si cambió y marcarla verificada con el comando de arriba."
-fi
+# Aviso de Amazon por mail retirado (2026-12-16, decisión del dueño): no hay
+# forma automática de verificarlas (captcha, sin PA-API) y se dejan caducar
+# solas a los 14 días. refresh_offers.py sigue imprimiendo 'AVISO amazon:'.
 
 if printf '%s' "$REFRESH_OUT" | grep -q '^STALE '; then
   send_alert "Feeds sin actualizar (más de 48 h)" "$(printf '%s' "$REFRESH_OUT" | grep -E '^(STALE|FAIL) ')
