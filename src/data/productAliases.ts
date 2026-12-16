@@ -123,7 +123,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "serbia-retro-2011-away": "serbia-retro-201819-away",
   "serbia-retro-202223-home": "serbia-retro-2022-home",
   "marseille-goalkeeper-202526": "marseille-goalkeeper-202627",
-  "sanlorenzo-home-2026": "sanlorenzo-retro-2008-home",
   "ucrania-retro-2021-home": "ucrania-retro-202224-home",
   "bayern-retro-202425-goalkeeper": "bay-goalkeeper-202526",
   "chelsea-retro-202122-home": "chelsea-retro-202021-home",
