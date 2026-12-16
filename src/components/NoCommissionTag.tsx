@@ -21,7 +21,7 @@ export default function NoCommissionTag({ store, plain }: { store: string; plain
   return (
     <span
       title={TITLE[locale]}
-      className="rounded-full border border-[#1B3B2B]/30 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-[#1B3B2B]/70"
+      className="inline-block whitespace-nowrap rounded-full border border-[#1B3B2B]/30 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-[#1B3B2B]/70"
     >
       {LABEL[locale]}
     </span>
