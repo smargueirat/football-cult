@@ -10,6 +10,12 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-16: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "mkdons-retro-201718-third": "mkdons-retro-2024-third",
+  "brasil-retro-2004-home": "brasil-retro-200607-home",
+  "manutd-retro-202122-training": "manutd-retro-202223-training",
+  "freiburg-home-202627": "freiburg-retro-202324-home",
   // 2026-12-15: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "tailandia-retro-2018-away": "tailandia-retro-2022-away",
@@ -504,7 +510,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "grecia-retro-2014-away": "grecia-retro-201415-away",
   "argentina-retro-2024-away": "argentina-retro-202425-away-mens",
-  "brasil-retro-200405-home": "brasil-retro-2004-home",
+  "brasil-retro-200405-home": "brasil-retro-200607-home",
   "finlandia-retro-201819-away": "finlandia-away-202526",
   "manutd-retro-201516-home": "manutd-retro-201617-home",
   "finlandia-retro-201617-away": "finlandia-away-202526",

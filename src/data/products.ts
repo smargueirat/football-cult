@@ -25205,20 +25205,6 @@ const productsData = [
     ],
   },
 {
-    id: "brasil-retro-2004-home",
-    teamKey: "brasil",
-    season: "2004",
-    typeKey: "retro",
-    colorHex: "#FFCC29",
-    colorHexSecondary: "#0F5A2E",
-    jerseyPattern: "solid",
-    brand: "other",
-    offers: [
-      { store: "eBay", price: 60.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/298707799163?_skw=Brazil+home+soccer+jersey&hash=item458c5f4c7b%3Ag%3AHIAAAeSwWphqtzVF&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2004 Retro Brazil Home  Long Sleeve Jersey Size M", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/HIAAAeSwWphqtzVF/s-l1600.jpg" },
-      { store: "eBay GB", price: 21.49, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/800694657271?_skw=Brazil+2004+home+shirt&hash=itemba6d1ee0f7%3Ag%3A-h8AAeSwWt1qsSzW&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Brazil Nike 2004 2006 Yellow Home Football Shirt Retro Ronaldinho R9 Size Small", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/-h8AAeSwWt1qsSzW/s-l1600.jpg" },
-    ],
-  },
-{
     id: "brasil-retro-2018-home",
     teamKey: "brasil",
     season: "2018",
@@ -55197,19 +55183,6 @@ const productsData = [
       { store: "Subside Sports", price: 99.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46920769356&a=3013769&m=130968", title: "adidas Man Utd Home Shirt 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/ManUtdHSS2627_a.jpg?height=8000" },
       { store: "SportIsGoodFR", price: 72.59, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fka6871-maillot-domicile-manchester-united-2026-27-mufred", title: "Maillot Domicile Manchester United 2026/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_ka6871_1_apparel_photography_front_center_view_white.webp" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ka6871", title: "Camiseta adidas Manchester United 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
-    ],
-  },
-{
-    id: "manutd-retro-202122-training",
-    teamKey: "manutd",
-    season: "2021/22",
-    typeKey: "retro",
-    colorHex: "#000000",
-    colorHexSecondary: "#DA020E",
-    jerseyPattern: "solid",
-    brand: "adidas",
-    offers: [
-      { store: "Amazon", price: 47.99, shipping: 0.0, currency: "EUR", url: "https://www.amazon.es/dp/B098FJ48YY?tag=footballcult-21", title: "adidas Manchester United Temporada 2021/22 Camiseta Entrenamiento", inStock: false, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://m.media-amazon.com/images/I/71inS2bBbKL._AC_SL1500_.jpg" },
     ],
   },
 {
@@ -86325,20 +86298,6 @@ const productsData = [
     ],
   },
 {
-    id: "mkdons-retro-201718-third",
-    teamKey: "mkdons",
-    season: "2017/18",
-    typeKey: "retro",
-    colorHex: "#FFFFFF",
-    colorHexSecondary: "#000000",
-    jerseyPattern: "solid",
-    brand: "errea",
-    offers: [
-      { store: "eBay ES", price: 41.94, shipping: 16.9, currency: "EUR", url: "https://www.ebay.es/itm/365484825905?_skw=MK+Dons+third+soccer+jersey&hash=item551897dd31%3Ag%3A0MgAAOSwNetn5AXw&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lfXy7E3ghESTgfFnAu1CSOkkTAtMRd9%2BWAiXGTR91pgdBEldKPbwkEj2hR0bGgT6%2Bvc%2B6mg%2B8n%2FomHzMaIY6GyE1RBkpJkbmKsLLaLTj4e5s455Tr6g13JLHCIAS96h87Uz25ScFSW9TKvp2fDmG8gmn3o1Q8RZv4csd4vjb6rjs2MFqhbBLlX1bmtn%2B7RCNN7iZdqlkerYOMEvWBICQ1S872SDmRLTm8NLwqNKLIGBeA%2B4h0WdtSnTdhn%2BHcnNuAZbgpDP9mfbqzDyFb0XuAwK0ci2Egj%2BS0OwsW4jRh6IMB5%2FPEWC7ZbBIRiNodV4hQ%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "MN186 ERREA MK DONS TERCERA CAMISETA PARA HOMBRE CARRERAS 2017/18", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/0MgAAOSwNetn5AXw/s-l1600.jpg" },
-      { store: "eBay GB", price: 40.93, shipping: 13.92, currency: "GBP", url: "https://www.ebay.co.uk/itm/407370465480?_skw=MK+Dons+2017+third+shirt&hash=item5ed92c00c8%3Ag%3A0MgAAOSwNetn5AXw&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "MN186 Errea Mk Dons Third Jersey Men Match 2017/18", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/0MgAAOSwNetn5AXw/s-l1600.jpg" },
-    ],
-  },
-{
     id: "norwich-retro-201718-third",
     teamKey: "norwich",
     season: "2017/18",
@@ -86543,18 +86502,6 @@ const productsData = [
     offers: [
       { store: "eBay DE", price: 69.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/407026336623?_skw=1.+FC+Magdeburg+Heimtrikot&hash=item5ec4a9036f%3Ag%3AZnkAAeSwogFqPQ9v&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hummel 1. FCM FC Magdeburg Herren Trikot Home Heim weiß blau 2026 2027 Gr. M XXL", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/ZnkAAeSwogFqPQ9v/s-l1600.jpg" },
       { store: "Subside Sports", price: 89.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46920768158&a=3013769&m=130968", title: "Hummel 1. FC Magdeburg Home Shirt 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/FCMagdeburgHSS2627_a.jpg?height=8000" },
-    ],
-  },
-{
-    id: "freiburg-home-202627",
-    teamKey: "freiburg",
-    season: "2026/27",
-    typeKey: "home",
-    colorHex: "#000000",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay DE", price: 149.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/860150270884?_skw=SC+Freiburg+Heimtrikot&hash=itemc844f38ba4%3Ag%3ALOMAAeSwZihq-4i8&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Derry Scherhant SC Freiburg Trikot 2026/2027 Heim-Jersey 7 Home 26/27 Heimtrikot", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/LOMAAeSwZihq-4i8/s-l1600.jpg" },
     ],
   },
 {
@@ -92482,20 +92429,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay FR", price: 85.92, shipping: 14.33, currency: "EUR", url: "https://www.ebay.fr/itm/960126601551?_skw=Manchester+United+maillot+domicile&hash=itemdf8c01494f%3Ag%3AnjQAAeSw4g9o4mTe&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Manchester United 2017-2018 Maillot Domicile De Football (BNWT) Taille M", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/njQAAeSw4g9o4mTe/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "hansarostock-home-202627",
-    teamKey: "hansarostock",
-    season: "2026/27",
-    typeKey: "home",
-    colorHex: "#004B9B",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    brand: "reebok",
-    offers: [
-      { store: "Reebok UK", price: 75.0, shipping: 0.0, currency: "GBP", url: "https://www.awin1.com/pclick.php?p=45516549610&a=3013769&m=121516", title: "Reebok - Hansa Rostock 2026/27 Men's Home Shirt, BLUE/WHITE, Size: S", inStock: false, sizes: ["S"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0897%2F4467%2F1068%2Ffiles%2FHSAR15016RMA-8979_01.jpg%3Fv%3D1787070888&feedId=112612&k=4f3defa77d9e26201b77eb27f294b6c7146631c2" },
-      { store: "Reebok DE", price: 85.0, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45520079048&a=3013769&m=121508", title: "Hansa Rostock 2026/27 Herren Heimtrikot, BLUE/WHITE", inStock: false, sizes: ["S"], imageUrl: "https://cdn.shopify.com/s/files/1/0897/4467/1068/files/HSAR15016RMA-8979_01.jpg?v=1787070888" },
     ],
   },
 {
