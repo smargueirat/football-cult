@@ -17,7 +17,10 @@ Reglas:
   - Sin foto de la tienda (sus fotos tienen derechos): la ficha usa la de
     las tiendas con feed aprobado.
 
-Uso: python3 scripts/catalog-mining/attach_nocommission.py [--apply] [-v] [--test]
+Botas y guantes (2026-12-16): con --gear cuelga Futbolmania de boots.ts y
+gloves.ts, con la foto de la propia ficha (ver attach_gear).
+
+Uso: python3 scripts/catalog-mining/attach_nocommission.py [--gear] [--apply] [-v] [--test]
 """
 import datetime, json, os, re, sys
 from collections import defaultdict
@@ -170,6 +173,99 @@ def attach(src, mpn_of, snaps, verbose=False):
     return head + "".join(blocks) + tail, dict(stats)
 
 
+# ---- Botas y guantes (2026-12-16): solo Futbolmania. boots.ts y gloves.ts los
+# reconstruyen refresh_boots.py / refresh_gear.py cada noche (sin estas
+# ofertas), así que esto corre DESPUÉS de ellos (daily_refresh.sh).
+GEAR_STORE = "Futbolmania"
+SUP = {"¹´³": " 1/3", "²´³": " 2/3", "½": ".5"}
+
+
+def boot_sizes(sizes):
+    """'40 EU' -> '40', '40²´³ EU' -> '40 2/3', '42,5 EU' -> '42.5'. Solo tallas EU."""
+    out = []
+    for s in sizes:
+        if re.search(r"\b(UK|US)\b", s, re.I):
+            continue
+        s = re.sub(r"\s*EU\s*$", "", s.strip(), flags=re.I).replace(",", ".")
+        for k, v in SUP.items():
+            s = s.replace(k, v)
+        if re.fullmatch(r"\d{2}(\.5| 1/3| 2/3)?", s):
+            out.append(s)
+    return out
+
+
+def glove_sizes(sizes):
+    out = []
+    for s in sizes:
+        s = re.sub(r"^talla\s*", "", s.strip(), flags=re.I).replace(",", ".")
+        if re.fullmatch(r"\d{1,2}(\.5)?", s):
+            out.append(s)
+    return out
+
+
+GEAR = {"boots.ts": ("botas", boot_sizes), "gloves.ts": ("guantes", glove_sizes)}
+GEAR_STRIP = re.compile(r'\n( +)\{\n\1  store: "' + re.escape(GEAR_STORE) + r'",.*?\n\1\},', re.S)
+
+
+def gear_offer(price, url, image, sizes):
+    q = json.dumps
+    return (f'\n      {{\n        store: "{GEAR_STORE}",\n        price: {price},\n        shipping: {futbolmania_shipping(price)},\n'
+            f'        currency: "EUR",\n        url: {q(url)},\n        imageUrl: {q(image)},\n'
+            f'        sizes: [{", ".join(q(x) for x in sizes)}],\n      }},')
+
+
+def attach_gear(src, mpn_of, items, label, size_fn, verbose=False):
+    """Una oferta de Futbolmania por ficha, por código de fabricante. Foto: la
+    de la propia ficha (tienda con feed aprobado), nunca la de Futbolmania."""
+    src = GEAR_STRIP.sub("", src)
+    starts = [m.start() for m in re.finditer(r'\n  \{\n    id: "', src)]
+    spans = list(zip(starts, starts[1:] + [len(src)]))
+    url_ficha = {u: i for i, (a, b) in enumerate(spans) for u in re.findall(r'url: "([^"]+)"', src[a:b])}
+    fichas = defaultdict(set)
+    for u, c in mpn_of.items():
+        if u in url_ficha and c:
+            fichas[c.strip().upper()].add(url_ficha[u])
+    stats, best = defaultdict(int), {}
+    st = f"{GEAR_STORE} {label}: "
+    for code, it in items.items():
+        idx = fichas.get(code, set())
+        if not idx:
+            continue
+        if len(idx) != 1:
+            stats[st + "código en varias fichas"] += 1
+            continue
+        i = next(iter(idx))
+        a, b = spans[i]
+        blk = src[a:b]
+        sizes = size_fn(it["sizes"])
+        brand = re.search(r'\n    brand: "([^"]*)"', blk)
+        image = re.search(r'imageUrl: ("(?:[^"\\]|\\.)*")', blk)
+        if not it["inStock"] or it["price"] <= 0:
+            stats[st + "agotada"] += 1
+        elif not sizes:
+            stats[st + "sin tallas reconocibles"] += 1
+        elif brand and it["brand"] and brand.group(1).lower() != "other" and brand_key(brand.group(1)) != brand_key(it["brand"]):
+            stats[st + "otra marca"] += 1
+        elif not image or image.group(1) == '""':
+            stats[st + "ficha sin foto"] += 1
+        elif i in best and best[i][0] <= it["price"]:
+            stats[st + "dudosa (dos códigos en la ficha)"] += 1
+        else:
+            if i in best:
+                stats[st + "dudosa (dos códigos en la ficha)"] += 1
+            else:
+                stats[st + "añadidas"] += 1
+            best[i] = (it["price"], gear_offer(it["price"], it["url"], json.loads(image.group(1)), sizes))
+            if verbose:
+                print(f"  + {label} {re.search(r'id: \"([^\"]+)', blk).group(1):45} {it['price']:>7} {it['name']}")
+    for i in sorted(best, reverse=True):
+        a, b = spans[i]
+        cut = src.index("\n    ],", src.index("    offers: [", a))
+        assert cut < b
+        src = src[:cut] + best[i][1] + src[cut:]
+    return src, dict(stats)
+
+
 def main(argv):
     today = datetime.date.today()
     snaps = {}
@@ -194,6 +290,24 @@ def main(argv):
     return 0
 
 
+def main_gear(argv):
+    items, why = load_snapshot(STORES[GEAR_STORE][0], datetime.date.today())
+    if items is None:
+        print(f"attach_nocommission --gear: {GEAR_STORE} sin ofertas hoy ({why})")
+        items = {}
+    mpn_of = load_json(MPNS, {})
+    for fname, (label, size_fn) in GEAR.items():
+        path = os.path.join(os.path.dirname(PRODUCTS_TS), fname)
+        src = open(path, encoding="utf-8").read()
+        out, stats = attach_gear(src, mpn_of, items, label, size_fn, "-v" in argv)
+        print("attach_nocommission:", json.dumps(stats, ensure_ascii=False))
+        if "--apply" in argv and out != src:
+            open(path + ".tmp", "w", encoding="utf-8").write(out)
+            os.replace(path + ".tmp", path)
+            print(f"{fname} escrito")
+    return 0
+
+
 def _test():
     assert jersey_sizes(["XS", "2XL", "40 EU", "9-10", "7-8 años", "13-14A"]) == ["XS", "XXL", "9-10", "7-8", "13-14"]
     assert clean_title("Camiseta adidas España 26 JN4390", "JN4390") == "Camiseta adidas España 26"
@@ -209,6 +323,18 @@ def _test():
     assert 'price: 70.0, shipping: 5.99' in out and out.count('store: "Futbolmania"') == 1, out
     assert clean_title("Cam Boca Juniors JN1", "JN1") == "Cam Boca Juniors"
     assert st["Futbolmania: ficha sin otra oferta en stock"] == 1, st
+    assert boot_sizes(["40 EU", "40²´³ EU", "47¹´³ EU", "42,5 EU", "8 UK", "XL"]) == ["40", "40 2/3", "47 1/3", "42.5"]
+    assert glove_sizes(["8,5", "Talla 9", "10", "M"]) == ["8.5", "9", "10"]
+    g = ('x\nconst a = [\n  {\n    id: "b1",\n    brand: "adidas",\n    offers: [\n      {\n        store: "X",\n        price: 90,\n'
+         '        url: "ub",\n        imageUrl: "img",\n        sizes: ["40"],\n      },\n'
+         '      {\n        store: "Futbolmania",\n        price: 1,\n        url: "old",\n        imageUrl: "img",\n        sizes: [],\n      },\n    ],\n  },\n'
+         '  {\n    id: "b2",\n    brand: "nike",\n    offers: [\n      {\n        store: "X",\n        price: 50,\n        url: "ub2",\n        imageUrl: "img2",\n        sizes: ["40"],\n      },\n    ],\n  },\n];\n')
+    bi = dict(inStock=True, sizes=["41 EU"], price=120.0, brand="adidas", url="fmb", name="adidas X")
+    out, st = attach_gear(g, {"ub": "C1", "ub2": "C2"}, {"C1": bi, "C2": bi}, "botas", boot_sizes)
+    assert 'url: "old"' not in out and out.count('store: "Futbolmania"') == 1, out
+    assert 'price: 120.0,\n        shipping: 0.0' in out and 'imageUrl: "img",\n        sizes: ["41"]' in out, out
+    assert st == {"Futbolmania botas: añadidas": 1, "Futbolmania botas: otra marca": 1}, st
+    assert out.index('store: "Futbolmania"') < out.index('id: "b2"')
     print("ok")
 
 
@@ -216,4 +342,4 @@ if __name__ == "__main__":
     if "--test" in sys.argv:
         _test()
     else:
-        sys.exit(main(sys.argv[1:]))
+        sys.exit(main_gear(sys.argv[1:]) if "--gear" in sys.argv else main(sys.argv[1:]))

@@ -36,7 +36,8 @@ export interface GloveOffer {
     | "AdidasMX"
     | "AdidasCO"
     | "ForumSport"
-    | "Sportsafe UK";
+    | "Sportsafe UK"
+    | "Futbolmania";
   price: number;
   // Precio real de la talla más barata del colorway -- mismo motivo que
   // BootOffer.priceMax, algunas tiendas cobran distinto según talla del

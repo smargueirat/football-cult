@@ -34,6 +34,8 @@ if ! python3 scripts/gear-mining/check_gear_ids.py; then
   echo "check_gear_ids FALLÓ: se descartan los cambios de equipamiento de hoy"
   git checkout -- src/data/gloves.ts src/data/balls.ts src/data/apparel.ts src/data/training.ts scripts/gear-mining/gear_ids.json 2>/dev/null
 fi
+# Futbolmania en botas y guantes (2026-12-16): después de reconstruirlos.
+python3 -u scripts/catalog-mining/attach_nocommission.py --gear --apply
 
 FILES=(src/data/products.ts src/data/boots.ts src/data/bootTierData.json src/data/bootDominantColors.json
        src/data/bootAliases.json src/data/gloves.ts src/data/balls.ts src/data/apparel.ts src/data/training.ts

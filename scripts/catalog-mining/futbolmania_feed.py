@@ -20,7 +20,9 @@ import html, json, os, re, sys, time, urllib.error, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MPNS = os.path.join(HERE, "..", "..", "src", "data", "offerMpns.json")
-PRODUCTS_TS = os.path.join(HERE, "..", "..", "src", "data", "products.ts")
+DATA = os.path.join(HERE, "..", "..", "src", "data")
+# Camisetas, botas y guantes (botas/guantes desde 2026-12-16).
+CATALOGS = ["products.ts", "boots.ts", "gloves.ts"]
 OUT = os.path.expanduser("~/fc-data/feeds/FUTBOLMANIA.json")
 UA = "Mozilla/5.0 (compatible; price-check/1.0; +https://football-cult.com)"
 SITEMAP = "https://www.futbolmania.com/sitemap/site_map_productos.xml"
@@ -65,9 +67,8 @@ def parse(page):
 def main(argv):
     limit = int(argv[argv.index("--limit") + 1]) if "--limit" in argv else None
     out = next((a for a in argv if a.endswith(".json")), OUT)
-    # ponytail: solo camisetas (las URLs de products.ts); botas y guantes se suman cuando se integren.
-    jersey_urls = set(re.findall(r'url: "([^"]+)"', open(PRODUCTS_TS, encoding="utf-8").read()))
-    ours = {c.strip().upper() for u, c in json.load(open(MPNS)).items() if u in jersey_urls and c and len(c.strip()) >= 5}
+    urls = {u for f in CATALOGS for u in re.findall(r'url: "([^"]+)"', open(os.path.join(DATA, f), encoding="utf-8").read())}
+    ours = {c.strip().upper() for u, c in json.load(open(MPNS)).items() if u in urls and c and len(c.strip()) >= 5}
     st, sm = get(SITEMAP)
     theirs = {m.upper(): m for m in re.findall(r"<loc>https://www\.futbolmania\.com/es/([^<]+)</loc>", sm)}
     if st != 200 or len(theirs) < 5000:
