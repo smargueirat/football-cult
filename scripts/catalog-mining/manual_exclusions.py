@@ -2147,8 +2147,9 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     # --- Daily pass 2026-12-15, ebay_gb_retro ---
     "/itm/257281400127",  # player print (Ibrahimovic 10) on suecia-retro-2016-home
     "/itm/960245919969",  # Bloemfontein Celtic (South Africa) on celtic-retro-201819-away
+    # --- Daily pass 2026-12-16, eBay ---
+    "/itm/257899523323",  # back-only BUTCHER 6 print on rangers-retro-201112-away (eBay ES)
 ]
-
 
 def is_manually_excluded(*links):
     """True if ANY of the given URLs contains a blocklisted substring.
