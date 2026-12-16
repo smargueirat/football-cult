@@ -3,19 +3,17 @@
 // con el almacenamiento bloqueado lanza (entonces el banner reaparece en
 // cada página, que es lo correcto: sin elección guardada no se carga nada).
 export const CONSENT_KEY = "fc-consent-v1";
-export const AFFILIATE_COOKIE = "fc_aff";
-export const SKIMLINKS_PUB_ID = "307104X1795379";
 /** Evento que dispara el enlace del pie para reabrir el panel. */
 export const CONSENT_OPEN_EVENT = "fc:open-consent";
 
-export type Consent = { analytics: boolean; affiliate: boolean };
+export type Consent = { analytics: boolean };
 
 export function readConsent(): Consent | null {
   try {
     const raw = window.localStorage.getItem(CONSENT_KEY);
     if (!raw) return null;
     const v = JSON.parse(raw) as Partial<Consent>;
-    return { analytics: v.analytics === true, affiliate: v.affiliate === true };
+    return { analytics: v.analytics === true };
   } catch {
     return null;
   }
@@ -27,13 +25,11 @@ export function writeConsent(c: Consent): void {
   } catch {
     /* sin almacenamiento: la elección vale solo para esta carga */
   }
-  // Cookie de preferencia (no rastrea): deja que /go/ sepa en el servidor si
-  // puede envolver el enlace en Skimlinks.
-  document.cookie = `${AFFILIATE_COOKIE}=${c.affiliate ? 1 : 0}; Max-Age=31536000; Path=/; SameSite=Lax; Secure`;
+  // Skimlinks se retiró (rechazó el sitio, 2026-12): borrar su cookie vieja.
+  document.cookie = "fc_aff=; Max-Age=0; Path=/; SameSite=Lax; Secure";
 }
 
 const GA_ID = process.env.NEXT_PUBLIC_GA_MEASUREMENT_ID;
-const SKIMLINKS_SRC = `https://s.skimresources.com/js/${SKIMLINKS_PUB_ID}.skimlinks.js`;
 
 type W = Window & { dataLayer?: unknown[]; gtag?: (...a: unknown[]) => void };
 
@@ -56,7 +52,6 @@ function dataLayerGtag() {
 
 let defaultsSet = false;
 let gaLoaded = false;
-let skimLoaded = false;
 
 export function setConsentDefaults(): void {
   if (defaultsSet || typeof window === "undefined") return;
@@ -86,21 +81,11 @@ export function loadAnalytics(): void {
   document.head.appendChild(s);
 }
 
-export function loadSkimlinks(): void {
-  if (skimLoaded) return;
-  skimLoaded = true;
-  const s = document.createElement("script");
-  s.async = true;
-  s.src = SKIMLINKS_SRC;
-  document.body.appendChild(s);
-}
-
 /** True si el estado nuevo quita algo que ya estaba cargado en esta página. */
 export function needsReload(next: Consent): boolean {
-  return (gaLoaded && !next.analytics) || (skimLoaded && !next.affiliate);
+  return gaLoaded && !next.analytics;
 }
 
 export function applyConsent(c: Consent): void {
   if (c.analytics) loadAnalytics();
-  if (c.affiliate) loadSkimlinks();
 }

@@ -18,8 +18,6 @@ const cases: [string, string, string][] = [
     `https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=${ALL}&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fx`],
   ["Rakuten", "https://click.linksynergy.com/link?id=aG1VysDxsgw&offerid=2024748.5419617643221643756375519&type=15&murl=https%3A%2F%2Fwww.santosstore.com.br%2F2IB-2318-026",
     `https://click.linksynergy.com/link?id=aG1VysDxsgw&offerid=2024748.5419617643221643756375519&type=15&murl=https%3A%2F%2Fwww.santosstore.com.br%2F2IB-2318-026&u1=${ALL}`],
-  ["Skimlinks", "https://go.skimresources.com/?id=307104X1795379&xs=1&url=https%3A%2F%2Fwww.prodirectsport.es%2Fp",
-    `https://go.skimresources.com/?id=307104X1795379&xs=1&url=https%3A%2F%2Fwww.prodirectsport.es%2Fp&xcust=${ALL}`],
   ["Webgains", "https://track.webgains.com/click.html?wgcampaignid=1&wgprogramid=2&wgtarget=https%3A%2F%2Fx.co.uk%2F",
     `https://track.webgains.com/click.html?wgcampaignid=1&wgprogramid=2&wgtarget=https%3A%2F%2Fx.co.uk%2F&clickref=${ALL}`],
   // Sin sub-id: tal cual.
@@ -41,8 +39,8 @@ assert.strictEqual(untracked(cases[1][1]), "https://www.x.es/a?b=1");
 assert.strictEqual(untracked(cases[0][1]), null); // pclick: el destino lo resuelve Awin
 assert.strictEqual(untracked(cases[3][1]), "https://www.futbolemotion.com/es/x");
 assert.strictEqual(untracked(cases[4][1]), "https://www.santosstore.com.br/2IB-2318-026");
-assert.strictEqual(untracked(cases[8][1]), "https://www.nike.cl/x/p");
-assert.strictEqual(untracked(cases[7][1]), "https://www.amazon.es/dp/B09HN39LXJ");
+assert.strictEqual(untracked(cases[7][1]), "https://www.nike.cl/x/p");
+assert.strictEqual(untracked(cases[6][1]), "https://www.amazon.es/dp/B09HN39LXJ");
 assert.doesNotMatch(untracked(cases[2][1])!, /campid|mkevt|customid|toolid|mkrid|mkcid/);
 assert.match(untracked(cases[2][1])!, /^https:\/\/www\.ebay\.es\/itm\/137722044673\?_skw=/);
 
@@ -50,8 +48,8 @@ assert.match(untracked(cases[2][1])!, /^https:\/\/www\.ebay\.es\/itm\/1377220446
 assert.strictEqual(soicosLink("https://www.nike.cl/x%C2%A0y/p"), "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fx%25C2%25A0y%2Fp");
 assert.match(soicosLink("https://www.nike.com.ar/x/p"), /pid=14661&/);
 assert.match(soicosLink("https://ar.puma.com/x.html"), /pid=14084&/);
+assert.strictEqual(soicosLink(cases[7][1]), cases[7][1]);
 assert.strictEqual(soicosLink(cases[8][1]), cases[8][1]);
-assert.strictEqual(soicosLink(cases[9][1]), cases[9][1]);
 assert.strictEqual(untracked(soicosLink("https://www.nike.cl/x%C2%A0y/p")), "https://www.nike.cl/x%C2%A0y/p");
 
 // ---- Filtro de bots

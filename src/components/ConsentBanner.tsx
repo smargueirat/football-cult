@@ -24,7 +24,6 @@ export default function ConsentBanner() {
   const [open, setOpen] = useState(false);
   const [panel, setPanel] = useState(false);
   const [analytics, setAnalytics] = useState(false);
-  const [affiliate, setAffiliate] = useState(false);
   const firstRef = useRef<HTMLButtonElement>(null);
   const rootRef = useRef<HTMLDivElement>(null);
 
@@ -51,7 +50,6 @@ export default function ConsentBanner() {
     const reopen = () => {
       const saved = readConsent();
       setAnalytics(saved?.analytics ?? false);
-      setAffiliate(saved?.affiliate ?? false);
       setPanel(true);
       setOpen(true);
     };
@@ -86,7 +84,6 @@ export default function ConsentBanner() {
     const reload = needsReload(next);
     writeConsent(next);
     setAnalytics(next.analytics);
-    setAffiliate(next.affiliate);
     setOpen(false);
     setPanel(false);
     // Retirar un permiso no deshace scripts ya ejecutados: recargar es la
@@ -141,18 +138,6 @@ export default function ConsentBanner() {
                 <span className="text-[#B8AF98]">{c.analyticsDesc}</span>
               </span>
             </label>
-            <label className="flex items-start gap-3">
-              <input
-                type="checkbox"
-                checked={affiliate}
-                onChange={(e) => setAffiliate(e.target.checked)}
-                className="mt-1 h-5 w-5 shrink-0 accent-[#C9A24B]"
-              />
-              <span>
-                <span className="block font-semibold">{c.affiliateLabel}</span>
-                <span className="text-[#B8AF98]">{c.affiliateDesc}</span>
-              </span>
-            </label>
           </div>
         )}
 
@@ -160,14 +145,14 @@ export default function ConsentBanner() {
           <button
             type="button"
             ref={firstRef}
-            onClick={() => choose({ analytics: true, affiliate: true })}
+            onClick={() => choose({ analytics: true })}
             className={`${btn} border-[#C9A24B] bg-[#C9A24B] text-[#1b1812] hover:bg-[#E9D38F]`}
           >
             {c.accept}
           </button>
           <button
             type="button"
-            onClick={() => choose({ analytics: false, affiliate: false })}
+            onClick={() => choose({ analytics: false })}
             className={`${btn} border-[#C9A24B] bg-[#C9A24B] text-[#1b1812] hover:bg-[#E9D38F]`}
           >
             {c.reject}
@@ -175,7 +160,7 @@ export default function ConsentBanner() {
           {panel ? (
             <button
               type="button"
-              onClick={() => choose({ analytics, affiliate })}
+              onClick={() => choose({ analytics })}
               className={`${btn} border-[#C9A24B]/60 text-[#F3E9C9] hover:bg-white/10`}
             >
               {c.save}

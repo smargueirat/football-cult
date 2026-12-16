@@ -161,9 +161,10 @@ const RATES: Record<string, number> = {
   NikeCL: 0.03,
   NikeAR: 0.03,
   PumaAR: 0.03,
-  // Pro:Direct España y Reino Unido: enlace directo que monetiza Skimlinks
-  // (Pro:Direct paga 3% en esa red; Skimlinks se queda una parte). Su
-  // programa en Awin (ID 6667) figura inactivo al 2026-09-29.
+  // Pro:Direct España y Reino Unido: enlace directo. Lo monetizaba Skimlinks,
+  // que rechazó el sitio (2026-12) y se retiró: hoy NO paga nada. Su
+  // programa en Awin (ID 6667) figura inactivo al 2026-09-29. Pasarlo a 0
+  // ("Sin comisión") lo saca también de ofertas y del feed: decisión del dueño.
   "Pro:Direct ES": 0.02,
   "Pro:Direct Soccer": 0.02,
   // Tiendas SIN acuerdo (2026-12-15, decisión del dueño): se muestran

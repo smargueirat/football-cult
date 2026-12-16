@@ -31,7 +31,7 @@ function setParam(url: string, name: string, value: string): string {
  * Añade el sub-id propio de cada red. Nombres y límites según la ayuda pública:
  * Awin `clickref` (50 car. en el informe; clickref2-6 hasta 250), Webgains
  * `clickref`, eBay Partner Network `customid` (256), TradeTracker `r`,
- * Rakuten `u1` (72), Skimlinks `xcust` (50). Amazon Associates estándar no
+ * Rakuten `u1` (72). Amazon Associates estándar no
  * tiene sub-id (`ascsubtag` es solo para programas especiales) y Soicos no
  * documenta ninguno: esos se devuelven tal cual.
  */
@@ -44,7 +44,6 @@ export function withSubId(url: string, s: ClickSource): string {
   if (/^https:\/\/www\.ebay\.[a-z.]+\/itm\//.test(url) && /[?&]campid=/.test(url)) return setParam(url, "customid", all.slice(0, 256));
   if (/^https:\/\/tc\.tradetracker\.net\//.test(url)) return setParam(url, "r", all.slice(0, 50));
   if (/^https:\/\/click\.linksynergy\.com\//.test(url)) return setParam(url, "u1", all.slice(0, 72));
-  if (/^https:\/\/go\.skimresources\.com\//.test(url)) return setParam(url, "xcust", all.slice(0, 50));
   return url;
 }
 
@@ -83,7 +82,6 @@ export function untracked(url: string): string | null {
     "tc.tradetracker.net": "u",
     "click.linksynergy.com": "murl",
     "ad.soicos.com": "dl",
-    "go.skimresources.com": "url",
     "umbro.onepath.io": "u", // impact.com (Umbro UK)
   } as Record<string, string>)[u.hostname];
   if (inner) {

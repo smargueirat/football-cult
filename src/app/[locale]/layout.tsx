@@ -187,8 +187,8 @@ export default async function RootLayout({
                     <main className="flex flex-1 flex-col">{children}</main>
                     <Footer />
                     <CompareBar />
-                    {/* Google Analytics y Skimlinks ya NO se cargan aquí:
-                        los carga ConsentBanner solo tras el consentimiento
+                    {/* Google Analytics ya NO se carga aquí:
+                        lo carga ConsentBanner solo tras el consentimiento
                         (Consent Mode v2, denegado por defecto). */}
                     <ConsentBanner />
                   </CompareProvider>
