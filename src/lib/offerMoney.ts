@@ -147,6 +147,7 @@ export const SHIPPING_KNOWN_FOR: Record<string, readonly string[] | "all"> = {
   "Futbol Factory": ["ES"],
   "Shop Real Betis": ["ES"],
   Futbolmania: ["ES"], // 5,99 / gratis desde 100 a la península (productMeta.ts)
+  Unisport: ["ES"], // 4,99 / gratis desde 69 (productMeta.ts)
   FootStoreFR: ["FR"],
   SportIsGoodFR: ["FR"],
   PlanetFoot: ["FR"], // "Livraison Gratuite après 30€" (Francia)

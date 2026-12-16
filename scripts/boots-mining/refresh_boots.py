@@ -622,9 +622,9 @@ def main():
     # catalogo mutilado, parar y decir cual feed falta.
     old_stores = set(re.findall(r'store: "([^"]+)"', old_auto_section))
     today_stores = {b["store"] for b in mined if b.get("store")}
-    # Futbolmania (sin comisión) no viene de lo minado: la cuelga después
-    # attach_nocommission.py --gear, así que nunca "aporta" nada aquí.
-    vanished = old_stores - today_stores - {"Futbolmania"}
+    # Futbolmania y Unisport (sin comisión) no vienen de lo minado: las cuelga
+    # después attach_nocommission.py --gear, así que nunca "aportan" nada aquí.
+    vanished = old_stores - today_stores - {"Futbolmania", "Unisport"}
     if vanished:
         sys.exit(
             "ABORTADO: estas tiendas tenian ofertas en boots.ts y hoy aportaron CERO: "

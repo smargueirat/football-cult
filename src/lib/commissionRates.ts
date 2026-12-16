@@ -172,6 +172,7 @@ const RATES: Record<string, number> = {
   // (NoCommissionTag). 0 explícito: el 3 % por defecto les haría ganar
   // desempates contra tiendas que sí pagan.
   Futbolmania: 0,
+  Unisport: 0,
   Newsport: 0,
   "Tienda River": 0,
   "Boca Shop": 0,

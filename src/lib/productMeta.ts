@@ -491,6 +491,10 @@ export const storeShipping: Record<string, CountryCode[] | "all"> = {
   // art. 4.1/4.2, leído 2026-12-15). Al extranjero el coste solo sale en el
   // checkout, así que solo España. Baleares/Canarias cuestan más (9,30/17 EUR).
   Futbolmania: ["ES"],
+  // Unisport (unisportstore.es, SIN comisión, solo para comparar): 4,99 EUR,
+  // gratis desde 69 EUR (ficha de producto, leído 2026-12-16). Cada país
+  // tiene su propia web de Unisport, así que esta solo cuenta para España.
+  Unisport: ["ES"],
   // Newsport, Tienda River y Boca Shop (VTEX, SIN comisión): tiendas
   // argentinas, solo envían dentro de Argentina. Envío sin medir.
   Newsport: ["AR"],
