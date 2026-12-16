@@ -49,7 +49,7 @@ export default function BestOfferBox({
           {total}
           {approx && <span className="ml-2 text-sm font-normal text-[#675c44]">{approx}</span>}
         </p>
-        <p className="truncate text-sm text-[#675c44]">
+        <p className="text-sm text-[#675c44]">
           {store} <NoCommissionTag store={store} />
           {badge && (
             <span className="ml-2 rounded-full bg-[#B45309]/15 px-2 py-0.5 align-middle text-[10px] font-semibold uppercase tracking-wide text-[#B45309]">
