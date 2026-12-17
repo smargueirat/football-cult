@@ -591,7 +591,8 @@ def update_aliases(old_auto_section, entries):
 # El código de suela escrito en el NOMBRE manda sobre lo que infirió cada
 # minero (categoría de la tienda, frases de la descripción). Auditoría
 # 2026-12-17: 329 "FG/MG" guardadas como FG, 232 "Turf" sin suela o como AG,
-# "Morelia Neo IV Pro FG" como AG. Sin código en el nombre, queda lo inferido.
+# "Morelia Neo IV Pro FG" como AG. Sin código en el nombre, queda lo inferido;
+# las de sala (IC) no se tocan.
 SOLE_CODES = (("FG", r"\bFG\b"), ("AG", r"\bAG\b"), ("SG", r"\bSG\b"),
               ("MG", r"\b(?:MG|FxG)\b"), ("TF", r"\b(?:TF|[Tt]urf|TURF)\b"))
 
@@ -626,7 +627,11 @@ def main():
 
     mined = drop_dead_images(mined)
     for d in mined:
-        d["groundType"] = ground_from_name(d.get("model")) or d["groundType"]
+        # Sala (IC) se respeta: tag() la marca a propósito sobre lo inferido.
+        # "AG-PRO" ya es más preciso que el "AG" que da el nombre.
+        new = ground_from_name(d.get("model"))
+        if d["groundType"] != "IC" and new and not d["groundType"].startswith(new):
+            d["groundType"] = new
 
     # Una tienda que HOY no aporta ni una oferta, pero que ayer tenia ofertas
     # en boots.ts, casi nunca significa "se quedo sin stock": significa que su

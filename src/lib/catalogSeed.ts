@@ -9,6 +9,7 @@ import {
   teamPopularity,
   type Product,
   type TeamKey,
+  type CountryCode,
 } from "@/data/products";
 import { bootProducts, type BootProduct } from "@/data/boots";
 import { isClassicKit, kitOf, shipsAnywhere } from "@/lib/productMeta";
@@ -38,7 +39,7 @@ export function catalogVersions() {
   return versions;
 }
 
-function jerseyPool(p: SearchExplorerProps): Product[] {
+function jerseyPool(p: SearchExplorerProps, country?: CountryCode): Product[] {
   return products.filter((x) => {
     if (p.forcedType) {
       if (p.forcedType !== "retro") {
@@ -49,7 +50,7 @@ function jerseyPool(p: SearchExplorerProps): Product[] {
     if (p.forcedTeam && x.teamKey !== p.forcedTeam) return false;
     if (p.forcedDecade && Math.floor(seasonSortValue(x.season) / 10) * 10 !== p.forcedDecade) return false;
     if (p.forcedAgeGroup && getAgeGroup(x) !== p.forcedAgeGroup) return false;
-    return shipsToCountry(x, COUNTRY);
+    return !country || shipsToCountry(x, country);
   });
 }
 
@@ -67,11 +68,11 @@ function jerseyFirst(pool: Product[], locale: Locale): Product[] {
   return pool.filter((x) => keep.has(x));
 }
 
-function bootPool(p: SearchExplorerProps): BootProduct[] {
+function bootPool(p: SearchExplorerProps, country?: CountryCode): BootProduct[] {
   return bootProducts.filter(
     (b) =>
       isKidsBoot(b) === (p.forcedBootKids ?? false) &&
-      shipsAnywhere(b.offers, COUNTRY) &&
+      (!country || shipsAnywhere(b.offers, country)) &&
       (!p.forcedBootLine || bootLinesOf(b).includes(p.forcedBootLine)) &&
       (!p.forcedBootGround || bootMatchesGroundType(b.groundType, p.forcedBootGround)),
   );
@@ -81,14 +82,20 @@ export function catalogSeed(p: SearchExplorerProps, locale: Locale): CatalogSeed
   const v = catalogVersions();
   const wantJerseys = p.forcedSection !== "boots";
   const wantBoots = p.forcedSection !== "jerseys";
-  const jp = wantJerseys ? jerseyPool(p) : [];
-  const bp = wantBoots ? bootPool(p) : [];
+  const jp = wantJerseys ? jerseyPool(p, COUNTRY) : [];
+  const bp = wantBoots ? bootPool(p, COUNTRY) : [];
+  // Vista chica (un hub de equipo o de década): si entra entera, de todos los
+  // países, va completa en el HTML y no se pide ningún JSON.
+  const jAll = wantJerseys ? jerseyPool(p) : [];
+  const bAll = wantBoots ? bootPool(p) : [];
+  const jComplete = jAll.length <= FIRST;
+  const bComplete = bAll.length <= FIRST;
   return {
-    jerseys: wantJerseys ? jerseyFirst(jp, locale) : [],
-    boots: bp.slice(0, FIRST),
+    jerseys: !wantJerseys ? [] : jComplete ? jAll : jerseyFirst(jp, locale),
+    boots: bComplete ? bAll : bp.slice(0, FIRST),
     jerseysTotal: jp.length,
     bootsTotal: bp.length,
-    jerseysUrl: wantJerseys ? `/api/catalog/jerseys?v=${v.jerseys}` : undefined,
-    bootsUrl: wantBoots ? `/api/catalog/boots?v=${v.boots}` : undefined,
+    jerseysUrl: wantJerseys && !jComplete ? `/api/catalog/jerseys?v=${v.jerseys}` : undefined,
+    bootsUrl: wantBoots && !bComplete ? `/api/catalog/boots?v=${v.boots}` : undefined,
   };
 }

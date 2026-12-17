@@ -184,7 +184,10 @@ export default function SearchExplorer({
   const { countryCode } = useCountry();
   // Con filtros o búsqueda ya puestos (vienen de otra página) o varias tandas
   // de "Ver más" cargadas, hace falta el catálogo entero desde el principio.
-  const eager = activeFilterCount > 0 || query.trim() !== "" || sortBy !== "relevance" || visibleCount > CATALOG_PAGE_SIZE || countryCode !== "ES";
+  // También si las fichas del servidor (calculadas para España) no llenan la
+  // primera página en el país del visitante: `short`, más abajo.
+  const [short, setShort] = useState(false);
+  const eager = short || activeFilterCount > 0 || query.trim() !== "" || sortBy !== "relevance" || visibleCount > CATALOG_PAGE_SIZE;
   const { items: products, full: jerseysFull } = useCatalogPool(seed.jerseys, seed.jerseysUrl, eager);
   const { items: bootProducts, full: bootsFull } = useCatalogPool(seed.boots, seed.bootsUrl, eager);
   const catalogFull = jerseysFull && bootsFull;
@@ -680,6 +683,9 @@ export default function SearchExplorer({
   }, []);
 
   const visibleItems = catalogItems.slice(0, visibleCount);
+  useEffect(() => {
+    if (!catalogFull && catalogItems.length < CATALOG_PAGE_SIZE) setShort(true);
+  }, [catalogFull, catalogItems.length]);
   // Hasta que llega el catálogo entero (useCatalogPool), el total es el que
   // contó el servidor para esta misma vista sin filtros.
   const totalCount = catalogFull
@@ -902,7 +908,11 @@ export default function SearchExplorer({
       </div>
       )}
 
-      {catalogItems.length === 0 ? (
+      {catalogItems.length === 0 && !catalogFull ? (
+        <div className="min-h-[60svh]">
+          <div className="h-16 w-full animate-pulse rounded-2xl bg-[#f6efdd]" />
+        </div>
+      ) : catalogItems.length === 0 ? (
         <p className="text-[#8a8a84]">
           {t.search.noResults.replace("{query}", query)}
         </p>

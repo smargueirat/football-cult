@@ -9,6 +9,8 @@ import { displayTitleForCountry, getAgeGroup, teamNames, kitTypeName } from "@/l
 import { formatOfferMoney } from "@/lib/offerMoney";
 import { getDisplaySrc } from "@/lib/images";
 import { mainPhoto } from "@/lib/officialStores";
+import { COLOR_LABEL_KEY, productColorKey } from "@/lib/colorClassify";
+import { translations } from "@/lib/i18n/translations";
 
 import { countDistinctRetailers } from "@/lib/retailerFamily";
 import SeasonalBanner from "@/components/SeasonalBanner";
@@ -68,14 +70,19 @@ export function JerseyGrid({ items, locale, showTeam, badges }: { items: HubItem
   // si la etiqueta corta se repite, va el título real de la tienda (limpio).
   // No jerseyName de seoMeta: arrastra todos los catálogos y el historial de
   // precios a las 38 páginas que usan estas piezas.
-  const seen = new Map<string, number>();
-  for (const { product } of items) seen.set(short(product), (seen.get(short(product)) ?? 0) + 1);
+  const count = (keys: string[]) => keys.reduce((m, k) => m.set(k, (m.get(k) ?? 0) + 1), new Map<string, number>());
+  const seen = count(items.map(({ product }) => short(product)));
+  const labelOf = (product: HubItem["product"]) =>
+    (seen.get(short(product))! > 1 && displayTitleForCountry(product, "ES", locale)) || short(product);
+  // Mismo título y distinto color (dos de entrenamiento iguales en todo menos el color): se le suma el color.
+  const seenTitle = count(items.map(({ product }) => labelOf(product)));
+  const colorOf = (product: HubItem["product"]) => translations[locale].search[COLOR_LABEL_KEY[productColorKey(product)]];
   return (
     <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-6">
       {items.map(({ product, offer }) => {
         const age = getAgeGroup(product);
         const team = teamNames[product.teamKey][locale];
-        const label = (seen.get(short(product))! > 1 && displayTitleForCountry(product, "ES", locale)) || short(product);
+        const label = seenTitle.get(labelOf(product))! > 1 ? `${labelOf(product)} · ${colorOf(product)}` : labelOf(product);
         const photo = mainPhoto(offer, product.offers);
         const stores = countDistinctRetailers(product.offers.filter((o) => o.inStock));
         return (
