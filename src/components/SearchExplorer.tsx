@@ -402,6 +402,9 @@ export default function SearchExplorer({
                   teamNames[p.teamKey].fr,
                   teamNames[p.teamKey].it,
                   TEAM_SEARCH_ALIASES[p.teamKey] ?? "",
+                  // "maglia italia" o "maillot boca": el sustantivo solo estaba en
+                  // el título de las tiendas de ese idioma.
+                  "camiseta camisa camisola maillot maglia shirt jersey trikot",
                   ...typeWords,
                   p.season,
                   ...p.offers.map((o) => o.title ?? ""),
