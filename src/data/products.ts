@@ -94850,6 +94850,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay FR", price: 194.09, shipping: 14.0, currency: "EUR", url: "https://www.ebay.fr/itm/168914470002?_skw=Ajax+maillot+domicile&hash=item2754164472%3Ag%3AbR0AAOSwV-NhC%7EHX&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot haut maillot adulte Umbro Ajax Amsterdam 1996/1997 football domicile ...", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/bR0AAOSwV-NhC~HX/s-l1600.jpg" },
+      { store: "eBay GB", price: 62.06, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/137014027460?_skw=Ajax+1996+home+shirt&hash=item1fe6ac24c4%3Ag%3AtFoAAeSwWQFpg7OZ&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "1996-97 Ajax Umbro Home Shirt XS", inStock: true, sizes: ["XS"], imageUrl: "https://i.ebayimg.com/images/g/tFoAAeSwWQFpg7OZ/s-l1600.jpg" },
     ],
   },
 {
@@ -94886,6 +94887,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay FR", price: 71.59, shipping: 14.33, currency: "EUR", url: "https://www.ebay.fr/itm/960129018819?_skw=Palmeiras+maillot+domicile&hash=itemdf8c262bc3%3Ag%3AusMAAeSwfFdo4%7EPU&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Palmeiras 2007 Maillot de Football Domicile (Excellent) Taille S", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/usMAAeSwfFdo4~PU/s-l1600.jpg" },
+      { store: "eBay GB", price: 49.99, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/157370808059?_skw=Palmeiras+2007+home+shirt&hash=item24a407f6fb%3Ag%3AusMAAeSwfFdo4%7EPU&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Palmeiras 2007 Home Football Shirt (Excellent) S", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/usMAAeSwfFdo4~PU/s-l1600.jpg" },
     ],
   },
 {
