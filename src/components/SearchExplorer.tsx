@@ -36,7 +36,7 @@ import {
   QUICK_PICK_TEAMS,
   TYPE_FILTERS,
 } from "@/lib/search/filterOptions";
-import { BOOT_TIER_ORDER, bootTierInfo } from "@/lib/bootTier";
+import { BOOT_TIER_ORDER, type BootTier } from "@/lib/bootTier";
 import { BOOT_GROUND_TYPE_ORDER, BootGroundType, bootMatchesGroundType } from "@/lib/bootGroundType";
 import { bootLinesOf, isKidsBoot } from "@/lib/bootLines";
 import ScrollArrowRow from "./ScrollArrowRow";
@@ -50,7 +50,7 @@ import {
   useSearchFilter,
 } from "@/lib/search/SearchFilterContext";
 import { markCatalogVisited } from "@/lib/search/catalogVisit";
-import { COLOR_LABEL_KEY, COLOR_ORDER, COLOR_SWATCH, bootColorKey, productColorKey } from "@/lib/colorClassify";
+import { COLOR_LABEL_KEY, COLOR_ORDER, COLOR_SWATCH, type ColorKey } from "@/lib/colorClassify";
 import PriceRangeSlider from "./PriceRangeSlider";
 import { useCountry } from "@/lib/country/CountryContext";
 import ProductCard from "./ProductCard3D";
@@ -180,9 +180,13 @@ export interface SearchExplorerProps {
 }
 
 /** Primeras fichas (en el HTML) y adónde pedir el resto: ver catalogSeed.ts. */
+/** Fichas del buscador con color y gama ya resueltos en el servidor (catalogTags.ts). */
+export type CatalogJersey = Product & { colorKey: ColorKey };
+export type CatalogBoot = BootProduct & { colorKey: ColorKey | null; tier: BootTier | null };
+
 export interface CatalogSeed {
-  jerseys: Product[];
-  boots: BootProduct[];
+  jerseys: CatalogJersey[];
+  boots: CatalogBoot[];
   jerseysTotal: number;
   bootsTotal: number;
   jerseysUrl?: string;
@@ -432,7 +436,7 @@ export default function SearchExplorer({
       const matchesSize =
         sizeFilter.length === 0 || availableSizes(p).some((s) => sizeFilter.includes(s));
       const matchesColor =
-        colorFilter.length === 0 || colorFilter.includes(productColorKey(p));
+        colorFilter.length === 0 || colorFilter.includes(p.colorKey);
       const matchesShipping = shipsToCountry(p, countryCode);
       const matchesOnSale = !onSaleFilter || productPriceDropped(p, countryCode);
       const matchesPriceRange = (() => {
@@ -538,7 +542,7 @@ export default function SearchExplorer({
   // boot.brand usa mayúscula inicial ("Puma", "Adidas") mientras que
   // brandFilter usa minúscula ("puma", "adidas" -- mismo Brand type que
   // camisetas), por eso la comparación es case-insensitive en vez de
-  // igualdad estricta. Nivel/Gama (Tier) viene de bootTierInfo(), precalculado
+  // igualdad estricta. Nivel/Gama (Tier) viene de b.tier (catalogTags.ts), precalculado
   // por separado (ver src/lib/bootTier.ts) -- no todas las botas tienen
   // tier real conocido, esas simplemente no matchean si el filtro de Tier
   // está activo (no se inventa un tier por defecto). Se excluyen del todo
@@ -569,13 +573,11 @@ export default function SearchExplorer({
         brandFilter.length === 0 || brandFilter.some((bf) => bf.toLowerCase() === b.brand.toLowerCase());
       const matchesColor = (() => {
         if (colorFilter.length === 0) return true;
-        const key = bootColorKey(b.id);
-        return key !== null && colorFilter.includes(key);
+        return b.colorKey !== null && colorFilter.includes(b.colorKey);
       })();
       const matchesTier = (() => {
         if (bootTierFilter.length === 0) return true;
-        const info = bootTierInfo(b.id);
-        return info !== null && bootTierFilter.includes(info.tier);
+        return b.tier !== null && bootTierFilter.includes(b.tier);
       })();
       const matchesGroundType =
         effectiveBootGrounds.length === 0 ||
@@ -653,7 +655,7 @@ export default function SearchExplorer({
 
   type CatalogItem =
     | { kind: "jersey"; key: string; product: Product }
-    | { kind: "boot"; key: string; boot: BootProduct };
+    | { kind: "boot"; key: string; boot: CatalogBoot };
 
   // Mezcla por defecto ("all"): 1 bota cada 8 camisetas, así aparecen
   // temprano en el mix relevante sin dominarlo -- son 20 modelos contra
@@ -1010,7 +1012,7 @@ export default function SearchExplorer({
                   <ProductCard product={item.product} priority={i < 8} />
                 ) : (
                   (() => {
-                    const ck = bootColorKey(item.boot.id);
+                    const ck = item.boot.colorKey;
                     return (
                       <BootCard
                         boot={item.boot}

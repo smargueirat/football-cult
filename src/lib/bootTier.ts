@@ -1,5 +1,3 @@
-import bootTierData from "@/data/bootTierData.json";
-
 // Clasificación real de gama/calidad por bota (Tier 1+ a Tier 4) más
 // ajuste de horma, pedido explícito del usuario a partir de una planilla
 // de referencia real (equivalencia de nomenclatura Elite/Pro/League/Club
@@ -30,8 +28,4 @@ export const BOOT_TIER_LABEL: Record<BootTier, string> = {
   "4": "Tier 4 (Iniciación)",
 };
 
-const DATA = bootTierData as Record<string, { tier: BootTier; horma: string | null }>;
-
-export function bootTierInfo(bootId: string): { tier: BootTier; horma: string | null } | null {
-  return DATA[bootId] ?? null;
-}
+// bootTierInfo (el mapa por bota) está en catalogTags.ts, solo servidor.

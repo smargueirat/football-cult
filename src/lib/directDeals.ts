@@ -14,7 +14,7 @@ import type { CountryCode } from "@/data/countries";
 import { dealImage, dealName, historicLowRows, verifiedDropRows, type DealRow, type DealSection } from "@/lib/dealsData";
 import { isComparableStore } from "@/lib/officialStores";
 import { getAgeGroup, offerShipsTo, seasonSortValue, teamCategory, teamNames } from "@/lib/productMeta";
-import { bootTierInfo } from "@/lib/bootTier";
+import { bootTierInfo } from "@/lib/catalogTags";
 import { CLICK_LOG_DIR } from "@/lib/clickLog";
 import { goHref, type GoKind } from "@/lib/go";
 import { bootOfferTotalInEUR, offerTotalInEUR, type BootCurrencyCode, type OfferCurrencyCode } from "@/lib/offerMoney";

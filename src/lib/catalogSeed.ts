@@ -7,16 +7,16 @@ import {
   teamCategory,
   teamNames,
   teamPopularity,
-  type Product,
   type TeamKey,
   type CountryCode,
 } from "@/data/products";
-import { bootProducts, type BootProduct } from "@/data/boots";
+import { bootProducts } from "@/data/boots";
 import { isClassicKit, kitOf, shipsAnywhere } from "@/lib/productMeta";
 import { bootLinesOf, isKidsBoot } from "@/lib/bootLines";
 import { bootMatchesGroundType } from "@/lib/bootGroundType";
 import type { Locale } from "@/lib/i18n/translations";
-import type { CatalogSeed, SearchExplorerProps } from "@/components/SearchExplorer";
+import type { CatalogBoot, CatalogJersey, CatalogSeed, SearchExplorerProps } from "@/components/SearchExplorer";
+import { bootColorKey, bootTierInfo, productColorKey } from "@/lib/catalogTags";
 
 // SOLO servidor. El buscador de camisetas y botas (SearchExplorer) bajaba los
 // dos catálogos enteros como JavaScript: 24 MB (3,46 MB gzip) en /botas,
@@ -29,18 +29,28 @@ import type { CatalogSeed, SearchExplorerProps } from "@/components/SearchExplor
 const FIRST = 48; // dos tandas de "Ver más" (CATALOG_PAGE_SIZE = 24)
 const COUNTRY = "ES"; // país del primer render (CountryContext)
 
+let data: { jerseys: CatalogJersey[]; boots: CatalogBoot[] } | null = null;
+/** Catálogo con color (por foto) y gama ya resueltos: el navegador no carga esos mapas. */
+export function catalogData() {
+  data ??= {
+    jerseys: products.map((p) => ({ ...p, colorKey: productColorKey(p) })),
+    boots: bootProducts.map((b) => ({ ...b, colorKey: bootColorKey(b.id), tier: bootTierInfo(b.id)?.tier ?? null })),
+  };
+  return data;
+}
+
 let versions: { jerseys: string; boots: string } | null = null;
 /** ?v= del JSON: cambia con los datos, así se cachea un año sin servir uno viejo. */
 export function catalogVersions() {
   if (!versions) {
     const h = (x: unknown) => createHash("sha1").update(JSON.stringify(x)).digest("hex").slice(0, 12);
-    versions = { jerseys: h(products), boots: h(bootProducts) };
+    versions = { jerseys: h(catalogData().jerseys), boots: h(catalogData().boots) };
   }
   return versions;
 }
 
-function jerseyPool(p: SearchExplorerProps, country?: CountryCode): Product[] {
-  return products.filter((x) => {
+function jerseyPool(p: SearchExplorerProps, country?: CountryCode): CatalogJersey[] {
+  return catalogData().jerseys.filter((x) => {
     if (p.forcedType) {
       if (p.forcedType !== "retro") {
         if (kitOf(x) !== p.forcedType) return false;
@@ -57,8 +67,8 @@ function jerseyPool(p: SearchExplorerProps, country?: CountryCode): Product[] {
 /** Lo que el orden "relevance" (ronda por equipo, equipos por popularidad)
  *  pone en las primeras FIRST posiciones: los FIRST equipos más populares y,
  *  de cada uno, las primeras ceil(FIRST / equipos) camisetas. */
-function jerseyFirst(pool: Product[], locale: Locale): Product[] {
-  const groups = new Map<TeamKey, Product[]>();
+function jerseyFirst(pool: CatalogJersey[], locale: Locale): CatalogJersey[] {
+  const groups = new Map<TeamKey, CatalogJersey[]>();
   for (const x of pool) groups.set(x.teamKey, [...(groups.get(x.teamKey) ?? []), x]);
   const teams = [...groups.keys()]
     .sort((a, b) => teamPopularity(b) - teamPopularity(a) || teamNames[a][locale].localeCompare(teamNames[b][locale]))
@@ -68,8 +78,8 @@ function jerseyFirst(pool: Product[], locale: Locale): Product[] {
   return pool.filter((x) => keep.has(x));
 }
 
-function bootPool(p: SearchExplorerProps, country?: CountryCode): BootProduct[] {
-  return bootProducts.filter(
+function bootPool(p: SearchExplorerProps, country?: CountryCode): CatalogBoot[] {
+  return catalogData().boots.filter(
     (b) =>
       isKidsBoot(b) === (p.forcedBootKids ?? false) &&
       (!country || shipsAnywhere(b.offers, country)) &&

@@ -8,7 +8,8 @@ import {
   teamNames,
   kitTypeName,
 } from "@/data/products";
-import { ColorKey, productColorKey } from "@/lib/colorClassify";
+import type { ColorKey } from "@/lib/colorClassify";
+import { productColorKey } from "@/lib/catalogTags";
 import { HUB } from "@/lib/hubStrings";
 import type { HubLocale } from "@/data/teamMeta";
 import { gtinFor, mpnFor } from "@/lib/offerGtin";

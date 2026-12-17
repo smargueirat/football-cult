@@ -1,5 +1,4 @@
-import { products } from "@/data/products";
-import { bootProducts } from "@/data/boots";
+import { catalogData } from "@/lib/catalogSeed";
 
 // Catálogo completo de camisetas y botas para SearchExplorer (ver
 // catalogSeed.ts). JSON estático del build; la URL lleva ?v= con un hash de
@@ -7,7 +6,7 @@ import { bootProducts } from "@/data/boots";
 export const dynamic = "force-static";
 export const dynamicParams = false;
 
-const DATA = { jerseys: products, boots: bootProducts };
+const DATA = catalogData();
 
 export function generateStaticParams() {
   return Object.keys(DATA).map((section) => ({ section }));

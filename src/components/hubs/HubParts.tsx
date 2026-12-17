@@ -9,7 +9,8 @@ import { displayTitleForCountry, getAgeGroup, teamNames, kitTypeName } from "@/l
 import { formatOfferMoney } from "@/lib/offerMoney";
 import { getDisplaySrc } from "@/lib/images";
 import { mainPhoto } from "@/lib/officialStores";
-import { COLOR_LABEL_KEY, productColorKey } from "@/lib/colorClassify";
+import { COLOR_LABEL_KEY } from "@/lib/colorClassify";
+import { productColorKey } from "@/lib/catalogTags";
 import { translations } from "@/lib/i18n/translations";
 
 import { countDistinctRetailers } from "@/lib/retailerFamily";

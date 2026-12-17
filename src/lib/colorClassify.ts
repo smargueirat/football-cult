@@ -1,6 +1,4 @@
 import type { Translations } from "@/lib/i18n/translations";
-import dominantColors from "@/data/productDominantColors.json";
-import bootDominantColors from "@/data/bootDominantColors.json";
 
 // Bucketea el colorHex (RGB libre, ~5400 valores distintos en el catálogo)
 // en un puñado de colores con nombre para poder filtrar por color. No usa
@@ -116,29 +114,5 @@ export function classifyColor(hex: string): ColorKey {
   return "pink";
 }
 
-const DOMINANT_COLORS = dominantColors as Record<string, ColorKey>;
-
-// colorHex es un color "de marca" por EQUIPO (compartido por todas sus
-// camisetas -- home, away, entrenamiento, arquero -- sea cual sea el
-// diseño real de cada una), así que filtrar por él da resultados poco
-// finos: filtrar "rojo" también traía la camiseta gris de entrenamiento
-// de un equipo cuyo color de marca es rojo. scripts/catalog-mining/
-// extract_dominant_colors.mjs mira la FOTO real de cada producto y
-// bucketea el color dominante de la prenda -- eso es lo que hay que usar
-// para el filtro. Solo cae a classifyColor(colorHex) para productos
-// nuevos que todavía no pasaron por esa extracción.
-export function productColorKey(product: { id: string; colorHex: string }): ColorKey {
-  return DOMINANT_COLORS[product.id] ?? classifyColor(product.colorHex);
-}
-
-// Botas: mismo pipeline de análisis de píxeles real sobre la foto (ver
-// scripts/catalog-mining/extract_dominant_colors.mjs, adaptado para
-// boots.ts), guardado en bootDominantColors.json. No hay colorHex de
-// fallback para botas (BootProduct no tiene ese campo) -- si una bota no
-// está en el mapa, no tiene color clasificado (nunca debería pasar salvo
-// que falte la foto).
-const BOOT_DOMINANT_COLORS = bootDominantColors as Record<string, ColorKey>;
-
-export function bootColorKey(bootId: string): ColorKey | null {
-  return BOOT_DOMINANT_COLORS[bootId] ?? null;
-}
+// productColorKey / bootColorKey (los mapas por foto) están en catalogTags.ts,
+// solo servidor: el navegador recibe el color ya pegado a cada ficha.
