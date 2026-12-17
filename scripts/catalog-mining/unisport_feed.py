@@ -52,11 +52,20 @@ def get(url):
         return e.code, ""
 
 
+# Talla de niño de Unisport -> la escala en años que ya usa el catálogo.
+KID_CM = {"116 cm": "5-6", "128 cm": "7-8", "140 cm": "9-10", "152 cm": "11-12",
+          "164 cm": "13-14", "176 cm": "15-16",  # adidas/Puma (talla = altura)
+          "XS": "6-7", "S": "8-9", "M": "10-12", "L": "12-13", "XL": "13-15"}  # Nike
+
+
 def norm_size(s):
     """'EU 38⅔/UK 5½' -> '38 2/3' (botas), '7½' -> '7.5' (guantes),
-    'X-Large' -> 'XL' (camisetas). Lo demás (cm de niño...) tal cual: quien
+    'X-Large' -> 'XL' (camisetas), '128 cm' -> '7-8' y 'XS: 122-128 cm' ->
+    '6-7' (niño, tablas de adidas/Puma y de Nike). Lo demás tal cual: quien
     cuelga la oferta descarta lo que no entiende."""
     s = s.strip()
+    if s.endswith("cm"):
+        return KID_CM.get(s.split(":")[0].strip() if ":" in s else s, s)
     m = re.match(r"EU\s*([^/]+)", s)
     if m:
         s = m.group(1).strip()
@@ -148,6 +157,7 @@ def main(argv):
 def _test():
     assert norm_size("EU 38⅔/UK 5½") == "38 2/3" and norm_size("EU 28½/UK 10½K") == "28.5"
     assert norm_size("EU 42/US 8½") == "42" and norm_size("7½") == "7.5" and norm_size("X-Large") == "XL"
+    assert norm_size("128 cm") == "7-8" and norm_size("XS: 122-128 cm") == "6-7" and norm_size("90 cm") == "90 cm"
     assert our_code("109123 03", {"109123-03"}) == "109123-03" and our_code("109123 03", {"10912303"}) == "10912303"
     page = ('<script type="application/ld+json">{"@graph":[{"@type":"Product","sku":"9","mpn":"X"},'
             '{"@type":"Product","sku":"1","mpn":"ji1164","name":"a","brand":{"name":"adidas"},'

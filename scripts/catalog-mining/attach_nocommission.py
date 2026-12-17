@@ -219,6 +219,16 @@ def gear_offer(store, it, image, sizes):
             f'        sizes: [{", ".join(q(x) for x in sizes)}],\n      }},')
 
 
+# Gama del modelo. El mismo código con otra gama en el nombre (ficha "King
+# Pro" de una tienda, "King Match" en otra) es un código mal cargado en uno
+# de los dos feeds: no se cuelga. Unisport traduce "Pro" como "Profesional".
+GAMAS = {"elite", "pro", "match", "club", "league", "academy", "play", "ultimate", "training"}
+
+
+def gamas(t):
+    return {"pro" if w == "profesional" else w for w in re.findall(r"[a-z]+", t.lower())} & GAMAS
+
+
 def attach_gear(src, mpn_of, items, label, size_fn, store="Futbolmania", verbose=False):
     """Una oferta de la tienda por ficha, por código de fabricante. Foto: la
     de la propia ficha (tienda con feed aprobado), nunca la de la tienda."""
@@ -244,6 +254,8 @@ def attach_gear(src, mpn_of, items, label, size_fn, store="Futbolmania", verbose
         blk = src[a:b]
         sizes = size_fn(it["sizes"])
         brand = re.search(r'\n    brand: "([^"]*)"', blk)
+        model = re.search(r'\n    model: "([^"]*)"', blk)
+        g1, g2 = gamas(model.group(1) if model else ""), gamas(it["name"])
         image = re.search(r'imageUrl: ("(?:[^"\\]|\\.)*")', blk)
         if not it["inStock"] or it["price"] <= 0:
             stats[st + "agotada"] += 1
@@ -251,6 +263,8 @@ def attach_gear(src, mpn_of, items, label, size_fn, store="Futbolmania", verbose
             stats[st + "sin tallas reconocibles"] += 1
         elif brand and it["brand"] and brand.group(1).lower() != "other" and brand_key(brand.group(1)) != brand_key(it["brand"]):
             stats[st + "otra marca"] += 1
+        elif g1 and g2 and not g1 & g2:
+            stats[st + "otra gama en el nombre"] += 1
         elif not image or image.group(1) == '""':
             stats[st + "ficha sin foto"] += 1
         elif i in best and best[i][0] <= it["price"]:
