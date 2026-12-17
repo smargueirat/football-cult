@@ -60,6 +60,11 @@
  },
  "Anton Malatinsky Stadium": null,
  "Apostolos Nikolaidis Stadium": null,
+ "Arena Corinthians": {
+  "city": "São Paulo",
+  "desc": "football stadium in São Paulo",
+  "qid": "Q1362236"
+ },
  "Ashton Gate Stadium": null,
  "Aspmyra Stadion": {
   "city": "Bodø",
@@ -117,6 +122,11 @@
  "Bursa Buyuksehir Belediye Stadyumu": null,
  "Campo de Futbol de Vallecas": null,
  "Cardiff City Stadium": null,
+ "Castelao": {
+  "city": "Fortaleza",
+  "desc": "football stadium in Fortaleza, Ceará, Brazil",
+  "qid": "Q958185"
+ },
  "Cegeka Arena": {
   "city": "Genk",
   "desc": "football stadium in Genk, Belgium",
@@ -287,6 +297,11 @@
   "qid": "Q5028447"
  },
  "Estadio Manuel Martinez Valero": null,
+ "Estadio Mineirao": {
+  "city": "the state of Minas Gerais",
+  "desc": "football stadium in the state of Minas Gerais, Brazil",
+  "qid": "Q910370"
+ },
  "Estadio Municipal 22 de Junho": null,
  "Estadio Municipal de Arouca": null,
  "Estadio Municipal de Braga": {
@@ -497,6 +512,11 @@
   "qid": "Q208709"
  },
  "Ipurua Municipal Stadium": null,
+ "Itaipava Arena Fonte Nova": {
+  "city": "Salvador",
+  "desc": "football stadium in Salvador, Bahia, Brazil",
+  "qid": "Q6499360"
+ },
  "Jan Breydel": {
   "city": "Bruges",
   "desc": "football stadium in Bruges, Belgium",
