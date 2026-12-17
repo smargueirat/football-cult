@@ -2896,6 +2896,7 @@ const productsData = [
       { store: "eBay", price: 15.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/366657195111?_skw=Ajax+away+soccer+jersey&hash=item555e78cc67%3Ag%3AQf8AAeSwFu9qoKOp&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Ajax Amsterdam Soccer Jersey Away Shirt Ziggo 2022-2023 Size XL BOOT", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/Qf8AAeSwFu9qoKOp/s-l1600.jpg" },
       { store: "eBay GB", price: 63.1, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/236987742367?_skw=Ajax+2022+away+shirt&hash=item372d91f89f%3Ag%3AcgoAAeSwOKhqc7AI&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas Ajax 2022/23 Men's Away Football Shirt Blue, Size Large", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/cgoAAeSwOKhqc7AI/s-l1600.jpg" },
       { store: "eBay ES", price: 76.13, shipping: 24.79, currency: "EUR", url: "https://www.ebay.es/itm/840018953336?_skw=Ajax+away+soccer+jersey&hash=itemc395080478%3Ag%3AQ5gAAeSw9D1qzqXl&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Ajax Amsterdam 2022/2023 Visitante Jersey XL NEGRO UCL Hombre", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/Q5gAAeSw9D1qzqXl/s-l1600.jpg" },
+      { store: "eBay FR", price: 45.19, shipping: 4.0, currency: "EUR", url: "https://www.ebay.fr/itm/920264401328?_skw=Ajax+maillot+ext%C3%A9rieur&hash=itemd6440861b0%3Ag%3Ag9cAAeSwzUtrI45O&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot officiel - Ajax, extérieur, 2022/2023 (10/10) - Taille S", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/g9cAAeSwzUtrI45O/s-l1600.jpg" },
     ],
   },
 {
@@ -5902,6 +5903,7 @@ const productsData = [
       { store: "eBay", price: 28.5, shipping: 6.23, currency: "USD", url: "https://www.ebay.com/itm/158376276812?_skw=Corinthians+third+soccer+jersey&hash=item24dff6334c%3Ag%3A6s8AAeSwZe5qvnJ0&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Corinthians 22/23 men's Third  Jersey", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/6s8AAeSwZe5qvnJ0/s-l1600.jpg" },
       { store: "eBay GB", price: 141.09, shipping: 3.92, currency: "GBP", url: "https://www.ebay.co.uk/itm/188827586726?_skw=Corinthians+2022+third+shirt&hash=item2bf70050a6%3Ag%3AEfQAAeSw72hqiG2q&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Corinthians 2022/23 Third Shirt Large - Special Edition - UK Medium - BNWT", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/EfQAAeSw72hqiG2q/s-l1600.jpg" },
       { store: "eBay ES", price: 34.84, shipping: 0.0, currency: "EUR", url: "https://www.ebay.es/itm/285006402319?_skw=Corinthians+third+soccer+jersey&hash=item425bb4930f%3Ag%3AVBoAAOSwQ6ZoQlXx&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Tercera camiseta hombre Corinthians 22/23", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/VBoAAOSwQ6ZoQlXx/s-l1600.jpg" },
+      { store: "eBay FR", price: 42.3, shipping: 0.0, currency: "EUR", url: "https://www.ebay.fr/itm/135444423945?_skw=Corinthians+maillot+third&hash=item1f891de509%3Ag%3AQ%7EgAAOSw1S5nXzx%7E&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot de football Nike S.C. Corinthians 2022/23 Stadium Third", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/Q~gAAOSw1S5nXzx~/s-l1600.jpg" },
     ],
   },
 {
@@ -23672,6 +23674,7 @@ const productsData = [
       { store: "FootStoreES", price: 82.0, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44552700405&a=3013769&m=65912", title: "Camiseta tercera equipación Ajax Amsterdam Daily Paper 2022/23", inStock: true, sizes: ["XS", "S", "M", "L", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_hg1393_1_apparel_photography_front_view_white.webp&feedId=89032&k=f2a1f8ed806c2adb54916c4fc82f6c0979f6000d" },
       { store: "eBay", price: 111.25, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/286925747443?_skw=Ajax+third+soccer+jersey&hash=item42ce1b74f3%3Ag%3A-DkAAeSw1H1pD3bz&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "(M) Ajax 2022-23 Third Shirt Kudus #20 (NEW) Original Jersey Kit", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/-DkAAeSw1H1pD3bz/s-l1600.jpg" },
       { store: "eBay ES", price: 70.15, shipping: 34.69, currency: "EUR", url: "https://www.ebay.es/itm/178343572237?_skw=Ajax+third+soccer+jersey&hash=item29861af30d%3Ag%3AzToAAeSwkB5qZSZJ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Ajax 22/23 Third Cruyff Tribute Soccer Football Jersey Shirt Size m", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/zToAAeSwkB5qZSZJ/s-l1600.jpg" },
+      { store: "eBay FR", price: 114.06, shipping: 7.99, currency: "EUR", url: "https://www.ebay.fr/itm/801001948617?_skw=Ajax+maillot+third&hash=itemba7f6fc5c9%3Ag%3AUrAAAOSwutdnK0v5&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Adidas Ajax Amsterdam Third 2022/2023 Taille S Collab Daily paper", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/UrAAAOSwutdnK0v5/s-l1600.jpg" },
     ],
   },
 {
@@ -25180,6 +25183,7 @@ const productsData = [
       { store: "FootStoreFR", price: 47.71, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fjj5114-maillot-third-benfica-lisbonne-2024-25-grey-null", title: "Maillot Third Benfica Lisbonne 2024/25", inStock: true, sizes: ["S", "L", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jj5114_2_apparel_photography_front_center_view_white.webp" },
       { store: "SportIsGoodFR", price: 47.71, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjj5114-maillot-third-benfica-lisbonne-2024-25-grey-null", title: "Maillot Third Benfica Lisbonne 2024/25", inStock: true, sizes: ["S", "L", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jj5114_2_apparel_photography_front_center_view_white.webp" },
       { store: "eBay", price: 99.0, shipping: 9.99, currency: "USD", url: "https://www.ebay.com/itm/158310619232?_skw=SL+Benfica+third+soccer+jersey&hash=item24dc0c5860%3Ag%3Add0AAeSwhMVpg6I5&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2024/25 Benfica Third Jersey #11 Di Maria Large adidas Farewell Season 3rd kit", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/dd0AAeSwhMVpg6I5/s-l1600.jpg" },
+      { store: "eBay FR", price: 59.78, shipping: 9.33, currency: "EUR", url: "https://www.ebay.fr/itm/237186587271?_skw=SL+Benfica+maillot+third&hash=item37396c1a87%3Ag%3AnTwAAeSwmixq-aio&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "NEW SL Benfica Third Football Shirt 2024-2025 XXL Adidas IT6489 Jersey Camisola", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/nTwAAeSwmixq-aio/s-l1600.jpg" },
     ],
   },
 {
@@ -54959,6 +54963,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 79.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fajax-primera-equipacion-2025-2026-white", title: "Camiseta adidas Ajax Primera Equipación 2025-2026", inStock: false, sizes: ["XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/264687/750/camiseta-adidas-ajax-primera-equipacion-2025-2026-white-1.jpg" },
       { store: "eBay", price: 59.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/389237574961?_skw=Ajax+home+soccer+jersey&hash=item5aa05e0d31%3Ag%3AOQ0AAeSwZBJo9Vf3&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas Men's Ajax Stadium Home Jersey 25/26 - Red/White", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/OQ0AAeSwZBJo9Vf3/s-l1600.jpg" },
       { store: "AdidasMX", price: 1999.0, shipping: 0.0, currency: "MXN", url: "https://www.awin1.com/pclick.php?p=47143515636&a=3013769&m=79918", title: "Jersey Local Ajax Amsterdam 25/26", inStock: true, sizes: ["XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F34075b51db194539b94d192bbc8d1493_9366%2FJersey_local_Ajax_Amsterdam_25-26_Blanco_JP1448_21_model.jpg&feedId=95013&k=a7a0f9c6d2ffff7db795767ec8dff9905e1f14af" },
+      { store: "eBay FR", price: 80.55, shipping: 0.0, currency: "EUR", url: "https://www.ebay.fr/itm/189040069721?_skw=Ajax+maillot+domicile&hash=item2c03aa8c59%3Ag%3A9S4AAeSwCGNqeoWw&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Domicile Ajax Amsterdam Homme 25/26 Adidas", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/9S4AAeSwCGNqeoWw/s-l1600.jpg" },
     ],
   },
 {
@@ -94801,6 +94806,103 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 124.78, shipping: 19.63, currency: "EUR", url: "https://www.ebay.es/itm/366857698837?_skw=Club+Le%C3%B3n+third+soccer+jersey&hash=item556a6c3e15%3Ag%3AQa0AAeSw%7E9lrEevM&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiIV%2BkHfpLXMfFG6sT1v7LisRtbeuDmS3YBdK5k8rhmgKMqPo2KP%2F2tN6p%2F1tudGmIMDMD5oTT0LdXaBfs9M9Nwd7NftXUhAv%2B7HLpkhiGmNaGv%2FWJkFuK5jlyBgrGPcsPxqEFcH1aMnrsYAd0kKDHF0oDPP5bmKISGZC%2FH0178BinxFo54SpiqKCrN%2FPqoA9vYK46OHCnE4TIHoi9fY41cBMfQLfORpUdEJgahxH90xXVV7Yu0ge3jI2jW74KUnl4qOtsfYWZz8oxn2IfGz1VvKUllUI7dVWn%2BA8R7Mh7mqZ31LmFoKmjq0PCvyZEXWKC0%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta Charly Club León 2022 Tercer Periódico Blanca Hombre S L Nueva", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/Qa0AAeSw~9lrEevM/s-l1600.jpg" },
+    ],
+  },
+
+{
+    id: "ajax-retro-199697-away",
+    teamKey: "ajax",
+    season: "1996/97",
+    typeKey: "retro",
+    colorHex: "#D2122E",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 194.32, shipping: 14.0, currency: "EUR", url: "https://www.ebay.fr/itm/168914480838?_skw=Ajax+maillot+ext%C3%A9rieur&hash=item2754166ec6%3Ag%3AuMIAAOSww0Zgyz3h&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot maillot adulte Ajax Amsterdam FC 1996/1997 football extérieur taille L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/uMIAAOSww0Zgyz3h/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "ajax-retro-200607-away",
+    teamKey: "ajax",
+    season: "2006/07",
+    typeKey: "retro",
+    colorHex: "#D2122E",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 125.5, shipping: 0.0, currency: "EUR", url: "https://www.ebay.fr/itm/960209077291?_skw=Ajax+maillot+ext%C3%A9rieur&hash=itemdf90ebc42b%3Ag%3AI2gAAeSwiftq%7EMmy&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Ajax Amsterdam 2006/07 – Maillot extérieur Adidas XL – Neuf – Original", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/I2gAAeSwiftq~Mmy/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "ajax-retro-199697-home",
+    teamKey: "ajax",
+    season: "1996/97",
+    typeKey: "retro",
+    colorHex: "#D2122E",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 194.09, shipping: 14.0, currency: "EUR", url: "https://www.ebay.fr/itm/168914470002?_skw=Ajax+maillot+domicile&hash=item2754164472%3Ag%3AbR0AAOSwV-NhC%7EHX&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot haut maillot adulte Umbro Ajax Amsterdam 1996/1997 football domicile ...", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/bR0AAOSwV-NhC~HX/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "braga-retro-201617-third",
+    teamKey: "braga",
+    season: "2016/17",
+    typeKey: "retro",
+    colorHex: "#DC052D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 47.5, shipping: 4.0, currency: "EUR", url: "https://www.ebay.fr/itm/156688937597?_skw=SC+Braga+maillot+third&hash=item247b63727d%3Ag%3AyaoAAOSw8YNnqhXi&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot Braga Third 2016-17", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/yaoAAOSw8YNnqhXi/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "colocolo-retro-2008-home",
+    teamKey: "colocolo",
+    season: "2008",
+    typeKey: "retro",
+    colorHex: "#FFFFFF",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 73.5, shipping: 0.0, currency: "EUR", url: "https://www.ebay.fr/itm/137952404741?_skw=Colo-Colo+maillot+domicile&hash=item201e9aa505%3Ag%3Ac20AAeSwHyRrAtNP&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Umbro Maillot Colo-Colo Domicile 2008 Taille S manches courtes", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/c20AAeSwHyRrAtNP/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "palmeiras-retro-2007-home",
+    teamKey: "palmeiras",
+    season: "2007",
+    typeKey: "retro",
+    colorHex: "#006437",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 71.59, shipping: 14.33, currency: "EUR", url: "https://www.ebay.fr/itm/960129018819?_skw=Palmeiras+maillot+domicile&hash=itemdf8c262bc3%3Ag%3AusMAAeSwfFdo4%7EPU&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Palmeiras 2007 Maillot de Football Domicile (Excellent) Taille S", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/usMAAeSwfFdo4~PU/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "porto-retro-201617-home",
+    teamKey: "porto",
+    season: "2016/17",
+    typeKey: "retro",
+    colorHex: "#003C7D",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 42.3, shipping: 5.0, currency: "EUR", url: "https://www.ebay.fr/itm/227284081003?_skw=FC+Porto+maillot+domicile&hash=item34eb2fd96b%3Ag%3AG-gAAeSwk2dpzps2&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC Porto 2016-2017 Jersey Home Size Medium", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/G-gAAeSwk2dpzps2/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "rangers-retro-201415-home",
+    teamKey: "rangers",
+    season: "2014/15",
+    typeKey: "retro",
+    colorHex: "#1D3E7C",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay FR", price: 50.46, shipping: 14.0, currency: "EUR", url: "https://www.ebay.fr/itm/168914477428?_skw=Rangers+FC+maillot+domicile&hash=item2754166174%3Ag%3ANpUAAeSwqCdrGLkr&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot de football domicile Rangers FC Scotland 2014/2015 Puma taille L...", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/NpUAAeSwqCdrGLkr/s-l1600.jpg" },
     ],
   },
 
