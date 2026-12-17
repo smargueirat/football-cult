@@ -10,6 +10,23 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-17: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "rbsalzburg-retro-200607-away": "rbsalzburg-retro-200708-away",
+  "stpauli-retro-202122-away": "stpauli-away-202627",
+  "hamburg-retro-201213-away": "hamburg-retro-201718-away",
+  "stuttgart-away-202526": "stuttgart-retro-201011-away",
+  "cheltenhamtown-retro-201920-away": "cheltenhamtown-retro-201718-away",
+  "argentina-retro-202425-away": "argentina-away-women",
+  "norwich-retro-201819-third": "norwich-retro-201920-third",
+  "sanlorenzo-home-2026": "sanlorenzo-retro-2008-home",
+  "sportingkc-retro-201718-home": "sportingkc-retro-201516-home",
+  "hamburg-away-202526": "hamburg-away-202627",
+  "seattlesounders-third-202526": "seattlesounders-retro-201920-third",
+  "nurnberg-home-202526": "nurnberg-retro-202122-home",
+  "blackburn-retro-202425-third": "blackburn-retro-202324-third",
+  "huddersfield-home-202526": "huddersfield-retro-202425-home",
+  "norwich-retro-201718-away": "norwich-retro-201920-away",
   // 2026-12-16: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "mkdons-retro-201718-third": "mkdons-retro-2024-third",
@@ -2050,7 +2067,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "fulham-retro-2021-away": "fulham-retro-202122-away",
   "girona-retro-2018-away": "girona-retro-201819-away",
   "gremio-retro-2022-home": "gremio-retro-202324-home",
-  "hamburg-retro-2012-away": "hamburg-retro-201213-away",
+  "hamburg-retro-2012-away": "hamburg-retro-201718-away",
   "intermilan-retro-2004-away": "intermilan-retro-200405-away",
   "intermilan-retro-2017-home": "intermilan-retro-201718-home",
   "intermilan-retro-2021-third": "intermilan-retro-202122-third",
