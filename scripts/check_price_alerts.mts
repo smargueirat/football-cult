@@ -1,4 +1,4 @@
-// Alertas de precio por email (semanal; lo lanza scripts/cron_check_prices.sh).
+// Alertas de precio por email (diaria desde 2026-12-17, 11:00 UTC tras el escaneo; lo lanza scripts/cron_check_prices.sh).
 //
 //   npx tsx scripts/check_price_alerts.mts --dry-run [--out=DIR]  # HTML/TXT de ejemplo en DIR (/tmp/fc-price-alert-preview), datos simulados, sin Redis ni envío
 //   npx tsx scripts/check_price_alerts.mts --dry-run --live       # igual con las suscripciones reales de Redis (solo lectura, no envía)
@@ -274,7 +274,7 @@ for (const [email, entries] of byEmail) {
       continue;
     }
     summary.sent++;
-    // Referencia nueva solo de lo que sí fue en el correo; el resto (más de 5) se avisa la semana que viene.
+    // Referencia nueva solo de lo que sí fue en el correo; el resto (más de 5) se avisa al día siguiente.
     for (const { drop } of picked) {
       if (drop.delivered) continue;
       drop.delivered = true;
