@@ -22,11 +22,6 @@ const CSP = [
 
 const nextConfig: NextConfig = {
   poweredByHeader: false,
-  // Comprime Cloudflare (brotli), no el origen: si Next ya manda gzip,
-  // Cloudflare lo pasa tal cual y el JS llegaba en gzip (auditoría 2026-12-17).
-  // Lo estático queda en la caché de Cloudflare: el origen lo manda sin
-  // comprimir una vez por deploy.
-  compress: false,
   // 4 workers de build, no 15: cada uno carga el catálogo entero y con 15 la PC
   // (14 GB) se quedaba sin memoria y el build moría (2026-10-09).
   experimental: { cpus: 4 },
