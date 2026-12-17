@@ -1,5 +1,5 @@
 import { teamKeysWithItems, teamItems, type HubItem } from "@/lib/hubs";
-import { seasonSortValue, isPriceDropped, priceDropPercent, servesEurope } from "@/lib/productMeta";
+import { seasonSortValue, isPriceDropped, priceDropPercent, servesEurope, kitOf } from "@/lib/productMeta";
 import type { TypeKey } from "@/data/products";
 
 // Hubs por temporada (/temporada/2026-27, /temporada/2026-27/home) y de
@@ -41,7 +41,7 @@ export function seasonFromSlug(slug: string): string | undefined {
 export const seasonItems = (season: string) => bySeason().get(season) ?? [];
 
 export function seasonTypeItems(season: string, type: TypeKey): HubItem[] {
-  return seasonItems(season).filter((i) => i.product.typeKey === type && (i.product.ageGroup ?? "men") === "men");
+  return seasonItems(season).filter((i) => kitOf(i.product) === type && (i.product.ageGroup ?? "men") === "men");
 }
 
 export function seasonTypes(season: string): { type: TypeKey; count: number }[] {

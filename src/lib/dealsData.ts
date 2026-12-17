@@ -11,6 +11,8 @@ import { archive, lastChangeDate, massDropDays, offerPriceStats } from "@/lib/pr
 import { bootOfferTotalInEUR, offerTotalInEUR, ticketOfferTotalInEUR, type BootCurrencyCode, type OfferCurrencyCode } from "@/lib/offerMoney";
 import { gearName, jerseyName, ticketName, type GearLike } from "@/lib/seoMeta";
 import { productImage } from "@/lib/productPhoto";
+import { offerShipsTo } from "@/lib/productMeta";
+import type { CountryCode } from "@/data/products";
 
 // Filas de las páginas /bajadas-de-precio, /ofertas-de-la-semana,
 // /minimos-historicos y del feed Atom. SOLO servidor (importa los siete
@@ -79,17 +81,20 @@ export function itemImage(section: DealSection, item: AnyItem): string {
 
 export const dealImage = (r: DealRow): string => itemImage(r.section, r.item);
 
-let dropsCache: DealRow[] | null = null;
+// Por país del idioma (MARKET en seoMeta.ts): una bajada de adidas Chile no
+// sirve en /es (auditoría 12-17: 37 de 142 botones iban a tiendas de CL/CO/MX).
+const dropsCache = new Map<string, DealRow[]>();
 /** Una fila por ficha (la oferta en stock con mayor bajada), de mayor a menor %. */
-export function verifiedDropRows(): DealRow[] {
-  if (dropsCache) return dropsCache;
+export function verifiedDropRows(country = ""): DealRow[] {
+  const hit = dropsCache.get(country);
+  if (hit) return hit;
   const a = archive();
   const out: DealRow[] = [];
   for (const section of DEAL_SECTIONS) {
     for (const item of LISTS[section]) {
       let best: DealRow | null = null;
       for (const o of item.offers) {
-        if (o.inStock === false || !(o.price > 0)) continue;
+        if (o.inStock === false || !(o.price > 0) || (country && !offerShipsTo(o.store, country as CountryCode))) continue;
         const prev = previousPriceOf(o);
         if (prev === undefined) continue;
         const pct = ((prev - o.price) / prev) * 100;
@@ -110,7 +115,9 @@ export function verifiedDropRows(): DealRow[] {
       if (best) out.push(best);
     }
   }
-  return (dropsCache = out.sort((x, y) => y.pct - x.pct));
+  const sorted = out.sort((x, y) => y.pct - x.pct);
+  dropsCache.set(country, sorted);
+  return sorted;
 }
 
 /** Tope de cordura para las listas "destacadas": una entrada de reventa de
@@ -120,12 +127,12 @@ export const MIN_PCT = 5;
 const PER_SECTION_WEEK = 12;
 
 /** Bajadas verificadas de los últimos 7 días del archivo, máx. 12 por sección. */
-export function weeklyRows(): DealRow[] {
+export function weeklyRows(country = ""): DealRow[] {
   const last = archive().lastDate;
   if (!last) return [];
   const from = new Date(Date.parse(last + "T00:00:00Z") - 6 * 86_400_000).toISOString().slice(0, 10);
   const per = new Map<DealSection, number>();
-  return verifiedDropRows().filter((r) => {
+  return verifiedDropRows(country).filter((r) => {
     if (r.since < from || r.pct < MIN_PCT || r.eur > MAX_EUR) return false;
     const n = per.get(r.section) ?? 0;
     if (n >= PER_SECTION_WEEK) return false;
@@ -137,15 +144,16 @@ export function weeklyRows(): DealRow[] {
 /** Días de archivo que exigimos antes de llamar "mínimo" a un precio. */
 export const LOW_MIN_DAYS = 21;
 
-let lowsCache: DealRow[] | null = null;
+const lowsCache = new Map<string, DealRow[]>();
 /**
  * Ofertas cuyo precio de hoy es el MÁS BAJO que registramos para ellas en al
  * menos LOW_MIN_DAYS días y queda 3 %+ por debajo de su precio habitual. Sin
  * entradas: la reventa cambia cada día y su "mínimo" es ruido. Se descarta el
  * día en que media tienda cambió de precio a la vez (cambio de feed).
  */
-export function historicLowRows(): DealRow[] {
-  if (lowsCache) return lowsCache;
+export function historicLowRows(country = ""): DealRow[] {
+  const hit = lowsCache.get(country);
+  if (hit) return hit;
   const a = archive();
   const out: DealRow[] = [];
   for (const section of DEAL_SECTIONS) {
@@ -155,7 +163,7 @@ export function historicLowRows(): DealRow[] {
     for (const item of list) {
       let best: DealRow | null = null;
       for (const o of item.offers) {
-        if (o.inStock === false || !(o.price > 0)) continue;
+        if (o.inStock === false || !(o.price > 0) || (country && !offerShipsTo(o.store, country as CountryCode))) continue;
         const s = offerPriceStats(o.url, a, LOW_MIN_DAYS);
         if (!s || s.current !== o.price || s.currency !== o.currency || s.distinct < 2) continue;
         if (s.current !== s.min || s.current > s.median * 0.97) continue;
@@ -168,7 +176,9 @@ export function historicLowRows(): DealRow[] {
       if (best) out.push(best);
     }
   }
-  return (lowsCache = out.sort((x, y) => y.pct - x.pct));
+  const sorted = out.sort((x, y) => y.pct - x.pct);
+  lowsCache.set(country, sorted);
+  return sorted;
 }
 
 /** Para textos y llms.txt: fecha de la última corrida y del primer registro. */

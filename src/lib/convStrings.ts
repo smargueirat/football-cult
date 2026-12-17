@@ -13,6 +13,8 @@ export const CONV: Record<
     goWithPrice: string;
     goStore: string;
     totalWithShipping: string;
+    /** Junto a la tienda del CTA cuando le quedan pocas tallas: "Tallas: S, M". */
+    onlySizes: string;
     before: string;
     lowestInDays: string;
     altSoldOut: string;
@@ -34,6 +36,7 @@ export const CONV: Record<
     goWithPrice: "Ver en {store} — {price}",
     goStore: "Ver en {store}",
     totalWithShipping: "Total con envío",
+    onlySizes: "Tallas: {sizes}",
     before: "Antes {price}",
     lowestInDays: "Precio más bajo en {days} días",
     altSoldOut: "Agotada aquí: alternativas con precio directo",
@@ -54,6 +57,7 @@ export const CONV: Record<
     goWithPrice: "View at {store} — {price}",
     goStore: "View at {store}",
     totalWithShipping: "Total incl. shipping",
+    onlySizes: "Sizes: {sizes}",
     before: "Was {price}",
     lowestInDays: "Lowest price in {days} days",
     altSoldOut: "Sold out here: alternatives with a direct price",
@@ -74,6 +78,7 @@ export const CONV: Record<
     goWithPrice: "Ver na {store} — {price}",
     goStore: "Ver na {store}",
     totalWithShipping: "Total com envio",
+    onlySizes: "Tamanhos: {sizes}",
     before: "Antes {price}",
     lowestInDays: "Preço mais baixo em {days} dias",
     altSoldOut: "Esgotada aqui: alternativas com preço direto",
@@ -94,6 +99,7 @@ export const CONV: Record<
     goWithPrice: "Voir chez {store} — {price}",
     goStore: "Voir chez {store}",
     totalWithShipping: "Total livraison incluse",
+    onlySizes: "Tailles : {sizes}",
     before: "Avant {price}",
     lowestInDays: "Prix le plus bas depuis {days} jours",
     altSoldOut: "Épuisé ici : alternatives avec prix direct",
@@ -114,6 +120,7 @@ export const CONV: Record<
     goWithPrice: "Vedi su {store} — {price}",
     goStore: "Vedi su {store}",
     totalWithShipping: "Totale con spedizione",
+    onlySizes: "Taglie: {sizes}",
     before: "Prima {price}",
     lowestInDays: "Prezzo più basso in {days} giorni",
     altSoldOut: "Esaurita qui: alternative con prezzo diretto",

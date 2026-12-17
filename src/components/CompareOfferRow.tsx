@@ -1,7 +1,7 @@
 "use client";
 
 import type { Offer } from "@/data/products";
-import { formatOfferMoney, shippingUnknown } from "@/lib/offerMoney";
+import { formatOfferMoney, localizeShipping, shippingUnknown } from "@/lib/offerMoney";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { useLiveOfferCosts } from "@/lib/useLiveOfferCosts";
 import { trackOfferClick } from "@/lib/analytics";
@@ -9,7 +9,7 @@ import { goHref } from "@/lib/go";
 import NoCommissionTag from "@/components/NoCommissionTag";
 
 export default function CompareOfferRow({
-  offer,
+  offer: rawOffer,
   countryCode,
   isBest,
   productId,
@@ -20,6 +20,7 @@ export default function CompareOfferRow({
   productId: string;
 }) {
   const { t, locale } = useLanguage();
+  const offer = localizeShipping(rawOffer, countryCode);
   const { shipping, importCharges, isLive } = useLiveOfferCosts(offer, countryCode);
   // eBay con envío 0 sin chequeo en vivo, o tienda sin dato para este país:
   // no es gratis, es desconocido.

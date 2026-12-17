@@ -3,7 +3,7 @@
 import Image from "next/image";
 import { useState } from "react";
 import BackToCatalogLink from "./BackToCatalogLink";
-import { approxPriceLabel, formatOfferMoney, offerTotalInEUR, shippingNotMeasured, shippingUnknown } from "@/lib/offerMoney";
+import { approxPriceLabel, formatOfferMoney, offerTotalInEUR, shippingNotMeasured, shippingUnknown, localizeShipping } from "@/lib/offerMoney";
 import { trackOfferClick } from "@/lib/analytics";
 import { goHref, type GoKind } from "@/lib/go";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
@@ -67,6 +67,7 @@ export default function GearDetailClient({
   const { isFavorite, toggleFavorite } = useFavorites();
   const { isComparing, toggleCompare, maxReached } = useCompare();
   const { countryCode, country } = useCountry();
+  const localOffers = item.offers.map((o) => localizeShipping(o, countryCode));
   const favorite = isFavorite(item.id);
 
   // Las que envían al país primero; dentro, precio total y, solo en empate
@@ -77,9 +78,9 @@ export default function GearDetailClient({
   // de las tiendas que la tienen, a su precio de esa talla (sizeScope.ts).
   const sizeFilter = useSearchFilter().gearSize[basePath] ?? "";
   const [showAllSizes, setShowAllSizes] = useState(false);
-  const sized = sizeFilter ? offersWithSize(item.offers, [sizeFilter]) : [];
+  const sized = sizeFilter ? offersWithSize(localOffers, [sizeFilter]) : [];
   const sizeFilterApplies = sized.length > 0;
-  const offers = sizeFilterApplies && !showAllSizes ? sized : item.offers;
+  const offers = sizeFilterApplies && !showAllSizes ? sized : localOffers;
   const sortedOffers = rankOffers(offers, offerTotalInEUR, ships, (o) => !shippingNotMeasured(o, countryCode));
   const shippable = sortedOffers.filter(ships);
   const elsewhere = sortedOffers.filter((o) => !ships(o));

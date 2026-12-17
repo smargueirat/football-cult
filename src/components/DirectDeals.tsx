@@ -5,7 +5,7 @@ import Link from "@/lib/i18n/LocaleLink";
 import type { DirectDeal } from "@/lib/directDeals";
 import { CONV } from "@/lib/convStrings";
 import { offerShipsTo } from "@/lib/productMeta";
-import { formatOfferMoney, shippingNotMeasured } from "@/lib/offerMoney";
+import { formatOfferMoney, localizeShipping, shippingUnknown } from "@/lib/offerMoney";
 import { getDisplaySrc } from "@/lib/images";
 import { trackOfferClick } from "@/lib/analytics";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
@@ -38,8 +38,8 @@ export default function DirectDeals({
     () =>
       deals
         .flatMap((d) => {
-          const o = d.offers.find((x) => offerShipsTo(x.store, countryCode));
-          return o ? [{ d, o }] : [];
+          const raw = d.offers.find((x) => offerShipsTo(x.store, countryCode));
+          return raw ? [{ d, o: localizeShipping(raw, countryCode), first: raw === d.offers[0] }] : [];
         })
         .slice(0, max),
     [deals, countryCode, max],
@@ -52,8 +52,9 @@ export default function DirectDeals({
       <h2 className="font-vintage text-lg text-[#1B3B2B] sm:text-2xl">{title}</h2>
       {sub && <p className="mt-0.5 text-xs text-[#675c44] sm:text-sm">{sub}</p>}
       <div className="-mx-4 mt-3 flex snap-x snap-mandatory gap-3 overflow-x-auto px-4 pb-2 sm:mx-0 sm:px-0">
-        {shown.map(({ d, o }, i) => {
-          const measured = !shippingNotMeasured(o, countryCode);
+        {shown.map(({ d, o, first }, i) => {
+          // shippingUnknown: el 0 de eBay es "sin calcular", no "envío incluido".
+          const measured = !shippingUnknown(o, countryCode);
           const total = measured ? o.price + o.shipping : o.price;
           const price = formatOfferMoney(total, o.currency, locale);
           return (
@@ -71,7 +72,7 @@ export default function DirectDeals({
                       className="absolute inset-0 h-full w-full object-contain p-2"
                     />
                   )}
-                  {d.tag && o === d.offers[0] && (
+                  {d.tag && first && (
                     <span className="absolute left-2 top-2 rounded-full bg-[#B45309] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white">
                       {d.tag}
                     </span>
@@ -83,7 +84,7 @@ export default function DirectDeals({
               </Link>
               <div className="px-2.5 pb-2.5 pt-1">
                 <p className="text-[11px] text-[#675c44]">
-                  {d.before && o === d.offers[0] ? (
+                  {d.before && first ? (
                     <span className="mr-1 line-through">{c.before.replace("{price}", formatOfferMoney(d.before, o.currency, locale))}</span>
                   ) : null}
                   {measured ? t.product.shippingIncluded : t.product.shippingNotIncluded}

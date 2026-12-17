@@ -4,7 +4,7 @@ import Link from "@/lib/i18n/LocaleLink";
 import CardGo from "./CardGo";
 import { useEffect, useRef, useState } from "react";
 import { BootProduct } from "@/data/boots";
-import { formatOfferMoney, bootOfferTotalInEUR, previousOfferTotal, shippingNotMeasured } from "@/lib/offerMoney";
+import { formatOfferMoney, bootOfferTotalInEUR, previousOfferTotal, shippingNotMeasured, localizeShipping } from "@/lib/offerMoney";
 import { rankOffers } from "@/lib/offerOrder";
 import ApproxPrice from "@/components/ApproxPrice";
 import { isPriceDropped, priceDropPercent } from "@/lib/priceDrops";
@@ -52,7 +52,7 @@ export default function BootCard({
   // USD -- comparar números crudos de monedas distintas daría "más barato"
   // al que simplemente tiene el número más chico, sin importar la moneda.
   // Un envío sin dato para este país no cuenta como 0 € (offerOrder.ts).
-  const cheapest = rankOffers(offersForCountry(boot.offers, countryCode), bootOfferTotalInEUR, undefined, (o) =>
+  const cheapest = rankOffers(offersForCountry(boot.offers, countryCode).map((o) => localizeShipping(o, countryCode)), bootOfferTotalInEUR, undefined, (o) =>
     !shippingNotMeasured(o, countryCode)
   )[0];
   const cheapestTotal = cheapest.price + cheapest.shipping;

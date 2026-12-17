@@ -16,7 +16,7 @@ import {
   offerShipsTo,
   teamNames,
 } from "@/lib/productMeta";
-import { approxPriceLabel, formatOfferMoney, isEbayStore, offerTotal, offerTotalInEUR, shippingNotMeasured, shippingUnknown } from "@/lib/offerMoney";
+import { approxPriceLabel, formatOfferMoney, isEbayStore, offerTotal, offerTotalInEUR, shippingNotMeasured, shippingUnknown, localizeShipping } from "@/lib/offerMoney";
 import { trackOfferClick } from "@/lib/analytics";
 import { goHref } from "@/lib/go";
 import { rankOffers } from "@/lib/offerOrder";
@@ -79,6 +79,8 @@ function triggerHaptic() {
 
 const OFFERS_SECTION_ID = "comparativa-tiendas";
 
+const MY_SIZE_KEY = "fc:jerseySize";
+
 export default function JerseyDetailClient({
   product,
   priceHistory,
@@ -104,6 +106,8 @@ export default function JerseyDetailClient({
 }) {
   const { locale, t } = useLanguage();
   const { country, countryCode } = useCountry();
+  // Envío real al país del visitante donde la tienda publica su tarifa (offerMoney.ts).
+  const offers = useMemo(() => product.offers.map((o) => localizeShipping(o, countryCode)), [product.offers, countryCode]);
   const { isComparing, toggleCompare, maxReached } = useCompare();
   const { isFavorite, toggleFavorite } = useFavorites();
   const sizes = availableSizesForCountry(product, countryCode);
@@ -112,6 +116,21 @@ export default function JerseyDetailClient({
   // y destacada una tienda sin M). Se puede deseleccionar.
   const { sizeFilter } = useSearchFilter();
   const [selectedSize, setSelectedSize] = useState<Size | null>(() => sizeFilter.find((s) => sizes.includes(s)) ?? null);
+  // "Mi talla": la última talla elegida en una ficha vale para las demás
+  // (después de hidratar: localStorage no existe en el servidor).
+  useEffect(() => {
+    if (selectedSize) return;
+    const mine = localStorage.getItem(MY_SIZE_KEY) as Size | null;
+    if (mine && sizes.includes(mine)) setSelectedSize(mine);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [product.id]);
+  const pickSize = (size: Size) =>
+    setSelectedSize((s) => {
+      const next = s === size ? null : size;
+      if (next) localStorage.setItem(MY_SIZE_KEY, next);
+      else localStorage.removeItem(MY_SIZE_KEY);
+      return next;
+    });
   const [shareCopied, setShareCopied] = useState(false);
   const [reportOpen, setReportOpen] = useState(false);
   const favorite = isFavorite(product.id);
@@ -132,7 +151,7 @@ export default function JerseyDetailClient({
   // Anuncios de eBay que ya no existen (la API devuelve 404): se ocultan.
   const [goneEbay, setGoneEbay] = useState<ReadonlySet<string>>(new Set());
   useEffect(() => {
-    const ebayOffers = product.offers.filter((o) => isEbayStore(o.store));
+    const ebayOffers = offers.filter((o) => isEbayStore(o.store));
     if (ebayOffers.length === 0) return;
     let cancelled = false;
     setLiveEbayCosts({});
@@ -162,7 +181,7 @@ export default function JerseyDetailClient({
     return () => {
       cancelled = true;
     };
-  }, [product.offers, countryCode]);
+  }, [offers, countryCode]);
 
   // Ordena (y decide "mejor precio") usando el envío real ya cargado
   // arriba cuando está disponible, no el placeholder minado -- si no,
@@ -180,9 +199,9 @@ export default function JerseyDetailClient({
     }
     // Las que envían al país van primero; dentro, precio total y, solo en
     // empate (±1 %), comisión (offerOrder.ts).
-    const visible = goneEbay.size ? product.offers.filter((o) => !goneEbay.has(o.url)) : product.offers;
+    const visible = goneEbay.size ? offers.filter((o) => !goneEbay.has(o.url)) : offers;
     return { sortedOffers: rankOffers(visible, totalInEUR, (o) => offerShipsTo(o.store, countryCode), (o) => !shippingNotMeasured(o, countryCode)), totalInEUR };
-  }, [product.offers, liveEbayCosts, goneEbay, countryCode]);
+  }, [offers, liveEbayCosts, goneEbay, countryCode]);
 
   useEffect(() => {
     addRecentlyViewed(product.id);
@@ -213,7 +232,7 @@ export default function JerseyDetailClient({
   }
 
   // Tiendas DISTINTAS (FootStoreES + FootStoreFR = una), ver retailerFamily.ts.
-  const shippableOffers = product.offers.filter((o) => o.inStock && shipsHere(o));
+  const shippableOffers = offers.filter((o) => o.inStock && shipsHere(o));
   const storesLabel =
     retailerCountText(shippableOffers, t.product) || t.detail.storesCompared.replace("{n}", "0");
   // La versión de jugador y la de hincha son prendas distintas (las
@@ -390,7 +409,14 @@ export default function JerseyDetailClient({
           totalText: formatOfferMoney(total, ctaOffer.currency, locale),
           approx: approxPriceLabel(total, ctaOffer.currency, country.currency, locale),
           label: liveTotal == null && shippingUnknown(ctaOffer, countryCode) ? t.detail.from : CONV[locale].totalWithShipping,
-          storeLabel: selectedSize ? `${ctaOffer.store} · ${selectedSize}` : ctaOffer.store,
+          // Sin talla elegida, si a la oferta le quedan pocas tallas se dice
+          // cuáles: el clic no debe llegar a una tienda sin la tuya (auditoría
+          // 12-17: 24 % de las fichas con 3+ tiendas).
+          storeLabel: selectedSize
+            ? `${ctaOffer.store} · ${selectedSize}`
+            : ctaOffer.sizes.length > 0 && ctaOffer.sizes.length <= 3
+              ? `${ctaOffer.store} · ${CONV[locale].onlySizes.replace("{sizes}", ctaOffer.sizes.join(", "))}`
+              : ctaOffer.store,
           badge: isReplica(ctaOffer.store) ? t.detail.replicaBadge : undefined,
           goLabel: CONV[locale].goStore.replace("{store}", ctaOffer.store),
           proof: proofLine(storesLabel, archiveStats[ctaOffer.url], ctaOffer.price, CONV[locale].lowestInDays),
@@ -848,7 +874,7 @@ export default function JerseyDetailClient({
             />
           )}
 
-          {shippableOffers.length === 0 && !product.offers.some((o) => o.inStock) ? (
+          {shippableOffers.length === 0 && !offers.some((o) => o.inStock) ? (
             // Todo agotado: decirlo así (antes salía "ninguna tienda envía a
             // este país", que es otro problema) y dar salida a lo que sí hay.
             <div className="rounded-2xl border border-[#C9A24B]/25 bg-white/60 p-4 text-sm text-[#675c44]">
@@ -897,7 +923,7 @@ export default function JerseyDetailClient({
                   {sizes.map((size) => (
                     <button
                       key={size}
-                      onClick={() => setSelectedSize((s) => (s === size ? null : size))}
+                      onClick={() => pickSize(size)}
                       className={`flex h-11 w-11 items-center justify-center rounded-full border text-sm font-medium transition-colors ${
                         selectedSize === size
                           ? "border-[#1B3B2B] bg-[#1B3B2B] text-[#F3E9C9]"

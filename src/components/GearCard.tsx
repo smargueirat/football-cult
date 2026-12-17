@@ -3,7 +3,7 @@
 import Link from "@/lib/i18n/LocaleLink";
 import CardGo from "./CardGo";
 import { useEffect, useRef, useState } from "react";
-import { formatOfferMoney, offerTotalInEUR, shippingNotMeasured } from "@/lib/offerMoney";
+import { formatOfferMoney, offerTotalInEUR, shippingNotMeasured, localizeShipping } from "@/lib/offerMoney";
 import { rankOffers } from "@/lib/offerOrder";
 import ApproxPrice from "@/components/ApproxPrice";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
@@ -60,7 +60,7 @@ export default function GearCard({
   const { countryCode } = useCountry();
   const favorite = isFavorite(item.id);
   // Un envío sin dato para este país no cuenta como 0 € (offerOrder.ts).
-  const cheapest = rankOffers(offersForCountry(item.offers, countryCode), offerTotalInEUR, undefined, (o) => !shippingNotMeasured(o, countryCode))[0];
+  const cheapest = rankOffers(offersForCountry(item.offers, countryCode).map((o) => localizeShipping(o, countryCode)), offerTotalInEUR, undefined, (o) => !shippingNotMeasured(o, countryCode))[0];
   const sizes = sortedSizes(item.offers.flatMap((o) => o.sizes));
   const sizeRange = sizes.length > 0 ? (sizes.length === 1 ? sizes[0] : `${sizes[0]}–${sizes[sizes.length - 1]}`) : "";
   const photo = cheapest.imageUrl ?? item.img ?? "";

@@ -1,3 +1,4 @@
+import { MARKET } from "@/lib/seoMeta";
 import { LOCALES } from "@/lib/i18n/locales";
 import { asLocale, SITE_URL } from "@/lib/hubPages";
 import { archiveDates, dealHref, dealName, verifiedDropRows } from "@/lib/dealsData";
@@ -20,7 +21,7 @@ const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replac
 export async function GET(_request: Request, { params }: { params: Promise<{ locale: string }> }) {
   const locale = asLocale((await params).locale);
   const s = DEALS[locale];
-  const rows = [...verifiedDropRows()]
+  const rows = [...verifiedDropRows(MARKET[locale])]
     .filter((r) => r.section !== "tickets" || r.eur <= 1000)
     .sort((a, b) => b.since.localeCompare(a.since) || b.pct - a.pct)
     .slice(0, MAX);

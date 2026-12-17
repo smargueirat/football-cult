@@ -1,3 +1,4 @@
+import { MARKET } from "@/lib/seoMeta";
 import type { Metadata } from "next";
 import { HUB } from "@/lib/hubStrings";
 import { asLocale, breadcrumbLd, hubMetadata } from "@/lib/hubPages";
@@ -21,7 +22,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 export default async function LowsPage({ params }: P) {
   const locale = asLocale((await params).locale);
   const s = DEALS[locale];
-  const rows = historicLowRows();
+  const rows = historicLowRows(MARKET[locale]);
   return (
     <div className="mx-auto w-full max-w-5xl px-4 py-6 sm:px-8">
       <JsonLd data={[breadcrumbLd(locale, [{ name: HUB[locale].home, path: "" }, { name: s.lowsH1 }], "/minimos-historicos"), dealsListLd(rows, locale, s.lowsH1, "/minimos-historicos")]} />

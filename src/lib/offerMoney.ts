@@ -191,6 +191,43 @@ export const SHIPPING_KNOWN_FOR: Record<string, readonly string[] | "all"> = {
   LojaPST: [],
 };
 
+// Tarifa a domicilio (EUR) a otros países, leída de la página de envíos de la
+// tienda (2026-12-17). Con esto una oferta de FootStoreFR para un visitante de
+// España ya no es "envío a calcular" (y relegada detrás de otras más caras),
+// sino su precio con el envío real a España. Ver localizeShipping.
+// foot-store.fr/tarifs-et-options-de-livraison = sportisgood.es/tarifas-y-opciones-de-envio
+// (misma tabla en los cuatro sitios del grupo; sin envío gratis por importe).
+const FOOTSTORE_GROUP_RATES: Record<string, number> = {
+  DE: 9.99, AT: 14.49, BE: 8.99, BG: 25.99, HR: 25.99, DK: 13.91, SK: 25.99, SI: 25.99,
+  ES: 10.49, FR: 7.99, GR: 21.99, HU: 11.84, IE: 14.49, IS: 25.99, IT: 10.49, NL: 9.99,
+  PL: 12.38, PT: 9.49, GB: 21.53, CZ: 10.69, RO: 25.99, SE: 20.1, CH: 18.48, TR: 25.99,
+};
+export const SHIPPING_RATES: Record<string, Record<string, number>> = {
+  FootStoreES: FOOTSTORE_GROUP_RATES,
+  FootStoreFR: FOOTSTORE_GROUP_RATES,
+  SportIsGoodES: FOOTSTORE_GROUP_RATES,
+  SportIsGoodFR: FOOTSTORE_GROUP_RATES,
+  // forumsport.com/es-es/costes-de-envio (España va en el feed, con su envío gratis desde 39).
+  ForumSport: {
+    DE: 6.92, AT: 6.92, BE: 6.92, BG: 13.1, HR: 9.05, DK: 9.05, SK: 6.92, SI: 9.05, FR: 7.14,
+    GR: 13.1, NL: 6.92, HU: 9.5, IE: 25, IT: 7.14, PL: 6.92, PT: 4.48, GB: 13.1, CZ: 9.05,
+    RO: 13.1, SE: 19.81, FI: 19.81,
+  },
+};
+
+function measuredInFeed(store: string, country: string): boolean {
+  const known = SHIPPING_KNOWN_FOR[store];
+  return known === "all" || (!!known && known.includes(country));
+}
+
+/** La oferta con el envío real a `country` cuando la tienda publica su tarifa
+ *  para ese país (SHIPPING_RATES); si no, tal cual. Idempotente. */
+export function localizeShipping<T extends { store: string; shipping: number; currency: string }>(offer: T, country: string): T {
+  if (offer.currency !== "EUR" || measuredInFeed(offer.store, country)) return offer;
+  const rate = SHIPPING_RATES[offer.store]?.[country];
+  return rate === undefined || rate === offer.shipping ? offer : { ...offer, shipping: rate };
+}
+
 // Amazon: cada oferta es de un marketplace; su envío vale para ese país.
 const AMAZON_TLD: Record<string, string> = { es: "ES", de: "DE", it: "IT", fr: "FR", "co.uk": "GB" };
 
@@ -202,8 +239,7 @@ export function shippingNotMeasured(offer: { store: string; url?: string }, coun
     const tld = offer.url?.match(/^https:\/\/www\.amazon\.([a-z.]+)\//)?.[1];
     return !tld || AMAZON_TLD[tld] !== country;
   }
-  const known = SHIPPING_KNOWN_FOR[offer.store];
-  return !known || (known !== "all" && !known.includes(country));
+  return !measuredInFeed(offer.store, country) && SHIPPING_RATES[offer.store]?.[country] === undefined;
 }
 
 // En eBay `shipping: 0` en el catálogo NO significa gratis: la minería guarda

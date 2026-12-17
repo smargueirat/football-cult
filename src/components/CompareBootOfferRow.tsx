@@ -1,7 +1,7 @@
 "use client";
 
 import { BootOffer } from "@/data/boots";
-import { formatOfferMoney, shippingUnknown } from "@/lib/offerMoney";
+import { formatOfferMoney, localizeShipping, shippingUnknown } from "@/lib/offerMoney";
 import { useCountry } from "@/lib/country/CountryContext";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { trackOfferClick } from "@/lib/analytics";
@@ -17,7 +17,7 @@ import NoCommissionTag from "@/components/NoCommissionTag";
 // feed -- Pro Soccer (EE.UU., USD) es la excepción, con el mismo trato
 // de moneda real (nunca convertida) que ya usa BootDetailClient.
 export default function CompareBootOfferRow({
-  offer,
+  offer: rawOffer,
   isBest,
   kind,
   productId,
@@ -29,8 +29,9 @@ export default function CompareBootOfferRow({
   productId: string;
 }) {
   const { t, locale } = useLanguage();
-  const total = offer.price + offer.shipping;
   const { countryCode } = useCountry();
+  const offer = localizeShipping(rawOffer, countryCode);
+  const total = offer.price + offer.shipping;
   const noShipping = shippingUnknown(offer, countryCode);
 
   return (

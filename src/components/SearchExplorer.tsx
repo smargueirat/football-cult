@@ -27,7 +27,7 @@ import {
   teamPopularity,
   typeNames,
 } from "@/data/products";
-import { isClassicKit } from "@/lib/productMeta";
+import { isClassicKit, kitOf } from "@/lib/productMeta";
 import { BootProduct, bootProducts } from "@/data/boots";
 import { bootOfferTotalInEUR } from "@/lib/offerMoney";
 import { offerShipsTo, offersForCountry, shipsAnywhere } from "@/lib/productMeta";
@@ -297,10 +297,13 @@ export default function SearchExplorer({
               // reediciones modernas etiquetadas typeKey:"retro" por error
               // de la minería. El título real de la oferta (offer.title)
               // sigue intacto siempre, diga lo que diga la tienda.
-              const typeWords =
-                p.typeKey === "retro" && !isVintageRetro(p)
-                  ? []
-                  : [typeNames[p.typeKey].es, typeNames[p.typeKey].en, typeNames[p.typeKey].pt, TYPE_SEARCH_ALIASES[p.typeKey] ?? ""];
+              // Las de 2007+ etiquetadas "retro" se buscan por su
+              // equipación real (kitOf: "segunda", "away"...).
+              const typeKeys = [
+                ...(p.typeKey !== "retro" || isVintageRetro(p) ? [p.typeKey] : []),
+                ...(p.typeKey === "retro" && kitOf(p) ? [kitOf(p)!] : []),
+              ];
+              const typeWords = typeKeys.flatMap((k) => [typeNames[k].es, typeNames[k].en, typeNames[k].pt, TYPE_SEARCH_ALIASES[k] ?? ""]);
               const haystack = normalizeSearchText(
                 [
                   teamNames[p.teamKey].es,
@@ -320,9 +323,12 @@ export default function SearchExplorer({
       const matchesType =
         effectiveTypeFilter.length === 0 ||
         effectiveTypeFilter.some((tf) => {
-          if (p.typeKey !== tf) return false;
-          if (tf === "retro") return forcedClassic ? isClassicKit(p) : seasonSortValue(p.season) <= 2006;
-          return true;
+          // Equipación por kitOf(): una "Segunda 2019/20" de eBay etiquetada
+          // typeKey "retro" es segunda equipación igual (auditoría 12-17:
+          // 3.627 fichas no salían en ningún chip de equipación).
+          if (tf !== "retro") return kitOf(p) === tf;
+          if (p.typeKey !== "retro") return false;
+          return forcedClassic ? isClassicKit(p) : seasonSortValue(p.season) <= 2006;
         });
       const matchesCategory =
         effectiveCategoryFilter.length === 0 || effectiveCategoryFilter.includes(teamCategory[p.teamKey]);

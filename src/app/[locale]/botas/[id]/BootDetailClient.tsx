@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useState } from "react";
 import BackToCatalogLink from "@/components/BackToCatalogLink";
 import { BootProduct, BootOffer } from "@/data/boots";
-import { approxPriceLabel, formatOfferMoney, bootOfferTotalInEUR, shippingNotMeasured, shippingUnknown } from "@/lib/offerMoney";
+import { approxPriceLabel, formatOfferMoney, bootOfferTotalInEUR, shippingNotMeasured, shippingUnknown, localizeShipping } from "@/lib/offerMoney";
 import { trackOfferClick } from "@/lib/analytics";
 import { goHref } from "@/lib/go";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
@@ -48,6 +48,7 @@ export default function BootDetailClient({
   const { isFavorite, toggleFavorite } = useFavorites();
   const { isComparing, toggleCompare, maxReached } = useCompare();
   const { countryCode, country } = useCountry();
+  const localOffers = boot.offers.map((o) => localizeShipping(o, countryCode));
   const favorite = isFavorite(boot.id);
 
   // Las que envían al país primero; dentro, precio total y, solo en empate
@@ -59,9 +60,9 @@ export default function BootDetailClient({
   // precio en una tienda que solo tenía la 36). Se puede ver el resto.
   const { bootSizeFilter } = useSearchFilter();
   const [showAllSizes, setShowAllSizes] = useState(false);
-  const sized = offersWithSize(boot.offers, bootSizeFilter);
+  const sized = offersWithSize(localOffers, bootSizeFilter);
   const sizeFilterApplies = bootSizeFilter.length > 0 && sized.length > 0;
-  const offers = sizeFilterApplies && !showAllSizes ? sized : boot.offers;
+  const offers = sizeFilterApplies && !showAllSizes ? sized : localOffers;
   const sortedOffers = rankOffers(offers, bootOfferTotalInEUR, ships, (o) => !shippingNotMeasured(o, countryCode));
   const shippable = sortedOffers.filter(ships);
   const elsewhere = sortedOffers.filter((o) => !ships(o));

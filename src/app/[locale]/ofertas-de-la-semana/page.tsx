@@ -1,3 +1,4 @@
+import { MARKET } from "@/lib/seoMeta";
 import type { Metadata } from "next";
 import { HUB } from "@/lib/hubStrings";
 import { asLocale, breadcrumbLd, hubMetadata } from "@/lib/hubPages";
@@ -22,7 +23,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 export default async function WeekPage({ params }: P) {
   const locale = asLocale((await params).locale);
   const s = DEALS[locale];
-  const rows = weeklyRows();
+  const rows = weeklyRows(MARKET[locale]);
   const last = archiveDates().last;
   const from = last ? new Date(Date.parse(last + "T00:00:00Z") - 6 * 86_400_000).toISOString().slice(0, 10) : "";
   return (

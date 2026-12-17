@@ -3,7 +3,7 @@
 import { useMemo } from "react";
 import type { CountryCode, Offer, Product } from "@/data/products";
 import { offerShipsTo } from "@/lib/productMeta";
-import { isEbayStore, offerTotal, offerTotalInEUR, shippingNotMeasured, shippingUnknown } from "@/lib/offerMoney";
+import { isEbayStore, offerTotal, offerTotalInEUR, shippingNotMeasured, shippingUnknown, localizeShipping } from "@/lib/offerMoney";
 import { useLiveOfferTotal } from "./useLiveOfferTotal";
 import { rankOffers } from "@/lib/offerOrder";
 
@@ -51,7 +51,7 @@ export function useBestOfferForCountry(
   inView = true
 ): BestOfferResult {
   const eligible = useMemo(
-    () => product.offers.filter((o) => o.inStock && offerShipsTo(o.store, countryCode)),
+    () => product.offers.filter((o) => o.inStock && offerShipsTo(o.store, countryCode)).map((o) => localizeShipping(o, countryCode)),
     [product.offers, countryCode]
   );
 
