@@ -5816,6 +5816,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 66.42, shipping: 28.71, currency: "EUR", url: "https://www.ebay.es/itm/275718421996?_skw=Corinthians+away+soccer+jersey&hash=item4032193dec%3Ag%3AO2IAAOSwRm5j%7Eq1l&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva Nike S.C. Corinthians 2022/23 visitante estadio M", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/O2IAAOSwRm5j~q1l/s-l1600.jpg" },
+      { store: "eBay DE", price: 56.93, shipping: 15.19, currency: "EUR", url: "https://www.ebay.de/itm/237127353546?_skw=Corinthians+Ausw%C3%A4rtstrikot&hash=item3735e444ca%3Ag%3AUWYAAeSwscdq0lZe&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Corinthians 2022-23 Away Stadium Trikot schwarz/gold, Größe XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/UWYAAeSwscdq0lZe/s-l1600.jpg" },
     ],
   },
 {
@@ -34789,6 +34790,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 73.08, shipping: 25.8, currency: "EUR", url: "https://www.ebay.es/itm/860153087094?_skw=Flamengo+home+soccer+jersey&hash=itemc8451e8476%3Ag%3A5kEAAeSwBdhqPKLn&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta local Flamengo 2020 | NUEVA fútbol vintage L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/5kEAAeSwBdhqPKLn/s-l1600.jpg" },
+      { store: "eBay DE", price: 71.16, shipping: 16.19, currency: "EUR", url: "https://www.ebay.de/itm/117377251935?_skw=Flamengo+Heimtrikot&hash=item1b543aba5f%3Ag%3AOwUAAeSw5rdqjd0-&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas CR Flamengo 2019/20 Home Fußball Trikot Größe Xl Top Zustand", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/OwUAAeSw5rdqjd0-/s-l1600.jpg" },
     ],
   },
 {
@@ -39225,6 +39227,7 @@ const productsData = [
     brand: "umbro",
     offers: [
       { store: "SantosStore", price: 127.9, shipping: 0.0, currency: "BRL", url: "https://click.linksynergy.com/link?id=aG1VysDxsgw&offerid=2024748.541965941701141187006708&type=15&murl=https%3A%2F%2Fwww.santosstore.com.br%2F2IA-0590-028", title: "Camisa Santos Away 21/22 s/n° Torcedor Umbro Masculina - Branco+Preto", inStock: true, sizes: ["M"], imageUrl: "http://static.santosstore.com.br/produtos/camisa-santos-ii-2122-sn-torcedor-umbro-masculina/28/2IA-0590-028/2IA-0590-028_zoom1.jpg?ts=1776114864" },
+      { store: "eBay DE", price: 64.04, shipping: 11.94, currency: "EUR", url: "https://www.ebay.de/itm/117445399552?_skw=Santos+FC+Ausw%C3%A4rtstrikot&hash=item1b584a9400%3Ag%3AjaYAAeSwWyBqwVEM&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Santos Football Shirt Umbro Large Away Kit Jersey Camiseta Camisa 2021 2022 DD56", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/jaYAAeSwWyBqwVEM/s-l1600.jpg" },
     ],
   },
 {
@@ -46990,6 +46993,7 @@ const productsData = [
       { store: "eBay GB", price: 37.1, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/800742477217?_skw=Mexico+2022+away+shirt&hash=itemba6ff88da1%3Ag%3A9eYAAeSw-wtqvioo&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas Mexico Men's Football away shirt 2022 Jersey Slim Fit L", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/9eYAAeSw-wtqvioo/s-l1600.jpg" },
       { store: "eBay ES", price: 54.13, shipping: 15.92, currency: "EUR", url: "https://www.ebay.es/itm/880031495943?_skw=Mexico+away+soccer+jersey&hash=itemcce5f6f707%3Ag%3AVVMAAeSwUJFq1hnH&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva de fútbol visitante Adidas México Selección 2022 nueva con etiquetas", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/VVMAAeSwUJFq1hnH/s-l1600.jpg" },
       { store: "eBay IT", price: 39.32, shipping: 27.53, currency: "EUR", url: "https://www.ebay.it/itm/336853307653?_skw=Mexico+away+soccer+jersey&hash=item4e6e059105%3Ag%3AnU8AAeSwA9Fqe-O0&amdata=enc%3AAQALAAAA8Of5zIIojhOf%2BkQK%2Bxzjn7neWFNGw16wqTDi0LlVkItVgDBBF2hLaCQBszQb4leRM3XrbuHbDbMDZaA%2BBaLqNbwsajbK2ppxQIiH6dxiyGI17K4fbAzEQ0BGVqZQoZBzEURceLjloVcrKdLqjq%2BqwaePImsjO5%2B%2Bp9eBdllZ%2FQ2kAft3eyu5h%2F9ah8JEDUjyK6M%2Bx1cinZHoUPWihIwOhQKfunOoYFUP8za5C47%2BjtlIge8pMs0MWtAjtRvpkydNfi8fm0%2FJI83Prw3p7zE%2B9Dlcyvom2ERo7xq3Na2X9wtPnKLaShjmkgOMGGPwD7Af5Q%3D%3D&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Mexico 2022 Adidas World Cup Away Soccer Football Shirt Jersey L NWT REPLICA", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/nU8AAeSwA9Fqe-O0/s-l1600.jpg" },
+      { store: "eBay DE", price: 177.9, shipping: 21.23, currency: "EUR", url: "https://www.ebay.de/itm/307209510930?_skw=Mexico+Ausw%C3%A4rtstrikot&hash=item47871d2012%3Ag%3A9moAAeSw8VZqvvMG&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Mexico Adidas 2022 World Cup Away Football Shirt Jersey - XL - New", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/9moAAeSw8VZqvvMG/s-l1600.jpg" },
     ],
   },
 {
@@ -47005,6 +47009,7 @@ const productsData = [
       { store: "eBay GB", price: 40.0, shipping: 3.38, currency: "GBP", url: "https://www.ebay.co.uk/itm/147471987705?_skw=Mexico+2024+away+shirt&hash=item225603f3f9%3Ag%3A%7ERgAAeSw2Adqa2JW&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "BNWT Adidas Mexico 2024 Away Replica/Authentic Jersey ( Linen Geen) Size UK M ", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/~RgAAeSw2Adqa2JW/s-l1600.jpg" },
       { store: "eBay IT", price: 108.4, shipping: 19.78, currency: "EUR", url: "https://www.ebay.it/itm/145721791826?_skw=Mexico+away+soccer+jersey&hash=item21edb21552%3Ag%3AWJkAAOSw8slmGYrL&amdata=enc%3AAQALAAAA8ACCtXRWQnOEpyOqnQQ8KGZKvmfZZiqviJZTP8ki6GdWQBewJRpNX%2BqaNtIsrTU8tKJ1X2R7NWtBJx4hKN27NqDqDSjlhROIEe35ahSR2Rvefesri6UIqR48UDhq000F%2FT1f0i0ZzqEgKcZcMpKtUQ3cIE2nb1G9n90w1v60SCOudki6aGoPciXOCB24TnA3iZwooLl1dcOKSGZ69iBn%2FCKy9le%2BMC5zEkzqOSWO73vy6nkimF0nT8ThXdel1ndK0WVRflCksB44OKAB81S5Bc9goyIWSj05rBfI3x6zeWFG2YJuNOknQvfAiDX7P2d2vg%3D%3D&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "ADIDAS MEXICO 2024 AWAY JERSEY UOMO TAGLIA LARGE SOLO IP6384 LINO COLORE VERDE", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/WJkAAOSw8slmGYrL/s-l1600.jpg" },
       { store: "eBay ES", price: 69.88, shipping: 28.53, currency: "EUR", url: "https://www.ebay.es/itm/395807523521?_skw=Mexico+away+soccer+jersey&hash=item5c27f782c1%3Ag%3AZd4AAOSwGSlnEd5L&amdata=enc%3AAQALAAAA8ACCtXRWQnOEpyOqnQQ8KGY7FN0TTGgMDQeFiNz9UBWVMRGVIsNYVKLK%2BuZtCAs%2FCIjcgzB2xynwmG5VDHXSmmqDKQS%2B7pYg5RzMbdeUKtwQ6JkBNL%2FgodutiEAqJsJriU%2BT6X72vdjhYlNYP%2Fo9WAx9SIuHMm0tbZVJA5xwrkmGXI9jbJKyg5RfYwzOSYnfalBbVY1gbYM2wskyB06Eknl%2FCPsAwvXKY33DVVQZ1ZkRo91vXhVejhhKASw4D7WhSZN42H5te1%2B%2FzIWBo2eWFtfh1YZEB2kvtxJ6bZntDA9lk5I%2FcRLvoHuWI5UMz9uS1Q%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nueva camiseta de fútbol de visitante de MÉXICO 2024 para hombre verde", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/Zd4AAOSwGSlnEd5L/s-l1600.jpg" },
+      { store: "eBay DE", price: 44.99, shipping: 6.19, currency: "EUR", url: "https://www.ebay.de/itm/198616277714?_skw=Mexico+Ausw%C3%A4rtstrikot&hash=item2e3e73e2d2%3Ag%3AcM8AAeSw4vlqmeie&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Mexico Authentic Trikot XL Copa America Auswärts 24/25 Shirt Mexiko Away Spieler", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/cM8AAeSw4vlqmeie/s-l1600.jpg" },
     ],
   },
 {
@@ -47031,6 +47036,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 99.0, shipping: 9.99, currency: "USD", url: "https://www.ebay.com/itm/158287900733?_skw=Mexico+home+soccer+jersey&hash=item24dab1b03d%3Ag%3AtuMAAOSwU3NnBwnw&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2022/23 Mexico Authentic Home Jersey #22 H. LOZANO Small Player Issue World Cup", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/tuMAAOSwU3NnBwnw/s-l1600.jpg" },
       { store: "eBay GB", price: 42.3, shipping: 2.7, currency: "GBP", url: "https://www.ebay.co.uk/itm/376382555301?_skw=Mexico+2022+home+shirt&hash=item57a22604a5%3Ag%3AGiEAAeSwrd1oZ3Cu&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Mexico 2022/23 Home Football Shirt BNWT Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/GiEAAeSwrd1oZ3Cu/s-l1600.jpg" },
+      { store: "eBay DE", price: 106.73, shipping: 18.75, currency: "EUR", url: "https://www.ebay.de/itm/327333153556?_skw=Mexico+Heimtrikot&hash=item4c36938b14%3Ag%3AFWUAAeSwegVn5xAV&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Mexico Home 2022/23 Heatrdy Player Spec Football Shirt BNWT XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/FWUAAeSwegVn5xAV/s-l1600.jpg" },
     ],
   },
 {
@@ -51893,6 +51899,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay GB", price: 66.07, shipping: 17.62, currency: "GBP", url: "https://www.ebay.co.uk/itm/366673427124?_skw=Ukraine+2012+home+shirt&hash=item555f707ab4%3Ag%3AfoUAAeSwM8pqMer4&amdata=enc%3AAQALAAAA8ACCtXRWQnOEpyOqnQQ8KGab4QZWTjfRvmr0FeCiyhRbbKelX%2Bn819aNqB7k%2FuczcHzNiN3xPkJLM3C8O1SU5n7WeB4wS1o9rBLQ1%2Fabf92EqmeH6L%2FeeZg3yeX%2Fc7IJ4n4VTkFeRpba7Cua836CYdYdAsZ7SeHShUTEMNO0ANUzHeyTA9nZMgyx%2F8RY58e2p8EfnB%2BUkaMBCGSdsU3NJOwyCP%2Fb%2BH6EOk%2BwOjQZfNZDRuwcukUU0LPB8psTxBDVt01Ly1r8k0hbo8tQZO5ssU8bzY7Mr4a6Y52g5iW3mVVpQ6t%2BFNgnXgqAirIvtvSqvQ%3D%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "UKRAINE 2012 2013 HOME FOOTBALL SHIRT SOCCER JERSEY ADIDAS X11627 SIZE XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/foUAAeSwM8pqMer4/s-l1600.jpg" },
+      { store: "eBay DE", price: 79.99, shipping: 6.99, currency: "EUR", url: "https://www.ebay.de/itm/256861961622?_skw=Ukraine+Heimtrikot&hash=item3bce2a7d96%3Ag%3AJ6EAAOSw2cJn2SoU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "[11837] Adidas Trikot Ukraine Heim Kurzarm 2012 XXL NEU mit Etikett", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/J6EAAOSw2cJn2SoU/s-l1600.jpg" },
     ],
   },
 {
@@ -94903,6 +94910,115 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay FR", price: 50.46, shipping: 14.0, currency: "EUR", url: "https://www.ebay.fr/itm/168914477428?_skw=Rangers+FC+maillot+domicile&hash=item2754166174%3Ag%3ANpUAAeSwqCdrGLkr&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot de football domicile Rangers FC Scotland 2014/2015 Puma taille L...", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/NpUAAeSwqCdrGLkr/s-l1600.jpg" },
+    ],
+  },
+
+{
+    id: "flamengo-retro-201415-home",
+    teamKey: "flamengo",
+    season: "2014/15",
+    typeKey: "retro",
+    colorHex: "#E30613",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 74.16, shipping: 8.62, currency: "EUR", url: "https://www.ebay.de/itm/157650909481?_skw=Flamengo+Heimtrikot&hash=item24b4b9f929%3Ag%3AXRMAAeSwZslo-OJv&amdata=enc%3AAQAMAAAA8DjpraP0y%2FlFjxwOn%2FEnhiLR8WpEwnNWsJXpMSG7EqWA%2BZbJL5yb9FZnEZBu%2BhseX1mHbFnkdiU8WsRMY4NcI5RX85yLFKNBjoRa%2F%2B6d5R2E2i8pNt4OUR99d0UWfpHhkQ6%2B8k3tVLIUX6Lv%2BwjpHjoacf3Fy9P9Ss1E%2BSW5wehUG6uWkHiPRq4eExEVAfIleUn%2BrOy9PHExVotuLhApmqvnGQnCrya2A2idVnJC4tXhvv0xN%2BF5Ru8wyxBivi2UMe1%2BvCKDe23mtM6V9OI%2F5c%2BYsLzj7s5bD6ElQI2O6%2F28cGHd1TRUKwmCDQ7z%2B7t%2Bmw%3D%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "CR Flamengo 2014 2015 Heim Trikot Fußball Herren Large Adidas Brasilien", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/XRMAAeSwZslo-OJv/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "gremio-retro-2018-away",
+    teamKey: "gremio",
+    season: "2018",
+    typeKey: "retro",
+    colorHex: "#0D80C4",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 60.63, shipping: 15.31, currency: "EUR", url: "https://www.ebay.de/itm/287541661921?_skw=Gr%C3%AAmio+Ausw%C3%A4rtstrikot&hash=item42f2d190e1%3Ag%3Av4MAAeSwDFZqiyLg&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "GRÊMIO FBPA 2018 AWAY FOOTBALL SHIRT TRIKOT GRÖSSE XXL UMBRO NEU MIT ETIKETT BRASILEIRO", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/v4MAAeSwDFZqiyLg/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "nigeria-retro-2010-away",
+    teamKey: "nigeria",
+    season: "2010",
+    typeKey: "retro",
+    colorHex: "#008751",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 79.78, shipping: 12.49, currency: "EUR", url: "https://www.ebay.de/itm/128242338741?_skw=Nigeria+Ausw%C3%A4rtstrikot&hash=item1ddbd6cbb5%3Ag%3A03MAAeSwevpoqly6&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nigeria Adidas 2010 World Cup White Away Shirt Top Jersey L BNWT", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/03MAAeSwevpoqly6/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "santos-retro-201314-away",
+    teamKey: "santos",
+    season: "2013/14",
+    typeKey: "retro",
+    colorHex: "#FFFFFF",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 42.7, shipping: 14.69, currency: "EUR", url: "https://www.ebay.de/itm/820077373592?_skw=Santos+FC+Ausw%C3%A4rtstrikot&hash=itembef06ba898%3Ag%3AfecAAeSwk35qT5lS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Santos 2013/14 Away Medium Retro Football Shirt Vintage Jersey", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/fecAAeSwk35qT5lS/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "senegal-retro-201617-away",
+    teamKey: "senegal",
+    season: "2016/17",
+    typeKey: "retro",
+    colorHex: "#00853F",
+    colorHexSecondary: "#FDEF42",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 61.19, shipping: 15.86, currency: "EUR", url: "https://www.ebay.de/itm/323173838855?_skw=Senegal+Ausw%C3%A4rtstrikot&hash=item4b3ea97007%3Ag%3AEI4AAOSwVFBaupiO&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Senegal Official Romai Away Football Shirt 2016/17 NEU Trikot L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/EI4AAOSwVFBaupiO/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "senegal-retro-2006-home",
+    teamKey: "senegal",
+    season: "2006",
+    typeKey: "retro",
+    colorHex: "#00853F",
+    colorHexSecondary: "#FDEF42",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 58.61, shipping: 10.76, currency: "EUR", url: "https://www.ebay.de/itm/127992682339?_skw=Senegal+Heimtrikot&hash=item1dccf55763%3Ag%3AiTMAAeSw-ABqY9kU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Senegal 2006 Puma Home Shirt Trikot Große L *Neu mit Etikett*", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/iTMAAeSw-ABqY9kU/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "senegal-retro-2015-home",
+    teamKey: "senegal",
+    season: "2015",
+    typeKey: "retro",
+    colorHex: "#00853F",
+    colorHexSecondary: "#FDEF42",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 58.61, shipping: 13.16, currency: "EUR", url: "https://www.ebay.de/itm/285081587971?_skw=Senegal+Heimtrikot&hash=item42602fd103%3Ag%3AmosAAOSwrR5joLT3&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Senegal 2015 Afrikapokal Heimtrikot Trikot Puma 2014 LionsTeranga Erwachsene Größe XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/mosAAOSwrR5joLT3/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "ucrania-retro-201819-home",
+    teamKey: "ucrania",
+    season: "2018/19",
+    typeKey: "retro",
+    colorHex: "#0057B7",
+    colorHexSecondary: "#FFD700",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 71.15, shipping: 17.15, currency: "EUR", url: "https://www.ebay.de/itm/278428491228?_skw=Ukraine+Heimtrikot&hash=item40d3a19ddc%3Ag%3AeOAAAeSw8QZqv4kH&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Ukraine 2018/19 Home Shirt Joma Authentic Football Jersey Yellow Size XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/eOAAAeSw8QZqv4kH/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "ucrania-retro-2024-home",
+    teamKey: "ucrania",
+    season: "2024",
+    typeKey: "retro",
+    colorHex: "#0057B7",
+    colorHexSecondary: "#FFD700",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "eBay DE", price: 44.99, shipping: 6.19, currency: "EUR", url: "https://www.ebay.de/itm/147705029468?_skw=Ukraine+Heimtrikot&hash=item2263e7e35c%3Ag%3AshEAAeSwrhNqZfm5&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Fußball Trikot Adidas Heimtrikot der Ukraine 2024,Große 2XL,(IK2251)", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/shEAAeSwrhNqZfm5/s-l1600.jpg" },
     ],
   },
 
