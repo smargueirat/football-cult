@@ -1021,7 +1021,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "westham-retro-202223-third": "westham-retro-202324-third",
   "noruega-retro-2024-home": "noruega-home-2026",
   "kawasakifrontale-home-2026": "kawasakifrontale-retro-2019-home",
-  "panama-away-2026": "panama-away-2025",
   "minnesotaunited-retro-202425-third": "minnesotaunited-third-202526",
   "fiorentina-retro-199293-away": "fiorentina-retro-199899-away",
   "yokohamafmarinos-home-2026": "yokohamafmarinos-retro-202425-home",
