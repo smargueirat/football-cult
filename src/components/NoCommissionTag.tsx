@@ -15,7 +15,8 @@ const TITLE = {
 
 export default function NoCommissionTag({ store, plain }: { store: string; plain?: boolean }) {
   const { locale } = useLanguage();
-  if (!isNoCommissionStore(store)) return null;
+  // El CTA pasa "Tienda · Tallas: S": cuenta solo la tienda.
+  if (!isNoCommissionStore(store.split(" · ")[0])) return null;
   // plain: dentro de una línea de texto corta (barra fija), sin chip.
   if (plain) return <span title={TITLE[locale]}>{` · ${LABEL[locale]}`}</span>;
   return (

@@ -16,6 +16,7 @@ import { productCode, productMpn } from "@/lib/offerGtin";
 import { archive, lastChangeDate } from "@/lib/priceArchive";
 import { bootColorKey, COLOR_LABEL_KEY } from "@/lib/colorClassify";
 import { upsizeBootDetailPhoto } from "@/lib/images";
+import { isReplica } from "@/lib/officialStores";
 import { translations } from "@/lib/i18n/translations";
 import { shortDate } from "@/lib/newStrings";
 import type { GearSection } from "@/lib/gearHubs";
@@ -582,10 +583,17 @@ export function aggregateOfferLd<T extends MoneyOffer & { url: string }>(
 ) {
   const priced = offers.filter((o) => o.price > 0);
   const ships = priced.filter((o) => offerShipsTo(o.store, "ES"));
-  const pool = ships.length ? ships : priced;
+  // El Product lleva marca y código de fabricante del oficial: el precio de
+  // una réplica no va colgado de ellos (auditoría 12-17: manutd-away-202627
+  // declaraba 2 ofertas en USD -- FansJerseyHub y eBay -- e ignoraba 14 en EUR).
+  const shipsOfficial = ships.filter((o) => !isReplica(o.store));
+  const pool = shipsOfficial.length ? shipsOfficial : ships.length ? ships : priced;
   if (!pool.length) return undefined;
   const avail = pool.filter((o) => o.inStock !== false);
-  const best = [...(avail.length ? avail : pool)].sort((a, b) => toEur(a) - toEur(b))[0];
+  // Moneda del mercado por defecto (EUR) si hay ofertas en EUR; si no, la de la más barata.
+  const eurPool = pool.filter((o) => o.currency === "EUR");
+  const ranked = [...(avail.length ? avail : pool)].sort((a, b) => toEur(a) - toEur(b));
+  const best = (eurPool.length ? ranked.find((o) => o.currency === "EUR") : undefined) ?? eurPool[0] ?? ranked[0];
   const same = pool.filter((o) => o.currency === best.currency);
   // El rango sale de lo que se puede comprar; las agotadas siguen listadas
   // como OutOfStock (mismo criterio que main, 2026-10-09).

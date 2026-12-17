@@ -14,6 +14,7 @@ import {
   priceDropPercent,
   teamNames,
   kitTypeName,
+  isVintageRetro,
 } from "@/data/products";
 import { formatOfferMoney, offerTotalInEUR, previousOfferTotal } from "@/lib/offerMoney";
 import ApproxPrice from "@/components/ApproxPrice";
@@ -75,7 +76,7 @@ export default function ProductCard3D({
     if (usable.length < 2) return null;
     const groups = new Map<string, typeof usable>();
     for (const o of usable) {
-      const k = variantKey(o);
+      const k = variantKey(o, isVintageRetro(product));
       groups.set(k, [...(groups.get(k) ?? []), o]);
     }
     const main = [...groups.values()].sort(

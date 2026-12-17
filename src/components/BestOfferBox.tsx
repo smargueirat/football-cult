@@ -22,6 +22,7 @@ export default function BestOfferBox({
   goLabel,
   href,
   onClick,
+  alt,
   className = "",
 }: {
   label: string;
@@ -35,6 +36,8 @@ export default function BestOfferBox({
   goLabel: string;
   href: string;
   onClick?: () => void;
+  /** Segunda salida cuando la destacada es una réplica: la oficial más barata. */
+  alt?: { text: string; href: string; onClick?: () => void };
   /** Visibilidad por breakpoint, p. ej. "hidden lg:flex". */
   className?: string;
 }) {
@@ -58,6 +61,11 @@ export default function BestOfferBox({
           )}
         </p>
         {proof && <p className="mt-0.5 text-xs font-medium text-[#1B3B2B]">{proof}</p>}
+        {alt && (
+          <a href={alt.href} target="_blank" rel="noopener noreferrer nofollow sponsored" onClick={alt.onClick} className="mt-1 inline-block text-xs font-semibold text-[#1B3B2B] underline underline-offset-2">
+            {alt.text} →
+          </a>
+        )}
       </div>
       <a
         href={href}

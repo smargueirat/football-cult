@@ -15,6 +15,11 @@ export const CONV: Record<
     totalWithShipping: string;
     /** Junto a la tienda del CTA cuando le quedan pocas tallas: "Tallas: S, M". */
     onlySizes: string;
+    /** Debajo del CTA cuando gana una réplica: "Oficial: 73,62 € en AdidasES". */
+    officialAlt: string;
+    /** Chapas de oferta en fichas vintage (<= 2006). */
+    eraOriginal: string;
+    eraReissue: string;
     before: string;
     lowestInDays: string;
     altSoldOut: string;
@@ -37,6 +42,9 @@ export const CONV: Record<
     goStore: "Ver en {store}",
     totalWithShipping: "Total con envío",
     onlySizes: "Tallas: {sizes}",
+    officialAlt: "Oficial: {price} en {store}",
+    eraOriginal: "De época (segunda mano)",
+    eraReissue: "Reedición",
     before: "Antes {price}",
     lowestInDays: "Precio más bajo en {days} días",
     altSoldOut: "Agotada aquí: alternativas con precio directo",
@@ -58,6 +66,9 @@ export const CONV: Record<
     goStore: "View at {store}",
     totalWithShipping: "Total incl. shipping",
     onlySizes: "Sizes: {sizes}",
+    officialAlt: "Official: {price} at {store}",
+    eraOriginal: "Vintage (second-hand)",
+    eraReissue: "Reissue",
     before: "Was {price}",
     lowestInDays: "Lowest price in {days} days",
     altSoldOut: "Sold out here: alternatives with a direct price",
@@ -79,6 +90,9 @@ export const CONV: Record<
     goStore: "Ver na {store}",
     totalWithShipping: "Total com envio",
     onlySizes: "Tamanhos: {sizes}",
+    officialAlt: "Oficial: {price} na {store}",
+    eraOriginal: "Da época (usada)",
+    eraReissue: "Reedição",
     before: "Antes {price}",
     lowestInDays: "Preço mais baixo em {days} dias",
     altSoldOut: "Esgotada aqui: alternativas com preço direto",
@@ -100,6 +114,9 @@ export const CONV: Record<
     goStore: "Voir chez {store}",
     totalWithShipping: "Total livraison incluse",
     onlySizes: "Tailles : {sizes}",
+    officialAlt: "Officiel : {price} chez {store}",
+    eraOriginal: "D'époque (occasion)",
+    eraReissue: "Réédition",
     before: "Avant {price}",
     lowestInDays: "Prix le plus bas depuis {days} jours",
     altSoldOut: "Épuisé ici : alternatives avec prix direct",
@@ -121,6 +138,9 @@ export const CONV: Record<
     goStore: "Vedi su {store}",
     totalWithShipping: "Totale con spedizione",
     onlySizes: "Taglie: {sizes}",
+    officialAlt: "Ufficiale: {price} su {store}",
+    eraOriginal: "D'epoca (usata)",
+    eraReissue: "Riedizione",
     before: "Prima {price}",
     lowestInDays: "Prezzo più basso in {days} giorni",
     altSoldOut: "Esaurita qui: alternative con prezzo diretto",

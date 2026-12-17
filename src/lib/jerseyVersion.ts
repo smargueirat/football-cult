@@ -93,8 +93,24 @@ export function offerSleeve(offer: { store?: string; title?: string }): Sleeve {
  *  solo la versión; se generalizó al aparecer la manga. Para sumar otro
  *  (reedición oficial vs vintage, match worn) se agrega acá y lo heredan
  *  el estudio y la ficha, que ya agrupan por esta clave. */
-export function variantKey(offer: { store: string; title?: string }): string {
-  return `${offerVersion(offer)}|${offerSleeve(offer)}`;
+export function variantKey(offer: { store: string; title?: string }, vintage = false): string {
+  return `${offerVersion(offer)}|${offerSleeve(offer)}${vintage ? `|${offerEra(offer)}` : ""}`;
+}
+
+// ÉPOCA, solo en fichas vintage (temporada <= 2006): una adidas de 1990 de
+// segunda mano, la reedición oficial de 2024 y la réplica de FansJerseyHub
+// son tres prendas distintas (auditoría 12-17: irlanda-retro-199092 ponía la
+// réplica a 36,99 como "mejor precio" de la original de época a 175).
+export type Era = "original" | "reissue" | "replica";
+
+const REISSUE =
+  /\b(re-?issue|reedicion|reedicao|re-?edition|riedizione|remake|score\s*draw|copa\s*football|original\s*retro\s*brand|cruyff\s*classics)\b/;
+
+export function offerEra(offer: { store: string; title?: string }): Era {
+  if (offer.store === "FansJerseyHub") return "replica";
+  // Una tienda oficial no vende segunda mano: lo que tiene es reedición.
+  if (!MARKETPLACES.has(offer.store)) return "reissue";
+  return REISSUE.test(normalize(offer.title ?? "")) ? "reissue" : "original";
 }
 
 /** Agrupa las ofertas por versión. La de hincha va primero porque es la

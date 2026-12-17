@@ -24,7 +24,7 @@ import { useSearchFilter } from "@/lib/search/SearchFilterContext";
 import ApproxPrice from "./ApproxPrice";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { translateTitleVocabulary } from "@/lib/i18n/titleGlossary";
-import { offerVersion, splitByVersion, variantKey } from "@/lib/jerseyVersion";
+import { offerEra, offerVersion, splitByVersion, variantKey } from "@/lib/jerseyVersion";
 import { isComparableStore, isMarketplace, isReplica, photoOrder, pickOfficial } from "@/lib/officialStores";
 import { useCountry } from "@/lib/country/CountryContext";
 import { useCompare } from "@/lib/compare/CompareContext";
@@ -240,17 +240,21 @@ export default function JerseyDetailClient({
   // se calculan SOLO dentro de una de las dos. Se toma la que tiene más
   // tiendas; a igualdad, la de hincha, que es la que busca la mayoría.
   const versions = splitByVersion(sortedOffers as { store: string; title?: string }[]);
+  const vintage = isVintageRetro(product);
   // El grupo principal se elige por la clave de variante completa
   // (versión + manga): son los que de verdad son la misma prenda.
   const byVariant = new Map<string, Offer[]>();
   for (const o of sortedOffers) {
-    const k = variantKey(o);
+    const k = variantKey(o, vintage);
     byVariant.set(k, [...(byVariant.get(k) ?? []), o]);
   }
+  // A igualdad de tiendas, el grupo que no es solo réplica (en una vintage,
+  // eBay de época frente a FansJerseyHub: la ficha es de la original).
+  const replicaOnly = (os: Offer[]) => os.every((o) => isReplica(o.store));
   const mainKey = [...byVariant.entries()].sort(
-    (a, b) => countDistinctRetailers(b[1]) - countDistinctRetailers(a[1]),
+    (a, b) => countDistinctRetailers(b[1]) - countDistinctRetailers(a[1]) || Number(replicaOnly(a[1])) - Number(replicaOnly(b[1])),
   )[0]?.[0];
-  const inMainVersion = (o: Offer) => variantKey(o) === mainKey;
+  const inMainVersion = (o: Offer) => variantKey(o, vintage) === mainKey;
 
   // "Mejor precio" mira TODAS las tiendas que envían acá, marketplaces
   // incluidos: si eBay es lo más barato, eso es lo que el usuario quiere
@@ -269,11 +273,11 @@ export default function JerseyDetailClient({
   // sin envío medido el total no es comparable, igual que en el ahorro. El
   // CTA principal (barra fija y caja de escritorio) va a ella si cuesta
   // menos de un 15 % más (pickOfficial).
-  const bestKey = bestOffer && variantKey(bestOffer);
+  const bestKey = bestOffer && variantKey(bestOffer, vintage);
   const { official: bestOfficial, cta: ctaOffer } = pickOfficial(
     bestOffer,
     sortedOffers.filter(
-      (o) => o.inStock && shipsHere(o) && matchesSize(o) && variantKey(o) === bestKey && !shippingNotMeasured(o, countryCode),
+      (o) => o.inStock && shipsHere(o) && matchesSize(o) && variantKey(o, vintage) === bestKey && !shippingNotMeasured(o, countryCode),
     ),
     totalInEUR,
   );
@@ -440,6 +444,27 @@ export default function JerseyDetailClient({
               price: total,
               currency: ctaOffer.currency,
             }),
+          // Gana una réplica: la oficial más barata, a un toque, al lado.
+          alt:
+            isReplica(ctaOffer.store) && bestOfficial
+              ? {
+                  text: CONV[locale].officialAlt
+                    .replace("{price}", formatOfferMoney(offerTotal(bestOfficial), bestOfficial.currency, locale))
+                    .replace("{store}", bestOfficial.store),
+                  href: goHref({ kind: "j", productId: product.id, url: bestOfficial.url, locale, origin: "ficha", position: 2, isBest: false }),
+                  onClick: () =>
+                    trackOfferClick({
+                      productId: product.id,
+                      position: 2,
+                      isBest: false,
+                      version: offerVersion(bestOfficial),
+                      store: bestOfficial.store,
+                      url: bestOfficial.url,
+                      price: offerTotal(bestOfficial),
+                      currency: bestOfficial.currency,
+                    }),
+                }
+              : undefined,
         };
       })()
     : undefined;
@@ -504,6 +529,12 @@ export default function JerseyDetailClient({
                     {offerVersion(offer) === "player"
                       ? t.detail.versionPlayer
                       : t.detail.versionFan}
+                  </span>
+                )}
+                {/* Vintage: de época (segunda mano) / reedición; la réplica ya lleva su chapa. */}
+                {vintage && offerEra(offer) !== "replica" && (
+                  <span className="rounded-full border border-[#C9A24B]/50 bg-white px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-[#675c44]">
+                    {offerEra(offer) === "original" ? CONV[locale].eraOriginal : CONV[locale].eraReissue}
                   </span>
                 )}
                 <button
@@ -871,6 +902,7 @@ export default function JerseyDetailClient({
               goLabel={bestCta.goLabel}
               href={bestCta.href}
               onClick={bestCta.track}
+              alt={bestCta.alt}
             />
           )}
 
@@ -1039,6 +1071,7 @@ export default function JerseyDetailClient({
           goLabel={bestCta.goLabel}
           href={bestCta.href}
           onClick={bestCta.track}
+          alt={bestCta.alt}
         />
       )}
     </div>

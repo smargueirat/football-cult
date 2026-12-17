@@ -25,6 +25,7 @@ export default function StickyBestOfferBar({
   hideFrom,
   approx,
   proof,
+  alt,
 }: {
   store: string;
   /** Chapa junto a la tienda ("Réplica (no oficial)"). */
@@ -41,6 +42,8 @@ export default function StickyBestOfferBar({
   approx?: string | null;
   /** Prueba social verdadera: "Comparando 5 tiendas · Precio más bajo en 30 días". */
   proof?: string;
+  /** Segunda salida cuando la destacada es una réplica: la oficial más barata. */
+  alt?: { text: string; href: string; onClick?: () => void };
 }) {
   const [footerVisible, setFooterVisible] = useState(false);
 
@@ -71,7 +74,13 @@ export default function StickyBestOfferBar({
             {badge ? ` · ${badge}` : ""}
             {approx ? ` · ${approx}` : ""}
           </p>
-          {proof && <p className="truncate text-[10px] leading-tight font-medium text-[#1B3B2B]">{proof}</p>}
+          {alt ? (
+            <a href={alt.href} target="_blank" rel="noopener noreferrer nofollow sponsored" onClick={alt.onClick} className="block truncate text-[11px] leading-tight font-semibold text-[#1B3B2B] underline underline-offset-2">
+              {alt.text} →
+            </a>
+          ) : (
+            proof && <p className="truncate text-[10px] leading-tight font-medium text-[#1B3B2B]">{proof}</p>
+          )}
         </div>
         <a
           href={href}

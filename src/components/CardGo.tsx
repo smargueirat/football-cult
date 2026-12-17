@@ -4,6 +4,7 @@ import { goHref, type GoKind } from "@/lib/go";
 import { trackOfferClick } from "@/lib/analytics";
 import { CONV } from "@/lib/convStrings";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
+import { isReplica } from "@/lib/officialStores";
 
 // Botón directo a la mejor oferta, DEBAJO de la tarjeta (la tarjeta entera
 // ya es un <a> a la ficha y un <a> no puede ir dentro de otro). Así, desde
@@ -19,9 +20,14 @@ export default function CardGo({
   offer: { store: string; url?: string; h?: string; currency: string };
   total: number;
 }) {
-  const { locale } = useLanguage();
+  const { locale, t } = useLanguage();
   const href = goHref({ kind, productId, url: offer.url ?? "", h: offer.h, locale, origin: "listado", position: 1, isBest: true });
   return (
+    <>
+    {/* La réplica se dice ANTES del clic, igual que en la ficha (auditoría 12-17). */}
+    {isReplica(offer.store) && (
+      <p className="mt-1.5 text-center text-[10px] font-semibold uppercase tracking-wide text-[#B45309] sm:text-[11px]">{t.detail.replicaBadge}</p>
+    )}
     <a
       href={href}
       target="_blank"
@@ -35,5 +41,6 @@ export default function CardGo({
       <span className="truncate">{CONV[locale].goStore.replace("{store}", offer.store)}</span>
       <span aria-hidden className="ml-1">→</span>
     </a>
+    </>
   );
 }
