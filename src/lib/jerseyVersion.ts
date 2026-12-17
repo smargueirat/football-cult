@@ -60,17 +60,21 @@ export function offerVersion(offer: { store: string; title?: string; version?: J
   return "fan";
 }
 
-/** Mismo código de fabricante que una oferta cuyo título ya dice "jugador":
- *  es la misma prenda. adidas Portugal no escribe "Authentic" en el título y
- *  su Authentic salía como de hincha junto a la de adidas España (11 fichas
- *  al 2026-12-17). Solo servidor: el mapa de códigos pesa 3 MB. */
-export function withMpnVersions<O extends { url: string; store: string; title?: string }>(
+/** Mismo código de fabricante Y precio parecido (±15 %, misma moneda) que una
+ *  oferta cuyo título ya dice "jugador": es la misma prenda. adidas Portugal no
+ *  escribe "Authentic" y su Authentic salía como de hincha al mismo precio que
+ *  la de adidas España (7 fichas al 2026-12-17). Sin el precio no alcanza: hay
+ *  tiendas con el código de la Authentic al precio de la de hincha (Forum Sport
+ *  México 98,99 frente a 149,95) y no se sabe cuál de los dos datos está mal.
+ *  Solo servidor: el mapa de códigos pesa 3 MB. */
+export function withMpnVersions<O extends { url: string; store: string; title?: string; price: number; currency: string }>(
   offers: O[],
   mpn: (url: string) => string | undefined,
 ): (O & { version?: JerseyVersion })[] {
-  const player = new Set(offers.filter((o) => offerVersion(o) === "player").map((o) => mpn(o.url)));
-  player.delete(undefined);
-  return offers.map((o) => (player.has(mpn(o.url)) && offerVersion(o) === "fan" ? { ...o, version: "player" as const } : o));
+  const players = offers.filter((o) => offerVersion(o) === "player" && mpn(o.url));
+  const samePlayer = (o: O) =>
+    players.some((p) => mpn(p.url) === mpn(o.url) && p.currency === o.currency && Math.max(p.price, o.price) <= 1.15 * Math.min(p.price, o.price));
+  return offers.map((o) => (offerVersion(o) === "fan" && mpn(o.url) && samePlayer(o) ? { ...o, version: "player" as const } : o));
 }
 
 // MANGA LARGA vs CORTA: el segundo atributo que colisionaba igual que
