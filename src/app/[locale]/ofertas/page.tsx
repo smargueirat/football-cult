@@ -1,3 +1,4 @@
+import { storeDisplayName } from "@/lib/retailerFamily";
 import type { Metadata } from "next";
 import { HUB } from "@/lib/hubStrings";
 import { SEASON_UI } from "@/lib/seasonStrings";
@@ -96,7 +97,7 @@ export default async function Offers({ params }: P) {
                   price={o.price + (o.shipping ?? 0)}
                   currency={o.currency}
                   pct={b.pct}
-                  store={o.store}
+                  store={storeDisplayName(o.store)}
                   locale={locale}
                   priority={i < 4}
                 />
@@ -120,7 +121,7 @@ export default async function Offers({ params }: P) {
                   price={o.price}
                   currency={o.currency}
                   pct={x.pct}
-                  store={o.store}
+                  store={storeDisplayName(o.store)}
                   locale={locale}
                   priority={i < 4}
                 />
@@ -144,7 +145,7 @@ export default async function Offers({ params }: P) {
                   price={o.price + (o.shipping ?? 0)}
                   currency={o.currency}
                   pct={x.pct}
-                  store={o.store}
+                  store={storeDisplayName(o.store)}
                   locale={locale}
                   priority={i < 4}
                 />

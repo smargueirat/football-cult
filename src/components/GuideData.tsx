@@ -1,3 +1,4 @@
+import { storeDisplayName } from "@/lib/retailerFamily";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import type { HubLocale } from "@/data/teamMeta";
@@ -147,7 +148,7 @@ function WorldCup({ locale }: { locale: HubLocale }) {
             </td>
             <td className={td}>{s.kit[r.kit]}</td>
             <td className={`${td} font-semibold text-[#1B3B2B]`}>{eurText(r.price, locale)}</td>
-            <td className={td}>{r.store}</td>
+            <td className={td}>{storeDisplayName(r.store)}</td>
             <td className={td}>{r.stores}</td>
             <td className={td}>{r.sizes.join(", ")}</td>
             <td className={td}>{r.player !== undefined ? eurText(r.player, locale) : "—"}</td>

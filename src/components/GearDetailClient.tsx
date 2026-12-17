@@ -1,5 +1,6 @@
 "use client";
 
+import { storeDisplayName } from "@/lib/retailerFamily";
 import Image from "next/image";
 import { useState } from "react";
 import BackToCatalogLink from "./BackToCatalogLink";
@@ -129,7 +130,7 @@ export default function GearDetailClient({
           <div>
             <div className="flex flex-wrap items-center gap-2">
               <p className="text-sm font-medium text-[#1a1a1a]">
-                {offer.store}
+                {storeDisplayName(offer.store)}
                 {offer === cheapestOffer && (
                   <span className="ml-2 rounded-full bg-[#1B3B2B] px-2 py-0.5 text-[10px] font-semibold uppercase text-[#F3E9C9]">
                     {t.botas.bestPrice}
@@ -235,7 +236,7 @@ export default function GearDetailClient({
           label: from ? t.botas.from : CONV[locale].totalWithShipping,
           total: formatOfferMoney(total, cheapestOffer.currency, locale),
           approx: approxPriceLabel(total, cheapestOffer.currency, country.currency, locale),
-          goLabel: CONV[locale].goStore.replace("{store}", cheapestOffer.store),
+          goLabel: CONV[locale].goStore.replace("{store}", storeDisplayName(cheapestOffer.store)),
           proof: proofLine(retailerCountText(shippable, t.product), null, price, CONV[locale].lowestInDays),
           href: goHref({ kind: GEAR_KIND[basePath], productId: item.id, url, locale, origin: "ficha", position: 1, isBest: true }),
           track: () =>
@@ -286,7 +287,7 @@ export default function GearDetailClient({
               label={bar.label}
               total={bar.total}
               approx={bar.approx}
-              store={cheapestOffer.store}
+              store={storeDisplayName(cheapestOffer.store)}
               proof={bar.proof}
               goLabel={bar.goLabel}
               href={bar.href}
@@ -331,7 +332,7 @@ export default function GearDetailClient({
       {bar && cheapestOffer && (
         <StickyBestOfferBar
           hideFrom="sm"
-          store={cheapestOffer.store}
+          store={storeDisplayName(cheapestOffer.store)}
           total={bar.total}
           approx={bar.approx}
           fromLabel={bar.label}

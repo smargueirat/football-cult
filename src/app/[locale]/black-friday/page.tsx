@@ -1,3 +1,4 @@
+import { storeDisplayName } from "@/lib/retailerFamily";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { HUB } from "@/lib/hubStrings";
@@ -89,7 +90,7 @@ function RefTable({ rows, locale }: { rows: RefRow[]; locale: HubLocale }) {
                     </div>
                   </div>
                 </td>
-                <td className={td}>{r.store}</td>
+                <td className={td}>{storeDisplayName(r.store)}</td>
                 <td className={`${td} font-semibold text-[#1B3B2B]`}>{formatOfferMoney(r.price, cur, locale)}</td>
                 <td className={td}>{formatOfferMoney(r.min, cur, locale)}</td>
                 <td className={`${td} whitespace-nowrap`}>{longDate(r.minDate, locale)}</td>
@@ -152,7 +153,7 @@ export default async function BlackFridayPage({ params }: P) {
                 price={r.price}
                 currency={r.currency}
                 pct={Math.round(r.pct)}
-                store={r.store}
+                store={storeDisplayName(r.store)}
                 locale={locale}
                 priority={i < 4}
               />
@@ -196,7 +197,7 @@ export default async function BlackFridayPage({ params }: P) {
                     price={r.price}
                     currency={r.currency}
                     pct={Math.round(r.pct)}
-                    store={r.store}
+                    store={storeDisplayName(r.store)}
                     locale={locale}
                   />
                 ))}

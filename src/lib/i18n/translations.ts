@@ -509,7 +509,7 @@ export interface Translations {
 export const translations: Record<Locale, Translations> = {
   es: {
     brand: "Football Cult",
-    brandTagline: "Un legado del fútbol.",
+    brandTagline: "Comparador de camisetas, botas y equipación.",
     nav: {
       search: "Buscar",
       categories: "Categorías",
@@ -521,7 +521,7 @@ export const translations: Record<Locale, Translations> = {
       shipTo: "Enviar a",
     },
     countryPanel: {
-      title: "¿A dónde enviamos?",
+      title: "¿Desde dónde compras?",
       note: "Filtramos las tiendas que envían a tu país y mostramos precios en tu moneda (conversión aproximada).",
       notAvailable: "Ninguna tienda envía a este país todavía para este producto.",
       searchPlaceholder: "Buscar país...",
@@ -573,7 +573,7 @@ export const translations: Record<Locale, Translations> = {
       h1Sub: "Comparamos {n} productos en {s} tiendas y te enseñamos el precio final en cada una.",
       cats: ["Botas", "Clubes", "Selecciones", "Guantes", "Balones", "Ropa"],
       h1Free: "Gratis, sin registro",
-      trustShipping: "{s} tiendas · envío incluido",
+      trustShipping: "{s} tiendas · precio con envío a tu país",
       searchPlaceholder: "Camiseta, club o época…",
       searchCta: "Buscar",
       searchTry: "Lo más buscado",
@@ -596,7 +596,7 @@ export const translations: Record<Locale, Translations> = {
       {
         eyebrow: "Colección retro",
         title: "Reliquias de otra época",
-        subtitle: "Camisetas vintage de la temporada 2006 y anteriores, verificadas una a una.",
+        subtitle: "Camisetas de 2006 y anteriores: originales de época de segunda mano y reediciones oficiales.",
         cta: "Ver retro",
       },
       {
@@ -760,7 +760,7 @@ export const translations: Record<Locale, Translations> = {
       retroBadge: "Retro / Colección",
       from: "Desde",
       viewFullComparison: "Ver comparativa completa",
-      sameTeamEyebrow: "Del mismo archivo",
+      sameTeamEyebrow: "Más de este equipo",
       sameTeamTitle: "Más de este equipo",
       sameSizeEyebrow: "En tu talla",
       sameSizeTitle: "Otras ofertas en tu talla",
@@ -1075,7 +1075,7 @@ export const translations: Record<Locale, Translations> = {
   },
   pt: {
     brand: "Football Cult",
-    brandTagline: "Um legado do futebol.",
+    brandTagline: "Comparador de camisolas, chuteiras e equipamento.",
     nav: {
       search: "Buscar",
       categories: "Categorias",
@@ -1087,7 +1087,7 @@ export const translations: Record<Locale, Translations> = {
       shipTo: "Enviar para",
     },
     countryPanel: {
-      title: "Para onde enviamos?",
+      title: "De onde compra?",
       note: "Filtramos as lojas que enviam para o seu país e mostramos os preços na sua moeda (conversão aproximada).",
       notAvailable: "Nenhuma loja ainda envia para este país para este produto.",
       searchPlaceholder: "Buscar país...",
@@ -1139,7 +1139,7 @@ export const translations: Record<Locale, Translations> = {
       h1Sub: "Comparamos {n} produtos em {s} lojas e mostramos o preço final em cada uma.",
       cats: ["Chuteiras", "Clubes", "Seleções", "Luvas", "Bolas", "Roupa"],
       h1Free: "Grátis, sem registo",
-      trustShipping: "{s} lojas · portes incluídos",
+      trustShipping: "{s} lojas · preço com envio para o seu país",
       searchPlaceholder: "Camisola, clube ou época…",
       searchCta: "Procurar",
       searchTry: "Mais procurados",
@@ -1161,7 +1161,7 @@ export const translations: Record<Locale, Translations> = {
       {
         eyebrow: "Coleção retrô",
         title: "Relíquias de outra época",
-        subtitle: "Camisas retrô de temporadas até 2006, verificadas uma a uma.",
+        subtitle: "Camisas de 2006 e anteriores: originais da época usadas e reedições oficiais.",
         cta: "Ver retrô",
       },
       {
@@ -1325,7 +1325,7 @@ export const translations: Record<Locale, Translations> = {
       retroBadge: "Retrô / Coleção",
       from: "A partir de",
       viewFullComparison: "Ver comparação completa",
-      sameTeamEyebrow: "Do mesmo arquivo",
+      sameTeamEyebrow: "Mais deste clube",
       sameTeamTitle: "Mais deste time",
       sameSizeEyebrow: "No seu tamanho",
       sameSizeTitle: "Outras ofertas no seu tamanho",
@@ -1640,7 +1640,7 @@ export const translations: Record<Locale, Translations> = {
   },
   en: {
     brand: "Football Cult",
-    brandTagline: "A legacy collective.",
+    brandTagline: "Compare football shirts, boots and kit.",
     nav: {
       search: "Search",
       categories: "Categories",
@@ -1652,7 +1652,7 @@ export const translations: Record<Locale, Translations> = {
       shipTo: "Ship to",
     },
     countryPanel: {
-      title: "Where should we ship?",
+      title: "Where are you buying from?",
       note: "We filter stores that ship to your country and show prices in your currency (approximate conversion).",
       notAvailable: "No store ships to this country yet for this product.",
       searchPlaceholder: "Search country...",
@@ -1704,7 +1704,7 @@ export const translations: Record<Locale, Translations> = {
       h1Sub: "We compare {n} products across {s} stores and show the final price at each one.",
       cats: ["Boots", "Clubs", "National teams", "Gloves", "Balls", "Apparel"],
       h1Free: "Free, no sign-up",
-      trustShipping: "{s} stores · shipping included",
+      trustShipping: "{s} stores · price with shipping to your country",
       searchPlaceholder: "Search a shirt, club or era…",
       searchCta: "Search",
       searchTry: "Popular",
@@ -1726,7 +1726,7 @@ export const translations: Record<Locale, Translations> = {
       {
         eyebrow: "The retro collection",
         title: "Relics from another era",
-        subtitle: "Vintage jerseys from 2006 and earlier, verified one by one.",
+        subtitle: "Shirts from 2006 and earlier: second-hand originals and official reissues.",
         cta: "Shop retro",
       },
       {
@@ -1890,7 +1890,7 @@ export const translations: Record<Locale, Translations> = {
       retroBadge: "Retro / Collection",
       from: "From",
       viewFullComparison: "View full comparison",
-      sameTeamEyebrow: "From the same archive",
+      sameTeamEyebrow: "More from this team",
       sameTeamTitle: "More from this team",
       sameSizeEyebrow: "In your size",
       sameSizeTitle: "Other deals in your size",
@@ -2205,7 +2205,7 @@ export const translations: Record<Locale, Translations> = {
   },
   fr: {
     brand: "Football Cult",
-    brandTagline: "Un collectif patrimonial.",
+    brandTagline: "Comparateur de maillots, crampons et équipement.",
     nav: {
       search: "Recherche",
       categories: "Catégories",
@@ -2217,7 +2217,7 @@ export const translations: Record<Locale, Translations> = {
       shipTo: "Livraison vers",
     },
     countryPanel: {
-      title: "Où faut-il livrer ?",
+      title: "Vous achetez depuis où ?",
       note: "Nous filtrons les boutiques qui livrent dans votre pays et affichons les prix dans votre devise (conversion approximative).",
       notAvailable: "Aucune boutique ne livre encore ce produit dans ce pays.",
       searchPlaceholder: "Rechercher un pays...",
@@ -2269,7 +2269,7 @@ export const translations: Record<Locale, Translations> = {
       h1Sub: "Nous comparons {n} produits dans {s} boutiques et affichons le prix final de chacune.",
       cats: ["Crampons", "Clubs", "Sélections", "Gants", "Ballons", "Vêtements"],
       h1Free: "Gratuit, sans inscription",
-      trustShipping: "{s} boutiques · livraison comprise",
+      trustShipping: "{s} boutiques · prix avec livraison chez vous",
       searchPlaceholder: "Maillot, club ou époque…",
       searchCta: "Chercher",
       searchTry: "Populaires",
@@ -2291,7 +2291,7 @@ export const translations: Record<Locale, Translations> = {
       {
         eyebrow: "La collection rétro",
         title: "Des reliques d'une autre époque",
-        subtitle: "Maillots vintage de 2006 et avant, vérifiés un par un.",
+        subtitle: "Maillots de 2006 et avant : originaux d'époque d'occasion et rééditions officielles.",
         cta: "Voir la collection rétro",
       },
       {
@@ -2455,7 +2455,7 @@ export const translations: Record<Locale, Translations> = {
       retroBadge: "Rétro / Collection",
       from: "À partir de",
       viewFullComparison: "Voir la comparaison complète",
-      sameTeamEyebrow: "Des mêmes archives",
+      sameTeamEyebrow: "Plus de cette équipe",
       sameTeamTitle: "Plus de cette équipe",
       sameSizeEyebrow: "Dans votre taille",
       sameSizeTitle: "D'autres offres dans votre taille",
@@ -2770,7 +2770,7 @@ export const translations: Record<Locale, Translations> = {
   },
   it: {
     brand: "Football Cult",
-    brandTagline: "Un collettivo di eredità calcistica.",
+    brandTagline: "Comparatore di maglie, scarpe e attrezzatura.",
     nav: {
       search: "Cerca",
       categories: "Categorie",
@@ -2782,7 +2782,7 @@ export const translations: Record<Locale, Translations> = {
       shipTo: "Spedire a",
     },
     countryPanel: {
-      title: "Dove dobbiamo spedire?",
+      title: "Da dove compri?",
       note: "Filtriamo i negozi che spediscono nel tuo paese e mostriamo i prezzi nella tua valuta (conversione approssimativa).",
       notAvailable: "Nessun negozio spedisce ancora questo prodotto in questo paese.",
       searchPlaceholder: "Cerca un paese...",
@@ -2834,7 +2834,7 @@ export const translations: Record<Locale, Translations> = {
       h1Sub: "Confrontiamo {n} prodotti in {s} negozi e mostriamo il prezzo finale in ognuno.",
       cats: ["Scarpe", "Club", "Nazionali", "Guanti", "Palloni", "Abbigliamento"],
       h1Free: "Gratis, senza registrazione",
-      trustShipping: "{s} negozi · spedizione inclusa",
+      trustShipping: "{s} negozi · prezzo con spedizione nel tuo paese",
       searchPlaceholder: "Maglia, club o epoca…",
       searchCta: "Cerca",
       searchTry: "I più cercati",
@@ -2856,7 +2856,7 @@ export const translations: Record<Locale, Translations> = {
       {
         eyebrow: "La collezione retrò",
         title: "Reliquie di un'altra epoca",
-        subtitle: "Maglie vintage dal 2006 in poi indietro, verificate una per una.",
+        subtitle: "Maglie del 2006 e precedenti: originali d'epoca usate e riedizioni ufficiali.",
         cta: "Vedi il retrò",
       },
       {
@@ -3020,7 +3020,7 @@ export const translations: Record<Locale, Translations> = {
       retroBadge: "Retrò / Collezione",
       from: "Da",
       viewFullComparison: "Vedi il confronto completo",
-      sameTeamEyebrow: "Dallo stesso archivio",
+      sameTeamEyebrow: "Altro di questa squadra",
       sameTeamTitle: "Altro di questa squadra",
       sameSizeEyebrow: "Nella tua taglia",
       sameSizeTitle: "Altre offerte nella tua taglia",

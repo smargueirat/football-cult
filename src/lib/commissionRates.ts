@@ -187,6 +187,8 @@ const RATES: Record<string, number> = {
 const DEFAULT_RATE = 0.03;
 
 /** Tienda que no nos paga nada (tarifa 0 explícita): se marca en la web. */
+export const noCommissionStores = (): string[] => Object.keys(RATES).filter((k) => RATES[k] === 0);
+
 export function isNoCommissionStore(store: string): boolean {
   return RATES[store] === 0;
 }

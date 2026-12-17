@@ -1,5 +1,6 @@
 "use client";
 
+import { storeDisplayName } from "@/lib/retailerFamily";
 import type { Locale } from "@/lib/i18n/translations";
 import Link from "@/lib/i18n/LocaleLink";
 import BackToCatalogLink from "./BackToCatalogLink";
@@ -417,12 +418,12 @@ export default function JerseyDetailClient({
           // cuáles: el clic no debe llegar a una tienda sin la tuya (auditoría
           // 12-17: 24 % de las fichas con 3+ tiendas).
           storeLabel: selectedSize
-            ? `${ctaOffer.store} · ${selectedSize}`
+            ? `${storeDisplayName(ctaOffer.store)} · ${selectedSize}`
             : ctaOffer.sizes.length > 0 && ctaOffer.sizes.length <= 3
-              ? `${ctaOffer.store} · ${CONV[locale].onlySizes.replace("{sizes}", ctaOffer.sizes.join(", "))}`
-              : ctaOffer.store,
+              ? `${storeDisplayName(ctaOffer.store)} · ${CONV[locale].onlySizes.replace("{sizes}", ctaOffer.sizes.join(", "))}`
+              : storeDisplayName(ctaOffer.store),
           badge: isReplica(ctaOffer.store) ? t.detail.replicaBadge : undefined,
-          goLabel: CONV[locale].goStore.replace("{store}", ctaOffer.store),
+          goLabel: CONV[locale].goStore.replace("{store}", storeDisplayName(ctaOffer.store)),
           proof: proofLine(storesLabel, archiveStats[ctaOffer.url], ctaOffer.price, CONV[locale].lowestInDays),
           href: goHref({
             kind: "j",
@@ -450,7 +451,7 @@ export default function JerseyDetailClient({
               ? {
                   text: CONV[locale].officialAlt
                     .replace("{price}", formatOfferMoney(offerTotal(bestOfficial), bestOfficial.currency, locale))
-                    .replace("{store}", bestOfficial.store),
+                    .replace("{store}", storeDisplayName(bestOfficial.store)),
                   href: goHref({ kind: "j", productId: product.id, url: bestOfficial.url, locale, origin: "ficha", position: 2, isBest: false }),
                   onClick: () =>
                     trackOfferClick({
@@ -512,7 +513,7 @@ export default function JerseyDetailClient({
             </span>
             <div>
               <div className="flex flex-wrap items-center gap-2">
-                <p className="font-card-title text-base tracking-wide text-[#1B3B2B]">{offer.store}</p>
+                <p className="font-card-title text-base tracking-wide text-[#1B3B2B]">{storeDisplayName(offer.store)}</p>
                 <NoCommissionTag store={offer.store} />
                 {/* La versión se muestra SIEMPRE que la ficha
                     tenga las dos: si no se ve, el usuario cree

@@ -1,5 +1,6 @@
 "use client";
 
+import { storeDisplayName } from "@/lib/retailerFamily";
 import { goHref, type GoKind } from "@/lib/go";
 import { trackOfferClick } from "@/lib/analytics";
 import { CONV } from "@/lib/convStrings";
@@ -38,7 +39,7 @@ export default function CardGo({
       }
       className="mt-1.5 flex min-h-11 items-center justify-center truncate rounded-full border border-[#1B3B2B]/25 bg-[#1B3B2B] px-2 text-center text-[11px] font-medium text-[#F3E9C9] transition-colors hover:bg-[#15301f] sm:text-sm"
     >
-      <span className="truncate">{CONV[locale].goStore.replace("{store}", offer.store)}</span>
+      <span className="truncate">{CONV[locale].goStore.replace("{store}", storeDisplayName(offer.store))}</span>
       <span aria-hidden className="ml-1">→</span>
     </a>
     </>

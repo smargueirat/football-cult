@@ -1,5 +1,6 @@
 "use client";
 
+import { storeDisplayName } from "@/lib/retailerFamily";
 import type { Offer } from "@/data/products";
 import { formatOfferMoney, localizeShipping, shippingUnknown } from "@/lib/offerMoney";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
@@ -43,7 +44,7 @@ export default function CompareOfferRow({
     >
       <div className="flex items-center justify-between gap-2">
         <span className="flex flex-wrap items-center gap-2">
-          <span className="text-sm font-semibold text-[#1a1a1a]">{offer.store}</span>
+          <span className="text-sm font-semibold text-[#1a1a1a]">{storeDisplayName(offer.store)}</span>
           <NoCommissionTag store={offer.store} />
         </span>
         {isBest && (

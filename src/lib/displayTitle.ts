@@ -12,6 +12,9 @@
 const NOISE_GROUPS: RegExp[] = [
   /\b(football|soccer)\b/gi,
   /\b(jersey|shirt|camiseta|camisa|maillot|maglia|trikot)\b/gi,
+  // "Tercera Equipación Tercera Equipación": el glosario traduce "third" y
+  // "tercera" del mismo título a la misma frase (auditoría 12-17).
+  /\b(primera|segunda|tercera) equipaci[oó]n\b/gi,
 ];
 
 function dedupeGroup(title: string, pattern: RegExp): string {
@@ -71,6 +74,12 @@ const SELLER_NOISE: RegExp[] = [
   /\b(?:fast|free|quick|express)\s+(?:domestic\s+)?shipping\b!*/gi,
   /\benv[ií]o\s+gratis\b/gi,
   /\b100\s*%\s*(?:original|authentic|genuine)\b/gi,
+  // Valoración del vendedor pegada al título ("4.5/5 Germany ...").
+  /(?<![\d/])\b\d[.,]\d\/5\b(?![\d/])/g,
+  // "Soccer"/"calcio" sueltos junto a la palabra ya traducida: "Soccer
+  // Camiseta", "Camiseta calcio" (en /en "Soccer Jersey" queda: es inglés).
+  /\b(?:football|soccer)\s+(?=(?:camiseta|camisa|maillot|maglia)\b)/gi,
+  /(?<=\b(?:camiseta|camisa|maillot|jersey)\s+)calcio\b/gi,
 ];
 
 // Sacar un trozo del medio deja separadores huérfanos ("Jersey - - Qatar",
@@ -82,7 +91,7 @@ function tidySeparators(title: string): string {
     .replace(/\s*([-–|,/])\s*(?:\1\s*)+/g, " $1 ")
     .replace(/\(\s*\)|\[\s*\]/g, "")
     .replace(/^[\s\-–|,/!.]+/, "")
-    .replace(/[\s\-–|,/]+$/, "")
+    .replace(/[\s\-–|,/!]+$/, "")
     .replace(/\s{2,}/g, " ")
     .trim();
 }

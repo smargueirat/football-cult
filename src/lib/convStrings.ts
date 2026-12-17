@@ -20,6 +20,9 @@ export const CONV: Record<
     /** Chapas de oferta en fichas vintage (<= 2006). */
     eraOriginal: string;
     eraReissue: string;
+    /** Primer círculo de la fila de secciones del home. */
+    seasonTile: string;
+    seasonNew: string;
     before: string;
     lowestInDays: string;
     altSoldOut: string;
@@ -45,6 +48,8 @@ export const CONV: Record<
     officialAlt: "Oficial: {price} en {store}",
     eraOriginal: "De época (segunda mano)",
     eraReissue: "Reedición",
+    seasonTile: "Temporada 2026/27",
+    seasonNew: "Nuevas",
     before: "Antes {price}",
     lowestInDays: "Precio más bajo en {days} días",
     altSoldOut: "Agotada aquí: alternativas con precio directo",
@@ -69,6 +74,8 @@ export const CONV: Record<
     officialAlt: "Official: {price} at {store}",
     eraOriginal: "Vintage (second-hand)",
     eraReissue: "Reissue",
+    seasonTile: "2026/27 season",
+    seasonNew: "New",
     before: "Was {price}",
     lowestInDays: "Lowest price in {days} days",
     altSoldOut: "Sold out here: alternatives with a direct price",
@@ -93,6 +100,8 @@ export const CONV: Record<
     officialAlt: "Oficial: {price} na {store}",
     eraOriginal: "Da época (usada)",
     eraReissue: "Reedição",
+    seasonTile: "Temporada 2026/27",
+    seasonNew: "Novas",
     before: "Antes {price}",
     lowestInDays: "Preço mais baixo em {days} dias",
     altSoldOut: "Esgotada aqui: alternativas com preço direto",
@@ -117,6 +126,8 @@ export const CONV: Record<
     officialAlt: "Officiel : {price} chez {store}",
     eraOriginal: "D'époque (occasion)",
     eraReissue: "Réédition",
+    seasonTile: "Saison 2026/27",
+    seasonNew: "Nouveaux",
     before: "Avant {price}",
     lowestInDays: "Prix le plus bas depuis {days} jours",
     altSoldOut: "Épuisé ici : alternatives avec prix direct",
@@ -141,6 +152,8 @@ export const CONV: Record<
     officialAlt: "Ufficiale: {price} su {store}",
     eraOriginal: "D'epoca (usata)",
     eraReissue: "Riedizione",
+    seasonTile: "Stagione 2026/27",
+    seasonNew: "Nuove",
     before: "Prima {price}",
     lowestInDays: "Prezzo più basso in {days} giorni",
     altSoldOut: "Esaurita qui: alternative con prezzo diretto",

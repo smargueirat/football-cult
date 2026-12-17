@@ -1,5 +1,6 @@
 "use client";
 
+import { storeDisplayName } from "@/lib/retailerFamily";
 import { BootOffer } from "@/data/boots";
 import { formatOfferMoney, localizeShipping, shippingUnknown } from "@/lib/offerMoney";
 import { useCountry } from "@/lib/country/CountryContext";
@@ -50,7 +51,7 @@ export default function CompareBootOfferRow({
     >
       <div className="flex items-center justify-between gap-2">
         <span className="flex flex-wrap items-center gap-2">
-          <span className="text-sm font-semibold text-[#1a1a1a]">{offer.store}</span>
+          <span className="text-sm font-semibold text-[#1a1a1a]">{storeDisplayName(offer.store)}</span>
           <NoCommissionTag store={offer.store} />
         </span>
         {isBest && (

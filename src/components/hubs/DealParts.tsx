@@ -1,3 +1,4 @@
+import { storeDisplayName } from "@/lib/retailerFamily";
 import Link from "next/link";
 import type { HubLocale } from "@/data/teamMeta";
 import { dealHref, dealImage, dealName, type DealRow } from "@/lib/dealsData";
@@ -66,12 +67,12 @@ export function DealTable({ rows, locale, mode }: { rows: DealRow[]; locale: Hub
                   rel="noopener noreferrer nofollow sponsored"
                   className="dt-go"
                 >
-                  {CONV[locale].goStore.replace("{store}", r.store)} →
+                  {CONV[locale].goStore.replace("{store}", storeDisplayName(r.store))} →
                 </a>
                 </div>
                 </div>
               </td>
-              <td className={td}>{r.store}</td>
+              <td className={td}>{storeDisplayName(r.store)}</td>
               <td className={`${td} text-[#675c44] line-through`}>{formatOfferMoney(r.before, r.currency, locale)}</td>
               <td className={`${td} font-semibold text-[#1B3B2B]`}>{formatOfferMoney(r.price, r.currency, locale)}</td>
               <td className={`${td} font-semibold text-[#B45309]`}>-{Math.round(r.pct)} %</td>

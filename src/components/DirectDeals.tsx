@@ -1,5 +1,6 @@
 "use client";
 
+import { storeDisplayName } from "@/lib/retailerFamily";
 import { useMemo } from "react";
 import Link from "@/lib/i18n/LocaleLink";
 import type { DirectDeal } from "@/lib/directDeals";
@@ -99,7 +100,7 @@ export default function DirectDeals({
                   }
                   className="mt-1.5 flex min-h-11 items-center justify-center rounded-full bg-[#1B3B2B] px-2 py-1 text-center text-xs font-medium leading-tight text-[#F3E9C9] transition-colors hover:bg-[#15301f]"
                 >
-                  {c.goWithPrice.replace("{store}", o.store).replace("{price}", price)}
+                  {c.goWithPrice.replace("{store}", storeDisplayName(o.store)).replace("{price}", price)}
                 </a>
               </div>
             </div>

@@ -1,3 +1,4 @@
+import { storeDisplayName } from "@/lib/retailerFamily";
 import type { Locale } from "@/lib/i18n/translations";
 import type { Metadata } from "next";
 import { priceStudy } from "@/lib/priceStudy";
@@ -144,7 +145,7 @@ export default async function PriceStudyPage({ params }: P) {
             <tbody>
               {s.storeRanking.map((r) => (
                 <tr key={r.store} className="border-b border-[#C9A24B]/12 last:border-0">
-                  <td className="px-4 py-2.5 font-medium text-[#1a1a1a]">{r.store}</td>
+                  <td className="px-4 py-2.5 font-medium text-[#1a1a1a]">{storeDisplayName(r.store)}</td>
                   <td className="px-4 py-2.5 text-right tabular-nums text-[#675c44]">
                     {r.wins} / {r.appearances}
                   </td>

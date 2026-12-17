@@ -5,6 +5,7 @@ import Link from "@/lib/i18n/LocaleLink";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { SECTION_PATHS, SECTION_PHOTOS } from "@/lib/sections";
 import { getDisplaySrc } from "@/lib/images";
+import { CONV } from "@/lib/convStrings";
 
 // Nav de secciones, deliberadamente distinta a una tarjeta de producto:
 // foto circular (no cuadrada como ProductCard3D/BootCard), fondo oscuro
@@ -17,9 +18,13 @@ import { getDisplaySrc } from "@/lib/images";
 // pero /ofertas no es una de estas secciones: tiene su propio bloque en
 // el home (PriceDropsSection), así que un distintivo acá nunca se
 // renderizaría. Ponerle uno a todas no destacaría ninguna.
-const HIGHLIGHT: Partial<Record<string, "vintage">> = {
-  "/retro": "vintage",
-};
+// 2026-12-17: sin distintivo "Vintage" en retro (el 58 % del catálogo es de
+// 2020 en adelante y la fila entera ya tiraba a "solo coleccionistas"); el
+// destacado es la temporada en curso, primer círculo de la fila.
+const HIGHLIGHT: Partial<Record<string, "vintage">> = {};
+const SEASON_PATH = "/temporada/2026-27";
+const SEASON_PHOTO =
+  "https://assets.adidas.com/images/w_1080,h_1080,f_auto,q_auto:sensitive,fl_lossy/c548a2002b64469790374b51af279885_9366/Camisola_Real_Madrid_26-27_Home_Branco_KC3989_21_model.jpg";
 
 // Botas primero y con marco más vivo (2026-10-02). Es la sección que más
 // deja por clic (una bota paga ~4 veces lo que una camiseta de eBay) y estaba
@@ -33,7 +38,7 @@ const DRAW_ORDER = [
 ];
 
 export default function CategorySections() {
-  const { t } = useLanguage();
+  const { t, locale } = useLanguage();
 
   return (
     <div className="vintage-dark rounded-2xl border border-[#C9A24B]/25 px-3 py-5 sm:rounded-3xl sm:px-6 sm:py-7">
@@ -46,6 +51,15 @@ export default function CategorySections() {
           sobre panel oscuro a propósito -- es lo que la separa de las
           tarjetas de producto de abajo, con las que antes se confundía. */}
       <div className="grid grid-cols-3 gap-4 sm:grid-cols-4 sm:gap-5 lg:grid-cols-6">
+        <Link href={SEASON_PATH} className="group flex flex-col items-center gap-2">
+          <div className="relative aspect-square w-full max-w-[150px] overflow-hidden rounded-full border-2 border-[#E7C567] bg-[#F3EEDD] shadow-[0_0_0_3px_rgba(231,197,103,0.25)] shadow-vintage-sm transition-transform group-hover:-translate-y-1">
+            <Image src={getDisplaySrc(SEASON_PHOTO, 300)} alt={CONV[locale].seasonTile} fill unoptimized className="object-cover" />
+          </div>
+          <span className="font-vintage line-clamp-2 text-center text-[11px] leading-tight text-[#F3E9C9] sm:text-sm">{CONV[locale].seasonTile}</span>
+          <span className="font-card-title -mt-0.5 rounded-full bg-[#C9A24B]/20 px-2 py-0.5 text-[9px] uppercase tracking-wide text-[#E7C567] sm:text-[10px]">
+            {CONV[locale].seasonNew}
+          </span>
+        </Link>
         {DRAW_ORDER.map((i) => {
           const path = SECTION_PATHS[i];
           return (

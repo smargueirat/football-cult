@@ -20,7 +20,7 @@
 
 // Sufijos regionales que el feed pega al nombre (en mayúsculas, sin
 // espacio -- "FootStoreES" -- o separados -- "eBay ES").
-const REGION_SUFFIX = /(ES|FR|IT|DE|UK|GB|US|PT|CH|BR|AR|CL|IE|MX)$/;
+const REGION_SUFFIX = /(ES|FR|IT|DE|UK|GB|US|PT|CH|BR|AR|CL|IE|MX|CO)$/;
 
 // Casos que la regla general no cubre (nombres que difieren de verdad).
 const FAMILY_ALIASES: Record<string, string> = {
@@ -31,13 +31,13 @@ const FAMILY_ALIASES: Record<string, string> = {
 // el nombre del feed sin el sufijo regional.
 const FAMILY_LABEL: Record<string, string> = {
   ebay: "eBay",
-  footstore: "FootStore",
-  sportisgood: "SportIsGood",
+  footstore: "Foot-Store",
+  sportisgood: "Sport is Good",
   prodirect: "Pro:Direct",
   adidas: "adidas",
   nike: "Nike",
   puma: "Puma",
-  futbolemotion: "FutbolEmotion",
+  futbolemotion: "Futbol Emotion",
   planetfoot: "PlanetFoot",
   forumsport: "Forum Sport",
   amazon: "Amazon",
@@ -49,6 +49,7 @@ const FAMILY_LABEL: Record<string, string> = {
   footballticketnet: "Football TicketNet",
   futbolfactory: "Futbol Factory",
   deporteoutlet: "DeporteOutlet",
+  comofcshop: "Como FC Shop",
 };
 
 function stripRegion(store: string): string {
@@ -67,6 +68,20 @@ export function getRetailerFamily(store: string): string {
 /** Nombre legible de la familia ("FootStoreFR" -> "FootStore"). */
 export function getRetailerLabel(store: string): string {
   return FAMILY_LABEL[getRetailerFamily(store)] ?? stripRegion(store);
+}
+
+
+/** Nombre para MOSTRAR una tienda: el de la marca y, si el feed es regional,
+ *  el país ("AdidasES" -> "adidas ES", "SportIsGoodFR" -> "Sport is Good FR").
+ *  Los nombres de feed pegados ("FootStoreES") eran lo que más sonaba a
+ *  scraper (auditoría 12-17). Los datos y las claves siguen con `store`. */
+export function storeDisplayName(store: string): string {
+  const raw = store.trim();
+  if (raw.startsWith("eBay") || raw.includes(" ")) return getRetailerLabel(raw) === stripRegion(raw) ? raw : raw.replace(stripRegion(raw), getRetailerLabel(raw));
+  const label = getRetailerLabel(raw);
+  const base = stripRegion(raw);
+  const region = base !== raw ? raw.slice(base.length) : "";
+  return region ? `${label} ${region}` : label;
 }
 
 type HasStore = { store: string };
