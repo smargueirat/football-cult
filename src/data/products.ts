@@ -34790,7 +34790,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 73.08, shipping: 25.8, currency: "EUR", url: "https://www.ebay.es/itm/860153087094?_skw=Flamengo+home+soccer+jersey&hash=itemc8451e8476%3Ag%3A5kEAAeSwBdhqPKLn&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta local Flamengo 2020 | NUEVA fútbol vintage L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/5kEAAeSwBdhqPKLn/s-l1600.jpg" },
-      { store: "eBay DE", price: 71.16, shipping: 16.19, currency: "EUR", url: "https://www.ebay.de/itm/117377251935?_skw=Flamengo+Heimtrikot&hash=item1b543aba5f%3Ag%3AOwUAAeSw5rdqjd0-&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas CR Flamengo 2019/20 Home Fußball Trikot Größe Xl Top Zustand", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/OwUAAeSw5rdqjd0-/s-l1600.jpg" },
     ],
   },
 {
@@ -95009,18 +95008,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay DE", price: 71.15, shipping: 17.15, currency: "EUR", url: "https://www.ebay.de/itm/278428491228?_skw=Ukraine+Heimtrikot&hash=item40d3a19ddc%3Ag%3AeOAAAeSw8QZqv4kH&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Ukraine 2018/19 Home Shirt Joma Authentic Football Jersey Yellow Size XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/eOAAAeSw8QZqv4kH/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "ucrania-retro-2024-home",
-    teamKey: "ucrania",
-    season: "2024",
-    typeKey: "retro",
-    colorHex: "#0057B7",
-    colorHexSecondary: "#FFD700",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay DE", price: 44.99, shipping: 6.19, currency: "EUR", url: "https://www.ebay.de/itm/147705029468?_skw=Ukraine+Heimtrikot&hash=item2263e7e35c%3Ag%3AshEAAeSwrhNqZfm5&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Fußball Trikot Adidas Heimtrikot der Ukraine 2024,Große 2XL,(IK2251)", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/shEAAeSwrhNqZfm5/s-l1600.jpg" },
     ],
   },
 
