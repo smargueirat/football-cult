@@ -1,5 +1,6 @@
 "use client";
 
+import { localizeGearModel } from "@/lib/gearText";
 import { storeDisplayName } from "@/lib/retailerFamily";
 import Image from "next/image";
 import { useState } from "react";
@@ -315,10 +316,10 @@ export default function BootDetailClient({
           <span className="text-xs uppercase tracking-wide text-[#B8933F]">
             {boot.brand} · {boot.groundType}
           </span>
-          <h1 className="font-vintage mt-1 text-2xl text-[#1B3B2B]">{boot.model}</h1>
+          <h1 className="font-vintage mt-1 text-2xl text-[#1B3B2B]">{locale === "es" ? boot.model : localizeGearModel(boot.model, boot.brand, locale)}</h1>
           {bar && cheapestOffer ? (
             <BestOfferBox
-              className="mt-3 flex"
+              className="mt-3 flex items-center"
               label={bar.label}
               total={bar.total}
               approx={bar.approx}

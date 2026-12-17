@@ -1,3 +1,4 @@
+import { catalogSeed } from "@/lib/catalogSeed";
 import { Metadata } from "next";
 import CategoryCatalogPage from "@/components/CategoryCatalogPage";
 import { buildCategoryMetadata } from "@/lib/categoryMeta";
@@ -20,7 +21,7 @@ export default async function SeleccionesPage({ params }: { params: Promise<{ lo
   const raw = (await params).locale;
   const locale = isLocale(raw) ? raw : DEFAULT_LOCALE;
   return (
-    <CategoryCatalogPage sectionIndex={0} category="national" guideSlug="camisetas-mundial-2026">
+    <CategoryCatalogPage sectionIndex={0} category="national" guideSlug="camisetas-mundial-2026" seed={catalogSeed({ forcedCategory: "national", forcedSection: "jerseys" }, locale)}>
       <DirectDeals deals={todaysDeals(locale, ["camiseta"], "listado", "national")} title={CONV[locale].dealsTitle} surface="listado" />
     </CategoryCatalogPage>
   );

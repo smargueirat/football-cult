@@ -5,7 +5,7 @@ import { HUB } from "@/lib/hubStrings";
 import type { HubLocale } from "@/data/teamMeta";
 // teamNames/kitTypeName de productMeta, no del barrel @/data/products: importar
 // de ahí arrastra el catálogo entero a cualquier página que use estas piezas.
-import { getAgeGroup, teamNames, kitTypeName } from "@/lib/productMeta";
+import { displayTitleForCountry, getAgeGroup, teamNames, kitTypeName } from "@/lib/productMeta";
 import { formatOfferMoney } from "@/lib/offerMoney";
 import { getDisplaySrc } from "@/lib/images";
 import { mainPhoto } from "@/lib/officialStores";
@@ -62,12 +62,20 @@ export function Section({ title, children }: { title: string; children: ReactNod
 
 export function JerseyGrid({ items, locale, showTeam, badges }: { items: HubItem[]; locale: HubLocale; showTeam?: boolean; badges?: Record<string, string> }) {
   const s = HUB[locale];
+  const short = (product: HubItem["product"]) =>
+    `${showTeam ? `${teamNames[product.teamKey][locale]} · ` : ""}${kitTypeName(product, locale)} ${product.season}`;
+  // Siete "Entrenamiento 2026/27" iguales en /equipo (auditoría 2026-12-17):
+  // si la etiqueta corta se repite, va el título real de la tienda (limpio).
+  // No jerseyName de seoMeta: arrastra todos los catálogos y el historial de
+  // precios a las 38 páginas que usan estas piezas.
+  const seen = new Map<string, number>();
+  for (const { product } of items) seen.set(short(product), (seen.get(short(product)) ?? 0) + 1);
   return (
     <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-6">
       {items.map(({ product, offer }) => {
         const age = getAgeGroup(product);
         const team = teamNames[product.teamKey][locale];
-        const label = `${showTeam ? `${team} · ` : ""}${kitTypeName(product, locale)} ${product.season}`;
+        const label = (seen.get(short(product))! > 1 && displayTitleForCountry(product, "ES", locale)) || short(product);
         const photo = mainPhoto(offer, product.offers);
         const stores = countDistinctRetailers(product.offers.filter((o) => o.inStock));
         return (

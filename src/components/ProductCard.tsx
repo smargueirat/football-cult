@@ -5,7 +5,6 @@ import CardGo from "./CardGo";
 import { useEffect, useRef, useState } from "react";
 import type { Product } from "@/data/products";
 import {
-  SIZES,
   availableSizesForCountry,
   displayTitleForCountry,
   getAgeGroup,
@@ -49,7 +48,7 @@ export default function ProductCard({ product }: { product: Product }) {
       ? sizes[0] === sizes[sizes.length - 1]
         ? sizes[0]
         : `${sizes[0]}–${sizes[sizes.length - 1]}`
-      : SIZES[0];
+      : "";
   const team = teamNames[product.teamKey][locale];
   const type = kitTypeName(product, locale);
   const ageGroup = getAgeGroup(product);
@@ -241,8 +240,8 @@ export default function ProductCard({ product }: { product: Product }) {
         </h3>
         {best ? (
           <p className="text-[10px] text-[#675c44] sm:text-xs">
-            {retailerCountText(liveOffers, t.product)} ·{" "}
-            {t.product.sizesRange.replace("{range}", sizeRange)}
+            {retailerCountText(liveOffers, t.product)}
+            {sizeRange && ` · ${t.product.sizesRange.replace("{range}", sizeRange)}`}
           </p>
         ) : (
           <p className="text-[10px] text-[#675c44] sm:text-xs">{t.countryPanel.notAvailable}</p>

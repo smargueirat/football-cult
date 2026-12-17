@@ -4,7 +4,6 @@ import { createContext, ReactNode, useContext, useEffect, useMemo, useRef, useSt
 import { useSession } from "next-auth/react";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import FavoritesSignInModal from "@/components/FavoritesSignInModal";
-import { resolveProductId } from "@/data/productAliases";
 
 const STORAGE_KEY = "football-cult-favorites";
 
@@ -56,6 +55,19 @@ export function FavoritesProvider({ children }: { children: ReactNode }) {
   const authenticated = status === "authenticated";
   const favorites = authenticated ? session?.favorites ?? [] : localFavorites;
 
+  // El mapa de alias (527 KB) iba en el JavaScript de TODAS las páginas; ahora
+  // se pide solo si hay favoritos guardados que resolver (auditoría 2026-12-17).
+  const [resolveProductId, setResolver] = useState<(id: string) => string>(() => (id: string) => id);
+  const hasFavorites = favorites.length > 0;
+  useEffect(() => {
+    if (!hasFavorites) return;
+    let live = true;
+    import("@/data/productAliases").then((m) => live && setResolver(() => m.resolveProductId));
+    return () => {
+      live = false;
+    };
+  }, [hasFavorites]);
+
   function toggleFavorite(id: string) {
     // Hay que estar logueado para usar favoritos -- así podemos guardarlos
     // ligados a la cuenta (no solo a este navegador) y, más adelante, usar
@@ -103,7 +115,7 @@ export function FavoritesProvider({ children }: { children: ReactNode }) {
   // visible en el catálogo -- aunque `favorites` no haya cambiado.
   const value = useMemo(
     () => ({ favorites, toggleFavorite, isFavorite }),
-    [favorites, status, update, locale]
+    [favorites, status, update, locale, resolveProductId]
   );
 
   return (

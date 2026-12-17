@@ -1,3 +1,4 @@
+import { catalogSeed } from "@/lib/catalogSeed";
 import { Metadata } from "next";
 import CategoryCatalogPage from "@/components/CategoryCatalogPage";
 import { buildCategoryMetadata } from "@/lib/categoryMeta";
@@ -39,6 +40,7 @@ export default async function RetroPage({ params }: { params: Promise<{ locale: 
         sectionIndex={2}
         type="retro"
         guideSlug="que-es-una-camiseta-retro"
+        seed={catalogSeed({ forcedType: "retro", forcedSection: "jerseys" }, locale)}
       />
       {/* Hubs retro por década y por equipo (2026-10-09): enlaces de
           servidor, rastreables sin JS. */}

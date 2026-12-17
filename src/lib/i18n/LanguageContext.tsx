@@ -7,7 +7,7 @@ import {
   ReactNode,
 } from "react";
 import { useRouter, usePathname } from "next/navigation";
-import { Locale, translations, Translations } from "./translations";
+import type { Locale, Translations } from "./translations";
 
 interface LanguageContextValue {
   locale: Locale;
@@ -23,9 +23,13 @@ const COOKIE_KEY = "football-cult-locale";
 
 export function LanguageProvider({
   initialLocale,
+  t,
   children,
 }: {
   initialLocale: Locale;
+  /** Solo el idioma de la página (lo pasa el layout desde el servidor): antes
+   *  este módulo importaba los cinco y viajaban en el JavaScript de cada página. */
+  t: Translations;
   children: ReactNode;
 }) {
   const router = useRouter();
@@ -48,7 +52,7 @@ export function LanguageProvider({
 
   return (
     <LanguageContext.Provider
-      value={{ locale, setLocale, t: translations[locale] }}
+      value={{ locale, setLocale, t }}
     >
       {children}
     </LanguageContext.Provider>

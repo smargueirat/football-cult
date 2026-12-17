@@ -1,3 +1,4 @@
+import { catalogSeed } from "@/lib/catalogSeed";
 import { Metadata } from "next";
 import CategoryCatalogPage from "@/components/CategoryCatalogPage";
 import { buildCategoryMetadata } from "@/lib/categoryMeta";
@@ -21,7 +22,7 @@ export default async function ClubesPage({ params }: { params: Promise<{ locale:
   const raw = (await params).locale;
   const locale = isLocale(raw) ? raw : DEFAULT_LOCALE;
   return (
-    <CategoryCatalogPage sectionIndex={1} category="club">
+    <CategoryCatalogPage sectionIndex={1} category="club" seed={catalogSeed({ forcedCategory: "club", forcedSection: "jerseys" }, locale)}>
       <p className="mt-2 text-sm">
         <a className="font-medium text-[#1B3B2B] underline decoration-[#C9A24B] underline-offset-2" href={`/${locale}/clasicas`}>
           {CLASSIC[locale].allH1} →

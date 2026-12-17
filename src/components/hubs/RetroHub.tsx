@@ -1,3 +1,4 @@
+import { catalogSeed } from "@/lib/catalogSeed";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -92,7 +93,7 @@ export default function RetroHub({ spec, locale }: { spec: RetroSpec; locale: Hu
         )}
       </p>
 
-      <HubCatalog forcedSection="jerseys" forcedType="retro" forcedTeam={r.team} forcedDecade={r.decade} />
+      <HubCatalog forcedSection="jerseys" forcedType="retro" forcedTeam={r.team} forcedDecade={r.decade} seed={catalogSeed({ forcedSection: "jerseys", forcedType: "retro", forcedTeam: r.team, forcedDecade: r.decade }, locale)} />
 
       <HubFaq locale={locale} subject={r.headline} facts={facts} variant="gear" />
       <AllItemLinks

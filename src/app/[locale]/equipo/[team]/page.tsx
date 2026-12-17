@@ -31,8 +31,11 @@ export function generateStaticParams() {
 type P = { params: Promise<{ locale: string; team: string }> };
 
 function priceOf(items: ReturnType<typeof teamItems>, locale: Locale) {
-  const o = statsOf(items).minOffer;
-  return o ? formatOfferMoney(o.price + o.shipping, o.currency, locale) : "";
+  const { minOffer: o, minEur } = statsOf(items);
+  if (!o) return "";
+  // En euros siempre (aproximado si la tienda cobra en otra moneda): en /es
+  // salían USD, GBP y € mezclados en la misma página.
+  return o.currency === "EUR" ? formatOfferMoney(o.price + o.shipping, "EUR", locale) : `≈ ${formatOfferMoney(minEur, "EUR", locale)}`;
 }
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {

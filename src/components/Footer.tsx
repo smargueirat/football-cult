@@ -70,6 +70,21 @@ export default function Footer() {
           >
             X · @FootballCultCom
           </a>
+          {/* Las secciones principales solo estaban en menús que se abren con
+              un toque (no salen en el HTML): sin esto, /botas no tenía ni un
+              enlace rastreable sitewide (auditoría 2026-12-17). */}
+          {([
+            ["/botas", t.botas.navLabel],
+            ["/selecciones", t.categoriesMenu.national],
+            ["/clubes", t.categoriesMenu.clubs],
+            ["/retro", t.categoriesMenu.retro],
+            ["/mujer", t.heroSlides[3]?.eyebrow],
+            ["/ninos", t.heroSlides[4]?.eyebrow],
+          ] as const).map(([href, label]) => (
+            <Link key={href} href={href} className="transition-colors hover:text-[#F3E9C9]">
+              {label}
+            </Link>
+          ))}
           <Link href="/guantes" className="transition-colors hover:text-[#F3E9C9]">
             {t.guantes.navLabel}
           </Link>

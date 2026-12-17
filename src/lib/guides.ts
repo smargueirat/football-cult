@@ -173,10 +173,10 @@ export const GUIDES: Record<GuideSlug, Record<HubLocale, Guide>> = {
   "tapones-botas-segun-terreno": {
     es: {
       title: "Qué tapones de botas de fútbol usar según el terreno",
-      description: "FG, AG, SG, TF, MG: qué significa cada código de tapón y cuándo conviene cada uno según el campo donde juegas.",
-      intro: "El tapón -la suela con los tacos- es lo que decide si tienes agarre real en el campo, no solo un detalle de diseño. Usar el tapón equivocado para el terreno reduce la tracción y puede ser incómodo o inseguro. Esto es lo que significa cada código.",
+      description: "FG, AG, SG, TF, MG: qué significa cada código de suela y cuándo conviene cada uno según el campo donde juegas.",
+      intro: "La suela -con sus tacos- es lo que decide si tienes agarre real en el campo, no solo un detalle de diseño. Usar la suela equivocada para el terreno reduce la tracción y puede ser incómodo o inseguro. Esto es lo que significa cada código.",
       sections: [
-        { h: "FG · Firme", p: ["Firm Ground (Terreno Firme): césped natural seco o ligeramente húmedo y compacto.", "Es el tapón más común: cubre la mayoría de los campos de césped natural en buen estado, el terreno más habitual tanto en ligas amateur como profesionales."] },
+        { h: "FG · Firme", p: ["Firm Ground (Terreno Firme): césped natural seco o ligeramente húmedo y compacto.", "Es la suela más común: cubre la mayoría de los campos de césped natural en buen estado, el terreno más habitual tanto en ligas amateur como profesionales."] },
         { h: "AG · Sintético", p: ["Artificial Grass (Césped Sintético): pensado para césped artificial moderno (3G/4G).", "El sintético es más abrasivo y compacto que el césped natural: una bota FG usada ahí se desgasta más rápido y pierde tracción antes de tiempo. Si juegas sobre todo en sintético, conviene buscar el código AG."] },
         { h: "SG · Blando", p: ["Soft Ground (Terreno Blando): césped natural muy mojado, embarrado o con barro abundante.", "Tiene tapones más largos, en algunos modelos removibles, pensados para clavarse en barro. Es el menos común de encontrar en catálogo hoy porque cada vez se juega menos en campos así."] },
         { h: "TF · Turf/Moqueta", p: ["Turf / Moqueta: pensada para moqueta sintética, cemento pulido o campos de tierra dura.", "En vez de tapones largos tiene decenas de tacos pequeños, la suela típica del fútbol 5 o 7. Usar una bota de tapones largos (FG o SG) sobre estas superficies es incómodo y la gasta antes de tiempo."] },

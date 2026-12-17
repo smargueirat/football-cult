@@ -5,7 +5,7 @@ import { HUB } from "@/lib/hubStrings";
 import Image from "next/image";
 import Link from "@/lib/i18n/LocaleLink";
 import { useRouter } from "next/navigation";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { SECTION_PATHS, SECTION_PHOTOS } from "@/lib/sections";
 import { getDisplaySrc } from "@/lib/images";
@@ -39,16 +39,26 @@ export default function MobileMenu() {
     { photo: SECTION_PHOTOS[10], label: t.entrenamiento.navLabel, href: SECTION_PATHS[10] },
   ];
 
+  // Con el idioma delante: sin él, el proxy redirigía por cookie/navegador
+  // y alguien que leía /en terminaba en /es (auditoría 2026-12-17).
   function go(href: string) {
     setOpen(false);
-    router.push(href);
+    router.push(`/${locale}${href === "/" ? "" : href}`);
   }
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e: KeyboardEvent) => e.key === "Escape" && setOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [open]);
 
   return (
     <div className="lg:hidden">
       <button
         onClick={() => setOpen(true)}
         aria-label={t.nav.categories}
+        aria-expanded={open}
         className="relative flex h-8 w-8 items-center justify-center rounded-full text-[#1a1a1a] transition-colors before:absolute before:-inset-1.5 before:content-[''] hover:bg-[#C9A24B]/10 sm:h-9 sm:w-9"
       >
         <svg className="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -70,7 +80,7 @@ export default function MobileMenu() {
               className="absolute inset-0 bg-black/35"
               onClick={() => setOpen(false)}
             />
-            <div className="shadow-vintage-lg solid-panel absolute left-0 top-0 flex h-screen w-72 flex-col overflow-y-auto border-r border-[#C9A24B]/25 p-6">
+            <div role="dialog" aria-modal="true" aria-label={t.nav.categories} className="shadow-vintage-lg solid-panel absolute left-0 top-0 flex h-screen w-72 flex-col overflow-y-auto border-r border-[#C9A24B]/25 p-6">
               <div className="mb-6 flex items-center justify-between">
                 <span className="font-vintage text-sm text-[#1B3B2B]">{t.brand}</span>
                 <button

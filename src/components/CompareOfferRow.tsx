@@ -59,12 +59,15 @@ export default function CompareOfferRow({
           {formatOfferMoney(offer.price, offer.currency, locale)}
         </span>
       </div>
-      <div className="flex justify-between text-xs">
-        <span className="text-[#675c44]">{t.compare.taxes}</span>
-        <span className="font-medium text-[#1a1a1a]">
-          {importCharges > 0 ? formatOfferMoney(importCharges, offer.currency, locale) : t.compare.taxesIncluded}
-        </span>
-      </div>
+      {/* Solo con dato: eBay en vivo los calcula; del resto no sabemos (FansJerseyHub envía desde fuera de la UE). */}
+      {isLive && (
+        <div className="flex justify-between text-xs">
+          <span className="text-[#675c44]">{t.compare.taxes}</span>
+          <span className="font-medium text-[#1a1a1a]">
+            {importCharges > 0 ? formatOfferMoney(importCharges, offer.currency, locale) : t.compare.taxesIncluded}
+          </span>
+        </div>
+      )}
       <div className="flex justify-between text-xs">
         <span className="text-[#675c44]">{t.compare.shippingCost}</span>
         <span className="font-medium text-[#1a1a1a]">

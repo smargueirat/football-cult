@@ -6,6 +6,7 @@ import { offerTotalInEUR } from "@/lib/offerMoney";
 import { LEAGUES, TEAM_LEAGUE, leaguesOfCountry } from "@/data/teamMeta";
 
 import { getRetailerFamily } from "@/lib/retailerFamily";
+import { isReplica } from "@/lib/officialStores";
 // Datos de las páginas hub (equipo / liga / país). SOLO servidor: importa
 // el catálogo entero, no usar desde componentes "use client" (ver el
 // comentario largo en src/lib/offerMoney.ts sobre por qué).
@@ -69,8 +70,12 @@ export interface HubStats {
 export function statsOf(items: HubItem[]): HubStats {
   const stores = new Set<string>();
   let min: HubItem | undefined;
+  // "Desde X" de la oficial si hay alguna: la réplica de FansJerseyHub a
+  // 29,99 USD tapaba la oficial de ~84 € (auditoría 2026-12-17).
+  const official = items.some((it) => !isReplica(it.offer.store));
   for (const it of items) {
     for (const o of it.product.offers) if (o.inStock) stores.add(getRetailerFamily(o.store));
+    if (official && isReplica(it.offer.store)) continue;
     if (!min || it.eur < min.eur) min = it;
   }
   return { count: items.length, stores: stores.size, minEur: min?.eur ?? 0, minOffer: min?.offer };

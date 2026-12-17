@@ -3,8 +3,8 @@
 import Link from "@/lib/i18n/LocaleLink";
 import CardGo from "./CardGo";
 import { useEffect, useRef, useState, useMemo } from "react";
+import type { Product } from "@/data/products";
 import {
-  Product,
   SIZES,
   availableSizesForCountry,
   displayTitleForCountry,
@@ -15,7 +15,7 @@ import {
   teamNames,
   kitTypeName,
   isVintageRetro,
-} from "@/data/products";
+} from "@/lib/productMeta";
 import { formatOfferMoney, offerTotalInEUR, previousOfferTotal } from "@/lib/offerMoney";
 import ApproxPrice from "@/components/ApproxPrice";
 import { isComparableStore, mainPhoto } from "@/lib/officialStores";

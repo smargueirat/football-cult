@@ -1,7 +1,7 @@
 "use client";
 
 import dynamic from "next/dynamic";
-import type { SearchExplorerProps } from "@/components/SearchExplorer";
+import type { CatalogSeed, SearchExplorerProps } from "@/components/SearchExplorer";
 
 // Listado con buscador, Filtros (chips) y Ordenar de los hubs nuevos: el
 // mismo SearchExplorer de /botas y /retro con el recorte del hub forzado por
@@ -15,7 +15,7 @@ const SearchExplorer = dynamic(() => import("@/components/SearchExplorer"), {
   ),
 });
 
-export default function HubCatalog(props: SearchExplorerProps) {
+export default function HubCatalog(props: SearchExplorerProps & { seed: CatalogSeed }) {
   return (
     <div className="mb-10">
       <SearchExplorer {...props} />

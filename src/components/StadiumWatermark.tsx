@@ -67,7 +67,6 @@ export default function StadiumWatermark() {
           alt=""
           aria-hidden
           fill
-          priority
           unoptimized
           className="object-cover opacity-[0.2]"
         />

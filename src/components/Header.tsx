@@ -39,7 +39,7 @@ export default function Header() {
               width={160}
               height={160}
               className="h-11 w-11 shrink-0 sm:h-16 sm:w-16 lg:h-[72px] lg:w-[72px]"
-              priority
+              loading="eager"
               unoptimized
             />
             {/* min-w-0 + truncate: en mobile angosto el nombre chocaba con

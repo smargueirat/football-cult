@@ -1,7 +1,7 @@
 "use client";
 
 import { useId } from "react";
-import { JerseyPattern } from "@/data/products";
+import type { JerseyPattern } from "@/data/products";
 
 const JERSEY_PATH =
   "M35,8 L20,20 L8,34 L20,46 L26,40 L26,90 L74,90 L74,40 L80,46 L92,34 L80,20 L65,8 C65,8 58,15 50,15 C42,15 35,8 35,8 Z";

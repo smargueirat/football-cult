@@ -3,6 +3,7 @@
 import dynamic from "next/dynamic";
 import { useEffect, useState } from "react";
 import { useSearchFilter } from "@/lib/search/SearchFilterContext";
+import type { CatalogSeed } from "./SearchExplorer";
 
 // Mismo patrón que FloatingFilterButton.tsx: SearchExplorer necesita el
 // catálogo completo del cliente (~1.1MB JS/315KB gzip) para poder buscar
@@ -18,7 +19,7 @@ const SearchExplorer = dynamic(() => import("./SearchExplorer"), {
   ),
 });
 
-export default function LazySearchExplorer() {
+export default function LazySearchExplorer({ seed }: { seed: CatalogSeed }) {
   const [visible, setVisible] = useState(false);
   // Si hay algo buscado, el chunk se pide ya, sin esperar el scroll: o el
   // usuario está tipeando en el buscador del hero (y va a apretar Enter
@@ -38,5 +39,5 @@ export default function LazySearchExplorer() {
   }, [visible]);
 
   if (!visible && !wanted) return <div className="h-16 w-full animate-pulse rounded-2xl bg-[#f6efdd]" />;
-  return <SearchExplorer />;
+  return <SearchExplorer seed={seed} />;
 }

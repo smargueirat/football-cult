@@ -588,7 +588,24 @@ def update_aliases(old_auto_section, entries):
     return added
 
 
+# El código de suela escrito en el NOMBRE manda sobre lo que infirió cada
+# minero (categoría de la tienda, frases de la descripción). Auditoría
+# 2026-12-17: 329 "FG/MG" guardadas como FG, 232 "Turf" sin suela o como AG,
+# "Morelia Neo IV Pro FG" como AG. Sin código en el nombre, queda lo inferido.
+SOLE_CODES = (("FG", r"\bFG\b"), ("AG", r"\bAG\b"), ("SG", r"\bSG\b"),
+              ("MG", r"\b(?:MG|FxG)\b"), ("TF", r"\b(?:TF|[Tt]urf|TURF)\b"))
+
+
+def ground_from_name(name):
+    return "/".join(code for code, pat in SOLE_CODES if re.search(pat, name or ""))
+
+
 def main():
+    assert ground_from_name("Nike Phantom 6 Academy FG/MG Niño") == "FG/MG"
+    assert ground_from_name("adidas F50 League LL Turf") == "TF"
+    assert ground_from_name("Viralto I Turf TF - Orange") == "TF"
+    assert ground_from_name("adidas F50 FxG") == "MG"
+    assert ground_from_name("Predator Club IN") == ""
     download_futbolemotion()
     run_mine_boots()
     mined = json.load(open(MINED_JSON_PATH, encoding="utf-8"))
@@ -608,6 +625,8 @@ def main():
     old_auto_ids = set(old_prices.keys())
 
     mined = drop_dead_images(mined)
+    for d in mined:
+        d["groundType"] = ground_from_name(d.get("model")) or d["groundType"]
 
     # Una tienda que HOY no aporta ni una oferta, pero que ayer tenia ofertas
     # en boots.ts, casi nunca significa "se quedo sin stock": significa que su

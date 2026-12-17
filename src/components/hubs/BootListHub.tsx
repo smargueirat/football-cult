@@ -1,3 +1,4 @@
+import { catalogSeed } from "@/lib/catalogSeed";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
@@ -102,6 +103,7 @@ export default function BootListHub({ spec, locale }: { spec: BootHubSpec; local
         forcedBootLine={r.line?.slug}
         forcedBootKids={"kids" in spec ? true : undefined}
         forcedBootGround={"futsal" in spec ? "IC" : undefined}
+        seed={catalogSeed({ forcedSection: "boots", forcedBootLine: r.line?.slug, forcedBootKids: "kids" in spec ? true : undefined, forcedBootGround: "futsal" in spec ? "IC" : undefined }, locale)}
       />
 
       <HubFaq locale={locale} subject={r.headline} facts={gearFacts(r.items)} variant="gear" />

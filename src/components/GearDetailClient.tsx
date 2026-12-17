@@ -283,7 +283,7 @@ export default function GearDetailClient({
           <h1 className="font-vintage mt-1 text-2xl text-[#1B3B2B]">{localizeGearModel(item.model, item.brand, locale)}</h1>
           {bar && cheapestOffer ? (
             <BestOfferBox
-              className="mt-3 flex"
+              className="mt-3 flex items-center"
               label={bar.label}
               total={bar.total}
               approx={bar.approx}

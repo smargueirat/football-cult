@@ -38,13 +38,13 @@ export default function BestOfferBox({
   onClick?: () => void;
   /** Segunda salida cuando la destacada es una réplica: la oficial más barata. */
   alt?: { text: string; href: string; onClick?: () => void };
-  /** Visibilidad por breakpoint, p. ej. "hidden lg:flex". */
+  /** Display y alineación, p. ej. "mt-3 flex items-center". */
   className?: string;
 }) {
   return (
     <div
       data-testid="best-offer-box"
-      className={`items-center justify-between gap-4 rounded-2xl border border-[#B8923F]/60 bg-white/70 p-4 ring-1 ring-[#C9A24B]/30 ${className}`}
+      className={`justify-between gap-4 rounded-2xl border border-[#B8923F]/60 bg-white/70 p-4 ring-1 ring-[#C9A24B]/30 ${className}`}
     >
       <div className="min-w-0">
         <p className="text-[11px] uppercase tracking-wide text-[#675c44]">{label}</p>
@@ -72,7 +72,7 @@ export default function BestOfferBox({
         target="_blank"
         rel="noopener noreferrer nofollow sponsored"
         onClick={onClick}
-        className="flex min-h-11 shrink-0 items-center gap-1.5 rounded-full bg-[#1B3B2B] px-5 py-2.5 text-sm font-medium text-[#F3E9C9] transition-colors hover:bg-[#15301f]"
+        className="flex min-h-11 shrink-0 items-center justify-center gap-1.5 rounded-full bg-[#1B3B2B] px-5 py-2.5 text-sm font-medium text-[#F3E9C9] transition-colors hover:bg-[#15301f]"
       >
         {goLabel}
         <span aria-hidden>→</span>

@@ -15,7 +15,7 @@ import { CompareProvider } from "@/lib/compare/CompareContext";
 import CompareBar from "@/components/CompareBar";
 import SearchQueryUrlSync from "@/components/SearchQueryUrlSync";
 import ConsentBanner from "@/components/ConsentBanner";
-import { Locale } from "@/lib/i18n/translations";
+import { Locale, translations } from "@/lib/i18n/translations";
 import { LOCALES, OG_LOCALE, buildAlternates, isLocale } from "@/lib/i18n/locales";
 import { OG_DEFAULT } from "@/lib/ogDefault";
 
@@ -170,7 +170,7 @@ export default async function RootLayout({
       <body className="paper-texture flex min-h-full flex-col bg-[#f0e6d2] text-[#201d16]">
         <StadiumWatermark />
         <SessionProvider>
-          <LanguageProvider initialLocale={locale}>
+          <LanguageProvider initialLocale={locale} t={translations[locale]}>
             <CountryProvider>
               <FavoritesProvider>
                 <SearchFilterProvider>

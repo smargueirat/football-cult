@@ -2,19 +2,13 @@
 
 import { isPriceDropped } from "@/lib/priceDrops";
 import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import type { AgeGroup, CategoryKey, Product, TeamKey, TypeKey } from "@/data/products";
 import {
-  AgeGroup,
-  CategoryKey,
-  Product,
-  SEASONS,
   SIZES,
-  TeamKey,
-  TypeKey,
   availableSizes,
   bestOfferForCountry,
   brandNames,
   getAgeGroup,
-  products,
   isVintageRetro,
   productPriceDropped,
   seasonSortValue,
@@ -26,9 +20,10 @@ import {
   teamNames,
   teamPopularity,
   typeNames,
-} from "@/data/products";
+} from "@/lib/productMeta";
 import { isClassicKit, kitOf } from "@/lib/productMeta";
-import { BootProduct, bootProducts } from "@/data/boots";
+import type { BootProduct } from "@/data/boots";
+import { useCatalogPool } from "@/lib/useCatalogPool";
 import { bootOfferTotalInEUR } from "@/lib/offerMoney";
 import { offerShipsTo, offersForCountry, shipsAnywhere } from "@/lib/productMeta";
 import BootCard from "./BootCard";
@@ -114,6 +109,16 @@ export interface SearchExplorerProps {
   forcedClassic?: boolean;
 }
 
+/** Primeras fichas (en el HTML) y adónde pedir el resto: ver catalogSeed.ts. */
+export interface CatalogSeed {
+  jerseys: Product[];
+  boots: BootProduct[];
+  jerseysTotal: number;
+  bootsTotal: number;
+  jerseysUrl?: string;
+  bootsUrl?: string;
+}
+
 export default function SearchExplorer({
   forcedCategory,
   forcedType,
@@ -125,7 +130,8 @@ export default function SearchExplorer({
   forcedTeam,
   forcedDecade,
   forcedClassic,
-}: SearchExplorerProps = {}) {
+  seed,
+}: SearchExplorerProps & { seed: CatalogSeed }) {
   const { locale, t } = useLanguage();
   const {
     query,
@@ -176,6 +182,13 @@ export default function SearchExplorer({
     setVisibleCount,
   } = useSearchFilter();
   const { countryCode } = useCountry();
+  // Con filtros o búsqueda ya puestos (vienen de otra página) o varias tandas
+  // de "Ver más" cargadas, hace falta el catálogo entero desde el principio.
+  const eager = activeFilterCount > 0 || query.trim() !== "" || sortBy !== "relevance" || visibleCount > CATALOG_PAGE_SIZE || countryCode !== "ES";
+  const { items: products, full: jerseysFull } = useCatalogPool(seed.jerseys, seed.jerseysUrl, eager);
+  const { items: bootProducts, full: bootsFull } = useCatalogPool(seed.boots, seed.bootsUrl, eager);
+  const catalogFull = jerseysFull && bootsFull;
+  const SEASONS = useMemo(() => Array.from(new Set(products.map((p) => p.season))).sort((a, b) => b.localeCompare(a)), [products]);
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [sortOpen, setSortOpen] = useState(false);
   const sortButtonRef = useRef<HTMLButtonElement>(null);
@@ -418,6 +431,7 @@ export default function SearchExplorer({
       return sortBy === "priceDesc" ? totalB - totalA : totalA - totalB;
     });
   }, [
+    products,
     deferredQuery,
     locale,
     effectiveTypeFilter,
@@ -545,6 +559,7 @@ export default function SearchExplorer({
     }
     return filtered;
   }, [
+    bootProducts,
     effectiveSection,
     deferredQuery,
     brandFilter,
@@ -665,6 +680,15 @@ export default function SearchExplorer({
   }, []);
 
   const visibleItems = catalogItems.slice(0, visibleCount);
+  // Hasta que llega el catálogo entero (useCatalogPool), el total es el que
+  // contó el servidor para esta misma vista sin filtros.
+  const totalCount = catalogFull
+    ? catalogItems.length
+    : effectiveSection === "boots"
+      ? seed.bootsTotal
+      : effectiveSection === "jerseys"
+        ? seed.jerseysTotal
+        : seed.jerseysTotal + seed.bootsTotal;
 
   // "Más nueva"/"Más antigua" ordenan por temporada -- un campo que no
   // existe en BootProduct (las botas no tienen season real), así que en
@@ -890,7 +914,7 @@ export default function SearchExplorer({
               : effectiveSection === "all"
                 ? t.search.resultsCountAll
                 : t.search.resultsCount
-            ).replace("{n}", String(catalogItems.length))}
+            ).replace("{n}", String(totalCount))}
           </p>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4 2xl:grid-cols-6">
             {visibleItems.map((item, i) => (
@@ -917,12 +941,12 @@ export default function SearchExplorer({
               </div>
             ))}
           </div>
-          {visibleCount < catalogItems.length && (
+          {visibleCount < totalCount && (
             <button
               onClick={() => setVisibleCount((c) => c + CATALOG_PAGE_SIZE)}
               className="mx-auto flex items-center justify-center gap-2 rounded-full border border-[#C9A24B]/30 bg-[#FFFDF8] px-6 py-3 text-sm font-medium text-[#1a1a1a] shadow-vintage-sm transition-transform transition-colors duration-150 hover:-translate-y-0.5 hover:border-[#1B3B2B]/40 active:scale-95"
             >
-              {t.search.loadMore} ({catalogItems.length - visibleCount})
+              {t.search.loadMore} ({totalCount - visibleCount})
             </button>
           )}
         </>
@@ -1346,7 +1370,7 @@ export default function SearchExplorer({
                 onClick={() => setFiltersOpen(false)}
                 className="w-full rounded-full bg-[#1B3B2B] py-3 text-sm font-medium text-[#F3E9C9] transition-colors hover:bg-[#15301f]"
               >
-                {t.search.showResults} ({catalogItems.length})
+                {t.search.showResults} ({totalCount})
               </button>
             </div>
           </div>

@@ -37,6 +37,11 @@ import {
   teamFlags,
   teamNames,
   typeNames,
+  teamPopularity,
+  sortSafeOfferTotalInEUR,
+  productPriceDropped,
+  shipsToCountry,
+  availableSizes,
 } from "@/lib/productMeta";
 export {
   ADULT_SIZES,
@@ -60,6 +65,11 @@ export {
   teamFlags,
   teamNames,
   typeNames,
+  teamPopularity,
+  sortSafeOfferTotalInEUR,
+  productPriceDropped,
+  shipsToCountry,
+  availableSizes,
 };
 
 export type TeamKey =
@@ -533,164 +543,7 @@ export type Size =
 // fallback de teamPopularity) y se ordena entre sí de forma estable
 // por nombre, no por relevancia real. Pensado para actualizarse a mano
 // de vez en cuando, no para ser exhaustivo desde el día uno.
-const TEAM_POPULARITY: Partial<Record<TeamKey, number>> = {
-  // Nivel 1: selecciones y clubes de reconocimiento mundial inmediato
-  argentina: 100,
-  brasil: 100,
-  francia: 100,
-  alemania: 100,
-  espana: 100,
-  inglaterra: 100,
-  italia: 100,
-  portugal: 100,
-  realmadrid: 100,
-  barcelona: 100,
-  manutd: 100,
-  liverpool: 100,
-  bayern: 100,
-  psg: 100,
-  juventus: 100,
-  mancity: 100,
-  chelsea: 100,
-  arsenal: 100,
-  boca: 100,
-  riverplate: 100,
 
-  // Nivel 2: muy conocidos, un escalón debajo
-  uruguay: 80,
-  croacia: 80,
-  paisesbajos: 80,
-  belgica: 80,
-  mexico: 80,
-  japon: 80,
-  coreadelsur: 80,
-  estadosunidos: 80,
-  tottenham: 80,
-  atleticomadrid: 80,
-  acmilan: 80,
-  intermilan: 80,
-  dortmund: 80,
-  napoli: 80,
-  ajax: 80,
-  porto: 80,
-  benfica: 80,
-  celtic: 80,
-  rangers: 80,
-  westham: 80,
-  everton: 80,
-  newcastle: 80,
-  flamengo: 80,
-  corinthians: 80,
-  palmeiras: 80,
-  santos: 80,
-  independiente: 80,
-  racingclub: 80,
-  sevilla: 80,
-  valencia: 80,
-  villarreal: 80,
-  athleticbilbao: 80,
-  marseille: 80,
-  monaco: 80,
-  lyon: 80,
-  leverkusen: 80,
-  senegal: 80,
-  marruecos: 80,
-  nigeria: 80,
-  colombia: 80,
-  chile: 80,
-  peru: 80,
-  ecuador: 80,
-  sudafrica: 80,
-
-  // Nivel 3: reconocibles, segundo escalón
-  astonvilla: 60,
-  brighton: 60,
-  crystalpalace: 60,
-  fulham: 60,
-  leeds: 60,
-  nottinghamforest: 60,
-  wolves: 60,
-  realsociedad: 60,
-  realbetis: 60,
-  celtavigo: 60,
-  girona: 60,
-  osasuna: 60,
-  rayovallecano: 60,
-  mallorca: 60,
-  roma: 60,
-  lazio: 60,
-  atalanta: 60,
-  fiorentina: 60,
-  torino: 60,
-  rbleipzig: 60,
-  frankfurt: 60,
-  gladbach: 60,
-  stuttgart: 60,
-  wolfsburg: 60,
-  lille: 60,
-  nice: 60,
-  rennes: 60,
-  feyenoord: 60,
-  psveindhoven: 60,
-  sportingcp: 60,
-  braga: 60,
-  galatasaray: 60,
-  fenerbahce: 60,
-  besiktas: 60,
-  alnassr: 60,
-  alhilal: 60,
-  alittihad: 60,
-  gremio: 60,
-  internacional: 60,
-  cruzeiro: 60,
-  botafogo: 60,
-  fluminense: 60,
-  vascodagama: 60,
-  saopaulo: 60,
-  colocolo: 60,
-  penarol: 60,
-  nacional: 60,
-  sanlorenzo: 60,
-  velez: 60,
-  estudiantes: 60,
-  tigresuanl: 60,
-  clubamerica: 60,
-  chivas: 60,
-  cruzazul: 60,
-  monterrey: 60,
-  lagalaxy: 60,
-  intermiami: 60,
-  nycfc: 60,
-  seattlesounders: 60,
-  egipto: 60,
-  ghana: 60,
-  argelia: 60,
-  tunez: 60,
-  camerun: 60,
-  costamarfil: 60,
-  austria: 60,
-  grecia: 60,
-  hungria: 60,
-  dinamarca: 60,
-  suiza: 60,
-  polonia: 60,
-  gales: 60,
-  escocia: 60,
-  suecia: 60,
-  noruega: 60,
-  turquia: 60,
-  ucrania: 60,
-  australia: 60,
-  arabiasaudita: 60,
-  canada: 60,
-  china: 60,
-  qatar: 60,
-  iran: 60,
-};
-
-export function teamPopularity(teamKey: TeamKey): number {
-  return TEAM_POPULARITY[teamKey] ?? 0;
-}
 
 
 
@@ -722,15 +575,7 @@ export { countries, findCountry } from "./countries";
 // de eBay que sí vienen con dato en el feed) es aproximada a propósito:
 // mejor una estimación conservadora que confiar en un cero que sabemos
 // que casi nunca es real.
-const EBAY_ZERO_SHIPPING_SORT_ESTIMATE_EUR = 13;
 
-export function sortSafeOfferTotalInEUR(offer: Offer): number {
-  const total = offerTotalInEUR(offer);
-  if (offer.store === "eBay" && offer.shipping === 0) {
-    return total + EBAY_ZERO_SHIPPING_SORT_ESTIMATE_EUR;
-  }
-  return total;
-}
 
 // A qué países envía cada tienda. "all" = envío global.
 // El feed de producto (Awin) no trae este dato (columnas "shipping" y
@@ -29862,7 +29707,7 @@ const productsData = [
 {
     id: "roma-retro-199920-third",
     teamKey: "roma",
-    season: "1999/20",
+    season: "1999/00",
     typeKey: "retro",
     colorHex: "#8E1F2F",
     colorHexSecondary: "#F0BC42",
@@ -42354,7 +42199,7 @@ const productsData = [
 {
     id: "clubamerica-retro-202424-third",
     teamKey: "clubamerica",
-    season: "2024/24",
+    season: "2024/25",
     typeKey: "retro",
     colorHex: "#FFD700",
     colorHexSecondary: "#00296B",
@@ -94824,10 +94669,6 @@ export function productImage(product: Product): string | undefined {
 
 // sin aportar nada que el usuario vaya a usar.
 // principal, así que no cuenta como "en baja" para el filtro/sección.
-export function productPriceDropped(product: Product, country: CountryCode): boolean {
-  const best = bestOfferForCountry(product, country);
-  return !!best && isPriceDropped(best);
-}
 
 
 // Idioma "natural" de cada tienda, según en qué mercado vende. Ya NO se usa
@@ -94847,17 +94688,7 @@ export function productPriceDropped(product: Product, country: CountryCode): boo
 // título (dato faltante), se prueba con cualquier otra oferta que sí lo
 // tenga antes de caer al nombre genérico armado por nosotros (que
 // resuelve el caller como `${team} ${type}`).
-export function shipsToCountry(product: Product, country: CountryCode): boolean {
-  return product.offers.some((o) => o.inStock && offerShipsTo(o.store, country));
-}
 
-export function availableSizes(product: Product): Size[] {
-  const set = new Set<Size>();
-  product.offers.forEach((o) => {
-    if (o.inStock) o.sizes.forEach((s) => set.add(s));
-  });
-  return SIZES.filter((s) => set.has(s));
-}
 
 export function findProduct(id: string): Product | undefined {
   const direct = products.find((p) => p.id === id);

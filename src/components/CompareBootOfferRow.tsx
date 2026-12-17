@@ -1,7 +1,7 @@
 "use client";
 
 import { storeDisplayName } from "@/lib/retailerFamily";
-import { BootOffer } from "@/data/boots";
+import type { BootOffer } from "@/data/boots";
 import { formatOfferMoney, localizeShipping, shippingUnknown } from "@/lib/offerMoney";
 import { useCountry } from "@/lib/country/CountryContext";
 import { useLanguage } from "@/lib/i18n/LanguageContext";

@@ -235,7 +235,7 @@ export default function JerseyDetailClient({
   // Tiendas DISTINTAS (FootStoreES + FootStoreFR = una), ver retailerFamily.ts.
   const shippableOffers = offers.filter((o) => o.inStock && shipsHere(o));
   const storesLabel =
-    retailerCountText(shippableOffers, t.product) || t.detail.storesCompared.replace("{n}", "0");
+    retailerCountText(shippableOffers, t.product);
   // La versión de jugador y la de hincha son prendas distintas (las
   // marcas las separan 50-70 EUR), así que el "mejor precio" y el ahorro
   // se calculan SOLO dentro de una de las dos. Se toma la que tiene más
@@ -798,10 +798,6 @@ export default function JerseyDetailClient({
               autenticidad ya existente, y la fecha real del último
               snapshot de precio si hay una para la mejor oferta. */}
           <div className="vintage-card mt-3 flex flex-col gap-2 rounded-2xl p-4 text-sm">
-            <p className="flex items-center gap-1.5 font-medium text-[#1B3B2B]">
-              <span>{country.flag}</span>
-              {storesLabel}
-            </p>
             <Link
               href="/guia/camiseta-original"
               className="text-[#8a6a1f] underline decoration-[#C9A24B] underline-offset-2 hover:text-[#1B3B2B]"
@@ -845,10 +841,14 @@ export default function JerseyDetailClient({
                   {t.detail.manufacturerCode}: <span className="font-mono">{manufacturerCode}</span>
                 </p>
               )}
-              <p className="mt-1 flex items-center gap-1.5 text-sm text-[#675c44]">
-                <span>{country.flag}</span>
-                {storesLabel}
-              </p>
+              {/* Una sola vez: con caja de precio, ya va en su línea de prueba
+                  ("Comparando N tiendas" salía 3 veces antes del primer precio). */}
+              {storesLabel && !bestCta && (
+                <p className="mt-1 flex items-center gap-1.5 text-sm text-[#675c44]">
+                  <span>{country.flag}</span>
+                  {storesLabel}
+                </p>
+              )}
               <Link
                 href={`/equipo/${product.teamKey}`}
                 className="mt-1 inline-block text-sm font-medium text-[#1B3B2B] underline decoration-[#C9A24B] underline-offset-2 hover:text-[#8a6a1f]"
@@ -888,12 +888,11 @@ export default function JerseyDetailClient({
             </div>
           </div>
 
-          {/* Escritorio: la barra fija no se muestra desde lg y la tabla
-              quedaba en el borde del pliegue; esta caja deja precio, tienda
-              y botón a la vista bajo el título. */}
+          {/* Precio, tienda y botón bajo el título, también en el celular: ahí
+              el precio solo estaba en la barra fija (auditoría 2026-12-17). */}
           {bestCta && (
             <BestOfferBox
-              className="hidden lg:flex"
+              className="flex flex-col sm:flex-row sm:items-center"
               label={bestCta.label}
               total={bestCta.totalText}
               approx={bestCta.approx}

@@ -24,12 +24,15 @@ import type { HubLocale } from "@/data/teamMeta";
 
 // Prefijo canónico (sin acentos, en minúsculas) -> nombre por idioma.
 const TERMS: Record<string, Record<HubLocale, string>> = {
+  // Botas (2026-12-17): el H1 de la ficha salía en español en /it, /fr...
+  "botas de futbol": { es: "Botas de fútbol", en: "Football boots", pt: "Chuteiras", fr: "Chaussures de football", it: "Scarpe da calcio" },
+  "botas de futbol sala": { es: "Botas de fútbol sala", en: "Futsal shoes", pt: "Chuteiras de futsal", fr: "Chaussures de futsal", it: "Scarpe da calcetto" },
   // adidas Chile (2026-10-07): títulos en español de Chile, se conservan los nombres reales.
-  "guantes de arquero": { es: "Guantes de arquero", en: "Goalkeeper gloves", pt: "Luvas de guarda-redes", fr: "Gants de gardien", it: "Guanti da portiere" },
-  "guantes arquero": { es: "Guantes de arquero", en: "Goalkeeper gloves", pt: "Luvas de guarda-redes", fr: "Gants de gardien", it: "Guanti da portiere" },
-  "pelota": { es: "Pelota", en: "Football", pt: "Bola de futebol", fr: "Ballon de football", it: "Pallone da calcio" },
-  "pelota de entrenamiento": { es: "Pelota de entrenamiento", en: "Training football", pt: "Bola de treino", fr: "Ballon d'entraînement", it: "Pallone da allenamento" },
-  "minipelota": { es: "Minipelota", en: "Mini football", pt: "Mini bola", fr: "Mini ballon", it: "Mini pallone" },
+  "guantes de arquero": { es: "Guantes de portero", en: "Goalkeeper gloves", pt: "Luvas de guarda-redes", fr: "Gants de gardien", it: "Guanti da portiere" },
+  "guantes arquero": { es: "Guantes de portero", en: "Goalkeeper gloves", pt: "Luvas de guarda-redes", fr: "Gants de gardien", it: "Guanti da portiere" },
+  "pelota": { es: "Balón", en: "Football", pt: "Bola de futebol", fr: "Ballon de football", it: "Pallone da calcio" },
+  "pelota de entrenamiento": { es: "Balón de entrenamiento", en: "Training football", pt: "Bola de treino", fr: "Ballon d'entraînement", it: "Pallone da allenamento" },
+  "minipelota": { es: "Minibalón", en: "Mini football", pt: "Mini bola", fr: "Mini ballon", it: "Mini pallone" },
   "canilleras": { es: "Canilleras", en: "Shin guards", pt: "Caneleiras", fr: "Protège-tibias", it: "Parastinchi" },
   "shorts": { es: "Shorts", en: "Shorts", pt: "Calção", fr: "Short", it: "Pantaloncini" },
   "shorts cortos": { es: "Shorts cortos", en: "Shorts", pt: "Calção curto", fr: "Short court", it: "Pantaloncini corti" },
@@ -330,6 +333,9 @@ const TERMS: Record<string, Record<HubLocale, string>> = {
 
 // Modificadores que van pegados al final del prefijo.
 const SUFFIXES: Record<string, Record<HubLocale, string>> = {
+  "para bebes": { es: "de bebé", en: "Baby", pt: "de bebê", fr: "bébé", it: "per neonati" },
+  "nino": { es: "infantil", en: "Kids'", pt: "para criança", fr: "enfant", it: "per bambini" },
+  "sin cordones": { es: "sin cordones", en: "laceless", pt: "sem cadarços", fr: "sans lacets", it: "senza lacci" },
   "a capuche": { es: "con capucha", en: "Hooded", pt: "com capuz", fr: "à capuche", it: "con cappuccio" },
   "a rayas": { es: "a rayas", en: "Striped", pt: "às riscas", fr: "à rayures", it: "a righe" },
   "a rayures": { es: "a rayas", en: "Striped", pt: "às riscas", fr: "à rayures", it: "a righe" },

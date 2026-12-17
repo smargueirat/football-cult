@@ -1,3 +1,5 @@
+import { bootProducts } from "@/data/boots";
+import { catalogSeed } from "@/lib/catalogSeed";
 import { Metadata } from "next";
 import { Locale } from "@/lib/i18n/translations";
 import { buildAlternates, isLocale, DEFAULT_LOCALE } from "@/lib/i18n/locales";
@@ -72,7 +74,7 @@ export default async function BotasPage({ params }: { params: Promise<{ locale: 
       <div className="mx-auto w-full max-w-[1800px] px-4 pt-4 sm:px-8 empty:hidden">
         <SeasonalBanner today={todayIso()} />
       </div>
-      <BotasPageClient>
+      <BotasPageClient seed={catalogSeed({ forcedSection: "boots" }, asLocale(locale))} count={bootProducts.length}>
         <DirectDeals deals={todaysDeals(asLocale(locale), ["botas"], "listado")} title={CONV[asLocale(locale)].dealsTitle} surface="listado" />
       </BotasPageClient>
       <GearHubLinks section="botas" locale={asLocale(locale)} />

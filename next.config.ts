@@ -3,14 +3,14 @@ import path from "node:path";
 
 // CSP en modo Report-Only (2026-10-09): no bloquea nada, solo avisa en la
 // consola del navegador de lo que bloquearía. Next mete scripts en línea
-// (hidratación, JSON-LD), GA4 y Skimlinks se cargan tras el consentimiento y
+// (hidratación, JSON-LD), GA4 se carga tras el consentimiento y
 // las fotos vienen de decenas de CDNs de tiendas: activarla a ciegas puede
 // romper la medición o los enlaces de afiliado. Cuando la consola quede limpia
 // unos días, se pasa a "Content-Security-Policy".
 const CSP = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.skimresources.com https://*.skimlinks.com",
-  "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://*.skimresources.com https://*.skimlinks.com",
+  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com",
+  "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com",
   "img-src 'self' data: blob: https:",
   "style-src 'self' 'unsafe-inline'",
   "font-src 'self' data:",

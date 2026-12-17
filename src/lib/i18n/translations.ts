@@ -698,7 +698,7 @@ export const translations: Record<Locale, Translations> = {
       sizeLabel: "Talla",
       bootSizeLabel: "Talla (EU)",
       bootTierLabel: "Nivel / Gama",
-      bootGroundTypeLabel: "Tipo de Tapón",
+      bootGroundTypeLabel: "Tipo de suela",
       colorLabel: "Color",
       colorBlack: "Negro",
       colorWhite: "Blanco",

@@ -3,7 +3,7 @@
 import Link from "@/lib/i18n/LocaleLink";
 import CardGo from "./CardGo";
 import { useEffect, useRef, useState } from "react";
-import { BootProduct } from "@/data/boots";
+import type { BootProduct } from "@/data/boots";
 import { formatOfferMoney, bootOfferTotalInEUR, previousOfferTotal, shippingNotMeasured, localizeShipping } from "@/lib/offerMoney";
 import { rankOffers } from "@/lib/offerOrder";
 import ApproxPrice from "@/components/ApproxPrice";

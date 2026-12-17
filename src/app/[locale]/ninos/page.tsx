@@ -1,3 +1,4 @@
+import { catalogSeed } from "@/lib/catalogSeed";
 import { Metadata } from "next";
 import CategoryCatalogPage from "@/components/CategoryCatalogPage";
 import { buildCategoryMetadata } from "@/lib/categoryMeta";
@@ -13,6 +14,8 @@ export async function generateMetadata({
   return buildCategoryMetadata(locale, 4, "/ninos");
 }
 
-export default function NinosPage() {
-  return <CategoryCatalogPage sectionIndex={4} ageGroup="kids" />;
+export default async function NinosPage({ params }: { params: Promise<{ locale: string }> }) {
+  const raw = (await params).locale;
+  const locale = isLocale(raw) ? raw : DEFAULT_LOCALE;
+  return <CategoryCatalogPage sectionIndex={4} ageGroup="kids" seed={catalogSeed({ forcedAgeGroup: "kids", forcedSection: "jerseys" }, locale)} />;
 }

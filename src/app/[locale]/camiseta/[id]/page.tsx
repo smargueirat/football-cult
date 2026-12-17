@@ -223,7 +223,9 @@ export default async function JerseyDetailPage({
       <JerseyDetailClient
         product={product}
         priceHistory={priceHistory}
-        sameTeamProducts={sameTeamProducts}
+        // Las tarjetas solo miran ofertas en stock: las agotadas eran casi la
+        // mitad del RSC de la ficha (auditoría 2026-12-17).
+        sameTeamProducts={sameTeamProducts.map((p) => ({ ...p, offers: p.offers.filter((o) => o.inStock) }))}
         archiveStats={archiveStatsFor(product.offers.map((o) => o.url))}
         manufacturerCode={productCode(product.offers)}
         canonicalName={jerseyName(product, locale)}

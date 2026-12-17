@@ -283,7 +283,6 @@ export const TEAM_LEAGUE: Record<string, string> = {
   lasvegaslights: "mls",
   minnesotaunited: "mls",
   nashvillesc: "mls",
-  northeastunited: "mls",
   nycfc: "mls",
   nyredbulls: "mls",
   oaklandroots: "mls",

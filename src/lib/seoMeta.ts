@@ -10,7 +10,7 @@ import { findCountry, type CountryCode } from "@/data/countries";
 import type { HubLocale } from "@/data/teamMeta";
 import { brandNames, isClassicKit, isVintageRetro, kitOf, offerShipsTo, typeNames } from "@/lib/productMeta";
 import { formatOfferMoney, offerTotalInEUR, type OfferCurrencyCode } from "@/lib/offerMoney";
-import { countDistinctRetailers } from "@/lib/retailerFamily";
+import { countDistinctRetailers, storeDisplayName } from "@/lib/retailerFamily";
 import { localizeGearModel, localizeGearColour } from "@/lib/gearText";
 import { productCode, productMpn } from "@/lib/offerGtin";
 import { archive, lastChangeDate } from "@/lib/priceArchive";
@@ -611,7 +611,7 @@ export function aggregateOfferLd<T extends MoneyOffer & { url: string }>(
       price: o.price,
       priceCurrency: o.currency,
       availability: o.inStock === false ? "https://schema.org/OutOfStock" : "https://schema.org/InStock",
-      seller: { "@type": "Organization", name: o.store },
+      seller: { "@type": "Organization", name: storeDisplayName(o.store) },
       ...(extra ? extra(o) : {}),
     })),
   };

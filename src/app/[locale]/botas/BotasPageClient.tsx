@@ -2,7 +2,7 @@
 
 import dynamic from "next/dynamic";
 import BackToCatalogLink from "@/components/BackToCatalogLink";
-import { bootProducts } from "@/data/boots";
+import type { CatalogSeed } from "@/components/SearchExplorer";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import type { ReactNode } from "react";
 
@@ -31,7 +31,7 @@ const SearchExplorer = dynamic(() => import("@/components/SearchExplorer"), {
 // las páginas de camisetas por categoría (ver CategoryCatalogPage.tsx) --
 // da buscador, filtros de marca/talla/color/nivel/precio y el "Ver más"
 // paginado gratis, sin mantener una segunda implementación en paralelo.
-export default function BotasPageClient({ children }: { children?: ReactNode }) {
+export default function BotasPageClient({ children, seed, count }: { children?: ReactNode; seed: CatalogSeed; count: number }) {
   const { t } = useLanguage();
 
   return (
@@ -39,11 +39,11 @@ export default function BotasPageClient({ children }: { children?: ReactNode }) 
       <BackToCatalogLink />
       <h1 className="font-vintage text-2xl text-[#1B3B2B] sm:text-3xl">{t.botas.pageTitle}</h1>
       <p className="mt-1 text-sm text-[#675c44]">
-        {t.botas.pageSubtitle.replace("{n}", String(bootProducts.length))}
+        {t.botas.pageSubtitle.replace("{n}", String(count))}
       </p>
       {children}
       <div className="mt-5">
-        <SearchExplorer forcedSection="boots" />
+        <SearchExplorer forcedSection="boots" seed={seed} />
       </div>
     </div>
   );

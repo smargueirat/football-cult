@@ -1,7 +1,7 @@
 "use client";
 
 import BackToCatalogLink from "./BackToCatalogLink";
-import SearchExplorer from "./SearchExplorer";
+import SearchExplorer, { type CatalogSeed } from "./SearchExplorer";
 import type { AgeGroup, CategoryKey, TypeKey } from "@/data/products";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { GUIDE_UI } from "@/lib/guideUi";
@@ -23,6 +23,8 @@ interface Props {
   guideSlug?: "que-es-una-camiseta-retro" | "camisetas-mundial-2026";
   /** Bloque de servidor bajo el título (p. ej. "Mejores ofertas de hoy"). */
   children?: ReactNode;
+  /** catalogSeed() de la página (servidor). */
+  seed: CatalogSeed;
 }
 
 // Página delgada para cada sección de camisetas (clubes, selecciones,
@@ -34,7 +36,7 @@ interface Props {
 // antes de "saltar" a lo correcto. Al forzarlo por prop, el filtro es
 // correcto ya en el primer render, tanto en el server como en el
 // cliente.
-export default function CategoryCatalogPage({ sectionIndex, category, type, ageGroup, guideSlug, children }: Props) {
+export default function CategoryCatalogPage({ sectionIndex, category, type, ageGroup, guideSlug, children, seed }: Props) {
   const { t, locale } = useLanguage();
   const slide = t.heroSlides[sectionIndex];
 
@@ -56,7 +58,7 @@ export default function CategoryCatalogPage({ sectionIndex, category, type, ageG
       )}
       {children}
       <div className="mt-5">
-        <SearchExplorer forcedCategory={category} forcedType={type} forcedAgeGroup={ageGroup} forcedSection="jerseys" />
+        <SearchExplorer forcedCategory={category} forcedType={type} forcedAgeGroup={ageGroup} forcedSection="jerseys" seed={seed} />
       </div>
     </div>
   );
