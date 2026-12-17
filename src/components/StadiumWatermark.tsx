@@ -63,7 +63,7 @@ export default function StadiumWatermark() {
         style={{ transformStyle: "preserve-3d" }}
       >
         <Image
-          src="/images/pitch-ground-level.jpg"
+          src="/images/pitch-ground-level.webp"
           alt=""
           aria-hidden
           fill

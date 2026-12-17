@@ -34,10 +34,10 @@ export default function Header() {
                 Vercel Image Optimization quota by itself (see lib/images.ts
                 for the same fix applied to product photos). */}
             <Image
-              src="/logo-badge.png"
+              src="/logo-badge.webp"
               alt={t.brand}
-              width={160}
-              height={160}
+              width={144}
+              height={144}
               className="h-11 w-11 shrink-0 sm:h-16 sm:w-16 lg:h-[72px] lg:w-[72px]"
               loading="eager"
               unoptimized
