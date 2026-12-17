@@ -51,12 +51,26 @@ function normalize(title: string): string {
 
 /** Versión de una oferta concreta. Sin título no se puede saber, y el
  *  reparto real es ~9 de cada 10 de hincha, así que ese es el supuesto. */
-export function offerVersion(offer: { store: string; title?: string }): JerseyVersion {
+export function offerVersion(offer: { store: string; title?: string; version?: JerseyVersion }): JerseyVersion {
+  if (offer.version) return offer.version;
   const title = normalize(offer.title ?? "");
   if (!title) return "fan";
   if (PLAYER_STRONG.test(title)) return "player";
   if (!MARKETPLACES.has(offer.store) && PLAYER_BRAND_LINE.test(title)) return "player";
   return "fan";
+}
+
+/** Mismo código de fabricante que una oferta cuyo título ya dice "jugador":
+ *  es la misma prenda. adidas Portugal no escribe "Authentic" en el título y
+ *  su Authentic salía como de hincha junto a la de adidas España (11 fichas
+ *  al 2026-12-17). Solo servidor: el mapa de códigos pesa 3 MB. */
+export function withMpnVersions<O extends { url: string; store: string; title?: string }>(
+  offers: O[],
+  mpn: (url: string) => string | undefined,
+): (O & { version?: JerseyVersion })[] {
+  const player = new Set(offers.filter((o) => offerVersion(o) === "player").map((o) => mpn(o.url)));
+  player.delete(undefined);
+  return offers.map((o) => (player.has(mpn(o.url)) && offerVersion(o) === "fan" ? { ...o, version: "player" as const } : o));
 }
 
 // MANGA LARGA vs CORTA: el segundo atributo que colisionaba igual que
