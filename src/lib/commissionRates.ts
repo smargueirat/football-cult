@@ -151,6 +151,7 @@ const RATES: Record<string, number> = {
   ShopTimao: 0.05,
 
   Amazon: 0.03,
+  "Amazon US": 0.03,
 
   // Nike CL/AR y Puma AR: programas de Soicos (cuenta aprobada 2026-08-27,
   // aid 56058, pid 14271/14661/14084; patrón de enlace en

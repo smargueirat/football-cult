@@ -71,7 +71,7 @@ const noShipData = new Set<string>();
 for (const f of ["products", "boots", "apparel", "gloves", "balls", "training"]) {
   const src = readFileSync(new URL(`../src/data/${f}.ts`, import.meta.url), "utf8");
   for (const m of src.matchAll(/"?store"?: ?"([^"]+)"/g))
-    if (!m[1].startsWith("eBay") && m[1] !== "Amazon" && !(m[1] in SHIPPING_KNOWN_FOR)) noShipData.add(m[1]);
+    if (!m[1].startsWith("eBay") && !m[1].startsWith("Amazon") && !(m[1] in SHIPPING_KNOWN_FOR)) noShipData.add(m[1]);
 }
 assert.deepStrictEqual([...noShipData], [], `tiendas sin SHIPPING_KNOWN_FOR: ${[...noShipData].join(", ")}`);
 

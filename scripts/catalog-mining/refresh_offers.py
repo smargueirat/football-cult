@@ -478,12 +478,12 @@ def main(argv):
             put(i, m, new, st)
         print(f"{store:16} {json.dumps(st, ensure_ascii=False)}")
 
-    if "Amazon" in by_store:
-        st = dict(ofertas=len(by_store["Amazon"]), caducadas=0, reactivadas=0, por_caducar=0)
-        stats["Amazon"] = st
+    for amz in [s for s in by_store if s in ("Amazon", "Amazon US")]:
+        st = dict(ofertas=len(by_store[amz]), caducadas=0, reactivadas=0, por_caducar=0)
+        stats[amz] = st
         soon = []
         today = datetime.date.fromisoformat(TODAY)
-        for i in by_store["Amazon"]:
+        for i in by_store[amz]:
             m = LINE_RE.match(lines[i])
             seen.setdefault(m["url"], TODAY)
             age = (today - datetime.date.fromisoformat(seen[m["url"]])).days
@@ -498,7 +498,7 @@ def main(argv):
             elif m["stock"] == "true" and age > AMAZON_MAX_DAYS - 3:
                 soon.append(m["url"])
         st["por_caducar"] = len(soon)
-        print(f"{'Amazon':16} {json.dumps(st, ensure_ascii=False)}")
+        print(f"{amz:16} {json.dumps(st, ensure_ascii=False)}")
         if soon:
             print(f"AVISO amazon: {len(soon)} ofertas sin verificar caducan en <=3 dias "
                   f"(comprobar precio y: python3 scripts/catalog-mining/refresh_offers.py --apply --no-net --only Amazon --verified <url>; abrir cada enlace antes: --verified no lee precios):")

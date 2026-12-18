@@ -44,6 +44,7 @@ const MARKETPLACES = new Set([
   "eBay DE",
   "eBay US",
   "Amazon",
+  "Amazon US",
   "FansJerseyHub",
 ]);
 

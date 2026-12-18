@@ -626,6 +626,9 @@ export const storeShipping: Record<string, CountryCode[] | "all"> = {
   "Classic Football Shirts": ["GB"],
   // Amazon: una sola clave para .es/.de/.it/.fr/.co.uk; se limita a esos países.
   Amazon: ["ES", "DE", "IT", "FR", "GB"],
+  // amazon.com va aparte (como eBay US): si compartiera clave, sus ofertas en USD
+  // saldrían en Europa y las europeas en EE.UU.
+  "Amazon US": ["US"],
   // eBay (eBay, eBay ES/IT/GB) queda SIN entrada a propósito: cada vendedor
   // decide, el envío real se pide en vivo (/api/ebay-shipping) y sin dato se
   // muestra "envío a verificar". No se pone "all" porque shoppingFeed.ts trata
