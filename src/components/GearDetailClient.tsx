@@ -180,7 +180,7 @@ export default function GearDetailClient({
             <p className="text-xs text-[#675c44]">
               {formatOfferMoney(rowPrice, offer.currency, locale)}
               {shippingUnknown(offer, countryCode)
-                ? ` · ${t.detail.shipping}: ${t.compare.shippingToCheck}`
+                ? ` · ${t.botas.shippingCalculatedAtStore}`
                 : offer.shipping > 0
                   ? ` + ${formatOfferMoney(offer.shipping, offer.currency, locale)} ${t.botas.shippingCost}`
                   : ` · ${t.botas.freeShipping}`}

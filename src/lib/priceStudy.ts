@@ -1,6 +1,6 @@
 import { mpnFor } from "@/lib/offerGtin";
 import { isComparableStore } from "@/lib/officialStores";
-import { products } from "@/data/products";
+import { productsResolved } from "@/lib/offerGtin";
 import { offerVersion, type JerseyVersion } from "@/lib/jerseyVersion";
 
 import { bestPerRetailer, countDistinctRetailers, getRetailerFamily, getRetailerLabel } from "@/lib/retailerFamily";
@@ -91,7 +91,7 @@ export function priceStudy(): PriceStudy {
   const wins = new Map<string, number>();
   const labelOf = new Map<string, string>();
 
-  for (const p of products) {
+  for (const p of productsResolved()) {
     if (p.typeKey === "retro") continue;
     if (!CURRENT_SEASONS.includes(p.season)) continue;
     const eligible = p.offers.filter((o) => o.currency === "EUR" && isComparableStore(o.store));

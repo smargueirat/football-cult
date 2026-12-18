@@ -1,7 +1,6 @@
 import { createHash } from "node:crypto";
 import {
   getAgeGroup,
-  products,
   seasonSortValue,
   shipsToCountry,
   teamCategory,
@@ -11,8 +10,7 @@ import {
   type CountryCode,
 } from "@/data/products";
 import { bootProducts } from "@/data/boots";
-import { withMpnVersions } from "@/lib/jerseyVersionResolve";
-import { mpnFor } from "@/lib/offerGtin";
+import { productsResolved } from "@/lib/offerGtin";
 import { isClassicKit, kitOf, shipsAnywhere } from "@/lib/productMeta";
 import { bootLinesOf, isKidsBoot } from "@/lib/bootLines";
 import { bootMatchesGroundType } from "@/lib/bootGroundType";
@@ -35,7 +33,7 @@ let data: { jerseys: CatalogJersey[]; boots: CatalogBoot[] } | null = null;
 /** Catálogo con color (por foto) y gama ya resueltos: el navegador no carga esos mapas. */
 export function catalogData() {
   data ??= {
-    jerseys: products.map((p) => ({ ...withMpnVersions(p, mpnFor), colorKey: productColorKey(p) })),
+    jerseys: productsResolved().map((p) => ({ ...p, colorKey: productColorKey(p) })),
     boots: bootProducts.map((b) => ({ ...b, colorKey: bootColorKey(b.id), tier: bootTierInfo(b.id)?.tier ?? null })),
   };
   return data;

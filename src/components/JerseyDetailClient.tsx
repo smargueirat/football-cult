@@ -480,7 +480,8 @@ export default function JerseyDetailClient({
         .filter((g) => g.offers.length > 0)
     : [];
 
-  function renderOfferCard(offer: Offer, idx: number) {
+  // versionChip: filas fuera de un bloque con título de versión ("no disponible en...").
+  function renderOfferCard(offer: Offer, idx: number, versionChip = false) {
     const ships = shipsHere(offer);
     const match = offer.inStock && ships && matchesSize(offer);
     const isBest = offer === bestOffer && match;
@@ -512,6 +513,7 @@ export default function JerseyDetailClient({
         tags={
           <>
             <NoCommissionTag store={offer.store} />
+            {versionChip && <RowBadge tone={offerVersion(offer) === "player" ? "official" : "plain"}>{versionName(offerVersion(offer))}</RowBadge>}
             {/* Vintage: de época (segunda mano) / reedición; la réplica ya lleva su chapa. */}
             {vintage && offerEra(offer) !== "replica" && (
               <RowBadge tone="plain">{offerEra(offer) === "original" ? CONV[locale].eraOriginal : CONV[locale].eraReissue}</RowBadge>
@@ -907,14 +909,14 @@ export default function JerseyDetailClient({
                           </section>
                         ));
                       })()
-                    : buyableOffers.map(renderOfferCard)}
+                    : buyableOffers.map((o, i) => renderOfferCard(o, i))}
                   {elsewhereOffers.length > 0 && (
                     <details className="rounded-2xl border border-[#C9A24B]/25 bg-white/40 p-3">
                       <summary className="cursor-pointer text-xs font-semibold uppercase tracking-wide text-[#675c44]">
                         {t.detail.notAvailableInCountry.replace("{country}", country.name[locale])} ({elsewhereOffers.length})
                       </summary>
                       <div className="mt-3 flex flex-col gap-3">
-                        {elsewhereOffers.map((o, i) => renderOfferCard(o, buyableOffers.length + i))}
+                        {elsewhereOffers.map((o, i) => renderOfferCard(o, buyableOffers.length + i, showVersion))}
                       </div>
                     </details>
                   )}

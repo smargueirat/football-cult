@@ -1,4 +1,5 @@
-import { products, type Product } from "@/data/products";
+import type { Product } from "@/data/products";
+import { productsResolved } from "@/lib/offerGtin";
 import type { HubLocale } from "@/data/teamMeta";
 import { ADULT_SIZES, kitOf, offerShipsTo, seasonSortValue, teamCategory, teamNames } from "@/lib/productMeta";
 import { offerSleeve, offerVersion } from "@/lib/jerseyVersion";
@@ -64,7 +65,7 @@ export interface WcRow {
 export function worldCupRows(locale: HubLocale): { rows: WcRow[]; teams: number } {
   const country = MARKET[locale];
   const rows: WcRow[] = [];
-  for (const p of products) {
+  for (const p of productsResolved()) {
     if (teamCategory[p.teamKey] !== "national" || p.season !== "2026" || p.typeKey === "retro" || !isAdult(p)) continue;
     const kit = kitOf(p);
     if (!kit || !(MAIN_KITS as readonly string[]).includes(kit)) continue;
@@ -104,7 +105,7 @@ export interface FanPlayerRow {
 export function fanVsPlayer(): { rows: FanPlayerRow[]; n: number; ratio: number; diff: number; examples: { product: Product; fan: number; player: number }[] } {
   const byBrand = new Map<string, { r: number[]; d: number[] }>();
   const all: { product: Product; fan: number; player: number }[] = [];
-  for (const p of products) {
+  for (const p of productsResolved()) {
     if (p.typeKey === "retro" || seasonSortValue(p.season) < 2025) continue;
     const os = p.offers.filter((o) => o.currency === "EUR" && o.price > 0 && isComparableStore(o.store) && offerSleeve(o) === "short");
     const fan = os.filter((o) => offerVersion(o) === "fan").map((o) => o.price);
@@ -151,7 +152,7 @@ export interface SeasonPair {
 export function seasonGap(locale: HubLocale): { pairs: SeasonPair[]; median: number; p25: number; p75: number } {
   const country = MARKET[locale];
   const groups = new Map<string, { p: Product; price: number }[]>();
-  for (const p of products) {
+  for (const p of productsResolved()) {
     const kit = kitOf(p);
     if (p.typeKey === "retro" || !isAdult(p) || !kit || !(MAIN_KITS as readonly string[]).includes(kit)) continue;
     const best = cheapest(comparable(p, country));
@@ -200,7 +201,7 @@ export interface DropStats {
  *  tienda cambió de precio a la vez (cambio de feed, no rebaja). */
 export function jerseyDropStats(): DropStats {
   const a = archive();
-  const offers = products.flatMap((p) => p.offers).filter((o) => isComparableStore(o.store));
+  const offers = productsResolved().flatMap((p) => p.offers).filter((o) => isComparableStore(o.store));
   const mass = massDropDays(offers, a);
   const drops: number[] = [];
   const byStore = new Map<string, { store: string; offers: number; withDrop: number }>();

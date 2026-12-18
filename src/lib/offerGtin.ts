@@ -1,5 +1,7 @@
 import gtins from "@/data/offerGtins.json";
 import mpns from "@/data/offerMpns.json";
+import { products, type Product } from "@/data/products";
+import { withMpnVersions } from "@/lib/jerseyVersionResolve";
 
 // EAN/GTIN real de cada oferta, indexado por su URL.
 //
@@ -51,6 +53,17 @@ const MPN = mpns as Record<string, string>;
 /** Código del fabricante de esa oferta ("KC3993"), o undefined. */
 export function mpnFor(url: string): string | undefined {
   return MPN[url];
+}
+
+let resolved: Product[] | undefined;
+/**
+ * El catálogo con la versión jugador/aficionado completa (también el paso por
+ * código de fabricante). Solo servidor: lo usan la ficha, las tarjetas del
+ * listado, la guía y el estudio de precios. `products` a secas trae solo el
+ * paso por precio porque llega al navegador (jerseyVersionResolve.ts).
+ */
+export function productsResolved(): Product[] {
+  return (resolved ??= products.map((p) => withMpnVersions(p, mpnFor)));
 }
 
 /**

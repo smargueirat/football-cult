@@ -1,9 +1,11 @@
-// Versión jugador / aficionado de cada oferta. El precio se resuelve UNA vez
-// para todo el catálogo (products.ts lo aplica al exportar), así la tarjeta,
-// la ficha, la guía, el estudio de precios y las alertas dicen lo mismo. El
-// código de fabricante (paso 3) va aparte, solo en el servidor (ficha y datos
-// del listado): su mapa pesa 3,3 MB y products.ts llega al navegador en
-// favoritos/comparar.
+// Versión jugador / aficionado de cada oferta. El precio (pasos 1-2) se
+// resuelve UNA vez para todo el catálogo: products.ts lo aplica al exportar.
+// El código de fabricante (paso 3) necesita un mapa de 3,3 MB y products.ts
+// llega al navegador (favoritos, comparar, vistos), así que va aparte y solo
+// en el servidor: productsResolved() en offerGtin.ts (tarjetas del listado,
+// guía, estudio de precios) y la ficha. Las tarjetas de favoritos/vistos y el
+// aviso de Telegram ven solo el paso por precio (medido 12-18: 5 ofertas de
+// diferencia, todas adidas Portugal).
 //
 // Regla del dueño (2026-12-18): "si no se sabe, aficionado, salvo que el
 // precio diga otra cosa". En orden:
@@ -55,7 +57,8 @@ export function resolveVersions<T extends P>(list: T[]): T[] {
     for (const o of p.offers)
       if (priceComparable(p, o) && offerVersion(o) === "fan") {
         const k = `${p.brand ?? "?"}|${o.currency}`;
-        fanPrices.set(k, [...(fanPrices.get(k) ?? []), o.price]);
+        if (!fanPrices.has(k)) fanPrices.set(k, []);
+        fanPrices.get(k)!.push(o.price);
       }
   const limit = new Map([...fanPrices].filter(([, xs]) => xs.length >= MIN_SAMPLE).map(([k, xs]) => [k, PRICE_FACTOR * p90(xs)]));
 
