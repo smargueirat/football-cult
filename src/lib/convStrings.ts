@@ -20,6 +20,9 @@ export const CONV: Record<
     /** Chapas de oferta en fichas vintage (<= 2006). */
     eraOriginal: string;
     eraReissue: string;
+    /** Ficha: qué es cada versión (jugador / aficionado), 2026-12-18. */
+    versionHelpTitle: string;
+    versionHelp: string;
     /** Primer círculo de la fila de secciones del home. */
     seasonTile: string;
     seasonNew: string;
@@ -48,6 +51,8 @@ export const CONV: Record<
     officialAlt: "Oficial: {price} en {store}",
     eraOriginal: "De época (segunda mano)",
     eraReissue: "Reedición",
+    versionHelpTitle: "¿Versión jugador o aficionado?",
+    versionHelp: "Aficionado: la que se vende para la grada (adidas y Puma la llaman Replica o Fan, Nike Stadium), con corte normal y tejido estándar. Jugador: la que se usa en el campo (adidas y Puma Authentic, Nike Match o Aero-Fit, Kappa Kombat Pro), con corte ajustado y tejido más técnico; suele costar entre 30 y 60 € más. Son prendas distintas, así que comparamos cada una por separado. Lo sacamos del nombre que pone cada tienda; si no lo dice, la contamos como de aficionado, salvo que su precio sea claramente el de la de jugador.",
     seasonTile: "Temporada 2026/27",
     seasonNew: "Nuevas",
     before: "Antes {price}",
@@ -74,6 +79,8 @@ export const CONV: Record<
     officialAlt: "Official: {price} at {store}",
     eraOriginal: "Vintage (second-hand)",
     eraReissue: "Reissue",
+    versionHelpTitle: "Player or fan version?",
+    versionHelp: "Fan: the one sold for the stands (adidas and Puma call it Replica or Fan, Nike Stadium), with a regular fit and standard fabric. Player: the one worn on the pitch (adidas and Puma Authentic, Nike Match or Aero-Fit, Kappa Kombat Pro), with a slim fit and more technical fabric; it usually costs €30-60 more. They are different shirts, so we compare each one separately. We take it from the name each store uses; if it does not say, we count it as the fan version unless its price is clearly that of the player one.",
     seasonTile: "2026/27 season",
     seasonNew: "New",
     before: "Was {price}",
@@ -100,6 +107,8 @@ export const CONV: Record<
     officialAlt: "Oficial: {price} na {store}",
     eraOriginal: "Da época (usada)",
     eraReissue: "Reedição",
+    versionHelpTitle: "Versão jogador ou adepto?",
+    versionHelp: "Adepto: a que se vende para a bancada (a adidas e a Puma chamam-lhe Replica ou Fan, a Nike Stadium), com corte normal e tecido padrão. Jogador: a que se usa em campo (adidas e Puma Authentic, Nike Match ou Aero-Fit, Kappa Kombat Pro), com corte justo e tecido mais técnico; costuma custar entre 30 e 60 € mais. São peças diferentes, por isso comparamos cada uma em separado. Tiramos isto do nome que cada loja usa; se não o diz, contamo-la como de adepto, a não ser que o preço seja claramente o da de jogador.",
     seasonTile: "Temporada 2026/27",
     seasonNew: "Novas",
     before: "Antes {price}",
@@ -126,6 +135,8 @@ export const CONV: Record<
     officialAlt: "Officiel : {price} chez {store}",
     eraOriginal: "D'époque (occasion)",
     eraReissue: "Réédition",
+    versionHelpTitle: "Version joueur ou supporter ?",
+    versionHelp: "Supporter : celle vendue pour les tribunes (adidas et Puma l'appellent Replica ou Fan, Nike Stadium), coupe normale et tissu standard. Joueur : celle portée sur le terrain (adidas et Puma Authentic, Nike Match ou Aero-Fit, Kappa Kombat Pro), coupe ajustée et tissu plus technique ; elle coûte en général 30 à 60 € de plus. Ce sont deux maillots différents, donc nous comparons chacun séparément. Nous le tirons du nom donné par chaque boutique ; s'il ne le dit pas, nous la comptons comme version supporter, sauf si son prix est clairement celui de la version joueur.",
     seasonTile: "Saison 2026/27",
     seasonNew: "Nouveaux",
     before: "Avant {price}",
@@ -152,6 +163,8 @@ export const CONV: Record<
     officialAlt: "Ufficiale: {price} su {store}",
     eraOriginal: "D'epoca (usata)",
     eraReissue: "Riedizione",
+    versionHelpTitle: "Versione giocatore o tifoso?",
+    versionHelp: "Tifoso: quella venduta per gli spalti (adidas e Puma la chiamano Replica o Fan, Nike Stadium), con vestibilità normale e tessuto standard. Giocatore: quella usata in campo (adidas e Puma Authentic, Nike Match o Aero-Fit, Kappa Kombat Pro), con vestibilità aderente e tessuto più tecnico; di solito costa tra 30 e 60 € in più. Sono maglie diverse, quindi le confrontiamo separatamente. Lo ricaviamo dal nome usato da ogni negozio; se non lo dice, la contiamo come versione tifoso, a meno che il prezzo non sia chiaramente quello della versione giocatore.",
     seasonTile: "Stagione 2026/27",
     seasonNew: "Nuove",
     before: "Prima {price}",

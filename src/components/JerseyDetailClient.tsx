@@ -25,7 +25,7 @@ import { useSearchFilter } from "@/lib/search/SearchFilterContext";
 import ApproxPrice from "./ApproxPrice";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { translateTitleVocabulary } from "@/lib/i18n/titleGlossary";
-import { offerEra, offerVersion, splitByVersion, variantKey } from "@/lib/jerseyVersion";
+import { offerEra, offerVersion, splitByVersion, variantKey, versionApplies, type JerseyVersion } from "@/lib/jerseyVersion";
 import { isComparableStore, isMarketplace, isReplica, photoOrder, pickOfficial } from "@/lib/officialStores";
 import { useCountry } from "@/lib/country/CountryContext";
 import { useCompare } from "@/lib/compare/CompareContext";
@@ -241,6 +241,10 @@ export default function JerseyDetailClient({
   // se calculan SOLO dentro de una de las dos. Se toma la que tiene más
   // tiendas; a igualdad, la de hincha, que es la que busca la mayoría.
   const versions = splitByVersion(sortedOffers as { store: string; title?: string }[]);
+  // Cada oferta dice qué versión es donde la distinción existe (pedido del
+  // dueño 2026-12-18: "que se sepa cuál es cada una").
+  const showVersion = versionApplies(product) || versions.mixed;
+  const versionName = (v: JerseyVersion) => (v === "player" ? t.detail.versionPlayer : t.detail.versionFan);
   const vintage = isVintageRetro(product);
   // El grupo principal se elige por la clave de variante completa
   // (versión + manga): son los que de verdad son la misma prenda.
@@ -417,11 +421,12 @@ export default function JerseyDetailClient({
           // Sin talla elegida, si a la oferta le quedan pocas tallas se dice
           // cuáles: el clic no debe llegar a una tienda sin la tuya (auditoría
           // 12-17: 24 % de las fichas con 3+ tiendas).
-          storeLabel: selectedSize
-            ? `${storeDisplayName(ctaOffer.store)} · ${selectedSize}`
-            : ctaOffer.sizes.length > 0 && ctaOffer.sizes.length <= 3
-              ? `${storeDisplayName(ctaOffer.store)} · ${CONV[locale].onlySizes.replace("{sizes}", ctaOffer.sizes.join(", "))}`
-              : storeDisplayName(ctaOffer.store),
+          storeLabel:
+            (selectedSize
+              ? `${storeDisplayName(ctaOffer.store)} · ${selectedSize}`
+              : ctaOffer.sizes.length > 0 && ctaOffer.sizes.length <= 3
+                ? `${storeDisplayName(ctaOffer.store)} · ${CONV[locale].onlySizes.replace("{sizes}", ctaOffer.sizes.join(", "))}`
+                : storeDisplayName(ctaOffer.store)) + (versions.mixed ? ` · ${versionName(offerVersion(ctaOffer))}` : ""),
           badge: isReplica(ctaOffer.store) ? t.detail.replicaBadge : undefined,
           goLabel: CONV[locale].goStore.replace("{store}", storeDisplayName(ctaOffer.store)),
           proof: proofLine(storesLabel, archiveStats[ctaOffer.url], ctaOffer.price, CONV[locale].lowestInDays),
@@ -470,10 +475,22 @@ export default function JerseyDetailClient({
       })()
     : undefined;
 
+  // La otra versión tiene su propio "mejor precio": son prendas distintas y
+  // no se compara una con la otra.
+  const otherVersionBest = versions.mixed && bestOffer
+    ? buyableOffers.find((o) => matchesSize(o) && offerVersion(o) !== offerVersion(bestOffer))
+    : undefined;
+  const versionGroups: { version: JerseyVersion; offers: Offer[] }[] = versions.mixed && bestOffer
+    ? [offerVersion(bestOffer), offerVersion(bestOffer) === "fan" ? "player" : "fan"].map((v) => ({
+        version: v as JerseyVersion,
+        offers: buyableOffers.filter((o) => offerVersion(o) === v),
+      }))
+    : [];
+
   function renderOfferCard(offer: Offer, idx: number) {
     const ships = shipsHere(offer);
     const match = offer.inStock && ships && matchesSize(offer);
-    const isBest = offer === bestOffer && match;
+    const isBest = (offer === bestOffer || offer === otherVersionBest) && match;
     const isBestOfficial = offer === bestOfficial;
     // Cuando eBay devolvió un costo real de envío (+ impuestos
     // si aplica) en la misma moneda que el precio del
@@ -519,7 +536,7 @@ export default function JerseyDetailClient({
                     tenga las dos: si no se ve, el usuario cree
                     que la de jugador a 150 EUR y la de hincha a
                     90 EUR son la misma prenda. */}
-                {versions.mixed && (
+                {showVersion && (
                   <span
                     className={`rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide ${
                       offerVersion(offer) === "player"
@@ -1009,7 +1026,27 @@ export default function JerseyDetailClient({
                   {sortedOffers.filter((offer) => offer.inStock).length === 0 && (
                     <p className="text-sm text-[#8a8a84]">{t.detail.allSoldOut}</p>
                   )}
-                  {buyableOffers.map(renderOfferCard)}
+                  {showVersion && (
+                    <details className="rounded-2xl border border-[#C9A24B]/25 bg-white/40 p-3 text-xs text-[#5b5442]">
+                      <summary className="cursor-pointer font-semibold text-[#1B3B2B]">{CONV[locale].versionHelpTitle}</summary>
+                      <p className="mt-2 leading-relaxed">{CONV[locale].versionHelp}</p>
+                    </details>
+                  )}
+                  {versionGroups.length
+                    ? (() => {
+                        let i = 0;
+                        return versionGroups.map((g) =>
+                          g.offers.length ? (
+                            <section key={g.version} className="flex flex-col gap-3">
+                              <h2 className="font-card-title mt-2 text-sm uppercase tracking-wide text-[#1B3B2B]">
+                                {versionName(g.version)} · {retailerCountText(g.offers, t.product)}
+                              </h2>
+                              {g.offers.map((o) => renderOfferCard(o, i++))}
+                            </section>
+                          ) : null,
+                        );
+                      })()
+                    : buyableOffers.map(renderOfferCard)}
                   {elsewhereOffers.length > 0 && (
                     <details className="rounded-2xl border border-[#C9A24B]/25 bg-white/40 p-3">
                       <summary className="cursor-pointer text-xs font-semibold uppercase tracking-wide text-[#675c44]">

@@ -1,5 +1,6 @@
 import { Locale } from "@/lib/i18n/translations";
 import { resolveProductId } from "@/data/productAliases";
+import { resolveVersions } from "@/lib/jerseyVersionResolve";
 import type { CountryCode, Country } from "@/data/countries";
 // Las implementaciones reales viven en src/lib/offerMoney.ts (ver el
 // comentario largo donde antes estaban definidas) -- import+re-export acá
@@ -605,6 +606,9 @@ export interface Offer {
   // Nombre real del producto tal como aparece en la página de esa tienda
   // (nunca inventado). Ausente = todavía no se cargó.
   title?: string;
+  // Solo lo pone resolveVersions (src/lib/jerseyVersionResolve.ts) cuando el
+  // título no lo dice y el precio o el código de fabricante sí.
+  version?: "player" | "fan";
 }
 
 export interface Product {
@@ -94381,7 +94385,9 @@ const productsData = [
 // ("union type too complex") que TypeScript tira al chequear un literal
 // de +1000 objetos directamente contra `Product[]`. El cast acá, sobre
 // la constante ya construida, es mucho más barato para el compilador.
-export const products: Product[] = productsData as Product[];
+// resolveVersions: versión jugador/aficionado de cada oferta, una sola vez para
+// todo el sitio (ver src/lib/jerseyVersionResolve.ts).
+export const products: Product[] = resolveVersions(productsData as Product[]);
 
 // "2025/26" -> 2025, "2026" -> 2026. Sirve para poder ordenar temporadas
 // cronológicamente sin importar el formato con el que se cargó cada una,

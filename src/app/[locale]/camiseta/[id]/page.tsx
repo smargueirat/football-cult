@@ -8,8 +8,7 @@ import priceHistoryData from "@/data/priceHistory.json";
 import { archiveStatsFor } from "@/lib/priceArchive";
 import { jerseyAlternatives } from "@/lib/directDeals";
 import { buildAlternates, isLocale, DEFAULT_LOCALE } from "@/lib/i18n/locales";
-import { mpnFor, productCode, productGtin, singleSizeGtin } from "@/lib/offerGtin";
-import { withMpnVersions } from "@/lib/jerseyVersion";
+import { productCode, productGtin, singleSizeGtin } from "@/lib/offerGtin";
 import type { HubLocale } from "@/data/teamMeta";
 import { offerTotalInEUR } from "@/lib/offerMoney";
 import { OG_LOCALE, SITE_URL, aggregateOfferLd, itemPageLd, jerseyBrand, jerseyDescription, jerseyName, jerseyTitle, ldImage, ogImages } from "@/lib/seoMeta";
@@ -222,7 +221,7 @@ export default async function JerseyDetailPage({
       />
       <DetailCrumbs locale={locale} trail={jerseyTrail(product, locale)} current={`/camiseta/${product.id}`} />
       <JerseyDetailClient
-        product={{ ...product, offers: withMpnVersions(product.offers, mpnFor) }}
+        product={product}
         priceHistory={priceHistory}
         // Las tarjetas solo miran ofertas en stock: las agotadas eran casi la
         // mitad del RSC de la ficha (auditoría 2026-12-17).

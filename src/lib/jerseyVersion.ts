@@ -18,8 +18,10 @@
 export type JerseyVersion = "player" | "fan";
 
 // Inequívocas: si aparecen, es versión jugador en cualquier tienda.
+// "Aero-Fit" es el tejido de jugador de Nike desde 2026 (16 títulos, todos
+// de jugador, también en eBay) y "Kombat Pro" la de Kappa (2026-12-18).
 const PLAYER_STRONG =
-  /\b(player\s*issue|player\s*version|versi[oó]n\s*jugador|vers[aã]o\s*jogador|heat[\s.\-]*rdy|dri[\s.\-]*fit[\s.\-]*adv|on[\s.\-]*field|match\s*version)\b/;
+  /\b(player\s*issue|player\s*version|versi[oó]n\s*jugador|vers[aã]o\s*jogador|heat[\s.\-]*rdy|dri[\s.\-]*fit[\s.\-]*adv|aero[\s.\-]*fit|kombat\s*pro|on[\s.\-]*field|match\s*version)\b/;
 
 // "Authentic" es el nombre comercial de la gama de jugador de adidas y
 // Puma, PERO en un marketplace suele querer decir "no es una imitación":
@@ -28,7 +30,10 @@ const PLAYER_STRONG =
 // ofertas, así que solo cuenta fuera de los marketplaces.
 // "Jugador" suelto: así titulan las tiendas argentinas ("Titular Jugador",
 // Newsport, 2026-12-15); en marketplaces no cuenta, igual que Authentic.
-const PLAYER_BRAND_LINE = /\b(authentic|authentique|aut[eé]ntic[ao]|jugador)\b/;
+// "Match" (2026-12-18): la gama de jugador de Nike ("Dri-FIT ADV Match",
+// "Aero-Fit Match"); 11 títulos de tiendas, todos de jugador. Nunca
+// "Pre-Match", que es la camiseta de calentamiento (60 títulos).
+const PLAYER_BRAND_LINE = /\b(authentic|authentique|aut[eé]ntic[ao]|jugador|(?<!pre[\s.\-]?)match)\b/;
 
 const MARKETPLACES = new Set([
   "eBay",
@@ -58,23 +63,6 @@ export function offerVersion(offer: { store: string; title?: string; version?: J
   if (PLAYER_STRONG.test(title)) return "player";
   if (!MARKETPLACES.has(offer.store) && PLAYER_BRAND_LINE.test(title)) return "player";
   return "fan";
-}
-
-/** Mismo código de fabricante Y precio parecido (±15 %, misma moneda) que una
- *  oferta cuyo título ya dice "jugador": es la misma prenda. adidas Portugal no
- *  escribe "Authentic" y su Authentic salía como de hincha al mismo precio que
- *  la de adidas España (7 fichas al 2026-12-17). Sin el precio no alcanza: hay
- *  tiendas con el código de la Authentic al precio de la de hincha (Forum Sport
- *  México 98,99 frente a 149,95) y no se sabe cuál de los dos datos está mal.
- *  Solo servidor: el mapa de códigos pesa 3 MB. */
-export function withMpnVersions<O extends { url: string; store: string; title?: string; price: number; currency: string }>(
-  offers: O[],
-  mpn: (url: string) => string | undefined,
-): (O & { version?: JerseyVersion })[] {
-  const players = offers.filter((o) => offerVersion(o) === "player" && mpn(o.url));
-  const samePlayer = (o: O) =>
-    players.some((p) => mpn(p.url) === mpn(o.url) && p.currency === o.currency && Math.max(p.price, o.price) <= 1.15 * Math.min(p.price, o.price));
-  return offers.map((o) => (offerVersion(o) === "fan" && mpn(o.url) && samePlayer(o) ? { ...o, version: "player" as const } : o));
 }
 
 // MANGA LARGA vs CORTA: el segundo atributo que colisionaba igual que
@@ -140,4 +128,13 @@ export function splitByVersion<T extends { store: string; title?: string }>(
   const player: T[] = [];
   for (const o of offers) (offerVersion(o) === "player" ? player : fan).push(o);
   return { fan, player, mixed: fan.length > 0 && player.length > 0 };
+}
+
+/** ¿Tiene sentido hablar de versión jugador/aficionado en esta ficha? Solo en
+ *  equipaciones de partido (titular, suplente, tercera) modernas y de adulto:
+ *  en una de 1994 de segunda mano, de niño, de portero o de entrenamiento la
+ *  etiqueta afirmaría algo que no sabemos. */
+export function versionApplies(p: { id: string; season: string; typeKey: string; ageGroup?: string }): boolean {
+  const kit = p.typeKey === "retro" ? /-(home|away|third)(?:-|$)/.exec(p.id)?.[1] : p.typeKey;
+  return parseInt(p.season, 10) > 2006 && (kit === "home" || kit === "away" || kit === "third") && p.ageGroup !== "kids";
 }
