@@ -12,6 +12,14 @@ change between mining runs.
 """
 
 MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
+    "itm/286223859552",  # 2026-12-18 otra marca/prenda en italia-away-kids
+    "itm/334764991947",  # 2026-12-18 otra marca/prenda en italia-home-kids
+    "itm/117051112402",  # 2026-12-18 otra marca/prenda en liverpool-away-kids
+    "itm/900111063915",  # 2026-12-18 otra marca/prenda en ucrania-away-2026
+    "itm/389826440601",  # 2026-12-18 otra marca/prenda en manutd-training-202526
+    "itm/820355755968",  # 2026-12-18 otra marca/prenda en espana-training-202526
+    "itm/389802054401",  # 2026-12-18 otra marca/prenda en manutd-prematch-202526
+    "p=46419117966&",  # 2026-12-18 otra marca/prenda en italia-training-2026
     # 2026-12-15: Foot-Store ES/FR titulan "Segunda Equipación FC Barcelona 2026/27"
     # a la camiseta de ENTRENAMIENTO Kobe/Strike morada (IQ1304-505, confirmado
     # por foto y por Futbolmania); caía en barcelona-away-202627 a 47 EUR.
