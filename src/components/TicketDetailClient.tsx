@@ -9,15 +9,14 @@ import { trackOfferClick } from "@/lib/analytics";
 import { goHref } from "@/lib/go";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { useFavorites } from "@/lib/favorites/FavoritesContext";
-import { useCompare } from "@/lib/compare/CompareContext";
 import { getDisplaySrc } from "@/lib/images";
 import { longDate } from "@/lib/ticketDate";
 
 import { retailerCountText } from "@/lib/retailerFamily";
+import OfferRow, { RowBadge, StoreAvatar } from "./OfferRow";
 export default function TicketDetailClient({ ticket }: { ticket: TicketProduct }) {
   const { t, locale } = useLanguage();
   const { isFavorite, toggleFavorite } = useFavorites();
-  const { isComparing, toggleCompare, maxReached } = useCompare();
   const favorite = isFavorite(ticket.id);
 
   const sortedOffers = [...ticket.offers].sort(
@@ -87,51 +86,21 @@ export default function TicketDetailClient({ ticket }: { ticket: TicketProduct }
 
           <div className="mt-3 flex flex-col gap-3">
             {sortedOffers.map((offer: TicketOffer, i) => (
-              <div
+              <OfferRow
                 key={offer.url}
-                className="glass-panel flex w-full items-center justify-between gap-3 rounded-xl border border-[#C9A24B]/25 p-4 text-left"
-              >
-                <div>
-                  <div className="flex flex-wrap items-center gap-2">
-                    <p className="text-sm font-medium text-[#1a1a1a]">
-                      {ticketStoreLabel(offer.store)}
-                      {compared && i === 0 && (
-                        <span className="ml-2 rounded-full bg-[#1B3B2B] px-2 py-0.5 text-[10px] font-semibold uppercase text-[#F3E9C9]">
-                          {t.botas.bestPrice}
-                        </span>
-                      )}
-                    </p>
-                    <button
-                      type="button"
-                      onClick={() => toggleCompare(ticket.id, offer.store)}
-                      disabled={!isComparing(ticket.id, offer.store) && maxReached}
-                      title={!isComparing(ticket.id, offer.store) && maxReached ? t.compare.maxReached : undefined}
-                      className={`flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-40 ${
-                        isComparing(ticket.id, offer.store)
-                          ? "border-[#1B3B2B] bg-[#1B3B2B] text-[#F3E9C9]"
-                          : "border-[#C9A24B]/40 bg-white/60 text-[#675c44] hover:border-[#1B3B2B]/40 hover:text-[#1a1a1a]"
-                      }`}
-                    >
-                      {isComparing(ticket.id, offer.store) ? t.compare.remove : t.compare.add}
-                    </button>
-                  </div>
-                  <p className="text-xs text-[#675c44]">
-                    {formatOfferMoney(offer.price, offer.currency, locale)}{" "}
-                    <ApproxPrice amount={offer.price} currency={offer.currency} />
-                  </p>
-                </div>
-                <a
-                  href={goHref({ kind: "t", productId: ticket.id, url: offer.url, locale, origin: "ficha" })}
-                  target="_blank"
-                  rel="noopener noreferrer nofollow sponsored"
-                  onClick={() =>
-                    trackOfferClick({ productId: ticket.id, store: offer.store, url: offer.url, price: offer.price, currency: offer.currency })
-                  }
-                  className="vintage-plaque shrink-0 rounded-xl px-4 py-2 text-sm font-semibold"
-                >
-                  {t.botas.viewOffer}
-                </a>
-              </div>
+                leading={<StoreAvatar store={ticketStoreLabel(offer.store)} />}
+                store={ticketStoreLabel(offer.store)}
+                compare={{ id: ticket.id, store: offer.store }}
+                badges={compared && i === 0 && <RowBadge tone="best">{t.botas.bestPrice}</RowBadge>}
+                totalLabel={t.botas.from}
+                total={formatOfferMoney(offer.price, offer.currency, locale)}
+                amount={offer.price}
+                currency={offer.currency}
+                highlight={compared && i === 0}
+                href={goHref({ kind: "t", productId: ticket.id, url: offer.url, locale, origin: "ficha" })}
+                onClick={() => trackOfferClick({ productId: ticket.id, store: offer.store, url: offer.url, price: offer.price, currency: offer.currency })}
+                ctaLabel={t.botas.viewOffer}
+              />
             ))}
           </div>
         </div>

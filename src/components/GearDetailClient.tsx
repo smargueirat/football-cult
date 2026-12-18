@@ -4,7 +4,7 @@ import { storeDisplayName } from "@/lib/retailerFamily";
 import Image from "next/image";
 import { useState } from "react";
 import BackToCatalogLink from "./BackToCatalogLink";
-import { approxPriceLabel, formatOfferMoney, offerTotalInEUR, shippingNotMeasured, shippingUnknown, localizeShipping } from "@/lib/offerMoney";
+import { approxPriceLabel, formatOfferMoney, offerTotalInEUR, shippingNotMeasured, shippingUnknown, localizeShipping, type OfferCurrencyCode } from "@/lib/offerMoney";
 import { trackOfferClick } from "@/lib/analytics";
 import { goHref, type GoKind } from "@/lib/go";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
@@ -12,10 +12,11 @@ import { localizeGearModel } from "@/lib/gearText";
 import { useCountry } from "@/lib/country/CountryContext";
 import { offerShipsTo } from "@/lib/productMeta";
 import { rankOffers } from "@/lib/offerOrder";
-import ApproxPrice from "@/components/ApproxPrice";
 import { useFavorites } from "@/lib/favorites/FavoritesContext";
-import { useCompare } from "@/lib/compare/CompareContext";
-import { getDisplaySrc } from "@/lib/images";
+import { getDisplaySrc, upsizeBootDetailPhoto } from "@/lib/images";
+import PriceArchiveLine from "./PriceArchiveLine";
+import { savingsVsMedian } from "@/lib/offerStats";
+import type { OfferPriceStats } from "@/lib/priceArchive";
 import StickyBestOfferBar from "./StickyBestOfferBar";
 import BestOfferBox, { proofLine } from "./BestOfferBox";
 import ReturnCapture from "./ReturnCapture";
@@ -24,18 +25,19 @@ import { retailerCountText } from "@/lib/retailerFamily";
 import { useSearchFilter } from "@/lib/search/SearchFilterContext";
 import { offersWithSize, SIZE_SCOPE, sortedSizes } from "@/lib/sizeScope";
 import NoCommissionTag from "@/components/NoCommissionTag";
+import OfferRow, { RowBadge, StoreAvatar } from "./OfferRow";
 
-// Mismo patrón que BootDetailClient.tsx (foto grande + selector de
-// oferta + selector de talla real por oferta), generalizado para
-// guantes Y pelotas -- misma forma de datos exacta, sin groundType (no
-// aplica a ninguno de los dos), así que un solo componente alcanza en
-// vez de mantener dos copias casi idénticas.
+// Ficha de botas y de equipamiento (guantes, pelotas, ropa, entrenamiento):
+// foto grande + ofertas + talla real por oferta. Hasta el 2026-12-18 las botas
+// tenían su propia copia (BootDetailClient, ~90 % igual); unificadas en la
+// convergencia de componentes de la auditoría. Lo que sigue siendo propio de
+// botas va marcado con isBoot.
 interface GearOffer {
   store: string;
   price: number;
   priceMax?: number;
   shipping: number;
-  currency: "EUR" | "GBP" | "CLP" | "MXN" | "COP";
+  currency: OfferCurrencyCode;
   url: string;
   imageUrl: string;
   sizes: string[];
@@ -45,10 +47,14 @@ interface GearProductLike {
   id: string;
   brand: string;
   model: string;
+  /** Solo botas: FG, AG, TF... */
+  groundType?: string;
   offers: GearOffer[];
 }
 
-const GEAR_KIND: Record<"guantes" | "pelotas" | "ropa" | "entrenamiento", GoKind> = {
+type Section = "botas" | "guantes" | "pelotas" | "ropa" | "entrenamiento";
+const GEAR_KIND: Record<Section, GoKind> = {
+  botas: "b",
   guantes: "g",
   pelotas: "p",
   ropa: "a",
@@ -59,14 +65,16 @@ export default function GearDetailClient({
   item,
   basePath,
   sizeLabel,
+  archiveStats = {},
 }: {
   item: GearProductLike;
-  basePath: "guantes" | "pelotas" | "ropa" | "entrenamiento";
+  basePath: Section;
   sizeLabel: string;
+  /** Mínimo/mediana del archivo durable de precios, por URL de oferta. */
+  archiveStats?: Record<string, OfferPriceStats>;
 }) {
   const { t, locale } = useLanguage();
   const { isFavorite, toggleFavorite } = useFavorites();
-  const { isComparing, toggleCompare, maxReached } = useCompare();
   const { countryCode, country } = useCountry();
   const localOffers = item.offers.map((o) => localizeShipping(o, countryCode));
   const favorite = isFavorite(item.id);
@@ -77,9 +85,13 @@ export default function GearDetailClient({
   const ships = (o: GearOffer) => offerShipsTo(o.store, countryCode);
   // Con talla filtrada en el listado, "mejor precio" y la lista salen solo
   // de las tiendas que la tienen, a su precio de esa talla (sizeScope.ts).
-  const sizeFilter = useSearchFilter().gearSize[basePath] ?? "";
+  const isBoot = basePath === "botas";
+  const { gearSize, bootSizeFilter } = useSearchFilter();
+  // Botas filtran varias tallas a la vez; el equipamiento, una.
+  const sizes = basePath === "botas" ? bootSizeFilter : gearSize[basePath] ? [gearSize[basePath]!] : [];
+  const sizeFilter = sizes.join(", ");
   const [showAllSizes, setShowAllSizes] = useState(false);
-  const sized = sizeFilter ? offersWithSize(localOffers, [sizeFilter]) : [];
+  const sized = sizes.length ? offersWithSize(localOffers, sizes) : [];
   const sizeFilterApplies = sized.length > 0;
   const offers = sizeFilterApplies && !showAllSizes ? sized : localOffers;
   const sortedOffers = rankOffers(offers, offerTotalInEUR, ships, (o) => !shippingNotMeasured(o, countryCode));
@@ -87,7 +99,15 @@ export default function GearDetailClient({
   const elsewhere = sortedOffers.filter((o) => !ships(o));
   const cheapestOffer: GearOffer | undefined = shippable[0];
   const leadOffer = cheapestOffer ?? sortedOffers[0];
-  const cheapestTotal = leadOffer.price + leadOffer.shipping;
+
+  // Ahorro frente a la MEDIANA de las tiendas (no la más cara). Las que no
+  // tienen envío medido para el país quedan afuera (su total sería menor al
+  // real). Con menos de 3 tiendas distintas no se muestra.
+  const medianSavings = savingsVsMedian(
+    shippable.filter((o) => !shippingNotMeasured(o, countryCode)).map((o) => ({ store: o.store, total: offerTotalInEUR(o) })),
+  );
+  // Botas en /es: el nombre real de la tienda (ya está en español).
+  const name = isBoot && locale === "es" ? item.model : localizeGearModel(item.model, item.brand, locale);
 
   const [selectedOffer, setSelectedOffer] = useState<GearOffer>(leadOffer);
   const hasDistinctPhotos = new Set(offers.map((o) => o.imageUrl)).size > 1;
@@ -109,65 +129,32 @@ export default function GearDetailClient({
     const sp = activeSizePrice(offer);
     const rowUrl = sp ? sp.url : offer.url;
     const rowPrice = sp ? sp.price : offer.price;
+    const total = rowPrice + offer.shipping;
+    const isBest = offer === cheapestOffer;
     return (
-      <div
+      <OfferRow
         key={offer.url}
-        onClick={() => setSelectedOffer(offer)}
-        className={`glass-panel relative flex w-full items-center justify-between gap-3 rounded-xl border p-4 text-left transition-colors ${
-          hasDistinctPhotos ? "cursor-pointer" : ""
-        } ${ships ? "" : "pointer-events-none opacity-40"} ${
-          hasDistinctPhotos && isSelected
-            ? "border-[#1B3B2B] ring-1 ring-[#1B3B2B]"
-            : "border-[#C9A24B]/25"
-        }`}
-      >
-        <div className="flex items-center gap-3">
-          {hasDistinctPhotos && (
+        leading={
+          hasDistinctPhotos ? (
             <span className="relative h-12 w-12 shrink-0 overflow-hidden rounded-lg border border-[#C9A24B]/30 bg-white">
               <Image src={offer.imageUrl} alt={offer.store} fill unoptimized className="object-contain p-1" />
             </span>
-          )}
-          <div>
-            <div className="flex flex-wrap items-center gap-2">
-              <p className="text-sm font-medium text-[#1a1a1a]">
-                {storeDisplayName(offer.store)}
-                {offer === cheapestOffer && (
-                  <span className="ml-2 rounded-full bg-[#1B3B2B] px-2 py-0.5 text-[10px] font-semibold uppercase text-[#F3E9C9]">
-                    {t.botas.bestPrice}
-                  </span>
-                )}
-              </p>
-              <NoCommissionTag store={offer.store} />
-              <button
-                type="button"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  toggleCompare(item.id, offer.store);
-                }}
-                disabled={!isComparing(item.id, offer.store) && maxReached}
-                title={!isComparing(item.id, offer.store) && maxReached ? t.compare.maxReached : undefined}
-                className={`flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-40 ${
-                  isComparing(item.id, offer.store)
-                    ? "border-[#1B3B2B] bg-[#1B3B2B] text-[#F3E9C9]"
-                    : "border-[#C9A24B]/40 bg-white/60 text-[#675c44] hover:border-[#1B3B2B]/40 hover:text-[#1a1a1a]"
-                }`}
-              >
-                <svg className="h-3 w-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                    strokeWidth={2}
-                    d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"
-                  />
-                </svg>
-                {isComparing(item.id, offer.store) ? t.compare.remove : t.compare.add}
-              </button>
-            </div>
+          ) : (
+            <StoreAvatar store={offer.store} />
+          )
+        }
+        store={storeDisplayName(offer.store)}
+        tags={<NoCommissionTag store={offer.store} />}
+        compare={{ id: item.id, store: offer.store }}
+        badges={isBest && <RowBadge tone="best">{t.detail.bestPriceBadge}</RowBadge>}
+        details={
+          <>
             {offer.sizes.length > 0 && (
               <p className="text-xs text-[#675c44]">
                 {sizeLabel}: {((ss) => (ss.length === 1 ? ss[0] : `${ss[0]}–${ss[ss.length - 1]}`))(sortedSizes(offer.sizes))}
               </p>
             )}
+            {/* Talla real con su precio (algunas tiendas cobran distinto por talla). */}
             {offer.sizePrices && (
               <div className="mt-1 flex flex-wrap gap-1" onClick={(e) => e.stopPropagation()}>
                 {offer.sizePrices.map((sizeOpt) => {
@@ -177,9 +164,7 @@ export default function GearDetailClient({
                       key={sizeOpt.size}
                       type="button"
                       aria-pressed={isSizeSelected}
-                      onClick={() =>
-                        setSelectedSize((prev) => ({ ...prev, [offer.store]: sizeOpt.size }))
-                      }
+                      onClick={() => setSelectedSize((prev) => ({ ...prev, [offer.store]: sizeOpt.size }))}
                       className={`rounded border px-1.5 py-0.5 text-[10px] font-medium transition-colors ${
                         isSizeSelected
                           ? "border-[#1B3B2B] bg-[#1B3B2B] text-[#F3E9C9]"
@@ -193,35 +178,30 @@ export default function GearDetailClient({
               </div>
             )}
             <p className="text-xs text-[#675c44]">
-              {!sp && offer.priceMax ? `${t.botas.from} ` : ""}
-              {formatOfferMoney(rowPrice, offer.currency, locale)}{" "}
-              <ApproxPrice amount={rowPrice} currency={offer.currency} />
+              {formatOfferMoney(rowPrice, offer.currency, locale)}
               {shippingUnknown(offer, countryCode)
                 ? ` · ${t.detail.shipping}: ${t.compare.shippingToCheck}`
                 : offer.shipping > 0
                   ? ` + ${formatOfferMoney(offer.shipping, offer.currency, locale)} ${t.botas.shippingCost}`
                   : ` · ${t.botas.freeShipping}`}
             </p>
-          </div>
-        </div>
-        <a
-          href={goHref({ kind: GEAR_KIND[basePath], productId: item.id, url: rowUrl, locale, origin: "ficha", position: i + 1, isBest: offer === cheapestOffer })}
-          target="_blank"
-          rel="noopener noreferrer nofollow sponsored"
-          onClick={(e) => {
-            e.stopPropagation();
-            trackOfferClick({ productId: item.id, position: i + 1, isBest: offer === cheapestOffer, store: offer.store, url: rowUrl, price: rowPrice, currency: offer.currency });
-          }}
-          className="vintage-plaque shrink-0 rounded-xl px-4 py-2 text-sm font-semibold"
-        >
-          {t.botas.viewOffer}
-        </a>
-        {!ships && (
-          <span className="shadow-vintage-sm pointer-events-none absolute right-3 top-3 z-10 rounded border border-[#675c44]/60 bg-[#fffdf8] px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest text-[#675c44]">
-            {t.detail.notAvailableInCountry.replace("{country}", country.name[locale])}
-          </span>
-        )}
-      </div>
+          </>
+        }
+        totalLabel={(!sp && offer.priceMax) || shippingUnknown(offer, countryCode) ? t.botas.from : t.detail.total}
+        total={formatOfferMoney(total, offer.currency, locale)}
+        amount={total}
+        currency={offer.currency}
+        highlight={isBest}
+        href={goHref({ kind: GEAR_KIND[basePath], productId: item.id, url: rowUrl, locale, origin: "ficha", position: i + 1, isBest })}
+        onClick={() =>
+          trackOfferClick({ productId: item.id, position: i + 1, isBest, store: offer.store, url: rowUrl, price: rowPrice, currency: offer.currency })
+        }
+        ctaLabel={t.botas.viewOffer}
+        dimmed={!ships}
+        stamp={ships ? undefined : t.detail.notAvailableInCountry.replace("{country}", country.name[locale])}
+        selected={hasDistinctPhotos && isSelected}
+        onSelect={hasDistinctPhotos ? () => setSelectedOffer(offer) : undefined}
+      />
     );
   }
 
@@ -237,7 +217,7 @@ export default function GearDetailClient({
           total: formatOfferMoney(total, cheapestOffer.currency, locale),
           approx: approxPriceLabel(total, cheapestOffer.currency, country.currency, locale),
           goLabel: CONV[locale].goStore.replace("{store}", storeDisplayName(cheapestOffer.store)),
-          proof: proofLine(retailerCountText(shippable, t.product), null, price, CONV[locale].lowestInDays),
+          proof: proofLine(retailerCountText(shippable, t.product), archiveStats[cheapestOffer.url], price, CONV[locale].lowestInDays),
           href: goHref({ kind: GEAR_KIND[basePath], productId: item.id, url, locale, origin: "ficha", position: 1, isBest: true }),
           track: () =>
             trackOfferClick({ productId: item.id, position: 1, isBest: true, store: cheapestOffer.store, url, price, currency: cheapestOffer.currency }),
@@ -249,11 +229,12 @@ export default function GearDetailClient({
     <div className="mx-auto w-full max-w-6xl px-3 pt-8 pb-28 sm:px-6 sm:pb-8">
       <BackToCatalogLink fallbackHref={`/${basePath}`} />
       <div className="grid grid-cols-1 gap-8 sm:grid-cols-[3fr_2fr]">
+        <div>
         <div className="relative aspect-square w-full overflow-hidden rounded-2xl bg-white">
           <Image
             key={selectedOffer.imageUrl}
-            src={getDisplaySrc(selectedOffer.imageUrl, 1200)}
-            alt={localizeGearModel(item.model, item.brand, locale)}
+            src={getDisplaySrc(upsizeBootDetailPhoto(selectedOffer.imageUrl), 1200)}
+            alt={name}
             fill
             unoptimized
             className="object-contain p-6"
@@ -278,9 +259,17 @@ export default function GearDetailClient({
             </svg>
           </button>
         </div>
+          {/* Señal de confianza real junto a la foto: cuántas tiendas distintas. */}
+          <div className="vintage-card mt-3 flex items-center gap-1.5 rounded-2xl p-4 text-sm font-medium text-[#1B3B2B]">
+            {retailerCountText(sortedOffers, t.product)}
+          </div>
+        </div>
         <div>
-          <span className="text-xs uppercase tracking-wide text-[#B8933F]">{item.brand}</span>
-          <h1 className="font-vintage mt-1 text-2xl text-[#1B3B2B]">{localizeGearModel(item.model, item.brand, locale)}</h1>
+          <span className="text-xs uppercase tracking-wide text-[#B8933F]">
+            {item.brand}
+            {item.groundType ? ` · ${item.groundType}` : ""}
+          </span>
+          <h1 className="font-vintage mt-1 text-2xl text-[#1B3B2B]">{name}</h1>
           {bar && cheapestOffer ? (
             <BestOfferBox
               className="mt-3 flex items-center"
@@ -296,6 +285,16 @@ export default function GearDetailClient({
           ) : (
             <p className="mt-2 text-sm text-[#675c44]">{t.countryPanel.notAvailable}</p>
           )}
+
+          {medianSavings && medianSavings.abs >= 1 && (
+            <p className="mt-2 inline-flex rounded-lg bg-[#1B3B2B]/10 px-3 py-1.5 text-sm font-medium text-[#1B3B2B]">
+              {t.detail.savingsVsMedian
+                .replace("{n}", String(medianSavings.stores))
+                .replace("{amount}", formatOfferMoney(medianSavings.abs, "EUR", locale))
+                .replace("{pct}", String(medianSavings.pct))}
+            </p>
+          )}
+          <PriceArchiveLine stats={cheapestOffer ? (archiveStats[cheapestOffer.url] ?? null) : null} />
 
           {hasDistinctPhotos && (
             <p className="mt-4 text-xs text-[#675c44]">{t.botas.differentPhotosNote}</p>

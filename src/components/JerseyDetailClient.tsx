@@ -22,13 +22,11 @@ import { trackOfferClick } from "@/lib/analytics";
 import { goHref } from "@/lib/go";
 import { rankOffers } from "@/lib/offerOrder";
 import { useSearchFilter } from "@/lib/search/SearchFilterContext";
-import ApproxPrice from "./ApproxPrice";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { translateTitleVocabulary } from "@/lib/i18n/titleGlossary";
 import { offerEra, offerVersion, splitByVersion, variantKey, versionApplies, type JerseyVersion } from "@/lib/jerseyVersion";
 import { isComparableStore, isMarketplace, isReplica, photoOrder, pickOfficial } from "@/lib/officialStores";
 import { useCountry } from "@/lib/country/CountryContext";
-import { useCompare } from "@/lib/compare/CompareContext";
 import { useFavorites } from "@/lib/favorites/FavoritesContext";
 import DiscoveryCarousel from "./DiscoveryCarousel";
 import HeritageStory from "./HeritageStory";
@@ -47,13 +45,7 @@ import ReportProductModal from "./ReportProductModal";
 
 import { bestPerRetailer, countDistinctRetailers, retailerCountText } from "@/lib/retailerFamily";
 import NoCommissionTag from "@/components/NoCommissionTag";
-const BADGE_COLORS = ["#1F6F4C", "#B45309", "#2563EB", "#7C3AED", "#DB2777", "#0891B2"];
-
-function badgeColor(store: string) {
-  const sum = store.split("").reduce((acc, c) => acc + c.charCodeAt(0), 0);
-  return BADGE_COLORS[sum % BADGE_COLORS.length];
-}
-
+import OfferRow, { RowBadge, StoreAvatar } from "./OfferRow";
 const KNOWN_CURRENCIES = ["EUR", "USD", "GBP", "BRL", "CLP", "ARS", "MXN", "COP"] as const;
 type KnownCurrency = (typeof KNOWN_CURRENCIES)[number];
 
@@ -109,7 +101,6 @@ export default function JerseyDetailClient({
   const { country, countryCode } = useCountry();
   // Envío real al país del visitante donde la tienda publica su tarifa (offerMoney.ts).
   const offers = useMemo(() => product.offers.map((o) => localizeShipping(o, countryCode)), [product.offers, countryCode]);
-  const { isComparing, toggleCompare, maxReached } = useCompare();
   const { isFavorite, toggleFavorite } = useFavorites();
   const sizes = availableSizesForCountry(product, countryCode);
   // Llegando del catálogo con talle filtrado, la ficha arranca con ese talle
@@ -480,11 +471,13 @@ export default function JerseyDetailClient({
   const otherVersionBest = versions.mixed && bestOffer
     ? buyableOffers.find((o) => matchesSize(o) && offerVersion(o) !== offerVersion(bestOffer))
     : undefined;
-  const versionGroups: { version: JerseyVersion; offers: Offer[] }[] = versions.mixed && bestOffer
-    ? [offerVersion(bestOffer), offerVersion(bestOffer) === "fan" ? "player" : "fan"].map((v) => ({
-        version: v as JerseyVersion,
-        offers: buyableOffers.filter((o) => offerVersion(o) === v),
-      }))
+  // Un título por versión (también cuando hay una sola): "así se sabe" qué
+  // versión es cada oferta, sin repetir la chapa en cada fila.
+  const firstVersion: JerseyVersion = bestOffer ? offerVersion(bestOffer) : "fan";
+  const versionGroups: { version: JerseyVersion; offers: Offer[] }[] = showVersion
+    ? ([firstVersion, firstVersion === "fan" ? "player" : "fan"] as const)
+        .map((v) => ({ version: v, offers: buyableOffers.filter((o) => offerVersion(o) === v) }))
+        .filter((g) => g.offers.length > 0)
     : [];
 
   function renderOfferCard(offer: Offer, idx: number) {
@@ -512,227 +505,95 @@ export default function JerseyDetailClient({
     // eBay con envío 0 sin dato real: no es gratis, es desconocido.
     const noShipping = liveTotal == null && shippingUnknown(offer, countryCode);
     return (
-      <div
+      <OfferRow
         key={offer.url}
-        className={`vintage-card relative overflow-hidden rounded-2xl transition-opacity duration-300 ${
-          showBest ? "border-[#B8923F]/70 ring-1 ring-[#C9A24B]/30" : ""
-        }`}
-      >
-        <div
-          className={`flex flex-col gap-3 p-4 sm:flex-row sm:items-center sm:justify-between ${
-            match ? "" : "pointer-events-none opacity-40"
-          }`}
-        >
-          <div className="flex items-center gap-3">
-            <span
-              className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-sm font-semibold text-white"
-              style={{ backgroundColor: badgeColor(offer.store) }}
-            >
-              {offer.store.charAt(0)}
-            </span>
-            <div>
-              <div className="flex flex-wrap items-center gap-2">
-                <p className="font-card-title text-base tracking-wide text-[#1B3B2B]">{storeDisplayName(offer.store)}</p>
-                <NoCommissionTag store={offer.store} />
-                {/* La versión se muestra SIEMPRE que la ficha
-                    tenga las dos: si no se ve, el usuario cree
-                    que la de jugador a 150 EUR y la de hincha a
-                    90 EUR son la misma prenda. */}
-                {showVersion && (
-                  <span
-                    className={`rounded-full px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide ${
-                      offerVersion(offer) === "player"
-                        ? "bg-[#1B3B2B] text-[#F3E9C9]"
-                        : "border border-[#C9A24B]/50 bg-white text-[#675c44]"
-                    }`}
-                  >
-                    {offerVersion(offer) === "player"
-                      ? t.detail.versionPlayer
-                      : t.detail.versionFan}
-                  </span>
-                )}
-                {/* Vintage: de época (segunda mano) / reedición; la réplica ya lleva su chapa. */}
-                {vintage && offerEra(offer) !== "replica" && (
-                  <span className="rounded-full border border-[#C9A24B]/50 bg-white px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-[#675c44]">
-                    {offerEra(offer) === "original" ? CONV[locale].eraOriginal : CONV[locale].eraReissue}
-                  </span>
-                )}
-                <button
-                  onClick={() => toggleCompare(product.id, offer.store)}
-                  disabled={!isComparing(product.id, offer.store) && maxReached}
-                  title={
-                    !isComparing(product.id, offer.store) && maxReached
-                      ? t.compare.maxReached
-                      : undefined
-                  }
-                  className={`flex items-center gap-1 rounded-full border px-2 py-0.5 text-[11px] font-medium transition-colors disabled:cursor-not-allowed disabled:opacity-40 ${
-                    isComparing(product.id, offer.store)
-                      ? "border-[#1B3B2B] bg-[#1B3B2B] text-[#F3E9C9]"
-                      : "border-[#C9A24B]/40 bg-white/60 text-[#675c44] hover:border-[#1B3B2B]/40 hover:text-[#1a1a1a]"
-                  }`}
-                >
-                  <svg className="h-3 w-3 flex-shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth={2}
-                      d="M9 17V7m0 10a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h2a2 2 0 012 2m0 10a2 2 0 002 2h2a2 2 0 002-2V7a2 2 0 00-2-2h-2a2 2 0 00-2 2"
-                    />
-                  </svg>
-                  {t.compare.add}
-                </button>
-              </div>
-              {/* Fila de badges con altura reservada fija -- así todas
-                  las ofertas guardan el mismo ritmo vertical, tengan o
-                  no badge, en vez de que el nombre de la tienda salte
-                  de línea distinto según cuántos badges le tocaron. */}
-              <div className="flex min-h-[20px] flex-wrap items-center gap-1.5">
-                {showBest && (
-                  <span className="rounded-full bg-[#B45309] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white">
-                    {t.detail.bestPriceBadge}
-                  </span>
-                )}
-                {isBestOfficial && (
-                  <span className="rounded-full bg-[#1B3B2B] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-[#F3E9C9]">
-                    {t.detail.bestOfficialBadge}
-                  </span>
-                )}
-                {isReplica(offer.store) && (
-                  <span className="rounded-full bg-[#B45309]/15 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-[#B45309]">
-                    {t.detail.replicaBadge}
-                  </span>
-                )}
-                {isMarketplace(offer.store) && (
-                  <span
-                    title={t.detail.marketplaceHint}
-                    className="rounded-full border border-[#675c44]/40 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-[#5b5442]"
-                  >
-                    {t.detail.marketplaceBadge}
-                  </span>
-                )}
-              </div>
-              <p className="text-xs text-[#a8926a]">
-                {offer.title ? translateTitleVocabulary(offer.title, locale, teamNames[product.teamKey]) : `${team} ${type}`}
-              </p>
-              {!ships ? null : !matchesSize(offer) ? (
-                <p className="text-xs text-[#b3aa8f]">
-                  {t.detail.notAvailableInSize.replace("{size}", selectedSize ?? "")}
+        leading={<StoreAvatar store={offer.store} />}
+        store={storeDisplayName(offer.store)}
+        tags={
+          <>
+            <NoCommissionTag store={offer.store} />
+            {/* Vintage: de época (segunda mano) / reedición; la réplica ya lleva su chapa. */}
+            {vintage && offerEra(offer) !== "replica" && (
+              <RowBadge tone="plain">{offerEra(offer) === "original" ? CONV[locale].eraOriginal : CONV[locale].eraReissue}</RowBadge>
+            )}
+          </>
+        }
+        compare={{ id: product.id, store: offer.store }}
+        badges={
+          <>
+            {showBest && <RowBadge tone="best">{t.detail.bestPriceBadge}</RowBadge>}
+            {isBestOfficial && <RowBadge tone="official">{t.detail.bestOfficialBadge}</RowBadge>}
+            {isReplica(offer.store) && <RowBadge tone="replica">{t.detail.replicaBadge}</RowBadge>}
+            {isMarketplace(offer.store) && (
+              <RowBadge tone="market" title={t.detail.marketplaceHint}>
+                {t.detail.marketplaceBadge}
+              </RowBadge>
+            )}
+          </>
+        }
+        details={
+          <>
+            <p className="text-xs text-[#a8926a]">
+              {offer.title ? translateTitleVocabulary(offer.title, locale, teamNames[product.teamKey]) : `${team} ${type}`}
+            </p>
+            {!ships ? null : !matchesSize(offer) ? (
+              <p className="text-xs text-[#b3aa8f]">{t.detail.notAvailableInSize.replace("{size}", selectedSize ?? "")}</p>
+            ) : (
+              <>
+                <p className="text-xs text-[#675c44]">
+                  {noShipping ? (
+                    <>{formatOfferMoney(offer.price, offer.currency, locale)} · {t.detail.shipping}: {t.compare.shippingToCheck}</>
+                  ) : (
+                    <>{formatOfferMoney(offer.price, offer.currency, locale)} + {formatOfferMoney(offer.shipping, offer.currency, locale)} {t.detail.shipping.toLowerCase()}</>
+                  )}
+                  {offer.sizes.length > 0 && <> · {offer.sizes.join(", ")}</>}
                 </p>
-              ) : (
-                <>
-                  <p className="text-xs text-[#675c44]">
-                    {noShipping ? (
-                      <>{formatOfferMoney(offer.price, offer.currency, locale)} · {t.detail.shipping}: {t.compare.shippingToCheck}</>
-                    ) : (
-                      <>{formatOfferMoney(offer.price, offer.currency, locale)} + {formatOfferMoney(offer.shipping, offer.currency, locale)} {t.detail.shipping.toLowerCase()}</>
-                    )}
-                    {offer.sizes.length > 0 && (
-                      <> · {offer.sizes.join(", ")}</>
+                {isEbayStore(offer.store) && (
+                  <p className="text-[11px] text-[#9C7A2E]">
+                    {liveEbayCosts[offer.url] ? (
+                      <>
+                        {t.detail.realShippingTo.replace("{country}", country.name[locale])}:{" "}
+                        {formatMaybeKnownMoney(liveEbayCosts[offer.url]!.shipping, liveEbayCosts[offer.url]!.currency, locale)}
+                        {liveEbayCosts[offer.url]!.importCharges != null && (
+                          <>
+                            {" + "}
+                            {formatMaybeKnownMoney(liveEbayCosts[offer.url]!.importCharges!, liveEbayCosts[offer.url]!.currency, locale)}{" "}
+                            {t.detail.importCharges.toLowerCase()}
+                          </>
+                        )}
+                        {liveTotal != null && <> ({t.detail.includedInTotal})</>}
+                      </>
+                    ) : liveEbayCosts[offer.url] === null ? null : (
+                      t.detail.checkingRealShipping
                     )}
                   </p>
-                  {isEbayStore(offer.store) && (
-                    <p className="text-[11px] text-[#9C7A2E]">
-                      {liveEbayCosts[offer.url] ? (
-                        <>
-                          {t.detail.realShippingTo.replace("{country}", country.name[locale])}:{" "}
-                          {formatMaybeKnownMoney(
-                            liveEbayCosts[offer.url]!.shipping,
-                            liveEbayCosts[offer.url]!.currency,
-                            locale
-                          )}
-                          {liveEbayCosts[offer.url]!.importCharges != null && (
-                            <>
-                              {" + "}
-                              {formatMaybeKnownMoney(
-                                liveEbayCosts[offer.url]!.importCharges!,
-                                liveEbayCosts[offer.url]!.currency,
-                                locale
-                              )}{" "}
-                              {t.detail.importCharges.toLowerCase()}
-                            </>
-                          )}
-                          {liveTotal != null && <> ({t.detail.includedInTotal})</>}
-                        </>
-                      ) : liveEbayCosts[offer.url] === null ? null : (
-                        t.detail.checkingRealShipping
-                      )}
-                    </p>
-                  )}
-                </>
-              )}
-            </div>
-          </div>
-
-          <div className="flex items-center justify-between gap-4 sm:justify-end">
-            <div className="text-right">
-              <p className="text-[10px] uppercase tracking-wide text-[#a8926a]">
-                {noShipping ? t.detail.from : t.detail.total}
-              </p>
-              <p
-                className={`text-lg font-semibold ${
-                  showBest ? "text-[#B45309]" : "text-[#3a3a36]"
-                }`}
-              >
-                {formatOfferMoney(displayTotal, offer.currency, locale)}
-              </p>
-              <ApproxPrice amount={displayTotal} currency={offer.currency} />
-            </div>
-            <a
-              href={goHref({
-                kind: "j",
-                productId: product.id,
-                url: offer.url,
-                locale,
-                origin: "ficha",
-                position: idx + 1,
-                isBest,
-              })}
-              target="_blank"
-              onClick={() =>
-                trackOfferClick({
-                  productId: product.id,
-                  position: idx + 1,
-                  isBest: isBest,
-                  version: offerVersion(offer),
-                  store: offer.store,
-                  url: offer.url,
-                  price: displayTotal,
-                  currency: offer.currency,
-                })
-              }
-              rel="noopener noreferrer nofollow sponsored"
-              className="group/btn flex min-h-11 items-center justify-center gap-1 whitespace-nowrap rounded-full bg-[#1B3B2B] px-3.5 py-2 text-sm font-medium leading-none text-[#F3E9C9] transition-colors hover:bg-[#15301f]"
-            >
-              {t.detail.viewInStore}
-              <svg
-                className="h-3.5 w-3.5 flex-shrink-0 transition-transform group-hover/btn:translate-x-0.5"
-                fill="none"
-                viewBox="0 0 24 24"
-                stroke="currentColor"
-              >
-                <path
-                  strokeLinecap="round"
-                  strokeLinejoin="round"
-                  strokeWidth={2}
-                  d="M9 5l7 7-7 7"
-                />
-              </svg>
-            </a>
-          </div>
-        </div>
-
-        {/* Antes era un sello centrado que tapaba toda la
-            fila (rotado, con fondo propio) -- la fila ya
-            queda atenuada al 40% de opacidad por el wrapper
-            de arriba, así que un sello más chico en la
-            esquina alcanza para avisar sin ocultar el precio
-            y la tienda de abajo. */}
-        {!ships && (
-          <span className="shadow-vintage-sm pointer-events-none absolute right-3 top-3 z-10 rounded border border-[#675c44]/60 bg-[#fffdf8] px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest text-[#675c44]">
-            {t.detail.notAvailableInCountry.replace("{country}", country.name[locale])}
-          </span>
-        )}
-      </div>
+                )}
+              </>
+            )}
+          </>
+        }
+        totalLabel={noShipping ? t.detail.from : t.detail.total}
+        total={formatOfferMoney(displayTotal, offer.currency, locale)}
+        amount={displayTotal}
+        currency={offer.currency}
+        highlight={showBest}
+        href={goHref({ kind: "j", productId: product.id, url: offer.url, locale, origin: "ficha", position: idx + 1, isBest })}
+        onClick={() =>
+          trackOfferClick({
+            productId: product.id,
+            position: idx + 1,
+            isBest,
+            version: offerVersion(offer),
+            store: offer.store,
+            url: offer.url,
+            price: displayTotal,
+            currency: offer.currency,
+          })
+        }
+        ctaLabel={t.detail.viewInStore}
+        dimmed={!match}
+        stamp={ships ? undefined : t.detail.notAvailableInCountry.replace("{country}", country.name[locale])}
+      />
     );
   }
 
@@ -1037,16 +898,14 @@ export default function JerseyDetailClient({
                   {versionGroups.length
                     ? (() => {
                         let i = 0;
-                        return versionGroups.map((g) =>
-                          g.offers.length ? (
-                            <section key={g.version} className="flex flex-col gap-3">
-                              <h2 className="font-card-title mt-2 text-sm uppercase tracking-wide text-[#1B3B2B]">
-                                {versionName(g.version)} · {retailerCountText(g.offers, t.product)}
-                              </h2>
-                              {g.offers.map((o) => renderOfferCard(o, i++))}
-                            </section>
-                          ) : null,
-                        );
+                        return versionGroups.map((g) => (
+                          <section key={g.version} className="flex flex-col gap-3">
+                            <h2 className="font-card-title mt-2 text-sm uppercase tracking-wide text-[#1B3B2B]">
+                              {versionName(g.version)} · {retailerCountText(g.offers, t.product)}
+                            </h2>
+                            {g.offers.map((o) => renderOfferCard(o, i++))}
+                          </section>
+                        ));
                       })()
                     : buyableOffers.map(renderOfferCard)}
                   {elsewhereOffers.length > 0 && (
