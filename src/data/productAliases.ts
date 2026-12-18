@@ -10,6 +10,13 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-18: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
+  // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
+  "clubamerica-retro-2004-home": "clubamerica-retro-200304-home",
+  "clubamerica-retro-2017-home": "clubamerica-retro-201617-home",
+  "olympiacos-retro-2005-home": "olympiacos-retro-200506-home",
+  "olympiacos-retro-2006-home": "olympiacos-retro-200506-home",
+  "clubamerica-retro-2003-home": "clubamerica-retro-200304-home",
   // 2026-12-17: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "rbsalzburg-retro-200607-away": "rbsalzburg-retro-200708-away",
@@ -945,7 +952,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "leverkusen-retro-2004-home": "leverkusen-retro-199900-home",
   "nuevazelanda-retro-2023-away": "nuevazelanda-away-2026",
   "fenerbahce-away-202627": "fenerbahce-away-202526",
-  "clubamerica-retro-2005-home": "clubamerica-retro-2004-home",
+  "clubamerica-retro-2005-home": "clubamerica-retro-200304-home",
   "athleticoparanaense-home-202526": "athleticoparanaense-retro-202021-home",
   "orlandocity-retro-201516-home": "orlandocity-retro-2015-home",
   "lagalaxy-retro-201820-home": "lagalaxy-retro-2018-home",
@@ -999,7 +1006,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "anderlecht-home-202627": "anderlecht-retro-2024-home",
   "espana-retro-202425-home": "espana-retro-2024-home",
   "suecia-retro-2022-away": "suecia-retro-202425-away",
-  "clubamerica-retro-2014-home": "clubamerica-retro-2017-home",
+  "clubamerica-retro-2014-home": "clubamerica-retro-201617-home",
   "elsalvador-retro-202122-away": "elsalvador-retro-202224-away",
   "lafc-retro-2018-home": "lafc-retro-201819-home",
   "vascodagama-retro-2023-third": "vascodagama-retro-202223-third",
@@ -1645,7 +1652,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "intermilan-retro-201819-home": "intermilan-retro-201920-home",
   "austria-retro-1984-away": "austria-retro-200607-away",
   "santos-training-vest-202526": "santos-training-202526",
-  "clubamerica-retro-2001-home": "clubamerica-retro-2003-home",
+  "clubamerica-retro-2001-home": "clubamerica-retro-200304-home",
   "cruzeiro-retro-2024-home": "cruzeiro-home-202526",
   // 2026-10-09: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.

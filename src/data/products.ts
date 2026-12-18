@@ -34143,18 +34143,6 @@ const productsData = [
     ],
   },
 {
-    id: "clubamerica-retro-2004-home",
-    teamKey: "clubamerica",
-    season: "2004",
-    typeKey: "retro",
-    colorHex: "#FFD700",
-    colorHexSecondary: "#00296B",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay ES", price: 86.2, shipping: 18.6, currency: "EUR", url: "https://www.ebay.es/itm/177184042827?_skw=Club+Am%C3%A9rica+home+soccer+jersey&hash=item2940fdef4b%3Ag%3A8VgAAeSwF8BoSh3e&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local Nike Club América Águilas 2004 Dri-Fit talla grande ", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/8VgAAeSwF8BoSh3e/s-l1600.jpg" },
-    ],
-  },
-{
     id: "clubamerica-retro-200708-home",
     teamKey: "clubamerica",
     season: "2007/08",
@@ -34178,18 +34166,6 @@ const productsData = [
     offers: [
       { store: "eBay", price: 125.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/236811678449?_skw=Club+Am%C3%A9rica+home+soccer+jersey&hash=item37231372f1%3Ag%3AOXYAAeSw3uFqAmPA&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Club América 2008/2009 Home Jersey - XL", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/OXYAAeSw3uFqAmPA/s-l1600.jpg" },
       { store: "eBay GB", price: 99.0, shipping: 3.99, currency: "GBP", url: "https://www.ebay.co.uk/itm/236428818666?_skw=Club+Am%C3%A9rica+2008+home+shirt&hash=item370c4178ea%3Ag%3AcxwAAeSw22RpBc7u&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Original Authentic Club América  2008/09 Home Shirt - M", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/cxwAAeSw22RpBc7u/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "clubamerica-retro-2017-home",
-    teamKey: "clubamerica",
-    season: "2017",
-    typeKey: "retro",
-    colorHex: "#FFD700",
-    colorHexSecondary: "#00296B",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay", price: 41.99, shipping: 4.99, currency: "USD", url: "https://www.ebay.com/itm/326649354432?_skw=Club+Am%C3%A9rica+home+soccer+jersey&hash=item4c0dd198c0%3Ag%3AvVsAAeSwHQloVJf%7E&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Club America Retro 2017 Home Jersey (Sz XL)", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/vVsAAeSwHQloVJf~/s-l1600.jpg" },
     ],
   },
 {
@@ -48078,32 +48054,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay", price: 125.0, shipping: 30.0, currency: "USD", url: "https://www.ebay.com/itm/406160905968?_skw=Olympiacos+FC+home+soccer+jersey&hash=item5e911396f0%3Ag%3AdM0AAeSwZMZorFJ9&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Olympiacos Original Umbro Home Jersey 2003/04 size XXL", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/dM0AAeSwZMZorFJ9/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "olympiacos-retro-2005-home",
-    teamKey: "olympiacos",
-    season: "2005",
-    typeKey: "retro",
-    colorHex: "#D2122E",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay ES", price: 33.83, shipping: 9.28, currency: "EUR", url: "https://www.ebay.es/itm/157816826022?_skw=Olympiacos+FC+home+soccer+jersey&hash=item24be9da8a6%3Ag%3ABioAAeSwD2hq2IKv&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local FC Olympiacos roja 2005 PUMA para hombre camiseta de fútbol vintage L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/BioAAeSwD2hq2IKv/s-l1600.jpg" },
-      { store: "eBay", price: 43.12, shipping: 11.0, currency: "USD", url: "https://www.ebay.com/itm/158309318217?_skw=Olympiacos+FC+home+soccer+jersey&hash=item24dbf87e49%3Ag%3Aje8AAeSwHO1qha7o&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kYyJd%2F7PfWHvh0Xq633RvDdZDqLA%2FuUR2pe5nAGcVJDMBokBPXNTld1J5o7VA3QZHONTHXYwgtT6hVYMp78L%2FN7nwOge%2B6nMc1vvEE%2FUC1UY1%2BZqt0WofJOyXu3KzD7FWagKmgSaPx6QJzZoJFYfbW%2BbliLS%2Fw5e4pNajht7eFcTyd4KNkl6foJtI9coToEXguFJm8zQMECrR0XCmTUYK3%2FAYpyyV4E9YegBxZqLKjd2H6MWhHsfCOv2hh1jpGL%2FRiEaeNYQwX%2BqZO3ewtjDyy0OROjXjxXdIxPmbbjGJCSWVtNnXPl3IZ506Ol1MyvGE%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC OLYMPIACOS Piraeus 2005 PUMA Home Football Shirt Mens Vintage Soccer Jersey L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/je8AAeSwHO1qha7o/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "olympiacos-retro-2006-home",
-    teamKey: "olympiacos",
-    season: "2006",
-    typeKey: "retro",
-    colorHex: "#D2122E",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay ES", price: 23.93, shipping: 9.28, currency: "EUR", url: "https://www.ebay.es/itm/157796669516?_skw=Olympiacos+FC+home+soccer+jersey&hash=item24bd6a184c%3Ag%3AZ5oAAeSwnhhpygXl&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local FC OLYMPIAKOS El Pireo 2006 PUMA para hombre camiseta de fútbol vintage S", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/Z5oAAeSwnhhpygXl/s-l1600.jpg" },
-      { store: "eBay", price: 28.9, shipping: 11.0, currency: "USD", url: "https://www.ebay.com/itm/157812518780?_skw=Olympiacos+FC+home+soccer+jersey&hash=item24be5bef7c%3Ag%3Ax-sAAeSwsl9p00ZB&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC Olympiacos Red 2006 PUMA Home Football Shirt Men's Vintage Soccer Jersey L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/x-sAAeSwsl9p00ZB/s-l1600.jpg" },
     ],
   },
 {
@@ -62706,18 +62656,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 168.75, shipping: 29.32, currency: "EUR", url: "https://www.ebay.es/itm/286768878553?_skw=Chivas+Guadalajara+home+soccer+jersey&hash=item42c4c1d3d9%3Ag%3A39kAAeSw7IJooKKl&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local GRAIL Chivas Guadalajara Atlética 2003-04 XL Joya", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/39kAAeSw7IJooKKl/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "clubamerica-retro-2003-home",
-    teamKey: "clubamerica",
-    season: "2003",
-    typeKey: "retro",
-    colorHex: "#FFD700",
-    colorHexSecondary: "#00296B",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay", price: 399.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/820120608500?_skw=Club+Am%C3%A9rica+home+soccer+jersey&hash=itembef2ff5ef4%3Ag%3AeYkAAeSwi8lqph2B&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Vintage Nike Club America Home Jersey 2003-Long Sleeve Boys/Jrs-SMALL-New", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/eYkAAeSwi8lqph2B/s-l1600.jpg" },
     ],
   },
 {
@@ -94757,6 +94695,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay FR", price: 84.79, shipping: 19.74, currency: "EUR", url: "https://www.ebay.fr/itm/188889756653?_skw=Club+Am%C3%A9rica+maillot+domicile&hash=item2bfab4f3ed%3Ag%3A3hQAAOSwINZmhFAq&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Club América 2016-2017 Home Centenario Nike Águilas Liga MX Mexico soccer shirt", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/3hQAAOSwINZmhFAq/s-l1600.jpg" },
+      { store: "eBay", price: 41.99, shipping: 4.99, currency: "USD", url: "https://www.ebay.com/itm/326649354432?_skw=Club+Am%C3%A9rica+home+soccer+jersey&hash=item4c0dd198c0%3Ag%3AvVsAAeSwHQloVJf%7E&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Club America Retro 2017 Home Jersey (Sz XL)", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/vVsAAeSwHQloVJf~/s-l1600.jpg" },
     ],
   },
 
@@ -94795,6 +94734,8 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay DE", price: 109.99, shipping: 5.0, currency: "EUR", url: "https://www.ebay.de/itm/168654826599?_skw=Club+Am%C3%A9rica+Heimtrikot&hash=item27449c6c67%3Ag%3ApZgAAOSwPzhaHnyM&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "CA América,Club América Original Nike Heim Trikot 2003/04 \"Coca Cola\" Gr.XL Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/pZgAAOSwPzhaHnyM/s-l1600.jpg" },
+      { store: "eBay ES", price: 86.2, shipping: 18.6, currency: "EUR", url: "https://www.ebay.es/itm/177184042827?_skw=Club+Am%C3%A9rica+home+soccer+jersey&hash=item2940fdef4b%3Ag%3A8VgAAeSwF8BoSh3e&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local Nike Club América Águilas 2004 Dri-Fit talla grande ", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/8VgAAeSwF8BoSh3e/s-l1600.jpg" },
+      { store: "eBay", price: 399.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/820120608500?_skw=Club+Am%C3%A9rica+home+soccer+jersey&hash=itembef2ff5ef4%3Ag%3AeYkAAeSwi8lqph2B&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Vintage Nike Club America Home Jersey 2003-Long Sleeve Boys/Jrs-SMALL-New", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/eYkAAeSwi8lqph2B/s-l1600.jpg" },
     ],
   },
 {
@@ -94843,6 +94784,10 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay DE", price: 71.43, shipping: 11.93, currency: "EUR", url: "https://www.ebay.de/itm/236167902065?_skw=Olympiacos+FC+Heimtrikot&hash=item36fcb43371%3Ag%3ArdoAAOSw%7EnNoXSOI&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Olympiacos FC - Official Puma 2005/06 Vintage Home Football Jersey Kit Size XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/rdoAAOSw~nNoXSOI/s-l1600.jpg" },
+      { store: "eBay ES", price: 33.83, shipping: 9.28, currency: "EUR", url: "https://www.ebay.es/itm/157816826022?_skw=Olympiacos+FC+home+soccer+jersey&hash=item24be9da8a6%3Ag%3ABioAAeSwD2hq2IKv&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local FC Olympiacos roja 2005 PUMA para hombre camiseta de fútbol vintage L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/BioAAeSwD2hq2IKv/s-l1600.jpg" },
+      { store: "eBay", price: 43.12, shipping: 11.0, currency: "USD", url: "https://www.ebay.com/itm/158309318217?_skw=Olympiacos+FC+home+soccer+jersey&hash=item24dbf87e49%3Ag%3Aje8AAeSwHO1qha7o&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kYyJd%2F7PfWHvh0Xq633RvDdZDqLA%2FuUR2pe5nAGcVJDMBokBPXNTld1J5o7VA3QZHONTHXYwgtT6hVYMp78L%2FN7nwOge%2B6nMc1vvEE%2FUC1UY1%2BZqt0WofJOyXu3KzD7FWagKmgSaPx6QJzZoJFYfbW%2BbliLS%2Fw5e4pNajht7eFcTyd4KNkl6foJtI9coToEXguFJm8zQMECrR0XCmTUYK3%2FAYpyyV4E9YegBxZqLKjd2H6MWhHsfCOv2hh1jpGL%2FRiEaeNYQwX%2BqZO3ewtjDyy0OROjXjxXdIxPmbbjGJCSWVtNnXPl3IZ506Ol1MyvGE%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC OLYMPIACOS Piraeus 2005 PUMA Home Football Shirt Mens Vintage Soccer Jersey L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/je8AAeSwHO1qha7o/s-l1600.jpg" },
+      { store: "eBay ES", price: 23.93, shipping: 9.28, currency: "EUR", url: "https://www.ebay.es/itm/157796669516?_skw=Olympiacos+FC+home+soccer+jersey&hash=item24bd6a184c%3Ag%3AZ5oAAeSwnhhpygXl&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local FC OLYMPIAKOS El Pireo 2006 PUMA para hombre camiseta de fútbol vintage S", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/Z5oAAeSwnhhpygXl/s-l1600.jpg" },
+      { store: "eBay", price: 28.9, shipping: 11.0, currency: "USD", url: "https://www.ebay.com/itm/157812518780?_skw=Olympiacos+FC+home+soccer+jersey&hash=item24be5bef7c%3Ag%3Ax-sAAeSwsl9p00ZB&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC Olympiacos Red 2006 PUMA Home Football Shirt Men's Vintage Soccer Jersey L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/x-sAAeSwsl9p00ZB/s-l1600.jpg" },
     ],
   },
 {
