@@ -490,7 +490,9 @@ export default function JerseyDetailClient({
   function renderOfferCard(offer: Offer, idx: number) {
     const ships = shipsHere(offer);
     const match = offer.inStock && ships && matchesSize(offer);
-    const isBest = (offer === bestOffer || offer === otherVersionBest) && match;
+    const isBest = offer === bestOffer && match;
+    // Solo la chapa: "isBest" de los clics sigue siendo el mejor de la ficha.
+    const showBest = isBest || (offer === otherVersionBest && match);
     const isBestOfficial = offer === bestOfficial;
     // Cuando eBay devolvió un costo real de envío (+ impuestos
     // si aplica) en la misma moneda que el precio del
@@ -513,7 +515,7 @@ export default function JerseyDetailClient({
       <div
         key={offer.url}
         className={`vintage-card relative overflow-hidden rounded-2xl transition-opacity duration-300 ${
-          isBest ? "border-[#B8923F]/70 ring-1 ring-[#C9A24B]/30" : ""
+          showBest ? "border-[#B8923F]/70 ring-1 ring-[#C9A24B]/30" : ""
         }`}
       >
         <div
@@ -585,7 +587,7 @@ export default function JerseyDetailClient({
                   no badge, en vez de que el nombre de la tienda salte
                   de línea distinto según cuántos badges le tocaron. */}
               <div className="flex min-h-[20px] flex-wrap items-center gap-1.5">
-                {isBest && (
+                {showBest && (
                   <span className="rounded-full bg-[#B45309] px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-white">
                     {t.detail.bestPriceBadge}
                   </span>
@@ -668,7 +670,7 @@ export default function JerseyDetailClient({
               </p>
               <p
                 className={`text-lg font-semibold ${
-                  isBest ? "text-[#B45309]" : "text-[#3a3a36]"
+                  showBest ? "text-[#B45309]" : "text-[#3a3a36]"
                 }`}
               >
                 {formatOfferMoney(displayTotal, offer.currency, locale)}

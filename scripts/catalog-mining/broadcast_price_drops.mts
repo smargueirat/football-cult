@@ -46,6 +46,7 @@ import { commissionRate } from "../../src/lib/commissionRates";
 import { offerTotalInEUR, shippingUnknown, ticketTemplatePrices, type OfferCurrencyCode } from "../../src/lib/offerMoney";
 import { loadArchive, massDropDays, verifiedDrop } from "../../src/lib/priceArchive";
 import { isMarketplace, isReplica } from "../../src/lib/officialStores";
+import { countDistinctRetailers } from "../../src/lib/retailerFamily";
 import { PRODUCT_ID_ALIASES } from "../../src/data/productAliases";
 import {
   dataDir,
@@ -603,7 +604,15 @@ function newKitCandidates(state: State): NewKit[] {
   const now = new Date();
   // Temporada en curso: desde junio cuenta la que empieza ese año.
   const currentYear = now.getUTCMonth() >= 5 ? now.getUTCFullYear() : now.getUTCFullYear() - 1;
-  const renamed = new Set(Object.values(PRODUCT_ID_ALIASES));
+  // Renombre = mismo equipo y misma temporada con otro id. Un alias a OTRA
+  // temporada es una ficha retirada que redirige (hamburg-away-202526 ->
+  // hamburg-away-202627): esa sí puede ser nueva.
+  const seasonOf = (id: string) => /\d{4,6}/.exec(id)?.[0];
+  const renamed = new Set(
+    Object.entries(PRODUCT_ID_ALIASES)
+      .filter(([from, to]) => from.split("-")[0] === to.split("-")[0] && seasonOf(from) === seasonOf(to))
+      .map(([, to]) => to),
+  );
   const out = new Map<string, NewKit>();
   for (const p of products) {
     const seen = firstSeen[p.id];
@@ -615,8 +624,9 @@ function newKitCandidates(state: State): NewKit[] {
     const buyable = p.offers.filter((o) => o.inStock && !isReplica(o.store) && (o.store.startsWith("eBay") ? o.store === "eBay ES" : offerShipsTo(o.store, CHANNEL_COUNTRY)));
     // Al menos una tienda oficial (no marketplace): si no, no es un lanzamiento que valga anunciar.
     if (!buyable.some((o) => !isMarketplace(o.store))) continue;
-    const best = buyable.reduce((a, b) => (toEUR(a.price, a.currency) <= toEUR(b.price, b.currency) ? a : b));
-    const stores = new Set(buyable.map((o) => o.store)).size;
+    const official = buyable.filter((o) => !isMarketplace(o.store));
+    const best = official.reduce((a, b) => (toEUR(a.price, a.currency) <= toEUR(b.price, b.currency) ? a : b));
+    const stores = countDistinctRetailers(buyable);
     const url = `${SITE}/camiseta/${p.id}`;
     const title = `Camiseta ${teamNames[p.teamKey]?.es ?? p.teamKey} ${kitTypeName(p, "es")} ${p.season}`;
     out.set(key, {
