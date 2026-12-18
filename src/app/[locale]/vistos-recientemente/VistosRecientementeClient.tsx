@@ -2,21 +2,22 @@
 
 import { useEffect, useState } from "react";
 import Link from "@/lib/i18n/LocaleLink";
-import { Product, findProduct } from "@/data/products";
+import { useItems } from "@/lib/useItems";
 import { getRecentlyViewed } from "@/lib/recentlyViewed";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import ProductCard from "@/components/ProductCard";
 
 export default function VistosRecientementeClient() {
   const { t } = useLanguage();
-  const [products, setProducts] = useState<Product[]>([]);
-
-  useEffect(() => {
-    const ids = getRecentlyViewed();
-    setProducts(
-      ids.map((id) => findProduct(id)).filter((p): p is Product => Boolean(p))
-    );
-  }, []);
+  const [ids, setIds] = useState<string[] | null>(null);
+  useEffect(() => setIds(getRecentlyViewed()), []);
+  const items = useItems(ids ?? []);
+  const products = (ids ?? []).flatMap((id) => {
+    const item = items?.[id];
+    return item?.kind === "jersey" ? [item.product] : [];
+  });
+  // Sin "no viste nada" mientras se leen las vistas o llegan las fichas.
+  if (ids === null || (ids.length > 0 && items === null)) return <div className="flex-1" />;
 
   return (
     <div className="mx-auto w-full max-w-6xl flex-1 px-6 py-10">

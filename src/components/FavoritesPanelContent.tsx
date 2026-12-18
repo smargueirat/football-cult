@@ -1,19 +1,9 @@
 "use client";
 
 import Link from "@/lib/i18n/LocaleLink";
-import {
-  bestOfferForCountry,
-  displayTitleForCountry,
-  findProduct,
-  offerTotal,
-  teamNames,
-  kitTypeName,
-} from "@/data/products";
-import { bootProducts } from "@/data/boots";
-import { gloveProducts } from "@/data/gloves";
-import { ballProducts } from "@/data/balls";
-import { ticketProducts } from "@/data/tickets";
-import { apparelProducts } from "@/data/apparel";
+import { bestOfferForCountry, displayTitleForCountry, kitTypeName, teamNames } from "@/lib/productMeta";
+import { offerTotal } from "@/lib/offerMoney";
+import { useItems } from "@/lib/useItems";
 import { ticketOfferTotalInEUR } from "@/lib/offerMoney";
 import { formatOfferMoney, bootOfferTotalInEUR, offerTotalInEUR } from "@/lib/offerMoney";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
@@ -35,28 +25,15 @@ export default function FavoritesPanelContent({ onNavigate }: { onNavigate: () =
   const { locale, t } = useLanguage();
   const { countryCode } = useCountry();
   const { favorites } = useFavorites();
+  const items = useItems(favorites);
 
   const savedItems = favorites
-    .map((id) => {
-      const product = findProduct(id);
-      if (product) return { kind: "jersey" as const, id, product };
-      const boot = bootProducts.find((b) => b.id === id);
-      if (boot) return { kind: "boot" as const, id, boot };
-      const glove = gloveProducts.find((g) => g.id === id);
-      if (glove) return { kind: "glove" as const, id, glove };
-      const ball = ballProducts.find((b) => b.id === id);
-      if (ball) return { kind: "ball" as const, id, ball };
-      const ticket = ticketProducts.find((tk) => tk.id === id);
-      if (ticket) return { kind: "ticket" as const, id, ticket };
-      const apparel = apparelProducts.find((a) => a.id === id);
-      if (apparel) return { kind: "apparel" as const, id, apparel };
-      return null;
-    })
+    .map((id) => (items?.[id] ? { id, ...items[id] } : null))
     .filter((item): item is NonNullable<typeof item> => item !== null);
 
   return (
     <>
-      {savedItems.length === 0 ? (
+      {favorites.length > 0 && items === null ? null : savedItems.length === 0 ? (
         <p className="text-xs text-[#675c44]">{t.favoritesPanel.empty}</p>
       ) : (
         <ul className="flex max-h-72 flex-col gap-1 overflow-y-auto">

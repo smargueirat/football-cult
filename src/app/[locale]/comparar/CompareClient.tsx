@@ -1,20 +1,15 @@
 "use client";
 
 import Link from "@/lib/i18n/LocaleLink";
-import {
-  Offer,
-  Product,
-  displayTitleForCountry,
-  findProduct,
-  offerTotal,
-  teamNames,
-  kitTypeName,
-} from "@/data/products";
-import { BootOffer, BootProduct, bootProducts } from "@/data/boots";
-import { GloveOffer, GloveProduct, gloveProducts } from "@/data/gloves";
-import { BallOffer, BallProduct, ballProducts } from "@/data/balls";
-import { TicketOffer, TicketProduct, ticketProducts } from "@/data/tickets";
-import { ApparelOffer, ApparelProduct, apparelProducts } from "@/data/apparel";
+import type { Offer, Product } from "@/data/products";
+import { displayTitleForCountry, kitTypeName, teamNames } from "@/lib/productMeta";
+import { offerTotal } from "@/lib/offerMoney";
+import { useItems } from "@/lib/useItems";
+import type { BootOffer, BootProduct } from "@/data/boots";
+import type { GloveOffer, GloveProduct } from "@/data/gloves";
+import type { BallOffer, BallProduct } from "@/data/balls";
+import type { TicketOffer, TicketProduct } from "@/data/tickets";
+import type { ApparelOffer, ApparelProduct } from "@/data/apparel";
 import { bootOfferTotalInEUR, offerTotalInEUR, ticketOfferTotalInEUR } from "@/lib/offerMoney";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { useCompare } from "@/lib/compare/CompareContext";
@@ -91,88 +86,39 @@ export default function CompareClient() {
   // puede comparar entre distintos proveedores del MISMO producto, no
   // solo entre productos distintos. Si dos o más entradas comparten
   // producto, marcamos la más barata de ese grupo como "mejor precio".
+  const items = useItems(compareList.map((e) => e.productId));
   const cards: CompareCard[] = compareList
     .map((entry): CompareCard | null => {
-      const product = findProduct(entry.productId);
-      if (product) {
-        const offer = product.offers.find((o) => o.store === entry.store);
-        if (!offer) return null;
-        return {
-          key: `${entry.productId}-${entry.store}`,
-          kind: "jersey",
-          productId: entry.productId,
-          store: entry.store,
-          product,
-          offer,
-          isBest: false,
-        };
+      const item = items?.[entry.productId];
+      if (!item) return null;
+      const base = { key: `${entry.productId}-${entry.store}`, productId: entry.productId, store: entry.store, isBest: false };
+      // La oferta de ESA tienda; si ya no está, la entrada no se muestra.
+      switch (item.kind) {
+        case "jersey": {
+          const offer = item.product.offers.find((o) => o.store === entry.store);
+          return offer ? { ...base, kind: "jersey", product: item.product, offer } : null;
+        }
+        case "boot": {
+          const offer = item.boot.offers.find((o) => o.store === entry.store);
+          return offer ? { ...base, kind: "boot", boot: item.boot, offer } : null;
+        }
+        case "glove": {
+          const offer = item.glove.offers.find((o) => o.store === entry.store);
+          return offer ? { ...base, kind: "glove", glove: item.glove, offer } : null;
+        }
+        case "ball": {
+          const offer = item.ball.offers.find((o) => o.store === entry.store);
+          return offer ? { ...base, kind: "ball", ball: item.ball, offer } : null;
+        }
+        case "ticket": {
+          const offer = item.ticket.offers.find((o) => o.store === entry.store);
+          return offer ? { ...base, kind: "ticket", ticket: item.ticket, offer } : null;
+        }
+        case "apparel": {
+          const offer = item.apparel.offers.find((o) => o.store === entry.store);
+          return offer ? { ...base, kind: "apparel", apparel: item.apparel, offer } : null;
+        }
       }
-      const boot = bootProducts.find((b) => b.id === entry.productId);
-      const bootOffer = boot?.offers.find((o) => o.store === entry.store);
-      if (boot && bootOffer) {
-        return {
-          key: `${entry.productId}-${entry.store}`,
-          kind: "boot",
-          productId: entry.productId,
-          store: entry.store,
-          boot,
-          offer: bootOffer,
-          isBest: false,
-        };
-      }
-      const glove = gloveProducts.find((g) => g.id === entry.productId);
-      const gloveOffer = glove?.offers.find((o) => o.store === entry.store);
-      if (glove && gloveOffer) {
-        return {
-          key: `${entry.productId}-${entry.store}`,
-          kind: "glove",
-          productId: entry.productId,
-          store: entry.store,
-          glove,
-          offer: gloveOffer,
-          isBest: false,
-        };
-      }
-      const ball = ballProducts.find((b) => b.id === entry.productId);
-      const ballOffer = ball?.offers.find((o) => o.store === entry.store);
-      if (ball && ballOffer) {
-        return {
-          key: `${entry.productId}-${entry.store}`,
-          kind: "ball",
-          productId: entry.productId,
-          store: entry.store,
-          ball,
-          offer: ballOffer,
-          isBest: false,
-        };
-      }
-      const ticket = ticketProducts.find((tk) => tk.id === entry.productId);
-      const ticketOffer = ticket?.offers.find((o) => o.store === entry.store);
-      if (ticket && ticketOffer) {
-        return {
-          key: `${entry.productId}-${entry.store}`,
-          kind: "ticket",
-          productId: entry.productId,
-          store: entry.store,
-          ticket,
-          offer: ticketOffer,
-          isBest: false,
-        };
-      }
-      const apparel = apparelProducts.find((a) => a.id === entry.productId);
-      const apparelOffer = apparel?.offers.find((o) => o.store === entry.store);
-      if (apparel && apparelOffer) {
-        return {
-          key: `${entry.productId}-${entry.store}`,
-          kind: "apparel",
-          productId: entry.productId,
-          store: entry.store,
-          apparel,
-          offer: apparelOffer,
-          isBest: false,
-        };
-      }
-      return null;
     })
     .filter((c): c is CompareCard => c !== null);
 
@@ -212,7 +158,7 @@ export default function CompareClient() {
         )}
       </div>
 
-      {cards.length === 0 ? (
+      {compareList.length > 0 && items === null ? null : cards.length === 0 ? (
         <div className="glass-panel flex flex-col items-center gap-4 rounded-3xl border border-[#C9A24B]/25 p-10 text-center">
           <p className="text-[#675c44]">{t.compare.empty}</p>
           <Link

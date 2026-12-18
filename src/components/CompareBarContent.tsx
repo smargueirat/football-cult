@@ -4,12 +4,8 @@ import Link from "@/lib/i18n/LocaleLink";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { useCompare } from "@/lib/compare/CompareContext";
 import { useCountry } from "@/lib/country/CountryContext";
-import { displayTitleForCountry, findProduct, teamNames, kitTypeName } from "@/data/products";
-import { bootProducts } from "@/data/boots";
-import { gloveProducts } from "@/data/gloves";
-import { ballProducts } from "@/data/balls";
-import { ticketProducts } from "@/data/tickets";
-import { apparelProducts } from "@/data/apparel";
+import { displayTitleForCountry, teamNames, kitTypeName } from "@/lib/productMeta";
+import { useItems } from "@/lib/useItems";
 
 // Separado de CompareBar.tsx a propósito -- ver el comentario largo ahí.
 // Este archivo (y sólo este) tiene el import real de products.ts, así
@@ -23,22 +19,9 @@ export default function CompareBarContent() {
   const { countryCode } = useCountry();
   const { compareList, toggleCompare, clearCompare } = useCompare();
 
+  const items = useItems(compareList.map((e) => e.productId));
   const entries = compareList
-    .map((entry) => {
-      const product = findProduct(entry.productId);
-      if (product) return { entry, kind: "jersey" as const, product };
-      const boot = bootProducts.find((b) => b.id === entry.productId);
-      if (boot) return { entry, kind: "boot" as const, boot };
-      const glove = gloveProducts.find((g) => g.id === entry.productId);
-      if (glove) return { entry, kind: "glove" as const, glove };
-      const ball = ballProducts.find((b) => b.id === entry.productId);
-      if (ball) return { entry, kind: "ball" as const, ball };
-      const ticket = ticketProducts.find((tk) => tk.id === entry.productId);
-      if (ticket) return { entry, kind: "ticket" as const, ticket };
-      const apparel = apparelProducts.find((a) => a.id === entry.productId);
-      if (apparel) return { entry, kind: "apparel" as const, apparel };
-      return null;
-    })
+    .map((entry) => (items?.[entry.productId] ? { entry, ...items[entry.productId] } : null))
     .filter((e): e is NonNullable<typeof e> => e !== null);
 
   return (

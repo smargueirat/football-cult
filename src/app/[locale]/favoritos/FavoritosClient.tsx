@@ -1,12 +1,7 @@
 "use client";
 
 import Link from "@/lib/i18n/LocaleLink";
-import { findProduct } from "@/data/products";
-import { bootProducts } from "@/data/boots";
-import { gloveProducts } from "@/data/gloves";
-import { ballProducts } from "@/data/balls";
-import { ticketProducts } from "@/data/tickets";
-import { apparelProducts } from "@/data/apparel";
+import { useItems } from "@/lib/useItems";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { useFavorites } from "@/lib/favorites/FavoritesContext";
 import ProductCard from "@/components/ProductCard";
@@ -21,24 +16,14 @@ import TicketCard from "@/components/TicketCard";
 export default function FavoritosClient() {
   const { t } = useLanguage();
   const { favorites } = useFavorites();
+  const items = useItems(favorites);
 
   const savedItems = favorites
-    .map((id) => {
-      const product = findProduct(id);
-      if (product) return { kind: "jersey" as const, id, product };
-      const boot = bootProducts.find((b) => b.id === id);
-      if (boot) return { kind: "boot" as const, id, boot };
-      const glove = gloveProducts.find((g) => g.id === id);
-      if (glove) return { kind: "glove" as const, id, glove };
-      const ball = ballProducts.find((b) => b.id === id);
-      if (ball) return { kind: "ball" as const, id, ball };
-      const ticket = ticketProducts.find((tk) => tk.id === id);
-      if (ticket) return { kind: "ticket" as const, id, ticket };
-      const apparel = apparelProducts.find((a) => a.id === id);
-      if (apparel) return { kind: "apparel" as const, id, apparel };
-      return null;
-    })
+    .map((id) => (items?.[id] ? { id, ...items[id] } : null))
     .filter((item): item is NonNullable<typeof item> => item !== null);
+
+  // Sin el aviso de "vacío" mientras llegan las fichas.
+  const loading = favorites.length > 0 && items === null;
 
   return (
     <div className="mx-auto w-full max-w-6xl flex-1 px-6 py-10">
@@ -49,7 +34,7 @@ export default function FavoritosClient() {
         <p className="mb-6 mt-1 text-sm text-[#675c44]">{t.favoritesPage.priceAlertNote}</p>
       )}
 
-      {savedItems.length === 0 ? (
+      {loading ? null : savedItems.length === 0 ? (
         <div className="glass-panel flex flex-col items-center gap-4 rounded-3xl border border-[#C9A24B]/25 p-10 text-center">
           <p className="text-[#675c44]">{t.favoritesPage.empty}</p>
           <Link
