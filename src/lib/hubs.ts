@@ -35,6 +35,8 @@ function byTeam(): Map<string, HubItem[]> {
     list.sort(
       (a, b) =>
         seasonSortValue(b.product.season) - seasonSortValue(a.product.season) ||
+        // "2026/27" y "2026" valen lo mismo: sin esto la página de equipo las intercala.
+        b.product.season.localeCompare(a.product.season) ||
         TYPE_ORDER.indexOf(a.product.typeKey) - TYPE_ORDER.indexOf(b.product.typeKey) ||
         a.eur - b.eur
     );
