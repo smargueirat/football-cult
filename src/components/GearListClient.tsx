@@ -16,21 +16,21 @@ import { markCatalogVisited } from "@/lib/search/catalogVisit";
 import { useSearchFilter } from "@/lib/search/SearchFilterContext";
 import { offersWithSize, sortedSizes } from "@/lib/sizeScope";
 
-// Listado para guantes y pelotas. No se integró en SearchExplorer.tsx a
-// propósito -- es un componente grande y compartido con camisetas/botas,
-// tocarlo para sumar 2 tipos de producto más es un cambio aparte que
-// conviene revisar por separado en vez de arriesgar una regresión ahí
-// solo para esto. Reusa Chip/ScrollArrowRow y (agregado 2026-09-18,
-// pedido explícito del usuario: "los filtros tienen que tener este
-// formato siempre, como hiciste con los botines") FilterSheet/
-// SortDropdown -- el mismo bottom-sheet de Filtros + dropdown de Orden
-// que ya usa SearchExplorer para botas, extraídos a componentes
-// compartidos para no duplicar ese formato a mano en cada sección.
+// Listado de equipamiento: guantes, pelotas, ropa y entrenamiento. Grilla +
+// búsqueda + Filtros/Orden con el mismo formato que botas (pedido del
+// usuario: "los filtros tienen que tener este formato siempre"). Ropa y
+// entrenamiento suman la fila de Tipo (`types`); guantes y pelotas no la
+// tienen. Hasta el 2026-12-18 eran dos copias casi idénticas
+// (GearListClient y ApparelListClient): unificadas en la convergencia de
+// componentes de la auditoría.
+export const APPAREL_TYPES = ["shorts", "jacket", "pants", "socks", "sweatshirt", "polo", "set", "tshirt", "shinguards", "bag", "armband", "baselayer"] as const;
+
 interface GearOffer {
   store: string;
   url?: string;
   h?: string;
   price: number;
+  priceMax?: number;
   shipping: number;
   currency: "EUR" | "GBP" | "CLP" | "MXN" | "COP";
   imageUrl?: string;
@@ -42,31 +42,44 @@ interface GearProductLike {
   brand: string;
   model: string;
   colour: string;
+  type?: string;
   offers: GearOffer[];
 }
 
-type SortKey = "priceAsc" | "priceDesc";
+type SortKey = "relevance" | "priceAsc" | "priceDesc";
 const PAGE_SIZE = 24;
 
 export default function GearListClient({
   items,
-  basePath,
   pageTitle,
   pageSubtitle,
+  types = [],
+  typeLabel = (ty) => ty,
+  typeFilterLabel = "",
+  basePath,
   total,
+  relevance = false,
 }: {
   items: GearProductLike[];
-  basePath: "guantes" | "pelotas";
   pageTitle: string;
   pageSubtitle: string;
+  /** Fila de Tipo (ropa, entrenamiento); sin tipos no se muestra. */
+  types?: readonly string[];
+  typeLabel?: (ty: string) => string;
+  typeFilterLabel?: string;
+  basePath: "guantes" | "pelotas" | "ropa" | "entrenamiento";
+  /** Total real mientras llega el listado completo (useGearList). */
   total?: number;
+  /** El listado ya llega ordenado por relevancia (src/lib/gearList.ts): es el orden por defecto. */
+  relevance?: boolean;
 }) {
   const { t, locale } = useLanguage();
   const { countryCode } = useCountry();
   const [query, setQuery] = useState("");
   const [visible, setVisible] = useState(PAGE_SIZE);
   const [filtersOpen, setFiltersOpen] = useState(false);
-  const [sortBy, setSortBy] = useState<SortKey>("priceAsc");
+  const [sortBy, setSortBy] = useState<SortKey>(relevance ? "relevance" : "priceAsc");
+  const [typeFilter, setTypeFilter] = useState<string>("");
   const [brandFilter, setBrandFilter] = useState("");
   // En el contexto (por sección) para que la ficha sepa con qué talla se llegó.
   const { gearSize, setGearSize } = useSearchFilter();
@@ -78,34 +91,39 @@ export default function GearListClient({
     markCatalogVisited();
   }, []);
 
-  const activeFilterCount = [brandFilter, sizeFilter, colourFilter].filter(Boolean).length;
+  const activeFilterCount = [typeFilter, brandFilter, sizeFilter, colourFilter].filter(Boolean).length;
 
   // Hasta que llega el listado completo (useGearList) hay solo las primeras fichas.
 
   const pending = total != null && items.length < total;
   function clearAllFilters() {
+    setTypeFilter("");
     setBrandFilter("");
     setSizeFilter("");
     setColourFilter("");
     setVisible(PAGE_SIZE);
   }
 
+  const scopedByType = useMemo(
+    () => (typeFilter ? items.filter((i) => i.type === typeFilter) : items),
+    [items, typeFilter],
+  );
   const brands = useMemo(
-    () => [...new Set(items.map((i) => i.brand))].sort((a, b) => a.localeCompare(b)),
-    [items],
+    () => [...new Set(scopedByType.map((i) => i.brand))].sort((a, b) => a.localeCompare(b)),
+    [scopedByType],
   );
   const sizes = useMemo(
     () =>
-      // Una chip por talla aunque cada tienda la escriba distinto ("Talla 8"/"8").
-      sortedSizes(items.flatMap((i) => i.offers.flatMap((o) => o.sizes))),
-    [items],
+      // Una chip por talla aunque cada tienda la escriba distinto ("XXL"/"2XL").
+      sortedSizes(scopedByType.flatMap((i) => i.offers.flatMap((o) => o.sizes))),
+    [scopedByType],
   );
   const colours = useMemo(
     () =>
-      [...new Set(items.map((i) => i.colour))]
+      [...new Set(scopedByType.map((i) => i.colour))]
         .filter((c) => c && c !== "N/D")
         .sort((a, b) => a.localeCompare(b)),
-    [items],
+    [scopedByType],
   );
 
   const filtered = useMemo(() => {
@@ -117,14 +135,20 @@ export default function GearListClient({
       : items;
     const base = pool.filter((i) => {
       if (q && !`${i.brand} ${i.model}`.toLowerCase().includes(q)) return false;
+      if (typeFilter && i.type !== typeFilter) return false;
       if (!shipsAnywhere(i.offers, countryCode)) return false;
       if (brandFilter && i.brand !== brandFilter) return false;
       if (colourFilter && i.colour !== colourFilter) return false;
       return true;
     });
     const total = (p: GearProductLike) => Math.min(...offersForCountry(p.offers, countryCode).map(offerTotalInEUR));
+    if (sortBy === "relevance") return base; // el orden del array ya es el de relevancia
     return [...base].sort((a, b) => (sortBy === "priceAsc" ? total(a) - total(b) : total(b) - total(a)));
-  }, [items, query, brandFilter, sizeFilter, colourFilter, sortBy, countryCode]);
+  }, [items, query, typeFilter, brandFilter, sizeFilter, colourFilter, sortBy, countryCode]);
+
+  function resetPage() {
+    setVisible(PAGE_SIZE);
+  }
 
   return (
     <div className="mx-auto w-full max-w-[1800px] px-4 py-6 sm:px-8">
@@ -152,7 +176,7 @@ export default function GearListClient({
               value={query}
               onChange={(e) => {
                 setQuery(e.target.value);
-                setVisible(PAGE_SIZE);
+                resetPage();
               }}
               placeholder={t.search.placeholderGear}
               className="w-full rounded-2xl border border-[#C9A24B]/30 bg-[#FFFDF8] py-4 pl-12 pr-11 text-base text-[#1a1a1a] placeholder-[#a8926a] outline-none transition focus:border-[#1B3B2B]/40 focus:bg-white focus:ring-2 focus:ring-[#1B3B2B]/10"
@@ -179,6 +203,7 @@ export default function GearListClient({
             value={sortBy}
             onChange={setSortBy}
             options={[
+              ...(relevance ? [{ key: "relevance" as const, label: t.search.sortRelevance }] : []),
               { key: "priceAsc", label: t.search.sortPriceAsc },
               { key: "priceDesc", label: t.search.sortPriceDesc },
             ]}
@@ -211,14 +236,30 @@ export default function GearListClient({
         activeCount={activeFilterCount}
         onClear={clearAllFilters}
       >
+        {types.length > 0 && (
+        <div className="flex flex-col gap-1.5">
+          <span className="text-xs text-[#675c44]">{typeFilterLabel}:</span>
+          <ScrollArrowRow className="-mx-5 gap-2 px-5">
+            <Chip active={typeFilter === ""} onClick={() => { setTypeFilter(""); resetPage(); }} className="flex-shrink-0 whitespace-nowrap">
+              {t.search.allCategories}
+            </Chip>
+            {types.map((ty) => (
+              <Chip key={ty} active={typeFilter === ty} onClick={() => { setTypeFilter(ty); setBrandFilter(""); setSizeFilter(""); setColourFilter(""); resetPage(); }} className="flex-shrink-0 whitespace-nowrap">
+                {typeLabel(ty)}
+              </Chip>
+            ))}
+          </ScrollArrowRow>
+        </div>
+        )}
+
         <div className="flex flex-col gap-1.5">
           <span className="text-xs text-[#675c44]">{t.search.brandLabel}:</span>
           <ScrollArrowRow className="-mx-5 gap-2 px-5">
-            <Chip active={brandFilter === ""} onClick={() => { setBrandFilter(""); setVisible(PAGE_SIZE); }} className="flex-shrink-0 whitespace-nowrap">
+            <Chip active={brandFilter === ""} onClick={() => { setBrandFilter(""); resetPage(); }} className="flex-shrink-0 whitespace-nowrap">
               {t.search.allCategories}
             </Chip>
             {brands.map((b) => (
-              <Chip key={b} active={brandFilter === b} onClick={() => { setBrandFilter(b); setVisible(PAGE_SIZE); }} className="flex-shrink-0 whitespace-nowrap">
+              <Chip key={b} active={brandFilter === b} onClick={() => { setBrandFilter(b); resetPage(); }} className="flex-shrink-0 whitespace-nowrap">
                 {b}
               </Chip>
             ))}
@@ -228,11 +269,11 @@ export default function GearListClient({
         <div className="flex flex-col gap-1.5">
           <span className="text-xs text-[#675c44]">{t.search.sizeLabel}:</span>
           <ScrollArrowRow className="-mx-5 gap-2 px-5">
-            <Chip active={sizeFilter === ""} onClick={() => { setSizeFilter(""); setVisible(PAGE_SIZE); }} className="flex-shrink-0 whitespace-nowrap">
+            <Chip active={sizeFilter === ""} onClick={() => { setSizeFilter(""); resetPage(); }} className="flex-shrink-0 whitespace-nowrap">
               {t.search.allCategories}
             </Chip>
             {sizes.map((s) => (
-              <Chip key={s} active={sizeFilter === s} onClick={() => { setSizeFilter(s); setVisible(PAGE_SIZE); }} className="flex-shrink-0 whitespace-nowrap">
+              <Chip key={s} active={sizeFilter === s} onClick={() => { setSizeFilter(s); resetPage(); }} className="flex-shrink-0 whitespace-nowrap">
                 {s}
               </Chip>
             ))}
@@ -242,11 +283,11 @@ export default function GearListClient({
         <div className="flex flex-col gap-1.5">
           <span className="text-xs text-[#675c44]">{t.search.colorLabel}:</span>
           <ScrollArrowRow className="-mx-5 gap-2 px-5">
-            <Chip active={colourFilter === ""} onClick={() => { setColourFilter(""); setVisible(PAGE_SIZE); }} className="flex-shrink-0 whitespace-nowrap">
+            <Chip active={colourFilter === ""} onClick={() => { setColourFilter(""); resetPage(); }} className="flex-shrink-0 whitespace-nowrap">
               {t.search.allCategories}
             </Chip>
             {colours.map((c) => (
-              <Chip key={c} active={colourFilter === c} onClick={() => { setColourFilter(c); setVisible(PAGE_SIZE); }} className="flex-shrink-0 whitespace-nowrap">
+              <Chip key={c} active={colourFilter === c} onClick={() => { setColourFilter(c); resetPage(); }} className="flex-shrink-0 whitespace-nowrap">
                 {localizeGearColour(c, locale)}
               </Chip>
             ))}

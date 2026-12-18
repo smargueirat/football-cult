@@ -2,14 +2,14 @@
 
 import type { GearListProps } from "@/lib/gearList";
 import { useGearList } from "@/lib/useGearList";
-import ApparelListClient, { APPAREL_TYPES } from "@/components/ApparelListClient";
+import GearListClient, { APPAREL_TYPES } from "@/components/GearListClient";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 
 export default function RopaPageClient({ list }: { list: GearListProps }) {
   const items = useGearList(list);
   const { t } = useLanguage();
   return (
-    <ApparelListClient
+    <GearListClient
       items={items}
       total={list.total}
       pageTitle={t.ropa.pageTitle}
