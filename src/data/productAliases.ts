@@ -10,6 +10,24 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-18: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "stokecity-retro-2001-home": "stokecity-retro-1999-home",
+  "penarol-home-2026": "penarol-retro-2023-home",
+  "watford-home-202526": "watford-home-202627",
+  "paisesbajos-retro-197476-home": "paisesbajos-retro-1988-home",
+  "riverplate-retro-2024-away": "riverplate-retro-202425-away",
+  "barcelona-home-women": "barcelona-home-202627-women",
+  "realmadrid-retro-2022-away": "realmadrid-retro-202223-away",
+  "islandia-retro-2024-away": "islandia-retro-202425-away",
+  "napoli-retro-1991-away": "napoli-retro-198889-away",
+  "georgia-retro-202425-away": "georgia-retro-2024-away",
+  "racingclub-retro-2022-away": "racingclub-retro-2021-away",
+  "corinthians-retro-1982-home": "corinthians-retro-2011-home",
+  "chivas-retro-2000-home": "chivas-retro-199900-home",
+  "colocolo-home-2026": "colocolo-retro-2008-home",
+  "velez-away-2026": "velez-retro-1998-away",
+  "lafc-retro-2024-home": "lafc-retro-202425-home",
   // 2026-12-18: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
   "clubamerica-retro-2004-home": "clubamerica-retro-200304-home",
@@ -1295,7 +1313,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "juventus-retro-199596-home": "juventus-retro-1995-home",
   "napoli-retro-199091-home": "napoli-retro-198687-home",
   "augsburg-home-202526": "augsburg-retro-202425-home",
-  "islandia-retro-202425-away": "islandia-retro-2024-away",
+  "islandia-retro-202425-away": "islandia-retro-202425-away",
   "mexico-retro-2004-away": "mexico-retro-200809-away",
   "psg-retro-200001-away": "psg-retro-199900-away",
   "birminghamcity-retro-202425-third": "birminghamcity-third-202526",
@@ -1751,7 +1769,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "roma-retro-2019-home": "roma-retro-201920-home",
   "roma-retro-2022-home": "roma-retro-202223-home",
   "sunderland-retro-1998-away": "sunderland-retro-199899-away",
-  "tottenham-retro-2018-away": "tottenham-retro-201718-away",
+  "tottenham-retro-2018-away": "tottenham-retro-201819-away",
   "toulouse-retro-2020-away": "toulouse-retro-201920-away",
   "valencia-retro-2016-third": "valencia-retro-201617-third",
   "villarreal-retro-2010-home": "villarreal-retro-201011-home",
