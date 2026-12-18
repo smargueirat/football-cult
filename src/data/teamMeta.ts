@@ -315,6 +315,7 @@ export const TEAM_LEAGUE: Record<string, string> = {
   urawareds: "j-league",
   yokohamafmarinos: "j-league",
   keralablasters: "liga-india",
+  northeastunited: "liga-india",
   kaizerchiefs: "liga-sudafrica",
   orlandopirates: "liga-sudafrica",
   wydad: "liga-marruecos",
