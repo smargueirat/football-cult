@@ -4,7 +4,8 @@
 //   npx tsx scripts/catalog-mining/broadcast_price_drops.mts             # publica si hay credenciales
 //
 // Corre DESPUÉS de track_price_drops.mts, como último paso del escaneo
-// nocturno: elige las mejores bajadas y las publica.
+// nocturno: elige las mejores bajadas y las publica. Desde 2026-12-18 también
+// anuncia las camisetas nuevas de la temporada (newKits, al final del archivo).
 //
 // Por qué existe: el sitio no recibe visitas de búsqueda orgánica y un canal
 // de chollos no necesita autoridad de dominio. Pero un canal que publica
@@ -44,6 +45,8 @@ import { localizeGearModel } from "../../src/lib/gearText";
 import { commissionRate } from "../../src/lib/commissionRates";
 import { offerTotalInEUR, shippingUnknown, ticketTemplatePrices, type OfferCurrencyCode } from "../../src/lib/offerMoney";
 import { loadArchive, massDropDays, verifiedDrop } from "../../src/lib/priceArchive";
+import { isMarketplace, isReplica } from "../../src/lib/officialStores";
+import { PRODUCT_ID_ALIASES } from "../../src/data/productAliases";
 import {
   dataDir,
   readFollowers,
@@ -370,11 +373,11 @@ class TelegramError extends Error {
   }
 }
 
-async function send(token: string, chat: string, c: Candidate): Promise<void> {
+async function send(token: string, chat: string, c: { imageUrl?: string; text: string }): Promise<void> {
   const base = `https://api.telegram.org/bot${token}`;
   const body = c.imageUrl
-    ? { chat_id: chat, photo: c.imageUrl, caption: caption(c), parse_mode: "HTML" }
-    : { chat_id: chat, text: caption(c), parse_mode: "HTML" };
+    ? { chat_id: chat, photo: c.imageUrl, caption: c.text, parse_mode: "HTML" }
+    : { chat_id: chat, text: c.text, parse_mode: "HTML" };
   const res = await fetch(`${base}/${c.imageUrl ? "sendPhoto" : "sendMessage"}`, {
     method: "POST",
     headers: { "content-type": "application/json" },
@@ -394,8 +397,8 @@ async function send(token: string, chat: string, c: Candidate): Promise<void> {
 // canal, más una línea para darse de baja. Va como texto (no como foto): la
 // vista previa del enlace ya muestra la imagen de la ficha, y un mensaje
 // privado no puede fallar por una foto que Telegram rechace.
-async function sendPrivate(token: string, chat: string, c: Candidate): Promise<void> {
-  const text = `${caption(c)}\n\n<i>Sigues a ${escapeHtml(teamNames[c.teamKey as keyof typeof teamNames]?.es ?? c.teamKey ?? "")} · /stop para no recibir más avisos</i>`;
+async function sendPrivate(token: string, chat: string, body: string, teamKey: string | undefined): Promise<void> {
+  const text = `${body}\n\n<i>Sigues a ${escapeHtml(teamNames[teamKey as keyof typeof teamNames]?.es ?? teamKey ?? "")} · /stop para no recibir más avisos</i>`;
   for (let attempt = 0; attempt < 2; attempt++) {
     const res = await fetch(`https://api.telegram.org/bot${token}/sendMessage`, {
       method: "POST",
@@ -453,7 +456,7 @@ async function notifyFollowers(token: string | undefined, all: Candidate[]): Pro
     }
     for (const c of picks) {
       try {
-        await sendPrivate(token, chat, c);
+        await sendPrivate(token, chat, caption(c), c.teamKey);
         (sent[chat] ??= {})[c.key] = new Date().toISOString();
         delivered++;
       } catch (e) {
@@ -537,7 +540,7 @@ async function main() {
     console.log(`\n--- ${c.section} · valor ${c.score.toFixed(2)} ---\n${caption(c)}`);
     console.log(`[foto] ${c.imageUrl ?? "sin foto -- se publica como texto"}`);
     if (dryRun) continue;
-    await send(token!, chat!, c);
+    await send(token!, chat!, { imageUrl: c.imageUrl, text: caption(c) });
     state[c.key] = new Date().toISOString();
     // Se guarda tras CADA envío: si uno falla a mitad de tanda, los ya
     // publicados quedan recordados y mañana no se repiten (pasó el 2026-10-10).
@@ -559,6 +562,113 @@ async function main() {
 
   // Los avisos privados solo necesitan el token (no el canal). Sin token: ensayo.
   await notifyFollowers(token, everything);
+
+  await newKits(dryRun ? undefined : token, dryRun ? undefined : chat, token && !FORCE_DRY_RUN ? token : undefined);
+}
+
+// ---------------------------------------------------------------------------
+// "Ya salió la nueva de tu club" (idea 4 de docs/propuestas-ideas-2026-12-17.md,
+// OK del dueño 2026-12-18). Una camiseta de partido de la temporada en curso
+// que entró al catálogo ANTES de hoy (así su ficha ya se desplegó anoche) y que
+// todavía no se anunció: un mensaje al canal (como mucho NEW_PER_RUN por noche)
+// y un aviso privado a quien sigue a ese equipo.
+//
+// "Entró al catálogo" no es "salió a la venta hoy": puede ser una tienda nueva
+// que la trajo tarde. Por eso el texto dice "ya la comparamos", nunca "acaba de
+// salir". Un id renombrado tampoco es nuevo: si un alias apunta a él, se salta.
+// Fuera del repo (como los avisos privados): así el escaneo no deja cambios sin commitear.
+const NEW_STATE_PATH = path.join(dataDir(), "telegram_new_kits.json");
+const FIRST_SEEN_PATH = path.join(REPO_ROOT, "src", "data", "productFirstSeen.json");
+const NEW_PER_RUN = 3;
+/** Más vieja que esto ya no es noticia aunque no se haya anunciado. También
+ *  acota la primera noche: no hay atraso que vaciar (25 altas en 30 días al
+ *  2026-12-18, con un pico de 10 el día que entró una tienda nueva). */
+const NEW_WINDOW_DAYS = 7;
+const NEW_STATE_DAYS = 90;
+const MATCH_KITS = new Set(["home", "away", "third", "fourth"]);
+
+interface NewKit {
+  /** equipo|equipación|temporada: los colorways y la de niño/mujer son el mismo anuncio. */
+  key: string;
+  teamKey: string;
+  url: string;
+  text: string;
+  imageUrl?: string;
+}
+
+function newKitCandidates(state: State): NewKit[] {
+  const firstSeen: Record<string, string> = readJson(FIRST_SEEN_PATH, {});
+  const today = new Date().toISOString().slice(0, 10);
+  const windowStart = new Date(Date.now() - NEW_WINDOW_DAYS * 864e5).toISOString().slice(0, 10);
+  const now = new Date();
+  // Temporada en curso: desde junio cuenta la que empieza ese año.
+  const currentYear = now.getUTCMonth() >= 5 ? now.getUTCFullYear() : now.getUTCFullYear() - 1;
+  const renamed = new Set(Object.values(PRODUCT_ID_ALIASES));
+  const out = new Map<string, NewKit>();
+  for (const p of products) {
+    const seen = firstSeen[p.id];
+    if (!seen || seen >= today || seen < windowStart) continue;
+    if (renamed.has(p.id) || (p.ageGroup ?? "men") !== "men" || !MATCH_KITS.has(p.typeKey)) continue;
+    if (parseInt(p.season, 10) < currentYear) continue;
+    const key = `${p.teamKey}|${p.typeKey}|${p.season}`;
+    if (state[key] || out.has(key)) continue;
+    const buyable = p.offers.filter((o) => o.inStock && !isReplica(o.store) && (o.store.startsWith("eBay") ? o.store === "eBay ES" : offerShipsTo(o.store, CHANNEL_COUNTRY)));
+    // Al menos una tienda oficial (no marketplace): si no, no es un lanzamiento que valga anunciar.
+    if (!buyable.some((o) => !isMarketplace(o.store))) continue;
+    const best = buyable.reduce((a, b) => (toEUR(a.price, a.currency) <= toEUR(b.price, b.currency) ? a : b));
+    const stores = new Set(buyable.map((o) => o.store)).size;
+    const url = `${SITE}/camiseta/${p.id}`;
+    const title = `Camiseta ${teamNames[p.teamKey]?.es ?? p.teamKey} ${kitTypeName(p, "es")} ${p.season}`;
+    out.set(key, {
+      key,
+      teamKey: p.teamKey,
+      url,
+      imageUrl: telegramPhoto(best.imageUrl),
+      text: [
+        `🆕 <b>${escapeHtml(title)}</b>`,
+        ``,
+        stores > 1
+          ? `Ya la comparamos en ${stores} tiendas: desde <b>${money(best.price, best.currency)}</b> en ${escapeHtml(best.store)}.`
+          : `Ya está en el comparador: <b>${money(best.price, best.currency)}</b> en ${escapeHtml(best.store)}.`,
+        shippingLine(best),
+        ``,
+        `👉 ${stores > 1 ? "Compara precios" : "Ver la ficha"}: ${url}`,
+      ].join("\n"),
+    });
+  }
+  return [...out.values()];
+}
+
+async function newKits(token: string | undefined, chat: string | undefined, dmToken: string | undefined): Promise<void> {
+  const state: State = readJson(NEW_STATE_PATH, {});
+  const cutoff = new Date(Date.now() - NEW_STATE_DAYS * 864e5).toISOString();
+  for (const k of Object.keys(state)) if (state[k] < cutoff) delete state[k];
+  const all = newKitCandidates(state);
+  const picks = all.slice(0, NEW_PER_RUN);
+  console.log(`\nCamisetas nuevas sin anunciar: ${all.length}. Publico ${picks.length}${token ? "" : " (ENSAYO)"}.`);
+  const followers = readFollowers();
+  for (const c of picks) {
+    console.log(`\n--- nueva ---\n${c.text}\n[foto] ${c.imageUrl ?? "sin foto"}`);
+    if (token && chat) {
+      await send(token, chat, c);
+      await new Promise((r) => setTimeout(r, 3500));
+    }
+    const fans = Object.keys(followers).filter((ch) => followers[ch].includes(c.teamKey));
+    if (fans.length) console.log(`  aviso privado a ${fans.length} seguidor(es)${dmToken ? "" : " (ENSAYO)"}`);
+    for (const ch of dmToken ? fans : []) {
+      try {
+        await sendPrivate(dmToken!, ch, c.text, c.teamKey);
+      } catch (e) {
+        if (e instanceof TelegramError && e.status === 403) removeChat(ch);
+        else console.log(`Fallo enviando a un seguidor: ${(e as Error).message}`);
+      }
+      await new Promise((r) => setTimeout(r, PAUSE_MS));
+    }
+    if ((token && chat) || dmToken) {
+      state[c.key] = new Date().toISOString();
+      writeJsonAtomic(NEW_STATE_PATH, state);
+    }
+  }
 }
 
 main();
