@@ -10,6 +10,9 @@ import {
   type CountryCode,
 } from "@/data/products";
 import { bootProducts } from "@/data/boots";
+import { ticketProducts, type TicketProduct } from "@/data/tickets";
+import { ticketHasRealComparison } from "@/lib/offerMoney";
+import { ticketTeams } from "@/lib/ticketHubs";
 import { productsResolved } from "@/lib/offerGtin";
 import { isClassicKit, kitOf, shipsAnywhere } from "@/lib/productMeta";
 import { bootLinesOf, isKidsBoot } from "@/lib/bootLines";
@@ -29,22 +32,23 @@ import { bootColorKey, bootTierInfo, productColorKey } from "@/lib/catalogTags";
 const FIRST = 48; // dos tandas de "Ver más" (CATALOG_PAGE_SIZE = 24)
 const COUNTRY = "ES"; // país del primer render (CountryContext)
 
-let data: { jerseys: CatalogJersey[]; boots: CatalogBoot[] } | null = null;
+let data: { jerseys: CatalogJersey[]; boots: CatalogBoot[]; tickets: TicketProduct[] } | null = null;
 /** Catálogo con color (por foto) y gama ya resueltos: el navegador no carga esos mapas. */
 export function catalogData() {
   data ??= {
     jerseys: productsResolved().map((p) => ({ ...p, colorKey: productColorKey(p) })),
     boots: bootProducts.map((b) => ({ ...b, colorKey: bootColorKey(b.id), tier: bootTierInfo(b.id)?.tier ?? null })),
+    tickets: ticketProducts,
   };
   return data;
 }
 
-let versions: { jerseys: string; boots: string } | null = null;
+let versions: { jerseys: string; boots: string; tickets: string } | null = null;
 /** ?v= del JSON: cambia con los datos, así se cachea un año sin servir uno viejo. */
 export function catalogVersions() {
   if (!versions) {
     const h = (x: unknown) => createHash("sha1").update(JSON.stringify(x)).digest("hex").slice(0, 12);
-    versions = { jerseys: h(catalogData().jerseys), boots: h(catalogData().boots) };
+    versions = { jerseys: h(catalogData().jerseys), boots: h(catalogData().boots), tickets: h(ticketProducts) };
   }
   return versions;
 }
@@ -107,5 +111,22 @@ export function catalogSeed(p: SearchExplorerProps, locale: Locale): CatalogSeed
     bootsTotal: bp.length,
     jerseysUrl: wantJerseys && !jComplete ? `/api/catalog/jerseys?v=${v.jerseys}` : undefined,
     bootsUrl: wantBoots && !bComplete ? `/api/catalog/boots?v=${v.boots}` : undefined,
+  };
+}
+
+export type TicketSeed = { items: TicketProduct[]; total: number; poolSize: number; compared: number; url?: string };
+
+/** Lo mismo para entradas: el HTML lleva la primera tanda por fecha y el resto llega del JSON. */
+export function ticketSeed(club?: string, competition?: string): TicketSeed {
+  const pool = ticketProducts
+    .filter((tk) => (!club || ticketTeams(tk.event).includes(club)) && (!competition || tk.competition === competition))
+    .sort((a, b) => `${a.date}T${a.time}`.localeCompare(`${b.date}T${b.time}`));
+  const complete = pool.length <= FIRST;
+  return {
+    items: complete ? pool : pool.slice(0, FIRST),
+    total: ticketProducts.length,
+    poolSize: pool.length,
+    compared: pool.filter((p) => ticketHasRealComparison(p.offers)).length,
+    url: complete ? undefined : `/api/catalog/tickets?v=${catalogVersions().tickets}`,
   };
 }

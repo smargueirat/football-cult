@@ -2,7 +2,8 @@
 
 import { useEffect, useMemo, useState } from "react";
 import BackToCatalogLink from "@/components/BackToCatalogLink";
-import { ticketProducts } from "@/data/tickets";
+import type { TicketProduct } from "@/data/tickets";
+import type { TicketSeed } from "@/lib/catalogSeed";
 import TicketCard from "@/components/TicketCard";
 import Chip from "@/components/Chip";
 import ScrollArrowRow from "@/components/ScrollArrowRow";
@@ -41,17 +42,35 @@ type SortKey = "dateAsc" | "dateDesc";
 export default function TicketsPageClient({
   forcedClub,
   forcedCompetition,
-}: { forcedClub?: string; forcedCompetition?: string } = {}) {
+  seed,
+}: { forcedClub?: string; forcedCompetition?: string; seed: TicketSeed }) {
   const { t } = useLanguage();
   const isHub = !!(forcedClub || forcedCompetition);
+  // Primera tanda del HTML; si hay más, el catálogo entero llega del JSON
+  // (antes iba como JavaScript en el bundle: 1,5 MB en cada página de entradas).
+  const [all, setAll] = useState<TicketProduct[]>(seed.items);
+  const loaded = !seed.url || all !== seed.items;
+  useEffect(() => {
+    if (!seed.url) return;
+    let cancelled = false;
+    fetch(seed.url)
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data: TicketProduct[] | null) => {
+        if (data && !cancelled) setAll(data);
+      })
+      .catch(() => {});
+    return () => {
+      cancelled = true;
+    };
+  }, [seed.url]);
   const pool = useMemo(
     () =>
-      ticketProducts.filter(
+      all.filter(
         (tk) => (!forcedClub || splitTeams(tk.event).includes(forcedClub)) && (!forcedCompetition || tk.competition === forcedCompetition),
       ),
-    [forcedClub, forcedCompetition],
+    [all, forcedClub, forcedCompetition],
   );
-  const comparedCount = useMemo(() => pool.filter((p) => ticketHasRealComparison(p.offers)).length, [pool]);
+  const comparedCount = useMemo(() => (loaded ? pool.filter((p) => ticketHasRealComparison(p.offers)).length : seed.compared), [pool, loaded, seed.compared]);
   const [query, setQuery] = useState("");
   const [visible, setVisible] = useState(PAGE_SIZE);
   const [filtersOpen, setFiltersOpen] = useState(false);
@@ -119,7 +138,7 @@ export default function TicketsPageClient({
         <>
           <BackToCatalogLink />
           <h1 className="font-vintage text-2xl text-[#1B3B2B] sm:text-3xl">{t.tickets.pageH1}</h1>
-          <p className="mt-1 text-sm text-[#675c44]">{t.tickets.pageSubtitle.replace("{n}", String(ticketProducts.length))}</p>
+          <p className="mt-1 text-sm text-[#675c44]">{t.tickets.pageSubtitle.replace("{n}", String(seed.total))}</p>
         </>
       )}
       <p className="mt-1 text-xs text-[#675c44]">
@@ -182,7 +201,7 @@ export default function TicketsPageClient({
         </div>
       </div>
 
-      <p className="mt-4 text-xs text-[#675c44]">{t.search.resultsCountAll.replace("{n}", String(filtered.length))}</p>
+      <p className="mt-4 text-xs text-[#675c44]">{t.search.resultsCountAll.replace("{n}", String(loaded ? filtered.length : seed.poolSize))}</p>
 
       <div className="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-5">
         {filtered.slice(0, visible).map((ticket, i) => (

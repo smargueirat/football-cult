@@ -21,6 +21,7 @@ import { HUB } from "@/lib/hubStrings";
 import { Crumbs, HubHeader, JsonLd, Section, TeamLinks } from "@/components/hubs/HubParts";
 import { AllItemLinks, LinkChipRow } from "@/components/hubs/HubLinkParts";
 import TicketsPageClient from "@/app/[locale]/tickets/TicketsPageClient";
+import { ticketSeed } from "@/lib/catalogSeed";
 
 // Hubs de entradas: /tickets/equipo/[slug] y /tickets/competicion/[slug],
 // con el listado de /tickets (Filtros + Ordenar) recortado al hub. El nombre
@@ -96,7 +97,11 @@ export default function TicketHub({ spec, locale }: { spec: TicketSpec; locale: 
         </p>
       )}
 
-      <TicketsPageClient forcedClub={r.isTeam ? r.raw : undefined} forcedCompetition={r.isTeam ? undefined : r.raw} />
+      <TicketsPageClient
+        forcedClub={r.isTeam ? r.raw : undefined}
+        forcedCompetition={r.isTeam ? undefined : r.raw}
+        seed={r.isTeam ? ticketSeed(r.raw) : ticketSeed(undefined, r.raw)}
+      />
 
       <AllItemLinks title={x.ticketsAll} items={r.items.map((t) => ({ href: `/${locale}/tickets/${t.id}`, label: `${t.event} · ${t.date.slice(8, 10)}/${t.date.slice(5, 7)}` }))} />
       <nav aria-label={x.explore}>

@@ -12,6 +12,7 @@ import { teamNames } from "@/lib/productMeta";
 import { LinkChipRow } from "@/components/hubs/HubLinkParts";
 import { JsonLd, QaList } from "@/components/hubs/HubParts";
 import { ticketFaq, ticketsPageMeta } from "@/lib/ticketFacts";
+import { ticketSeed } from "@/lib/catalogSeed";
 
 export async function generateMetadata({
   params,
@@ -59,7 +60,7 @@ export default async function TicketsPage({ params }: { params: Promise<{ locale
           },
         ]}
       />
-      <TicketsPageClient />
+      <TicketsPageClient seed={ticketSeed()} />
       {/* Hubs por competición y por equipo (2026-10-09). */}
       <nav aria-label={x.explore} className="mx-auto w-full max-w-[1800px] px-4 pb-10 sm:px-8">
         <LinkChipRow title={x.ticketByComp} items={ticketCompetitionFacets().map((f) => ({ href: `/${locale}/tickets/competicion/${f.slug}`, label: f.name }))} />
