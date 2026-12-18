@@ -53,7 +53,7 @@ import { markCatalogVisited } from "@/lib/search/catalogVisit";
 import { COLOR_LABEL_KEY, COLOR_ORDER, COLOR_SWATCH, type ColorKey } from "@/lib/colorClassify";
 import PriceRangeSlider from "./PriceRangeSlider";
 import { useCountry } from "@/lib/country/CountryContext";
-import ProductCard from "./ProductCard3D";
+import ProductCard from "./ProductCard";
 import Chip from "./Chip";
 import TeamBadge from "./TeamBadge";
 import Portal from "./Portal";
