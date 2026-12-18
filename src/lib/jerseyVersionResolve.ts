@@ -1,7 +1,9 @@
-// Versión jugador / aficionado de cada oferta, resuelta UNA vez para todo el
-// catálogo (products.ts la aplica al exportar). Así la tarjeta, la ficha, la
-// guía, el estudio de precios y las alertas dicen lo mismo de la misma oferta.
-// Solo servidor y scripts: el mapa de códigos de fabricante pesa 3 MB.
+// Versión jugador / aficionado de cada oferta. El precio se resuelve UNA vez
+// para todo el catálogo (products.ts lo aplica al exportar), así la tarjeta,
+// la ficha, la guía, el estudio de precios y las alertas dicen lo mismo. El
+// código de fabricante (paso 3) va aparte, solo en el servidor (ficha y datos
+// del listado): su mapa pesa 3,3 MB y products.ts llega al navegador en
+// favoritos/comparar.
 //
 // Regla del dueño (2026-12-18): "si no se sabe, aficionado, salvo que el
 // precio diga otra cosa". En orden:
@@ -21,7 +23,6 @@
 // Nunca se pasa de jugador a aficionado: un título que dice jugador manda.
 import { offerSleeve, offerVersion, versionApplies, type JerseyVersion } from "./jerseyVersion";
 import { isMarketplace, isReplica } from "./officialStores";
-import { mpnFor } from "./offerGtin";
 
 type O = { url: string; store: string; title?: string; price: number; currency: string; version?: JerseyVersion };
 type P = { id: string; season: string; typeKey: string; brand?: string; ageGroup?: string; offers: O[] };
@@ -60,11 +61,16 @@ export function resolveVersions<T extends P>(list: T[]): T[] {
 
   return list.map((p) => {
     const byPrice = (o: O) => priceComparable(p, o) && o.price >= (limit.get(`${p.brand ?? "?"}|${o.currency}`) ?? Infinity);
-    const step1 = p.offers.map((o) => (offerVersion(o) === "fan" && byPrice(o) ? { ...o, version: "player" as const } : o));
-    const players = step1.filter((o) => offerVersion(o) === "player" && mpnFor(o.url));
-    const sameAsPlayer = (o: O) =>
-      players.some((pl) => mpnFor(pl.url) === mpnFor(o.url) && pl.currency === o.currency && Math.max(pl.price, o.price) <= 1.15 * Math.min(pl.price, o.price));
-    const offers = step1.map((o) => (offerVersion(o) === "fan" && mpnFor(o.url) && sameAsPlayer(o) ? { ...o, version: "player" as const } : o));
+    const offers = p.offers.map((o) => (offerVersion(o) === "fan" && byPrice(o) ? { ...o, version: "player" as const } : o));
     return offers.some((o, i) => o !== p.offers[i]) ? { ...p, offers } : p;
   });
+}
+
+/** Paso 3, solo servidor: mismo código, misma moneda y precio a ±15 % de una de jugador. */
+export function withMpnVersions<T extends P>(p: T, mpnFor: (url: string) => string | undefined): T {
+  const players = p.offers.filter((o) => offerVersion(o) === "player" && mpnFor(o.url));
+  const sameAsPlayer = (o: O) =>
+    players.some((pl) => mpnFor(pl.url) === mpnFor(o.url) && pl.currency === o.currency && Math.max(pl.price, o.price) <= 1.15 * Math.min(pl.price, o.price));
+  const offers = p.offers.map((o) => (offerVersion(o) === "fan" && mpnFor(o.url) && sameAsPlayer(o) ? { ...o, version: "player" as const } : o));
+  return offers.some((o, i) => o !== p.offers[i]) ? { ...p, offers } : p;
 }

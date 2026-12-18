@@ -8,7 +8,8 @@ import priceHistoryData from "@/data/priceHistory.json";
 import { archiveStatsFor } from "@/lib/priceArchive";
 import { jerseyAlternatives } from "@/lib/directDeals";
 import { buildAlternates, isLocale, DEFAULT_LOCALE } from "@/lib/i18n/locales";
-import { productCode, productGtin, singleSizeGtin } from "@/lib/offerGtin";
+import { mpnFor, productCode, productGtin, singleSizeGtin } from "@/lib/offerGtin";
+import { withMpnVersions } from "@/lib/jerseyVersionResolve";
 import type { HubLocale } from "@/data/teamMeta";
 import { offerTotalInEUR } from "@/lib/offerMoney";
 import { OG_LOCALE, SITE_URL, aggregateOfferLd, itemPageLd, jerseyBrand, jerseyDescription, jerseyName, jerseyTitle, ldImage, ogImages } from "@/lib/seoMeta";
@@ -126,7 +127,9 @@ export default async function JerseyDetailPage({
 }) {
   const { locale: rawLocale, id } = await params;
   const locale = isLocale(rawLocale) ? rawLocale : DEFAULT_LOCALE;
-  const product = findProduct(id);
+  const found = findProduct(id);
+  // Versión por código de fabricante: solo en el servidor (jerseyVersionResolve.ts).
+  const product = found && withMpnVersions(found, mpnFor);
 
   // Sin ofertas no hay nada que comparar (y aggregateOffer no tiene moneda
   // que elegir): 404 en vez del 500 que daba antes.

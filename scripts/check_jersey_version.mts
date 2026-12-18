@@ -65,7 +65,7 @@ fan("eBay", "Real Madrid match worn style shirt"); // en un marketplace "match" 
 
 // Regla del precio (resolveVersions): sin señal en el título, 30 % o más por
 // encima del precio de lista de aficionado de la marca = jugador.
-import { resolveVersions } from "../src/lib/jerseyVersionResolve";
+import { resolveVersions, withMpnVersions } from "../src/lib/jerseyVersionResolve";
 const filler = Array.from({ length: 20 }, (_, i) => ({
   id: `x${i}-home-202627`, season: "2026/27", typeKey: "home", brand: "adidas",
   offers: [{ store: "FootStoreES", url: `u${i}`, title: "Camiseta primera equipación", price: 100, currency: "EUR" }],
@@ -79,4 +79,16 @@ assert.strictEqual(probe("Camiseta manga larga", 150), "fan"); // la manga larga
 assert.strictEqual(probe("Camiseta niño", 150, { ageGroup: "kids" }), "fan"); // solo adulto
 assert.strictEqual(probe("Camiseta portero", 150, { id: "t-goalkeeper-202627", typeKey: "goalkeeper" }), "fan");
 assert.strictEqual(probe("Camiseta 1990", 150, { season: "1990", typeKey: "retro", id: "t-retro-1990-home" }), "fan");
+// Código de fabricante: misma prenda que la de jugador, a ±15 % y misma moneda.
+const mpn = (u: string) => ({ a: "JY1", b: "JY1", c: "JY1", d: "JY2" })[u];
+const byMpn = withMpnVersions(
+  { id: "m-home-202627", season: "2026/27", typeKey: "home", offers: [
+    { store: "AdidasES", url: "a", title: "Camiseta Authentic", price: 150, currency: "EUR" },
+    { store: "AdidasPT", url: "b", title: "Camiseta", price: 135, currency: "EUR" },
+    { store: "AdidasPT", url: "c", title: "Camiseta", price: 90, currency: "EUR" },
+    { store: "AdidasPT", url: "d", title: "Camiseta", price: 150, currency: "EUR" },
+  ] },
+  mpn,
+).offers.map(offerVersion);
+assert.deepStrictEqual(byMpn, ["player", "player", "fan", "fan"]);
 console.log("OK: versión por precio");
