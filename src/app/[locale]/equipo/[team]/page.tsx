@@ -4,7 +4,8 @@ import { hubFrom, modifiedLd } from "@/lib/seoMeta";
 import type { Metadata } from "next";
 import { HUB } from "@/lib/hubStrings";
 import { asLocale, breadcrumbLd, hubMetadata, SITE_URL } from "@/lib/hubPages";
-import { kindsLabel, leagueTeams, statsOf, teamItems, teamName } from "@/lib/hubs";
+import { kindsLabel, leagueTeams, newArrivals, statsOf, teamItems, teamName } from "@/lib/hubs";
+import { NEW_UI, shortDate } from "@/lib/newStrings";
 import { leagueName, leagueOfTeam } from "@/data/teamMeta";
 import { SEASON_UI } from "@/lib/seasonStrings";
 import { seasonList, seasonSlug } from "@/lib/seasonHubs";
@@ -77,6 +78,11 @@ export default async function TeamHub({ params }: P) {
   const hasRetroHub = retroTeamFacets().some((f) => f.team === team);
   const hasClassicHub = classicTeamFacets().some((f) => f.team === team);
   const ticketSlug = ticketTeamSlugForKey(team);
+  // "Lo nuevo": camisetas de la temporada que entraron en los últimos 60 días
+  // (misma fuente que /novedades). Sección y no página aparte: una página por
+  // equipo repetiría casi todo lo de esta.
+  const fresh = newArrivals(60).filter((it) => it.product.teamKey === team);
+  const freshBadges = Object.fromEntries(fresh.map((i) => [i.product.id, NEW_UI[locale].badge(shortDate(i.since, locale))]));
 
   const trail = [
     ...(league && countryKey ? [{ label: teamName(countryKey, locale), href: `/${locale}/pais/${countryKey}` }, { label: leagueName(league, locale), href: `/${locale}/liga/${league.slug}` }] : []),
@@ -150,6 +156,12 @@ export default async function TeamHub({ params }: P) {
         items={matchLinks(upcomingTeamTickets(new Set([team]), 6), locale)}
         all={ticketSlug ? { href: `/${locale}/tickets/equipo/${ticketSlug}`, label: EXTRA[locale].allMatches(ticketTeamItems(ticketSlug).length) } : undefined}
       />
+      {fresh.length > 0 && (
+        <section id="novedades" className="mb-10 scroll-mt-24">
+          <h2 className="font-vintage mb-4 text-xl text-[#1B3B2B] sm:text-2xl">{NEW_UI[locale].teamH2(name)}</h2>
+          <JerseyGrid items={fresh} locale={locale} badges={freshBadges} />
+        </section>
+      )}
       {seasons.map(({ season, list }) => (
         <section key={season} id={`s-${seasonSlug(season)}`} className="mb-10 scroll-mt-24">
           <h2 className="font-vintage mb-4 text-xl text-[#1B3B2B] sm:text-2xl">

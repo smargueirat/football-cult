@@ -20,6 +20,7 @@ export function shortDate(iso: string, locale: HubLocale): string {
 export const NEW_UI: Record<HubLocale, {
   h1: string; metaTitle: string; metaDescription: string;
   intro: (n: number) => string; empty: string; badge: (date: string) => string;
+  teamH2: (team: string) => string;
 }> = {
   es: {
     h1: "Camisetas nuevas",
@@ -28,6 +29,7 @@ export const NEW_UI: Record<HubLocale, {
     intro: (n) => `${n} camisetas de temporada que han entrado en el catálogo en los últimos 30 días, de la más nueva a la más antigua. Cuando sale una camiseta nueva, la añadimos en menos de un día con el precio de cada tienda que ya la vende.`,
     empty: "No ha entrado ninguna camiseta nueva en los últimos 30 días.",
     badge: (d) => `Nueva · ${d}`,
+    teamH2: (t) => `Lo nuevo de ${t}`,
   },
   en: {
     h1: "New football shirts",
@@ -36,6 +38,7 @@ export const NEW_UI: Record<HubLocale, {
     intro: (n) => `${n} shirts added to the catalogue in the last 30 days, newest first. When a new shirt comes out, we add it within a day with the price at every store that already sells it.`,
     empty: "No new shirts in the last 30 days.",
     badge: (d) => `New · ${d}`,
+    teamH2: (t) => `New from ${t}`,
   },
   pt: {
     h1: "Camisas novas",
@@ -44,6 +47,7 @@ export const NEW_UI: Record<HubLocale, {
     intro: (n) => `${n} camisas que entraram no catálogo nos últimos 30 dias, da mais nova à mais antiga. Quando sai uma camisa nova, nós a adicionamos em menos de um dia com o preço de cada loja que já a vende.`,
     empty: "Nenhuma camisa nova nos últimos 30 dias.",
     badge: (d) => `Nova · ${d}`,
+    teamH2: (t) => `Novidades de ${t}`,
   },
   fr: {
     h1: "Nouveaux maillots",
@@ -52,6 +56,7 @@ export const NEW_UI: Record<HubLocale, {
     intro: (n) => `${n} maillots ajoutés au catalogue ces 30 derniers jours, du plus récent au plus ancien. Quand un nouveau maillot sort, nous l'ajoutons en moins d'une journée avec le prix de chaque boutique qui le vend déjà.`,
     empty: "Aucun nouveau maillot ces 30 derniers jours.",
     badge: (d) => `Nouveau · ${d}`,
+    teamH2: (t) => `Nouveautés ${t}`,
   },
   it: {
     h1: "Maglie nuove",
@@ -60,5 +65,6 @@ export const NEW_UI: Record<HubLocale, {
     intro: (n) => `${n} maglie entrate nel catalogo negli ultimi 30 giorni, dalla più nuova alla meno recente. Quando esce una maglia nuova, la aggiungiamo in meno di un giorno con il prezzo di ogni negozio che la vende già.`,
     empty: "Nessuna maglia nuova negli ultimi 30 giorni.",
     badge: (d) => `Nuova · ${d}`,
+    teamH2: (t) => `Novità ${t}`,
   },
 };
