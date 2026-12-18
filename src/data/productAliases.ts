@@ -10,6 +10,9 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-18: la adidas 2026/27 de Croacia ya tenía ficha (FansJerseyHub).
+  "cro-home-202627": "croacia-home-202627",
+  "cro-away-202627": "croacia-away-202627",
   // 2026-12-18: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "stokecity-retro-2001-home": "stokecity-retro-1999-home",

@@ -15822,7 +15822,7 @@ const productsData = [
     ],
   },
 {
-    id: "cro-home-202627",
+    id: "croacia-home-202627",
     // 2026-12-18: adidas viste a Croacia desde 08-2026; la Nike del Mundial queda en cro-home-2026.
     teamKey: "croacia",
     season: "2026/27",
@@ -15832,6 +15832,7 @@ const productsData = [
     jerseyPattern: "stripes",
     brand: "adidas",
     offers: [
+      { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fcroatia-home-jersey-2026-27%3Fvariant%3D67558692749417", title: "Croatia Home Jersey 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Croatiahomefan2026_27.webp?v=1790587664" },
       { store: "FootStoreES", price: 81.08, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46037740878&a=3013769&m=65912", title: "Camiseta Primera Equipación Croacia 2026", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fa%2Fd%2Fadidas-kf4683-white-6aad0a50ba0b3-1.jpg&feedId=89032&k=4ec7a82378b5ff4d467049b004154dc39b7d2a79" },
       { store: "FootStoreFR", price: 80.57, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fkf4683-maillot-domicile-croatie-2026-white", title: "Maillot Domicile Croatie 2026", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-kf4683-white-6aad0a50ba0b3-1.webp" },
       { store: "AdidasES", price: 100.0, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46000407195&a=3013769&m=77008", title: "Camiseta de la primera equipación de Croacia 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F936cd53369804a468b385c298532947e_9366%2FCamiseta_de_la_primera_equipacion_de_Croacia_26_Blanco_KF4683_21_model.jpg&feedId=92152&k=3da6c14f90f5566629f8ab7ec3ebffd6c3e8fde4" },
@@ -16386,7 +16387,7 @@ const productsData = [
     ],
   },
 {
-    id: "cro-away-202627",
+    id: "croacia-away-202627",
     // 2026-12-18: adidas viste a Croacia desde 08-2026; la Nike del Mundial queda en cro-away-2026.
     teamKey: "croacia",
     season: "2026/27",
@@ -16396,6 +16397,7 @@ const productsData = [
     jerseyPattern: "solid",
     brand: "adidas",
     offers: [
+      { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fcroatia-away-jersey-2026-27%3Fvariant%3D67558707986537", title: "Croatia Away Jersey 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Croatiaawayfan2026_27.webp?v=1790587779" },
       { store: "FootStoreES", price: 74.42, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46163957463&a=3013769&m=65912", title: "Camiseta Segunda Equipación Croacia 2026", inStock: true, sizes: ["XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fa%2Fd%2Fadidas-kf4691-eqtblu-6a6922c98ba80-1.jpg&feedId=89032&k=3289787810c64bad46a3a29c55572e138de057bf" },
       { store: "FootStoreFR", price: 74.05, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fkf4691-maillot-exterieur-croatie-2026-eqtblu", title: "Maillot Extérieur Croatie 2026", inStock: true, sizes: ["XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-kf4691-eqtblu-6a6922c98ba80-1.webp" },
       { store: "AdidasES", price: 100.0, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46000407167&a=3013769&m=77008", title: "Camiseta segunda equipación Croacia 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fca46affbf0324bcca34eed8150e493ad_9366%2FCamiseta_segunda_equipacion_Croacia_26_Azul_KF4691_21_model.jpg&feedId=92152&k=bc80ce159756f60c255e88ac7851426a5fe2a870" },
@@ -52535,6 +52537,7 @@ const productsData = [
     teamKey: "croacia",
     season: "2026",
     typeKey: "away",
+    brand: "nike",
     colorHex: "#ED1C24",
     colorHexSecondary: "#FFFFFF",
     jerseyPattern: "solid",
@@ -76085,30 +76088,6 @@ const productsData = [
     ],
   },
 {
-    id: "croacia-away-202627",
-    teamKey: "croacia",
-    season: "2026/27",
-    typeKey: "away",
-    colorHex: "#ED1C24",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fcroatia-away-jersey-2026-27%3Fvariant%3D67558707986537", title: "Croatia Away Jersey 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Croatiaawayfan2026_27.webp?v=1790587779" },
-    ],
-  },
-{
-    id: "croacia-home-202627",
-    teamKey: "croacia",
-    season: "2026/27",
-    typeKey: "home",
-    colorHex: "#ED1C24",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fcroatia-home-jersey-2026-27%3Fvariant%3D67558692749417", title: "Croatia Home Jersey 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Croatiahomefan2026_27.webp?v=1790587664" },
-    ],
-  },
-{
     id: "asse-third-202627",
     teamKey: "asse",
     season: "2026/27",
@@ -77478,7 +77457,7 @@ const productsData = [
 {
     id: "croacia-away-azul-oscuro-2026-kids",
     teamKey: "croacia",
-    season: "2026",
+    season: "2026/27",
     typeKey: "away",
     colorHex: "#ED1C24",
     colorHexSecondary: "#FFFFFF",
@@ -87975,7 +87954,9 @@ const productsData = [
 {
     id: "croacia-home-women",
     teamKey: "croacia",
-    season: "2026",
+    season: "2026/27",
+    // 2026-12-18: es la adidas (KF4672 en la URL de Foot-Store, foto adidas).
+    brand: "adidas",
     typeKey: "home",
     colorHex: "#ED1C24",
     colorHexSecondary: "#FFFFFF",
