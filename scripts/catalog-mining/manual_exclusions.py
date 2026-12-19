@@ -2157,6 +2157,76 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/960245919969",  # Bloemfontein Celtic (South Africa) on celtic-retro-201819-away
     # --- Daily pass 2026-12-16, eBay ---
     "/itm/257899523323",  # back-only BUTCHER 6 print on rangers-retro-201112-away (eBay ES)
+    # --- Daily pass 2026-12-19, eBay (photo/title rejects) ---
+    "/itm/188934024880",  # 2026-12-19 rejected eBay ES current panama|home; Camiseta roja de fútbol local Reebok Panamá 2026 nueva con etiquetas p
+    "/itm/167550913297",  # 2026-12-19 rejected eBay ES current panama|away; JERSEY Panama NATIONAL Soccer Away 2025-26
+    "/itm/198381136243",  # 2026-12-19 rejected eBay ES current alnassr|home; Camiseta deportiva local Adidas Christiano Ronaldo Al-Nassr FC 2025/26
+    "/itm/188519245052",  # 2026-12-19 rejected eBay ES current fccopenhagen|home; JERSEY FC Copenhagen Home 26-27
+    "/itm/960085832283",  # 2026-12-19 rejected eBay ES current realvalladolid|home; CAMISETA LOCAL REAL VALLADOLID 26/27 RÉPLICA
+    "/itm/940099976890",  # 2026-12-19 rejected eBay ES current fcmetz|third; FC METZ camiseta para hombre THIRD ML 25/26 POLY mod. KOMBAT 2026 TERC
+    "/itm/960324901677",  # 2026-12-19 rejected eBay ES retro venezuela|home|2024/25; Camisa Selección Vinotinto Venezuela FVF 24/25 HOME AWAY JERSEY Rondon
+    "/itm/178335321390",  # 2026-12-19 rejected eBay ES retro venezuela|away|1998; Camiseta retro de fútbol para hombre Venezuela visitante 1998
+    "/itm/900176619974",  # 2026-12-19 rejected eBay ES retro fenerbahce|away|2024/25; Fenerbahce SK 24/25 Puma DryCell Away Soccer Jersey Shirt Kit Türkiye 
+    "/itm/327511340153",  # 2026-12-19 rejected eBay ES retro galatasaray|third|2008/09; Galatasaray 2008-2009 Third Jersey Football Shirt Adidas Avea BNWT Siz
+    "/itm/800884771972",  # 2026-12-19 rejected eBay ES retro stpauli|home|1999/00; Maglia calcio Retro FC St. Pauli 1999/00 PUMA Home  TAGLIE DALLA S ALL
+    "/itm/800944942269",  # 2026-12-19 rejected eBay US current sandiegofc|home; NWT Adidas San Diego FC 2025-26 Replica Home Jersey Size Medium
+    "/itm/287789773731",  # 2026-12-19 rejected eBay US current redstarbelgrade|away; JERSEY Red Star Belgrade Away Mens 26-27
+    "/itm/287789773326",  # 2026-12-19 rejected eBay US current leganes|third; JERSEY Leganes Third Mens 26-27
+    "/itm/315801605652",  # 2026-12-19 rejected eBay US kids lafc|home; NWT adidas Authentic LAFC Los Angeles Soccer Youth Home Jersey LARGE 1
+    "/itm/307221859467",  # 2026-12-19 rejected eBay US kids lafc|away; Adidas x LAFC Away Jersey MLS On-Field Youth Size XL (15-16Y) Green NW
+    "/itm/267854468035",  # 2026-12-19 rejected eBay US kids lafc|third; Adidas LAFC Los Angeles FC Third Soccer Jersey Youth Large 13-14Y MLS 
+    "/itm/267858080766",  # 2026-12-19 rejected eBay US retro realzaragoza|home|1986/87; NWT Real Zaragoza 86/87 Home Retro Jersey (Large) 
+    "/itm/336227424834",  # 2026-12-19 rejected eBay IT current fccopenhagen|home; MAGLIA FC Copenhagen Home 2025-26
+    "/itm/287270678660",  # 2026-12-19 rejected eBay IT current nyredbulls|home; ⚽ Maglia Red Bull New York 25/26 Home Autentica Large - NUOVA - MLS Ca
+    "/itm/137909047777",  # 2026-12-19 rejected eBay IT kids nyredbulls|away; Adidas New York Red Bulls Jersey Kids XL Red Polyester MLS Away Climal
+    "/itm/187335215800",  # 2026-12-19 rejected eBay IT retro stpauli|home|2017/18; St Pauli FC 2017-2018 Home Under Armour Bundesliga Germany football sh
+    "/itm/206542176649",  # 2026-12-19 rejected eBay IT retro hullcity|away|2014/15; ⚽ MAILLOT HULL CITY AFC AWAY 2014 2015 LARGE MEYLER 🏴󠁧󠁢󠁥󠁮󠁧󠁿
+    "/itm/206622559475",  # 2026-12-19 rejected eBay IT retro seattlesounders|away|2021/22; Maglia calcio away Seattle Sounders 21/22 Adidas autentica taglia XS
+    "/itm/198838556355",  # 2026-12-19 rejected eBay IT retro nycfc|home|2015; Maglia Home Adidas New York City FC MLS 2015 Uomo XL Nuova con etichet
+    "/itm/324512982616",  # 2026-12-19 rejected eBay IT retro nyredbulls|home|2019/20; Adidas New York Red Bulls Jersey Gray Authentic Home Kit 19-20 Footbal
+    "/itm/377320573205",  # 2026-12-19 rejected eBay FR current argelia|home; Maillot Algérie 2026 Domicile Taille L
+    "/itm/287567153685",  # 2026-12-19 rejected eBay FR current argelia|away; Maillot Algérie Extérieur 2026-2027
+    "/itm/188707448055",  # 2026-12-19 rejected eBay FR current costarica|home; Maillot de foot du Costa Rica domicile 2026
+    "/itm/406793442459",  # 2026-12-19 rejected eBay FR retro ghana|home|2022/23; Maillot domicile Bibiani Goldstars S.C. Ghana 2022-23 BNWT taille L
+    "/itm/318433230730",  # 2026-12-19 rejected eBay FR retro argelia|home|2022; Maillot Algérie 2022 Adidas Domicile Officiel - Taille L - Neuf avec é
+    "/itm/800422344079",  # 2026-12-19 rejected eBay FR retro argelia|home|2024/25; Maillot Algérie Domicile 2024-2025 x Adidas Officiel Neuf Étiquette S 
+    "/itm/178552023164",  # 2026-12-19 rejected eBay FR retro argelia|away|2024/25; adidas Maillot Algérie Extérieur 2024-2025 Homme S Blanc/Vert manches 
+    "/itm/168688449005",  # 2026-12-19 rejected eBay FR retro argelia|away|2022/23; adidas Maillot Algérie Extérieur 2022-2023 Homme L Manches courtes Bla
+    "/itm/307158988013",  # 2026-12-19 rejected eBay FR retro argelia|away|2020/21; adidas Maillot  Algérie extérieur 2020-2021 blanc/vert manches courtes
+    "/itm/388988672134",  # 2026-12-19 rejected eBay FR retro argelia|away|2022; Maillot Officiel  de l'Algérie extérieur 2022-Champion du Monde
+    "/itm/168914474499",  # 2026-12-19 rejected eBay FR retro austria|away|2010; Maillot de football extérieur Wacker Innsbruck Austria Centenary 2010 
+    "/itm/227572718800",  # 2026-12-19 rejected eBay FR retro serbia|home|2022/23; Maillot de football PUMA Serbia 2022/23 domicile BNWT homme
+    "/itm/287677898235",  # 2026-12-19 rejected eBay FR retro qatar|home|2022; Marathon Équateur maillot domicile homme XL Qualifiers Qatar 2022
+    "/itm/277899594450",  # 2026-12-19 rejected eBay DE current sanlorenzo|third; SAN LORENZO - ORIGINAL DRITTES TRIKOT 2026 - ATOMIK - VERFÜGBARE GRÖßE
+    "/itm/366782287854",  # 2026-12-19 rejected eBay DE retro tigresuanl|home|1993/94; Tigres UANL 1993 1994 Retro Home Football Shirt Jersey MASECA Vintage 
+    "/itm/178487748752",  # 2026-12-19 rejected eBay DE retro monterrey|home|2024/25; MONTERREY PUMA Heimtrikot 2024-2025 Neu Herren M Kurzarm Jersey mit Mä
+    "/itm/358755636852",  # 2026-12-19 rejected eBay DE retro botafogo|away|1995/96; Botafogo 1995/96 Away Medium Retro Football Shirt Vintage Jersey
+    "/itm/267413877794",  # 2026-12-19 rejected eBay DE retro fluminense|home|2021; Fluminense Fußball Trikot 2021 Größe L Brasilien Heimtrikot
+    "/itm/174839935723",  # 2026-12-19 rejected eBay DE retro egipto|home|2018; Trikot Adidas Ägypten WM 2018 Heim - M. Salah 11 [XL] Home Egypt Muste
+    "/itm/174136757019",  # 2026-12-19 rejected eBay DE retro ghana|home|2010; Trikot Puma Ghana 2010 Home [Größe XL] WM 2010 Südafrika. Boateng Sarp
+    "/itm/226892762774",  # 2026-12-19 rejected eBay DE retro argelia|away|2024; adidas Men's Algeria Away Shirt 2024 Adult Football Jersey
+    "/itm/307115156673",  # 2026-12-19 rejected eBay DE retro costamarfil|home|2024; Ivory Coast Côte d'Ivoire Men's 2024 Kessie Home Shirt Jersey - XL - N
+    "/itm/960001669125",  # 2026-12-19 rejected eBay DE retro irlandadelnorte|home|2024/25; NORTHERN IRELAND 2024/25 ADIDAS FOOTBALL HOME SHIRT JERSEY IQ0781 ,MEN
+    "/itm/306862128955",  # 2026-12-19 rejected eBay DE retro irlandadelnorte|home|2022/23; Northern Ireland Adidas 2022/2023 Home Football Shirt Jersey - XL - Ne
+    "/itm/336936700743",  # 2026-12-19 rejected eBay GB current ipswichtown|away; Ipswich Town FC 2025/26 Adult Away Long-Sleeve Shirt made by Umbro, Si
+    "/itm/920251623694",  # 2026-12-19 rejected eBay GB current ipswichtown|goalkeeper; Ipswich Town Lime Goalkeeper Football Shirt 2025/26 BNWT Size XL Men’s
+    "/itm/900179644184",  # 2026-12-19 rejected eBay GB current manutd|home; Manchester United Home Shirt 2025/26 Adidas Red – Size M – Snapdragon
+    "/itm/128039482018",  # 2026-12-19 rejected eBay GB current manutd|goalkeeper; Size L - Manchester United 25/26 3rd Goalkeeper Shirt Adidas Original
+    "/itm/366637052310",  # 2026-12-19 rejected eBay GB current manutd|prematch; Manchester United 25/26 Pre Match Jersey Adults
+    "/itm/920156047177",  # 2026-12-19 rejected eBay GB current liverpool|home; Adidas Mens Liverpool FC 25/26 Home Authentic Jersey XXL
+    "/itm/278001718070",  # 2026-12-19 rejected eBay GB current liverpool|away; Authentic Liverpool Away Jersey 25/26 Long Sleeve Small Excellent Cond
+    "/itm/326720464117",  # 2026-12-19 rejected eBay GB current liverpool|goalkeeper; Liverpool Football Shirt Home Goalkeeper 2025-26 adidas Mint Mens Prem
+    "/itm/267870592590",  # 2026-12-19 rejected eBay GB current arsenal|goalkeeper; Adidas Arsenal Goalkeeper Shirt 25/26 Football Shirt Men’s Size L
+    "/itm/840182133385",  # 2026-12-19 rejected eBay GB current arsenal|training; adidas 25/26 ‘Madueke 20’ Arsenal exclusive Arsenal Training Shirt Jer
+    "/itm/840168927868",  # 2026-12-19 rejected eBay GB current astonvilla|third; Aston Villa Football Shirt Size:L Adidas 2025-26 Third Soccer Top BNWT
+    "/itm/336947171238",  # 2026-12-19 rejected eBay GB current astonvilla|training; Aston Villa Adidas 2025/26 Training Shirt Mens Medium Navy Blue JC6981
+    "/itm/198780234709",  # 2026-12-19 rejected eBay GB current bournemouth|home; Bournemouth AFC home Shirt season 26/27 Size S - XXL 
+    "/itm/178479723852",  # 2026-12-19 rejected eBay GB current bournemouth|goalkeeper; AFC Bournemouth Goalkeeper Shirt 2025/26 Umbro Size L BNWT Long Sleeve
+    "/itm/147734512733",  # 2026-12-19 rejected eBay GB current crystalpalace|third; Crystal Palace 25/26 Third Shirt ‘Mitchell’ XXL BNWT
+    "/itm/960137006392",  # 2026-12-19 rejected eBay GB current newcastle|third; Adidas Newcastle United 2025/26 Third Shirt Jersey Blue Orange JJ2243 
+    "/itm/860122660916",  # 2026-12-19 rejected eBay GB current nottinghamforest|home; Nottingham Forest Home Shirt 25/26 XL
+    "/itm/366888868956",  # 2026-12-19 rejected eBay GB current nottinghamforest|away; Replica Nottingham Forest Away Shirt 2026/27
+    "/itm/860085983764",  # 2026-12-19 rejected eBay GB current nottinghamforest|third; Nottingham Forest Third Shirt  25/26 Meduim
 ]
 
 def is_manually_excluded(*links):
