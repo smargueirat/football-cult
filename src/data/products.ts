@@ -15434,6 +15434,8 @@ const productsData = [
       { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jn4390", title: "Camiseta adidas España 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
       { store: "Unisport", price: 91.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/espana-camiseta-primera-equipacion-copa-del-mundo-2026-ganador/486200/", title: "España Camiseta Primera Equipación Copa del Mundo 2026 Ganador", inStock: true, sizes: ["S", "M", "L", "XL"] },
       { store: "Newsport", price: 104999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-espana-adidas-rfef-fan-titular-2026-hombre-jn4390/p", title: "Camiseta EspaÑa Adidas Rfef Fan Titular 2026 Hombre", inStock: true, sizes: ["L", "XL", "S", "M", "XXL"] },
+      { store: "Amazon US", price: 149.99, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0F7WY6KQG?tag=footballcult-20", title: "adidas Men's Spain 26 Home Authentic Jersey", inStock: true, version: "player", sizes: ["M", "XXL"], imageUrl: "https://m.media-amazon.com/images/I/51-8KcunWVL._AC_SL1000_.jpg" },
+      { store: "Amazon US", price: 79.00, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0F7XB78F7?tag=footballcult-20", title: "adidas Men's Spain 26 Home Replica Jersey", inStock: true, sizes: ["XXL"], imageUrl: "https://m.media-amazon.com/images/I/71u5He9Fx6L._AC_SL1500_.jpg" },
     ],
   },
 {
@@ -15522,6 +15524,8 @@ const productsData = [
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jz7206", title: "Camiseta adidas Real Madrid 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Unisport", price: 70.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/real-madrid-camiseta-primera-equipacion-202627/469065/", title: "Real Madrid Camiseta Primera Equipación 2026/27", inStock: true, sizes: ["XS", "S", "M", "XL", "XXL", "3XL"] },
       { store: "Newsport", price: 159999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-real-madrid-adidas-home-2026-hombre-jz7206/p", title: "Camiseta Real Madrid Adidas Home 2026 Hombre", inStock: true, sizes: ["S", "XXL", "M", "L"] },
+      { store: "Amazon US", price: 105.51, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0HBWDW6YX?tag=footballcult-20", title: "adidas Mens Real Madrid 26/27 Home Jersey, White, 3XL", inStock: true, sizes: ["3XL"], imageUrl: "https://m.media-amazon.com/images/I/41HbQflUNiL._AC_SL1000_.jpg" },
+      { store: "Amazon US", price: 159.99, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0HCJR2SG1?tag=footballcult-20", title: "adidas Mens Real Madrid 2627 Home Authentic Jersey Soccer Cleats - White - Size M", inStock: true, version: "player", sizes: ["M"], imageUrl: "https://m.media-amazon.com/images/I/41Ki1luvtyL._AC_SL1000_.jpg" },
     ],
   },
 {
@@ -15565,6 +15569,7 @@ const productsData = [
       { store: "eBay GB", price: 30.0, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/800943292435?_skw=Manchester+United+home+soccer+jersey&hash=itemba7bf0c013%3Ag%3AZssAAeSw42drAG%7EX&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7ly35z%2B1CNwWWN1MYPJtNyvEi99AvTFr%2BYtNjfzjd%2B1xae70GiaI7u1YIrpEkaDAHPd0ujFwYKjeZrlPE3WMV1oiJinRVq6Wdzu04gTamLzqiU%2B1vR5%2FT0noIlK%2FSn1aOTCqC88I2Rzhv9iYYu353Fao5nLPvq1nE1GpxGJ0wYeO418JxqHsAf1VTq3OeNjhvmPTWzUlcO303LUOPFPe6XeUbS5bIRYixfmYcMOyc%2BJ4mtfZX7Mq4qxn%2B7U4rsVu54KOESAdbNfjGLySojkT1Gdnp9PVpx%2Bh%2FxovWsbU%2FCcHQMJuQFxjt15bjoDvLRLhmk%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "New Men’s Adidas Manchester United 25/26 Home Shirt Large", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/ZssAAeSw42drAG~X/s-l1600.jpg" },
       { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ji7428", title: "Camiseta adidas Manchester United 25 26", inStock: true, sizes: ["S", "M", "L"] },
       { store: "Newsport", price: 89999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-manchester-united-adidas-titular-25-26-hombre-ji7428/p", title: "Camiseta Manchester United Adidas Titular 25/26 Hombre", inStock: true, sizes: ["S", "XS"] },
+      { store: "Amazon US", price: 79.99, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0FVB8XGRM?tag=footballcult-20", title: "adidas Men's Adidas Manchester United 25/26 Authentic Home Jersey", inStock: true, version: "player", sizes: ["M", "L"], imageUrl: "https://m.media-amazon.com/images/I/516l0MrXllL._AC_SL1000_.jpg" },
     ],
   },
 {
@@ -15603,6 +15608,7 @@ const productsData = [
       { store: "Futbolmania", price: 60.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/kd8363", title: "Camiseta adidas Alemania 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
       { store: "Unisport", price: 24.95, shipping: 4.99, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/alemania-camisa-primera-equipacion-copa-del-mundo-2026-fan-edition/431403/", title: "Alemania Camiseta Primera Equipación 2026/27 Fan Edition", inStock: true, sizes: ["XS", "S", "M"] },
       { store: "Newsport", price: 104999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-alemania-adidas-dfb-fan-titular-2026-hombre-kd8363/p", title: "Camiseta Alemania Adidas Dfb Fan Titular 2026 Hombre", inStock: true, sizes: ["XL"] },
+      { store: "Amazon US", price: 83.75, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0F7X3YDTZ?tag=footballcult-20", title: "adidas Men's Germany 26 Home Authentic Jersey", inStock: true, version: "player", sizes: ["S"], imageUrl: "https://m.media-amazon.com/images/I/61LuUeyLmWL._AC_SL1500_.jpg" },
     ],
   },
 {
@@ -15639,6 +15645,7 @@ const productsData = [
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jl6937", title: "Camiseta adidas Italia 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Unisport", price: 60.95, shipping: 4.99, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/italia-camisa-primera-equipacion-202627/430301/", title: "Italia Camiseta Primera Equipación 2026/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL"] },
       { store: "Newsport", price: 104999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-italia-adidas-figc-titular-2026-hombre-jl6937/p", title: "Camiseta Italia Adidas Figc Titular 2026 Hombre", inStock: true, sizes: ["M", "S"] },
+      { store: "Amazon US", price: 121.80, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0F7XKT7K8?tag=footballcult-20", title: "adidas Men's Italy 26 Home Authentic Jersey", inStock: true, version: "player", sizes: ["M"], imageUrl: "https://m.media-amazon.com/images/I/81fSD5us3JL._AC_SL1500_.jpg" },
     ],
   },
 {
@@ -16080,6 +16087,7 @@ const productsData = [
       { store: "Futbolmania", price: 60.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jm1381", title: "Camiseta manga larga adidas 2a Alemania 26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
       { store: "Futbolmania", price: 60.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jn2074", title: "Camiseta adidas 2a Alemania 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Newsport", price: 104999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-alemania-adidas-dfb-hincha-26-jn2074/p", title: "Camiseta Alemania Adidas Originals Dfb Hincha 26", inStock: true, sizes: ["L", "M", "S", "XL"] },
+      { store: "Amazon US", price: 85.74, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0F7XP94LT?tag=footballcult-20", title: "adidas Men's Germany 26 Away Replica Jersey", inStock: true, sizes: ["L"], imageUrl: "https://m.media-amazon.com/images/I/71uhky7fV0L._AC_SL1500_.jpg" },
     ],
   },
 {
@@ -16563,6 +16571,7 @@ const productsData = [
       { store: "Unisport", price: 98.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/italia-camiseta-segunda-equipacion-202627-authentic/430302/", title: "Italia Camiseta Segunda Equipación 2026/27 Authentic", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
       { store: "Unisport", price: 70.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/italia-camiseta-segunda-equipacion-202627/431835/", title: "Italia Camiseta Segunda Equipación 2026/27", inStock: true, sizes: ["XS", "S", "XXL"] },
       { store: "Newsport", price: 104999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-federacion-italia-adidas-originals-away-26-hombre-kc8704/p", title: "Camiseta Federacion Italia Adidas Originals Away 26 Hombre", inStock: true, sizes: ["S", "XS"] },
+      { store: "Amazon US", price: 77.10, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0F7WV9LZL?tag=footballcult-20", title: "adidas Men's Italy 26 Away Replica Jersey", inStock: true, sizes: ["S"], imageUrl: "https://m.media-amazon.com/images/I/71M9491r4yL._AC_SL1500_.jpg" },
     ],
   },
 {
@@ -17156,6 +17165,7 @@ const productsData = [
       { store: "AdidasMX", price: 1529.0, shipping: 0.0, currency: "MXN", url: "https://www.awin1.com/pclick.php?p=43087129118&a=3013769&m=79918", title: "Jersey Local Alemania 26 Niños", inStock: true, sizes: ["7-8", "9-10", "11-12"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fce4f114d3e594e3999a69dae00d33f75_9366%2FJersey_Local_Alemania_26_Ninos_Blanco_JZ4560_20_01_model.jpg&feedId=95013&k=1fb90e6f06d504d26d7fa747b6c4c6b820ad30e7" },
       { store: "AdidasCO", price: 139975.0, shipping: 0.0, currency: "COP", url: "https://www.awin1.com/pclick.php?p=43087123666&a=3013769&m=79924", title: "Camiseta Local Alemania 26 Niños", inStock: true, sizes: ["7-8", "9-10", "11-12", "13-14", "15-16"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fce4f114d3e594e3999a69dae00d33f75_9366%2FCamiseta_Local_Alemania_26_Ninos_Blanco_JZ4560_20_01_model.jpg&feedId=95017&k=e30c8a8a20437ebbbc6169574f29c667c1424163" },
       { store: "eBay", price: 32.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/920161258774?_skw=Germany+home+soccer+jersey+kids+youth&hash=itemd63de28d16%3Ag%3A4HkAAeSwJrlq%7E0aH&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Germany 2026 Home Soccer Jersey Youth S 9-10Y 140 White JZ4560 NWT", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/4HkAAeSwJrlq~0aH/s-l1600.jpg" },
+      { store: "Amazon US", price: 29.95, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0F6XWDYQZ?tag=footballcult-20", title: "adidas Unisex Kids Germany 26 Home Replica Jersey (Little Kid/Big Kid)", inStock: true, sizes: ["XS", "S", "M", "L", "XL"], imageUrl: "https://m.media-amazon.com/images/I/718Jk4AoF2L._AC_SL1500_.jpg" },
     ],
   },
 {
@@ -19428,6 +19438,7 @@ const productsData = [
       { store: "eBay IT", price: 94.46, shipping: 34.55, currency: "EUR", url: "https://www.ebay.it/itm/800312231260?_skw=Japan+home+soccer+jersey&hash=itemba5653855c%3Ag%3Ap1oAAeSwIX5qYFRW&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "NWT Japan Adidas Home 2026 World Cup Jersey Soccer Football KD3345 Men Large", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/p1oAAeSwIX5qYFRW/s-l1600.jpg" },
       { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fjapan-x-y-3-samurai-home-football-jersey-2026%3Fvariant%3D42706727174249", title: "Japan x Y-3 Samurai Home Football Jersey 2026", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Japan_x_Y-3_Samurai_2.webp?v=1765244791" },
       { store: "eBay ES", price: 41.84, shipping: 4.72, currency: "EUR", url: "https://www.ebay.es/itm/377265073876?_skw=Japan+home+soccer+jersey&hash=item57d6c02ed4%3Ag%3AJc8AAeSwURVqMFJq&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "NUEVA CAMISETA DE FÚTBOL LOCAL DE LA SELECCIÓN NACIONAL DE JAPÓN 2026 Copa Mundial para hombre", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/Jc8AAeSwURVqMFJq/s-l1600.jpg" },
+      { store: "Amazon US", price: 96.69, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0F7WVNGKC?tag=footballcult-20", title: "adidas Men's Japan 26/27 Home Jersey", inStock: true, sizes: ["XL"], imageUrl: "https://m.media-amazon.com/images/I/61tYGbq+LBL._AC_SL1024_.jpg" },
     ],
   },
 {
@@ -21583,6 +21594,7 @@ const productsData = [
       { store: "SportIsGoodES", price: 75.0, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46878013165&a=3013769&m=65906", title: "Camiseta Primera Equipación Club América 2026/27", inStock: true, sizes: ["M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-kb9016-jauimp-encleg-6a5a6b91c0663-1.webp&feedId=119546&k=781a40a462d13e029ad817d1e5f6f10ce584c804" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/kb9016", title: "Camiseta adidas Club América 26 27", inStock: true, sizes: ["S", "M", "L", "XXL"] },
       { store: "Newsport", price: 159999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-club-america-adidas-home-26-27-hombre-kb9016/p", title: "Camiseta Club America Adidas Home 26/27 Hombre", inStock: true, sizes: ["XXL", "M", "XL", "XS", "L", "S"] },
+      { store: "Amazon US", price: 99.92, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0HB4B5G19?tag=footballcult-20", title: "adidas Men's Soccer Jersey", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://m.media-amazon.com/images/I/51AdbkIDFkL._AC_SL1000_.jpg" },
     ],
   },
 {
@@ -53185,6 +53197,8 @@ const productsData = [
       { store: "eBay IT", price: 66.4, shipping: 26.87, currency: "EUR", url: "https://www.ebay.it/itm/377550718322?_skw=Arsenal+away+soccer+jersey&hash=item57e7c6c572%3Ag%3ACsMAAeSwh%7ExqVX7r&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia Calcio 2026/27 EPL Arsenal FC Away Kit - Uomo Extra Large XL", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/CsMAAeSwh~xqVX7r/s-l1600.jpg" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jz3160", title: "Camiseta adidas 2a Arsenal 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Unisport", price: 70.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/arsenal-camiseta-segunda-equipacion-202627/469052/", title: "Arsenal Camiseta Segunda Equipación 2026/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "3XL"] },
+      { store: "Amazon US", price: 159.99, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0HG66P9K5?tag=footballcult-20", title: "adidas Arsenal FC 2026/27 Men's Authentic Away Jersey", inStock: true, version: "player", sizes: [], imageUrl: "https://m.media-amazon.com/images/I/61xpCmf2iKL._AC_SL1080_.jpg" },
+      { store: "Amazon US", price: 104.99, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0HBMX3Q4H?tag=footballcult-20", title: "adidas Men's Soccer Jersey", inStock: true, sizes: ["L"], imageUrl: "https://m.media-amazon.com/images/I/6188b2jmRGL._AC_SL1500_.jpg" },
     ],
   },
 {
@@ -53308,6 +53322,7 @@ const productsData = [
       { store: "eBay DE", price: 139.99, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/318638973586?_skw=Bayern+Munich+Ausw%C3%A4rtstrikot&hash=item4a305ce292%3Ag%3AnFsAAeSwErFqXrHx&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC BAYERN MÜNCHEN Auswärts-Trikot 2026/2027 Jersey Munich Away 26/27 XS-4XL NEU", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/nFsAAeSwErFqXrHx/s-l1600.jpg" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jz3069", title: "Camiseta adidas 2a Bayern 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Unisport", price: 70.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/bayern-muenchen-camiseta-segunda-equipacion-202627/469032/", title: "Bayern München Camiseta Segunda Equipación 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL"] },
+      { store: "Amazon US", price: 99.99, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0HFFLYB69?tag=footballcult-20", title: "adidas Bayern Munich 2026/27 Men's Away Jersey", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://m.media-amazon.com/images/I/415VQNcclVL._AC_SL1000_.jpg" },
     ],
   },
 {
@@ -53472,6 +53487,7 @@ const productsData = [
       { store: "eBay IT", price: 27.47, shipping: 21.02, currency: "EUR", url: "https://www.ebay.it/itm/800764926020?_skw=Club+Am%C3%A9rica+away+soccer+jersey&hash=itemba714f1844%3Ag%3ASYkAAeSwcPhqxRXX&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7m1WiofAcoa2hbYPTl1MfNmuRfP13OtiKYgniQIFaqEuEpe5hGtFfk8syUDBJy5bE4Kzm8kHYflr%2FDFVEElU3sc%2FSGju7KIdD5INNrF9qw0KLKEasNMcHVbmEmt49AVNPQMoKLuChDpIfK611fpbnA1uTJT9cP1taYnKpCgdfCJpok81oBCJBGD1%2Fcr4WrLvK7QRtOjyb7WVi7pSz7A63NL3hM%2FHda68091ppSArDTlxtTaTerMvvS6zXl7pUcyMw8rf1KY5oiLfOhFKyuA3C76FNYEuQFKsJE9UoASkPx862gB1Gfgbvte7bXeJE4%2BzA8%3D&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia calcio LIGA MX Club America personalizzata nuova 2026-2027 away polo colletto", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/SYkAAeSwcPhqxRXX/s-l1600.jpg" },
       { store: "SportIsGoodFR", price: 79.27, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fkb9023-maillot-exterieur-club-america-2026-27-noir-carbon", title: "Maillot Extérieur Club America 2026/27", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-kb9023-noir-carbon-6aff643c707e7-1.webp" },
       { store: "Newsport", price: 159999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-club-america-adidas-away-fan-26-27-hombre-kb9023/p", title: "Camiseta Club America Adidas Away Fan 26/27 Hombre", inStock: true, sizes: ["S", "XL", "XXL", "XS", "M", "L"] },
+      { store: "Amazon US", price: 159.99, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0HGNRD5QV?tag=footballcult-20", title: "adidas Mens Club America 2627 Away Authentic Jersey Soccer Cleats - Black - Size L", inStock: true, version: "player", sizes: ["L"], imageUrl: "https://m.media-amazon.com/images/I/51olc54cm8L._AC_SL1000_.jpg" },
     ],
   },
 {
@@ -54002,6 +54018,7 @@ const productsData = [
       { store: "eBay ES", price: 80.67, shipping: 18.45, currency: "EUR", url: "https://www.ebay.es/itm/168822870481?_skw=Manchester+United+away+soccer+jersey&hash=item274ea091d1%3Ag%3AoW8AAeSwCclqenPG&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol visitante Adidas Manchester United 2026/27 nueva con etiquetas XXL para hombre", inStock: false, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/oW8AAeSwCclqenPG/s-l1600.jpg" },
       { store: "Futbolmania", price: 60.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ka6861", title: "Camiseta adidas 2a Manchester United 26 27", inStock: true, sizes: ["S", "M", "XXL"] },
       { store: "Unisport", price: 70.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/manchester-united-camiseta-segunda-equipacion-202627/469084/", title: "Manchester United Camiseta Segunda Equipación 2026/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "3XL"] },
+      { store: "Amazon US", price: 99.99, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0HH4TLFDD?tag=footballcult-20", title: "adidas Manchester United FC 2026/27 Men's Authentic Away Jersey", inStock: true, version: "player", sizes: [], imageUrl: "https://m.media-amazon.com/images/I/51Xjbx6vG2L._AC_SL1080_.jpg" },
     ],
   },
 {
@@ -54349,6 +54366,7 @@ const productsData = [
       { store: "Unisport", price: 105.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/real-madrid-camiseta-tercera-202627-authentic/469929/", title: "Real Madrid Camiseta Tercera 2026/27 Authentic", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Unisport", price: 70.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/real-madrid-camiseta-tercera-202627/468895/", title: "Real Madrid Camiseta Tercera 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Newsport", price: 239999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-real-madrid-authentic-away-3-adidas-26-27-hombre-kq6946/p", title: "Camiseta Real Madrid Authentic Away 3 Adidas 26/27 Hombre", inStock: true, sizes: ["L", "XXL", "XL", "M", "S"] },
+      { store: "Amazon US", price: 99.08, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0HGCB464X?tag=footballcult-20", title: "adidas Mens Real Madrid 2627 Third Jersey Soccer Cleats - Pink", inStock: true, sizes: ["L"], imageUrl: "https://m.media-amazon.com/images/I/51UbtJc-0BL._AC_SL1000_.jpg" },
     ],
   },
 {
@@ -54365,6 +54383,7 @@ const productsData = [
       { store: "AdidasCL", price: 89990.0, shipping: 0.0, currency: "CLP", url: "https://www.awin1.com/pclick.php?p=45418971510&a=3013769&m=79922", title: "Camiseta Local River Plate 26/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F37b6f0afc17940c981d65f2d9dffa9f3_9366%2FCamiseta_Local_River_Plate_26-27_Blanco_KB2050_21_model.jpg&feedId=95016&k=50f3a078686a5ec5bb17d19d74f93c950aadb7f5" },
       { store: "AdidasMX", price: 1999.0, shipping: 0.0, currency: "MXN", url: "https://www.awin1.com/pclick.php?p=46420308324&a=3013769&m=79918", title: "Jersey Local River Plate 26/27", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F37b6f0afc17940c981d65f2d9dffa9f3_9366%2FJersey_Local_River_Plate_26-27_Blanco_KB2050_21_model.jpg&feedId=95013&k=fb101bbfa855301b4a57efd1290c3642e8d60516" },
       { store: "AdidasCO", price: 429950.0, shipping: 0.0, currency: "COP", url: "https://www.awin1.com/pclick.php?p=45396534286&a=3013769&m=79924", title: "Camiseta Local River Plate 26/27", inStock: true, sizes: ["S", "M", "L"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F37b6f0afc17940c981d65f2d9dffa9f3_9366%2FCamiseta_Local_River_Plate_26-27_Blanco_KB2050_21_model.jpg&feedId=95017&k=50f3a078686a5ec5bb17d19d74f93c950aadb7f5" },
+      { store: "Amazon US", price: 99.99, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0HFMX8DXB?tag=footballcult-20", title: "adidas River Plate 2026/27 Men's Home Jersey", inStock: true, sizes: ["S", "XL"], imageUrl: "https://m.media-amazon.com/images/I/51T7nOj7n9L._AC_SL1080_.jpg" },
     ],
   },
 {
@@ -54890,6 +54909,7 @@ const productsData = [
       { store: "SportIsGoodFR", price: 64.65, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fka6871-maillot-domicile-manchester-united-2026-27-mufred", title: "Maillot Domicile Manchester United 2026/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_ka6871_1_apparel_photography_front_center_view_white.webp" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ka6871", title: "Camiseta adidas Manchester United 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Unisport", price: 60.95, shipping: 4.99, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/manchester-united-camiseta-primera-equipacion-202627/469088/", title: "Manchester United Camiseta Primera Equipación 2026/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
+      { store: "Amazon US", price: 99.99, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0HBWNPQSG?tag=footballcult-20", title: "adidas Men's Soccer Jersey", inStock: true, sizes: ["M", "XXL", "3XL"], imageUrl: "https://m.media-amazon.com/images/I/717Dcr+kg5L._AC_SL1500_.jpg" },
     ],
   },
 {
@@ -56435,6 +56455,7 @@ const productsData = [
       { store: "FootStoreFR", price: 64.15, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fka6876-maillot-third-manchester-united-2026-27-ivoire", title: "Maillot Third Manchester United 2026/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-ka6876-ivoire-6a830d6d7160b-1.webp" },
       { store: "eBay ES", price: 86.72, shipping: 24.27, currency: "EUR", url: "https://www.ebay.es/itm/407349050074?_skw=Manchester+United+third+soccer+jersey&hash=item5ed7e53ada%3Ag%3AvJEAAeSwEclq8KJZ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol Adidas Manchester United 26/27 tercera para hombre M marfil nueva con etiquetas", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/vJEAAeSwEclq8KJZ/s-l1600.jpg" },
       { store: "Unisport", price: 66.95, shipping: 4.99, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/manchester-united-camiseta-tercera-202627/469091/", title: "Manchester United Camiseta Tercera 2026/27", inStock: true, sizes: ["XS", "S", "XL", "XXL", "3XL"] },
+      { store: "Amazon US", price: 99.99, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0HGZMJL73?tag=footballcult-20", title: "adidas Manchester United FC 2026/27 Men's Third Jersey", inStock: true, sizes: ["S", "XL", "XXL", "3XL"], imageUrl: "https://m.media-amazon.com/images/I/418watnK4jL._AC_SL1080_.jpg" },
     ],
   },
 {
@@ -65519,6 +65540,7 @@ const productsData = [
       { store: "ForumSport", price: 98.99, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46249379537&a=3013769&m=23805", title: "Adidas alemania mundial 2026 primera equipacion authentic mujer camiseta de fútbol oficiales", inStock: true, sizes: ["S", "M", "L"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001121289-00-S-M-20260408121617.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODIwN3xpbWFnZS9qcGVnfGFEVmlMMmhoWkM4eE16WTROVFl4TWpBMU1qVXhNQzl0WldScFlYTmZNVEF3TVRFeU1USTRPVjh3TUY5VFgwMHRNakF5TmpBME1EZ3hNakUyTVRjdWFuQm58ZGJlNTk2YWUyYTg4YzBjYjhjNzEzOTgyN2ZmMTBiMjA4MGVkNmRlMGU0MjY3YWVlYTA5ZWFiYzU3MGFmYjQ3Mw&feedId=58083&k=f60cfa093681302fbf52d02347f56ffd1526f373" },
       { store: "AdidasMX", price: 1799.0, shipping: 0.0, currency: "MXN", url: "https://www.awin1.com/pclick.php?p=43087129038&a=3013769&m=79918", title: "Jersey Local Alemania 26", inStock: true, sizes: ["S", "M"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F55d6d19cfd744793a99f054c23c39de4_9366%2FJersey_Local_Alemania_26_Blanco_JZ4559_21_model.jpg&feedId=95013&k=9801d84bf9ed24609f217429addcff8d27ab8f91" },
       { store: "Futbolmania", price: 60.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jz4559", title: "Camiseta adidas Alemania mujer 26", inStock: true, sizes: ["XS", "S", "M", "XL", "XXL"] },
+      { store: "Amazon US", price: 59.99, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0F6YV9J8F?tag=footballcult-20", title: "adidas Women's Germany 26 Home Replica Jersey", inStock: true, sizes: ["XXS", "XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://m.media-amazon.com/images/I/61J3w+MW8pL._AC_SL1500_.jpg" },
     ],
   },
 {
@@ -73729,6 +73751,7 @@ const productsData = [
       { store: "FootStoreFR", price: 52.5, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fkc4814-maillot-exterieur-enfant-manchester-united-2026-27-bleroi", title: "Maillot Extérieur enfant Manchester United 2026/27", inStock: true, sizes: ["7-8", "9-10", "11-12", "13-14", "15-16"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-kc4814-bleroi-6a84806e4642c-1.webp" },
       { store: "SportIsGoodFR", price: 52.5, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fkc4814-maillot-exterieur-enfant-manchester-united-2026-27-bleroi", title: "Maillot Extérieur enfant Manchester United 2026/27", inStock: true, sizes: ["7-8", "9-10", "11-12", "13-14", "15-16"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-kc4814-bleroi-6a84806e4642c-1.webp" },
       { store: "Unisport", price: 56.95, shipping: 4.99, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/manchester-united-camiseta-segunda-equipacion-202627-ninos/469281/", title: "Manchester United Camiseta Segunda Equipación 2026/27 Niños", inStock: true, sizes: ["9-10", "11-12", "15-16"] },
+      { store: "Amazon US", price: 79.99, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0HGZVQNYH?tag=footballcult-20", title: "adidas Manchester United FC 2026/27 Youth Away Jersey", inStock: true, sizes: ["XS", "S", "M"], imageUrl: "https://m.media-amazon.com/images/I/61HiZ8h78aL._AC_SL1080_.jpg" },
     ],
   },
 {
