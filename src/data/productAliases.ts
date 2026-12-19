@@ -28,7 +28,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "racingclub-retro-2022-away": "racingclub-retro-2021-away",
   "corinthians-retro-1982-home": "corinthians-retro-2011-home",
   "chivas-retro-2000-home": "chivas-retro-199900-home",
-  "colocolo-home-2026": "colocolo-retro-2008-home",
   "velez-away-2026": "velez-retro-1998-away",
   "lafc-retro-2024-home": "lafc-retro-202425-home",
   // 2026-12-18: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
@@ -1662,7 +1661,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "dinamarca-retro-2024-away": "dinamarca-away-2026",
   "como-retro-202324-third": "como-retro-202425-third",
   "werderbremen-retro-200910-home": "werderbremen-retro-200708-home",
-  "asse-home-202526": "asse-home-202627",
   "fluminense-retro-202425-home": "fluminense-retro-2024-home",
   "atleticomineiro-retro-202223-away": "atleticomineiro-away-202627",
   "werderbremen-retro-198889-away": "werderbremen-retro-2004-away",
