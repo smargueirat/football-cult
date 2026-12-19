@@ -515,6 +515,12 @@ export const storeShipping: Record<string, CountryCode[] | "all"> = {
   "Umbro UK": ["GB"],
   // Sportsafe UK (Awin 118941): proveedor de colegios y clubes, solo Reino Unido.
   "Sportsafe UK": ["GB"],
+  // Subside Sports (Awin 130968, subsidesports.de/de/versand, 2026-12-19): Alemania y la UE.
+  // Fuera de la UE envía por 18 EUR más aduana, que la oferta no refleja (como Umbro UK).
+  "Subside Sports": [
+    "AT", "BE", "BG", "CZ", "DE", "DK", "ES", "FI", "FR", "GR", "HR", "HU",
+    "IE", "IT", "NL", "PL", "PT", "RO", "SE", "SI", "SK",
+  ],
   FootStoreES: [
     "DE", "AT", "BG", "BE", "HR", "DK", "SK", "SI", "ES", "US", "FR", "GR",
     "HU", "IE", "IS", "IT", "NL", "PL", "PT", "GB", "CZ", "RO", "SE", "CH", "TR",

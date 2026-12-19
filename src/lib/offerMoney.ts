@@ -167,9 +167,10 @@ export const SHIPPING_KNOWN_FOR: Record<string, readonly string[] | "all"> = {
   "Reebok UK": ["GB"],
   // umbro.co.uk (impact.com, catálogo 39004): Evri 3,99 GBP / gratis desde 60 GBP, medido 2026-11-18.
   "Umbro UK": ["GB"],
-  // subsidesports.de/de/versand (2026-12-03): UE 10,00 EUR fijo; Alemania 4,95 / gratis
-  // desde 60 (no listada: el 10 no vale ahí); Suiza y fuera de la UE 18 EUR + aduana.
-  "Subside Sports": ["AT", "BE", "BG", "CY", "CZ", "DK", "EE", "ES", "FI", "FR", "GR", "HR", "HU", "IE", "IT", "LT", "LU", "LV", "MT", "NL", "PL", "PT", "RO", "SE", "SI", "SK"],
+  // subsidesports.de/de/versand (2026-12-03, revisado 12-19): UE 10,00 EUR fijo; Alemania
+  // 4,95 / gratis desde 60 (no listada: el 10 no vale ahí); Suecia, Finlandia, Suiza y
+  // fuera de la UE 18 EUR (SE/FI en SHIPPING_RATES).
+  "Subside Sports": ["AT", "BE", "BG", "CY", "CZ", "DK", "EE", "ES", "FR", "GR", "HR", "HU", "IE", "IT", "LT", "LU", "LV", "MT", "NL", "PL", "PT", "RO", "SI", "SK"],
   // Sportsafe UK: unas fichas "FREE mainland UK delivery", otras 3,95 GBP por
   // debajo de 40 GBP sin IVA, y el feed no dice cuál (ver mine_gear.py).
   "Sportsafe UK": [],
@@ -213,6 +214,8 @@ export const SHIPPING_RATES: Record<string, Record<string, number>> = {
     GR: 13.1, NL: 6.92, HU: 9.5, IE: 25, IT: 7.14, PL: 6.92, PT: 4.48, GB: 13.1, CZ: 9.05,
     RO: 13.1, SE: 19.81, FI: 19.81,
   },
+  // subsidesports.de/de/versand: Suecia y Finlandia pagan la tarifa de fuera de la UE.
+  "Subside Sports": { SE: 18, FI: 18 },
 };
 
 function measuredInFeed(store: string, country: string): boolean {
