@@ -10,6 +10,36 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-19: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "psg-home-kids": "psg-home-202627-kids",
+  "honduras-retro-2010-away": "honduras-retro-202425-away",
+  "acmilan-training-kids": "acmilan-training-202627-kids",
+  "stuttgart-third-kids": "stuttgart-retro-202223-third",
+  "minnesotaunited-retro-202425-home": "minnesotaunited-retro-202021-home",
+  "freiburg-retro-201920-home": "freiburg-retro-201819-home",
+  "millwall-retro-201718-away": "millwall-retro-201920-away",
+  "clubbrugge-retro-202324-away": "clubbrugge-away-202526",
+  "koln-retro-202021-third": "koln-retro-201415-third",
+  "marseille-retro-199091-home": "marseille-retro-199899-home",
+  "romania-retro-201617-home": "romania-retro-201516-home",
+  "chelsea-retro-202122-training": "chelsea-training-202526",
+  "seattlesounders-third-202526": "seattlesounders-retro-201920-third",
+  "leverkusen-retro-202324-home": "leverkusen-retro-202223-home",
+  "werderbremen-home-kids": "werderbremen-retro-201819-home",
+  "boca-retro-2024-home": "boca-retro-202425-home",
+  "norwich-retro-202324-home": "norwich-retro-202223-home",
+  "leonesnegros-retro-201920-home": "leonesnegros-retro-201617-home",
+  "boca-retro-2001-home": "boca-retro-2000-home",
+  "leeds-retro-2023-away": "leeds-retro-202324-away",
+  "acmilan-retro-199798-home": "acmilan-retro-199899-home",
+  "athleticbilbao-prematch-kids": "athleticbilbao-prematch-gris-202526-kids",
+  "paraguay-retro-2024-away": "paraguay-away-2026",
+  "acmilan-goalkeeper-kids": "acmilan-goalkeeper-202627-kids",
+  "manutd-prematch-kids": "manutd-prematch-202627-kids",
+  "leon-away-202526": "leon-retro-202425-away",
+  "rbleipzig-training-202526": "rbleipzig-retro-202425-training",
+  "hoffenheim-retro-202223-home": "hoffenheim-retro-202324-home",
   // 2026-12-18: la adidas 2026/27 de Croacia ya tenía ficha (FansJerseyHub).
   "cro-home-202627": "croacia-home-202627",
   "cro-away-202627": "croacia-away-202627",
@@ -939,7 +969,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "nycfc-retro-202324-away": "nycfc-retro-202223-away",
   // 2026-11-03: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
-  "qatar-home-kids": "psg-home-kids",
+  "qatar-home-kids": "psg-home-202627-kids",
   // 2026-11-02: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "liverpool-training-202526": "liverpool-training-202627",
@@ -1134,7 +1164,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "dinamarca-retro-2012-home": "dinamarca-retro-201213-home",
   "espanyol-retro-2018-away": "espanyol-retro-202223-away",
-  "hoffenheim-home-202526": "hoffenheim-retro-202223-home",
+  "hoffenheim-home-202526": "hoffenheim-retro-202324-home",
   "clubamerica-retro-200506-away": "clubamerica-retro-200607-away",
   "bay-home-heritage-2025": "bay-home-2025",
   "kallithea-retro-202425-third": "kallithea-third-202526",
