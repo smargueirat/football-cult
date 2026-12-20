@@ -2241,7 +2241,6 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/800908865821",  # 2026-12-20 rejected eBay FR retro galatasaray|away|2024/25; Maillot Galatasaray Extérieur 2024-2025 x Puma Officiel Neuf Étiquette
     "/itm/206542097345",  # 2026-12-20 rejected eBay FR retro galatasaray|third|2020/21; ⚽ MAILLOT  GALATASARAY THIRD 2020 2021 LARGE AKTÜRKOĞLU 🇹🇷
     "/itm/920100902095",  # 2026-12-20 rejected eBay FR retro realvalladolid|home|2020/21; Maillot Real Valladolid Adidas 2020/2021 Domicile Taille M Liga Espagn
-    "/itm/286890481061",  # 2026-12-20 rejected eBay FR retro realvalladolid|home|2024/25; Maillot Real Valladolid 2024-25 domicile - Neuf avec étiquette
     "/itm/168914475061",  # 2026-12-20 rejected eBay FR retro stpauli|home|2013/14; Maillot de football domicile FC St. Pauli Allemagne 2013/2014 Do You..
     "/itm/188059727603",  # 2026-12-20 rejected eBay FR retro stpauli|home|2017/18; St Pauli FC 2017-2018 Home Under Armour Bundesliga Germany football sh
     "/itm/840108071849",  # 2026-12-20 rejected eBay DE current qatar|prematch; Adidas Qatar Pre Match Shirt Bnwt 2026 World Cup Size Medium

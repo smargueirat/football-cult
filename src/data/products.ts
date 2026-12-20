@@ -76048,7 +76048,6 @@ const productsData = [
     offers: [
       { store: "eBay", price: 44.99, shipping: 5.99, currency: "USD", url: "https://www.ebay.com/itm/820243531044?_skw=Wrexham+AFC+third+soccer+jersey&hash=itembefa530524%3Ag%3A79AAAeSw9ZFrBs-C&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Men's Macron White Wrexham 2025/26 Third Replica Jersey", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/79AAAeSw9ZFrBs-C/s-l1600.jpg" },
       { store: "eBay GB", price: 49.29, shipping: 7.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/128150290043?_skw=Wrexham+AFC+third+soccer+jersey&hash=item1dd65a3e7b%3Ag%3Aq7YAAeSwgeFq2f3q&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Wrexham Third Shirt 2025/26 Macron Size XL New", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/q7YAAeSwgeFq2f3q/s-l1600.jpg" },
-      { store: "eBay", price: 61.98, shipping: 16.79, currency: "USD", url: "https://www.ebay.com/itm/227433107300?_skw=Wrexham+AFC+third+soccer+jersey&hash=item34f411cf64%3Ag%3A-9EAAeSwOPZqWC1H&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2025-26 EFL Wrexham AFC Third Soccer Football Jersey Shirt New W/Tags RRP $150", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/-9EAAeSwOPZqWC1H/s-l1600.jpg" },
     ],
   },
 {
