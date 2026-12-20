@@ -24,7 +24,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "marseille-retro-199091-home": "marseille-retro-199899-home",
   "romania-retro-201617-home": "romania-retro-201516-home",
   "chelsea-retro-202122-training": "chelsea-training-202526",
-  "seattlesounders-third-202526": "seattlesounders-retro-201920-third",
   "leverkusen-retro-202324-home": "leverkusen-retro-202223-home",
   "werderbremen-home-kids": "werderbremen-retro-201819-home",
   "boca-retro-2024-home": "boca-retro-202425-home",
@@ -1297,7 +1296,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "canada-retro-202223-third": "canada-retro-2022-third",
   "nuevazelanda-retro-2018-home": "nuevazelanda-retro-202223-home",
   "acmilan-retro-2014-away": "acmilan-retro-201314-away",
-  "egipto-home-2025": "egipto-home-2026",
   "leeds-third-202627": "leeds-third-202526",
   "sanjoseearthquakes-retro-202223-home": "sanjoseearthquakes-retro-2023-home",
   "watford-retro-201112-away": "watford-retro-201617-away",
@@ -2191,7 +2189,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "cagliari-retro-2023-away": "cagliari-retro-202425-away",
   // 2026-09-30: misma camiseta en dos fichas (temporada o variante mal
   // asignada por el refresco nocturno, ver refresh.py); la vacía redirige.
-  "costamarfil-home-2025": "costamarfil-home-2026",
   "sunderland-away-202526": "sunderland-away-202627",
   "realmadrid-prematch-202627": "realmadrid-prematch-202526",
   "newcastle-home-202627": "newcastle-home-202526",
