@@ -10,6 +10,21 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-20: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "westbrom-retro-201617-home": "westbrom-retro-201718-home",
+  "coventry-retro-202324-third": "coventry-third-202627",
+  "eslovenia-retro-200809-away": "eslovenia-retro-201011-away",
+  "suecia-retro-201415-home": "suecia-retro-2016-home",
+  "eslovaquia-retro-201516-home": "eslovaquia-retro-201617-home",
+  "monterrey-retro-2002-home": "monterrey-retro-201314-home",
+  "alemania-retro-1988-home": "alemania-retro-1990-home",
+  "newcastle-retro-199395-home": "newcastle-retro-199597-home",
+  "suecia-retro-2022-home": "suecia-retro-202324-home",
+  "chelsea-retro-200608-home": "chelsea-retro-200607-home",
+  "guinea-retro-2022-away": "guinea-away-2026",
+  "eslovaquia-retro-2014-home": "eslovaquia-retro-201617-home",
+  "eslovenia-retro-201011-home": "eslovenia-retro-201819-home",
   // 2026-12-19: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "psg-home-kids": "psg-home-202627-kids",
@@ -404,7 +419,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "barcelona-retro-2023-third": "barcelona-retro-202223-third",
   "chivas-retro-2022-home": "chivas-retro-202122-home",
   "clubamerica-retro-2020-third": "clubamerica-retro-202021-third",
-  "cruzazul-retro-2023-away": "cruzazul-retro-202223-away",
+  "cruzazul-retro-2023-away": "cruzazul-retro-202425-away",
   "tigresuanl-retro-2020-home": "tigresuanl-retro-202021-home",
   // 2026-11-23: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
@@ -954,7 +969,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "swansea-retro-2014-home": "swansea-retro-201415-home",
   "watford-retro-2022-home": "watford-retro-202223-home",
   "westbrom-retro-1994-home": "westbrom-retro-199495-home",
-  "westbrom-retro-2016-home": "westbrom-retro-201617-home",
+  "westbrom-retro-2016-home": "westbrom-retro-201718-home",
   "norwich-retro-2020-home": "norwich-retro-202021-home",
   "swansea-retro-2015-away": "swansea-retro-201516-away",
   "southampton-retro-2021-away": "southampton-retro-202122-away",
@@ -1491,7 +1506,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "barcelona-retro-199900-home": "barcelona-retro-199899-home",
   "cruzazul-retro-201920-away": "cruzazul-retro-201516-away",
   "liverpool-retro-200405-home": "liverpool-retro-200506-home",
-  "cruzazul-retro-202122-away": "cruzazul-retro-202223-away",
+  "cruzazul-retro-202122-away": "cruzazul-retro-202425-away",
   "leeds-retro-201213-home": "leeds-retro-201112-home",
   "celtic-retro-199395-away": "celtic-retro-1994-away",
   "argelia-retro-201415-home": "argelia-retro-2018-home",

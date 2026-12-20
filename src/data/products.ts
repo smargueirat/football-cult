@@ -13635,18 +13635,6 @@ const productsData = [
     ],
   },
 {
-    id: "suecia-retro-201415-home",
-    teamKey: "suecia",
-    season: "2014/15",
-    typeKey: "retro",
-    colorHex: "#006AA7",
-    colorHexSecondary: "#FECC02",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay", price: 76.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/157896522866?_skw=Sweden+home+soccer+jersey&hash=item24c35dbc72%3Ag%3AUN0AAeSwxGJp%7EqMO&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas Sweden 2014-2015 Home  Jersey Yellow/Blue Size XL", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/UN0AAeSwxGJp~qMO/s-l1600.jpg" },
-    ],
-  },
-{
     id: "suecia-retro-2020-home",
     teamKey: "suecia",
     season: "2020",
@@ -15264,19 +15252,6 @@ const productsData = [
     offers: [
       { store: "eBay", price: 45.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/257405730863?_skw=Wolverhampton+Wanderers+third+soccer+jersey&hash=item3bee93c02f%3Ag%3A8wMAAeSwk1pptK37&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Wolverhampton 2022/2023 Wolves England Third Soccer Jersey Size M", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/8wMAAeSwk1pptK37/s-l1600.jpg" },
       { store: "eBay GB", price: 20.86, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/128012525801?_skw=Wolverhampton+Wanderers+2022+third+shirt&hash=item1dce2420e9%3Ag%3AzXwAAeSwYwRqc27K&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Wolves 2022/23 Third Shirt Authentic Vintage Adidas Football Kit Wanderers XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/zXwAAeSwYwRqc27K/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "canada-away-kids",
-    teamKey: "canada",
-    season: "2026",
-    typeKey: "away",
-    colorHex: "#FF0000",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    ageGroup: "kids",
-    offers: [
-      { store: "eBay", price: 69.0, shipping: 14.95, currency: "USD", url: "https://www.ebay.com/itm/168596864757?_skw=Canada+away+soccer+jersey+kids+youth&hash=item274127fef5%3Ag%3AGFMAAeSwSUhqdm-B&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Canada Stadium Away Big Kids' Nike Dri-FIT Soccer Jersey Size XL", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/GFMAAeSwSUhqdm-B/s-l1600.jpg" },
     ],
   },
 {
@@ -32470,18 +32445,6 @@ const productsData = [
     ],
   },
 {
-    id: "eslovaquia-retro-2014-home",
-    teamKey: "eslovaquia",
-    season: "2014",
-    typeKey: "retro",
-    colorHex: "#0B4EA2",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay", price: 50.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/157860664877?_skw=Slovakia+home+soccer+jersey&hash=item24c13a962d%3Ag%3AJkkAAeSweUpp7PI-&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA Slovakia 2014-15 Home Soccer Jersey XL White Blue National Team", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/JkkAAeSweUpp7PI-/s-l1600.jpg" },
-    ],
-  },
-{
     id: "georgia-retro-202324-home",
     teamKey: "georgia",
     season: "2023/24",
@@ -35596,18 +35559,6 @@ const productsData = [
     ],
   },
 {
-    id: "monterrey-retro-2002-home",
-    teamKey: "monterrey",
-    season: "2002",
-    typeKey: "retro",
-    colorHex: "#003DA5",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay", price: 119.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/168480693374?_skw=CF+Monterrey+home+soccer+jersey+retro+vintage&hash=item273a3b5c7e%3Ag%3AZ4IAAeSwcHxoawd6&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Vintage 2002 Atletica Monterrey Home Jersey Blue White Mens XL Soccer Futbol", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/Z4IAAeSwcHxoawd6/s-l1600.jpg" },
-    ],
-  },
-{
     id: "nacional-retro-2022-home",
     teamKey: "nacional",
     season: "2022",
@@ -35650,18 +35601,6 @@ const productsData = [
       { store: "AdidasCO", price: 239980.0, shipping: 0.0, currency: "COP", url: "https://www.awin1.com/pclick.php?p=46473250411&a=3013769&m=79924", title: "Camiseta Visitante Newcastle United FC 95/96", inStock: false, sizes: ["S", "L"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F1eb1081d24de4c72a3aba41d9be1025b_9366%2FCamiseta_Visitante_Newcastle_United_FC_95-96_Azul_JM8252_21_model.jpg&feedId=95017&k=be2a38b8db81bdcce30c4cfeb7a51de7780bd878" },
       { store: "AdidasMX", price: 1499.0, shipping: 0.0, currency: "MXN", url: "https://www.awin1.com/pclick.php?p=45373326482&a=3013769&m=79918", title: "Jersey Visitante Newcastle United FC 95/96", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F1eb1081d24de4c72a3aba41d9be1025b_9366%2FJersey_Visitante_Newcastle_United_FC_95-96_Azul_JM8252_21_model.jpg&feedId=95013&k=73257ef4a3dedfefa56073b5c48d29b61478f324" },
       { store: "eBay IT", price: 94.29, shipping: 25.15, currency: "EUR", url: "https://www.ebay.it/itm/227592698586?_skw=Newcastle+United+away+soccer+jersey&hash=item34fd94fada%3Ag%3ANO4AAeSw3RFq5zYQ&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Newcastle United 1995-96 maglia away manica lunga uomo taglia S 95/96", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/NO4AAeSw3RFq5zYQ/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "newcastle-retro-199395-home",
-    teamKey: "newcastle",
-    season: "1993/95",
-    typeKey: "retro",
-    colorHex: "#241F20",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay", price: 42.36, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/168529679735?_skw=Newcastle+United+home+soccer+jersey+retro+vintage&hash=item273d26d577%3Ag%3AuVUAAOSwvJdmrNgl&amdata=enc%3AAQALAAABEACCtXRWQnOEpyOqnQQ8KGbDJnbpsycRfZg8g5QZ0rbk0AvYLi7UKg%2Bf7TN2eYGpxqcVJZBPU6kWdQ19zpRumgIBzcUcsALtTg%2By6Wyuvy8HgEuKMUrnEii9oPblOr2TFIeB%2B7vqrTD%2BCj7pxRcLe%2FdMSm0ZXUGGNQJJSUlIgM9Yub6g40DKlTpNcPB0FdtFW4kE0HN76jyhb8SvwWAZE89vJOSA2%2BXHd74Jg%2B6i9GJ5vV6eDimeZMj95QB%2FeAFIVF4SEdrIu9umLjQYRmHYK%2F%2BW3vMC7mk7PvryQ8Khlu2HFknCRoqm2DtftuGO5H21zwb4j5lpcT0CmoLo5Fs8NyUcAtEyb%2Bz1lFe0FNP%2BK5hj&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "NEWCASTLE UNITED 1993/1995 HOME FOOTBALL SHIRT REISSUE SIZE M ADULT", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/uVUAAOSwvJdmrNgl/s-l1600.jpg" },
     ],
   },
 {
@@ -51043,21 +50982,6 @@ const productsData = [
     ],
   },
 {
-    id: "suecia-retro-2022-home",
-    teamKey: "suecia",
-    season: "2022",
-    typeKey: "retro",
-    colorHex: "#006AA7",
-    colorHexSecondary: "#FECC02",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay GB", price: 30.86, shipping: 2.72, currency: "GBP", url: "https://www.ebay.co.uk/itm/205259098571?_skw=Sweden+2022+home+shirt&hash=item2fca6549cb%3Ag%3APacAAOSwjSdnnZ0H&amdata=enc%3AAQALAAAA8ACCtXRWQnOEpyOqnQQ8KGZ6bmPHD291jQrzQaIMUnYCc%2BEZnyCPVMk0NoPjB3Qf38FHFvNz0n%2B6%2Fm50yemDij1o3ojHN7x0F5WHU%2BMk9XilXo0SGHIq4PHIaYc%2FwgpbAkpPSHa441UKSwPDUMuK0%2Bwv6%2B8zdbBIhNJZsgnn04IlVC8bypNistk%2FibagobQlh7hP%2BcVyu0wXOcLoxwxeLyzWiLrDdy7M6rFn138dZW8aPF2w0Bnbny7ROtkQUxXMiIYqIAjZ2lN%2FAb4g9lhKO7DCpmiCkeciXmQfzJGzNxOYPeDEOV769soFb0ab%2FJmqwg%3D%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Sweden 2022 home football shirt Genuine Adidas jersey BNWT camiseta de futbol", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/PacAAOSwjSdnnZ0H/s-l1600.jpg" },
-      { store: "eBay ES", price: 54.97, shipping: 13.56, currency: "EUR", url: "https://www.ebay.es/itm/227018147735?_skw=Sweden+home+soccer+jersey&hash=item34db560797%3Ag%3AKA8AAeSwVNZo6Tra&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol Adidas Suecia local 2022 nueva con etiquetas para hombre tallas HD9423", inStock: false, sizes: ["XS"], imageUrl: "https://i.ebayimg.com/images/g/KA8AAeSwVNZo6Tra/s-l1600.jpg" },
-      { store: "eBay", price: 38.25, shipping: 7.99, currency: "USD", url: "https://www.ebay.com/itm/206602280788?_skw=Sweden+home+soccer+jersey&hash=item301a749f54%3Ag%3A8CQAAeSwtChqwpXB&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "NWT Mens Sweden Home Adidas Jersey Shirt AeroReady 2022 Yellow Sz Small", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/8CQAAeSwtChqwpXB/s-l1600.jpg" },
-      { store: "eBay IT", price: 62.16, shipping: 16.52, currency: "EUR", url: "https://www.ebay.it/itm/920095396236?_skw=Sweden+home+soccer+jersey&hash=itemd639f5918c%3Ag%3AlaUAAeSwTJFq5-ky&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Sweden 2022/2023 Home Jersey Shirt Kit Soccer HD9423 BNWT", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/laUAAeSwTJFq5-ky/s-l1600.jpg" },
-    ],
-  },
-{
     id: "suiza-retro-201012-away",
     teamKey: "suiza",
     season: "2010/12",
@@ -52456,19 +52380,6 @@ const productsData = [
     ageGroup: "kids",
     offers: [
       { store: "eBay ES", price: 33.42, shipping: 15.39, currency: "EUR", url: "https://www.ebay.es/itm/117433956396?_skw=Al+Hilal+home+soccer+jersey+kids+youth&hash=item1b579bf82c%3Ag%3AWaIAAeSwC7lquPuJ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva de fútbol local Puma Al Hilal SFC Saudi DryCell azul juvenil grande profesional saudí", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/WaIAAeSwC7lquPuJ/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "belgica-away-kids",
-    teamKey: "belgica",
-    season: "2026",
-    typeKey: "away",
-    colorHex: "#ED2939",
-    colorHexSecondary: "#FFD90C",
-    jerseyPattern: "solid",
-    ageGroup: "kids",
-    offers: [
-      { store: "eBay", price: 70.0, shipping: 11.0, currency: "USD", url: "https://www.ebay.com/itm/168679099762?_skw=Belgium+away+soccer+jersey+kids+youth&hash=item27460ecd72%3Ag%3AZQsAAeSwCUBqov38&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas Belgium 2026 Away Kids Jersey JZ5975 Frozen Blue Black 7-8 Y Lize #10", inStock: false, sizes: ["XS"], imageUrl: "https://i.ebayimg.com/images/g/ZQsAAeSwCUBqov38/s-l1600.jpg" },
     ],
   },
 {
@@ -59920,18 +59831,6 @@ const productsData = [
       { store: "eBay", price: 99.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/366626072456?_skw=Chelsea+home+soccer+jersey&hash=item555c9de788%3Ag%3AsQ4AAeSwR-1qjHlh&amdata=enc%3AAQALAAAA8ACCtXRWQnOEpyOqnQQ8KGZfMlNcaak5bkKEUTK22aYdl229%2FwKsZp0aaxz6BbzlodswwtFexYwZ9uFmPntcMm4v5oy8zd3uUuf26stTQxkVlSvYvomFtyjEv0UDgkEfYC7OZ5ZfSjeelkq1B03oGDXVqJfl6YXDA2EOwTAQXIR%2FG0fJmujFNhrKv2xevH7DR8c0mXvV2K7zvl5vUpqwn1i%2FM7skc%2BJlgNW00RfeYV%2BMtVRlgShQtqbbOc049gqQ6M0iNYaV9VoAdopxPljtjCbsSbq8lrJCHr1Wky5ctCOS6%2Bs%2FR4yJAE9juO3gr0xfQQ%3D%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2006-2007 Chelsea Home Retro Soccer Jersey", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/sQ4AAeSwR-1qjHlh/s-l1600.jpg" },
       { store: "eBay GB", price: 78.69, shipping: 4.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/800570576812?_skw=Chelsea+2006+home+shirt&hash=itemba65b98fac%3Ag%3A4tQAAeSwQzFqdi5l&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Chelsea 2006/07 Home Football Shirt Drogba – Large – 8/10 Condition", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/4tQAAeSwQzFqdi5l/s-l1600.jpg" },
       { store: "eBay ES", price: 163.2, shipping: 37.21, currency: "EUR", url: "https://www.ebay.es/itm/318897885831?_skw=Chelsea+home+soccer+jersey&hash=item4a3fcb9287%3Ag%3AXa8AAeSw5B5qh955&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Chelsea FC 2006 2007 Home Jersey Samsung Mobile Blue XL NWT", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/Xa8AAeSw5B5qh955/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "chelsea-retro-200608-home",
-    teamKey: "chelsea",
-    season: "2006/08",
-    typeKey: "retro",
-    colorHex: "#034694",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay ES", price: 106.79, shipping: 25.49, currency: "EUR", url: "https://www.ebay.es/itm/820072081730?_skw=Chelsea+home+soccer+jersey&hash=itembef01ae942%3Ag%3A3c0AAeSwddFqllHD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local Chelsea 2006-2008 talla L nueva con etiquetas Joe Cole #10 Premier League", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/3c0AAeSwddFqllHD/s-l1600.jpg" },
     ],
   },
 {
@@ -69407,18 +69306,6 @@ const productsData = [
     ],
   },
 {
-    id: "guinea-retro-2022-away",
-    teamKey: "guinea",
-    season: "2022",
-    typeKey: "retro",
-    colorHex: "#CE1126",
-    colorHexSecondary: "#009460",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay ES", price: 29.81, shipping: 12.84, currency: "EUR", url: "https://www.ebay.es/itm/820149938879?_skw=Guinea+away+soccer+jersey&hash=itembef4beeabf%3Ag%3AHL0AAeSwJYxqr9ul&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta Guinea-Bissau Visitante 2022 (L) Nueva y Original", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/HL0AAeSwJYxqr9ul/s-l1600.jpg" },
-    ],
-  },
-{
     id: "guinea-retro-2022-third",
     teamKey: "guinea",
     season: "2022",
@@ -70051,19 +69938,6 @@ const productsData = [
     ],
   },
 {
-    id: "udechile-home-2026",
-    teamKey: "udechile",
-    season: "2026",
-    typeKey: "home",
-    colorHex: "#0B3C8C",
-    colorHexSecondary: "#D31E2B",
-    jerseyPattern: "solid",
-    brand: "adidas",
-    offers: [
-      { store: "AdidasCL", price: 34990.0, shipping: 0.0, currency: "CLP", url: "https://www.awin1.com/pclick.php?p=43716921040&a=3013769&m=79922", title: "Camiseta Local Universidad de Chile 26", inStock: false, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fe8785b89623540aca4c18d54216758d3_9366%2FCamiseta_Local_Universidad_de_Chile_26_Azul_JL6695_21_model.jpg&feedId=95016&k=6a5863cb94c157d7f17b7c3f6b552db4c43dca01" },
-    ],
-  },
-{
     id: "udechile-third-202627",
     teamKey: "udechile",
     season: "2026/27",
@@ -70157,20 +70031,6 @@ const productsData = [
     ],
   },
 {
-    id: "udechile-away-women",
-    teamKey: "udechile",
-    season: "2026",
-    typeKey: "away",
-    colorHex: "#0B3C8C",
-    colorHexSecondary: "#D31E2B",
-    jerseyPattern: "solid",
-    brand: "adidas",
-    ageGroup: "women",
-    offers: [
-      { store: "AdidasCL", price: 22990.0, shipping: 0.0, currency: "CLP", url: "https://www.awin1.com/pclick.php?p=43716921419&a=3013769&m=79922", title: "Camiseta Visitante Universidad de Chile 26", inStock: false, sizes: ["XS", "M"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F601908fab1da463b861b02f6df250a10_9366%2FCamiseta_Visitante_Universidad_de_Chile_26_Blanco_JW6786_21_model.jpg&feedId=95016&k=ddea53ca32116289ee4df0caf3902c37ee362646" },
-    ],
-  },
-{
     id: "udechile-third-women",
     teamKey: "udechile",
     season: "2026/27",
@@ -70224,20 +70084,6 @@ const productsData = [
     ageGroup: "kids",
     offers: [
       { store: "AdidasCL", price: 49990.0, shipping: 0.0, currency: "CLP", url: "https://www.awin1.com/pclick.php?p=45655838651&a=3013769&m=79922", title: "Tercera Camiseta Colo-Colo 26/27 Niños", inStock: true, sizes: ["7-8", "9-10", "11-12", "13-14", "15-16"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fadeb6cd092224af6bc76087105272eac_9366%2FTercera_Camiseta_Colo-Colo_26-27_Ninos_Blanco_KB9782_01_laydown.jpg&feedId=95016&k=3b621ebe2a5ffb5b1ed30190401590d03ae48b50" },
-    ],
-  },
-{
-    id: "udechile-home-kids",
-    teamKey: "udechile",
-    season: "2026",
-    typeKey: "home",
-    colorHex: "#0B3C8C",
-    colorHexSecondary: "#D31E2B",
-    jerseyPattern: "solid",
-    brand: "adidas",
-    ageGroup: "kids",
-    offers: [
-      { store: "AdidasCL", price: 22990.0, shipping: 0.0, currency: "CLP", url: "https://www.awin1.com/pclick.php?p=43716921053&a=3013769&m=79922", title: "Camiseta Local Universidad de Chile 26 para Niños", inStock: false, sizes: ["7-8", "9-10"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F1396f5fd0d404fd4abc392f665060018_9366%2FCamiseta_Local_Universidad_de_Chile_26_para_Ninos_Azul_JW6787_20_01_model.jpg&feedId=95016&k=0f5273c9ce2cb9b7677550e804486d3e74db35a3" },
     ],
   },
 {
@@ -76126,19 +75972,6 @@ const productsData = [
     ],
   },
 {
-    id: "coventry-retro-202324-third",
-    teamKey: "coventry",
-    season: "2023/24",
-    typeKey: "retro",
-    colorHex: "#7EC0EE",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay", price: 71.19, shipping: 19.99, currency: "USD", url: "https://www.ebay.com/itm/800737004576?_skw=Coventry+City+third+soccer+jersey&hash=itemba6fa50c20%3Ag%3AV04AAOSwWshmjQ%7Ey&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "COVENTRY CITY FC Hummel Third Football Shirt 2023-24 NEW Mens M 3rd Jersey BNIB", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/V04AAOSwWshmjQ~y/s-l1600.jpg" },
-      { store: "eBay GB", price: 25.0, shipping: 3.38, currency: "GBP", url: "https://www.ebay.co.uk/itm/158270552461?_skw=Coventry+City+2023+third+shirt&hash=item24d9a8f98d%3Ag%3A%7EV0AAeSwywhqn9KL&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Coventry City 2023/2024 Third Football Shirt- Hummel- Size Medium New with Tags", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/~V0AAeSwywhqn9KL/s-l1600.jpg" },
-    ],
-  },
-{
     id: "dynamokyiv-retro-202021-home",
     teamKey: "dynamokyiv",
     season: "2020/21",
@@ -79595,18 +79428,6 @@ const productsData = [
     ],
   },
 {
-    id: "alemania-retro-1988-home",
-    teamKey: "alemania",
-    season: "1988",
-    typeKey: "retro",
-    colorHex: "#F5F5F5",
-    colorHexSecondary: "#000000",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay ES", price: 177.38, shipping: 28.83, currency: "EUR", url: "https://www.ebay.es/itm/880038892761?_skw=Germany+home+soccer+jersey&hash=itemcce667d4d9%3Ag%3AI0wAAeSwGodq2TEn&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local Adidas 1988 1990 Alemania Occidental de colección para hombre grande", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/I0wAAeSwGodq2TEn/s-l1600.jpg" },
-    ],
-  },
-{
     id: "barcelona-retro-200203-away",
     teamKey: "barcelona",
     season: "2002/03",
@@ -81541,18 +81362,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay ES", price: 98.43, shipping: 15.48, currency: "EUR", url: "https://www.ebay.es/itm/157937752683?_skw=West+Bromwich+Albion+home+soccer+jersey&hash=item24c5d2da6b%3Ag%3AQNkAAOSwPf9iC0hM&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FUTBOL LOCAL WEST BROMWICH ALBION 1994 1995 PELADA TALLA S ADULTO", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/QNkAAOSwPf9iC0hM/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "westbrom-retro-201617-home",
-    teamKey: "westbrom",
-    season: "2016/17",
-    typeKey: "retro",
-    colorHex: "#122F67",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay ES", price: 60.53, shipping: 11.89, currency: "EUR", url: "https://www.ebay.es/itm/144109652240?_skw=West+Bromwich+Albion+home+soccer+jersey&hash=item218d9ac910%3Ag%3ArE8AAOSwjyBg6rUF&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kbHFPXNCU4D3IVlQDxelde960pYt874Gu0TIbhVUv3tU2GX9MTTyN0sk1CkxC%2BZuqK4%2F1GykQaEEFm99%2FBloAnQfNiislvdPP1V5BC6w%2BmqchADfOJNU99vkSbnJvnrM0lTnxr4bxvd%2BWtrfwIFzY5ckG80zp5ngrXxtrKbAS6lXe1rFTlrIAuAQZ3SaQpMWCprxJlZ3PdDIB2EYy3E4Uu0txR%2B7HUS--92MeR5RnmoiLRo0zXQX%2FphFS3o5UAbO3zluHtOB9G%2BU4WSPsgYksyvryRo2t5iAyNl%2BXv%2BNmz3Xx57l0O%2B%2BFNJ87AYO6NOpc%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "West Bromwich Albion Home Camiseta Fútbol 2016 - 2017 Camiseta Adidas", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/rE8AAOSwjyBg6rUF/s-l1600.jpg" },
     ],
   },
 {
@@ -84601,19 +84410,6 @@ const productsData = [
     ],
   },
 {
-    id: "cruzazul-retro-202223-away",
-    teamKey: "cruzazul",
-    season: "2022/23",
-    typeKey: "retro",
-    colorHex: "#0033A0",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay ES", price: 56.71, shipping: 28.8, currency: "EUR", url: "https://www.ebay.es/itm/385303923933?_skw=Cruz+Azul+away+soccer+jersey&hash=item59b5e74cdd%3Ag%3A3PYAAOSwKVlnBIoN&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol para hombre Joma Cruz Azul visitante 22-23 blanca-roja-azul", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/3PYAAOSwKVlnBIoN/s-l1600.jpg" },
-      { store: "eBay ES", price: 55.48, shipping: 28.18, currency: "EUR", url: "https://www.ebay.es/itm/800921667650?_skw=Cruz+Azul+away+soccer+jersey&hash=itemba7aa6c842%3Ag%3AOqIAAeSwEvlq-g7O&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol visitante para hombre Pirma Cruz Azul 2023 talla: pequeña", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/OqIAAeSwEvlq-g7O/s-l1600.jpg" },
-    ],
-  },
-{
     id: "intermiami-retro-202021-home",
     teamKey: "intermiami",
     season: "2020/21",
@@ -85181,18 +84977,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay", price: 49.29, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/198760984894?_skw=Almirante+Brown+home+soccer+jersey&hash=item2e4713f13e%3Ag%3ApwwAAeSwZmdq5ocF&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Almirante Brown 2026 Home Soccer Jersey Retiel Argentina Football Shirt L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/pwwAAeSwZmdq5ocF/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "aberdeen-training-202526",
-    teamKey: "aberdeen",
-    season: "2025/26",
-    typeKey: "training",
-    colorHex: "#D71920",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay GB", price: 24.99, shipping: 2.99, currency: "GBP", url: "https://www.ebay.co.uk/itm/800969886712?_skw=Aberdeen+FC+training+soccer+jersey&hash=itemba7d868bf8%3Ag%3AGm4AAeSwsL9rCFRW&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Aberdeen FC 2025/26 Adidas Training Shirt, Large, BNWT", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/Gm4AAeSwsL9rCFRW/s-l1600.jpg" },
     ],
   },
 {
@@ -87954,19 +87738,6 @@ const productsData = [
     ],
   },
 {
-    id: "cuba-retro-2019-away",
-    teamKey: "cuba",
-    season: "2019",
-    typeKey: "retro",
-    colorHex: "#002A8F",
-    colorHexSecondary: "#CF142B",
-    jerseyPattern: "solid",
-    brand: "joma",
-    offers: [
-      { store: "eBay IT", price: 43.93, shipping: 19.03, currency: "EUR", url: "https://www.ebay.it/itm/860148020246?_skw=Cuba+away+soccer+jersey&hash=itemc844d13416%3Ag%3Ar2oAAeSwyuJq-qey&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia maglia calcio away coppa oro Cuba nazionale Joma 2019 calcio", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/r2oAAeSwyuJq-qey/s-l1600.jpg" },
-    ],
-  },
-{
     id: "hashtagunited-retro-202223-away",
     teamKey: "hashtagunited",
     season: "2022/23",
@@ -88482,45 +88253,6 @@ const productsData = [
     brand: "nike",
     offers: [
       { store: "eBay", price: 42.15, shipping: 8.43, currency: "USD", url: "https://www.ebay.com/itm/237215983377?_skw=Canada+home+soccer+jersey&hash=item373b2ca711%3Ag%3ADtkAAeSwFAFrDHf-&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "NWT AUTHENTIC Nike Canada 2021 Home Jersey - Men (M)", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/DtkAAeSwFAFrDHf-/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "eslovaquia-retro-201516-home",
-    teamKey: "eslovaquia",
-    season: "2015/16",
-    typeKey: "retro",
-    colorHex: "#0B4EA2",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    brand: "puma",
-    offers: [
-      { store: "eBay", price: 59.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/800818627205?_skw=Slovakia+home+soccer+jersey&hash=itemba74828285%3Ag%3AznMAAeSwjv5q1-ND&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA Slovakia 2015/16 Home Men's Stadium Soccer Jersey Size Medium White", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/znMAAeSwjv5q1-ND/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "eslovenia-retro-200809-away",
-    teamKey: "eslovenia",
-    season: "2008/09",
-    typeKey: "retro",
-    colorHex: "#FFFFFF",
-    colorHexSecondary: "#00A651",
-    jerseyPattern: "solid",
-    brand: "nike",
-    offers: [
-      { store: "eBay", price: 59.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/800814133449?_skw=Slovenia+away+soccer+jersey&hash=itemba743df0c9%3Ag%3Ail4AAeSwim1q1l6b&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike​ Slovenia National Soccer Team 2008/09 Men's Away Jersey Size XL Green", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/il4AAeSwim1q1l6b/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "eslovenia-retro-201011-home",
-    teamKey: "eslovenia",
-    season: "2010/11",
-    typeKey: "retro",
-    colorHex: "#FFFFFF",
-    colorHexSecondary: "#00A651",
-    jerseyPattern: "solid",
-    brand: "nike",
-    offers: [
-      { store: "eBay", price: 59.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/800814413163?_skw=Slovenia+home+soccer+jersey&hash=itemba7442356b%3Ag%3AwdwAAeSw6Qtq1nfT&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Slovenia 2010/11 Home Men’s Soccer Jersey Size Small White", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/wdwAAeSw6Qtq1nfT/s-l1600.jpg" },
     ],
   },
 {
