@@ -190,6 +190,10 @@ export const SHIPPING_KNOWN_FOR: Record<string, readonly string[] | "all"> = {
   CruzeiroStore: [],
   ShopTimao: [],
   LojaPST: [],
+  // Tiendas argentinas sin comisión (VTEX): la minería guarda 0, el envío se calcula en la tienda.
+  Newsport: [],
+  "Tienda River": [],
+  "Boca Shop": [],
 };
 
 // Tarifa a domicilio (EUR) a otros países, leída de la página de envíos de la
