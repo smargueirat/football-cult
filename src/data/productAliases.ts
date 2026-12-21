@@ -10,6 +10,19 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-21: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "coventry-retro-201012-away": "coventry-retro-201920-away",
+  "portsmouth-retro-201314-home": "portsmouth-retro-201516-home",
+  "china-retro-2023-home": "china-retro-202223-home",
+  "brentford-away-202627": "brentford-retro-202223-away",
+  "seattlesounders-third-202526": "seattlesounders-retro-201920-third",
+  "peru-retro-199900-home": "peru-retro-2004-home",
+  "brasil-retro-2000-away": "brasil-retro-1998-away",
+  "beerschot-retro-202223-home": "beerschot-retro-200809-home",
+  "shakhtar-retro-202122-away": "shakhtar-retro-201617-away",
+  "rangers-retro-200910-away": "rangers-retro-200506-away",
+  "brentford-home-202627": "brentford-home-202526",
   // 2026-12-21: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
   "mkdons-retro-2017-home": "mkdons-retro-201718-home",
@@ -725,7 +738,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "minnesotaunited-retro-201819-home": "minnesotaunited-retro-2019-home",
   "independiente-retro-2022-away": "independiente-retro-202324-away",
   "roma-retro-202122-third": "roma-retro-202223-third",
-  "brasil-retro-2002-away": "brasil-retro-2000-away",
+  "brasil-retro-2002-away": "brasil-retro-1998-away",
   "rennes-retro-202324-home": "rennes-home-202526",
   "nashvillesc-retro-2024-away": "nashvillesc-retro-2023-away",
   "bayern-retro-202324-training": "bayern-retro-202223-training",
