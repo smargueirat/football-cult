@@ -28,6 +28,7 @@ import { bootOfferTotalInEUR } from "@/lib/offerMoney";
 import { offerShipsTo, offersForCountry, shipsAnywhere } from "@/lib/productMeta";
 import BootCard from "./BootCard";
 import { offersWithSize } from "@/lib/sizeScope";
+import { byMoreRetailers } from "@/lib/retailerFamily";
 import {
   AGE_GROUP_FILTERS,
   BOOT_SIZES,
@@ -482,6 +483,7 @@ export default function SearchExplorer({
         if (g) g.push(p);
         else groups.set(p.teamKey, [p]);
       }
+      for (const g of groups.values()) g.sort(byMoreRetailers);
       const orderedGroups = [...groups.entries()].sort(([teamA], [teamB]) => {
         const diff = teamPopularity(teamB) - teamPopularity(teamA);
         if (diff !== 0) return diff;

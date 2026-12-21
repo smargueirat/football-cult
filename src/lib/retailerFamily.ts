@@ -91,6 +91,13 @@ export function countDistinctRetailers(offers: readonly HasStore[]): number {
   return new Set(offers.map((o) => getRetailerFamily(o.store))).size;
 }
 
+/** Orden estable "más tiendas primero": el orden por relevancia abría el
+ *  catálogo con fichas de una sola tienda (eBay retro, réplicas) en vez de
+ *  comparaciones (2026-12-21). */
+export function byMoreRetailers(a: { offers: readonly HasStore[] }, b: { offers: readonly HasStore[] }): number {
+  return countDistinctRetailers(b.offers) - countDistinctRetailers(a.offers);
+}
+
 /** Nombres legibles de los minoristas distintos, en orden de aparición. */
 export function distinctRetailerLabels(offers: readonly HasStore[]): string[] {
   const seen = new Map<string, string>();

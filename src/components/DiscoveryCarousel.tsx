@@ -25,7 +25,7 @@ export default function DiscoveryCarousel({
       {/* Scroll horizontal nativo (scroll-snap) en vez de un carrusel a
           medida con JS -- más liviano, funciona con swipe táctil gratis,
           y respeta prefers-reduced-motion sin lógica extra. */}
-      <div className="-mx-6 flex snap-x snap-mandatory gap-3 overflow-x-auto px-6 pb-2 sm:mx-0 sm:gap-4 sm:px-0">
+      <div className="-mx-6 flex [&_.group]:[content-visibility:visible] snap-x snap-mandatory gap-3 overflow-x-auto px-6 pb-2 sm:mx-0 sm:gap-4 sm:px-0">
         {products.map((product) => (
           <div key={product.id} className="w-40 shrink-0 snap-start sm:w-48">
             <ProductCard product={product} />

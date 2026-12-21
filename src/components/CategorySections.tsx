@@ -55,7 +55,7 @@ export default function CategorySections() {
           <div className="relative aspect-square w-full max-w-[150px] overflow-hidden rounded-full border-2 border-[#E7C567] bg-[#F3EEDD] shadow-[0_0_0_3px_rgba(231,197,103,0.25)] shadow-vintage-sm transition-transform group-hover:-translate-y-1">
             <Image src={getDisplaySrc(SEASON_PHOTO, 300)} alt={CONV[locale].seasonTile} fill unoptimized className="object-cover" />
           </div>
-          <span className="font-vintage line-clamp-2 text-center text-[11px] leading-tight text-[#F3E9C9] sm:text-sm">{CONV[locale].seasonTile}</span>
+          <span className="font-vintage line-clamp-3 text-center text-[11px] leading-tight text-[#F3E9C9] sm:text-sm">{CONV[locale].seasonTile}</span>
           <span className="font-card-title -mt-0.5 rounded-full bg-[#C9A24B]/20 px-2 py-0.5 text-[9px] uppercase tracking-wide text-[#E7C567] sm:text-[10px]">
             {CONV[locale].seasonNew}
           </span>
@@ -88,7 +88,7 @@ export default function CategorySections() {
                   className="object-cover"
                 />
               </div>
-              <span className="font-vintage line-clamp-2 text-center text-[11px] leading-tight text-[#F3E9C9] sm:text-sm">
+              <span className="font-vintage line-clamp-3 text-center text-[11px] leading-tight text-[#F3E9C9] sm:text-sm">
                 {t.heroSlides[i]?.eyebrow}
               </span>
               {/* Solo retro y ofertas llevan distintivo: son las dos

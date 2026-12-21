@@ -76,9 +76,11 @@ export default function PriceDropsSection({ dropProducts, dropIdsByCountry }: Pr
             el grid estático del catálogo, pero acá son varias cards
             juntas en un carrusel horizontal: con esa versión se sentía
             pesado/tironeado al scrollear, sobre todo en celular. */}
+        {/* content-visibility:auto (CatalogCard) reserva 420 px a las tarjetas
+            fuera de pantalla y estiraba toda la fila: hueco vacío en celular. */}
         <div
           ref={scrollerRef}
-          className="-mx-3 flex snap-x snap-mandatory gap-3 overflow-x-auto px-3 pb-2 sm:mx-0 sm:gap-4 sm:px-0"
+          className="-mx-3 flex [&_.group]:[content-visibility:visible] snap-x snap-mandatory gap-3 overflow-x-auto px-3 pb-2 sm:mx-0 sm:gap-4 sm:px-0"
         >
           {drops.map((product) => (
             <div key={product.id} className="w-40 shrink-0 snap-start sm:w-56">

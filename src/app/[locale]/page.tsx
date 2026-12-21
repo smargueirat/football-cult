@@ -223,7 +223,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
               {heroSub}
             </p>
             <ul className="mt-2.5 flex flex-wrap gap-x-4 gap-y-1 text-[13px] font-medium text-[#1B3B2B] xl:justify-center" data-hero="trust">
-              {[t.hero.h1Free, t.hero.trustShipping.replace("{s}", String(trust.stores))].map((line) => (
+              {[t.hero.h1Free, t.hero.trustShipping].map((line) => (
                 <li key={line} className="flex items-center gap-1.5">
                   <svg viewBox="0 0 20 20" aria-hidden className="h-4 w-4 shrink-0 fill-[#8a6a1f]">
                     <path d="M10 1.5a8.5 8.5 0 1 0 0 17 8.5 8.5 0 0 0 0-17Zm-1.2 12-3.5-3.4 1.2-1.2 2.3 2.2 4.8-4.9 1.2 1.2-6 6.1Z" />

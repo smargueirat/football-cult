@@ -107,9 +107,19 @@ const GIFT_TAG: L5 = { es: "Navidad y Reyes", en: "Christmas gifts", pt: "Natal 
 const GIFT_CTA: L5 = { es: "Ver los regalos", en: "See the gifts", pt: "Ver os presentes", fr: "Voir les cadeaux", it: "Vedi i regali" };
 
 /** Piezas del aviso grande: etiqueta, fechas, titular y botón. */
+const GIFT_DAYS: Record<HubLocale, [string, string]> = {
+  es: ["Navidad", "Reyes"],
+  en: ["Christmas", "Three Kings"],
+  pt: ["Natal", "Reis"],
+  fr: ["Noël", "Épiphanie"],
+  it: ["Natale", "Befana"],
+};
+
 export function bannerParts(e: SeasonalEvent, l: HubLocale): { eyebrow: string; dates: string; headline: string; tag: string; cta: string } {
   if (e.id === "black-friday") {
     return { eyebrow: `Black Friday ${e.year}`, dates: `${dm(e.start, l)} – ${dm(e.end, l)}`, headline: BF_HEAD[l], tag: BF_TAG[l], cta: BF_CTA[l] };
   }
-  return { eyebrow: GIFT_TAG[l], dates: `${dm(e.start, l)} – ${dm(e.end, l)}`, headline: bannerText(e, l), tag: "", cta: GIFT_CTA[l] };
+  // "25 dic – 6 ene" se leía como "los regalos recién desde el 25": se nombran las dos fiestas.
+  const [xmas, kings] = GIFT_DAYS[l];
+  return { eyebrow: GIFT_TAG[l], dates: `${xmas} ${dm(e.start, l)} · ${kings} ${dm(e.end, l)}`, headline: bannerText(e, l), tag: "", cta: GIFT_CTA[l] };
 }

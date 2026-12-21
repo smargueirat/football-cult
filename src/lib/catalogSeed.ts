@@ -14,6 +14,7 @@ import { ticketProducts, type TicketProduct } from "@/data/tickets";
 import { ticketHasRealComparison } from "@/lib/offerMoney";
 import { ticketTeams } from "@/lib/ticketHubs";
 import { productsResolved } from "@/lib/offerGtin";
+import { byMoreRetailers } from "@/lib/retailerFamily";
 import { isClassicKit, kitOf, shipsAnywhere } from "@/lib/productMeta";
 import { bootLinesOf, isKidsBoot } from "@/lib/bootLines";
 import { bootMatchesGroundType } from "@/lib/bootGroundType";
@@ -78,7 +79,7 @@ function jerseyFirst(pool: CatalogJersey[], locale: Locale): CatalogJersey[] {
     .sort((a, b) => teamPopularity(b) - teamPopularity(a) || teamNames[a][locale].localeCompare(teamNames[b][locale]))
     .slice(0, FIRST);
   const per = Math.ceil(FIRST / Math.max(teams.length, 1));
-  const keep = new Set(teams.flatMap((t) => groups.get(t)!.slice(0, per)));
+  const keep = new Set(teams.flatMap((t) => groups.get(t)!.sort(byMoreRetailers).slice(0, per)));
   return pool.filter((x) => keep.has(x));
 }
 
