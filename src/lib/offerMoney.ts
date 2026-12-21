@@ -190,8 +190,9 @@ export const SHIPPING_KNOWN_FOR: Record<string, readonly string[] | "all"> = {
   CruzeiroStore: [],
   ShopTimao: [],
   LojaPST: [],
-  // Tiendas argentinas sin comisión (VTEX): la minería guarda 0, el envío se calcula en la tienda.
-  Newsport: [],
+  // newsport.com.ar: gratis desde $149.000, si no $10.900 (attach_nocommission.py).
+  Newsport: ["AR"],
+  // River y Boca no publican el coste: la minería guarda 0, se calcula en la tienda.
   "Tienda River": [],
   "Boca Shop": [],
 };

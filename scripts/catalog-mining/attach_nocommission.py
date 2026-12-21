@@ -52,13 +52,20 @@ def unisport_shipping(price):
     return 0.0 if price > 69 else 4.99
 
 
+def newsport_shipping(price):
+    # newsport.com.ar/preguntas-frecuentes (leído 2026-12-21): gratis en compras
+    # mayores a $149.000; si no, $10.900 al resto del país ($9.900 CABA/Córdoba,
+    # Tierra del Fuego $12.000 siempre). Se toma la tarifa general.
+    return 0.0 if price > 149000 else 10900.0
+
+
 # tienda -> (snapshot, moneda, envío(precio))
 STORES = {
     "Futbolmania": ("FUTBOLMANIA.json", "EUR", futbolmania_shipping),
     "Unisport": ("UNISPORT.json", "EUR", unisport_shipping),  # unisport_feed.py
-    # Argentina (vtex_ar_feed.py): envío sin medir -> 0 y la web dice "a
-    # calcular en la tienda" (no están en SHIPPING_KNOWN_FOR de offerMoney.ts).
-    "Newsport": ("NEWSPORT_AR.json", "ARS", lambda p: 0.0),
+    "Newsport": ("NEWSPORT_AR.json", "ARS", newsport_shipping),  # vtex_ar_feed.py
+    # River y Boca no publican el coste (2026-12-21): 0 y la web dice "a
+    # calcular en la tienda" (SHIPPING_KNOWN_FOR vacío en offerMoney.ts).
     "Tienda River": ("TIENDARIVER_AR.json", "ARS", lambda p: 0.0),
     "Boca Shop": ("BOCASHOP_AR.json", "ARS", lambda p: 0.0),
 }
@@ -344,6 +351,7 @@ def _test():
     assert 'url: "old"' not in out and out.count('store: "Futbolmania"') == 1, out
     assert 'price: 70.0, shipping: 5.99' in out and out.count('store: "Futbolmania"') == 1, out
     assert clean_title("Cam Boca Juniors JN1", "JN1") == "Cam Boca Juniors"
+    assert newsport_shipping(149000) == 10900.0 and newsport_shipping(149999) == 0.0
     assert st["Futbolmania: ficha sin otra oferta en stock"] == 1, st
     assert boot_sizes(["40 EU", "40²´³ EU", "47¹´³ EU", "42,5 EU", "8 UK", "XL"]) == ["40", "40 2/3", "47 1/3", "42.5"]
     assert glove_sizes(["8,5", "Talla 9", "10", "M"]) == ["8.5", "9", "10"]
