@@ -46,7 +46,7 @@ async function getToken(): Promise<string | null> {
   return cachedToken.token;
 }
 
-// Solo los cuatro sitios de eBay que tiene el catálogo; el marketplace de la
+// Solo los sitios de eBay que tiene el catálogo (FR/DE desde 2026-12-01); el marketplace de la
 // consulta sigue al sitio de la oferta para que la moneda coincida (si no,
 // una oferta de ebay.es en EUR recibiría USD y el cliente la descartaría).
 const MARKETPLACE: Record<string, string> = {
@@ -54,6 +54,8 @@ const MARKETPLACE: Record<string, string> = {
   "www.ebay.co.uk": "EBAY_GB",
   "www.ebay.es": "EBAY_ES",
   "www.ebay.it": "EBAY_IT",
+  "www.ebay.fr": "EBAY_FR",
+  "www.ebay.de": "EBAY_DE",
 };
 const COUNTRY_CODES = new Set<string>(countries.map((c) => c.code));
 
