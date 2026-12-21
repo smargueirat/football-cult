@@ -2263,6 +2263,44 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/377732734083",  # 2026-12-20 rejected eBay GB current rangers|goalkeeper; Glasgow Rangers Large Home Goalkeeper Shirt - 2025/26
     "/itm/327446418336",  # 2026-12-20 rejected eBay GB current coventry|away; COVENTRY CITY FC AWAY CHAMPIONSHIP WIN Shirt 2025/26 2XL BNWT £60.00
     "/itm/327490596959",  # 2026-12-20 rejected eBay GB current coventry|goalkeeper; COVENTRY CITY FC 2025/26 GoalKeeper Keeper Shirt (N.o 13 on shirt back
+    "/itm/801020217065",  # 2026-12-21 rejected eBay US current hibernian|home; JERSEY Hibernian Home Mens 26-27
+    "/itm/801020221947",  # 2026-12-21 rejected eBay US current hibernian|away; JERSEY Hibernian Away Mens 26-27
+    "/itm/801020220286",  # 2026-12-21 rejected eBay US current hibernian|third; JERSEY Hibernian Third Mens 26-27
+    "/itm/366777642581",  # 2026-12-21 rejected eBay US current norwich|home; Joma Norwich City 2026-27 Home Jersey Yellow Green New
+    "/itm/336860211342",  # 2026-12-21 rejected eBay FR current nyredbulls|away; New York Red Bulls - Maillot extérieur motif/style Adidas 25/26 - Homm
+    "/itm/137044406148",  # 2026-12-21 rejected eBay IT current dynamokyiv|home; KUDRIVKA 2025-26 HOME Match ISSUE SHIRT JERSEY GUSEV #30 Ukraine DYNAM
+    "/itm/900179410880",  # 2026-12-21 rejected eBay IT current wrexham|third; Wrexham AFC Macron Authentic Third Soccer Football Jersey Shirt EU 4XL
+    "/itm/364094896733",  # 2026-12-21 rejected eBay ES retro sampdoria|home|2010/11; 7471 UC SAMPDORIA SPONSOR ERG MÓVIL PARA CAMISETA DE CASA Y COPA 2010/
+    "/itm/287490755139",  # 2026-12-21 rejected eBay DE retro hullcity|away|2016/17; 2016 2017 Hull City neu mit Etikett signiertes Auswärts Fußballtrikot 
+    "/itm/128142804144",  # 2026-12-21 rejected eBay DE retro seattlesounders|home|2014; Seattle Sounders 2014 Adidas Heim Fußball Shirt Trikot Dempsey 2 Herre
+    "/itm/900183209279",  # 2026-12-21 rejected eBay IT retro hearts|home|2024/25; Heart of Midlothian FC Hearts Umbro 24/25 Home Soccer Jersey Shirt Kit
+    "/itm/960289388889",  # 2026-12-21 rejected eBay FR retro nyredbulls|home|2010/11; Maillot de football domicile New York Red Bulls 2010/2011 Adidas taill
+    "/itm/298171795029",  # 2026-12-21 rejected eBay DE retro seattlesounders|home|2018; neu Adidas Trikot MLS Seattle Sounders XBOX grün Heim home Gr. S USA e
+    "/itm/389734839419",  # 2026-12-21 rejected eBay DE retro seattlesounders|home|2024/25; Seattle Sounders Adidas Heimtrikot 2024-2025 Neu Herren Größen Trikot 
+    "/itm/137911503525",  # 2026-12-21 rejected eBay US retro huddersfield|home|2024/25; Men's Replica Umbro Huddersfield Town Home Jersey 24/25 Size 2XL NWT
+    "/itm/174831289662",  # 2026-12-21 rejected eBay US retro huddersfield|home|2020/21; HUDDERSFIELD TOWN 2020/21 HOME (XL, L) UMBRO SH/SLEEVE BLUE/WHITE SOCC
+    "/itm/178063038906",  # 2026-12-21 rejected eBay DE retro hullcity|home|2024/25; HULL CITY FOOTBALL SHIRT Größe M 2024-25 Trikot Fußball Trikot Home To
+    "/itm/178307762261",  # 2026-12-21 rejected eBay IT retro portsmouth|away|2009/10; MAGLIA CALCIO FIRMATA PORTSMOUTH FC 2009 2010 AWAY #32 YEBDA TAGLIA XL
+    "/itm/398235805965",  # 2026-12-21 rejected eBay IT retro wrexham|third|2024; Authentic Wrexham AFC Football 2024 Forbidden EFL Third Jersey Soccer 
+    "/itm/960266629678",  # 2026-12-21 rejected eBay ES retro hearts|home|2022/23; Camiseta de fútbol local 22/23 Umbro Heart of Midlothian FC kit de man
+    "/itm/116146501106",  # 2026-12-21 rejected eBay US retro almagro|home|2024; #24 Camiseta De Almagro Titular 2024 Il  (s-M-L-XL-) consulta el Talle
+    "/itm/168703280074",  # 2026-12-21 rejected eBay US retro leicester|home|2015/16; Mahrez #26 Leicester City 2015/16 Home Shirt Retro Jersey -Mens Size L
+    "/itm/800691813499",  # 2026-12-21 rejected eBay US retro leicester|home|2016; Mahrez #26 Leicester City 15/2016 Home Jersey Retro Shirt - Size Men L
+    "/itm/407380898463",  # 2026-12-21 rejected eBay US retro leicester|home|2023; Adidas Leicester City 2023 Home Jersey L Souttar - Signed Match Issue 
+    "/itm/406223908642",  # 2026-12-21 rejected eBay US retro leicester|home|2014/15; LEICESTER CITY 2014 2015 HOME SHIRT JERSEY PUMA sz M MEN #3 CHILWELL
+    "/itm/227586082961",  # 2026-12-21 rejected eBay US retro leicester|away|2020/21; Leicester City 2020/21 Away Vardy # 9 Jersey name Set ProSoccer Appare
+    "/itm/800934539102",  # 2026-12-21 rejected eBay US retro blackburn|home|2007/08; Umbro Blackburn Rovers 2007-08 Home Long Sleeve Soccer Jersey Men's M
+    "/itm/227624347271",  # 2026-12-21 rejected eBay US retro hibernian|home|2007/08; BNWT HIBERNIAN 2007/2008 HOME FOOTBALL SHIRT SOCCER JERSEY SQUAD SIGNE
+    "/itm/287151255019",  # 2026-12-21 rejected eBay DE retro hullcity|away|2015/16; 2015 2016 Hull City Brandneu mit Etikett L/S Auswärts Fußballtrikot Er
+    "/itm/287727124776",  # 2026-12-21 rejected eBay GB current norwich|home; Long Sleeve 2025-26 Norwich City Home Shirt
+    "/itm/860002114547",  # 2026-12-21 rejected eBay GB current millwall|home; Millwall 26/27 Home Shirt Size Adults XL
+    "/itm/188441685130",  # 2026-12-21 rejected eBay GB current peterboroughunited|home; Peterborough United Football Shirt 3XL Home Top 2025-26 Jersey soccer 
+    "/itm/178176246786",  # 2026-12-21 rejected eBay GB current peterboroughunited|away; Peterborough United Football Shirt medium Away 2025-26 Jersey soccer O
+    "/itm/188295494763",  # 2026-12-21 rejected eBay GB current watford|home; Watford FC Football Shirt Home Large, XL, XXL Soccer Jersey 2025/26 Fo
+    "/itm/227658170543",  # 2026-12-21 rejected eBay GB current norwich|goalkeeper; BNWT Norwich City Goalkeeper L/S Silver Football Shirt 2026/27 - Size 
+    "/itm/227663724466",  # 2026-12-21 rejected eBay GB current watford|away; Watford away shirt, small adult, 2026-27, BNWT see comments re authent
+    "/itm/880194829168",  # 2026-12-21 rejected eBay GB retro leicester|home|1994; 1994 Leicester City Home Retro Shirt (modern reproduction)
+    "/itm/800733408775",  # 2026-12-21 rejected eBay GB retro realvalladolid|home|2024/25; same photo as the eBay DE line (cross-listing)
 ]
 
 def is_manually_excluded(*links):

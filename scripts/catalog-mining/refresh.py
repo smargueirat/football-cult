@@ -55,7 +55,7 @@ def _only_same_season(indices, blocks, pick):
     return same[0] if len(same) == 1 else None
 
 
-def refresh(products_ts_path, picks_json_path, store_name, currency="EUR", dry_run=True, exclude_keys=None, kids=False, age_group=None):
+def refresh(products_ts_path, picks_json_path, store_name, currency="EUR", dry_run=True, exclude_keys=None, kids=False, age_group=None, insert_only=False):
     content = open(products_ts_path, encoding="utf-8").read()
     picks = json.load(open(picks_json_path, encoding="utf-8"))
     exclude_keys = exclude_keys or set()
@@ -176,12 +176,18 @@ def refresh(products_ts_path, picks_json_path, store_name, currency="EUR", dry_r
             f'currency: "{currency}", url: "{link}", {title_part}inStock: true, '
             f'sizes: [{sizes_ts}], imageUrl: "{image}" }},\n'
         )
+        if store_offer_re.search(block) and insert_only:
+            # --insert-only (scan diario): refresh_offers.py ya refrescó por URL las
+            # ofertas existentes; un Replace aquí cambia de variante sin revisión.
+            new_blocks.append(block)
+            continue
         if store_offer_re.search(block):
             block = store_offer_re.sub(offer_line, block, count=1)
             replaced += 1
         else:
             block = re.sub(r'(    \],\n  \},\n?)$', offer_line + r'\1', block)
             inserted += 1
+            print(f"INSERT {ID_RE.search(block).group(1) if ID_RE.search(block) else '?'} <- {store_name} {price} {currency} | {d.get('title')} | {image}")
         new_blocks.append(block)
 
     missing_product = [k for k in picks if k not in found_keys and k not in exclude_keys]
@@ -206,4 +212,4 @@ if __name__ == "__main__":
     exclude = set(sys.argv[5].split(",")) if len(sys.argv) > 5 and sys.argv[5] else set()
     dry_run = "--apply" not in sys.argv
     refresh(products_path, picks_path, store_name, currency, dry_run, exclude, kids="--kids" in sys.argv,
-            age_group=("women" if "--women" in sys.argv else None))
+            age_group=("women" if "--women" in sys.argv else None), insert_only="--insert-only" in sys.argv)
