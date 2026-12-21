@@ -2301,6 +2301,7 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/227663724466",  # 2026-12-21 rejected eBay GB current watford|away; Watford away shirt, small adult, 2026-27, BNWT see comments re authent
     "/itm/880194829168",  # 2026-12-21 rejected eBay GB retro leicester|home|1994; 1994 Leicester City Home Retro Shirt (modern reproduction)
     "/itm/800733408775",  # 2026-12-21 rejected eBay GB retro realvalladolid|home|2024/25; same photo as the eBay DE line (cross-listing)
+    "/itm/284180362132",  # 2026-12-21 rejected eBay FR retro lafc|away|2020/21; same photo as the line already on lafc-retro-2020-away
 ]
 
 def is_manually_excluded(*links):
