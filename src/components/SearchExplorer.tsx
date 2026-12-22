@@ -29,7 +29,7 @@ import { offerShipsTo, offersForCountry, shipsAnywhere } from "@/lib/productMeta
 import BootCard from "./BootCard";
 import { offersWithSize } from "@/lib/sizeScope";
 import { byMoreRetailers } from "@/lib/retailerFamily";
-import { weekRank } from "@/lib/weeklyOrder";
+import { orderBoots, weekRank } from "@/lib/weeklyOrder";
 import {
   AGE_GROUP_FILTERS,
   BOOT_SIZES,
@@ -630,7 +630,7 @@ export default function SearchExplorer({
     // hay campo season real en BootProduct) -- esas opciones se ocultan
     // en el dropdown de Ordenar cuando la sección es "boots" (ver
     // SORT_OPTIONS más abajo), así que acá solo hace falta cubrir
-    // priceAsc/priceDesc; el resto se deja en el orden filtrado tal cual.
+    // priceAsc/priceDesc; el resto va por atractivo con orden semanal.
     if (sortBy === "priceAsc" || sortBy === "priceDesc") {
       // Botas que no envían al país del visitante (p. ej. Clovis BR desde
       // España) al final: si no, "más barato primero" abría con ellas.
@@ -643,9 +643,10 @@ export default function SearchExplorer({
         return sortBy === "priceAsc" ? cheapestA - cheapestB : cheapestB - cheapestA;
       });
     }
-    return filtered;
+    return orderBoots(filtered, seed.week);
   }, [
     bootProducts,
+    seed.week,
     effectiveSection,
     deferredQuery,
     brandFilter,

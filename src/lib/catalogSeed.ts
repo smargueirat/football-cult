@@ -14,7 +14,7 @@ import { ticketHasRealComparison } from "@/lib/offerMoney";
 import { ticketTeams } from "@/lib/ticketHubs";
 import { productsResolved } from "@/lib/offerGtin";
 import { byMoreRetailers } from "@/lib/retailerFamily";
-import { orderWeek, weekRank } from "@/lib/weeklyOrder";
+import { orderBoots, orderWeek, weekRank } from "@/lib/weeklyOrder";
 import { isClassicKit, kitOf, shipsAnywhere } from "@/lib/productMeta";
 import { bootLinesOf, isKidsBoot } from "@/lib/bootLines";
 import { bootMatchesGroundType } from "@/lib/bootGroundType";
@@ -109,7 +109,7 @@ export function catalogSeed(p: SearchExplorerProps, locale: Locale): CatalogSeed
   const bComplete = bAll.length <= FIRST;
   return {
     jerseys: !wantJerseys ? [] : jComplete ? jAll : jerseyFirst(jp, week),
-    boots: bComplete ? bAll : bp.slice(0, FIRST),
+    boots: bComplete ? bAll : orderBoots(bp, week).slice(0, FIRST),
     jerseysTotal: jp.length,
     bootsTotal: bp.length,
     week,
