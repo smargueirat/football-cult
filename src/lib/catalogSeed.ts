@@ -4,7 +4,6 @@ import {
   seasonSortValue,
   shipsToCountry,
   teamCategory,
-  teamNames,
   teamPopularity,
   type TeamKey,
   type CountryCode,
@@ -15,6 +14,7 @@ import { ticketHasRealComparison } from "@/lib/offerMoney";
 import { ticketTeams } from "@/lib/ticketHubs";
 import { productsResolved } from "@/lib/offerGtin";
 import { byMoreRetailers } from "@/lib/retailerFamily";
+import { orderWeek, weekRank } from "@/lib/weeklyOrder";
 import { isClassicKit, kitOf, shipsAnywhere } from "@/lib/productMeta";
 import { bootLinesOf, isKidsBoot } from "@/lib/bootLines";
 import { bootMatchesGroundType } from "@/lib/bootGroundType";
@@ -72,14 +72,15 @@ function jerseyPool(p: SearchExplorerProps, country?: CountryCode): CatalogJerse
 /** Lo que el orden "relevance" (ronda por equipo, equipos por popularidad)
  *  pone en las primeras FIRST posiciones: los FIRST equipos más populares y,
  *  de cada uno, las primeras ceil(FIRST / equipos) camisetas. */
-function jerseyFirst(pool: CatalogJersey[], locale: Locale): CatalogJersey[] {
+function jerseyFirst(pool: CatalogJersey[], week: number): CatalogJersey[] {
   const groups = new Map<TeamKey, CatalogJersey[]>();
   for (const x of pool) groups.set(x.teamKey, [...(groups.get(x.teamKey) ?? []), x]);
   const teams = [...groups.keys()]
-    .sort((a, b) => teamPopularity(b) - teamPopularity(a) || teamNames[a][locale].localeCompare(teamNames[b][locale]))
+    .sort((a, b) => teamPopularity(b) - teamPopularity(a) || weekRank(a, week) - weekRank(b, week))
     .slice(0, FIRST);
   const per = Math.ceil(FIRST / Math.max(teams.length, 1));
-  const keep = new Set(teams.flatMap((t) => groups.get(t)!.sort(byMoreRetailers).slice(0, per)));
+  const keep = new Set(teams.flatMap((t) =>
+    groups.get(t)!.sort((a, b) => byMoreRetailers(a, b) || weekRank(a.id, week) - weekRank(b.id, week)).slice(0, per)));
   return pool.filter((x) => keep.has(x));
 }
 
@@ -104,12 +105,14 @@ export function catalogSeed(p: SearchExplorerProps, locale: Locale): CatalogSeed
   const jAll = wantJerseys ? jerseyPool(p) : [];
   const bAll = wantBoots ? bootPool(p) : [];
   const jComplete = jAll.length <= FIRST;
+  const week = orderWeek();
   const bComplete = bAll.length <= FIRST;
   return {
-    jerseys: !wantJerseys ? [] : jComplete ? jAll : jerseyFirst(jp, locale),
+    jerseys: !wantJerseys ? [] : jComplete ? jAll : jerseyFirst(jp, week),
     boots: bComplete ? bAll : bp.slice(0, FIRST),
     jerseysTotal: jp.length,
     bootsTotal: bp.length,
+    week,
     jerseysUrl: wantJerseys && !jComplete ? `/api/catalog/jerseys?v=${v.jerseys}` : undefined,
     bootsUrl: wantBoots && !bComplete ? `/api/catalog/boots?v=${v.boots}` : undefined,
   };
