@@ -94135,6 +94135,33 @@ const productsData = [
       { store: "AdidasCO", price: 193477.0, shipping: 0.0, currency: "COP", url: "https://www.awin1.com/pclick.php?p=42041117886&a=3013769&m=79924", title: "Tercera Camiseta Real Madrid 25/26", inStock: true, sizes: ["XS", "S", "M"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F7b8b87e365ac42d4a8eb0ad9f3c89eb9_9366%2FTercera_Camiseta_Real_Madrid_25-26_Azul_JN8908_21_model.jpg&feedId=95017&k=6c5d363a1807beec3346e51152f9ccb775b004a2" },
     ],
   },
+{
+    id: "rangers-fourth-202627",
+    teamKey: "rangers",
+    season: "2026/27",
+    typeKey: "fourth",
+    colorHex: "#7EC8E3",
+    colorHexSecondary: "#111111",
+    jerseyPattern: "solid",
+    brand: "umbro",
+    offers: [
+      { store: "Umbro UK", price: 51.0, shipping: 3.99, currency: "GBP", url: "https://umbro.onepath.io/c/7551770/4136804/60189?prodsku=s79479&u=https%3A%2F%2Fwww.umbro.co.uk%2Fitem%2F13745%2Frangersfc-buy2itemsandgetafurther20off%2Frangers-fc-2627-fourth-jersey-blue-atollcaviar.html%3Fref%3DPPC&intsrc=CATF_39004", title: "Umbro Rangers Fc 26/27 Fourth Jersey - Blue Atoll/caviar", inStock: true, sizes: ["M", "L", "XL"], imageUrl: "https://www.umbro.co.uk/uploads/images/products/verylarge/umbro_rangersfc2627fourthshortsleeveshirt_1791984582PSM01135RFC_C035_1.jpg" },
+    ],
+  },
+{
+    id: "boca-fourth-202627",
+    teamKey: "boca",
+    season: "2026/27",
+    typeKey: "fourth",
+    colorHex: "#1B3A6B",
+    colorHexSecondary: "#F5C742",
+    jerseyPattern: "band",
+    brand: "adidas",
+    offers: [
+      { store: "AdidasCL", price: 89990.0, shipping: 0.0, currency: "CLP", url: "https://www.awin1.com/pclick.php?p=45852604818&a=3013769&m=79922", title: "Cuarta Camiseta Boca Juniors 26/27", inStock: true, sizes: ["S", "M"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F46a77179b646461c807e62b14591b2e6_9366%2FCuarta_Camiseta_Boca_Juniors_26-27_Azul_KC1574_21_model.jpg&feedId=95016&k=652fa47b23ed8cf1d0889921d1ae6a2d56eb6c14" },
+      { store: "AdidasMX", price: 1999.0, shipping: 0.0, currency: "MXN", url: "https://www.awin1.com/pclick.php?p=44882921882&a=3013769&m=79918", title: "Jersey Cuarto Boca Juniors 26/27", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F46a77179b646461c807e62b14591b2e6_9366%2FJersey_Cuarto_Boca_Juniors_26-27_Azul_KC1574_21_model.jpg&feedId=95013&k=e53d2e69e9e613b2378896d2c9e4410e6cd68eb3" },
+    ],
+  },
 ];
 
 // El array de arriba (sin anotación de tipo explícita) evita TS2590
