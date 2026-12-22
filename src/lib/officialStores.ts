@@ -62,6 +62,11 @@ export function hasWatermarkedPhotos(store: string): boolean {
 
 type PhotoOffer = { store: string; title?: string; imageUrl?: string; inStock?: boolean };
 
+// Solo nombres de archivo que lo dicen seguro (adidas y sus revendedores): el resto queda en el medio.
+const PRODUCT_ONLY = /front_center_view|_01_laydown/i;
+const ON_MODEL = /_21_model|on_model/i;
+const photoRank = (url?: string) => (url && PRODUCT_ONLY.test(url) ? 0 : url && ON_MODEL.test(url) ? 2 : 1);
+
 /** Ofertas con foto, la de `preferred` primero y las de tiendas con marca de agua al final.
  *  Entre las limpias, primero las de la misma prenda que `preferred` (revisión 12-22: la
  *  ficha del Real Madrid 26/27 abría con la espalda de la manga larga de Futbol Emotion). */
@@ -69,7 +74,9 @@ export function photoOrder<T extends PhotoOffer>(preferred: T | undefined, offer
   const pool = [...(preferred ? [preferred] : []), ...offers.filter((o) => o !== preferred && o.inStock !== false),
     ...offers.filter((o) => o !== preferred && o.inStock === false)].filter((o) => o.imageUrl);
   const key = preferred && variantKey(preferred);
-  const clean = pool.filter((o) => !hasWatermarkedPhotos(o.store));
+  // Foto de producto solo antes que con modelo (pedido 12-22: la de Futbol Emotion del
+  // Real Madrid 26/27 es un modelo de espaldas). sort es estable: el resto no cambia de orden.
+  const clean = pool.filter((o) => !hasWatermarkedPhotos(o.store)).sort((a, b) => photoRank(a.imageUrl) - photoRank(b.imageUrl));
   return [...clean.filter((o) => variantKey(o) === key), ...clean.filter((o) => variantKey(o) !== key),
     ...pool.filter((o) => hasWatermarkedPhotos(o.store))];
 }
