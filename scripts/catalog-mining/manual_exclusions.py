@@ -2302,6 +2302,28 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/880194829168",  # 2026-12-21 rejected eBay GB retro leicester|home|1994; 1994 Leicester City Home Retro Shirt (modern reproduction)
     "/itm/800733408775",  # 2026-12-21 rejected eBay GB retro realvalladolid|home|2024/25; same photo as the eBay DE line (cross-listing)
     "/itm/284180362132",  # 2026-12-21 rejected eBay FR retro lafc|away|2020/21; same photo as the line already on lafc-retro-2020-away
+    "/itm/267414259888",  # 2026-12-22 rejected eBay US retro cheltenhamtown|home|2022/24; title drop: BNWT Cheltenham Town Signed Home Football Shirt 2022/24 Adul
+    "/itm/226197798033",  # 2026-12-22 rejected eBay US retro anderlecht|home|2020/21; Murillo print: Amir Murillo Joma 2020/21 RSC Anderlecht Home Soccer Jersey 
+    "/itm/267832332547",  # 2026-12-22 rejected eBay US retro hertaberlin|home|2009/10; template: JERSEY Hertha Berlin Mens Home 09-10
+    "/itm/336931518876",  # 2026-12-22 rejected eBay US retro hertaberlin|home|2023/24; title drop: Nike Hertha BSC 2023/24 Home Football Shirt Jindaoui #17 Siz
+    "/itm/800904745013",  # 2026-12-22 rejected eBay US retro hertaberlin|home|2004/05; template: JERSEY Hertha Berlin Home Mens 04-05
+    "/itm/287794782347",  # 2026-12-22 rejected eBay US retro hertaberlin|home|1973/74; title drop: JERSEY Hertha Berlin Home LS Retro Mens 73-74
+    "/itm/336923210708",  # 2026-12-22 rejected eBay US retro holsteinkiel|away|2018/19; same photo as the ficha: Puma Holstein Kiel 2018-19 Away Jersey Unisex Small White Bl
+    "/itm/307338424818",  # 2026-12-22 rejected eBay US retro vflbochum|third|2024/25; price outlier 160+40 USD: Mizuno VfL Bochum 2024-25 Third Soccer Jersey Shirt L NWT P2
+    "/itm/407444667374",  # 2026-12-22 rejected eBay IT retro leicester|away|2018/19; same photo as the ficha: AUTHENTIC Adidas Classic Leicester City 2018-2019 Away Jerse
+    "/itm/317693764406",  # 2026-12-22 rejected eBay IT retro watford|home|2017/18; title drop: Watford (The Hornets) maglia home 2017/18 n.25 "Mummy" magli
+    "/itm/183669747290",  # 2026-12-22 rejected eBay IT retro reading|home|2012/13; multi-size reproduction: READING 2012/13 HOME (2XL, M, S) BLUE/WHITE PUMA SH/SLEEVE S
+    "/itm/407437294108",  # 2026-12-22 rejected eBay FR retro sampdoria|home|2010/11; ERG sponsor patch: 7471 UC SAMPDORIA Sponsorship Maillot Domicile + Coupe 2010/
+    "/itm/236786287311",  # 2026-12-22 rejected eBay FR retro cesena|third|2018/19; same photo as the ficha: Maillot de football Cesena FC Third 2018-2019 (M) Mizuno Mag
+    "/itm/860131783750",  # 2026-12-22 rejected eBay FR retro portsmouth|away|2003/04; +2.78 seller: Portsmouth FC maillot extérieur 2003-2004 bleu/rouge taille 
+    "/itm/307325907055",  # 2026-12-22 rejected eBay DE retro rbsalzburg|home|2024/25; same photo as the ficha: Puma RB Salzburg Heimtrikot 24/25 Trikot Fußballtrikot Fansh
+    "/itm/167805183808",  # 2026-12-22 rejected eBay DE retro eibar|away|2015/16; title drop: SD Eibar Puma 2015-16 Player Issue Away Shirt NEU Spanien Fu
+    "/itm/167805186124",  # 2026-12-22 rejected eBay DE retro granada|away|2014/15; title drop: Granada CF Joma Player Issue 2014-15 Away Shirt NEU Spanien 
+    "/itm/407427686983",  # 2026-12-22 rejected eBay DE retro sampdoria|home|2010/11; ERG sponsor patch: DECOGRAPHICS UC SAMPDORIA Sponsor ERG Mobile Für Heim Trikot
+    "/itm/267839968905",  # 2026-12-22 rejected eBay US current hertaberlin|third; template: JERSEY Hertha Berlin Third Mens 26-27
+    "/itm/336374501099",  # 2026-12-22 rejected eBay FR current sampdoria|training; grey training vs the blue ficha: UC SAMPDORIA – MAILLOT D'ENTRAÎNEMENT PLAYER - MACRON - Sais
+    "/itm/800980153770",  # 2026-12-22 rejected eBay GB current nottinghamforest|away; Murillo print: Murillo Nottingham Forest 2025/26 Away Shirt - Size Medium
+    "/itm/336947142068",  # 2026-12-22 rejected eBay GB current astonvilla|training; under 32 GBP: Aston Villa Adidas 2025/26 Training Shirt Jersey Blue Men's 
 ]
 
 def is_manually_excluded(*links):

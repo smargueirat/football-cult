@@ -40,6 +40,7 @@
     "bahia",
     "barcelona",
     "bari",
+    "bastia",
     "bayern",
     "beerschot",
     "belarus",
@@ -110,6 +111,7 @@
     "dinamozagreb",
     "doradossinaloa",
     "dortmund",
+    "dynamokyiv",
     "ecuador",
     "egipto",
     "eibar",
@@ -131,6 +133,7 @@
     "fcingolstadt",
     "fcmagdeburg",
     "fcmetz",
+    "fczurich",
     "fenerbahce",
     "feyenoord",
     "finlandia",
@@ -347,6 +350,7 @@
     "sevilla",
     "shakhtar",
     "shimizuspulse",
+    "slaviaprague",
     "southampton",
     "spartaprague",
     "speziacalcio",
@@ -410,5 +414,5 @@
     "zambia",
     "zweigenkanazawa"
   ],
-  "quota_window": "2026-12-21"
+  "quota_window": "2026-12-22"
 }
