@@ -29,7 +29,9 @@ sala tienen su chip de tapón y /botas/futbol-sala. Siguen solo adulto y
 de campo ProSoccer, Reebok DE/UK y adidas CL (EXCLUDE_KEYWORDS) y la sala de
 Gigasport (su categoría mezcla balonmano y voley).
 """
-import csv, re, json, unicodedata, os
+import csv, re, json, unicodedata, os, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "catalog-mining"))
+import shopify_feed_to_csv as shop
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 FEEDS = os.environ.get("FEED_DIR", "/tmp/feeds")
@@ -999,6 +1001,9 @@ def mine_prodirect():
     path = f"{FEEDS}/PRODIRECT_ES_BOOTS.json"
     if not os.path.exists(path):
         print('ProDirectES: feed not found, skipped')
+        return
+    if shop.prodirect_boots_hidden(path):
+        print('ProDirectES: OCULTA, la tienda nos bloquea hace 7+ días')
         return
     n = 0
     for p in json.load(open(path)):

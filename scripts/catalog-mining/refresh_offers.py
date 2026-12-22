@@ -450,7 +450,16 @@ def main(argv):
         prev = last_rows.get(key)
         if cat is None or len(cat) < 1000 or (prev and len(cat) < MIN_RATIO * prev):
             st["SALTADA"] = f"products.json {'falló' if cat is None else f'con {len(cat)} productos (la última vez {prev})'}"
-            print(f"{store:16} SALTADA: {st['SALTADA']} -- no se toca nada")
+            days = shop.prodirect_days(dom)
+            if days < shop.PRODIRECT_MAX_DAYS:
+                print(f"{store:16} SALTADA: {st['SALTADA']} -- no se toca nada")
+                continue
+            for i in by_store[store]:
+                m = LINE_RE.match(lines[i])
+                if m["stock"] == "true":
+                    put(i, m, dict(stock="false"), st)
+            print(f"{store:16} OCULTA: {days:.0f} días sin poder leer la tienda; {st['agotadas']} ofertas a agotadas "
+                  f"(vuelven solas cuando se lea)")
             continue
         last_rows[key] = len(cat)
         by_handle = {p["handle"]: p for p in cat}

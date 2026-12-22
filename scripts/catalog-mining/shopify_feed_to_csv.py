@@ -77,6 +77,31 @@ def _catalog_pages(domain, collection, pause):
     return None
 
 
+# Pro:Direct nos bloquea por temporadas (desde el 21-12-2026: 429 y desafío de
+# Cloudflare, que no se esquivan). Pedido del dueño (22-12): a los 7 días sin poder
+# leer la tienda sus ofertas se ocultan, y vuelven solas cuando se lee de nuevo.
+PRODIRECT_MAX_DAYS = float(os.environ.get("PRODIRECT_MAX_DAYS", "7"))
+
+
+def days_since(path):
+    """Días desde que se escribió `path`; 0 si no existe: que falte un archivo no
+    prueba un bloqueo (2026-10-03: un /tmp vacío borró 1.104 ofertas)."""
+    return (time.time() - os.path.getmtime(path)) / 86400 if os.path.exists(path) else 0
+
+
+def prodirect_days(domain):
+    """Días desde la última lectura buena de las camisetas de esa tienda (caché de catalog())."""
+    return days_since(os.path.join(CACHE_DIR, f"shopify_{domain}_football-kits.json"))
+
+
+def prodirect_boots_hidden(boots_json):
+    """¿Ocultar las botas de Pro:Direct ES? Su JSON es semanal (domingo 05:00), así que
+    7 días justos no alcanzan: un domingo lento se confundiría con un bloqueo. Hace falta
+    que las camisetas (diarias) tampoco se lean, o que ya falte una semana entera (8 días)."""
+    d = days_since(boots_json)
+    return d >= PRODIRECT_MAX_DAYS and (d >= PRODIRECT_MAX_DAYS + 1 or prodirect_days("www.prodirectsport.es") >= PRODIRECT_MAX_DAYS)
+
+
 def parse_size(opt):
     o = (opt or "").upper()
     if re.search(r"\b(XXXXL|4XL)\b", o): return "4XL"

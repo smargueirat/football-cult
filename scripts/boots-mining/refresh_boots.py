@@ -46,6 +46,10 @@ import json, re, os, subprocess, sys, unicodedata
 from urllib.parse import unquote
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, os.path.join(SCRIPT_DIR, "..", "catalog-mining"))
+import shopify_feed_to_csv as shop
+
+FEEDS = os.environ.get("FEED_DIR", "/tmp/feeds")
 REPO_ROOT = os.path.abspath(os.path.join(SCRIPT_DIR, "..", ".."))
 BOOTS_PATH = os.path.join(REPO_ROOT, "src", "data", "boots.ts")
 TIER_OUT_PATH = os.path.join(REPO_ROOT, "src", "data", "bootTierData.json")
@@ -649,6 +653,9 @@ def main():
     # Futbolmania y Unisport (sin comisión) no vienen de lo minado: las cuelga
     # después attach_nocommission.py --gear, así que nunca "aportan" nada aquí.
     vanished = old_stores - today_stores - {"Futbolmania", "Unisport"}
+    # Pro:Direct oculta a propósito (bloqueo de 7+ días), no feed perdido.
+    if shop.prodirect_boots_hidden(os.path.join(FEEDS, "PRODIRECT_ES_BOOTS.json")):
+        vanished.discard("Pro:Direct ES")
     if vanished:
         sys.exit(
             "ABORTADO: estas tiendas tenian ofertas en boots.ts y hoy aportaron CERO: "
