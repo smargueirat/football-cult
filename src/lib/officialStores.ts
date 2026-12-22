@@ -1,3 +1,4 @@
+import { variantKey } from "@/lib/jerseyVersion";
 // Tiendas cuyo precio NO es comparable como "el mismo producto".
 //
 // Dos motivos distintos, los dos reales:
@@ -59,13 +60,18 @@ export function hasWatermarkedPhotos(store: string): boolean {
   return WATERMARKED_PHOTO_STORES.has(store);
 }
 
-type PhotoOffer = { store: string; imageUrl?: string; inStock?: boolean };
+type PhotoOffer = { store: string; title?: string; imageUrl?: string; inStock?: boolean };
 
-/** Ofertas con foto, la de `preferred` primero y las de tiendas con marca de agua al final. */
+/** Ofertas con foto, la de `preferred` primero y las de tiendas con marca de agua al final.
+ *  Entre las limpias, primero las de la misma prenda que `preferred` (revisión 12-22: la
+ *  ficha del Real Madrid 26/27 abría con la espalda de la manga larga de Futbol Emotion). */
 export function photoOrder<T extends PhotoOffer>(preferred: T | undefined, offers: T[]): T[] {
   const pool = [...(preferred ? [preferred] : []), ...offers.filter((o) => o !== preferred && o.inStock !== false),
     ...offers.filter((o) => o !== preferred && o.inStock === false)].filter((o) => o.imageUrl);
-  return [...pool.filter((o) => !hasWatermarkedPhotos(o.store)), ...pool.filter((o) => hasWatermarkedPhotos(o.store))];
+  const key = preferred && variantKey(preferred);
+  const clean = pool.filter((o) => !hasWatermarkedPhotos(o.store));
+  return [...clean.filter((o) => variantKey(o) === key), ...clean.filter((o) => variantKey(o) !== key),
+    ...pool.filter((o) => hasWatermarkedPhotos(o.store))];
 }
 
 /** Foto principal (tarjeta, ficha, og:image, Product.image): la de la oferta elegida salvo que lleve marca de agua y otra oferta tenga foto limpia. */

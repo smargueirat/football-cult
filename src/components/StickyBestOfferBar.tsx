@@ -65,17 +65,18 @@ export default function StickyBestOfferBar({
       data-testid="best-offer-bar"
     >
       <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 pt-3 pb-[max(0.75rem,env(safe-area-inset-bottom))]">
+        {/* Tienda sin cortar y "Oficial: ..." en hasta dos líneas: en 360-390 px una sola línea las cortaba (revisión 12-22). */}
         <div className="min-w-0">
           <p className="text-[10px] uppercase tracking-wide text-[#a8926a]">{fromLabel}</p>
           <p className="truncate text-lg font-semibold leading-tight text-[#B45309]">{total}</p>
-          <p className="truncate text-[11px] leading-tight text-[#675c44]">
+          <p className="text-[11px] leading-tight text-[#675c44]">
             {store}
             <NoCommissionTag store={store} plain />
             {badge ? ` · ${badge}` : ""}
             {approx ? ` · ${approx}` : ""}
           </p>
           {alt ? (
-            <a href={alt.href} target="_blank" rel="noopener noreferrer nofollow sponsored" onClick={alt.onClick} className="block truncate text-[11px] leading-tight font-semibold text-[#1B3B2B] underline underline-offset-2">
+            <a href={alt.href} target="_blank" rel="noopener noreferrer nofollow sponsored" onClick={alt.onClick} className="line-clamp-2 text-[11px] leading-tight font-semibold text-[#1B3B2B] underline underline-offset-2">
               {alt.text} →
             </a>
           ) : (

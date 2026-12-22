@@ -71,7 +71,32 @@ export function translateTitleVocabulary(title: string, locale: Locale, team?: R
   for (const entry of ENTRIES) {
     result = result.replace(entry.pattern, entry[locale]);
   }
-  return result;
+  // Media traducción = peor que ninguna (revisión 12-21: "Segunda Equipación
+  // Umbro Wales 1993/94 bianca, verde e rossa taglia 2XL"): si después del
+  // glosario queda una palabra de otro idioma, va el título real tal cual.
+  return hasForeignWord(result, locale) ? title : result;
+}
+
+// Palabras frecuentes de los títulos que el glosario NO traduce (colores,
+// talla, "con"...). Una palabra que existe en el idioma de la página no
+// cuenta como extranjera aunque esté en otra lista ("color" es es y en).
+const MARKERS: Record<Locale | "de", string[]> = {
+  en: ["men", "size", "color", "colour", "white", "black", "navy", "yellow", "grey", "gray", "green", "blue", "with", "soccer", "sleeve", "short", "the", "and", "adult", "large", "medium", "small"],
+  es: ["talla", "color", "blanca", "blanco", "negra", "negro", "roja", "rojo", "azul", "amarilla", "amarillo", "verde", "manga", "corta", "con", "oficial", "temporada"],
+  pt: ["tamanho", "branca", "branco", "preta", "preto", "vermelha", "vermelho", "azul", "amarela", "verde", "manga", "curta", "com", "oficial", "temporada"],
+  fr: ["taille", "blanc", "blanche", "noir", "noire", "bleu", "bleue", "rouge", "jaune", "vert", "avec", "manches", "courtes", "saison", "officiel"],
+  it: ["taglia", "bianca", "bianco", "nera", "nero", "rossa", "rosso", "azzurra", "azzurro", "blu", "gialla", "giallo", "verde", "maniche", "corte", "con", "della", "nuova", "nuovo", "originale", "stagione", "ufficiale"],
+  de: ["größe", "grösse", "weiß", "weiss", "schwarz", "rot", "blau", "herren", "damen", "kinder", "heim", "auswärts", "mit"],
+};
+const FOREIGN: Record<Locale, Set<string>> = Object.fromEntries(
+  (["es", "en", "pt", "fr", "it"] as const).map((l) => {
+    const own = new Set(MARKERS[l]);
+    return [l, new Set(Object.values(MARKERS).flat().filter((w) => !own.has(w)))];
+  })
+) as Record<Locale, Set<string>>;
+
+export function hasForeignWord(text: string, locale: Locale): boolean {
+  return (text.toLowerCase().match(/\p{L}+/gu) ?? []).some((w) => FOREIGN[locale].has(w));
 }
 
 const fold = (s: string) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
