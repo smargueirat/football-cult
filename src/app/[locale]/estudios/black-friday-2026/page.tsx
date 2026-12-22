@@ -11,13 +11,18 @@ const PATH = "/estudios/black-friday-2026";
 const N = (n: number, es: boolean) => n.toLocaleString(es ? "es-ES" : "en-GB", { useGrouping: "always" });
 const D = (n: number, es: boolean) => (es ? n.toFixed(1).replace(".", ",") : n.toFixed(1));
 const share = (a: number, b: number) => Math.round((a / b) * 100);
+// eBay es casi la mitad de la muestra y apenas cambia de precio: sin decirlo, el
+// porcentaje total engaña (12-22). Son dos filas de byStore (eBay ES y eBay IT).
+const ebay = data.byStore.filter((s) => s.store.startsWith("eBay")).reduce((a, s) => ({ n: a.n + s.n, down: a.down + s.down }), { n: 0, down: 0 });
+const EBAY_SHARE = share(ebay.n, data.total.n);
+const NO_EBAY = share(data.total.down - ebay.down, data.total.n - ebay.n);
 
 const T = {
   es: {
     title: "Black Friday 2026: qué tiendas bajaron de verdad el precio de las camisetas",
     intro: (n: string, p: number) =>
-      `Rastreamos a diario los precios de las camisetas en 15 tiendas. Comparamos ${n} ofertas en euros entre el 10 y el 28 de noviembre: solo el ${p} % bajó de precio.`,
-    meta: (p: number) => `De las ofertas de camisetas que seguimos, solo el ${p} % bajó en Black Friday 2026. Tabla por tienda, método y CSV descargable.`,
+      `Rastreamos a diario los precios de las camisetas en 18 tiendas. Comparamos ${n} ofertas en euros entre el 10 y el 28 de noviembre: solo el ${p} % bajó de precio. El ${EBAY_SHARE} % de esas ofertas son de eBay, donde casi nada cambió; sin eBay bajó el ${NO_EBAY} %.`,
+    meta: (p: number) => `De las ofertas de camisetas que seguimos, solo el ${p} % bajó en Black Friday 2026 (${NO_EBAY} % sin contar eBay). Tabla por tienda, método y CSV descargable.`,
     stats: ["ofertas comparadas", "bajaron de precio", "bajada mediana", "bajaron un 30 % o más"],
     storeH: "Por tienda",
     storeNote: "Porcentaje de ofertas que bajaron entre el 10 y el 28 de noviembre, y cuánto bajaron (mediana, solo las que bajaron). Tiendas con al menos 50 ofertas medidas.",
@@ -43,8 +48,8 @@ const T = {
   en: {
     title: "Black Friday 2026: which shops really cut football shirt prices",
     intro: (n: string, p: number) =>
-      `We log daily football shirt prices across 15 shops. We compared ${n} euro offers between 10 and 28 November: only ${p}% dropped in price.`,
-    meta: (p: number) => `Only ${p}% of the football shirt offers we track dropped in price on Black Friday 2026. Shop-by-shop table, method and downloadable CSV.`,
+      `We log daily football shirt prices across 18 shops. We compared ${n} euro offers between 10 and 28 November: only ${p}% dropped in price. eBay listings are ${EBAY_SHARE}% of those offers and barely moved; without eBay, ${NO_EBAY}% dropped.`,
+    meta: (p: number) => `Only ${p}% of the football shirt offers we track dropped in price on Black Friday 2026 (${NO_EBAY}% without eBay). Shop-by-shop table, method and downloadable CSV.`,
     stats: ["offers compared", "dropped in price", "median drop", "dropped 30% or more"],
     storeH: "By shop",
     storeNote: "Share of offers that dropped between 10 and 28 November, and by how much (median, only those that dropped). Shops with at least 50 offers measured.",
