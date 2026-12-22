@@ -93684,18 +93684,6 @@ const productsData = [
   },
 
 {
-    id: "slaviaprague-retro-202122-away",
-    teamKey: "slaviaprague",
-    season: "2021/22",
-    typeKey: "retro",
-    colorHex: "#8EC5E8",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay", price: 95.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/295003125850?_skw=Slavia+Prague+away+soccer+jersey&hash=item44af8e785a%3Ag%3AqvMAAOSw2lJijouW&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Slavia Prague Puma 2021/2022 Away Jersey Light Blue S-L NEW 764699_02", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/qvMAAOSw2lJijouW/s-l1600.jpg" },
-    ],
-  },
-{
     id: "wrexham-retro-202425-away",
     teamKey: "wrexham",
     season: "2024/25",
@@ -93835,19 +93823,6 @@ const productsData = [
   },
 
 {
-    id: "sunderland-goalkeeper-202627",
-    teamKey: "sunderland",
-    season: "2026/27",
-    typeKey: "goalkeeper",
-    colorHex: "#FFE500",
-    colorHexSecondary: "#000000",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay GB", price: 39.0, shipping: 2.95, currency: "GBP", url: "https://www.ebay.co.uk/itm/327260815528?_skw=Sunderland+goalkeeper+soccer+jersey&hash=item4c3243c0a8%3Ag%3Ab5wAAeSwbkxq-xnx&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Sunderland Football Shirt Goalkeeper 2026-27 Hummel Yellow Mens Premier League", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/b5wAAeSwbkxq-xnx/s-l1600.jpg" },
-    ],
-  },
-
-{
     id: "arminiabielefeld-retro-201920-away",
     teamKey: "arminiabielefeld",
     season: "2019/20",
@@ -93882,18 +93857,6 @@ const productsData = [
     offers: [
       { store: "eBay", price: 79.99, shipping: 9.99, currency: "USD", url: "https://www.ebay.com/itm/327486078093?_skw=Birmingham+City+away+soccer+jersey&hash=item4c3fb0fc8d%3Ag%3A8bAAAeSwqQZrDi3n&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Birmingham City X Undefeated Away Jersey Size XL 2024/2025", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/8bAAAeSwqQZrDi3n/s-l1600.jpg" },
       { store: "eBay GB", price: 59.99, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/880205832123?_skw=Birmingham+City+2024+away+shirt&hash=itemccf05b1fbb%3Ag%3Am54AAeSwgCRqX61q&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Birmingham City Football Shirt 2024 2025 Nike Away Mens 2XL XXL BNWT Genuine", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/m54AAeSwgCRqX61q/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "dynamokyiv-retro-202425-away",
-    teamKey: "dynamokyiv",
-    season: "2024/25",
-    typeKey: "retro",
-    colorHex: "#FFFFFF",
-    colorHexSecondary: "#0047AB",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay IT", price: 104.08, shipping: 16.01, currency: "EUR", url: "https://www.ebay.it/itm/800736959101?_skw=Dynamo+Kyiv+away+soccer+jersey&hash=itemba6fa45a7d%3Ag%3AA-4AAeSw0QtoFJT-&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "DYNAMO KYIV NEW Balance Away Football Shirt 2024-2025 NEW Mens BNWT Jersey Kiev", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/A-4AAeSw0QtoFJT-/s-l1600.jpg" },
     ],
   },
 {
@@ -93933,18 +93896,6 @@ const productsData = [
     ],
   },
 {
-    id: "mkdons-retro-201920-third",
-    teamKey: "mkdons",
-    season: "2019/20",
-    typeKey: "retro",
-    colorHex: "#FFFFFF",
-    colorHexSecondary: "#000000",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay", price: 39.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/304061862565?_skw=MK+Dons+third+soccer+jersey&hash=item46cb7fd2a5%3Ag%3Ar7oAAOSwl8VhZeWO&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "MK Dons 19/20 Third Blank Jersey Errea Men's NWT Milton Keynes Dons Yellow", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/r7oAAOSwl8VhZeWO/s-l1600.jpg" },
-    ],
-  },
-{
     id: "norwich-retro-201819-away",
     teamKey: "norwich",
     season: "2018/19",
@@ -93957,18 +93908,6 @@ const productsData = [
     ],
   },
 {
-    id: "nycfc-retro-202324-home",
-    teamKey: "nycfc",
-    season: "2023/24",
-    typeKey: "retro",
-    colorHex: "#6CADDF",
-    colorHexSecondary: "#003087",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay DE", price: 56.98, shipping: 14.94, currency: "EUR", url: "https://www.ebay.de/itm/318857805278?_skw=New+York+City+FC+Heimtrikot&hash=item4a3d67fdde%3Ag%3AQ5EAAeSwJslqQTQX&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "New York City FC 2023/24 Adidas Herren Heim Fußball Shirt Trikot - Medium - Neu mit Etikett", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/Q5EAAeSwJslqQTQX/s-l1600.jpg" },
-    ],
-  },
-{
     id: "realvalladolid-retro-202021-home",
     teamKey: "realvalladolid",
     season: "2020/21",
@@ -93978,18 +93917,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay DE", price: 50.0, shipping: 25.0, currency: "EUR", url: "https://www.ebay.de/itm/116622181622?_skw=Real+Valladolid+Heimtrikot&hash=item1b273944f6%3Ag%3AbqMAAOSwE0FoNw4f&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLTBooYBj8M01tRkD0i1l3IspWiJ2wkqXkIet6Zj5DSm7kmUkWRpIw%2F0tjL8jkRq4kl5V7ihcO90iLIIYfQQeGBr8ACjpo%2FGNjv4zPOi3hiQjw9mblESXKh0EudLxTJry%2BXVyRwwu8HkG%2F2HzrmHuuTkEsO0lI2Nvy7aZxR4FF84Gq8vtoDEc6NtVm6ATG1v4vnWck1WSZpxi%2FYYeWR%2BfClb5hPwUtukMI5hpfEt5ftQmgxpy7Z6AjblFEE3hLR8V2mQ58%2FbNuoe5W31Yja2T9t%2BEtlNc9YRNn9tw%2BmKl3p%2BsRMH%2BwVtLh0cs%2BYJzEm9l8%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Real Valladolid 2020-21 home shirt", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/bqMAAOSwE0FoNw4f/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "realvalladolid-retro-202425-home",
-    teamKey: "realvalladolid",
-    season: "2024/25",
-    typeKey: "retro",
-    colorHex: "#5C2D91",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay DE", price: 100.17, shipping: 14.28, currency: "EUR", url: "https://www.ebay.de/itm/800734560925?_skw=Real+Valladolid+Heimtrikot&hash=itemba6f7fc29d%3Ag%3AMPsAAeSwbHBqu7hZ&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Real Valladolid 2024-2025 Kappa Heimtrikot Neu Herren Größen Neu Ovp Camiseta", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/MPsAAeSwbHBqu7hZ/s-l1600.jpg" },
     ],
   },
 {
