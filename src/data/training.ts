@@ -132,7 +132,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 27.0,
+        price: 28.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F30-6-099-cerceau-de-hula-abisal-fh03-green-tu",
@@ -141,7 +141,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 27.0,
+        price: 28.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F30-6-099-cerceau-de-hula-abisal-fh03-green-tu",
@@ -159,7 +159,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 17.05,
+        price: 17.93,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529067054&a=3013769&m=65912",
@@ -168,7 +168,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 16.58,
+        price: 17.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F0017020-060-lot-de-5-chasubles-acerbis-atlantis-jaune",
@@ -177,7 +177,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 16.58,
+        price: 17.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F0017020-060-lot-de-5-chasubles-acerbis-atlantis-jaune",
@@ -196,7 +196,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       {
         store: "FootStoreES",
         price: 10.84,
-        priceMax: 22.23,
+        priceMax: 23.33,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38667989777&a=3013769&m=65912",
@@ -204,8 +204,8 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
         sizes: ["XS", "M", "XL"],
         sizePrices: [
           { size: "XS", price: 10.84, url: "https://www.awin1.com/pclick.php?p=38667989777&a=3013769&m=65912" },
-          { size: "M", price: 22.23, url: "https://www.awin1.com/pclick.php?p=38659705063&a=3013769&m=65912" },
-          { size: "XL", price: 22.23, url: "https://www.awin1.com/pclick.php?p=44472582371&a=3013769&m=65912" },
+          { size: "M", price: 23.33, url: "https://www.awin1.com/pclick.php?p=38659705063&a=3013769&m=65912" },
+          { size: "XL", price: 23.33, url: "https://www.awin1.com/pclick.php?p=44472582371&a=3013769&m=65912" },
         ],
       },
       {
@@ -220,7 +220,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       {
         store: "FootStoreFR",
         price: 11.11,
-        priceMax: 21.71,
+        priceMax: 22.73,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F0022908-459-chasuble-reversible-acerbis-gamos-bleu-cyan-jaune-fluo",
@@ -228,14 +228,14 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
         sizes: ["XS", "M", "XL"],
         sizePrices: [
           { size: "XS", price: 11.11, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F0022908-459-chasuble-reversible-acerbis-gamos-bleu-cyan-jaune-fluo" },
-          { size: "M", price: 21.71, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F0022908-459-chasuble-reversible-acerbis-gamos-bleu-cyan-jaune-fluo" },
-          { size: "XL", price: 21.71, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F0022908-459-chasuble-reversible-acerbis-gamos-bleu-cyan-jaune-fluo" },
+          { size: "M", price: 22.73, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F0022908-459-chasuble-reversible-acerbis-gamos-bleu-cyan-jaune-fluo" },
+          { size: "XL", price: 22.73, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F0022908-459-chasuble-reversible-acerbis-gamos-bleu-cyan-jaune-fluo" },
         ],
       },
       {
         store: "SportIsGoodFR",
         price: 11.11,
-        priceMax: 21.71,
+        priceMax: 22.73,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F0022908-459-chasuble-reversible-acerbis-gamos-bleu-cyan-jaune-fluo",
@@ -243,8 +243,8 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
         sizes: ["XS", "M", "XL"],
         sizePrices: [
           { size: "XS", price: 11.11, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F0022908-459-chasuble-reversible-acerbis-gamos-bleu-cyan-jaune-fluo" },
-          { size: "M", price: 21.71, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F0022908-459-chasuble-reversible-acerbis-gamos-bleu-cyan-jaune-fluo" },
-          { size: "XL", price: 21.71, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F0022908-459-chasuble-reversible-acerbis-gamos-bleu-cyan-jaune-fluo" },
+          { size: "M", price: 22.73, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F0022908-459-chasuble-reversible-acerbis-gamos-bleu-cyan-jaune-fluo" },
+          { size: "XL", price: 22.73, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F0022908-459-chasuble-reversible-acerbis-gamos-bleu-cyan-jaune-fluo" },
         ],
       },
     ],
@@ -484,7 +484,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
         price: 14.0,
         shipping: 10.49,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46889882828&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46890543999&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ji6405_white-black_1.webp&feedId=119546&k=48b8480b80360f39976d3c2d65c30ffcf4c669ff",
         sizes: ["S", "M", "L", "2XL"],
       },
@@ -529,7 +529,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
         price: 14.0,
         shipping: 10.49,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46890392280&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46890166638&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-hp0734-ltflre-6aff6b2715f74-1.webp&feedId=119546&k=0da393130fa311d5df04bf256d19ec29979b7b17",
         sizes: ["XS", "S", "M", "L", "XL", "2XL"],
       },
@@ -546,7 +546,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
           { size: "XS", price: 14.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0734-chasuble-adidas-ltflre" },
           { size: "S", price: 15.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0734-chasuble-adidas-ltflre" },
           { size: "M", price: 14.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0734-chasuble-adidas-ltflre" },
-          { size: "L", price: 15.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0734-chasuble-adidas-ltflre" },
+          { size: "L", price: 14.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0734-chasuble-adidas-ltflre" },
           { size: "XL", price: 14.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0734-chasuble-adidas-ltflre" },
           { size: "2XL", price: 14.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0734-chasuble-adidas-ltflre" },
         ],
@@ -564,7 +564,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
           { size: "XS", price: 14.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhp0734-chasuble-adidas-ltflre" },
           { size: "S", price: 15.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhp0734-chasuble-adidas-ltflre" },
           { size: "M", price: 14.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhp0734-chasuble-adidas-ltflre" },
-          { size: "L", price: 15.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhp0734-chasuble-adidas-ltflre" },
+          { size: "L", price: 14.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhp0734-chasuble-adidas-ltflre" },
           { size: "XL", price: 14.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhp0734-chasuble-adidas-ltflre" },
           { size: "2XL", price: 14.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhp0734-chasuble-adidas-ltflre" },
         ],
@@ -640,36 +640,20 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       {
         store: "FootStoreES",
         price: 14.0,
-        priceMax: 15.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529469228&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-hp0735-actpur-6aff6b263965f-1.webp&feedId=89032&k=b7fae3d50b23be0650df0520130c3f09dc91eaf5",
         sizes: ["S", "M", "L", "XL", "2XL"],
-        sizePrices: [
-          { size: "S", price: 14.0, url: "https://www.awin1.com/pclick.php?p=42529469229&a=3013769&m=65912" },
-          { size: "M", price: 14.0, url: "https://www.awin1.com/pclick.php?p=42529469232&a=3013769&m=65912" },
-          { size: "L", price: 15.0, url: "https://www.awin1.com/pclick.php?p=42529469231&a=3013769&m=65912" },
-          { size: "XL", price: 14.0, url: "https://www.awin1.com/pclick.php?p=42529469230&a=3013769&m=65912" },
-          { size: "2XL", price: 14.0, url: "https://www.awin1.com/pclick.php?p=42529469228&a=3013769&m=65912" },
-        ],
       },
       {
         store: "SportIsGoodES",
         price: 14.0,
-        priceMax: 15.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46890051672&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-hp0735-actpur-6aff6b263965f-1.webp&feedId=119546&k=b7fae3d50b23be0650df0520130c3f09dc91eaf5",
         sizes: ["S", "M", "L", "XL", "2XL"],
-        sizePrices: [
-          { size: "S", price: 14.0, url: "https://www.awin1.com/pclick.php?p=46890047753&a=3013769&m=65906" },
-          { size: "M", price: 14.0, url: "https://www.awin1.com/pclick.php?p=46889973529&a=3013769&m=65906" },
-          { size: "L", price: 15.0, url: "https://www.awin1.com/pclick.php?p=46889876164&a=3013769&m=65906" },
-          { size: "XL", price: 14.0, url: "https://www.awin1.com/pclick.php?p=46890276831&a=3013769&m=65906" },
-          { size: "2XL", price: 14.0, url: "https://www.awin1.com/pclick.php?p=46890051672&a=3013769&m=65906" },
-        ],
       },
       {
         store: "FootStoreFR",
@@ -681,7 +665,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-hp0735-actpur-6aff6b263965f-1.webp",
         sizes: ["S", "M", "L", "XL", "2XL"],
         sizePrices: [
-          { size: "S", price: 14.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0735-chasuble-adidas-actpur" },
+          { size: "S", price: 15.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0735-chasuble-adidas-actpur" },
           { size: "M", price: 15.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0735-chasuble-adidas-actpur" },
           { size: "L", price: 15.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0735-chasuble-adidas-actpur" },
           { size: "XL", price: 15.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhp0735-chasuble-adidas-actpur" },
@@ -698,7 +682,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-hp0735-actpur-6aff6b263965f-1.webp",
         sizes: ["S", "M", "L", "XL", "2XL"],
         sizePrices: [
-          { size: "S", price: 14.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhp0735-chasuble-adidas-actpur" },
+          { size: "S", price: 15.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhp0735-chasuble-adidas-actpur" },
           { size: "M", price: 15.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhp0735-chasuble-adidas-actpur" },
           { size: "L", price: 15.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhp0735-chasuble-adidas-actpur" },
           { size: "XL", price: 15.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhp0735-chasuble-adidas-actpur" },
@@ -1274,7 +1258,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.38,
+        price: 27.65,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44507729869&a=3013769&m=65912",
@@ -1283,7 +1267,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.37,
+        price: 27.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F42hg-blg-cerceau-de-fitness-avento-blue-grey-1-5-kg",
@@ -1292,7 +1276,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 27.53,
+        price: 28.49,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F42hg-blg-cerceau-de-fitness-avento-blue-grey-1-5-kg",
@@ -1310,7 +1294,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.16,
+        price: 24.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44507729870&a=3013769&m=65912",
@@ -1319,7 +1303,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.16,
+        price: 24.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F42hf-pkg-cerceau-de-fitness-avento-pink-grey-1-2-kg",
@@ -1382,7 +1366,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.89,
+        price: 26.1,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44507730128&a=3013769&m=65912",
@@ -1410,28 +1394,28 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       {
         store: "FootStoreFR",
         price: 13.35,
-        priceMax: 24.89,
+        priceMax: 26.04,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F75bc-zzr-materiel-d-entrainement-avento-black-silver-grey-115x76x76-cm",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/v/avento-75bc-zzr-black-silver-grey-69e091a05d471-1.webp",
         sizes: ["TU", "115x76x76 cm"],
         sizePrices: [
-          { size: "TU", price: 24.89, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F42hh-blk-materiel-d-entrainement-avento-black-tu" },
+          { size: "TU", price: 26.04, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F42hh-blk-materiel-d-entrainement-avento-black-tu" },
           { size: "115x76x76 cm", price: 13.35, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F75bc-zzr-materiel-d-entrainement-avento-black-silver-grey-115x76x76-cm" },
         ],
       },
       {
         store: "SportIsGoodFR",
         price: 14.45,
-        priceMax: 26.06,
+        priceMax: 27.26,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F75bc-zzr-materiel-d-entrainement-avento-black-silver-grey-115x76x76-cm",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/v/avento-75bc-zzr-black-silver-grey-69e091a05d471-1.webp",
         sizes: ["TU", "115x76x76 cm"],
         sizePrices: [
-          { size: "TU", price: 26.06, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F42hh-blk-materiel-d-entrainement-avento-black-tu" },
+          { size: "TU", price: 27.26, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F42hh-blk-materiel-d-entrainement-avento-black-tu" },
           { size: "115x76x76 cm", price: 14.45, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F75bc-zzr-materiel-d-entrainement-avento-black-silver-grey-115x76x76-cm" },
         ],
       },
@@ -1446,7 +1430,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.58,
+        price: 28.9,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44507730130&a=3013769&m=65912",
@@ -1455,7 +1439,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 27.55,
+        price: 28.82,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F41tk-ora-materiel-d-entrainement-avento-x6-fluorescent-orange-anthracite-tu",
@@ -1464,7 +1448,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 28.72,
+        price: 29.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F41tk-ora-materiel-d-entrainement-avento-x6-fluorescent-orange-anthracite-tu",
@@ -1482,7 +1466,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.91,
+        price: 22.49,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46889808861&a=3013769&m=65912",
@@ -1491,7 +1475,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 21.93,
+        price: 22.49,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F45aa-flg-echelle-de-rythme-a-double-usage-avento-fluorescent-yellow-black-tu",
@@ -1815,7 +1799,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 31.25,
+        price: 32.73,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44507730098&a=3013769&m=65912",
@@ -1824,7 +1808,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.2,
+        price: 32.62,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F42sg-mlt-kit-d-entrainement-avento-black-grey-tu",
@@ -1833,7 +1817,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 32.37,
+        price: 33.84,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F42sg-mlt-kit-d-entrainement-avento-black-grey-tu",
@@ -1851,7 +1835,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.91,
+        price: 22.49,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46889799281&a=3013769&m=65912",
@@ -1860,7 +1844,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 21.32,
+        price: 22.32,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F45ab-flg-materiel-d-entrainement-grille-d-agilite-octagone-avento-x6-fluorescent-yellow-black-tu",
@@ -1869,7 +1853,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 21.32,
+        price: 22.32,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F45ab-flg-materiel-d-entrainement-grille-d-agilite-octagone-avento-x6-fluorescent-yellow-black-tu",
@@ -1887,44 +1871,44 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 42.79,
-        priceMax: 47.27,
+        price: 44.76,
+        priceMax: 49.43,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46889799280&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fv%2Favento-42og-trb-transparent-black-6afdb55925c04-1.webp&feedId=89032&k=4822e2a940932266cbfd29dfb6705959f2238f1d",
         sizes: ["14 L", "20 L"],
         sizePrices: [
-          { size: "14 L", price: 42.79, url: "https://www.awin1.com/pclick.php?p=46889799280&a=3013769&m=65912" },
-          { size: "20 L", price: 47.27, url: "https://www.awin1.com/pclick.php?p=46889821477&a=3013769&m=65912" },
+          { size: "14 L", price: 44.76, url: "https://www.awin1.com/pclick.php?p=46889799280&a=3013769&m=65912" },
+          { size: "20 L", price: 49.43, url: "https://www.awin1.com/pclick.php?p=46889821477&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 42.03,
-        priceMax: 46.47,
+        price: 43.92,
+        priceMax: 48.55,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F42og-trb-materiel-d-entrainement-sac-a-eau-gonflable-avento-transparent-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/v/avento-42og-trb-transparent-black-6afdb55925c04-1.webp",
         sizes: ["14 L", "20 L"],
         sizePrices: [
-          { size: "14 L", price: 42.03, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F42og-trb-materiel-d-entrainement-sac-a-eau-gonflable-avento-transparent-black" },
-          { size: "20 L", price: 46.47, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F42og-trb-materiel-d-entrainement-sac-a-eau-gonflable-avento-transparent-black" },
+          { size: "14 L", price: 43.92, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F42og-trb-materiel-d-entrainement-sac-a-eau-gonflable-avento-transparent-black" },
+          { size: "20 L", price: 48.55, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F42og-trb-materiel-d-entrainement-sac-a-eau-gonflable-avento-transparent-black" },
         ],
       },
       {
         store: "SportIsGoodFR",
-        price: 42.03,
-        priceMax: 46.47,
+        price: 43.92,
+        priceMax: 48.55,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F42og-trb-materiel-d-entrainement-sac-a-eau-gonflable-avento-transparent-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/v/avento-42og-trb-transparent-black-6afdb55925c04-1.webp",
         sizes: ["14 L", "20 L"],
         sizePrices: [
-          { size: "14 L", price: 42.03, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F42og-trb-materiel-d-entrainement-sac-a-eau-gonflable-avento-transparent-black" },
-          { size: "20 L", price: 46.47, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F42og-trb-materiel-d-entrainement-sac-a-eau-gonflable-avento-transparent-black" },
+          { size: "14 L", price: 43.92, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F42og-trb-materiel-d-entrainement-sac-a-eau-gonflable-avento-transparent-black" },
+          { size: "20 L", price: 48.55, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F42og-trb-materiel-d-entrainement-sac-a-eau-gonflable-avento-transparent-black" },
         ],
       },
     ],
@@ -2118,7 +2102,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 65.17,
+        price: 68.1,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44507729877&a=3013769&m=65912",
@@ -2127,7 +2111,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 64.83,
+        price: 67.7,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F75ok-ora-chasuble-avento-x15-fluorescent-orange-tu",
@@ -2136,7 +2120,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 66.0,
+        price: 68.92,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F75ok-ora-chasuble-avento-x15-fluorescent-orange-tu",
@@ -2154,7 +2138,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 65.17,
+        price: 68.1,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44507729876&a=3013769&m=65912",
@@ -2163,7 +2147,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 64.83,
+        price: 67.7,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F75ok-gro-chasuble-avento-x15-fluorescent-green-tu",
@@ -2172,7 +2156,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 66.0,
+        price: 68.92,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F75ok-gro-chasuble-avento-x15-fluorescent-green-tu",
@@ -2406,16 +2390,16 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 33.83,
-        priceMax: 37.61,
+        price: 34.9,
+        priceMax: 39.31,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F199353-1530-materiel-d-entrainement-benlee-bastoni-black-gold-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/b/e/benlee_199353-1530_black-gold_1.webp",
         sizes: ["TU"],
         sizePrices: [
-          { size: "TU", price: 33.83, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F199353-1530-materiel-d-entrainement-benlee-bastoni-black-gold-tu" },
-          { size: "TU", price: 37.61, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F199353-1561-materiel-d-entrainement-benlee-bastoni-black-yellow-tu" },
+          { size: "TU", price: 34.9, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F199353-1530-materiel-d-entrainement-benlee-bastoni-black-gold-tu" },
+          { size: "TU", price: 39.31, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F199353-1561-materiel-d-entrainement-benlee-bastoni-black-yellow-tu" },
         ],
       },
     ],
@@ -3007,7 +2991,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.35,
+        price: 37.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44972136980&a=3013769&m=65912",
@@ -3016,7 +3000,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 35.26,
+        price: 36.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcb01-bande-de-resistance-capsula-x2-sand-stone-38x7-5-cm",
@@ -3025,7 +3009,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 36.43,
+        price: 38.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fcb01-bande-de-resistance-capsula-x2-sand-stone-38x7-5-cm",
@@ -3043,7 +3027,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.35,
+        price: 37.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44972136979&a=3013769&m=65912",
@@ -3052,7 +3036,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 35.26,
+        price: 36.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fcb02-bande-de-resistance-capsula-x2-blue-ash-38x7-5-cm",
@@ -3061,7 +3045,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 36.43,
+        price: 38.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fcb02-bande-de-resistance-capsula-x2-blue-ash-38x7-5-cm",
@@ -3079,7 +3063,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 103.15,
+        price: 107.66,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftr006-brosse-pieds-chaussures-terrains-de-sport-carrington-gris-noir-tu",
@@ -3133,7 +3117,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 53.21,
+        price: 55.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc1913229-318000-chasuble-craft-core-team-x5-bleu",
@@ -3151,7 +3135,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 53.21,
+        price: 55.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc1913229-920000-chasuble-craft-core-team-x5-gris",
@@ -3169,7 +3153,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 53.21,
+        price: 55.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc1913229-576000-chasuble-craft-core-team-x5-orange",
@@ -3187,7 +3171,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 53.21,
+        price: 55.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc1913229-410000-chasuble-craft-core-team-x5-rouge",
@@ -3205,7 +3189,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 53.21,
+        price: 55.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc1913229-851000-chasuble-craft-core-team-x5-vert",
@@ -3223,7 +3207,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 14.38,
+        price: 15.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc1906899-318000-chasuble-craft-pro-control-azur",
@@ -3241,7 +3225,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 14.38,
+        price: 15.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc1906899-920000-chasuble-craft-pro-control-gris",
@@ -3259,7 +3243,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 14.38,
+        price: 15.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc1906899-576000-chasuble-craft-pro-control-orange-fluo",
@@ -3277,7 +3261,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 14.38,
+        price: 15.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc1906899-810000-chasuble-craft-pro-control-vert-noir",
@@ -3295,7 +3279,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 14.38,
+        price: 15.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc1906899-478000-chasuble-craft-pro-control-violet",
@@ -3457,7 +3441,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 93.84,
+        price: 98.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904249&a=3013769&m=65912",
@@ -3466,7 +3450,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 93.27,
+        price: 97.36,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fzestaw-bubble-20240909130814-bande-de-resistance-en-tissu-deep-breath-x3-deep-ocean-tu",
@@ -3475,7 +3459,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 94.44,
+        price: 98.57,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fzestaw-bubble-20240909130814-bande-de-resistance-en-tissu-deep-breath-x3-deep-ocean-tu",
@@ -3493,7 +3477,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 93.84,
+        price: 98.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904250&a=3013769&m=65912",
@@ -3511,7 +3495,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 93.84,
+        price: 98.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904252&a=3013769&m=65912",
@@ -3520,7 +3504,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 93.27,
+        price: 97.36,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fzestaw-coffee-20231116220724-bande-de-resistance-en-tissu-deep-breath-x3-urban-fire-tu",
@@ -3529,7 +3513,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 94.44,
+        price: 98.57,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fzestaw-coffee-20231116220724-bande-de-resistance-en-tissu-deep-breath-x3-urban-fire-tu",
@@ -3547,7 +3531,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 93.84,
+        price: 98.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904248&a=3013769&m=65912",
@@ -3556,7 +3540,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 93.27,
+        price: 97.36,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fzestaw-bubble-bande-de-resistance-en-tissu-deep-breath-x3-bubble-gum-tu",
@@ -3565,7 +3549,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 94.44,
+        price: 98.57,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fzestaw-bubble-bande-de-resistance-en-tissu-deep-breath-x3-bubble-gum-tu",
@@ -3583,7 +3567,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 93.84,
+        price: 98.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904251&a=3013769&m=65912",
@@ -3601,7 +3585,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.73,
+        price: 36.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44719157542&a=3013769&m=65912",
@@ -3610,7 +3594,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 35.64,
+        price: 36.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffire-hip-bande-de-resistance-deep-breath-blanc-noir-orange-tu",
@@ -3619,7 +3603,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 36.81,
+        price: 36.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffire-hip-bande-de-resistance-deep-breath-blanc-noir-orange-tu",
@@ -3637,7 +3621,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.73,
+        price: 36.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44719157543&a=3013769&m=65912",
@@ -3646,7 +3630,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 35.64,
+        price: 36.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhb-blue-bande-de-resistance-deep-breath-deep-ocean-tu",
@@ -3655,7 +3639,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 36.81,
+        price: 36.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhb-blue-bande-de-resistance-deep-breath-deep-ocean-tu",
@@ -3673,7 +3657,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.57,
+        price: 35.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904247&a=3013769&m=65912",
@@ -3682,7 +3666,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 34.49,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhb-bande-de-resistance-deep-breath-classic-x3-multicolore-37x74x8-cm",
@@ -3691,7 +3675,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 35.66,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fhb-bande-de-resistance-deep-breath-classic-x3-multicolore-37x74x8-cm",
@@ -3709,7 +3693,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.73,
+        price: 36.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44719157544&a=3013769&m=65912",
@@ -3718,7 +3702,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 35.64,
+        price: 36.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Flasunset-hip-20231116204335-bande-de-resistance-deep-breath-marron-orange-rose-tu",
@@ -3727,7 +3711,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 36.81,
+        price: 36.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Flasunset-hip-20231116204335-bande-de-resistance-deep-breath-marron-orange-rose-tu",
@@ -3781,7 +3765,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.73,
+        price: 36.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44719157545&a=3013769&m=65912",
@@ -3790,7 +3774,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 35.64,
+        price: 36.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fbubblegum-hb-bande-de-resistance-deep-breath-noir-blanc-rose-tu",
@@ -3799,7 +3783,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 36.81,
+        price: 36.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fbubblegum-hb-bande-de-resistance-deep-breath-noir-blanc-rose-tu",
@@ -3853,7 +3837,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.73,
+        price: 36.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44719157546&a=3013769&m=65912",
@@ -3862,7 +3846,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 35.64,
+        price: 36.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Flasunset-hip-bande-de-resistance-deep-breath-rose-orange-bleu-tu",
@@ -3871,7 +3855,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 36.81,
+        price: 36.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Flasunset-hip-bande-de-resistance-deep-breath-rose-orange-bleu-tu",
@@ -3889,7 +3873,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.73,
+        price: 36.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44719157547&a=3013769&m=65912",
@@ -3907,7 +3891,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.57,
+        price: 35.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904237&a=3013769&m=65912",
@@ -3916,7 +3900,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 34.49,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fpb-blue-bande-de-resistance-deep-breath-x3-deep-ocean-100x200x3-cm",
@@ -3925,7 +3909,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 35.66,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fpb-blue-bande-de-resistance-deep-breath-x3-deep-ocean-100x200x3-cm",
@@ -3943,7 +3927,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.57,
+        price: 35.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904236&a=3013769&m=65912",
@@ -3952,7 +3936,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 34.49,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Flasunset-power-20231116204711-bande-de-resistance-deep-breath-x3-caramel-coffee-100x200x3-cm",
@@ -3961,7 +3945,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 35.66,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Flasunset-power-20231116204711-bande-de-resistance-deep-breath-x3-caramel-coffee-100x200x3-cm",
@@ -3979,7 +3963,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.57,
+        price: 35.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904238&a=3013769&m=65912",
@@ -3988,7 +3972,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 34.49,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Flasunset-power-bande-de-resistance-deep-breath-x3-la-sunset-100x200x3-cm",
@@ -3997,7 +3981,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 35.66,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Flasunset-power-bande-de-resistance-deep-breath-x3-la-sunset-100x200x3-cm",
@@ -4015,7 +3999,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.57,
+        price: 35.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904240&a=3013769&m=65912",
@@ -4033,7 +4017,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.57,
+        price: 35.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904235&a=3013769&m=65912",
@@ -4042,7 +4026,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 34.49,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fbubblegum-pb-bande-de-resistance-deep-breath-x3-bubble-gum-100x200x3-cm",
@@ -4051,7 +4035,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 35.66,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fbubblegum-pb-bande-de-resistance-deep-breath-x3-bubble-gum-100x200x3-cm",
@@ -4069,7 +4053,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.57,
+        price: 35.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904239&a=3013769&m=65912",
@@ -4087,7 +4071,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.57,
+        price: 35.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904242&a=3013769&m=65912",
@@ -4096,7 +4080,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 34.49,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fmb-blue-bande-de-resistance-deep-breath-x5-deep-ocean-31-5x63x5-5-cm",
@@ -4105,7 +4089,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 35.66,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fmb-blue-bande-de-resistance-deep-breath-x5-deep-ocean-31-5x63x5-5-cm",
@@ -4123,7 +4107,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.57,
+        price: 35.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904243&a=3013769&m=65912",
@@ -4132,7 +4116,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 34.49,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Flasunset-miniband-bande-de-resistance-deep-breath-x5-la-sunset-31-5x63x5-5-cm",
@@ -4141,7 +4125,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 35.66,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Flasunset-miniband-bande-de-resistance-deep-breath-x5-la-sunset-31-5x63x5-5-cm",
@@ -4159,7 +4143,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.57,
+        price: 35.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904246&a=3013769&m=65912",
@@ -4177,7 +4161,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.57,
+        price: 35.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904241&a=3013769&m=65912",
@@ -4186,7 +4170,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 34.49,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fbubblegum-mb-bande-de-resistance-deep-breath-x5-bubble-gum-31-5x63x5-5-cm",
@@ -4195,7 +4179,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 35.66,
+        price: 35.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fbubblegum-mb-bande-de-resistance-deep-breath-x5-bubble-gum-31-5x63x5-5-cm",
@@ -4213,7 +4197,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.57,
+        price: 35.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904244&a=3013769&m=65912",
@@ -4231,7 +4215,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.57,
+        price: 35.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45047904245&a=3013769&m=65912",
@@ -4249,7 +4233,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 383.31,
+        price: 390.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fa006342-materiel-d-entrainement-machine-de-pilates-deportium-venus-grsi-215x119x37-cm",
@@ -4258,7 +4242,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 383.31,
+        price: 390.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fa006342-materiel-d-entrainement-machine-de-pilates-deportium-venus-grsi-215x119x37-cm",
@@ -4528,7 +4512,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 12.81,
+        price: 12.9,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894225&a=3013769&m=65912",
@@ -4537,7 +4521,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 12.3,
+        price: 12.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F024055-compteur-d-impulsion-sporti-france-argent-tu",
@@ -4546,7 +4530,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 12.3,
+        price: 12.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F024055-compteur-d-impulsion-sporti-france-argent-tu",
@@ -4600,7 +4584,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 16.63,
+        price: 16.9,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45398880541&a=3013769&m=65912",
@@ -5104,7 +5088,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 160.13,
+        price: 167.14,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41877228484&a=3013769&m=65912",
@@ -5113,7 +5097,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 159.01,
+        price: 165.92,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065062-blanc-paire-de-filets-foot-a-11-europeen-pe-tresse-4mm-simple-maille-120-emde-blanc-tu",
@@ -5122,7 +5106,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 160.18,
+        price: 167.13,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065062-blanc-paire-de-filets-foot-a-11-europeen-pe-tresse-4mm-simple-maille-120-emde-blanc-tu",
@@ -5140,7 +5124,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 130.67,
+        price: 136.41,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38068109536&a=3013769&m=65912",
@@ -5149,7 +5133,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 129.79,
+        price: 135.44,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065109-blanc-paire-de-filets-foot-a-11-europeen-pe-tresse-4mm-simple-maille-145-emde-blanc-tu",
@@ -5158,7 +5142,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 130.96,
+        price: 136.66,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065109-blanc-paire-de-filets-foot-a-11-europeen-pe-tresse-4mm-simple-maille-145-emde-blanc-tu",
@@ -5176,7 +5160,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 130.67,
+        price: 136.41,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40329631589&a=3013769&m=65912",
@@ -5185,7 +5169,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 129.79,
+        price: 135.44,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065109-noir-paire-de-filets-foot-a-11-europeen-pe-tresse-4mm-simple-maille-145-emde-noir-tu",
@@ -5194,7 +5178,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 130.96,
+        price: 136.66,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065109-noir-paire-de-filets-foot-a-11-europeen-pe-tresse-4mm-simple-maille-145-emde-noir-tu",
@@ -5212,7 +5196,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 93.84,
+        price: 98.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=36485367112&a=3013769&m=65912",
@@ -5221,7 +5205,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 93.27,
+        price: 97.35,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065104-noir-paire-de-filets-foot-a-11-trapezoidale-pe-tresse-3mm-simple-maille-145-emde-noir-tu",
@@ -5230,7 +5214,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 94.43,
+        price: 98.57,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065104-noir-paire-de-filets-foot-a-11-trapezoidale-pe-tresse-3mm-simple-maille-145-emde-noir-tu",
@@ -5248,7 +5232,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 71.74,
+        price: 74.96,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529519849&a=3013769&m=65912",
@@ -5257,7 +5241,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 71.35,
+        price: 74.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065004-paire-de-filets-football-a-8-en-pp-tresse-simple-maille-120-emde-3-mm-noir-tu",
@@ -5266,7 +5250,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 72.52,
+        price: 75.71,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065004-paire-de-filets-football-a-8-en-pp-tresse-simple-maille-120-emde-3-mm-noir-tu",
@@ -5284,7 +5268,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 101.21,
+        price: 105.68,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38857648643&a=3013769&m=65912",
@@ -5293,7 +5277,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 100.57,
+        price: 104.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065209-blanc-paire-de-filets-foot-a-11-europeen-pe-tresse-3mm-simple-maille-145-emde-blanc-tu",
@@ -5302,7 +5286,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 101.74,
+        price: 106.19,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065209-blanc-paire-de-filets-foot-a-11-europeen-pe-tresse-3mm-simple-maille-145-emde-blanc-tu",
@@ -5320,7 +5304,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 101.21,
+        price: 105.68,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529214816&a=3013769&m=65912",
@@ -5329,7 +5313,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 100.57,
+        price: 104.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065209-noir-paire-de-filets-foot-a-11-europeen-pe-tresse-3mm-simple-maille-145-emde-noir-tu",
@@ -5338,7 +5322,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 101.74,
+        price: 106.19,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065209-noir-paire-de-filets-foot-a-11-europeen-pe-tresse-3mm-simple-maille-145-emde-noir-tu",
@@ -5356,7 +5340,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 157.86,
+        price: 164.76,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38068109538&a=3013769&m=65912",
@@ -5365,7 +5349,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 156.76,
+        price: 163.56,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065060-paire-de-filets-foot-a-11-europeen-pp-tresse-4mm-simple-maille-120-nid-d-abeille-emde-blanc-tu",
@@ -5374,7 +5358,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 157.92,
+        price: 164.78,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065060-paire-de-filets-foot-a-11-europeen-pp-tresse-4mm-simple-maille-120-nid-d-abeille-emde-blanc-tu",
@@ -5392,7 +5376,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 60.49,
+        price: 63.22,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894349&a=3013769&m=65912",
@@ -5401,7 +5385,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 60.2,
+        price: 62.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065001-paire-de-filets-foot-a-8-pe-cable-2mm-double-maille-145-emde-noir-tu",
@@ -5410,7 +5394,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 61.36,
+        price: 64.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065001-paire-de-filets-foot-a-8-pe-cable-2mm-double-maille-145-emde-noir-tu",
@@ -5428,7 +5412,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 69.48,
+        price: 72.6,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44002222736&a=3013769&m=65912",
@@ -5437,7 +5421,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 69.11,
+        price: 72.16,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065123-paire-de-filets-foot-a-8-pe-tresse-3mm-simple-maille-145-emde-noir-tu",
@@ -5446,7 +5430,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 70.28,
+        price: 73.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065123-paire-de-filets-foot-a-8-pe-tresse-3mm-simple-maille-145-emde-noir-tu",
@@ -5464,7 +5448,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 57.01,
+        price: 59.59,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529690846&a=3013769&m=65912",
@@ -5473,7 +5457,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 56.74,
+        price: 59.26,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065009-filet-football-a-8-rabattable-pe-tresse-simple-emde-x2-noir-tu",
@@ -5482,7 +5466,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 57.91,
+        price: 60.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065009-filet-football-a-8-rabattable-pe-tresse-simple-emde-x2-noir-tu",
@@ -5500,7 +5484,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 152.77,
+        price: 159.45,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45698870425&a=3013769&m=65912",
@@ -5509,7 +5493,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 151.71,
+        price: 158.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065118-jaune-bleu-filet-football-emde-jaune-bleu-tu",
@@ -5518,7 +5502,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 152.88,
+        price: 159.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065118-jaune-bleu-filet-football-emde-jaune-bleu-tu",
@@ -5536,7 +5520,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 68.06,
+        price: 71.11,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40329629881&a=3013769&m=65912",
@@ -5545,7 +5529,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 67.7,
+        price: 70.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065069-filet-but-a-8-transportable-par-paire-noir-tu",
@@ -5554,7 +5538,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 68.87,
+        price: 71.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065069-filet-but-a-8-transportable-par-paire-noir-tu",
@@ -5608,7 +5592,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 18.64,
+        price: 19.53,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fe97660-h-1001-bande-de-resistance-endurance-power-hard-black-tu",
@@ -5626,7 +5610,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 12.49,
+        price: 12.95,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fe97660-l-1004-bande-de-resistance-endurance-power-light-pearl-grey-tu",
@@ -5644,7 +5628,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 15.68,
+        price: 16.44,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fe97660-m-1010-bande-de-resistance-endurance-power-medium-frost-gray-tu",
@@ -5662,7 +5646,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 12.71,
+        price: 12.95,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fe97607-h-1001-bande-de-resistance-endurance-toning-hard-black-tu",
@@ -5680,7 +5664,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 12.49,
+        price: 12.95,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fe97607-l-1004-bande-de-resistance-endurance-toning-light-pearl-grey-tu",
@@ -5698,7 +5682,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 12.71,
+        price: 12.95,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fe97607-m-1010-bande-de-resistance-endurance-toning-medium-frost-gray-tu",
@@ -5719,7 +5703,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 12.49,
+        price: 12.95,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fe97631-h-1001-bandes-elastique-endurance-hard-black-tu",
@@ -5773,7 +5757,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 31.43,
+        price: 32.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fe97354-c-1004-cerceau-endurance-nbr-hula-hoop-pearl-grey-tu",
@@ -5961,15 +5945,6 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
         sizes: [],
       },
       {
-        store: "SportIsGoodES",
-        price: 12.08,
-        shipping: 10.49,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877742618&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F7%2F3%2F732306.webp&feedId=119546&k=3b158367094b34e029c16bacf779614a02dcee03",
-        sizes: [],
-      },
-      {
         store: "FootStoreFR",
         price: 10.21,
         shipping: 7.99,
@@ -5987,6 +5962,15 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/7/3/732306.webp",
         sizes: ["TU"],
       },
+      {
+        store: "SportIsGoodES",
+        price: 12.08,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46878174426&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F7%2F3%2F732307.webp&feedId=119546&k=d21cd7a3502bce16e0275b93402f14bb382f446e",
+        sizes: [],
+      },
     ],
   },
   {
@@ -5998,7 +5982,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 19.39,
+        price: 20.36,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923942285&a=3013769&m=65912",
@@ -6007,7 +5991,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 18.82,
+        price: 19.72,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fga1c0z01700-elastique-d-entrainement-football-errea-go-kick-bleu-blanc-tu",
@@ -6016,7 +6000,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 18.82,
+        price: 19.72,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fga1c0z01700-elastique-d-entrainement-football-errea-go-kick-bleu-blanc-tu",
@@ -6044,19 +6028,19 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       {
         store: "SportIsGoodFR",
         price: 20.94,
-        priceMax: 22.19,
+        priceMax: 23.23,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00090-chasuble-femme-errea-alison-marine",
         imageUrl: "https://cdn.blazimg.com/1800/product/e/r/errea_fm740s00090_0-nw121724.webp",
         sizes: ["S", "M", "L", "XL", "2XL", "3XL"],
         sizePrices: [
-          { size: "S", price: 22.19, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00090-chasuble-femme-errea-alison-marine" },
+          { size: "S", price: 23.23, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00090-chasuble-femme-errea-alison-marine" },
           { size: "M", price: 20.94, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00090-chasuble-femme-errea-alison-marine" },
-          { size: "L", price: 22.19, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00090-chasuble-femme-errea-alison-marine" },
-          { size: "XL", price: 22.19, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00090-chasuble-femme-errea-alison-marine" },
-          { size: "2XL", price: 22.19, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00090-chasuble-femme-errea-alison-marine" },
-          { size: "3XL", price: 22.19, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00090-chasuble-femme-errea-alison-marine" },
+          { size: "L", price: 23.23, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00090-chasuble-femme-errea-alison-marine" },
+          { size: "XL", price: 23.23, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00090-chasuble-femme-errea-alison-marine" },
+          { size: "2XL", price: 23.23, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00090-chasuble-femme-errea-alison-marine" },
+          { size: "3XL", price: 23.23, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00090-chasuble-femme-errea-alison-marine" },
         ],
       },
     ],
@@ -6074,7 +6058,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
         priceMax: 22.77,
         shipping: 10.49,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877487699&a=3013769&m=65906",
+        url: "https://www.awin1.com/pclick.php?p=46877487644&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fr%2Ferrea_fm740s00120_0-nw121724.webp&feedId=119546&k=a2658fa270355166580c81e9aa169b1f0c59cec6",
         sizes: ["S", "L", "2XL", "3XL"],
         sizePrices: [
@@ -6087,7 +6071,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       {
         store: "SportIsGoodFR",
         price: 11.38,
-        priceMax: 22.19,
+        priceMax: 23.23,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00120-chasuble-femme-errea-alison-noir",
@@ -6095,9 +6079,9 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
         sizes: ["S", "M", "L", "XL", "2XL", "3XL"],
         sizePrices: [
           { size: "S", price: 20.94, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00120-chasuble-femme-errea-alison-noir" },
-          { size: "M", price: 22.19, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00120-chasuble-femme-errea-alison-noir" },
+          { size: "M", price: 23.23, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00120-chasuble-femme-errea-alison-noir" },
           { size: "L", price: 11.38, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00120-chasuble-femme-errea-alison-noir" },
-          { size: "XL", price: 22.19, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00120-chasuble-femme-errea-alison-noir" },
+          { size: "XL", price: 23.23, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00120-chasuble-femme-errea-alison-noir" },
           { size: "2XL", price: 14.82, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00120-chasuble-femme-errea-alison-noir" },
           { size: "3XL", price: 11.38, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00120-chasuble-femme-errea-alison-noir" },
         ],
@@ -6113,7 +6097,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.0,
+        price: 40.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529023247&a=3013769&m=65912",
@@ -6122,7 +6106,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 38.0,
+        price: 40.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877364548&a=3013769&m=65906",
@@ -6131,7 +6115,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 37.0,
+        price: 40.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm770s15270-chasuble-femme-errea-smith-bleu-blanc",
@@ -6140,7 +6124,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 37.0,
+        price: 40.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm770s15270-chasuble-femme-errea-smith-bleu-blanc",
@@ -6158,7 +6142,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.85,
+        price: 21.88,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46353987033&a=3013769&m=65912",
@@ -6167,7 +6151,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 20.33,
+        price: 21.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fc990000026-chasuble-errea-bib-double-blanc-bleu",
@@ -6176,7 +6160,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 20.33,
+        price: 21.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc990000026-chasuble-errea-bib-double-blanc-bleu",
@@ -6230,7 +6214,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.72,
+        price: 25.92,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529143865&a=3013769&m=65912",
@@ -6239,7 +6223,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.18,
+        price: 25.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00090-chasuble-errea-darrell-marine",
@@ -6248,7 +6232,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 24.18,
+        price: 25.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00090-chasuble-errea-darrell-marine",
@@ -6328,7 +6312,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 22.19,
+        price: 23.23,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00010-chasuble-femme-errea-alison-blanc",
@@ -6346,7 +6330,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 22.19,
+        price: 23.23,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00070-chasuble-femme-errea-alison-bleu-blanc",
@@ -6364,7 +6348,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 22.19,
+        price: 23.23,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s35990-chasuble-femme-errea-alison-bleu-clair",
@@ -6382,7 +6366,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 22.19,
+        price: 23.23,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s00030-chasuble-femme-errea-alison-jaune",
@@ -6400,7 +6384,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 22.19,
+        price: 23.23,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s03340-chasuble-femme-errea-alison-orange",
@@ -6418,7 +6402,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 22.19,
+        price: 23.23,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s03320-chasuble-femme-errea-alison-vert",
@@ -6436,7 +6420,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 22.19,
+        price: 23.23,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm740s03330-chasuble-femme-errea-alison-rose",
@@ -6454,7 +6438,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.0,
+        price: 40.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41104826801&a=3013769&m=65912",
@@ -6463,7 +6447,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 38.0,
+        price: 40.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877034176&a=3013769&m=65906",
@@ -6472,7 +6456,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 37.0,
+        price: 40.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm730s01500-chasuble-errea-allen-bleu-blanc",
@@ -6481,7 +6465,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 37.0,
+        price: 40.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm730s01500-chasuble-errea-allen-bleu-blanc",
@@ -6499,7 +6483,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.0,
+        price: 35.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529023233&a=3013769&m=65912",
@@ -6508,7 +6492,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 38.0,
+        price: 35.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877244722&a=3013769&m=65906",
@@ -6517,7 +6501,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 37.0,
+        price: 34.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm730s00280-chasuble-errea-allen-blanc-marine",
@@ -6526,7 +6510,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 37.0,
+        price: 34.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm730s00280-chasuble-errea-allen-blanc-marine",
@@ -6544,7 +6528,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.0,
+        price: 40.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41104826802&a=3013769&m=65912",
@@ -6553,7 +6537,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 38.0,
+        price: 40.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877034177&a=3013769&m=65906",
@@ -6562,7 +6546,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 38.0,
+        price: 39.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm730s02500-chasuble-errea-allen-noir-blanc",
@@ -6571,7 +6555,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 38.0,
+        price: 39.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm730s02500-chasuble-errea-allen-noir-blanc",
@@ -6654,7 +6638,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.85,
+        price: 21.88,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=39808404954&a=3013769&m=65912",
@@ -6663,7 +6647,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 20.33,
+        price: 21.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fc990001810-chasuble-errea-bib-double-orange-fluo-jaune-fluo",
@@ -6672,7 +6656,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 20.33,
+        price: 21.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc990001810-chasuble-errea-bib-double-orange-fluo-jaune-fluo",
@@ -6691,14 +6675,14 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       {
         store: "FootStoreES",
         price: 10.07,
-        priceMax: 20.85,
+        priceMax: 21.88,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=36485365202&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fc%2F9%2Fc990000050_1_1.webp&feedId=89032&k=a224ae485e1d5651fec04b131fe55047aebaa171",
         sizes: ["M", "XL"],
         sizePrices: [
-          { size: "M", price: 20.85, url: "https://www.awin1.com/pclick.php?p=36485365201&a=3013769&m=65912" },
+          { size: "M", price: 21.88, url: "https://www.awin1.com/pclick.php?p=36485365201&a=3013769&m=65912" },
           { size: "XL", price: 10.07, url: "https://www.awin1.com/pclick.php?p=36485365202&a=3013769&m=65912" },
         ],
       },
@@ -6714,28 +6698,28 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       {
         store: "FootStoreFR",
         price: 10.54,
-        priceMax: 20.33,
+        priceMax: 21.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fc990000050-chasuble-errea-bib-double-rouge-blanc",
         imageUrl: "https://cdn.blazimg.com/1800/product/c/9/c990000050_1_1.webp",
         sizes: ["M", "XL"],
         sizePrices: [
-          { size: "M", price: 20.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fc990000050-chasuble-errea-bib-double-rouge-blanc" },
+          { size: "M", price: 21.29, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fc990000050-chasuble-errea-bib-double-rouge-blanc" },
           { size: "XL", price: 10.54, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fc990000050-chasuble-errea-bib-double-rouge-blanc" },
         ],
       },
       {
         store: "SportIsGoodFR",
         price: 10.54,
-        priceMax: 20.33,
+        priceMax: 21.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc990000050-chasuble-errea-bib-double-rouge-blanc",
         imageUrl: "https://cdn.blazimg.com/1800/product/c/9/c990000050_1_1.webp",
         sizes: ["M", "XL"],
         sizePrices: [
-          { size: "M", price: 20.33, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc990000050-chasuble-errea-bib-double-rouge-blanc" },
+          { size: "M", price: 21.29, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc990000050-chasuble-errea-bib-double-rouge-blanc" },
           { size: "XL", price: 10.54, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fc990000050-chasuble-errea-bib-double-rouge-blanc" },
         ],
       },
@@ -6750,7 +6734,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.72,
+        price: 25.92,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46353975660&a=3013769&m=65912",
@@ -6759,40 +6743,40 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.18,
-        priceMax: 24.72,
+        price: 25.3,
+        priceMax: 25.87,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00070-chasuble-errea-darrell-bleu",
         imageUrl: "https://cdn.blazimg.com/1800/product/e/r/errea_fm910s00070_0-nw121724.webp",
         sizes: ["S", "M", "L", "XL", "2XL", "3XL", "4XL"],
         sizePrices: [
-          { size: "S", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
-          { size: "M", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
-          { size: "L", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
-          { size: "XL", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
-          { size: "2XL", price: 24.72, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
-          { size: "3XL", price: 24.72, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
-          { size: "4XL", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
+          { size: "S", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
+          { size: "M", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
+          { size: "L", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
+          { size: "XL", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
+          { size: "2XL", price: 25.87, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
+          { size: "3XL", price: 25.87, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
+          { size: "4XL", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
         ],
       },
       {
         store: "SportIsGoodFR",
-        price: 24.18,
-        priceMax: 25.89,
+        price: 25.3,
+        priceMax: 27.09,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00070-chasuble-errea-darrell-bleu",
         imageUrl: "https://cdn.blazimg.com/1800/product/e/r/errea_fm910s00070_0-nw121724.webp",
         sizes: ["S", "M", "L", "XL", "2XL", "3XL", "4XL"],
         sizePrices: [
-          { size: "S", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
-          { size: "M", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
-          { size: "L", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
-          { size: "XL", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
-          { size: "2XL", price: 25.89, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
-          { size: "3XL", price: 25.89, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
-          { size: "4XL", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
+          { size: "S", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
+          { size: "M", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
+          { size: "L", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
+          { size: "XL", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
+          { size: "2XL", price: 27.09, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
+          { size: "3XL", price: 27.09, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
+          { size: "4XL", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00070-chasuble-errea-darrell-bleu" },
         ],
       },
     ],
@@ -6806,7 +6790,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.72,
+        price: 25.92,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529143877&a=3013769&m=65912",
@@ -6815,7 +6799,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.18,
+        price: 25.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00130-chasuble-errea-darrell-orange",
@@ -6824,7 +6808,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 24.18,
+        price: 25.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00130-chasuble-errea-darrell-orange",
@@ -6842,7 +6826,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.72,
+        price: 25.92,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529143870&a=3013769&m=65912",
@@ -6851,7 +6835,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.18,
+        price: 25.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00120-chasuble-errea-darrell-noir",
@@ -6860,7 +6844,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 24.18,
+        price: 25.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00120-chasuble-errea-darrell-noir",
@@ -6879,20 +6863,20 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       {
         store: "FootStoreES",
         price: 12.22,
-        priceMax: 24.72,
+        priceMax: 25.92,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41810187925&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fr%2Ferrea_fm910s00020_0-nw121724.webp&feedId=89032&k=3fe2bf26f9013bda71dd7851730adf6ecfeacbcf",
         sizes: ["S", "M", "L", "XL", "2XL", "3XL", "4XL"],
         sizePrices: [
-          { size: "S", price: 24.72, url: "https://www.awin1.com/pclick.php?p=42529143851&a=3013769&m=65912" },
+          { size: "S", price: 25.92, url: "https://www.awin1.com/pclick.php?p=42529143851&a=3013769&m=65912" },
           { size: "M", price: 12.22, url: "https://www.awin1.com/pclick.php?p=41810187925&a=3013769&m=65912" },
-          { size: "L", price: 24.72, url: "https://www.awin1.com/pclick.php?p=44809652133&a=3013769&m=65912" },
-          { size: "XL", price: 24.72, url: "https://www.awin1.com/pclick.php?p=42529143852&a=3013769&m=65912" },
-          { size: "2XL", price: 24.72, url: "https://www.awin1.com/pclick.php?p=46353976860&a=3013769&m=65912" },
-          { size: "3XL", price: 24.72, url: "https://www.awin1.com/pclick.php?p=41847551993&a=3013769&m=65912" },
-          { size: "4XL", price: 24.72, url: "https://www.awin1.com/pclick.php?p=42482240154&a=3013769&m=65912" },
+          { size: "L", price: 25.92, url: "https://www.awin1.com/pclick.php?p=44809652133&a=3013769&m=65912" },
+          { size: "XL", price: 25.92, url: "https://www.awin1.com/pclick.php?p=42529143852&a=3013769&m=65912" },
+          { size: "2XL", price: 25.92, url: "https://www.awin1.com/pclick.php?p=46353976860&a=3013769&m=65912" },
+          { size: "3XL", price: 25.92, url: "https://www.awin1.com/pclick.php?p=41847551993&a=3013769&m=65912" },
+          { size: "4XL", price: 25.92, url: "https://www.awin1.com/pclick.php?p=42482240154&a=3013769&m=65912" },
         ],
       },
       {
@@ -6907,39 +6891,39 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       {
         store: "FootStoreFR",
         price: 12.48,
-        priceMax: 24.18,
+        priceMax: 25.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00020-chasuble-errea-darrell-rouge",
         imageUrl: "https://cdn.blazimg.com/1800/product/e/r/errea_fm910s00020_0-nw121724.webp",
         sizes: ["S", "M", "L", "XL", "2XL", "3XL", "4XL"],
         sizePrices: [
-          { size: "S", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
+          { size: "S", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
           { size: "M", price: 12.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
-          { size: "L", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
-          { size: "XL", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
-          { size: "2XL", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
-          { size: "3XL", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
-          { size: "4XL", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
+          { size: "L", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
+          { size: "XL", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
+          { size: "2XL", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
+          { size: "3XL", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
+          { size: "4XL", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
         ],
       },
       {
         store: "SportIsGoodFR",
         price: 12.48,
-        priceMax: 24.18,
+        priceMax: 25.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00020-chasuble-errea-darrell-rouge",
         imageUrl: "https://cdn.blazimg.com/1800/product/e/r/errea_fm910s00020_0-nw121724.webp",
         sizes: ["S", "M", "L", "XL", "2XL", "3XL", "4XL"],
         sizePrices: [
-          { size: "S", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
+          { size: "S", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
           { size: "M", price: 12.48, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
-          { size: "L", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
-          { size: "XL", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
-          { size: "2XL", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
-          { size: "3XL", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
-          { size: "4XL", price: 24.18, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
+          { size: "L", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
+          { size: "XL", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
+          { size: "2XL", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
+          { size: "3XL", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
+          { size: "4XL", price: 25.3, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00020-chasuble-errea-darrell-rouge" },
         ],
       },
     ],
@@ -6953,7 +6937,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.72,
+        price: 25.92,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529143854&a=3013769&m=65912",
@@ -6962,7 +6946,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.18,
+        price: 25.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm910s00040-chasuble-errea-darrell-vert",
@@ -6971,7 +6955,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 24.18,
+        price: 25.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm910s00040-chasuble-errea-darrell-vert",
@@ -6989,7 +6973,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 11.61,
+        price: 12.25,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46353995298&a=3013769&m=65912",
@@ -6998,7 +6982,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 11.18,
+        price: 11.74,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffm760s08180-chasuble-errea-smith-noir-vert",
@@ -7007,7 +6991,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 11.18,
+        price: 11.74,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffm760s08180-chasuble-errea-smith-noir-vert",
@@ -7121,33 +7105,6 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fch45-echelle-de-rythme-hexagonale-fit-rack-jaune-56-cm",
         imageUrl: "https://cdn.blazimg.com/1800/product/C/H/CH45.webp",
         sizes: ["56 cm"],
-      },
-    ],
-  },
-  {
-    id: "fit-rack-elastique-fit-rack-32mm-violet",
-    brand: "Fit & Rack",
-    model: "Elástico Fit & Rack 32mm - Violeta",
-    colour: "Violeta",
-    type: "elasticos",
-    offers: [
-      {
-        store: "SportIsGoodES",
-        price: 21.84,
-        shipping: 10.49,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877112085&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fe%2Fq%2Feql-003.webp&feedId=119546&k=3dcadd4f944b9841461b1d0517ea38e8eddd4116",
-        sizes: ["M"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 20.04,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Feql-003-elastique-fit-rack-32mm-violet-m",
-        imageUrl: "https://cdn.blazimg.com/1800/product/e/q/eql-003.webp",
-        sizes: ["M"],
       },
     ],
   },
@@ -7283,6 +7240,24 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     ],
   },
   {
+    id: "fit-rack-elastique-fit-rack-32mm-violet",
+    brand: "Fit & Rack",
+    model: "Elastique Fit & Rack 32mm - Violet",
+    colour: "Violet",
+    type: "elasticos",
+    offers: [
+      {
+        store: "SportIsGoodFR",
+        price: 28.06,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Feql-003-elastique-fit-rack-32mm-violet-m",
+        imageUrl: "https://cdn.blazimg.com/1800/product/e/q/eql-003.webp",
+        sizes: ["M"],
+      },
+    ],
+  },
+  {
     id: "fit-rack-elastique-fit-rack-45mm-vert",
     brand: "Fit & Rack",
     model: "Elastique Fit & Rack 45mm - Vert",
@@ -7399,7 +7374,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 183.16,
+        price: 191.1,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fwor-001-materiel-d-entrainement-2-3-places-fit-rack-worm-noir-40-cm",
@@ -7633,7 +7608,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 58.49,
+        price: 59.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46889823540&a=3013769&m=65912",
@@ -7642,7 +7617,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 58.21,
+        price: 59.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrset02-bande-de-resistance-fitpaddy-x5-black-39x12x12-cm",
@@ -7651,7 +7626,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 59.38,
+        price: 59.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrset02-bande-de-resistance-fitpaddy-x5-black-39x12x12-cm",
@@ -9281,7 +9256,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.16,
+        price: 15.95,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40480598356&a=3013769&m=65912",
@@ -9290,7 +9265,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 14.7,
+        price: 15.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fct08-0019-chasuble-fluo-givova-sponsor-amarillo-fluo",
@@ -9299,7 +9274,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 14.7,
+        price: 15.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fct08-0019-chasuble-fluo-givova-sponsor-amarillo-fluo",
@@ -9317,7 +9292,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.16,
+        price: 15.95,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529386160&a=3013769&m=65912",
@@ -9326,7 +9301,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 14.7,
+        price: 15.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fct08-0003-chasuble-fluo-givova-sponsor-white",
@@ -9335,7 +9310,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 14.7,
+        price: 15.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fct08-0003-chasuble-fluo-givova-sponsor-white",
@@ -9353,7 +9328,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.16,
+        price: 15.95,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40480598357&a=3013769&m=65912",
@@ -9362,7 +9337,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 14.7,
+        price: 15.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fct08-0028-chasuble-fluo-givova-sponsor-orange-fluo",
@@ -9371,7 +9346,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 14.7,
+        price: 15.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fct08-0028-chasuble-fluo-givova-sponsor-orange-fluo",
@@ -9389,7 +9364,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.16,
+        price: 15.95,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923964162&a=3013769&m=65912",
@@ -9398,7 +9373,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 14.7,
+        price: 15.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fct08-0012-chasuble-fluo-givova-sponsor-red",
@@ -9407,7 +9382,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 14.7,
+        price: 15.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fct08-0012-chasuble-fluo-givova-sponsor-red",
@@ -9425,7 +9400,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.16,
+        price: 15.95,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529386157&a=3013769&m=65912",
@@ -9434,7 +9409,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 14.7,
+        price: 15.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fct08-0006-chasuble-fluo-givova-sponsor-fuxia",
@@ -9443,7 +9418,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 14.7,
+        price: 15.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fct08-0006-chasuble-fluo-givova-sponsor-fuxia",
@@ -9506,7 +9481,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 14.28,
+        price: 15.03,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923964166&a=3013769&m=65912",
@@ -9515,7 +9490,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 13.82,
+        price: 14.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fct02-0302-chasuble-reversible-givova-white-royal",
@@ -9524,7 +9499,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 13.82,
+        price: 14.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fct02-0302-chasuble-reversible-givova-white-royal",
@@ -9543,7 +9518,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       {
         store: "FootStoreES",
         price: 10.22,
-        priceMax: 14.28,
+        priceMax: 15.03,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923964165&a=3013769&m=65912",
@@ -9551,7 +9526,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
         sizes: ["S", "XL"],
         sizePrices: [
           { size: "S", price: 10.22, url: "https://www.awin1.com/pclick.php?p=37923964165&a=3013769&m=65912" },
-          { size: "XL", price: 14.28, url: "https://www.awin1.com/pclick.php?p=41949205962&a=3013769&m=65912" },
+          { size: "XL", price: 15.03, url: "https://www.awin1.com/pclick.php?p=41949205962&a=3013769&m=65912" },
         ],
       },
       {
@@ -9566,7 +9541,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       {
         store: "FootStoreFR",
         price: 10.16,
-        priceMax: 13.82,
+        priceMax: 14.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fct02-0107-chasuble-reversible-givova-orange-amarillo",
@@ -9574,13 +9549,13 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
         sizes: ["S", "XL"],
         sizePrices: [
           { size: "S", price: 10.16, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fct02-0107-chasuble-reversible-givova-orange-amarillo" },
-          { size: "XL", price: 13.82, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fct02-0107-chasuble-reversible-givova-orange-amarillo" },
+          { size: "XL", price: 14.5, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fct02-0107-chasuble-reversible-givova-orange-amarillo" },
         ],
       },
       {
         store: "SportIsGoodFR",
         price: 10.16,
-        priceMax: 13.82,
+        priceMax: 14.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fct02-0107-chasuble-reversible-givova-orange-amarillo",
@@ -9588,7 +9563,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
         sizes: ["S", "XL"],
         sizePrices: [
           { size: "S", price: 10.16, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fct02-0107-chasuble-reversible-givova-orange-amarillo" },
-          { size: "XL", price: 13.82, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fct02-0107-chasuble-reversible-givova-orange-amarillo" },
+          { size: "XL", price: 14.5, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fct02-0107-chasuble-reversible-givova-orange-amarillo" },
         ],
       },
     ],
@@ -9667,7 +9642,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 24.43,
+        price: 24.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F9924790500-bandes-elastique-pour-fessier-gorilla-wear-x3-black-red-gray-tu",
@@ -10171,7 +10146,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 44.0,
+        price: 43.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529782001&a=3013769&m=65912",
@@ -10180,7 +10155,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 44.0,
+        price: 43.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46989148283&a=3013769&m=65906",
@@ -10189,7 +10164,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 41.0,
+        price: 42.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F17-44-560-cerceau-avec-poids-et-compteur-hms-hhw06-green-tu",
@@ -10198,7 +10173,7 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 41.0,
+        price: 42.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F17-44-560-cerceau-avec-poids-et-compteur-hms-hhw06-green-tu",
@@ -10239,42 +10214,6 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F17-44-574-cerceau-avec-poids-hms-hhm13-dore-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/m/hms_17-44-574_dore_1.webp",
-        sizes: ["TU"],
-      },
-    ],
-  },
-  {
-    id: "hms-aro-con-peso-hms-hhw01-negro",
-    brand: "HMS",
-    model: "Aro con peso HMS HHW01 - Negro",
-    colour: "Negro",
-    type: "aros",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 39.26,
-        shipping: 10.49,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=42529782003&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fm%2Fhms_17-44-521_black_1.webp&feedId=89032&k=0cf2243803680a0a6fb243091f02144b82c1165b",
-        sizes: [],
-      },
-      {
-        store: "FootStoreFR",
-        price: 39.19,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F17-44-521-cerceau-avec-poids-hms-hhw01-black-tu",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/m/hms_17-44-521_black_1.webp",
-        sizes: ["TU"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 40.29,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F17-44-521-cerceau-avec-poids-hms-hhw01-black-tu",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/m/hms_17-44-521_black_1.webp",
         sizes: ["TU"],
       },
     ],
@@ -11467,9 +11406,6 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk3: TrainingProduct[] = [
   {
     id: "hms-aro-magnetico-hms-hhm15-verde",
     brand: "HMS",
@@ -11506,6 +11442,9 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk3: TrainingProduct[] = [
   {
     id: "hms-aro-magnetico-laste-hms-hhm17-negro",
     brand: "HMS",
@@ -11515,7 +11454,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 61.0,
+        price: 60.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46584832739&a=3013769&m=65912",
@@ -11524,7 +11463,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 61.0,
+        price: 60.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47161503436&a=3013769&m=65906",
@@ -11533,7 +11472,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 60.0,
+        price: 59.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F17-44-657-cerceau-laste-magnetic-hms-hhm17-black-turquoise-106-71-cm",
@@ -11542,47 +11481,11 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 60.0,
+        price: 59.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F17-44-657-cerceau-laste-magnetic-hms-hhm17-black-turquoise-106-71-cm",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/m/hms_17-44-657_black-turquoise_1.webp",
-        sizes: ["106/71 cm"],
-      },
-    ],
-  },
-  {
-    id: "hms-aro-magnetico-y-soporte-para-la-talla-hms-hhm21-negro",
-    brand: "HMS",
-    model: "Aro magnético y soporte para la talla HMS HHM21 - Negro",
-    colour: "Negro",
-    type: "aros",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 139.11,
-        shipping: 10.49,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46450299504&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fm%2Fhms_17-44-656_black-yellow_1.webp&feedId=89032&k=33779bf07f3c335b32b5f67e1a821b51b56c1dd7",
-        sizes: ["106/71 cm"],
-      },
-      {
-        store: "FootStoreFR",
-        price: 138.22,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F17-44-656-cerceau-magnetic-et-support-de-taille-hms-hhm21-black-yellow-106-71-cm",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/m/hms_17-44-656_black-yellow_1.webp",
-        sizes: ["106/71 cm"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 139.32,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F17-44-656-cerceau-magnetic-et-support-de-taille-hms-hhm21-black-yellow-106-71-cm",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/m/hms_17-44-656_black-yellow_1.webp",
         sizes: ["106/71 cm"],
       },
     ],
@@ -11770,7 +11673,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
   {
     id: "hms-banda-de-resistencia-hms-gu05-verde",
     brand: "HMS",
-    model: "Banda de resistencia HMS GU05 - Verde (17-33-026)",
+    model: "Banda de resistencia HMS GU05 - Verde",
     colour: "Verde",
     type: "elasticos",
     offers: [
@@ -11783,51 +11686,23 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fm%2Fhms_17-33-026_lime_1.webp&feedId=89032&k=a29d23098e8d3e7d4efba4f03a28223f5aa2b0b6",
         sizes: ["83x2080x4.5 mm"],
       },
-    ],
-  },
-  {
-    id: "hms-banda-de-resistencia-hms-gu05-verde-2",
-    brand: "HMS",
-    model: "Banda de resistencia HMS GU05 - Verde (17-33-024)",
-    colour: "Verde",
-    type: "elasticos",
-    offers: [
-      {
-        store: "FootStoreES",
-        price: 30.41,
-        shipping: 10.49,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46157592306&a=3013769&m=65912",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fm%2Fhms_17-33-024_green_1.webp&feedId=89032&k=dad9ee7edf132c62e8c86a6a0f3e3feb25068826",
-        sizes: ["45x2080x4.5 mm"],
-      },
       {
         store: "FootStoreFR",
-        price: 30.42,
-        priceMax: 50.61,
+        price: 50.61,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F17-33-024-bande-de-resistance-hms-gu05-green-45x2080x4-5-mm",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/m/hms_17-33-024_green_1.webp",
-        sizes: ["45x2080x4.5 mm", "83x2080x4.5 mm"],
-        sizePrices: [
-          { size: "45x2080x4.5 mm", price: 30.42, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F17-33-024-bande-de-resistance-hms-gu05-green-45x2080x4-5-mm" },
-          { size: "83x2080x4.5 mm", price: 50.61, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F17-33-026-bande-de-resistance-hms-gu05-lime-83x2080x4-5-mm" },
-        ],
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F17-33-026-bande-de-resistance-hms-gu05-lime-83x2080x4-5-mm",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/m/hms_17-33-026_lime_1.webp",
+        sizes: ["83x2080x4.5 mm"],
       },
       {
         store: "SportIsGoodFR",
-        price: 31.52,
-        priceMax: 51.72,
+        price: 51.72,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F17-33-024-bande-de-resistance-hms-gu05-green-45x2080x4-5-mm",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/m/hms_17-33-024_green_1.webp",
-        sizes: ["45x2080x4.5 mm", "83x2080x4.5 mm"],
-        sizePrices: [
-          { size: "45x2080x4.5 mm", price: 31.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F17-33-024-bande-de-resistance-hms-gu05-green-45x2080x4-5-mm" },
-          { size: "83x2080x4.5 mm", price: 51.72, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F17-33-026-bande-de-resistance-hms-gu05-lime-83x2080x4-5-mm" },
-        ],
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F17-33-026-bande-de-resistance-hms-gu05-lime-83x2080x4-5-mm",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/m/hms_17-33-026_lime_1.webp",
+        sizes: ["83x2080x4.5 mm"],
       },
     ],
   },
@@ -12119,7 +11994,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 29.0,
+        price: 30.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F17-44-613-cerceau-de-gymnastique-hms-hhw02-rose-100-cm",
@@ -12128,7 +12003,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 29.0,
+        price: 30.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F17-44-613-cerceau-de-gymnastique-hms-hhw02-rose-100-cm",
@@ -12218,7 +12093,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 73.0,
+        price: 76.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46501531980&a=3013769&m=65912",
@@ -12227,7 +12102,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 73.0,
+        price: 76.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46989148328&a=3013769&m=65906",
@@ -12236,7 +12111,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 72.0,
+        price: 75.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F17-44-607-ensemble-cerceau-leste-magnetique-et-support-de-taille-hms-hhm16-white-113-59-cm",
@@ -12245,7 +12120,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 72.0,
+        price: 75.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F17-44-607-ensemble-cerceau-leste-magnetique-et-support-de-taille-hms-hhm16-white-113-59-cm",
@@ -12263,7 +12138,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 57.0,
+        price: 60.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46501536041&a=3013769&m=65912",
@@ -12272,7 +12147,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 57.0,
+        price: 60.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46905669945&a=3013769&m=65906",
@@ -12281,7 +12156,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 57.0,
+        price: 59.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F17-44-658-ensemble-cerceau-leste-magnetique-et-support-de-taille-hms-hhm17-white-violet-106-71-cm",
@@ -12290,7 +12165,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 57.0,
+        price: 59.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F17-44-658-ensemble-cerceau-leste-magnetique-et-support-de-taille-hms-hhm17-white-violet-106-71-cm",
@@ -12380,7 +12255,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.0,
+        price: 36.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46450295009&a=3013769&m=65912",
@@ -12389,7 +12264,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 35.0,
+        price: 36.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46989148018&a=3013769&m=65906",
@@ -12461,7 +12336,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodES",
-        price: 73.0,
+        price: 75.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46905668305&a=3013769&m=65906",
@@ -12470,7 +12345,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 69.0,
+        price: 75.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F17-44-640-ensemble-hula-hoop-magnetique-avec-balle-de-gravite-et-support-de-taille-femme-hms-hhm16-blanc-noir-19-36x28-45-cm",
@@ -13082,7 +12957,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 408.65,
+        price: 411.78,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44507722788&a=3013769&m=65912",
@@ -13091,7 +12966,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 405.48,
+        price: 411.78,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F17-53-509-poignee-de-pompe-hms-pwl8325-noir-181x87x232-cm",
@@ -13100,7 +12975,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 406.65,
+        price: 411.78,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F17-53-509-poignee-de-pompe-hms-pwl8325-noir-181x87x232-cm",
@@ -13578,6 +13453,42 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     ],
   },
   {
+    id: "huck-red-de-futbol-huck-bleu",
+    brand: "Huck",
+    model: "Red de fútbol Huck - Bleu",
+    colour: "Bleu",
+    type: "redes",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 15.78,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47203200903&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fu%2Fhuck-f1109-bleu-6b23f1570cf01-1.webp&feedId=89032&k=99ad99d471bfe8b5f2d1930a47b78dabfc000e9a",
+        sizes: ["80x200 cm"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 15.91,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff1109-filet-football-huck-bleu-80x200-cm",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/huck-f1109-bleu-6b23f1570cf01-1.webp",
+        sizes: ["80x200 cm"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 17.02,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ff1109-filet-football-huck-bleu-80x200-cm",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/huck-f1109-bleu-6b23f1570cf01-1.webp",
+        sizes: ["80x200 cm"],
+      },
+    ],
+  },
+  {
     id: "huck-red-de-futbol-huck-safety-mini-verde",
     brand: "Huck",
     model: "Red de fútbol Huck Safety Mini - Verde",
@@ -13754,7 +13665,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 118.94,
+        price: 119.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F64004-barre-de-rotation-horizontale-double-hudora-fabian-pro-gris-tu",
@@ -13763,7 +13674,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 118.94,
+        price: 119.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F64004-barre-de-rotation-horizontale-double-hudora-fabian-pro-gris-tu",
@@ -13781,7 +13692,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 100.54,
+        price: 104.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44592082967&a=3013769&m=65912",
@@ -13790,7 +13701,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 99.3,
+        price: 103.65,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F64002-barre-de-rotation-horizontale-double-hudora-fabian-rouge-bleu-jaune-154x241x5-cm",
@@ -13799,7 +13710,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 99.3,
+        price: 103.65,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F64002-barre-de-rotation-horizontale-double-hudora-fabian-rouge-bleu-jaune-154x241x5-cm",
@@ -13817,7 +13728,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 79.95,
+        price: 79.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44592082970&a=3013769&m=65912",
@@ -13826,7 +13737,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 78.88,
+        price: 79.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F64003-barre-de-rotation-horizontale-hudora-fabian-pro-gris-tu",
@@ -13835,7 +13746,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 78.88,
+        price: 79.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F64003-barre-de-rotation-horizontale-hudora-fabian-pro-gris-tu",
@@ -13853,7 +13764,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 66.92,
+        price: 69.93,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44592082969&a=3013769&m=65912",
@@ -13862,7 +13773,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 65.97,
+        price: 68.88,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F64000-barre-de-rotation-horizontale-hudora-fabian-rouge-bleu-jaune-154x123x5-cm",
@@ -13871,7 +13782,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 65.97,
+        price: 68.88,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F64000-barre-de-rotation-horizontale-hudora-fabian-rouge-bleu-jaune-154x123x5-cm",
@@ -14309,22 +14220,13 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
   {
     id: "hydro-force-pompe-electrique-hydro-force-noir",
     brand: "Hydro-Force",
-    model: "Bomba eléctrica Hydro-Force - Negro",
-    colour: "Negro",
+    model: "Pompe électrique Hydro-Force - Noir",
+    colour: "Noir",
     type: "infladores",
     offers: [
       {
-        store: "SportIsGoodES",
-        price: 120.0,
-        shipping: 10.49,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877343875&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fy%2Fhydro-force_bw65315-21_noir-jaune_1.webp&feedId=119546&k=7c87eb08cce80834bc12da9a27bf5093a1da0aa8",
-        sizes: ["12 V"],
-      },
-      {
         store: "SportIsGoodFR",
-        price: 111.0,
+        price: 115.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fbw65315-21-pompe-electrique-hydro-force-noir-jaune-12-v",
@@ -14342,7 +14244,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.0,
+        price: 23.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529796692&a=3013769&m=65912",
@@ -14351,7 +14253,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 21.0,
+        price: 23.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46878205364&a=3013769&m=65906",
@@ -14360,7 +14262,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.0,
+        price: 29.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fv0103182-bande-de-resistance-avec-accessoires-et-guide-d-entrainement-innovagoods-rebainer-x5-multicouleur-tu",
@@ -14369,7 +14271,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.0,
+        price: 29.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fv0103182-bande-de-resistance-avec-accessoires-et-guide-d-entrainement-innovagoods-rebainer-x5-multicouleur-tu",
@@ -14387,7 +14289,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 19.0,
+        price: 18.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529796693&a=3013769&m=65912",
@@ -14396,7 +14298,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 19.0,
+        price: 18.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46878182577&a=3013769&m=65906",
@@ -14918,7 +14820,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 13.78,
+        price: 14.51,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44323044513&a=3013769&m=65912",
@@ -14927,7 +14829,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 13.33,
+        price: 13.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F102699-100-chasuble-joma-peto-r-night-noir",
@@ -14936,7 +14838,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 13.33,
+        price: 13.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F102699-100-chasuble-joma-peto-r-night-noir",
@@ -15014,6 +14916,42 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ff1416-adaptateur-de-piquets-kuebler-sport-yellow-o-25-mm",
         imageUrl: "https://cdn.blazimg.com/1800/product/k/u/kuebler-sport_f1416_yellow_1.webp",
         sizes: ["Ø 25 mm"],
+      },
+    ],
+  },
+  {
+    id: "kuebler-sport-aro-de-buceo-kuebler-sport-x3-rojo",
+    brand: "Kuebler Sport",
+    model: "Aro de buceo Kuebler Sport (x3) - Rojo",
+    colour: "Rojo",
+    type: "aros",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 56.87,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=42529856423&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fk%2Fu%2Fkuebler-sport_w7916_rouge_1.webp&feedId=89032&k=4748e598f8edad8fe05c4bb8d601f9364f43aac2",
+        sizes: ["75x75 cm"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 56.65,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fw7916-cerceau-de-plongee-kuebler-sport-x3-rouge-75x75-cm",
+        imageUrl: "https://cdn.blazimg.com/1800/product/k/u/kuebler-sport_w7916_rouge_1.webp",
+        sizes: ["75x75 cm"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 57.76,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fw7916-cerceau-de-plongee-kuebler-sport-x3-rouge-75x75-cm",
+        imageUrl: "https://cdn.blazimg.com/1800/product/k/u/kuebler-sport_w7916_rouge_1.webp",
+        sizes: ["75x75 cm"],
       },
     ],
   },
@@ -15121,6 +15059,24 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ff15100-23-cone-d-entrainement-kuebler-sport-bio-hurdle-orange-23x23-cm",
         imageUrl: "https://cdn.blazimg.com/1800/product/k/u/kuebler-sport-f15100-23-orange-1.webp",
+        sizes: ["23x23 cm"],
+      },
+    ],
+  },
+  {
+    id: "kuebler-sport-cone-d-entrainement-kuebler-sport-bio-hurdle-turquoise",
+    brand: "Kuebler Sport",
+    model: "Cône d'entraînement Kuebler Sport Bio Hurdle - Turquoise",
+    colour: "Turquoise",
+    type: "conos",
+    offers: [
+      {
+        store: "SportIsGoodFR",
+        price: 16.36,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ff15100-08-cone-d-entrainement-kuebler-sport-bio-hurdle-turquoise-23x23-cm",
+        imageUrl: "https://cdn.blazimg.com/1800/product/k/u/kuebler-sport-f15100-08-turquoise-1.webp",
         sizes: ["23x23 cm"],
       },
     ],
@@ -15750,6 +15706,42 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     ],
   },
   {
+    id: "kuebler-sport-disco-de-marcado-kuebler-sport-x50-multicolor",
+    brand: "Kuebler Sport",
+    model: "Disco de marcado Kuebler Sport (x50) - Multicolor",
+    colour: "Multicolor",
+    type: "marcadores",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 46.47,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47203192078&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fk%2Fu%2Fkuebler-sport_f1110_multicolore_1.webp&feedId=89032&k=6154784da5bc548ff0b9a373040acb3bc7457757",
+        sizes: ["6 cm"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 46.35,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ff1110-disque-de-marquage-kuebler-sport-x50-multicolore-6-cm",
+        imageUrl: "https://cdn.blazimg.com/1800/product/k/u/kuebler-sport_f1110_multicolore_1.webp",
+        sizes: ["6 cm"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 47.45,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ff1110-disque-de-marquage-kuebler-sport-x50-multicolore-6-cm",
+        imageUrl: "https://cdn.blazimg.com/1800/product/k/u/kuebler-sport_f1110_multicolore_1.webp",
+        sizes: ["6 cm"],
+      },
+    ],
+  },
+  {
     id: "kuebler-sport-doble-escalera-de-ritmo-kuebler-sport-amarillo",
     brand: "Kuebler Sport",
     model: "Doble escalera de ritmo Kuebler Sport - Amarillo",
@@ -15907,6 +15899,24 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ff1201-sifflet-en-metal-standard-kuebler-sport-silver-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/k/u/kuebler-sport_f1201_silver_1.webp",
+        sizes: ["TU"],
+      },
+    ],
+  },
+  {
+    id: "kuebler-sport-sifflet-kuebler-sport-noir",
+    brand: "Kuebler Sport",
+    model: "Sifflet Kuebler Sport - Noir",
+    colour: "Noir",
+    type: "silbatos",
+    offers: [
+      {
+        store: "SportIsGoodFR",
+        price: 9.22,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ff1211-sifflet-kuebler-sport-noir-tu",
+        imageUrl: "https://cdn.blazimg.com/1800/product/k/u/kuebler-sport_f1211_noir_1.webp",
         sizes: ["TU"],
       },
     ],
@@ -16406,7 +16416,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 408.74,
+        price: 426.4,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43318507452&a=3013769&m=65912",
@@ -16415,7 +16425,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 404.96,
+        price: 422.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftk091-materiel-d-entrainement-lynx-sport-young-talents-noir-tu",
@@ -16424,7 +16434,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 404.96,
+        price: 422.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftk091-materiel-d-entrainement-lynx-sport-young-talents-noir-tu",
@@ -16442,7 +16452,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 56.23,
+        price: 58.78,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529616099&a=3013769&m=65912",
@@ -16451,7 +16461,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 55.97,
+        price: 58.46,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn702ydu-filet-football-lynx-sport-jaune-noir-6x21-m-3-mm",
@@ -16460,7 +16470,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 57.14,
+        price: 59.68,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn702ydu-filet-football-lynx-sport-jaune-noir-6x21-m-3-mm",
@@ -16478,7 +16488,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.16,
+        price: 53.49,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46980338487&a=3013769&m=65912",
@@ -16487,7 +16497,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 50.94,
+        price: 53.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn722u-filet-football-lynx-sport-blanc-4x2-m",
@@ -16496,7 +16506,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 52.11,
+        price: 54.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn722u-filet-football-lynx-sport-blanc-4x2-m",
@@ -16514,7 +16524,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.16,
+        price: 53.49,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46980336243&a=3013769&m=65912",
@@ -16523,7 +16533,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 50.94,
+        price: 53.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn702bwu-filet-football-lynx-sport-net-blue-white-tu",
@@ -16532,7 +16542,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 52.11,
+        price: 54.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn702bwu-filet-football-lynx-sport-net-blue-white-tu",
@@ -16550,7 +16560,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.16,
+        price: 53.49,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46696882135&a=3013769&m=65912",
@@ -16559,7 +16569,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 50.33,
+        price: 52.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa056-reducteur-de-but-lynx-sport-noir-5-m",
@@ -16568,7 +16578,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 50.33,
+        price: 52.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa056-reducteur-de-but-lynx-sport-noir-5-m",
@@ -16667,7 +16677,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 153.01,
+        price: 159.65,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F962760-anneau-de-vitesse-plat-macron-60-cm-x24-rouge-tu",
@@ -16676,7 +16686,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 153.01,
+        price: 159.65,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F962760-anneau-de-vitesse-plat-macron-60-cm-x24-rouge-tu",
@@ -16694,7 +16704,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 188.52,
+        price: 196.68,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F962770-anneau-de-vitesse-plat-macron-70-cm-x24-vert-tu",
@@ -16703,7 +16713,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 188.52,
+        price: 196.68,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F962770-anneau-de-vitesse-plat-macron-70-cm-x24-vert-tu",
@@ -16721,7 +16731,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 32.56,
+        price: 34.05,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F800001610300-chasuble-macron-x5-blue",
@@ -16730,7 +16740,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 32.56,
+        price: 34.05,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F800001610300-chasuble-macron-x5-blue",
@@ -16748,7 +16758,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 32.56,
+        price: 34.05,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F800001611500-chasuble-macron-x5-neonyellow",
@@ -16757,7 +16767,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 32.56,
+        price: 34.05,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F800001611500-chasuble-macron-x5-neonyellow",
@@ -16775,7 +16785,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 32.56,
+        price: 34.05,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F800001611600-chasuble-macron-x5-neongreen",
@@ -16784,7 +16794,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 32.56,
+        price: 34.05,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F800001611600-chasuble-macron-x5-neongreen",
@@ -16937,7 +16947,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 53.67,
+        price: 56.06,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F962400-echelle-d-agilite-macron-jaune-noir-tu",
@@ -16946,7 +16956,7 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 54.84,
+        price: 57.28,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F962400-echelle-d-agilite-macron-jaune-noir-tu",
@@ -17504,6 +17514,9 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk4: TrainingProduct[] = [
   {
     id: "martes-banda-de-resistencia-martes-tensileband-multicolor",
     brand: "Martes",
@@ -17576,9 +17589,6 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk4: TrainingProduct[] = [
   {
     id: "martes-bandas-elasticas-martes-powerband-azul",
     brand: "Martes",
@@ -18618,7 +18628,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 40.32,
+        price: 42.19,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46905490010&a=3013769&m=65912",
@@ -18627,7 +18637,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 39.65,
+        price: 41.44,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fp2ea954009-lot-de-6-chasubles-mizuno-rb-vert-fluo-tu",
@@ -18636,7 +18646,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 39.65,
+        price: 41.44,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fp2ea954009-lot-de-6-chasubles-mizuno-rb-vert-fluo-tu",
@@ -18741,24 +18751,6 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     ],
   },
   {
-    id: "nike-chasuble-nike-dri-fit-park20-vert",
-    brand: "Nike",
-    model: "Chasuble Nike Dri-Fit Park20 - Vert",
-    colour: "Vert",
-    type: "petos",
-    offers: [
-      {
-        store: "FootStoreFR",
-        price: 14.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fdv7425-313-chasuble-nike-dri-fit-park20-vert-action-noir",
-        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_dv7425-313_a.webp",
-        sizes: ["S"],
-      },
-    ],
-  },
-  {
     id: "nike-lot-de-10-cones-nike-training-orange",
     brand: "Nike",
     model: "Lot de 10 cônes Nike Training - Orange",
@@ -18830,7 +18822,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 23.95,
+        price: 25.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fn1003036-073-pompe-a-ballon-nike-hyperspeed-intl-black-metallic-gold-metallic-gold-tu",
@@ -19262,7 +19254,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 28.23,
+        price: 29.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529522472&a=3013769&m=65912",
@@ -19271,7 +19263,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 28.2,
+        price: 29.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit9-bandes-elastique-onamaste-extra-light-rouge-tu",
@@ -19298,7 +19290,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 75.22,
+        price: 78.58,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529522473&a=3013769&m=65912",
@@ -19307,7 +19299,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 74.8,
+        price: 78.09,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit5-bandes-elastique-onamaste-extra-strong-bleu-tu",
@@ -19316,7 +19308,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 75.97,
+        price: 79.31,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffit5-bandes-elastique-onamaste-extra-strong-bleu-tu",
@@ -19334,7 +19326,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 28.23,
+        price: 29.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529522474&a=3013769&m=65912",
@@ -19343,7 +19335,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 28.2,
+        price: 29.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit8-bandes-elastique-onamaste-light-noir-tu",
@@ -19370,7 +19362,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.72,
+        price: 54.08,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529522471&a=3013769&m=65912",
@@ -19379,7 +19371,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 51.5,
+        price: 53.79,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit6-bandes-elastique-forte-onamaste-strong-vert-tu",
@@ -19388,7 +19380,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 52.66,
+        price: 55.01,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffit6-bandes-elastique-forte-onamaste-strong-vert-tu",
@@ -19406,7 +19398,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.92,
+        price: 34.48,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=39897579856&a=3013769&m=65912",
@@ -19415,7 +19407,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.25,
+        price: 32.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit64-elastique-de-resistance-avec-pedale-onamaste-violet-tu",
@@ -19424,7 +19416,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 31.25,
+        price: 32.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffit64-elastique-de-resistance-avec-pedale-onamaste-violet-tu",
@@ -19442,7 +19434,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.72,
+        price: 54.08,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529524573&a=3013769&m=65912",
@@ -19451,7 +19443,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 51.5,
+        price: 53.79,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit101-poitrine-expender-onamaste-bleu-tu",
@@ -19460,7 +19452,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 52.66,
+        price: 55.01,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffit101-poitrine-expender-onamaste-bleu-tu",
@@ -19478,7 +19470,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 43.89,
+        price: 45.91,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=39563688860&a=3013769&m=65912",
@@ -19487,7 +19479,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 43.73,
+        price: 45.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit7-bandes-elastique-moyenne-onamaste-medium-violet-tu",
@@ -19496,7 +19488,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 44.9,
+        price: 46.91,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffit7-bandes-elastique-moyenne-onamaste-medium-violet-tu",
@@ -19514,7 +19506,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 59.55,
+        price: 62.24,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529524558&a=3013769&m=65912",
@@ -19523,7 +19515,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 59.26,
+        price: 61.89,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit97-lot-de-3-bandes-elastiques-de-resistance-fessiers-onamaste-noir-tu",
@@ -19532,7 +19524,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 60.43,
+        price: 63.11,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffit97-lot-de-3-bandes-elastiques-de-resistance-fessiers-onamaste-noir-tu",
@@ -19550,7 +19542,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 43.89,
+        price: 45.91,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529524559&a=3013769&m=65912",
@@ -19559,7 +19551,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 43.73,
+        price: 45.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit69-lot-de-3-bandes-elastiques-onamaste-multi-tu",
@@ -19568,7 +19560,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 44.9,
+        price: 46.91,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffit69-lot-de-3-bandes-elastiques-onamaste-multi-tu",
@@ -19622,7 +19614,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 28.23,
+        price: 29.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529524560&a=3013769&m=65912",
@@ -19631,7 +19623,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 28.2,
+        price: 29.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit27-lot-de-4-bandes-elastiques-onamaste-multi-tu",
@@ -19658,7 +19650,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.92,
+        price: 34.48,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=39096332331&a=3013769&m=65912",
@@ -19667,30 +19659,30 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 32.86,
-        priceMax: 40.62,
+        price: 34.35,
+        priceMax: 42.45,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit81-lot-de-5-bandes-elastiques-onamaste-multi-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/o/n/onamaste_fit81_1.webp",
         sizes: ["TU"],
         sizePrices: [
-          { size: "TU", price: 40.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit21-lot-de-5-bandes-elastiques-onamaste-multicolor-tu" },
-          { size: "TU", price: 32.86, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit81-lot-de-5-bandes-elastiques-onamaste-multi-tu" },
+          { size: "TU", price: 42.45, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit21-lot-de-5-bandes-elastiques-onamaste-multicolor-tu" },
+          { size: "TU", price: 34.35, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit81-lot-de-5-bandes-elastiques-onamaste-multi-tu" },
         ],
       },
       {
         store: "SportIsGoodFR",
-        price: 34.02,
-        priceMax: 41.79,
+        price: 35.0,
+        priceMax: 43.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffit81-lot-de-5-bandes-elastiques-onamaste-multi-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/o/n/onamaste_fit81_1.webp",
         sizes: ["TU"],
         sizePrices: [
-          { size: "TU", price: 41.79, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffit21-lot-de-5-bandes-elastiques-onamaste-multicolor-tu" },
-          { size: "TU", price: 34.02, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffit81-lot-de-5-bandes-elastiques-onamaste-multi-tu" },
+          { size: "TU", price: 43.67, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffit21-lot-de-5-bandes-elastiques-onamaste-multicolor-tu" },
+          { size: "TU", price: 35.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffit81-lot-de-5-bandes-elastiques-onamaste-multi-tu" },
         ],
       },
     ],
@@ -19704,7 +19696,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 40.76,
+        price: 42.64,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40972212889&a=3013769&m=65912",
@@ -19722,7 +19714,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.92,
+        price: 34.48,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923995928&a=3013769&m=65912",
@@ -19731,7 +19723,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.25,
+        price: 32.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit102-elastique-de-resistance-onamaste-rose-tu",
@@ -19740,7 +19732,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 31.25,
+        price: 32.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffit102-elastique-de-resistance-onamaste-rose-tu",
@@ -19758,7 +19750,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 59.55,
+        price: 62.24,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529524482&a=3013769&m=65912",
@@ -19767,7 +19759,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 59.26,
+        price: 61.89,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit124-echelle-de-rythme-agilitee-onamaste-jaune-tu",
@@ -19776,7 +19768,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 60.43,
+        price: 63.11,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffit124-echelle-de-rythme-agilitee-onamaste-jaune-tu",
@@ -19794,7 +19786,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 36.06,
+        price: 37.74,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41177186404&a=3013769&m=65912",
@@ -19803,7 +19795,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 35.96,
+        price: 37.59,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffit37-echelle-de-rythme-vitesse-onamaste-jaune-tu",
@@ -19812,7 +19804,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 37.13,
+        price: 38.81,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffit37-echelle-de-rythme-vitesse-onamaste-jaune-tu",
@@ -20046,7 +20038,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 18.26,
+        price: 19.18,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46945245846&a=3013769&m=65912",
@@ -20055,7 +20047,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 17.28,
+        price: 18.1,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2000197329-tableau-tactique-magnetique-oneteam-tb02-green-38x23-cm",
@@ -20064,7 +20056,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 17.28,
+        price: 18.1,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F2000197329-tableau-tactique-magnetique-oneteam-tb02-green-38x23-cm",
@@ -20154,7 +20146,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 17.46,
+        price: 18.35,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46669757716&a=3013769&m=65912",
@@ -20163,7 +20155,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 15.91,
+        price: 16.68,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100-sup2-elastique-de-resistance-en-caoutchouc-phoenix-noir-m",
@@ -20172,7 +20164,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 15.91,
+        price: 16.68,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100-sup2-elastique-de-resistance-en-caoutchouc-phoenix-noir-m",
@@ -20226,7 +20218,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.88,
+        price: 21.91,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46669757717&a=3013769&m=65912",
@@ -20235,7 +20227,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.3,
+        price: 20.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100-sup3-elastique-de-resistance-en-caoutchouc-phoenix-violet-l",
@@ -20244,7 +20236,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 19.3,
+        price: 20.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100-sup3-elastique-de-resistance-en-caoutchouc-phoenix-violet-l",
@@ -20262,7 +20254,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 23.75,
+        price: 24.9,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46669757665&a=3013769&m=65912",
@@ -20271,7 +20263,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.75,
+        price: 24.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100-agl2-echelle-de-rythme-grille-d-agilite-alveolees-phoenix-x6-jaune-tu",
@@ -20280,7 +20272,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 24.92,
+        price: 24.95,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100-agl2-echelle-de-rythme-grille-d-agilite-alveolees-phoenix-x6-jaune-tu",
@@ -20646,7 +20638,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 26.46,
+        price: 27.68,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta358c-accessoire-de-marquage-powershot-jaune",
@@ -20664,7 +20656,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 32.49,
+        price: 33.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta038-arceaux-de-precision-powershot-x4-jaune-noir-tu",
@@ -20682,7 +20674,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 43.55,
+        price: 45.56,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47021852378&a=3013769&m=65912",
@@ -20691,7 +20683,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 41.79,
+        price: 43.66,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta046-harnais-de-resistance-double-powershot-noir-tu",
@@ -20700,7 +20692,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 41.79,
+        price: 43.66,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta046-harnais-de-resistance-double-powershot-noir-tu",
@@ -20718,7 +20710,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 47.36,
+        price: 49.53,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41895784524&a=3013769&m=65912",
@@ -20727,7 +20719,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 46.56,
+        price: 48.64,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta041-base-pour-mannequin-d-entrainement-powershot-noir-blanc-12-kg",
@@ -20736,7 +20728,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 46.56,
+        price: 48.64,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta041-base-pour-mannequin-d-entrainement-powershot-noir-blanc-12-kg",
@@ -20772,7 +20764,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.95,
+        price: 37.63,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=39216627541&a=3013769&m=65912",
@@ -20781,7 +20773,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 34.82,
+        price: 36.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta282-pochette-tactique-all-weather-powershot-multicolore-tu",
@@ -20790,7 +20782,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 34.82,
+        price: 36.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta282-pochette-tactique-all-weather-powershot-multicolore-tu",
@@ -21160,7 +21152,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 35.51,
+        price: 37.12,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta0282-cones-de-delimitation-powershot-x100-multi-couleur-tu",
@@ -21178,7 +21170,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 28.84,
+        price: 30.22,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47110915782&a=3013769&m=65912",
@@ -21187,7 +21179,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 28.81,
+        price: 30.13,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta037-cones-d-agilite-avec-barres-powershot-x4-noir-jaune-tu",
@@ -21196,7 +21188,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 29.98,
+        price: 31.35,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta037-cones-d-agilite-avec-barres-powershot-x4-noir-jaune-tu",
@@ -21313,7 +21305,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 29.47,
+        price: 30.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta139b-disques-de-marquage-powershot-x24-bleu-tu",
@@ -21331,7 +21323,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 27.24,
+        price: 28.49,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta139-disques-de-marquage-powershot-x24-multicolore-tu",
@@ -21349,7 +21341,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 22.26,
+        price: 23.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta001r-echelle-d-agilite-souple-4metres-powershot-jaune-noir-tu",
@@ -21367,7 +21359,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 66.38,
+        price: 69.36,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46584814372&a=3013769&m=65912",
@@ -21376,7 +21368,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 64.42,
+        price: 67.27,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa060-elastique-d-entrainement-gardien-powershot-noir-tu",
@@ -21385,7 +21377,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 64.42,
+        price: 67.27,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa060-elastique-d-entrainement-gardien-powershot-noir-tu",
@@ -21430,7 +21422,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.07,
+        price: 22.11,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923791824&a=3013769&m=65912",
@@ -21439,7 +21431,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 21.1,
+        price: 22.09,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta001-echelle-d-agilite-4metres-powershot-jaune-noir-tu",
@@ -21448,7 +21440,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 22.26,
+        price: 23.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta001-echelle-d-agilite-4metres-powershot-jaune-noir-tu",
@@ -21466,7 +21458,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 37.47,
+        price: 39.21,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45983282175&a=3013769&m=65912",
@@ -21475,7 +21467,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 37.36,
+        price: 39.05,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta215-echelle-d-agilite-octogonale-powershot-jaune-fluo-tu",
@@ -21484,7 +21476,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 38.53,
+        price: 40.27,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta215-echelle-d-agilite-octogonale-powershot-jaune-fluo-tu",
@@ -21502,7 +21494,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 40.0,
+        price: 41.86,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923791826&a=3013769&m=65912",
@@ -21511,7 +21503,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 39.88,
+        price: 41.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta003-echelles-d-agilite-foot-combinables-powershot-multicolore-tu",
@@ -21520,7 +21512,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 41.04,
+        price: 42.89,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta003-echelles-d-agilite-foot-combinables-powershot-multicolore-tu",
@@ -21538,7 +21530,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.56,
+        price: 34.1,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45577421417&a=3013769&m=65912",
@@ -21547,7 +21539,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 32.5,
+        price: 33.98,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta002-echelle-d-agilite-8m-powershot-rouge-noir-tu",
@@ -21556,7 +21548,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 33.67,
+        price: 35.2,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta002-echelle-d-agilite-8m-powershot-rouge-noir-tu",
@@ -21574,7 +21566,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 81.59,
+        price: 85.23,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923906614&a=3013769&m=65912",
@@ -21637,7 +21629,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 81.59,
+        price: 85.23,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40012877271&a=3013769&m=65912",
@@ -21646,7 +21638,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 81.12,
+        price: 84.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffnb1111u-filet-de-foot-de-stades-powershot-4mm-blanc-noir-tu",
@@ -21655,7 +21647,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 82.29,
+        price: 85.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffnb1111u-filet-de-foot-de-stades-powershot-4mm-blanc-noir-tu",
@@ -21673,7 +21665,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 81.59,
+        price: 85.23,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40012877270&a=3013769&m=65912",
@@ -21682,7 +21674,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 81.12,
+        price: 84.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffnb1110u-filet-de-foot-de-stades-powershot-4mm-noir-rouge-tu",
@@ -21691,7 +21683,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 82.29,
+        price: 85.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffnb1110u-filet-de-foot-de-stades-powershot-4mm-noir-rouge-tu",
@@ -21709,7 +21701,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 81.59,
+        price: 85.23,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46945332288&a=3013769&m=65912",
@@ -21718,7 +21710,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 81.12,
+        price: 84.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffnb1108u-filet-football-de-stades-powershot-blanc-vert-4-mm",
@@ -21727,7 +21719,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 82.29,
+        price: 85.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffnb1108u-filet-football-de-stades-powershot-blanc-vert-4-mm",
@@ -21745,7 +21737,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 81.59,
+        price: 85.23,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46980334483&a=3013769&m=65912",
@@ -21754,7 +21746,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 81.12,
+        price: 84.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffnb1102u-filet-football-de-stades-powershot-blanc-4-mm",
@@ -21763,7 +21755,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 82.29,
+        price: 85.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffnb1102u-filet-football-de-stades-powershot-blanc-4-mm",
@@ -21781,7 +21773,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 81.59,
+        price: 85.23,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46183234513&a=3013769&m=65912",
@@ -21790,7 +21782,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 81.12,
+        price: 84.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffnb1109u-filet-football-de-stades-powershot-noir-jaune-4-mm",
@@ -21799,7 +21791,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 82.29,
+        price: 85.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffnb1109u-filet-football-de-stades-powershot-noir-jaune-4-mm",
@@ -21817,7 +21809,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 120.02,
+        price: 125.25,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa135-filet-de-rebond-pliable-powershot-quickfire-noir-blanc-tu",
@@ -21835,7 +21827,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 118.85,
+        price: 124.03,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta164-filet-de-rebond-powershot-multi-player-tchouckball-double-face-bleu-blanc-tu",
@@ -21844,7 +21836,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 120.02,
+        price: 125.25,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta164-filet-de-rebond-powershot-multi-player-tchouckball-double-face-bleu-blanc-tu",
@@ -21862,7 +21854,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 59.66,
+        price: 62.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta218-filet-de-rebond-powershot-noir-jaune-tu",
@@ -21966,7 +21958,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 19.04,
+        price: 19.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38937591947&a=3013769&m=65912",
@@ -21975,7 +21967,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.09,
+        price: 19.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta036-cones-souples-38-cm-powershot-x4-orange-tu",
@@ -22002,7 +21994,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 39.33,
+        price: 41.15,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40249034999&a=3013769&m=65912",
@@ -22011,7 +22003,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 39.21,
+        price: 40.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta131-haies-ajustables-powershot-x5-jaune-30-cm",
@@ -22020,7 +22012,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 40.37,
+        price: 42.19,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta131-haies-ajustables-powershot-x5-jaune-30-cm",
@@ -22038,7 +22030,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.38,
+        price: 25.57,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38018918304&a=3013769&m=65912",
@@ -22047,7 +22039,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.38,
+        price: 25.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta018-haies-d-entrainement-foot-30cm-powershot-x5-multicolore-tu",
@@ -22056,7 +22048,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 25.55,
+        price: 26.73,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta018-haies-d-entrainement-foot-30cm-powershot-x5-multicolore-tu",
@@ -22074,7 +22066,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 23.03,
+        price: 24.16,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38840207521&a=3013769&m=65912",
@@ -22083,7 +22075,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.04,
+        price: 24.12,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta017-haies-d-entrainement-foot-23cm-powershot-x5-multicolore-tu",
@@ -22092,7 +22084,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 24.21,
+        price: 25.33,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta017-haies-d-entrainement-foot-23cm-powershot-x5-multicolore-tu",
@@ -22110,7 +22102,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.5,
+        price: 34.03,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43945397743&a=3013769&m=65912",
@@ -22119,7 +22111,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 32.43,
+        price: 33.91,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta019-haies-d-entrainement-foot-45cm-powershot-x5-multicolore-tu",
@@ -22128,7 +22120,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 33.6,
+        price: 35.13,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta019-haies-d-entrainement-foot-45cm-powershot-x5-multicolore-tu",
@@ -22146,7 +22138,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 44.4,
+        price: 46.44,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40714952446&a=3013769&m=65912",
@@ -22155,7 +22147,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 44.24,
+        price: 46.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta020-haies-d-agilite-pliables-powershot-x6-jaune-noir-tu",
@@ -22164,7 +22156,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 45.4,
+        price: 47.44,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta020-haies-d-agilite-pliables-powershot-x6-jaune-noir-tu",
@@ -22182,7 +22174,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 193.69,
+        price: 202.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftk002-kit-d-entrainement-pro-powershot-multicolore-tu",
@@ -22201,7 +22193,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       {
         store: "FootStoreES",
         price: 43.53,
-        priceMax: 46.09,
+        priceMax: 48.2,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40109625404&a=3013769&m=65912",
@@ -22220,35 +22212,35 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       {
         store: "FootStoreFR",
         price: 43.42,
-        priceMax: 45.91,
+        priceMax: 47.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa024b-kit-de-25-implants-pitchmarker-powershot-bleu-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/f/a/fa024b_1-0.webp",
         sizes: ["TU"],
         sizePrices: [
-          { size: "TU", price: 45.91, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa024o-kit-de-25-implants-pitchmarker-powershot-orange-tu" },
+          { size: "TU", price: 47.97, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa024o-kit-de-25-implants-pitchmarker-powershot-orange-tu" },
           { size: "TU", price: 43.42, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa024b-kit-de-25-implants-pitchmarker-powershot-bleu-tu" },
-          { size: "TU", price: 45.91, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa024r-kit-de-25-implants-pitchmarker-powershot-rouge-tu" },
-          { size: "TU", price: 45.91, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa024w-kit-de-25-implants-pitchmarker-powershot-blanc-tu" },
-          { size: "TU", price: 45.91, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa024y-kit-de-25-implants-pitchmarker-powershot-jaune-tu" },
+          { size: "TU", price: 47.97, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa024r-kit-de-25-implants-pitchmarker-powershot-rouge-tu" },
+          { size: "TU", price: 47.97, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa024w-kit-de-25-implants-pitchmarker-powershot-blanc-tu" },
+          { size: "TU", price: 47.97, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa024y-kit-de-25-implants-pitchmarker-powershot-jaune-tu" },
         ],
       },
       {
         store: "SportIsGoodFR",
         price: 44.53,
-        priceMax: 47.08,
+        priceMax: 49.18,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa024b-kit-de-25-implants-pitchmarker-powershot-bleu-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/f/a/fa024b_1-0.webp",
         sizes: ["TU"],
         sizePrices: [
-          { size: "TU", price: 47.08, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa024o-kit-de-25-implants-pitchmarker-powershot-orange-tu" },
+          { size: "TU", price: 49.18, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa024o-kit-de-25-implants-pitchmarker-powershot-orange-tu" },
           { size: "TU", price: 44.53, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa024b-kit-de-25-implants-pitchmarker-powershot-bleu-tu" },
-          { size: "TU", price: 47.08, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa024r-kit-de-25-implants-pitchmarker-powershot-rouge-tu" },
-          { size: "TU", price: 47.08, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa024w-kit-de-25-implants-pitchmarker-powershot-blanc-tu" },
-          { size: "TU", price: 47.08, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa024y-kit-de-25-implants-pitchmarker-powershot-jaune-tu" },
+          { size: "TU", price: 49.18, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa024r-kit-de-25-implants-pitchmarker-powershot-rouge-tu" },
+          { size: "TU", price: 49.18, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa024w-kit-de-25-implants-pitchmarker-powershot-blanc-tu" },
+          { size: "TU", price: 49.18, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa024y-kit-de-25-implants-pitchmarker-powershot-jaune-tu" },
         ],
       },
     ],
@@ -22262,7 +22254,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 159.0,
+        price: 148.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923802469&a=3013769&m=65912",
@@ -22271,7 +22263,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 159.0,
+        price: 148.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46878158143&a=3013769&m=65906",
@@ -22280,7 +22272,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 147.0,
+        price: 146.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fad503-kit-d-entrainement-de-foot-powershot-multi-couleur-tu",
@@ -22289,7 +22281,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 147.0,
+        price: 146.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fad503-kit-d-entrainement-de-foot-powershot-multi-couleur-tu",
@@ -22307,7 +22299,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 89.2,
+        price: 93.16,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923791829&a=3013769&m=65912",
@@ -22325,7 +22317,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 499.69,
+        price: 521.2,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftk063-kit-materiel-d-entrainement-equipe-avec-ballon-powershot-powercart-multicolore-tu",
@@ -22343,7 +22335,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.56,
+        price: 34.1,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41576606069&a=3013769&m=65912",
@@ -22352,7 +22344,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.96,
+        price: 33.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta938-kit-de-11-chasubles-numerotes-de-1-a-11-powershot-jaune-tu",
@@ -22361,7 +22353,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 31.96,
+        price: 33.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta938-kit-de-11-chasubles-numerotes-de-1-a-11-powershot-jaune-tu",
@@ -22379,7 +22371,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.56,
+        price: 34.1,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42270679927&a=3013769&m=65912",
@@ -22388,7 +22380,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.96,
+        price: 33.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta939-kit-de-11-chasubles-numerotes-de-1-a-11-powershot-bleu-tu",
@@ -22397,7 +22389,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 31.96,
+        price: 33.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta939-kit-de-11-chasubles-numerotes-de-1-a-11-powershot-bleu-tu",
@@ -22415,7 +22407,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.56,
+        price: 34.1,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42270679926&a=3013769&m=65912",
@@ -22424,7 +22416,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.96,
+        price: 33.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta937-kit-de-11-chasubles-numerotes-de-1-a-11-powershot-rouge-tu",
@@ -22433,7 +22425,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 31.96,
+        price: 33.41,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta937-kit-de-11-chasubles-numerotes-de-1-a-11-powershot-rouge-tu",
@@ -22451,7 +22443,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.13,
+        price: 26.34,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46995150870&a=3013769&m=65912",
@@ -22460,7 +22452,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 25.12,
+        price: 26.28,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta009-cerceaux-de-coordination-plats-powershot-x12-multicolore-tu",
@@ -22469,7 +22461,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.29,
+        price: 27.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta009-cerceaux-de-coordination-plats-powershot-x12-multicolore-tu",
@@ -22487,7 +22479,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 119.63,
+        price: 124.9,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46309370948&a=3013769&m=65912",
@@ -22496,7 +22488,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 118.31,
+        price: 123.46,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta355-chasubles-powershot-x12-bleu-vert-tu",
@@ -22505,7 +22497,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 118.31,
+        price: 123.46,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta355-chasubles-powershot-x12-bleu-vert-tu",
@@ -22595,7 +22587,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 512.72,
+        price: 534.83,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43318507447&a=3013769&m=65912",
@@ -22604,30 +22596,30 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 508.08,
-        priceMax: 583.53,
+        price: 529.94,
+        priceMax: 608.62,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftk080-materiel-d-entrainement-defenseur-avec-ballons-powershot-noir-jaune-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/p/o/powershot-tk080-noir-jaune-1.webp",
         sizes: ["TU"],
         sizePrices: [
-          { size: "TU", price: 508.08, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftk080-materiel-d-entrainement-defenseur-avec-ballons-powershot-noir-jaune-tu" },
-          { size: "TU", price: 583.53, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftk081-materiel-d-entrainement-defenseur-avec-ballons-powershot-noir-jaune-vert-tu" },
+          { size: "TU", price: 529.94, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftk080-materiel-d-entrainement-defenseur-avec-ballons-powershot-noir-jaune-tu" },
+          { size: "TU", price: 608.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftk081-materiel-d-entrainement-defenseur-avec-ballons-powershot-noir-jaune-vert-tu" },
         ],
       },
       {
         store: "SportIsGoodFR",
-        price: 508.08,
-        priceMax: 583.53,
+        price: 529.94,
+        priceMax: 608.62,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftk080-materiel-d-entrainement-defenseur-avec-ballons-powershot-noir-jaune-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/p/o/powershot-tk080-noir-jaune-1.webp",
         sizes: ["TU"],
         sizePrices: [
-          { size: "TU", price: 508.08, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftk080-materiel-d-entrainement-defenseur-avec-ballons-powershot-noir-jaune-tu" },
-          { size: "TU", price: 583.53, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftk081-materiel-d-entrainement-defenseur-avec-ballons-powershot-noir-jaune-vert-tu" },
+          { size: "TU", price: 529.94, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftk080-materiel-d-entrainement-defenseur-avec-ballons-powershot-noir-jaune-tu" },
+          { size: "TU", price: 608.62, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftk081-materiel-d-entrainement-defenseur-avec-ballons-powershot-noir-jaune-vert-tu" },
         ],
       },
     ],
@@ -22641,7 +22633,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 588.8,
+        price: 614.17,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43318507448&a=3013769&m=65912",
@@ -22659,7 +22651,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 233.76,
+        price: 243.91,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43318507446&a=3013769&m=65912",
@@ -22668,7 +22660,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 231.42,
+        price: 241.42,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftk084-materiel-d-entrainement-attaquant-finition-powershot-noir-tu",
@@ -22677,7 +22669,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 231.42,
+        price: 241.42,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftk084-materiel-d-entrainement-attaquant-finition-powershot-noir-tu",
@@ -22695,7 +22687,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 309.84,
+        price: 323.25,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43318507445&a=3013769&m=65912",
@@ -22704,7 +22696,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 306.87,
+        price: 320.11,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftk085-materiel-d-entrainement-attaquant-finition-avec-ballons-powershot-multicolore-tu",
@@ -22713,7 +22705,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 306.87,
+        price: 320.11,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftk085-materiel-d-entrainement-attaquant-finition-avec-ballons-powershot-multicolore-tu",
@@ -22731,7 +22723,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 428.18,
+        price: 446.67,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43318507454&a=3013769&m=65912",
@@ -22740,7 +22732,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 424.24,
+        price: 442.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftk082-materiel-d-entrainement-milieu-de-terrain-avec-ballons-powershot-noir-jaune-vert-tu",
@@ -22749,7 +22741,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 424.24,
+        price: 442.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftk082-materiel-d-entrainement-milieu-de-terrain-avec-ballons-powershot-noir-jaune-vert-tu",
@@ -22767,7 +22759,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 504.27,
+        price: 526.02,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43318507453&a=3013769&m=65912",
@@ -22776,7 +22768,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 499.69,
+        price: 521.2,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftk083-materiel-d-entrainement-milieu-de-terrain-plus-ballons-powershot-noir-jaune-vert-tu",
@@ -22785,7 +22777,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 499.69,
+        price: 521.2,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftk083-materiel-d-entrainement-milieu-de-terrain-plus-ballons-powershot-noir-jaune-vert-tu",
@@ -22803,7 +22795,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 119.6,
+        price: 124.87,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43318507455&a=3013769&m=65912",
@@ -22812,7 +22804,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 118.21,
+        price: 123.36,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa110-materiel-d-entrainement-planche-a-rebond-powershot-noir-1-mx40-cm",
@@ -22821,7 +22813,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 118.21,
+        price: 123.36,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa110-materiel-d-entrainement-planche-a-rebond-powershot-noir-1-mx40-cm",
@@ -22839,7 +22831,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 16.17,
+        price: 16.95,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta032-mini-balises-de-delimitation-powershot-x50-multicolore-tu",
@@ -22893,7 +22885,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 22.42,
+        price: 23.52,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45983282268&a=3013769&m=65912",
@@ -22902,7 +22894,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 21.83,
+        price: 22.85,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta160bwu-soccer-wall-powershot-bleu-blanc-tu",
@@ -22911,7 +22903,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 21.83,
+        price: 22.85,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta160bwu-soccer-wall-powershot-bleu-blanc-tu",
@@ -22929,7 +22921,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 127.24,
+        price: 132.84,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41065406849&a=3013769&m=65912",
@@ -22938,7 +22930,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 126.4,
+        price: 131.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa139-mur-de-tir-auto-leste-powershot-6-x-2-1-m-noir-rouge-6x2-1-m",
@@ -22947,7 +22939,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 127.56,
+        price: 133.12,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa139-mur-de-tir-auto-leste-powershot-6-x-2-1-m-noir-rouge-6x2-1-m",
@@ -22965,7 +22957,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 100.61,
+        price: 105.07,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529344332&a=3013769&m=65912",
@@ -22974,7 +22966,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 99.38,
+        price: 103.72,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa0011a-mur-de-tir-auto-leste-powershot-rouge-noir-3-6x1-8-m",
@@ -22983,7 +22975,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 99.38,
+        price: 103.72,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa0011a-mur-de-tir-auto-leste-powershot-rouge-noir-3-6x1-8-m",
@@ -23001,7 +22993,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 210.93,
+        price: 220.11,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41590073978&a=3013769&m=65912",
@@ -23010,7 +23002,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 209.39,
+        price: 218.45,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa0071-mur-de-tir-powershot-7-32-x-2-44-m-bleu-rouge-7-32x2-44-m",
@@ -23019,7 +23011,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 210.56,
+        price: 219.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa0071-mur-de-tir-powershot-7-32-x-2-44-m-bleu-rouge-7-32x2-44-m",
@@ -23037,7 +23029,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 29.86,
+        price: 31.28,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46945381930&a=3013769&m=65912",
@@ -23046,7 +23038,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.82,
+        price: 31.18,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa143-tableaux-tactique-terrain-complet-powershot-x20-gris-tu",
@@ -23055,7 +23047,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 30.98,
+        price: 32.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa143-tableaux-tactique-terrain-complet-powershot-x20-gris-tu",
@@ -23073,7 +23065,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.42,
+        price: 28.74,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529542481&a=3013769&m=65912",
@@ -23082,7 +23074,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.37,
+        price: 27.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa144-tableaux-tactique-3-demi-terrains-powershot-x20-gris-tu",
@@ -23091,7 +23083,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.37,
+        price: 27.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa144-tableaux-tactique-3-demi-terrains-powershot-x20-gris-tu",
@@ -23109,7 +23101,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 21.59,
+        price: 22.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta140w-petits-disques-de-marquage-powershot-x24-blanc-tu",
@@ -23118,6 +23110,9 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk5: TrainingProduct[] = [
   {
     id: "powershot-petits-disques-de-marquage-powershot-x24-bleu",
     brand: "Powershot",
@@ -23127,7 +23122,7 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 21.59,
+        price: 22.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta140b-petits-disques-de-marquage-powershot-x24-bleu-tu",
@@ -23136,9 +23131,6 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk5: TrainingProduct[] = [
   {
     id: "powershot-petits-disques-de-marquage-powershot-x24-jaune",
     brand: "Powershot",
@@ -23148,7 +23140,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 21.59,
+        price: 22.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta140y-petits-disques-de-marquage-powershot-x24-jaune-tu",
@@ -23166,7 +23158,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 21.59,
+        price: 22.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta140p-petits-disques-de-marquage-powershot-x24-rose-tu",
@@ -23454,7 +23446,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 119.63,
+        price: 124.9,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42528984321&a=3013769&m=65912",
@@ -23463,7 +23455,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 117.78,
+        price: 122.92,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa022r-peinture-de-tracage-de-terrain-powershot-rouge-tu",
@@ -23472,7 +23464,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 117.78,
+        price: 122.92,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa022r-peinture-de-tracage-de-terrain-powershot-rouge-tu",
@@ -23490,7 +23482,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 43.55,
+        price: 45.56,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923791890&a=3013769&m=65912",
@@ -23499,7 +23491,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 42.36,
+        price: 44.26,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa007-tableau-magnetique-et-effacable-60-x-45-cm-powershot-blanc-tu",
@@ -23508,7 +23500,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 42.36,
+        price: 44.26,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa007-tableau-magnetique-et-effacable-60-x-45-cm-powershot-blanc-tu",
@@ -23589,7 +23581,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 21.19,
+        price: 22.18,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta129-pompe-a-air-verticale-powershot-noir-tu",
@@ -23607,7 +23599,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 343.65,
+        price: 358.52,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43318507458&a=3013769&m=65912",
@@ -23616,7 +23608,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 340.41,
+        price: 355.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftk073-powercart-equipe-plus-kit-premium-powershot-noir-tu",
@@ -23625,7 +23617,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 340.41,
+        price: 355.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftk073-powercart-equipe-plus-kit-premium-powershot-noir-tu",
@@ -23643,7 +23635,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 29.18,
+        price: 30.57,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40550399516&a=3013769&m=65912",
@@ -23652,7 +23644,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.15,
+        price: 30.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffgm13n-filet-pour-mini-but-en-aluminiuim-powershot-1-20m-x-0-80m-blanc-1-20-m-x-0-80-m",
@@ -23661,7 +23653,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 30.31,
+        price: 31.7,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffgm13n-filet-pour-mini-but-en-aluminiuim-powershot-1-20m-x-0-80m-blanc-1-20-m-x-0-80-m",
@@ -23679,7 +23671,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 73.99,
+        price: 77.3,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923930546&a=3013769&m=65912",
@@ -23688,7 +23680,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 73.58,
+        price: 76.82,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn1105u-filet-football-club-powershot-blanc-7-32-x-2-44-x-0-8-x-1-5-m-3-mm",
@@ -23697,7 +23689,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 74.75,
+        price: 78.04,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn1105u-filet-football-club-powershot-blanc-7-32-x-2-44-x-0-8-x-1-5-m-3-mm",
@@ -23715,7 +23707,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 43.55,
+        price: 45.56,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38127514987&a=3013769&m=65912",
@@ -23724,7 +23716,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 43.4,
+        price: 45.34,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn1101u-filet-de-foot-7-32-x-2-44-x-0-8-x-1-5-2mm-powershot-blanc-tu",
@@ -23733,7 +23725,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 44.56,
+        price: 46.56,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn1101u-filet-de-foot-7-32-x-2-44-x-0-8-x-1-5-2mm-powershot-blanc-tu",
@@ -23751,7 +23743,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 66.38,
+        price: 69.36,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923906617&a=3013769&m=65912",
@@ -23760,7 +23752,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 66.03,
+        price: 68.95,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn1104u-filet-de-foot-match-7-32-x-2-44-x-0-8-x-2-m-3mm-powershot-blanc-tu",
@@ -23769,7 +23761,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 67.2,
+        price: 70.17,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn1104u-filet-de-foot-match-7-32-x-2-44-x-0-8-x-2-m-3mm-powershot-blanc-tu",
@@ -23787,7 +23779,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.16,
+        price: 53.49,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38127514985&a=3013769&m=65912",
@@ -23796,7 +23788,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 50.94,
+        price: 53.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn1102u-filet-de-foot-7-32-x-2-44-x-0-8-x-2m-2mm-powershot-blanc-tu",
@@ -23805,7 +23797,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 52.11,
+        price: 54.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn1102u-filet-de-foot-7-32-x-2-44-x-0-8-x-2m-2mm-powershot-blanc-tu",
@@ -23823,7 +23815,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 77.79,
+        price: 81.26,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923906610&a=3013769&m=65912",
@@ -23832,7 +23824,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 77.35,
+        price: 80.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn1108u-filet-de-foot-de-7-32x2-44x0-8x2m-powershot-blanc-rouge-tu",
@@ -23841,7 +23833,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 78.52,
+        price: 81.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn1108u-filet-de-foot-de-7-32x2-44x0-8x2m-powershot-blanc-rouge-tu",
@@ -23859,7 +23851,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 77.79,
+        price: 81.26,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46980334479&a=3013769&m=65912",
@@ -23868,7 +23860,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 77.35,
+        price: 80.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn1107u-filet-de-foot-clubs-7-32-x-2-44-x-0-8-x-2m-4mm-powershot-blanc-tu",
@@ -23877,7 +23869,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 78.52,
+        price: 81.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn1107u-filet-de-foot-clubs-7-32-x-2-44-x-0-8-x-2m-4mm-powershot-blanc-tu",
@@ -23895,7 +23887,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 81.59,
+        price: 85.23,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38489205465&a=3013769&m=65912",
@@ -23904,7 +23896,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 81.12,
+        price: 84.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffnb1106u-filet-de-foot-de-stades-4mm-powershot-blanc-rouge-tu",
@@ -23913,7 +23905,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 82.29,
+        price: 85.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffnb1106u-filet-de-foot-de-stades-4mm-powershot-blanc-rouge-tu",
@@ -23931,7 +23923,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 81.59,
+        price: 85.23,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529229042&a=3013769&m=65912",
@@ -23940,7 +23932,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 81.12,
+        price: 84.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffnb1104u-filet-de-foot-de-stades-4mm-powershot-noir-tu",
@@ -23949,7 +23941,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 82.29,
+        price: 85.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffnb1104u-filet-de-foot-de-stades-4mm-powershot-noir-tu",
@@ -23967,7 +23959,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 89.2,
+        price: 93.16,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923906618&a=3013769&m=65912",
@@ -23976,7 +23968,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 88.67,
+        price: 92.56,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffnb1122u-filet-de-foot-stade-bicolore-maille-hexagonale-powershot-4mm-blanc-rouge-tu",
@@ -23985,7 +23977,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 89.84,
+        price: 93.77,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffnb1122u-filet-de-foot-stade-bicolore-maille-hexagonale-powershot-4mm-blanc-rouge-tu",
@@ -24003,7 +23995,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 62.57,
+        price: 65.4,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923930552&a=3013769&m=65912",
@@ -24012,7 +24004,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 62.26,
+        price: 65.02,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn1103u-filet-football-match-powershot-blanc-7-32-x-2-44-x-0-8-x-1-5-m-3-mm",
@@ -24021,7 +24013,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 63.43,
+        price: 66.23,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn1103u-filet-football-match-powershot-blanc-7-32-x-2-44-x-0-8-x-1-5-m-3-mm",
@@ -24039,7 +24031,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.95,
+        price: 37.63,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46980337674&a=3013769&m=65912",
@@ -24048,7 +24040,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 35.85,
+        price: 37.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn711ydu-filet-football-standard-powershot-noir-jaune-3x2-m",
@@ -24057,7 +24049,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 37.02,
+        price: 38.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn711ydu-filet-football-standard-powershot-noir-jaune-3x2-m",
@@ -24120,7 +24112,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 81.59,
+        price: 85.23,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46980337675&a=3013769&m=65912",
@@ -24129,7 +24121,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 81.12,
+        price: 84.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn718u-filet-football-pour-but-pliant-powershot-blanc-6-1x2-1-m",
@@ -24138,7 +24130,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 82.29,
+        price: 85.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn718u-filet-football-pour-but-pliant-powershot-blanc-6-1x2-1-m",
@@ -24156,7 +24148,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.16,
+        price: 53.49,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43180597498&a=3013769&m=65912",
@@ -24165,7 +24157,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 50.94,
+        price: 53.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn702u-filet-de-foot-powershot-6-x-2-1-m-diametre-3-mm-blanc-6-x-2-1-m-o3-mm",
@@ -24174,7 +24166,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 52.11,
+        price: 54.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn702u-filet-de-foot-powershot-6-x-2-1-m-diametre-3-mm-blanc-6-x-2-1-m-o3-mm",
@@ -24192,7 +24184,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 77.79,
+        price: 81.26,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46980333339&a=3013769&m=65912",
@@ -24201,7 +24193,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 77.35,
+        price: 80.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn1112u-filet-de-foot-powershot-7-32x2-44m-blanc-noir-tu",
@@ -24210,7 +24202,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 78.52,
+        price: 81.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn1112u-filet-de-foot-powershot-7-32x2-44m-blanc-noir-tu",
@@ -24228,7 +24220,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.16,
+        price: 53.49,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46980334482&a=3013769&m=65912",
@@ -24237,7 +24229,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 50.94,
+        price: 53.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn720u-filet-football-powershot-bleu-blanc-5-x-2-m-4-mm",
@@ -24246,7 +24238,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 52.11,
+        price: 54.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn720u-filet-football-powershot-bleu-blanc-5-x-2-m-4-mm",
@@ -24264,7 +24256,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 43.55,
+        price: 45.56,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45983288807&a=3013769&m=65912",
@@ -24282,7 +24274,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.95,
+        price: 37.63,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37333933457&a=3013769&m=65912",
@@ -24291,36 +24283,36 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 35.85,
-        priceMax: 77.35,
+        price: 37.48,
+        priceMax: 80.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffgm04n-filet-football-powershot-white-3-7x2-m",
         imageUrl: "https://cdn.blazimg.com/1800/product/l/y/lynx-sport_fgm04n_0.webp",
         sizes: ["3.7x2 m", "4 x 2 m Ø2 mm", "5x2 m", "6x2.1 m", "7.32x2.44 m"],
         sizePrices: [
-          { size: "3.7x2 m", price: 35.85, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffgm04n-filet-football-powershot-white-3-7x2-m" },
-          { size: "4 x 2 m Ø2 mm", price: 39.63, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn706u-filet-football-powershot-blanc-4-x-2-m-o2-mm" },
-          { size: "5x2 m", price: 43.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffgm05n-filet-football-powershot-blanc-5x2-m" },
-          { size: "6x2.1 m", price: 50.94, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn702rwu-filet-football-powershot-blanc-rouge-6x2-1-m" },
-          { size: "7.32x2.44 m", price: 77.35, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn1109u-filet-football-powershot-blanc-bleu-7-32x2-44-m" },
+          { size: "3.7x2 m", price: 37.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffgm04n-filet-football-powershot-white-3-7x2-m" },
+          { size: "4 x 2 m Ø2 mm", price: 41.41, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn706u-filet-football-powershot-blanc-4-x-2-m-o2-mm" },
+          { size: "5x2 m", price: 45.34, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffgm05n-filet-football-powershot-blanc-5x2-m" },
+          { size: "6x2.1 m", price: 53.21, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn702rwu-filet-football-powershot-blanc-rouge-6x2-1-m" },
+          { size: "7.32x2.44 m", price: 80.75, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn1109u-filet-football-powershot-blanc-bleu-7-32x2-44-m" },
         ],
       },
       {
         store: "SportIsGoodFR",
-        price: 37.02,
-        priceMax: 78.52,
+        price: 38.69,
+        priceMax: 81.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffgm04n-filet-football-powershot-white-3-7x2-m",
         imageUrl: "https://cdn.blazimg.com/1800/product/l/y/lynx-sport_fgm04n_0.webp",
         sizes: ["3.7x2 m", "4 x 2 m Ø2 mm", "5x2 m", "6x2.1 m", "7.32x2.44 m"],
         sizePrices: [
-          { size: "3.7x2 m", price: 37.02, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffgm04n-filet-football-powershot-white-3-7x2-m" },
-          { size: "4 x 2 m Ø2 mm", price: 40.79, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn706u-filet-football-powershot-blanc-4-x-2-m-o2-mm" },
-          { size: "5x2 m", price: 44.56, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffgm05n-filet-football-powershot-blanc-5x2-m" },
-          { size: "6x2.1 m", price: 52.11, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn702rwu-filet-football-powershot-blanc-rouge-6x2-1-m" },
-          { size: "7.32x2.44 m", price: 78.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn1109u-filet-football-powershot-blanc-bleu-7-32x2-44-m" },
+          { size: "3.7x2 m", price: 38.69, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffgm04n-filet-football-powershot-white-3-7x2-m" },
+          { size: "4 x 2 m Ø2 mm", price: 42.63, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn706u-filet-football-powershot-blanc-4-x-2-m-o2-mm" },
+          { size: "5x2 m", price: 46.56, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffgm05n-filet-football-powershot-blanc-5x2-m" },
+          { size: "6x2.1 m", price: 54.43, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn702rwu-filet-football-powershot-blanc-rouge-6x2-1-m" },
+          { size: "7.32x2.44 m", price: 81.97, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn1109u-filet-football-powershot-blanc-bleu-7-32x2-44-m" },
         ],
       },
     ],
@@ -24334,7 +24326,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 77.79,
+        price: 81.26,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923930551&a=3013769&m=65912",
@@ -24353,7 +24345,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       {
         store: "FootStoreES",
         price: 35.0,
-        priceMax: 35.95,
+        priceMax: 37.63,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529294954&a=3013769&m=65912",
@@ -24361,13 +24353,13 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
         sizes: ["2.4x1.2 m", "3 x 2 3 mm"],
         sizePrices: [
           { size: "2.4x1.2 m", price: 35.0, url: "https://www.awin1.com/pclick.php?p=42529294954&a=3013769&m=65912" },
-          { size: "3 x 2 3 mm", price: 35.95, url: "https://www.awin1.com/pclick.php?p=37923930549&a=3013769&m=65912" },
+          { size: "3 x 2 3 mm", price: 37.63, url: "https://www.awin1.com/pclick.php?p=37923930549&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
         price: 35.0,
-        priceMax: 50.94,
+        priceMax: 53.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffgm66n-filet-football-powershot-blanc-2-4x1-2-m",
@@ -24375,8 +24367,8 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
         sizes: ["2.4x1.2 m", "3 x 2 3 mm", "5 x 2 m - 4 mm"],
         sizePrices: [
           { size: "2.4x1.2 m", price: 35.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffgm66n-filet-football-powershot-blanc-2-4x1-2-m" },
-          { size: "3 x 2 3 mm", price: 35.85, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn711u-filet-football-powershot-blanc-3-x-2-3-mm" },
-          { size: "5 x 2 m - 4 mm", price: 50.94, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn719u-filet-football-powershot-blanc-5-x-2-m-4-mm" },
+          { size: "3 x 2 3 mm", price: 37.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn711u-filet-football-powershot-blanc-3-x-2-3-mm" },
+          { size: "5 x 2 m - 4 mm", price: 53.21, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn719u-filet-football-powershot-blanc-5-x-2-m-4-mm" },
         ],
       },
       {
@@ -24391,7 +24383,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       {
         store: "SportIsGoodFR",
         price: 35.0,
-        priceMax: 52.11,
+        priceMax: 54.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffgm66n-filet-football-powershot-blanc-2-4x1-2-m",
@@ -24399,8 +24391,8 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
         sizes: ["2.4x1.2 m", "3 x 2 3 mm", "5 x 2 m - 4 mm"],
         sizePrices: [
           { size: "2.4x1.2 m", price: 35.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffgm66n-filet-football-powershot-blanc-2-4x1-2-m" },
-          { size: "3 x 2 3 mm", price: 37.02, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn711u-filet-football-powershot-blanc-3-x-2-3-mm" },
-          { size: "5 x 2 m - 4 mm", price: 52.11, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn719u-filet-football-powershot-blanc-5-x-2-m-4-mm" },
+          { size: "3 x 2 3 mm", price: 38.69, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn711u-filet-football-powershot-blanc-3-x-2-3-mm" },
+          { size: "5 x 2 m - 4 mm", price: 54.43, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn719u-filet-football-powershot-blanc-5-x-2-m-4-mm" },
         ],
       },
     ],
@@ -24414,7 +24406,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.16,
+        price: 53.49,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529616101&a=3013769&m=65912",
@@ -24432,7 +24424,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 39.75,
+        price: 41.59,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46238048169&a=3013769&m=65912",
@@ -24450,7 +24442,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.16,
+        price: 53.49,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46980334481&a=3013769&m=65912",
@@ -24468,7 +24460,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.16,
+        price: 53.49,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38366650521&a=3013769&m=65912",
@@ -24477,7 +24469,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 50.94,
+        price: 53.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn702bu-filet-football-powershot-noir-6-x-2-1-m-o3-mm",
@@ -24486,7 +24478,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 52.11,
+        price: 54.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn702bu-filet-football-powershot-noir-6-x-2-1-m-o3-mm",
@@ -24504,7 +24496,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.16,
+        price: 53.49,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46995150492&a=3013769&m=65912",
@@ -24513,7 +24505,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 50.94,
+        price: 53.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn721u-filet-football-powershot-rouge-blanc-5-x-2-m-4-mm",
@@ -24522,7 +24514,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 52.11,
+        price: 54.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn721u-filet-football-powershot-rouge-blanc-5-x-2-m-4-mm",
@@ -24540,7 +24532,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.16,
+        price: 53.49,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46980334480&a=3013769&m=65912",
@@ -24549,7 +24541,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 50.94,
+        price: 53.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn716u-filet-football-powershot-vert-5-x-2-m-4-mm",
@@ -24558,7 +24550,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 52.11,
+        price: 54.43,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn716u-filet-football-powershot-vert-5-x-2-m-4-mm",
@@ -24612,7 +24604,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.95,
+        price: 37.63,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44536073248&a=3013769&m=65912",
@@ -24621,7 +24613,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 35.85,
+        price: 37.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffgm32n-filet-de-remplacement-football-powershot-blanc-3x2-m",
@@ -24630,7 +24622,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 37.02,
+        price: 38.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffgm32n-filet-de-remplacement-football-powershot-blanc-3x2-m",
@@ -24648,7 +24640,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 58.77,
+        price: 61.43,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42530052875&a=3013769&m=65912",
@@ -24657,7 +24649,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 58.49,
+        price: 61.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffgm29nw-filet-de-rechange-football-powershot-blanc-tu",
@@ -24666,7 +24658,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 59.66,
+        price: 62.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffgm29nw-filet-de-rechange-football-powershot-blanc-tu",
@@ -24684,7 +24676,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 62.57,
+        price: 65.4,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40012877269&a=3013769&m=65912",
@@ -24693,7 +24685,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 62.26,
+        price: 65.02,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffnb1101u-filet-de-foot-de-stades-powershot-3mm-blanc-tu",
@@ -24702,7 +24694,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 63.43,
+        price: 66.23,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffnb1101u-filet-de-foot-de-stades-powershot-3mm-blanc-tu",
@@ -24720,7 +24712,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 81.59,
+        price: 85.23,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38127514986&a=3013769&m=65912",
@@ -24729,7 +24721,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 81.12,
+        price: 84.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffnb1103u-filet-de-foot-de-stades-powershot-4mm-bleu-tu",
@@ -24738,7 +24730,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 82.29,
+        price: 85.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffnb1103u-filet-de-foot-de-stades-powershot-4mm-bleu-tu",
@@ -24756,7 +24748,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 77.79,
+        price: 81.26,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47120462988&a=3013769&m=65912",
@@ -24765,7 +24757,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 77.35,
+        price: 80.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn1113u-filet-powershot-trapezoidal-noir-rouge-0-m",
@@ -24774,7 +24766,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 78.52,
+        price: 81.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffn1113u-filet-powershot-trapezoidal-noir-rouge-0-m",
@@ -24792,7 +24784,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 73.99,
+        price: 77.3,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42528984320&a=3013769&m=65912",
@@ -24801,7 +24793,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 72.51,
+        price: 75.7,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa048-sandow-50m-powershot-rouge-tu",
@@ -24810,7 +24802,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 72.51,
+        price: 75.7,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa048-sandow-50m-powershot-rouge-tu",
@@ -24828,7 +24820,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.68,
+        price: 22.74,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38220365309&a=3013769&m=65912",
@@ -24837,7 +24829,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 21.7,
+        price: 22.72,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta220-haie-souple-15cm-powershot-jaune-tu",
@@ -24846,7 +24838,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 22.87,
+        price: 23.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta220-haie-souple-15cm-powershot-jaune-tu",
@@ -24864,7 +24856,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.68,
+        price: 22.74,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923802467&a=3013769&m=65912",
@@ -24873,7 +24865,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 21.7,
+        price: 22.72,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta221-haie-souple-23-cm-powershot-rouge-tu",
@@ -24882,7 +24874,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 22.87,
+        price: 23.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta221-haie-souple-23-cm-powershot-rouge-tu",
@@ -24900,7 +24892,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.21,
+        price: 27.2,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923802468&a=3013769&m=65912",
@@ -24909,7 +24901,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.19,
+        price: 27.2,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta225-haie-souple-30-cm-powershot-bleu-tu",
@@ -25008,7 +25000,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 20.42,
+        price: 21.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta100e-sifflet-d-arbitre-electronique-powershot-noir-tu",
@@ -25188,7 +25180,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.69,
+        price: 25.88,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38388344075&a=3013769&m=65912",
@@ -25197,7 +25189,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.65,
+        price: 24.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffa140-tablette-tactique-powershot-noir-jaune-tu",
@@ -25206,7 +25198,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 23.65,
+        price: 24.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffa140-tablette-tactique-powershot-noir-jaune-tu",
@@ -25224,7 +25216,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.53,
+        price: 25.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923791841&a=3013769&m=65912",
@@ -25233,7 +25225,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 22.92,
+        price: 23.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fta047-toner-de-resistance-laterale-powershot-noir-tu",
@@ -25242,7 +25234,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 22.92,
+        price: 23.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fta047-toner-de-resistance-laterale-powershot-noir-tu",
@@ -25404,7 +25396,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.43,
+        price: 39.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529930524&a=3013769&m=65912",
@@ -25413,7 +25405,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 38.31,
+        price: 39.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn3126n-accessoire-but-de-football-precision-match-12-x-6-net-blanc-tu",
@@ -25440,7 +25432,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 54.86,
+        price: 57.35,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529930525&a=3013769&m=65912",
@@ -25449,7 +25441,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 54.61,
+        price: 57.04,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn3167n-accessoire-but-de-football-precision-match-16-x-7-net-blanc-tu",
@@ -25458,7 +25450,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 55.78,
+        price: 58.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn3167n-accessoire-but-de-football-precision-match-16-x-7-net-blanc-tu",
@@ -25476,7 +25468,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 33.7,
+        price: 34.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529930526&a=3013769&m=65912",
@@ -25485,7 +25477,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 33.63,
+        price: 34.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn3032n-accessoire-but-de-football-precision-match-3m-x-2m-net-blanc-tu",
@@ -25710,7 +25702,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.74,
+        price: 28.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38212381171&a=3013769&m=65912",
@@ -25719,7 +25711,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 27.71,
+        price: 28.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftr403-cerceau-precision-speed-agility-x12-multicolore-tu",
@@ -25890,7 +25882,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 74.93,
+        price: 76.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40985458753&a=3013769&m=65912",
@@ -25899,7 +25891,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 73.97,
+        price: 76.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprb302oa-chasuble-en-maille-numerotes-de-1-a-15-precision-x15-fluo-orange-tu",
@@ -25908,7 +25900,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 73.97,
+        price: 76.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fprb302oa-chasuble-en-maille-numerotes-de-1-a-15-precision-x15-fluo-orange-tu",
@@ -25926,7 +25918,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 74.93,
+        price: 76.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40985458754&a=3013769&m=65912",
@@ -25935,7 +25927,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 73.97,
+        price: 76.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprb302ga-chasuble-en-maille-numerotes-de-1-a-15-precision-x15-green-tu",
@@ -25944,7 +25936,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 73.97,
+        price: 76.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fprb302ga-chasuble-en-maille-numerotes-de-1-a-15-precision-x15-green-tu",
@@ -26581,7 +26573,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.98,
+        price: 23.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42209888062&a=3013769&m=65912",
@@ -26590,7 +26582,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 22.0,
+        price: 23.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftr548w-cone-d-entrainement-soucoupes-precision-x50-white-20-cm",
@@ -26617,7 +26609,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.98,
+        price: 23.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42209888061&a=3013769&m=65912",
@@ -26626,7 +26618,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 22.0,
+        price: 23.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftr548s-cone-d-entrainement-soucoupes-precision-x50-red-20-cm",
@@ -26815,7 +26807,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 35.26,
+        price: 36.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529932223&a=3013769&m=65912",
@@ -26824,7 +26816,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 34.57,
+        price: 36.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fprt000101-materiel-d-entrainement-precision-coach-vert-tu",
@@ -26833,7 +26825,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 34.57,
+        price: 36.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fprt000101-materiel-d-entrainement-precision-coach-vert-tu",
@@ -27091,7 +27083,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 136.94,
+        price: 142.89,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fppg002012-filet-d-arret-precision-play-noir-bleu-3-65x3-04-m",
@@ -27700,7 +27692,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 31.12,
+        price: 32.6,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43219402018&a=3013769&m=65912",
@@ -27709,7 +27701,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 30.46,
+        price: 31.85,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftr574-materiel-d-entrainement-parachute-de-puissance-precision-noir-rouge-blanc-tu",
@@ -27718,7 +27710,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 30.46,
+        price: 31.85,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftr574-materiel-d-entrainement-parachute-de-puissance-precision-noir-rouge-blanc-tu",
@@ -28576,7 +28568,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 33.6,
+        price: 34.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftr447-portique-d-orientation-ajustable-precision-pro-heading-station-noir-tu",
@@ -28585,7 +28577,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 33.6,
+        price: 34.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftr447-portique-d-orientation-ajustable-precision-pro-heading-station-noir-tu",
@@ -28655,7 +28647,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       {
         store: "FootStoreES",
         price: 128.0,
-        priceMax: 196.86,
+        priceMax: 198.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45526315609&a=3013769&m=65912",
@@ -28664,30 +28656,30 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
         sizePrices: [
           { size: "366x183 cm", price: 128.0, url: "https://www.awin1.com/pclick.php?p=45526315609&a=3013769&m=65912" },
           { size: "488x214 cm", price: 142.0, url: "https://www.awin1.com/pclick.php?p=42529646152&a=3013769&m=65912" },
-          { size: "640x214 cm", price: 183.34, url: "https://www.awin1.com/pclick.php?p=42529646153&a=3013769&m=65912" },
-          { size: "732x244 cm", price: 196.86, url: "https://www.awin1.com/pclick.php?p=42529646154&a=3013769&m=65912" },
+          { size: "640x214 cm", price: 184.0, url: "https://www.awin1.com/pclick.php?p=42529646153&a=3013769&m=65912" },
+          { size: "732x244 cm", price: 198.0, url: "https://www.awin1.com/pclick.php?p=42529646154&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 127.72,
-        priceMax: 195.44,
+        price: 128.0,
+        priceMax: 198.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/p/r/precision_trn4012_white_1.webp",
         sizes: ["366x183 cm", "488x214 cm", "640x214 cm", "732x244 cm"],
         sizePrices: [
-          { size: "366x183 cm", price: 127.72, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white" },
-          { size: "488x214 cm", price: 141.44, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white" },
-          { size: "640x214 cm", price: 182.02, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white" },
-          { size: "732x244 cm", price: 195.44, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white" },
+          { size: "366x183 cm", price: 128.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white" },
+          { size: "488x214 cm", price: 142.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white" },
+          { size: "640x214 cm", price: 184.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white" },
+          { size: "732x244 cm", price: 198.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white" },
         ],
       },
       {
         store: "SportIsGoodFR",
         price: 128.0,
-        priceMax: 196.6,
+        priceMax: 198.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white",
@@ -28696,8 +28688,8 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
         sizePrices: [
           { size: "366x183 cm", price: 128.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white" },
           { size: "488x214 cm", price: 142.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white" },
-          { size: "640x214 cm", price: 183.19, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white" },
-          { size: "732x244 cm", price: 196.6, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white" },
+          { size: "640x214 cm", price: 184.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white" },
+          { size: "732x244 cm", price: 198.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn4012-filet-football-pour-le-but-precision-pro-x2-white" },
         ],
       },
     ],
@@ -28711,50 +28703,50 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 178.64,
-        priceMax: 226.7,
+        price: 180.0,
+        priceMax: 228.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529646155&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2Fr%2Fprecision_trn020_noir-rouge_1.webp&feedId=89032&k=dd1ad4a5817d71dfa5364cea62d2839e43b366d4",
         sizes: ["366x183 cm", "488x214 cm", "640x244", "732x244 cm"],
         sizePrices: [
-          { size: "366x183 cm", price: 178.64, url: "https://www.awin1.com/pclick.php?p=42529646155&a=3013769&m=65912" },
-          { size: "488x214 cm", price: 195.98, url: "https://www.awin1.com/pclick.php?p=42529646156&a=3013769&m=65912" },
-          { size: "640x244", price: 199.18, url: "https://www.awin1.com/pclick.php?p=42529646158&a=3013769&m=65912" },
-          { size: "732x244 cm", price: 226.7, url: "https://www.awin1.com/pclick.php?p=42529646157&a=3013769&m=65912" },
+          { size: "366x183 cm", price: 180.0, url: "https://www.awin1.com/pclick.php?p=42529646155&a=3013769&m=65912" },
+          { size: "488x214 cm", price: 198.0, url: "https://www.awin1.com/pclick.php?p=42529646156&a=3013769&m=65912" },
+          { size: "640x244", price: 204.0, url: "https://www.awin1.com/pclick.php?p=42529646158&a=3013769&m=65912" },
+          { size: "732x244 cm", price: 228.0, url: "https://www.awin1.com/pclick.php?p=42529646157&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 177.37,
-        priceMax: 225.03,
+        price: 180.0,
+        priceMax: 228.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge",
         imageUrl: "https://cdn.blazimg.com/1800/product/p/r/precision_trn020_noir-rouge_1.webp",
         sizes: ["366x183 cm", "488x214 cm", "640x244", "732x244 cm"],
         sizePrices: [
-          { size: "366x183 cm", price: 177.37, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
-          { size: "488x214 cm", price: 194.56, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
-          { size: "640x244", price: 197.74, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
-          { size: "732x244 cm", price: 225.03, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
+          { size: "366x183 cm", price: 180.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
+          { size: "488x214 cm", price: 198.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
+          { size: "640x244", price: 204.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
+          { size: "732x244 cm", price: 228.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
         ],
       },
       {
         store: "SportIsGoodFR",
-        price: 178.54,
-        priceMax: 226.2,
+        price: 180.0,
+        priceMax: 228.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge",
         imageUrl: "https://cdn.blazimg.com/1800/product/p/r/precision_trn020_noir-rouge_1.webp",
         sizes: ["366x183 cm", "488x214 cm", "640x244", "732x244 cm"],
         sizePrices: [
-          { size: "366x183 cm", price: 178.54, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
-          { size: "488x214 cm", price: 195.73, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
-          { size: "640x244", price: 198.9, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
-          { size: "732x244 cm", price: 226.2, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
+          { size: "366x183 cm", price: 180.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
+          { size: "488x214 cm", price: 198.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
+          { size: "640x244", price: 204.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
+          { size: "732x244 cm", price: 228.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftrn021-filet-football-tir-sur-cible-d-entrainement-precision-noir-rouge" },
         ],
       },
     ],
@@ -28785,7 +28777,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       {
         store: "FootStoreFR",
         price: 80.0,
-        priceMax: 127.72,
+        priceMax: 128.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn4121-filet-de-but-de-football-precision-x2-white",
@@ -28795,7 +28787,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
           { size: "365.76x182.88 cm", price: 80.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn4121-filet-de-but-de-football-precision-x2-white" },
           { size: "487.68x213.36 cm", price: 99.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn4121-filet-de-but-de-football-precision-x2-white" },
           { size: "640.08x213.36 cm", price: 113.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn4121-filet-de-but-de-football-precision-x2-white" },
-          { size: "731.52x243.84 cm", price: 127.72, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn4121-filet-de-but-de-football-precision-x2-white" },
+          { size: "731.52x243.84 cm", price: 128.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrn4121-filet-de-but-de-football-precision-x2-white" },
         ],
       },
       {
@@ -28841,7 +28833,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       {
         store: "FootStoreFR",
         price: 38.0,
-        priceMax: 57.8,
+        priceMax: 58.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrg313net-filet-de-remplacement-precision-flexi-net-blanc",
@@ -28850,7 +28842,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
         sizePrices: [
           { size: "122x76 cm", price: 38.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrg313net-filet-de-remplacement-precision-flexi-net-blanc" },
           { size: "182.88x122 cm", price: 46.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrg313net-filet-de-remplacement-precision-flexi-net-blanc" },
-          { size: "243.84x182.88 cm", price: 57.8, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrg313net-filet-de-remplacement-precision-flexi-net-blanc" },
+          { size: "243.84x182.88 cm", price: 58.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftrg313net-filet-de-remplacement-precision-flexi-net-blanc" },
         ],
       },
       {
@@ -29194,6 +29186,9 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk6: TrainingProduct[] = [
   {
     id: "precision-sifflet-avec-cordon-en-plastique-precision-noir",
     brand: "Precision",
@@ -29212,9 +29207,6 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk6: TrainingProduct[] = [
   {
     id: "precision-sifflet-electronique-precision-noir",
     brand: "Precision",
@@ -29350,7 +29342,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 183.08,
+        price: 184.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=39656024481&a=3013769&m=65912",
@@ -29378,7 +29370,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       {
         store: "FootStoreFR",
         price: 47.0,
-        priceMax: 180.73,
+        priceMax: 184.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftr809-tableau-tactique-pliable-double-face-precision-white-30x45-cm",
@@ -29387,13 +29379,13 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
         sizePrices: [
           { size: "30x45 cm", price: 47.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftr809-tableau-tactique-pliable-double-face-precision-white-30x45-cm" },
           { size: "60x90 cm", price: 108.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftr808-tableau-tactique-pliable-double-face-precision-wht-60x90-cm" },
-          { size: "90x120 cm", price: 180.73, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftr813-tableau-tactique-pliable-double-face-precision-blanc-90x120-cm" },
+          { size: "90x120 cm", price: 184.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftr813-tableau-tactique-pliable-double-face-precision-blanc-90x120-cm" },
         ],
       },
       {
         store: "SportIsGoodFR",
         price: 47.0,
-        priceMax: 180.73,
+        priceMax: 184.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftr809-tableau-tactique-pliable-double-face-precision-white-30x45-cm",
@@ -29402,7 +29394,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
         sizePrices: [
           { size: "30x45 cm", price: 47.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftr809-tableau-tactique-pliable-double-face-precision-white-30x45-cm" },
           { size: "60x90 cm", price: 108.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftr808-tableau-tactique-pliable-double-face-precision-wht-60x90-cm" },
-          { size: "90x120 cm", price: 180.73, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftr813-tableau-tactique-pliable-double-face-precision-blanc-90x120-cm" },
+          { size: "90x120 cm", price: 184.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftr813-tableau-tactique-pliable-double-face-precision-blanc-90x120-cm" },
         ],
       },
     ],
@@ -29629,7 +29621,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 44.47,
+        price: 46.51,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47011400777&a=3013769&m=65912",
@@ -29638,7 +29630,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 43.69,
+        price: 45.65,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F920015-1565-materiel-d-entrainement-ptp-coreball-steel-grey",
@@ -29647,7 +29639,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 43.69,
+        price: 45.65,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F920015-1565-materiel-d-entrainement-ptp-coreball-steel-grey",
@@ -29701,7 +29693,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 46.95,
+        price: 49.1,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47011435176&a=3013769&m=65912",
@@ -29710,7 +29702,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 46.16,
+        price: 48.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F920052-1000-materiel-d-entrainement-ptp-trackball-black-firm",
@@ -29719,7 +29711,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 46.16,
+        price: 48.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F920052-1000-materiel-d-entrainement-ptp-trackball-black-firm",
@@ -29737,7 +29729,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 80.1,
+        price: 83.67,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47011428815&a=3013769&m=65912",
@@ -29755,44 +29747,44 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 30.38,
-        priceMax: 42.81,
+        price: 31.82,
+        priceMax: 44.78,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47011433468&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2Ft%2Fptp_920045-1000_noir_1.webp&feedId=89032&k=2644dfd1368cd8fdbf5cd3514360cd8c18e2280b",
         sizes: ["S", "M"],
         sizePrices: [
-          { size: "S", price: 30.38, url: "https://www.awin1.com/pclick.php?p=47011433468&a=3013769&m=65912" },
-          { size: "M", price: 42.81, url: "https://www.awin1.com/pclick.php?p=47011440202&a=3013769&m=65912" },
+          { size: "S", price: 31.82, url: "https://www.awin1.com/pclick.php?p=47011433468&a=3013769&m=65912" },
+          { size: "M", price: 44.78, url: "https://www.awin1.com/pclick.php?p=47011440202&a=3013769&m=65912" },
         ],
       },
       {
         store: "FootStoreFR",
-        price: 29.72,
-        priceMax: 42.05,
+        price: 31.08,
+        priceMax: 43.94,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F920045-1000-materiel-d-entrainement-ptp-fascia-roller-noir",
         imageUrl: "https://cdn.blazimg.com/1800/product/p/t/ptp_920045-1000_noir_1.webp",
         sizes: ["S", "M"],
         sizePrices: [
-          { size: "S", price: 29.72, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F920045-1000-materiel-d-entrainement-ptp-fascia-roller-noir" },
-          { size: "M", price: 42.05, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F920045-1000-materiel-d-entrainement-ptp-fascia-roller-noir" },
+          { size: "S", price: 31.08, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F920045-1000-materiel-d-entrainement-ptp-fascia-roller-noir" },
+          { size: "M", price: 43.94, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F920045-1000-materiel-d-entrainement-ptp-fascia-roller-noir" },
         ],
       },
       {
         store: "SportIsGoodFR",
-        price: 29.72,
-        priceMax: 42.05,
+        price: 31.08,
+        priceMax: 43.94,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F920045-1000-materiel-d-entrainement-ptp-fascia-roller-noir",
         imageUrl: "https://cdn.blazimg.com/1800/product/p/t/ptp_920045-1000_noir_1.webp",
         sizes: ["S", "M"],
         sizePrices: [
-          { size: "S", price: 29.72, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F920045-1000-materiel-d-entrainement-ptp-fascia-roller-noir" },
-          { size: "M", price: 42.05, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F920045-1000-materiel-d-entrainement-ptp-fascia-roller-noir" },
+          { size: "S", price: 31.08, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F920045-1000-materiel-d-entrainement-ptp-fascia-roller-noir" },
+          { size: "M", price: 43.94, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F920045-1000-materiel-d-entrainement-ptp-fascia-roller-noir" },
         ],
       },
     ],
@@ -30105,7 +30097,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.72,
+        price: 29.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F920026-6002-materiel-d-entrainement-ptp-pitchband-lime-light",
@@ -30114,7 +30106,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 29.72,
+        price: 29.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F920026-6002-materiel-d-entrainement-ptp-pitchband-lime-light",
@@ -30249,7 +30241,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.72,
+        price: 29.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F920004-6001-materiel-d-entrainement-ptp-powertube-plus-silver-ultimate",
@@ -30258,7 +30250,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 29.72,
+        price: 29.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F920004-6001-materiel-d-entrainement-ptp-powertube-plus-silver-ultimate",
@@ -30564,7 +30556,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 42.81,
+        price: 44.78,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47011414695&a=3013769&m=65912",
@@ -30573,7 +30565,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 42.05,
+        price: 43.94,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F920055-1064-materiel-d-entrainement-ptp-swap-foot-roller-black-lime-tu",
@@ -30582,7 +30574,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 42.05,
+        price: 43.94,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F920055-1064-materiel-d-entrainement-ptp-swap-foot-roller-black-lime-tu",
@@ -30600,7 +30592,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 41.98,
+        price: 43.9,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47011443304&a=3013769&m=65912",
@@ -30609,7 +30601,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 41.23,
+        price: 43.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F920046-6002-materiel-d-entrainement-ptp-therapy-roller-lime-s-soft",
@@ -30618,7 +30610,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 41.23,
+        price: 43.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F920046-6002-materiel-d-entrainement-ptp-therapy-roller-lime-s-soft",
@@ -30636,7 +30628,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 67.67,
+        price: 70.71,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47011428594&a=3013769&m=65912",
@@ -30645,7 +30637,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 66.71,
+        price: 69.65,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F920046-1000-materiel-d-entrainement-ptp-therapy-roller-black-l-firm",
@@ -30654,7 +30646,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 66.71,
+        price: 69.65,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F920046-1000-materiel-d-entrainement-ptp-therapy-roller-black-l-firm",
@@ -30672,7 +30664,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 46.95,
+        price: 49.1,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47011435179&a=3013769&m=65912",
@@ -30681,7 +30673,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 46.16,
+        price: 48.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F920044-4043-materiel-d-entrainement-ptp-x-roller-neon-camo-tu",
@@ -30690,7 +30682,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 46.16,
+        price: 48.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F920044-4043-materiel-d-entrainement-ptp-x-roller-neon-camo-tu",
@@ -30934,33 +30926,6 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     ],
   },
   {
-    id: "pure-2improve-escala-de-agilidad-pro-pure2improve-negro",
-    brand: "Pure 2improve",
-    model: "Echelle d'agilité pro Pure2Improve - Noir",
-    colour: "Noir",
-    type: "escaleras",
-    offers: [
-      {
-        store: "FootStoreFR",
-        price: 28.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fp2i200360-echelle-d-agilite-pro-pure2improve-noir-rouge-tu",
-        imageUrl: "https://cdn.blazimg.com/1800/product/p/2/p2i200360_1.webp",
-        sizes: ["TU"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 28.0,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fp2i200360-echelle-d-agilite-pro-pure2improve-noir-rouge-tu",
-        imageUrl: "https://cdn.blazimg.com/1800/product/p/2/p2i200360_1.webp",
-        sizes: ["TU"],
-      },
-    ],
-  },
-  {
     id: "pure-2improve-elastico-pure2improve-lateral-trainer-negro",
     brand: "Pure 2improve",
     model: "Elástico Pure2Improve lateral trainer - Negro",
@@ -31005,7 +30970,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.0,
+        price: 28.29,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529875722&a=3013769&m=65912",
@@ -31014,7 +30979,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.37,
+        price: 27.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fp2i201850-materiel-d-entrainement-pure2improve-black-red-white-tu",
@@ -31023,11 +30988,56 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.37,
+        price: 27.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fp2i201850-materiel-d-entrainement-pure2improve-black-red-white-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/p/u/pure2improve_p2i201850_black-red-white_1.webp",
+        sizes: ["TU"],
+      },
+    ],
+  },
+  {
+    id: "pure-2improve-escala-de-agilidad-pro-pure2improve-negro",
+    brand: "Pure 2improve",
+    model: "Escala de agilidad Pro Pure2Improve - Negro",
+    colour: "Negro",
+    type: "escaleras",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 25.0,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=37923903623&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2F2%2Fp2i200360_1.webp&feedId=89032&k=ccb9c5a9ac7c24e89165db35a8d1a14b433ced14",
+        sizes: [],
+      },
+      {
+        store: "SportIsGoodES",
+        price: 25.0,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46878188219&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2F2%2Fp2i200360_1.webp&feedId=119546&k=ccb9c5a9ac7c24e89165db35a8d1a14b433ced14",
+        sizes: [],
+      },
+      {
+        store: "FootStoreFR",
+        price: 25.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fp2i200360-echelle-d-agilite-pro-pure2improve-noir-rouge-tu",
+        imageUrl: "https://cdn.blazimg.com/1800/product/p/2/p2i200360_1.webp",
+        sizes: ["TU"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 25.0,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fp2i200360-echelle-d-agilite-pro-pure2improve-noir-rouge-tu",
+        imageUrl: "https://cdn.blazimg.com/1800/product/p/2/p2i200360_1.webp",
         sizes: ["TU"],
       },
     ],
@@ -31145,7 +31155,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 19.0,
+        price: 18.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46878188237&a=3013769&m=65906",
@@ -31191,7 +31201,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 19.0,
+        price: 18.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923903651&a=3013769&m=65912",
@@ -31299,7 +31309,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 77.85,
+        price: 79.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fp2i200450-obstacles-de-vitesse-pure2improve-noir-rouge-tu",
@@ -31317,7 +31327,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 110.68,
+        price: 115.57,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529222214&a=3013769&m=65912",
@@ -31326,7 +31336,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 108.36,
+        price: 113.09,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fp2i202300-lot-de-40-bandes-de-resistances-pure2improve-heavy-noir-tu",
@@ -31335,7 +31345,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 108.36,
+        price: 113.09,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fp2i202300-lot-de-40-bandes-de-resistances-pure2improve-heavy-noir-tu",
@@ -31353,7 +31363,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 91.71,
+        price: 95.78,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923903649&a=3013769&m=65912",
@@ -31362,7 +31372,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 89.54,
+        price: 93.47,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fp2i202290-lot-de-40-bandes-de-resistances-pure2improve-medium-rouge-tu",
@@ -31371,7 +31381,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 89.54,
+        price: 93.47,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fp2i202290-lot-de-40-bandes-de-resistances-pure2improve-medium-rouge-tu",
@@ -31461,7 +31471,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 29.0,
+        price: 30.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41104833091&a=3013769&m=65912",
@@ -31470,7 +31480,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 29.0,
+        price: 30.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46878125042&a=3013769&m=65906",
@@ -31884,7 +31894,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 45.0,
+        price: 44.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45469988931&a=3013769&m=65912",
@@ -31893,7 +31903,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 45.0,
+        price: 44.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46878200585&a=3013769&m=65906",
@@ -32118,7 +32128,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 16.11,
+        price: 16.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F044080b-bande-elastique-fitness-force-20-sporti-france-sea-anthracite-turquoise-tu",
@@ -32136,7 +32146,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 16.84,
+        price: 17.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F044080d-bande-elastique-fitness-force-30-noir-blanc-tu",
@@ -32262,7 +32272,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 73.8,
+        price: 77.05,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F025013a-haies-de-velocite-sea-sporti-france-x6-jaune-orange-tu",
@@ -32298,7 +32308,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodES",
-        price: 21.0,
+        price: 23.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46890118968&a=3013769&m=65906",
@@ -32325,7 +32335,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 45.91,
+        price: 47.96,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F086028-kit-course-d-orientation-orange-blanc-tu",
@@ -32343,7 +32353,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 59.4,
+        price: 62.03,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063309-kit-de-cerceaux-plats-sea-multicolore-tu",
@@ -32397,7 +32407,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 32.88,
+        price: 34.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F069221-lattes-vinyle-sporti-france-x20-multicolore-tu",
@@ -32415,7 +32425,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 52.02,
+        price: 54.34,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F069222-lattes-vinyle-sporti-france-x40-multicolore-tu",
@@ -32523,7 +32533,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 30.11,
+        price: 31.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063345-multimarqueurs-extra-souple-avec-encoche-sea-lot-de-40-j-r-blc-b-multi-couleur-tu",
@@ -32541,7 +32551,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 24.33,
+        price: 25.46,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F069057-bleu-rouleau-de-marquage-2-50m-sea-bleu-tu",
@@ -32559,7 +32569,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 24.33,
+        price: 25.46,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F069057-jaune-rouleau-de-marquage-2-50m-sea-jaune-tu",
@@ -32577,7 +32587,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 24.33,
+        price: 25.46,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F069057-rouge-rouleau-de-marquage-2-50m-sea-rouge-tu",
@@ -32631,7 +32641,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.14,
+        price: 35.74,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41104824348&a=3013769&m=65912",
@@ -32640,7 +32650,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 33.03,
+        price: 34.53,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fl800017-100-cahier-tactique-a4-select-noir-tu",
@@ -32649,7 +32659,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 33.03,
+        price: 34.53,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fl800017-100-cahier-tactique-a4-select-noir-tu",
@@ -32910,7 +32920,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 40.01,
+        price: 41.86,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45819195418&a=3013769&m=65912",
@@ -32919,7 +32929,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 39.88,
+        price: 41.68,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fl800011-500-haie-d-entrainement-select-jaune-tu",
@@ -32928,7 +32938,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 41.05,
+        price: 42.89,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fl800011-500-haie-d-entrainement-select-jaune-tu",
@@ -32946,7 +32956,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.43,
+        price: 19.91,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44023880858&a=3013769&m=65912",
@@ -32955,7 +32965,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodES",
-        price: 26.46,
+        price: 20.74,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46877402985&a=3013769&m=65906",
@@ -32964,7 +32974,7 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 25.73,
+        price: 20.4,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F1124-echelle-de-rythme-sklz-quick-ladder-noir-jaune-tu",
@@ -32973,12 +32983,30 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.55,
+        price: 21.06,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F1124-echelle-de-rythme-sklz-quick-ladder-noir-jaune-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/s/k/sklz_1124_1.webp",
         sizes: ["TU"],
+      },
+    ],
+  },
+  {
+    id: "sklz-echelle-de-rythme-sklz-quick-ladder-pro-negro",
+    brand: "SKLZ",
+    model: "Échelle de rythme SKLZ Quick Ladder Pro - Negro",
+    colour: "Negro",
+    type: "escaleras",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 68.0,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=45335617868&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fk%2Fsklz_1861_1.webp&feedId=89032&k=c06a7bd33d1c6c287ad9b8e2668bb3985bae0c83",
+        sizes: [],
       },
     ],
   },
@@ -34390,6 +34418,9 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk7: TrainingProduct[] = [
   {
     id: "softee-aro-softee-hula-hoop-argente",
     brand: "Softee",
@@ -34462,9 +34493,6 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk7: TrainingProduct[] = [
   {
     id: "softee-aro-softee-hula-hoop-rouge",
     brand: "Softee",
@@ -34852,7 +34880,7 @@ const minedTrainingProductsChunk7: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 36.66,
+        price: 37.88,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F0019132-cerceau-softee-slalom-multicolore-tu",
@@ -34861,7 +34889,7 @@ const minedTrainingProductsChunk7: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 37.53,
+        price: 38.77,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F0019132-cerceau-softee-slalom-multicolore-tu",
@@ -35626,7 +35654,7 @@ const minedTrainingProductsChunk7: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 12.54,
+        price: 13.21,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923921573&a=3013769&m=65912",
@@ -35635,7 +35663,7 @@ const minedTrainingProductsChunk7: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 11.6,
+        price: 12.18,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F0004774-tableau-tactique-softee-magic-noir-rouge-12",
@@ -35644,7 +35672,7 @@ const minedTrainingProductsChunk7: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 11.6,
+        price: 12.18,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F0004774-tableau-tactique-softee-magic-noir-rouge-12",
@@ -40670,6 +40698,9 @@ const minedTrainingProductsChunk7: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk8: TrainingProduct[] = [
   {
     id: "softee-lot-de-5-chasubles-numerotes-du-11-a-15-softee-bleu",
     brand: "Softee",
@@ -40742,9 +40773,6 @@ const minedTrainingProductsChunk7: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk8: TrainingProduct[] = [
   {
     id: "softee-lote-de-5-petos-numerados-del-11-al-15-softee-azul",
     brand: "Softee",
@@ -43340,7 +43368,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 71.47,
+        price: 74.67,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529286051&a=3013769&m=65912",
@@ -43349,7 +43377,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 69.47,
+        price: 72.53,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F0009209-elastique-de-resistance-softee-multi-expander-orange-noir-tu",
@@ -43358,7 +43386,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 69.47,
+        price: 72.53,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F0009209-elastique-de-resistance-softee-multi-expander-orange-noir-tu",
@@ -43376,7 +43404,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.56,
+        price: 32.94,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529286049&a=3013769&m=65912",
@@ -43385,7 +43413,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 30.89,
+        price: 32.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F0009210-elastique-de-resistance-softee-orange-noir-tu",
@@ -43394,7 +43422,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 30.89,
+        price: 32.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F0009210-elastique-de-resistance-softee-orange-noir-tu",
@@ -44758,7 +44786,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 1248.66,
+        price: 1302.32,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46995188251&a=3013769&m=65912",
@@ -44767,7 +44795,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 1237.94,
+        price: 1291.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F10005844-materiel-d-entrainement-isoinertele-spacewheel-infinity-easy-black-30x50x208-cm",
@@ -44776,7 +44804,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 1237.94,
+        price: 1291.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F10005844-materiel-d-entrainement-isoinertele-spacewheel-infinity-easy-black-30x50x208-cm",
@@ -44794,7 +44822,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 41.78,
+        price: 43.71,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44389419173&a=3013769&m=65912",
@@ -44803,7 +44831,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 41.64,
+        price: 43.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fimmh001-materiel-d-entrainement-spander-noir-tu",
@@ -44812,7 +44840,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 42.8,
+        price: 44.72,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fimmh001-materiel-d-entrainement-spander-noir-tu",
@@ -44866,7 +44894,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 78.36,
+        price: 80.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fm541600-kit-de-bandes-de-delimitation-lestees-spordas-bleu-jaune-36x7-cm",
@@ -44992,7 +45020,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.07,
+        price: 27.33,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923802106&a=3013769&m=65912",
@@ -45001,7 +45029,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.45,
+        price: 25.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F062735-harnais-de-resistance-sporti-noir-tu",
@@ -45010,7 +45038,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 24.45,
+        price: 25.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F062735-harnais-de-resistance-sporti-noir-tu",
@@ -45028,7 +45056,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 37.86,
+        price: 39.62,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38259047141&a=3013769&m=65912",
@@ -45037,7 +45065,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 37.75,
+        price: 39.45,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063456-cerceaux-octogonaux-sporti-x12-jaune-noir-tu",
@@ -45046,7 +45074,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 38.92,
+        price: 40.67,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063456-cerceaux-octogonaux-sporti-x12-jaune-noir-tu",
@@ -45064,7 +45092,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 19.68,
+        price: 20.66,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45184712114&a=3013769&m=65912",
@@ -45073,7 +45101,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.72,
+        price: 20.65,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063026-cerceaux-sporti-plats-assortis-x12-multicolore-tu",
@@ -45082,7 +45110,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 20.88,
+        price: 20.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063026-cerceaux-sporti-plats-assortis-x12-multicolore-tu",
@@ -45145,7 +45173,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 17.87,
+        price: 18.73,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F044061-power-band-extra-forte-sporti-rouge-tu",
@@ -45154,7 +45182,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 17.87,
+        price: 18.73,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F044061-power-band-extra-forte-sporti-rouge-tu",
@@ -45280,7 +45308,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 21.65,
+        price: 21.9,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529214771&a=3013769&m=65912",
@@ -45289,7 +45317,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 21.07,
+        price: 21.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063075-base-de-fixation-souple-sporti-jaune-tu",
@@ -45298,7 +45326,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 21.07,
+        price: 21.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063075-base-de-fixation-souple-sporti-jaune-tu",
@@ -45496,7 +45524,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 52.41,
+        price: 54.79,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894193&a=3013769&m=65912",
@@ -45505,7 +45533,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 51.11,
+        price: 53.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F060085-jaune-yellow-boite-de-25-implants-de-reperage-sporti-sporti-jaune-yellow-tu",
@@ -45514,7 +45542,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 51.11,
+        price: 53.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F060085-jaune-yellow-boite-de-25-implants-de-reperage-sporti-sporti-jaune-yellow-tu",
@@ -45532,7 +45560,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 52.41,
+        price: 54.79,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894192&a=3013769&m=65912",
@@ -45541,7 +45569,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 51.11,
+        price: 53.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F060085-bleu-blue-boite-de-25-implants-de-reperage-sporti-sporti-bleu-blue-tu",
@@ -45550,7 +45578,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 51.11,
+        price: 53.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F060085-bleu-blue-boite-de-25-implants-de-reperage-sporti-sporti-bleu-blue-tu",
@@ -45568,7 +45596,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 52.41,
+        price: 54.79,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894191&a=3013769&m=65912",
@@ -45577,7 +45605,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 51.11,
+        price: 53.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F060085-blanc-white-boite-de-25-implants-de-reperage-sporti-sporti-blanc-white-tu",
@@ -45586,7 +45614,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 51.11,
+        price: 53.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F060085-blanc-white-boite-de-25-implants-de-reperage-sporti-sporti-blanc-white-tu",
@@ -45604,7 +45632,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 52.41,
+        price: 54.79,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38047249208&a=3013769&m=65912",
@@ -45613,7 +45641,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 51.11,
+        price: 53.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F060085-rouge-red-boite-de-25-implants-de-reperage-sporti-sporti-rouge-red-tu",
@@ -45622,7 +45650,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 51.11,
+        price: 53.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F060085-rouge-red-boite-de-25-implants-de-reperage-sporti-sporti-rouge-red-tu",
@@ -45640,7 +45668,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.18,
+        price: 21.18,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41104832699&a=3013769&m=65912",
@@ -46156,7 +46184,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.59,
+        price: 40.39,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923785694&a=3013769&m=65912",
@@ -46165,7 +46193,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 37.87,
+        price: 39.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F060119a-brosse-seule-pour-chauss-propre-060119-bleu-tu",
@@ -46174,7 +46202,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 37.87,
+        price: 39.58,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F060119a-brosse-seule-pour-chauss-propre-060119-bleu-tu",
@@ -46192,7 +46220,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 59.92,
+        price: 62.63,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41505482939&a=3013769&m=65912",
@@ -46201,7 +46229,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 59.09,
+        price: 61.71,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063237-noir-blanc-chasubles-reversibles-numerotees-sporti-n-1-10-x10-noir-blanc",
@@ -46210,7 +46238,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 59.09,
+        price: 61.71,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063237-noir-blanc-chasubles-reversibles-numerotees-sporti-n-1-10-x10-noir-blanc",
@@ -46228,7 +46256,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 59.92,
+        price: 62.63,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41695386780&a=3013769&m=65912",
@@ -46237,7 +46265,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 59.09,
+        price: 61.71,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063237-rouge-bleu-chasubles-reversibles-numerotees-sporti-n-1-10-x10-rouge-bleu",
@@ -46246,7 +46274,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 59.09,
+        price: 61.71,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063237-rouge-bleu-chasubles-reversibles-numerotees-sporti-n-1-10-x10-rouge-bleu",
@@ -46476,7 +46504,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.72,
+        price: 34.26,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894315&a=3013769&m=65912",
@@ -46485,7 +46513,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 32.11,
+        price: 33.57,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063238-33746-chasubles-reversibles-numerotees-n-11-a-15-sporti-x5-noir-blanc",
@@ -46494,7 +46522,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 32.11,
+        price: 33.57,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063238-33746-chasubles-reversibles-numerotees-n-11-a-15-sporti-x5-noir-blanc",
@@ -46513,14 +46541,14 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       {
         store: "FootStoreES",
         price: 30.85,
-        priceMax: 32.72,
+        priceMax: 34.26,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894318&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F0%2F6%2F063238-33749_0.webp&feedId=89032&k=fa19bd5985cb9ebcf65f7de22dec8719360e08e6",
         sizes: ["XS", "M"],
         sizePrices: [
-          { size: "XS", price: 32.72, url: "https://www.awin1.com/pclick.php?p=37923894319&a=3013769&m=65912" },
+          { size: "XS", price: 34.26, url: "https://www.awin1.com/pclick.php?p=37923894319&a=3013769&m=65912" },
           { size: "M", price: 30.85, url: "https://www.awin1.com/pclick.php?p=37923894318&a=3013769&m=65912" },
         ],
       },
@@ -46536,28 +46564,28 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       {
         store: "FootStoreFR",
         price: 30.34,
-        priceMax: 32.11,
+        priceMax: 33.57,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063238-33749-chasubles-reversibles-numerotees-n-11-a-15-sporti-x5-rouge-bleu",
         imageUrl: "https://cdn.blazimg.com/1800/product/0/6/063238-33749_0.webp",
         sizes: ["XS", "M"],
         sizePrices: [
-          { size: "XS", price: 32.11, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063238-33749-chasubles-reversibles-numerotees-n-11-a-15-sporti-x5-rouge-bleu" },
+          { size: "XS", price: 33.57, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063238-33749-chasubles-reversibles-numerotees-n-11-a-15-sporti-x5-rouge-bleu" },
           { size: "M", price: 30.34, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063238-33749-chasubles-reversibles-numerotees-n-11-a-15-sporti-x5-rouge-bleu" },
         ],
       },
       {
         store: "SportIsGoodFR",
         price: 30.34,
-        priceMax: 32.11,
+        priceMax: 33.57,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063238-33749-chasubles-reversibles-numerotees-n-11-a-15-sporti-x5-rouge-bleu",
         imageUrl: "https://cdn.blazimg.com/1800/product/0/6/063238-33749_0.webp",
         sizes: ["XS", "M"],
         sizePrices: [
-          { size: "XS", price: 32.11, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063238-33749-chasubles-reversibles-numerotees-n-11-a-15-sporti-x5-rouge-bleu" },
+          { size: "XS", price: 33.57, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063238-33749-chasubles-reversibles-numerotees-n-11-a-15-sporti-x5-rouge-bleu" },
           { size: "M", price: 30.34, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063238-33749-chasubles-reversibles-numerotees-n-11-a-15-sporti-x5-rouge-bleu" },
         ],
       },
@@ -46572,7 +46600,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.72,
+        price: 34.26,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894321&a=3013769&m=65912",
@@ -46581,7 +46609,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 32.11,
+        price: 33.57,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063236-34951-chasubles-reversibles-numerotees-n-16-a-20-sporti-x5-noir-blanc",
@@ -46590,7 +46618,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 32.11,
+        price: 33.57,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063236-34951-chasubles-reversibles-numerotees-n-16-a-20-sporti-x5-noir-blanc",
@@ -46608,7 +46636,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.72,
+        price: 34.26,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894324&a=3013769&m=65912",
@@ -46617,7 +46645,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 32.11,
+        price: 33.57,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063236-34948-chasubles-reversibles-numerotees-n-16-a-20-sporti-x5-rouge-bleu",
@@ -46626,7 +46654,7 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 32.11,
+        price: 33.57,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063236-34948-chasubles-reversibles-numerotees-n-16-a-20-sporti-x5-rouge-bleu",
@@ -46851,6 +46879,9 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk9: TrainingProduct[] = [
   {
     id: "sporti-cuaderno-a4-con-espiral-para-el-entrenador-de-futbol-sporti-negro",
     brand: "Sporti",
@@ -46932,9 +46963,6 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk9: TrainingProduct[] = [
   {
     id: "sporti-cuadro-sporti-pro-coaching-36-x-25cm-blanco",
     brand: "Sporti",
@@ -46944,7 +46972,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.91,
+        price: 36.55,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923802354&a=3013769&m=65912",
@@ -46953,7 +46981,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 33.79,
+        price: 35.32,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063306-tableau-sporti-pro-coaching-36-x-25cm-blanc-tu",
@@ -46962,7 +46990,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 33.79,
+        price: 35.32,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063306-tableau-sporti-pro-coaching-36-x-25cm-blanc-tu",
@@ -46980,7 +47008,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 59.96,
+        price: 62.66,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40698126627&a=3013769&m=65912",
@@ -46989,7 +47017,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 58.63,
+        price: 61.23,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063437-tableau-sporti-recto-verso-60x90-cm-blanc-tu",
@@ -46998,7 +47026,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 58.63,
+        price: 61.23,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063437-tableau-sporti-recto-verso-60x90-cm-blanc-tu",
@@ -47016,7 +47044,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 31.23,
+        price: 32.71,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894242&a=3013769&m=65912",
@@ -47025,7 +47053,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 30.11,
+        price: 31.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063433-disques-de-reperage-lot-de-20-diam-20-5-cm-sporti-blanc-tu",
@@ -47034,7 +47062,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 30.11,
+        price: 31.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063433-disques-de-reperage-lot-de-20-diam-20-5-cm-sporti-blanc-tu",
@@ -47052,7 +47080,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 103.63,
+        price: 108.21,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40143253038&a=3013769&m=65912",
@@ -47061,7 +47089,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 102.37,
+        price: 106.85,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F064123r-tchouckball-entrainement-bleu",
@@ -47070,7 +47098,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 102.37,
+        price: 106.85,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F064123r-tchouckball-entrainement-bleu",
@@ -47088,7 +47116,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 50.98,
+        price: 53.31,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894243&a=3013769&m=65912",
@@ -47097,7 +47125,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 50.76,
+        price: 53.03,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063451-echelle-d-agilite-en-croix-sporti-noir-jaune-tu",
@@ -47106,7 +47134,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 51.93,
+        price: 54.24,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063451-echelle-d-agilite-en-croix-sporti-noir-jaune-tu",
@@ -47124,7 +47152,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 24.93,
+        price: 26.14,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43654167661&a=3013769&m=65912",
@@ -47133,7 +47161,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.93,
+        price: 26.09,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063178-echelle-de-velocite-double-sporti-jaune-noir-tu",
@@ -47142,7 +47170,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.1,
+        price: 27.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063178-echelle-de-velocite-double-sporti-jaune-noir-tu",
@@ -47232,7 +47260,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 17.99,
+        price: 18.9,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40638737077&a=3013769&m=65912",
@@ -47241,7 +47269,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 18.04,
+        price: 18.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063177a-rouge-red-echelle-de-velocite-simple-sporti-4m-rouge-red-tu",
@@ -47358,7 +47386,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.13,
+        price: 33.65,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44797431624&a=3013769&m=65912",
@@ -47367,7 +47395,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.03,
+        price: 32.45,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063293-taktifol-football-blanc-tu",
@@ -47376,7 +47404,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 31.03,
+        price: 32.45,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063293-taktifol-football-blanc-tu",
@@ -47754,7 +47782,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.37,
+        price: 26.6,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40985449655&a=3013769&m=65912",
@@ -47763,7 +47791,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.75,
+        price: 25.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F062722-kit-entrainement-leste-sporti-jaune-noir-tu",
@@ -47772,7 +47800,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 24.75,
+        price: 25.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F062722-kit-entrainement-leste-sporti-jaune-noir-tu",
@@ -47790,7 +47818,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 22.37,
+        price: 23.3,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894282&a=3013769&m=65912",
@@ -47799,7 +47827,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 21.78,
+        price: 22.8,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F062723-kit-entrainement-non-leste-sporti-jaune-tu",
@@ -47808,7 +47836,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 21.78,
+        price: 22.8,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F062723-kit-entrainement-non-leste-sporti-jaune-tu",
@@ -47862,7 +47890,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 45.96,
+        price: 48.07,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894423&a=3013769&m=65912",
@@ -47871,7 +47899,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 45.18,
+        price: 47.2,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F064124-tchoukball-a-main-sporti-noir-tu",
@@ -47880,7 +47908,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 45.18,
+        price: 47.2,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F064124-tchoukball-a-main-sporti-noir-tu",
@@ -47898,7 +47926,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.58,
+        price: 21.6,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923795608&a=3013769&m=65912",
@@ -47907,7 +47935,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.55,
+        price: 20.47,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063440-marqueurs-classiques-sporti-x60-noir-orange-blanc-tu",
@@ -47916,7 +47944,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 19.55,
+        price: 20.47,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063440-marqueurs-classiques-sporti-x60-noir-orange-blanc-tu",
@@ -47934,7 +47962,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 30.11,
+        price: 31.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F014080-marqueur-tennis-de-table-pliable-sporti-noir-multicolore-tu",
@@ -47952,7 +47980,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 309.34,
+        price: 336.14,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47038260825&a=3013769&m=65912",
@@ -47960,17 +47988,8 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
         sizes: [],
       },
       {
-        store: "SportIsGoodES",
-        price: 319.25,
-        shipping: 10.49,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47189178089&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fp%2Fsporti-024300-jaune-6b1028063bc24-1.webp&feedId=119546&k=c67506869a322ff5eef566cc50da1296dee3ef06",
-        sizes: [],
-      },
-      {
         store: "FootStoreFR",
-        price: 306.44,
+        price: 332.88,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F024300-materiel-d-entrainement-kit-complet-sporti-beeper-pro-jaune-tu",
@@ -47979,7 +47998,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 306.44,
+        price: 332.88,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F024300-materiel-d-entrainement-kit-complet-sporti-beeper-pro-jaune-tu",
@@ -48033,7 +48052,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 75.42,
+        price: 78.8,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923787912&a=3013769&m=65912",
@@ -48042,7 +48061,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 73.94,
+        price: 77.19,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063428-multimarqueurs-geant-hauteur-15cm-lot-de-40-multi-couleur-tu",
@@ -48051,7 +48070,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 73.94,
+        price: 77.19,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063428-multimarqueurs-geant-hauteur-15cm-lot-de-40-multi-couleur-tu",
@@ -48069,7 +48088,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 28.72,
+        price: 30.09,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894336&a=3013769&m=65912",
@@ -48078,7 +48097,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 27.61,
+        price: 28.88,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F062994-multimarqueurs-geants-avec-encoches-sporti-multicolore-tu",
@@ -48087,7 +48106,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 27.61,
+        price: 28.88,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F062994-multimarqueurs-geants-avec-encoches-sporti-multicolore-tu",
@@ -48105,7 +48124,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 16.4,
+        price: 17.2,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923783674&a=3013769&m=65912",
@@ -48114,7 +48133,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 15.4,
+        price: 16.14,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063174-multimarqueurs-classiques-lot-de-40-sporti-multi-couleur",
@@ -48123,7 +48142,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 15.4,
+        price: 16.14,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063174-multimarqueurs-classiques-lot-de-40-sporti-multi-couleur",
@@ -48141,7 +48160,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.07,
+        price: 26.9,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38259048609&a=3013769&m=65912",
@@ -48150,7 +48169,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.99,
+        price: 26.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F025008-lattes-d-entrainement-sporti-x10-blanc-tu",
@@ -48159,7 +48178,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 24.99,
+        price: 26.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F025008-lattes-d-entrainement-sporti-x10-blanc-tu",
@@ -48177,7 +48196,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 152.77,
+        price: 159.45,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40329631586&a=3013769&m=65912",
@@ -48186,7 +48205,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 151.71,
+        price: 158.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065118-jaune-noir-paire-de-filets-foot-a-11-europeen-bicolore-pp-tresse-4mm-simple-maille-120-nid-d-abeille-sporti-jaune-noir-tu",
@@ -48195,7 +48214,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 152.88,
+        price: 159.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065118-jaune-noir-paire-de-filets-foot-a-11-europeen-bicolore-pp-tresse-4mm-simple-maille-120-nid-d-abeille-sporti-jaune-noir-tu",
@@ -48213,7 +48232,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 152.77,
+        price: 159.45,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894346&a=3013769&m=65912",
@@ -48231,7 +48250,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 152.77,
+        price: 159.45,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38857648640&a=3013769&m=65912",
@@ -48240,7 +48259,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 151.71,
+        price: 158.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065118-blanc-bleu-paire-de-filets-foot-a-11-europeen-bicolore-pp-tresse-4mm-simple-maille-120-nid-d-abeille-sporti-blanc-bleu-tu",
@@ -48249,7 +48268,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 152.88,
+        price: 159.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065118-blanc-bleu-paire-de-filets-foot-a-11-europeen-bicolore-pp-tresse-4mm-simple-maille-120-nid-d-abeille-sporti-blanc-bleu-tu",
@@ -48267,7 +48286,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 152.77,
+        price: 159.45,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38857648641&a=3013769&m=65912",
@@ -48285,7 +48304,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 152.77,
+        price: 159.45,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40329631585&a=3013769&m=65912",
@@ -48303,7 +48322,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 152.77,
+        price: 159.45,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40329631587&a=3013769&m=65912",
@@ -48312,7 +48331,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 151.71,
+        price: 158.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065118-noir-orange-paire-de-filets-foot-a-11-europeen-bicolore-pp-tresse-4mm-simple-maille-120-nid-d-abeille-sporti-noir-orange-tu",
@@ -48321,7 +48340,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 152.88,
+        price: 159.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065118-noir-orange-paire-de-filets-foot-a-11-europeen-bicolore-pp-tresse-4mm-simple-maille-120-nid-d-abeille-sporti-noir-orange-tu",
@@ -48339,7 +48358,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 152.77,
+        price: 159.45,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40329631588&a=3013769&m=65912",
@@ -48348,7 +48367,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 151.71,
+        price: 158.3,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065118-rouge-noir-paire-de-filets-foot-a-11-europeen-bicolore-pp-tresse-4mm-simple-maille-120-nid-d-abeille-sporti-rouge-noir-tu",
@@ -48357,7 +48376,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 152.88,
+        price: 159.51,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065118-rouge-noir-paire-de-filets-foot-a-11-europeen-bicolore-pp-tresse-4mm-simple-maille-120-nid-d-abeille-sporti-rouge-noir-tu",
@@ -48483,7 +48502,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 83.69,
+        price: 87.42,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41446541227&a=3013769&m=65912",
@@ -48492,7 +48511,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 82.14,
+        price: 85.74,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F060142-peinture-sporti-ligne-sporti-elite-pro-blanc-tu",
@@ -48501,7 +48520,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 82.14,
+        price: 85.74,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F060142-peinture-sporti-ligne-sporti-elite-pro-blanc-tu",
@@ -48591,7 +48610,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 174.87,
+        price: 182.5,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40329628635&a=3013769&m=65912",
@@ -48600,7 +48619,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 173.63,
+        price: 181.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065210-blanc-vert-filet-de-football-a-11-nid-d-abeille-bicolore-blanc-vert-tu",
@@ -48609,7 +48628,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 174.79,
+        price: 182.37,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065210-blanc-vert-filet-de-football-a-11-nid-d-abeille-bicolore-blanc-vert-tu",
@@ -48628,7 +48647,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       {
         store: "FootStoreES",
         price: 101.99,
-        priceMax: 138.04,
+        priceMax: 144.09,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42528996600&a=3013769&m=65912",
@@ -48647,35 +48666,35 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       {
         store: "FootStoreFR",
         price: 101.61,
-        priceMax: 137.1,
+        priceMax: 143.06,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065116-blanc-vert-filet-de-foot-a-11-sporti-bicolore-blanc-vert-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/6/5/65116.webp",
         sizes: ["TU"],
         sizePrices: [
-          { size: "TU", price: 137.1, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065116-jaune-noir-filet-de-foot-a-11-sporti-bicolore-jaune-noir-tu" },
-          { size: "TU", price: 137.1, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065116-blanc-bleu-filet-de-foot-a-11-sporti-bicolore-blanc-bleu-tu" },
+          { size: "TU", price: 143.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065116-jaune-noir-filet-de-foot-a-11-sporti-bicolore-jaune-noir-tu" },
+          { size: "TU", price: 143.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065116-blanc-bleu-filet-de-foot-a-11-sporti-bicolore-blanc-bleu-tu" },
           { size: "TU", price: 101.61, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065116-blanc-vert-filet-de-foot-a-11-sporti-bicolore-blanc-vert-tu" },
-          { size: "TU", price: 137.1, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065116-blanc-rouge-filet-de-foot-a-11-sporti-bicolore-blanc-rouge-tu" },
-          { size: "TU", price: 137.1, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065116-rouge-noir-filet-de-foot-a-11-sporti-bicolore-rouge-noir-tu" },
+          { size: "TU", price: 143.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065116-blanc-rouge-filet-de-foot-a-11-sporti-bicolore-blanc-rouge-tu" },
+          { size: "TU", price: 143.06, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065116-rouge-noir-filet-de-foot-a-11-sporti-bicolore-rouge-noir-tu" },
         ],
       },
       {
         store: "SportIsGoodFR",
         price: 102.48,
-        priceMax: 138.27,
+        priceMax: 144.28,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065116-blanc-vert-filet-de-foot-a-11-sporti-bicolore-blanc-vert-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/6/5/65116.webp",
         sizes: ["TU"],
         sizePrices: [
-          { size: "TU", price: 138.27, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065116-jaune-noir-filet-de-foot-a-11-sporti-bicolore-jaune-noir-tu" },
-          { size: "TU", price: 138.27, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065116-blanc-bleu-filet-de-foot-a-11-sporti-bicolore-blanc-bleu-tu" },
+          { size: "TU", price: 144.28, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065116-jaune-noir-filet-de-foot-a-11-sporti-bicolore-jaune-noir-tu" },
+          { size: "TU", price: 144.28, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065116-blanc-bleu-filet-de-foot-a-11-sporti-bicolore-blanc-bleu-tu" },
           { size: "TU", price: 102.48, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065116-blanc-vert-filet-de-foot-a-11-sporti-bicolore-blanc-vert-tu" },
-          { size: "TU", price: 138.27, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065116-blanc-rouge-filet-de-foot-a-11-sporti-bicolore-blanc-rouge-tu" },
-          { size: "TU", price: 138.27, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065116-rouge-noir-filet-de-foot-a-11-sporti-bicolore-rouge-noir-tu" },
+          { size: "TU", price: 144.28, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065116-blanc-rouge-filet-de-foot-a-11-sporti-bicolore-blanc-rouge-tu" },
+          { size: "TU", price: 144.28, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065116-rouge-noir-filet-de-foot-a-11-sporti-bicolore-rouge-noir-tu" },
         ],
       },
     ],
@@ -48689,7 +48708,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 49.64,
+        price: 51.91,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38857648599&a=3013769&m=65912",
@@ -48698,7 +48717,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 49.44,
+        price: 51.64,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F065097-filet-foot-a-11-but-transportable-tresse-3mm-maille-145-sporti-noir-tu",
@@ -48707,7 +48726,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 50.6,
+        price: 52.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F065097-filet-foot-a-11-but-transportable-tresse-3mm-maille-145-sporti-noir-tu",
@@ -48905,7 +48924,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 27.54,
+        price: 28.86,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40965026497&a=3013769&m=65912",
@@ -48914,7 +48933,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 27.52,
+        price: 28.79,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F064213f-filet-de-rechange-pour-mini-but-pliable-ref-064213-sporti-noir-blanc-tu",
@@ -48923,7 +48942,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 28.69,
+        price: 28.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F064213f-filet-de-rechange-pour-mini-but-pliable-ref-064213-sporti-noir-blanc-tu",
@@ -49103,7 +49122,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 16.5,
+        price: 16.9,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44188986622&a=3013769&m=65912",
@@ -49112,7 +49131,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 16.56,
+        price: 16.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F064130f-filet-de-rechange-pour-but-reversible-sporti-200-x-130-x-90-cm-blanc-tu",
@@ -49813,7 +49832,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 23.86,
+        price: 24.9,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46004645770&a=3013769&m=65912",
@@ -49822,7 +49841,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.87,
+        price: 24.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063152-sifflet-fox-avec-support-doigt-magnetique-sporti-noir-tu",
@@ -49831,7 +49850,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 23.19,
+        price: 24.27,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063152-sifflet-fox-avec-support-doigt-magnetique-sporti-noir-tu",
@@ -49957,7 +49976,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 31.96,
+        price: 33.47,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45184713063&a=3013769&m=65912",
@@ -49966,7 +49985,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.9,
+        price: 33.36,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F069001-support-cerceaux-mural-sporti-noir-tu",
@@ -49975,7 +49994,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 33.07,
+        price: 34.57,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F069001-support-cerceaux-mural-sporti-noir-tu",
@@ -49993,7 +50012,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 31.96,
+        price: 33.47,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37593662535&a=3013769&m=65912",
@@ -50002,7 +50021,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 30.87,
+        price: 32.28,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063253-petit-tableau-recto-verso-foot-30x45-cm-sporti-blanc-tu",
@@ -50011,7 +50030,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 30.87,
+        price: 32.28,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063253-petit-tableau-recto-verso-foot-30x45-cm-sporti-blanc-tu",
@@ -50029,7 +50048,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 40.07,
+        price: 41.92,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894420&a=3013769&m=65912",
@@ -50038,7 +50057,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 38.9,
+        price: 40.66,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063210-tableau-tactique-90x60cm-sporti-blanc-tu",
@@ -50047,7 +50066,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 38.9,
+        price: 40.66,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063210-tableau-tactique-90x60cm-sporti-blanc-tu",
@@ -50065,7 +50084,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.13,
+        price: 33.65,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45940197154&a=3013769&m=65912",
@@ -50074,7 +50093,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.03,
+        price: 32.45,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063299-taktifol-football-special-surface-de-reparation-sporti-blanc-tu",
@@ -50083,7 +50102,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 31.03,
+        price: 32.45,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063299-taktifol-football-special-surface-de-reparation-sporti-blanc-tu",
@@ -50101,7 +50120,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 32.13,
+        price: 33.65,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44671991536&a=3013769&m=65912",
@@ -50110,7 +50129,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.03,
+        price: 32.45,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F063297-taktifol-universel-sporti-noir-tu",
@@ -50119,7 +50138,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 31.03,
+        price: 32.45,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F063297-taktifol-universel-sporti-noir-tu",
@@ -50173,7 +50192,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 182.23,
+        price: 190.18,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45263172638&a=3013769&m=65912",
@@ -50182,7 +50201,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 180.32,
+        price: 188.14,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F064121-tchoukball-4-cotes-sporti-noir-tu",
@@ -50191,7 +50210,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 180.32,
+        price: 188.14,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F064121-tchoukball-4-cotes-sporti-noir-tu",
@@ -50209,7 +50228,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 112.25,
+        price: 117.2,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894425&a=3013769&m=65912",
@@ -50218,7 +50237,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 110.92,
+        price: 115.76,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F064226-tchoukball-sporti-noir-tu",
@@ -50227,7 +50246,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 110.92,
+        price: 115.76,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F064226-tchoukball-sporti-noir-tu",
@@ -50317,7 +50336,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 53.83,
+        price: 56.27,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923793223&a=3013769&m=65912",
@@ -50326,7 +50345,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 52.98,
+        price: 55.34,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F060063-power-speed-noir-rouge-tu",
@@ -50335,7 +50354,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 52.98,
+        price: 55.34,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F060063-power-speed-noir-rouge-tu",
@@ -50353,7 +50372,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 45.52,
+        price: 47.62,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894218&a=3013769&m=65912",
@@ -50362,7 +50381,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 44.74,
+        price: 46.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F060119-chauss-propre-sporti-bleu-tu",
@@ -50371,7 +50390,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 44.74,
+        price: 46.75,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F060119-chauss-propre-sporti-bleu-tu",
@@ -50812,7 +50831,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 30.38,
+        price: 31.82,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38342567194&a=3013769&m=65912",
@@ -50821,7 +50840,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 30.33,
+        price: 31.72,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F489005-3800-echelle-de-rythme-stanno-orange-black-tu",
@@ -50830,7 +50849,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 31.5,
+        price: 32.93,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F489005-3800-echelle-de-rythme-stanno-orange-black-tu",
@@ -50848,7 +50867,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 42.81,
+        price: 44.78,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=39114484108&a=3013769&m=65912",
@@ -50857,7 +50876,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 42.66,
+        price: 44.57,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F489823-0000-ensemble-de-cones-d-entrainement-stanno-multicolore-tu",
@@ -50866,7 +50885,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 43.83,
+        price: 44.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F489823-0000-ensemble-de-cones-d-entrainement-stanno-multicolore-tu",
@@ -50920,7 +50939,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 51.1,
+        price: 53.42,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38000754916&a=3013769&m=65912",
@@ -50929,7 +50948,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 50.88,
+        price: 53.14,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F489844-0000-lots-de-20-cones-d-entrainement-stanno-multicolore-tu",
@@ -50938,7 +50957,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 52.04,
+        price: 54.36,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F489844-0000-lots-de-20-cones-d-entrainement-stanno-multicolore-tu",
@@ -52839,7 +52858,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.56,
+        price: 27.84,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=45515602637&a=3013769&m=65912",
@@ -52848,7 +52867,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 24.94,
+        price: 26.09,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fflexoring-vrac-sveltus-gris-tu",
@@ -52857,7 +52876,7 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 24.94,
+        price: 26.09,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fflexoring-vrac-sveltus-gris-tu",
@@ -52884,6 +52903,9 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk10: TrainingProduct[] = [
   {
     id: "sveltus-haie-de-velocite-sveltus-orange",
     brand: "Sveltus",
@@ -52938,9 +52960,6 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk10: TrainingProduct[] = [
   {
     id: "sveltus-manguito-elastico-de-resistencia-qrcode-sveltus-elasti-ring-azul",
     brand: "Sveltus",
@@ -55689,6 +55708,42 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     ],
   },
   {
+    id: "thera-band-bandas-elasticas-thera-band-latex-free-jaune",
+    brand: "Thera-Band",
+    model: "Bandas elásticas Thera-Band Latex-Free - Jaune",
+    colour: "Jaune",
+    type: "elasticos",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 107.03,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47203199760&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ft%2Fh%2Fthera-band-g2240-jaune-6afc5da6b9953-1.webp&feedId=89032&k=c208e24e4d98c1c707db177987456143e98d5698",
+        sizes: ["14.3x11x14.3 cm"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 106.4,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fg2240-bandes-elastique-thera-band-latex-free-jaune-14-3x11x14-3-cm",
+        imageUrl: "https://cdn.blazimg.com/1800/product/t/h/thera-band-g2240-jaune-6afc5da6b9953-1.webp",
+        sizes: ["14.3x11x14.3 cm"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 107.51,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fg2240-bandes-elastique-thera-band-latex-free-jaune-14-3x11x14-3-cm",
+        imageUrl: "https://cdn.blazimg.com/1800/product/t/h/thera-band-g2240-jaune-6afc5da6b9953-1.webp",
+        sizes: ["14.3x11x14.3 cm"],
+      },
+    ],
+  },
+  {
     id: "thera-band-entrenador-de-mano-thera-band-verde",
     brand: "Thera-Band",
     model: "Entrenador de mano Thera-Band - Verde",
@@ -55923,6 +55978,42 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     ],
   },
   {
+    id: "togu-equipo-de-entrenamiento-togu-brasil-aqua-x2-verde",
+    brand: "TOGU",
+    model: "Equipo de entrenamiento TOGU Brasil Aqua (x2) - Verde",
+    colour: "Verde",
+    type: "material",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 43.5,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=42529857911&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ft%2Fo%2Ftogu_w2919_green_1.webp&feedId=89032&k=aef969957c4ae89f138b753fb700b84eb79eda42",
+        sizes: [],
+      },
+      {
+        store: "FootStoreFR",
+        price: 43.4,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fw2919-materiel-d-entrainement-togu-brasil-aqua-x2-green-tu",
+        imageUrl: "https://cdn.blazimg.com/1800/product/t/o/togu_w2919_green_1.webp",
+        sizes: ["TU"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 44.51,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fw2919-materiel-d-entrainement-togu-brasil-aqua-x2-green-tu",
+        imageUrl: "https://cdn.blazimg.com/1800/product/t/o/togu_w2919_green_1.webp",
+        sizes: ["TU"],
+      },
+    ],
+  },
+  {
     id: "togu-equipo-de-entrenamiento-togu-brasil-base-verde",
     brand: "TOGU",
     model: "Equipo de entrenamiento TOGU Brasil Base - Verde",
@@ -56111,7 +56202,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodES",
-        price: 39.0,
+        price: 36.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46905664192&a=3013769&m=65906",
@@ -56138,7 +56229,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodES",
-        price: 23.0,
+        price: 24.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46890530210&a=3013769&m=65906",
@@ -56165,7 +56256,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodES",
-        price: 34.0,
+        price: 35.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46905656384&a=3013769&m=65906",
@@ -56174,7 +56265,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 36.0,
+        price: 35.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftec8-echelle-de-coordination-toolz-vert-noir-green-8-m",
@@ -56228,7 +56319,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 41.98,
+        price: 43.92,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923793226&a=3013769&m=65912",
@@ -56237,7 +56328,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 40.23,
+        price: 42.04,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fharnais-de-resistance-double",
@@ -56246,7 +56337,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 40.23,
+        price: 42.04,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fharnais-de-resistance-double",
@@ -56534,7 +56625,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 21.07,
+        price: 21.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffi712-bande-elastique-de-resistance-1-m-x-32-mm-x-4-5-mm-violet-tu",
@@ -56543,7 +56634,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 21.07,
+        price: 21.9,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffi712-bande-elastique-de-resistance-1-m-x-32-mm-x-4-5-mm-violet-tu",
@@ -56561,7 +56652,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 23.75,
+        price: 24.9,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923795293&a=3013769&m=65912",
@@ -56570,7 +56661,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 22.14,
+        price: 23.18,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fbande-elastique-de-resistance-1040x44x4-5-mm-tremblay-vert-tu",
@@ -56579,7 +56670,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 22.14,
+        price: 23.18,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fbande-elastique-de-resistance-1040x44x4-5-mm-tremblay-vert-tu",
@@ -56597,7 +56688,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 14.96,
+        price: 15.74,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923783562&a=3013769&m=65912",
@@ -56606,7 +56697,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 13.43,
+        price: 14.09,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fbande-elastique-de-resistance-1mx22mmx4-5mm",
@@ -56615,7 +56706,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 13.43,
+        price: 14.09,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fbande-elastique-de-resistance-1mx22mmx4-5mm",
@@ -56858,7 +56949,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.87,
+        price: 16.69,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923795180&a=3013769&m=65912",
@@ -56867,7 +56958,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 15.34,
+        price: 16.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsocle-lestable-tremblay-jaune-tu",
@@ -56876,7 +56967,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 15.34,
+        price: 16.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fsocle-lestable-tremblay-jaune-tu",
@@ -57119,7 +57210,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 18.89,
+        price: 19.78,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fpompe-verticale-avec-manometre",
@@ -57128,7 +57219,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 18.89,
+        price: 19.78,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fpompe-verticale-avec-manometre",
@@ -57362,7 +57453,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.65,
+        price: 27.93,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529386056&a=3013769&m=65912",
@@ -57371,7 +57462,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1511-2-52-chasubles-numerotees-de-11-a-15-tremblay-ct-x5-orange-l",
@@ -57380,7 +57471,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1511-2-52-chasubles-numerotees-de-11-a-15-tremblay-ct-x5-orange-l",
@@ -57398,7 +57489,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.65,
+        price: 27.93,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529386057&a=3013769&m=65912",
@@ -57407,7 +57498,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1511-1-70-chasubles-numerotees-de-11-a-15-tremblay-ct-x5-vert-s",
@@ -57416,7 +57507,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1511-1-70-chasubles-numerotees-de-11-a-15-tremblay-ct-x5-vert-s",
@@ -57434,7 +57525,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.65,
+        price: 27.93,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529386058&a=3013769&m=65912",
@@ -57443,7 +57534,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1516-1-52-chasubles-numerotees-de-16-a-20-tremblay-ct-x5-orange-s",
@@ -57452,7 +57543,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1516-1-52-chasubles-numerotees-de-16-a-20-tremblay-ct-x5-orange-s",
@@ -57470,7 +57561,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 44.88,
+        price: 46.94,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923871713&a=3013769&m=65912",
@@ -57479,7 +57570,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 44.17,
+        price: 46.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1510-chasubles-tremblay-numerotees-de-1-a-10-x10-jaune",
@@ -57488,7 +57579,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 44.17,
+        price: 46.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1510-chasubles-tremblay-numerotees-de-1-a-10-x10-jaune",
@@ -57506,7 +57597,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 44.88,
+        price: 46.94,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38018919028&a=3013769&m=65912",
@@ -57515,7 +57606,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 44.17,
+        price: 46.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1510-chasubles-tremblay-numerotees-de-1-a-10-x10-bleu",
@@ -57524,7 +57615,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 44.17,
+        price: 46.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1510-chasubles-tremblay-numerotees-de-1-a-10-x10-bleu",
@@ -57542,7 +57633,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 44.88,
+        price: 46.94,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38018919030&a=3013769&m=65912",
@@ -57551,7 +57642,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 44.17,
+        price: 46.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1510-chasubles-tremblay-numerotees-de-1-a-10-x10-orange",
@@ -57560,7 +57651,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 44.17,
+        price: 46.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1510-chasubles-tremblay-numerotees-de-1-a-10-x10-orange",
@@ -57578,7 +57669,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 44.88,
+        price: 46.94,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38018919029&a=3013769&m=65912",
@@ -57587,7 +57678,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 44.17,
+        price: 46.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1510-chasubles-tremblay-numerotees-de-1-a-10-x10-vert",
@@ -57596,7 +57687,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 44.17,
+        price: 46.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1510-chasubles-tremblay-numerotees-de-1-a-10-x10-vert",
@@ -58334,7 +58425,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 30.29,
+        price: 31.73,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529386052&a=3013769&m=65912",
@@ -58343,7 +58434,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 30.25,
+        price: 31.63,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fen204-maxi-cones-d-entrainement-avec-support-tremblay-ct-x12-jaune-tu",
@@ -58352,7 +58443,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 31.41,
+        price: 32.85,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fen204-maxi-cones-d-entrainement-avec-support-tremblay-ct-x12-jaune-tu",
@@ -58658,7 +58749,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.65,
+        price: 27.93,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38667989455&a=3013769&m=65912",
@@ -58667,7 +58758,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.63,
+        price: 27.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fen253-0-30-double-echelle-d-entr-4-m-jaune-tu",
@@ -58676,7 +58767,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 27.8,
+        price: 29.08,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fen253-0-30-double-echelle-d-entr-4-m-jaune-tu",
@@ -58730,7 +58821,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 22.09,
+        price: 23.17,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923784753&a=3013769&m=65912",
@@ -58739,7 +58830,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 20.5,
+        price: 21.46,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Felastiband-tremblay-15-kg-noir",
@@ -58748,7 +58839,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 20.5,
+        price: 21.46,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Felastiband-tremblay-15-kg-noir",
@@ -58847,7 +58938,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 18.61,
+        price: 19.54,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40109625065&a=3013769&m=65912",
@@ -58856,7 +58947,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 18.66,
+        price: 19.54,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fen252-0-30-echelle-de-rythme-simple-4-m-jaune-tu",
@@ -58865,7 +58956,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 19.83,
+        price: 20.76,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fen252-0-30-echelle-de-rythme-simple-4-m-jaune-tu",
@@ -58883,7 +58974,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 52.92,
+        price: 55.33,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37800095189&a=3013769&m=65912",
@@ -58892,7 +58983,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 52.69,
+        price: 55.03,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fechelle-de-rythme-en-croix-tremblay-jaune-tu",
@@ -58901,7 +58992,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 53.85,
+        price: 56.25,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fechelle-de-rythme-en-croix-tremblay-jaune-tu",
@@ -58955,6 +59046,9 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk11: TrainingProduct[] = [
   {
     id: "tremblay-ct-escala-ritmica-de-tremblay-8m-amarillo",
     brand: "Tremblay CT",
@@ -58964,7 +59058,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.69,
+        price: 36.31,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923795184&a=3013769&m=65912",
@@ -58973,7 +59067,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 34.6,
+        price: 36.17,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fen316-0-30-echelle-de-rythme-tremblay-8m-jaune-tu",
@@ -58982,7 +59076,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 35.77,
+        price: 37.39,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fen316-0-30-echelle-de-rythme-tremblay-8m-jaune-tu",
@@ -59072,7 +59166,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 209.72,
+        price: 218.85,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923795278&a=3013769&m=65912",
@@ -59081,7 +59175,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 208.19,
+        price: 217.2,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fff1114e-0-20-filet-football-europeen-4-mm-mt-120-hexagonale-tremblay-x2-blanc-tu",
@@ -59090,7 +59184,7 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 209.36,
+        price: 218.42,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fff1114e-0-20-filet-football-europeen-4-mm-mt-120-hexagonale-tremblay-x2-blanc-tu",
@@ -59099,9 +59193,6 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk11: TrainingProduct[] = [
   {
     id: "tremblay-ct-grasa-de-foca-zapatos-tremblay-blanco",
     brand: "Tremblay CT",
@@ -59201,7 +59292,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 33.19,
+        price: 34.76,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=39717696966&a=3013769&m=65912",
@@ -59210,7 +59301,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 32.06,
+        price: 33.52,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fent350-0-40-implants-et-enfoncoir-marquage-sol-tremblay-ct-x25-bleu-tu",
@@ -59219,7 +59310,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 32.06,
+        price: 33.52,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fent350-0-40-implants-et-enfoncoir-marquage-sol-tremblay-ct-x25-bleu-tu",
@@ -59282,7 +59373,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 17.39,
+        price: 17.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffb003-jeu-de-4-sandows-rouge-tu",
@@ -59291,7 +59382,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 17.39,
+        price: 17.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffb003-jeu-de-4-sandows-rouge-tu",
@@ -59309,7 +59400,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 26.76,
+        price: 27.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fen111-0-40-kit-d-entrainement-tremblay-ct-socle-lourd-bleu-1-60-m",
@@ -59318,7 +59409,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.76,
+        price: 27.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fen111-0-40-kit-d-entrainement-tremblay-ct-socle-lourd-bleu-1-60-m",
@@ -59417,7 +59508,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 31.79,
+        price: 33.29,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923964118&a=3013769&m=65912",
@@ -59426,7 +59517,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 31.73,
+        price: 33.17,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fen142-kit-de-delimitation-avec-40-cone-d-entrainement-extra-souples-tremblay-ct-bleu-tu",
@@ -59435,7 +59526,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 32.89,
+        price: 34.39,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fen142-kit-de-delimitation-avec-40-cone-d-entrainement-extra-souples-tremblay-ct-bleu-tu",
@@ -59498,7 +59589,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.18,
+        price: 28.71,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46318033599&a=3013769&m=65912",
@@ -59506,17 +59597,8 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
         sizes: ["1.60 m"],
       },
       {
-        store: "SportIsGoodES",
-        price: 28.43,
-        shipping: 10.49,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877244542&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ft%2Fr%2Ftremblay-ct-en111-0-50-rouge-6acf609d836c8-1.webp&feedId=119546&k=6583499af92fb1916ab1e2d156429bce2772be29",
-        sizes: ["1.60 m"],
-      },
-      {
         store: "FootStoreFR",
-        price: 25.63,
+        price: 27.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fen111-0-50-kit-d-entrainement-tremblay-ct-socle-lourd-rouge-1-60-m",
@@ -59525,7 +59607,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 25.63,
+        price: 27.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fen111-0-50-kit-d-entrainement-tremblay-ct-socle-lourd-rouge-1-60-m",
@@ -59579,7 +59661,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.65,
+        price: 27.93,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923976944&a=3013769&m=65912",
@@ -59588,7 +59670,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1511-2-30-lo-de-5-chasubles-numerotees-de-11-a-15-tremblay-ct-jaune-l",
@@ -59597,7 +59679,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1511-2-30-lo-de-5-chasubles-numerotees-de-11-a-15-tremblay-ct-jaune-l",
@@ -59615,7 +59697,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.65,
+        price: 27.93,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529464177&a=3013769&m=65912",
@@ -59624,7 +59706,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1511-2-40-lo-de-5-chasubles-numerotees-de-11-a-15-tremblay-ct-bleu-l",
@@ -59633,7 +59715,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1511-2-40-lo-de-5-chasubles-numerotees-de-11-a-15-tremblay-ct-bleu-l",
@@ -59651,7 +59733,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.65,
+        price: 27.93,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529464178&a=3013769&m=65912",
@@ -59660,7 +59742,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1511-1-52-lo-de-5-chasubles-numerotees-de-11-a-15-tremblay-ct-orange-s",
@@ -59669,7 +59751,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1511-1-52-lo-de-5-chasubles-numerotees-de-11-a-15-tremblay-ct-orange-s",
@@ -59687,7 +59769,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.65,
+        price: 27.93,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529464179&a=3013769&m=65912",
@@ -59696,7 +59778,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1511-2-70-lo-de-5-chasubles-numerotees-de-11-a-15-tremblay-ct-vert-l",
@@ -59705,7 +59787,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1511-2-70-lo-de-5-chasubles-numerotees-de-11-a-15-tremblay-ct-vert-l",
@@ -59723,7 +59805,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.65,
+        price: 27.93,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923976945&a=3013769&m=65912",
@@ -59732,7 +59814,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1516-2-30-lo-de-5-chasubles-numerotees-de-16-a-20-tremblay-ct-jaune-l",
@@ -59741,7 +59823,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1516-2-30-lo-de-5-chasubles-numerotees-de-16-a-20-tremblay-ct-jaune-l",
@@ -59759,7 +59841,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.65,
+        price: 27.93,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529464180&a=3013769&m=65912",
@@ -59768,7 +59850,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1516-2-40-lo-de-5-chasubles-numerotees-de-16-a-20-tremblay-ct-bleu-l",
@@ -59777,7 +59859,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1516-2-40-lo-de-5-chasubles-numerotees-de-16-a-20-tremblay-ct-bleu-l",
@@ -59795,7 +59877,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.65,
+        price: 27.93,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529464181&a=3013769&m=65912",
@@ -59804,7 +59886,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1516-2-52-lo-de-5-chasubles-numerotees-de-16-a-20-tremblay-ct-orange-l",
@@ -59813,7 +59895,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1516-2-52-lo-de-5-chasubles-numerotees-de-16-a-20-tremblay-ct-orange-l",
@@ -59831,7 +59913,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 26.65,
+        price: 27.93,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529464182&a=3013769&m=65912",
@@ -59840,7 +59922,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1516-2-70-lo-de-5-chasubles-numerotees-de-16-a-20-tremblay-ct-vert-l",
@@ -59849,7 +59931,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.09,
+        price: 27.29,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1516-2-70-lo-de-5-chasubles-numerotees-de-16-a-20-tremblay-ct-vert-l",
@@ -60155,7 +60237,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 41.98,
+        price: 43.92,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529386048&a=3013769&m=65912",
@@ -60164,7 +60246,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 40.77,
+        price: 42.6,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fpr23-0-30-marquages-rectangles-4-equerres-tremblay-ct-x24-jaune-tu",
@@ -60173,7 +60255,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 40.77,
+        price: 42.6,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fpr23-0-30-marquages-rectangles-4-equerres-tremblay-ct-x24-jaune-tu",
@@ -60191,7 +60273,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 41.98,
+        price: 43.92,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529386049&a=3013769&m=65912",
@@ -60200,7 +60282,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 40.77,
+        price: 42.6,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fpr23-0-50-marquages-rectangles-4-equerres-tremblay-ct-x24-rouge-tu",
@@ -60209,7 +60291,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 40.77,
+        price: 42.6,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fpr23-0-50-marquages-rectangles-4-equerres-tremblay-ct-x24-rouge-tu",
@@ -60227,7 +60309,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 28.88,
+        price: 30.26,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529386046&a=3013769&m=65912",
@@ -60236,7 +60318,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 27.78,
+        price: 29.06,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fpr26-0-30-marquages-rectangle-avec-suspension-tremblay-ct-gy18-x10-jaune-tu",
@@ -60245,7 +60327,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 27.78,
+        price: 29.06,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fpr26-0-30-marquages-rectangle-avec-suspension-tremblay-ct-gy18-x10-jaune-tu",
@@ -60263,7 +60345,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.1,
+        price: 21.1,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529386047&a=3013769&m=65912",
@@ -60272,7 +60354,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 19.07,
+        price: 19.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fpr24-0-30-marquages-rectangle-tremblay-ct-gy21-x10-jaune-tu",
@@ -60281,7 +60363,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 19.07,
+        price: 19.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fpr24-0-30-marquages-rectangle-tremblay-ct-gy21-x10-jaune-tu",
@@ -60344,7 +60426,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.72,
+        price: 30.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fen111-0-70-materiel-d-entrainement-de-musculation-tremblay-ct-vert-1-60-m",
@@ -60353,7 +60435,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 29.72,
+        price: 30.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fen111-0-70-materiel-d-entrainement-de-musculation-tremblay-ct-vert-1-60-m",
@@ -60380,7 +60462,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 29.72,
+        price: 30.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fen550-0-38-materiel-d-entrainement-coupelle-triangulaires-tremblay-ct-x50-jaune-orange-7-18x18-cm",
@@ -60389,7 +60471,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 29.72,
+        price: 30.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fen550-0-38-materiel-d-entrainement-coupelle-triangulaires-tremblay-ct-x50-jaune-orange-7-18x18-cm",
@@ -60497,7 +60579,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 41.98,
+        price: 43.92,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529386053&a=3013769&m=65912",
@@ -60506,7 +60588,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 40.77,
+        price: 42.6,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fpr27-paires-de-marquage-sol-mains-et-pieds-tremblay-ct-x10-jaune-rouge-tu",
@@ -60515,7 +60597,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 40.77,
+        price: 42.6,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fpr27-paires-de-marquage-sol-mains-et-pieds-tremblay-ct-x10-jaune-rouge-tu",
@@ -60650,7 +60732,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 44.88,
+        price: 46.94,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44444974912&a=3013769&m=65912",
@@ -60659,7 +60741,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 44.17,
+        price: 46.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1510-1-30-chasuble-numerotees-de-1-a-10-tremblay-ct-jaune-s",
@@ -60668,7 +60750,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 44.17,
+        price: 46.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1510-1-30-chasuble-numerotees-de-1-a-10-tremblay-ct-jaune-s",
@@ -60686,7 +60768,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 44.88,
+        price: 46.94,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529553914&a=3013769&m=65912",
@@ -60695,7 +60777,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 44.17,
+        price: 46.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1510-1-40-chasuble-numerotees-de-1-a-10-tremblay-ct-bleu-s",
@@ -60704,7 +60786,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 44.17,
+        price: 46.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1510-1-40-chasuble-numerotees-de-1-a-10-tremblay-ct-bleu-s",
@@ -60731,7 +60813,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.09,
+        price: 26.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1511-1-30-chasuble-numerotees-de-11-a-15-tremblay-ct-1-jaune-s",
@@ -60740,7 +60822,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.09,
+        price: 26.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1511-1-30-chasuble-numerotees-de-11-a-15-tremblay-ct-1-jaune-s",
@@ -60767,7 +60849,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.09,
+        price: 26.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1516-1-30-chasuble-numerotees-de-16-a-20-tremblay-ct-jaune-s",
@@ -60776,7 +60858,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.09,
+        price: 26.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1516-1-30-chasuble-numerotees-de-16-a-20-tremblay-ct-jaune-s",
@@ -60803,7 +60885,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.09,
+        price: 26.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1516-1-40-chasuble-numerotees-de-16-a-20-tremblay-ct-bleu-s",
@@ -60812,7 +60894,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.09,
+        price: 26.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1516-1-40-chasuble-numerotees-de-16-a-20-tremblay-ct-bleu-s",
@@ -60839,7 +60921,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 26.09,
+        price: 26.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fte1516-1-70-chasuble-numerotees-de-16-a-20-tremblay-ct-vert-s",
@@ -60848,7 +60930,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 26.09,
+        price: 26.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fte1516-1-70-chasuble-numerotees-de-16-a-20-tremblay-ct-vert-s",
@@ -61082,7 +61164,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 50.27,
+        price: 52.56,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=39717681489&a=3013769&m=65912",
@@ -61091,7 +61173,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 49.02,
+        price: 51.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fen2041-tableau-magnetique-football-90-x-60-cm-blanc-tu",
@@ -61100,7 +61182,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 49.02,
+        price: 51.21,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fen2041-tableau-magnetique-football-90-x-60-cm-blanc-tu",
@@ -61118,7 +61200,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 49.27,
+        price: 51.52,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=36726319887&a=3013769&m=65912",
@@ -61127,7 +61209,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 48.03,
+        price: 50.18,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftableau-magnetique-tremblay-vierge-blanc-tu",
@@ -61136,7 +61218,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 48.03,
+        price: 50.18,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftableau-magnetique-tremblay-vierge-blanc-tu",
@@ -61190,7 +61272,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 311.83,
+        price: 325.33,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=36485364873&a=3013769&m=65912",
@@ -61199,7 +61281,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 308.38,
+        price: 321.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fent009-traceuse-a-rouleau-roues-incluses-tremblay-ct-jaune-tu",
@@ -61208,7 +61290,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 308.38,
+        price: 321.69,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fent009-traceuse-a-rouleau-roues-incluses-tremblay-ct-jaune-tu",
@@ -61253,7 +61335,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 399.34,
+        price: 416.6,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42528996573&a=3013769&m=65912",
@@ -61262,7 +61344,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 395.64,
+        price: 412.68,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fpass-ball-tremblay-noir-tu",
@@ -61271,7 +61353,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 395.64,
+        price: 412.68,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fpass-ball-tremblay-noir-tu",
@@ -61289,7 +61371,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 71.15,
+        price: 74.34,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47038238744&a=3013769&m=65912",
@@ -61298,7 +61380,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 70.77,
+        price: 73.89,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fff83tr-filet-football-8-joueurs-tremblay-ct-noir-tu",
@@ -61307,7 +61389,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 71.93,
+        price: 75.1,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fff83tr-filet-football-8-joueurs-tremblay-ct-noir-tu",
@@ -61325,7 +61407,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 46.95,
+        price: 49.1,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42838012781&a=3013769&m=65912",
@@ -61334,7 +61416,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 46.77,
+        price: 48.86,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fen459-f-filet-pour-en459-tremblay-ct-bleu-120x80x60-cm",
@@ -61343,7 +61425,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 47.93,
+        price: 50.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fen459-f-filet-pour-en459-tremblay-ct-bleu-120x80x60-cm",
@@ -61388,7 +61470,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreFR",
-        price: 19.46,
+        price: 20.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsiffu-0-30-sifflet-tremblay-fox-fuziun-cmg-jaune-fluo-tu",
@@ -61397,7 +61479,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 19.46,
+        price: 20.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fsiffu-0-30-sifflet-tremblay-fox-fuziun-cmg-jaune-fluo-tu",
@@ -61496,7 +61578,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 25.9,
+        price: 27.15,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923964135&a=3013769&m=65912",
@@ -61505,7 +61587,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 25.22,
+        price: 26.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Far030-sifflet-electronique-rechargeable-tremblay-ct-bleu-rouge-tu",
@@ -61514,7 +61596,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 25.22,
+        price: 26.38,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Far030-sifflet-electronique-rechargeable-tremblay-ct-bleu-rouge-tu",
@@ -61654,7 +61736,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 15.71,
+        price: 15.8,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923795202&a=3013769&m=65912",
@@ -61663,7 +61745,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 15.11,
+        price: 15.8,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fsifflet-tremblay-fox-40-sonik-avec-embout-noir-tu",
@@ -61672,7 +61754,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 15.11,
+        price: 15.8,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fsifflet-tremblay-fox-40-sonik-avec-embout-noir-tu",
@@ -61690,7 +61772,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 20.1,
+        price: 20.4,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923795206&a=3013769&m=65912",
@@ -61744,7 +61826,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 107.62,
+        price: 112.37,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923784603&a=3013769&m=65912",
@@ -61753,7 +61835,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 106.32,
+        price: 110.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftchoukball-1-x-1-m-inclinaison-25",
@@ -61762,7 +61844,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 106.32,
+        price: 110.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftchoukball-1-x-1-m-inclinaison-25",
@@ -61780,7 +61862,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 187.84,
+        price: 196.03,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923795188&a=3013769&m=65912",
@@ -61789,7 +61871,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 185.89,
+        price: 193.94,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ftchoukball-tremblay-double-blanc-tu",
@@ -61798,7 +61880,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 185.89,
+        price: 193.94,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftchoukball-tremblay-double-blanc-tu",
@@ -61816,7 +61898,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 104.97,
+        price: 109.6,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923894131&a=3013769&m=65912",
@@ -61825,7 +61907,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 103.69,
+        price: 108.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fen433-tchoukball-tremblay-1-x-1-m-inclinaison-25-45-gris-acier-tu",
@@ -61834,7 +61916,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 103.69,
+        price: 108.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fen433-tchoukball-tremblay-1-x-1-m-inclinaison-25-45-gris-acier-tu",
@@ -61852,7 +61934,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "SportIsGoodFR",
-        price: 91.86,
+        price: 95.88,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ftennis-ballon-tremblay-pelouse-rouge-tu",
@@ -62050,7 +62132,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 18.87,
+        price: 19.82,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44981395585&a=3013769&m=65912",
@@ -62059,7 +62141,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 18.92,
+        price: 19.82,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fuuacmitr0301-mul-cone-d-entrainement-et-anneaux-trespass-x12-multi-tu",
@@ -62068,7 +62150,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 20.09,
+        price: 21.04,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fuuacmitr0301-mul-cone-d-entrainement-et-anneaux-trespass-x12-multi-tu",
@@ -62086,7 +62168,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 7.72,
+        price: 8.19,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529642865&a=3013769&m=65912",
@@ -62095,7 +62177,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 7.86,
+        price: 8.28,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fufa198xs-bande-de-resistance-en-tissu-ufe-blue-200-cm",
@@ -62104,7 +62186,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 9.03,
+        price: 9.5,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fufa198xs-bande-de-resistance-en-tissu-ufe-blue-200-cm",
@@ -62302,7 +62384,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Ff%2Fufe_ufa199l_multicolore_1.webp&feedId=89032&k=2ec62a41087a56311c84d3b6b64b5890849263b8",
         sizes: ["XS", "S", "L"],
         sizePrices: [
-          { size: "XS", price: 20.97, url: "https://www.awin1.com/pclick.php?p=42529642875&a=3013769&m=65912" },
+          { size: "XS", price: 22.01, url: "https://www.awin1.com/pclick.php?p=42529642875&a=3013769&m=65912" },
           { size: "S", price: 27.19, url: "https://www.awin1.com/pclick.php?p=42529642874&a=3013769&m=65912" },
           { size: "L", price: 15.66, url: "https://www.awin1.com/pclick.php?p=42529642872&a=3013769&m=65912" },
         ],
@@ -62317,7 +62399,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/u/f/ufe_ufa199l_multicolore_1.webp",
         sizes: ["XS", "S", "L"],
         sizePrices: [
-          { size: "XS", price: 21.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fufa199l-bande-de-resistance-ufe-multicolore" },
+          { size: "XS", price: 21.98, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fufa199l-bande-de-resistance-ufe-multicolore" },
           { size: "S", price: 27.22, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fufa199l-bande-de-resistance-ufe-multicolore" },
           { size: "L", price: 15.79, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fufa199l-bande-de-resistance-ufe-multicolore" },
         ],
@@ -62332,7 +62414,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/u/f/ufe_ufa199l_multicolore_1.webp",
         sizes: ["XS", "S", "L"],
         sizePrices: [
-          { size: "XS", price: 22.17, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fufa199l-bande-de-resistance-ufe-multicolore" },
+          { size: "XS", price: 23.2, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fufa199l-bande-de-resistance-ufe-multicolore" },
           { size: "S", price: 28.33, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fufa199l-bande-de-resistance-ufe-multicolore" },
           { size: "L", price: 16.9, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fufa199l-bande-de-resistance-ufe-multicolore" },
         ],
@@ -62656,7 +62738,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 14.83,
+        price: 15.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43970780228&a=3013769&m=65912",
@@ -62665,7 +62747,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 13.66,
+        price: 14.33,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fpompe-a-ballon-grande-uhlsport",
@@ -62674,7 +62756,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 13.66,
+        price: 14.33,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fpompe-a-ballon-grande-uhlsport",
@@ -62728,7 +62810,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 14.83,
+        price: 15.0,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923793195&a=3013769&m=65912",
@@ -62737,7 +62819,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 13.66,
+        price: 14.33,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fpompe-uhlsport-double-sens",
@@ -62746,7 +62828,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 13.66,
+        price: 14.33,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fpompe-uhlsport-double-sens",
@@ -62845,7 +62927,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 63.53,
+        price: 66.39,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923941327&a=3013769&m=65912",
@@ -62854,7 +62936,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 63.21,
+        price: 66.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100121701-cones-d-entrainement-multimarqueurs-uhlsport-x40-orange-jaune-tu",
@@ -62863,7 +62945,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 64.37,
+        price: 67.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100121701-cones-d-entrainement-multimarqueurs-uhlsport-x40-orange-jaune-tu",
@@ -62881,7 +62963,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 28.72,
+        price: 30.09,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923943550&a=3013769&m=65912",
@@ -62890,7 +62972,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 28.69,
+        price: 30.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100121501-cones-d-entrainement-uhlsport-x40-multicolore-tu",
@@ -62899,7 +62981,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 29.85,
+        price: 31.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100121501-cones-d-entrainement-uhlsport-x40-multicolore-tu",
@@ -62917,7 +62999,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 63.53,
+        price: 66.39,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43362473115&a=3013769&m=65912",
@@ -62926,7 +63008,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 62.17,
+        price: 64.92,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100122901-tableau-tactique-uhlsport-blanc-tu",
@@ -62935,7 +63017,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 62.17,
+        price: 64.92,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100122901-tableau-tactique-uhlsport-blanc-tu",
@@ -62953,7 +63035,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 34.52,
+        price: 36.14,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38150867611&a=3013769&m=65912",
@@ -62962,7 +63044,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 34.44,
+        price: 36.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100122201-echelle-de-coordination-uhlsport-jaune-fluo-noir-tu",
@@ -62971,7 +63053,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 35.61,
+        price: 37.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100122201-echelle-de-coordination-uhlsport-jaune-fluo-noir-tu",
@@ -63034,7 +63116,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 12.97,
+        price: 13.67,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=39783212268&a=3013769&m=65912",
@@ -63043,7 +63125,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 12.53,
+        price: 13.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100321801-chasuble-reversible-uhlsport-training-bleu-jaune-fluo",
@@ -63052,7 +63134,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 12.53,
+        price: 13.15,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100321801-chasuble-reversible-uhlsport-training-bleu-jaune-fluo",
@@ -63159,30 +63241,20 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       {
         store: "FootStoreFR",
         price: 10.0,
-        priceMax: 14.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100335302-chasuble-uhlsport-training-bib-cyan",
         imageUrl: "https://cdn.blazimg.com/1800/product/1/0/100335302.webp",
-        sizes: ["XS/S", "XL/2XL"],
-        sizePrices: [
-          { size: "XS/S", price: 10.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100335302-chasuble-uhlsport-training-bib-cyan" },
-          { size: "XL/2XL", price: 14.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100335302-chasuble-uhlsport-training-bib-cyan" },
-        ],
+        sizes: ["XS/S"],
       },
       {
         store: "SportIsGoodFR",
         price: 10.0,
-        priceMax: 14.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100335302-chasuble-uhlsport-training-bib-cyan",
         imageUrl: "https://cdn.blazimg.com/1800/product/1/0/100335302.webp",
-        sizes: ["XS/S", "XL/2XL"],
-        sizePrices: [
-          { size: "XS/S", price: 10.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100335302-chasuble-uhlsport-training-bib-cyan" },
-          { size: "XL/2XL", price: 14.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100335302-chasuble-uhlsport-training-bib-cyan" },
-        ],
+        sizes: ["XS/S"],
       },
     ],
   },
@@ -63294,7 +63366,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 60.63,
+        price: 63.36,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38516884641&a=3013769&m=65912",
@@ -63312,7 +63384,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 54.83,
+        price: 57.31,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=39887812483&a=3013769&m=65912",
@@ -63330,7 +63402,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 49.02,
+        price: 51.26,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=40502620698&a=3013769&m=65912",
@@ -63339,32 +63411,32 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 48.82,
-        priceMax: 60.33,
+        price: 51.0,
+        priceMax: 63.0,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100122301-haie-d-entrainement-uhlsport-jaune-fluo-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/1/0/100122301.webp",
         sizes: ["TU"],
         sizePrices: [
-          { size: "TU", price: 54.58, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100122401-haie-d-entrainement-uhlsport-jaune-noir-tu" },
-          { size: "TU", price: 48.82, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100122301-haie-d-entrainement-uhlsport-jaune-fluo-tu" },
-          { size: "TU", price: 60.33, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100122501-haie-d-entrainement-uhlsport-jaune-fluo-noir-tu" },
+          { size: "TU", price: 57.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100122401-haie-d-entrainement-uhlsport-jaune-noir-tu" },
+          { size: "TU", price: 51.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100122301-haie-d-entrainement-uhlsport-jaune-fluo-tu" },
+          { size: "TU", price: 63.0, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F100122501-haie-d-entrainement-uhlsport-jaune-fluo-noir-tu" },
         ],
       },
       {
         store: "SportIsGoodFR",
-        price: 49.99,
-        priceMax: 61.5,
+        price: 52.22,
+        priceMax: 64.22,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100122301-haie-d-entrainement-uhlsport-jaune-fluo-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/1/0/100122301.webp",
         sizes: ["TU"],
         sizePrices: [
-          { size: "TU", price: 55.74, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100122401-haie-d-entrainement-uhlsport-jaune-noir-tu" },
-          { size: "TU", price: 49.99, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100122301-haie-d-entrainement-uhlsport-jaune-fluo-tu" },
-          { size: "TU", price: 61.5, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100122501-haie-d-entrainement-uhlsport-jaune-fluo-noir-tu" },
+          { size: "TU", price: 58.22, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100122401-haie-d-entrainement-uhlsport-jaune-noir-tu" },
+          { size: "TU", price: 52.22, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100122301-haie-d-entrainement-uhlsport-jaune-fluo-tu" },
+          { size: "TU", price: 64.22, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F100122501-haie-d-entrainement-uhlsport-jaune-fluo-noir-tu" },
         ],
       },
     ],
@@ -63834,7 +63906,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 23.55,
+        price: 24.7,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44944610189&a=3013769&m=65912",
@@ -63843,7 +63915,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.56,
+        price: 24.65,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvf06032-cone-d-entrainement-virtufit-x50-blue-yellow-green-orange-red-19x19-cm",
@@ -63852,7 +63924,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 24.72,
+        price: 25.87,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fvf06032-cone-d-entrainement-virtufit-x50-blue-yellow-green-orange-red-19x19-cm",
@@ -63870,7 +63942,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 38.35,
+        price: 39.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44944610322&a=3013769&m=65912",
@@ -63879,7 +63951,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 38.24,
+        price: 39.96,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvf06133-materiel-d-entrainement-virtufit-zwart-32x32x68-cm",
@@ -63888,7 +63960,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 39.4,
+        price: 39.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fvf06133-materiel-d-entrainement-virtufit-zwart-32x32x68-cm",
@@ -63942,7 +64014,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 17.8,
+        price: 18.7,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44944610236&a=3013769&m=65912",
@@ -63951,7 +64023,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 17.85,
+        price: 18.7,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvf03010-echelle-de-rythme-4-metres-avec-sac-virtufit-geel-4-m",
@@ -63960,7 +64032,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 19.02,
+        price: 19.92,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fvf03010-echelle-de-rythme-4-metres-avec-sac-virtufit-geel-4-m",
@@ -63978,7 +64050,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 71.18,
+        price: 74.38,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44944610241&a=3013769&m=65912",
@@ -63987,7 +64059,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 70.8,
+        price: 73.92,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvf06123-filet-football-virtufit-zwart-113x106x65-cm",
@@ -63996,7 +64068,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 71.97,
+        price: 75.14,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fvf06123-filet-football-virtufit-zwart-113x106x65-cm",
@@ -64014,7 +64086,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 128.72,
+        price: 134.37,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44944610242&a=3013769&m=65912",
@@ -64023,7 +64095,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 127.86,
+        price: 133.42,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvf06124-filet-virtufit-zwart-500x300-cm",
@@ -64032,7 +64104,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 129.03,
+        price: 134.64,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fvf06124-filet-virtufit-zwart-500x300-cm",
@@ -64086,7 +64158,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 12.04,
+        price: 12.7,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44944610262&a=3013769&m=65912",
@@ -64095,7 +64167,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 12.15,
+        price: 12.76,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fvf03013-haie-virtufit-groen-45x31x28-cm",
@@ -64104,7 +64176,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 13.32,
+        price: 13.97,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fvf03013-haie-virtufit-groen-45x31x28-cm",
@@ -64518,7 +64590,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 16.34,
+        price: 16.99,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46945218723&a=3013769&m=65912",
@@ -64527,7 +64599,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 16.41,
+        price: 16.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2000220214-bandes-elastique-xtrexo-anna-lewandowska-beige-milktea-8x72-cm",
@@ -64554,7 +64626,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 82.01,
+        price: 85.66,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46945218722&a=3013769&m=65912",
@@ -64563,7 +64635,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 80.93,
+        price: 84.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2000220217-materiel-d-entrainement-barre-d-exercice-xtrexo-anna-lewandowska-beam-azul-bruma-90-cm",
@@ -64572,7 +64644,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 80.93,
+        price: 84.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F2000220217-materiel-d-entrainement-barre-d-exercice-xtrexo-anna-lewandowska-beam-azul-bruma-90-cm",
@@ -64590,7 +64662,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
     offers: [
       {
         store: "FootStoreES",
-        price: 111.98,
+        price: 116.92,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=46945322317&a=3013769&m=65912",
@@ -64599,7 +64671,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 110.65,
+        price: 115.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2000220218-materiel-d-entrainement-barre-d-exercice-xtrexo-anna-lewandowska-beam-milktea-110-cm",
@@ -64608,7 +64680,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 110.65,
+        price: 115.48,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F2000220218-materiel-d-entrainement-barre-d-exercice-xtrexo-anna-lewandowska-beam-milktea-110-cm",
@@ -64635,7 +64707,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 13.91,
+        price: 13.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F2000210781-materiel-d-entrainement-disque-sensoriel-xtrexo-hilly-blue-33-cm",
@@ -64644,7 +64716,7 @@ const minedTrainingProductsChunk11: TrainingProduct[] = [
       },
       {
         store: "SportIsGoodFR",
-        price: 13.91,
+        price: 13.99,
         shipping: 7.99,
         currency: "EUR",
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F2000210781-materiel-d-entrainement-disque-sensoriel-xtrexo-hilly-blue-33-cm",
