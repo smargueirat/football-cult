@@ -29,7 +29,7 @@ import { offerShipsTo, offersForCountry, shipsAnywhere } from "@/lib/productMeta
 import BootCard from "./BootCard";
 import { offersWithSize } from "@/lib/sizeScope";
 import { byMoreRetailers } from "@/lib/retailerFamily";
-import { orderBoots, weekRank } from "@/lib/weeklyOrder";
+import { orderBoots, orderJerseys, weekRank } from "@/lib/weeklyOrder";
 import {
   AGE_GROUP_FILTERS,
   BOOT_SIZES,
@@ -488,9 +488,13 @@ export default function SearchExplorer({
       }
       // Desempates con orden semanal (weeklyOrder.ts): más tiendas y equipos más populares siguen primero.
       const wk = seed.week;
-      for (const g of groups.values()) g.sort((a, b) => byMoreRetailers(a, b) || weekRank(a.id, wk) - weekRank(b.id, wk));
+      // Con una búsqueda escrita manda la que más tiendas compara; la sorpresa es para quien mira.
+      const searching = deferredQuery.trim() !== "";
+      for (const [team, g] of groups) groups.set(team, searching ? g.sort(byMoreRetailers) : orderJerseys(g, wk));
       const orderedGroups = [...groups.entries()].sort(
-        ([teamA], [teamB]) => teamPopularity(teamB) - teamPopularity(teamA) || weekRank(teamA, wk) - weekRank(teamB, wk),
+        ([teamA], [teamB]) =>
+          teamPopularity(teamB) - teamPopularity(teamA) ||
+          (searching ? teamNames[teamA][locale].localeCompare(teamNames[teamB][locale]) : weekRank(teamA, wk) - weekRank(teamB, wk)),
       );
       const mixed: Product[] = [];
       let round = 0;
@@ -520,6 +524,7 @@ export default function SearchExplorer({
     });
   }, [
     products,
+    seed.week,
     deferredQuery,
     locale,
     effectiveTypeFilter,

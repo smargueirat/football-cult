@@ -1,3 +1,5 @@
+import type { Product } from "@/data/products";
+import { getAgeGroup, kitOf } from "@/lib/productMeta";
 import { countDistinctRetailers } from "@/lib/retailerFamily";
 
 // Orden que cambia una vez por semana (pedido 12-22: "siempre entro y veo el
@@ -31,4 +33,22 @@ export function orderBoots<T extends { id: string; tier: string | null; offers: 
     })
     .sort((x, y) => x.score - y.score)
     .map((x) => x.b);
+}
+
+const MATCH_KITS = new Set<string | undefined>(["home", "away", "third", "fourth"]);
+
+/** Camisetas de UN equipo: rota cuál lo representa cada semana (con "más
+ *  tiendas primero" a secas era siempre la misma: 16-19 de las primeras 24 se
+ *  repetían). Primero las de partido de adulto que comparan, con ventaja para
+ *  las de 3+ tiendas; después entrenamiento, arquero, niños y mujer que
+ *  comparan; al final las de una sola tienda. */
+export function orderJerseys<T extends Product>(jerseys: T[], week: number): T[] {
+  return jerseys
+    .map((p) => {
+      const stores = countDistinctRetailers(p.offers);
+      const main = getAgeGroup(p) === "men" && MATCH_KITS.has(kitOf(p));
+      return { p, score: weekRank(p.id, week) / 2 ** 32 + (stores > 2 ? 0 : stores > 1 ? 0.5 : 4) + (main ? 0 : 2) };
+    })
+    .sort((x, y) => x.score - y.score)
+    .map((x) => x.p);
 }
