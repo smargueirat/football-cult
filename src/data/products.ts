@@ -94263,18 +94263,6 @@ const productsData = [
     ],
   },
 {
-    id: "sampdoria-retro-2010-home",
-    teamKey: "sampdoria",
-    season: "2010",
-    typeKey: "retro",
-    colorHex: "#1B5BA8",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay FR", price: 104.79, shipping: 16.9, currency: "EUR", url: "https://www.ebay.fr/itm/366860611481?_skw=UC+Sampdoria+maillot+domicile&hash=item556a98af99%3Ag%3AOpsAAOSw%7EwdjdgJN&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "7388 KAPPA UC Sampdoria 2010 Maillot Domicile Officiel XL 301GNK0", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/OpsAAOSw~wdjdgJN/s-l1600.jpg" },
-    ],
-  },
-{
     id: "ssvjahnregensburg-retro-202324-home",
     teamKey: "ssvjahnregensburg",
     season: "2023/24",

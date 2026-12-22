@@ -2324,6 +2324,7 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/336374501099",  # 2026-12-22 rejected eBay FR current sampdoria|training; grey training vs the blue ficha: UC SAMPDORIA – MAILLOT D'ENTRAÎNEMENT PLAYER - MACRON - Sais
     "/itm/800980153770",  # 2026-12-22 rejected eBay GB current nottinghamforest|away; Murillo print: Murillo Nottingham Forest 2025/26 Away Shirt - Size Medium
     "/itm/336947142068",  # 2026-12-22 rejected eBay GB current astonvilla|training; under 32 GBP: Aston Villa Adidas 2025/26 Training Shirt Jersey Blue Men's 
+    "/itm/366860611481",  # 2026-12-22 rejected eBay FR retro sampdoria|home|2010; Kappa 301GNK0 without sponsor, season 09/10 vs 10/11 unverifiable
 ]
 
 def is_manually_excluded(*links):
