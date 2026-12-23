@@ -2139,7 +2139,6 @@ const productsData = [
     colorHex: "#6CABDD",
     colorHexSecondary: "#1C2C5B",
     jerseyPattern: "solid",
-    ageGroup: "women",
     offers: [
       { store: "eBay", price: 74.95, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/198663129880?_skw=Manchester+City+third+soccer+jersey&hash=item2e413ecb18%3Ag%3AMHkAAeSwmIRqtJSj&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Manchester City Puma 2022/23 Third Soccer Jersey Men’s Size XXL Style 765734-03", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/MHkAAeSwmIRqtJSj/s-l1600.jpg" },
       { store: "eBay ES", price: 59.01, shipping: 24.41, currency: "EUR", url: "https://www.ebay.es/itm/397885463656?_skw=Manchester+City+third+soccer+jersey&hash=item5ca3d25c68%3Ag%3AjhkAAeSw7LZp75YW&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta PUMA Hombre Réplica Manchester City Tercera 22/23 Talla 2XL NUEVA SIN ETIQUETAS", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/jhkAAeSw7LZp75YW/s-l1600.jpg" },
@@ -10033,20 +10032,6 @@ const productsData = [
     ],
   },
 {
-    id: "mancity-retro-202223-away",
-    teamKey: "mancity",
-    season: "2022/23",
-    typeKey: "retro",
-    colorHex: "#6CABDD",
-    colorHexSecondary: "#1C2C5B",
-    jerseyPattern: "solid",
-    ageGroup: "women",
-    offers: [
-      { store: "eBay", price: 120.0, shipping: 9.99, currency: "USD", url: "https://www.ebay.com/itm/158185156612?_skw=Manchester+City+away+soccer+jersey&hash=item24d491f004%3Ag%3AQtYAAOSwYFFkrcbB&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2022/23 Manchester City UCL Away Jersey #17 De Bruyne 3XL Puma Soccer kit", inStock: true, sizes: ["3XL"], imageUrl: "https://i.ebayimg.com/images/g/QtYAAOSwYFFkrcbB/s-l1600.jpg" },
-      { store: "eBay FR", price: 85.92, shipping: 14.33, currency: "EUR", url: "https://www.ebay.fr/itm/960126592840?_skw=Manchester+City+maillot+ext%C3%A9rieur&hash=itemdf8c012748%3Ag%3AR0MAAeSwQYRo2%7Eza&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot De Football Extérieur Manchester City 2022-2023 PUMA (BNWT) XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/R0MAAeSwQYRo2~za/s-l1600.jpg" },
-    ],
-  },
-{
     id: "mancity-retro-202223-away-mens",
     teamKey: "mancity",
     season: "2022/23",
@@ -10059,20 +10044,8 @@ const productsData = [
       { store: "eBay", price: 165.53, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/266379293702?_skw=Manchester+City+away+soccer+jersey&hash=item3e05717406%3Ag%3AA9sAAOSwPAFk4Npd&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGZ58MR2clKNMQJtF0VAbpIkDBHdTXZlSn2QuIuHkni%2FDVnTJQqANOhJDRmHI6eA%2BQYKR%2BHMQpRCaOzESq1WbhxBPeMms6xMDavUOw1ti6Ua8teC1lD97tMisriBHC7t50RukU55R8rYYu02Ub1Urz28nY5Th6TcEmoKm1drwaoHHTTnQklV9QJJ6flxjLRTaFgjq0UbPUNgmK5qVs8HFO38nUysm4J%2FB3OlIaOv5yc%2FgdeAvC3D8uAXWu%2B%2FFxOVUvVAWcF5G9r6eaWA4aI1t7zCyOrrH1sAimAlWPJwSxNw%2BB8Suw1IDl0QhZoRjEA9jNg%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "MANCHESTER CITY 2022 2023 AWAY FOOTBALL SHIRT JERSEY UCL #9 HAALAND", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/A9sAAOSwPAFk4Npd/s-l1600.jpg" },
       { store: "eBay GB", price: 20.0, shipping: 2.85, currency: "GBP", url: "https://www.ebay.co.uk/itm/287536502592?_skw=Manchester+City+2022+away+shirt&hash=item42f282d740%3Ag%3AuJwAAeSw6o5qhx3B&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma Manchester City 2022/23 Away Football Shirt Jersey Black Red Adult XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/uJwAAeSw6o5qhx3B/s-l1600.jpg" },
       { store: "eBay IT", price: 178.74, shipping: 16.15, currency: "EUR", url: "https://www.ebay.it/itm/266920231173?_skw=Manchester+City+away+soccer+jersey&hash=item3e25af8105%3Ag%3A0-8AAOSwNRhlpZoF&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGbYZY9rIiHrljOSTgzvh%2B%2FLXtOiguLHrvu%2Fj4wOMVFcC9ZifsG7Y3qFptaSHGKeqxB%2FqfIRWpaV6ZhZjA%2BCD5hKJ3%2FKEvFY79xUV4MYZ8WJ56OJqFcoe7PZG7IiEoOuTK1P3AsRUCuxC1Yo26oGHzoEp5YESz1hthsXVh5RwzqbPFEm9mG2QNK6BDKsYamQ47dYaSsIQ12mmtd9yv8tBzKFyfxOkOtBl4rB5Zod5rWEeCLDSDYs7NL%2BmGdc1MzyFcx58D6erAtR78mKuB9Xt6xHERmcjsTMFLsYL2tTula%2B%2F95fbOy%2FN1TSR9%2B3Bq4OEHA%3D&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "MAGLIA MAGLIA CALCIO MANCHESTER CITY 2022 2023 AWAY UCL #10 GREALISH TAGLIA S", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/0-8AAOSwNRhlpZoF/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "mancity-retro-202324-away",
-    teamKey: "mancity",
-    season: "2023/24",
-    typeKey: "retro",
-    colorHex: "#6CABDD",
-    colorHexSecondary: "#1C2C5B",
-    jerseyPattern: "solid",
-    ageGroup: "women",
-    offers: [
-      { store: "eBay", price: 115.0, shipping: 5.58, currency: "USD", url: "https://www.ebay.com/itm/168671982088?_skw=Manchester+City+away+soccer+jersey&hash=item2745a23208%3Ag%3AIMQAAeSwaklqnzc6&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Manchester City 2023/24 Away Jersey Puma – New With Tags", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/IMQAAeSwaklqnzc6/s-l1600.jpg" },
-      { store: "eBay IT", price: 79.34, shipping: 26.09, currency: "EUR", url: "https://www.ebay.it/itm/326401521630?_skw=Manchester+City+away+soccer+jersey&hash=item4bff0bf7de%3Ag%3AU38AAOSw9aVnggHu&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia Manchester City Autentica 2023/2024 Maglia Away Puma Uomo Slim XL/Large", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/U38AAOSw9aVnggHu/s-l1600.jpg" },
+      { store: "eBay", price: 120.0, shipping: 9.99, currency: "USD", url: "https://www.ebay.com/itm/158185156612?_skw=Manchester+City+away+soccer+jersey&hash=item24d491f004%3Ag%3AQtYAAOSwYFFkrcbB&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2022/23 Manchester City UCL Away Jersey #17 De Bruyne 3XL Puma Soccer kit", inStock: true, sizes: ["3XL"], imageUrl: "https://i.ebayimg.com/images/g/QtYAAOSwYFFkrcbB/s-l1600.jpg" },
+      { store: "eBay FR", price: 85.92, shipping: 14.33, currency: "EUR", url: "https://www.ebay.fr/itm/960126592840?_skw=Manchester+City+maillot+ext%C3%A9rieur&hash=itemdf8c012748%3Ag%3AR0MAAeSwQYRo2%7Eza&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot De Football Extérieur Manchester City 2022-2023 PUMA (BNWT) XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/R0MAAeSwQYRo2~za/s-l1600.jpg" },
     ],
   },
 {
@@ -10087,6 +10060,8 @@ const productsData = [
       { store: "eBay", price: 79.95, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/235676863866?_skw=Manchester+City+away+soccer+jersey&hash=item36df6f8d7a%3Ag%3A8cAAAOSwCG5mqtD1&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma Authentic Manchester City Away Jersey 23/24  White/Aubergine size Large NEW", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/8cAAAOSwCG5mqtD1/s-l1600.jpg" },
       { store: "eBay GB", price: 24.61, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/307160637331?_skw=Manchester+City+2023+away+shirt&hash=item4784335f93%3Ag%3A43YAAeSwJ9tqmXFZ&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma 2023/24 Manchester City Away Jersey Large **NEW**", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/43YAAeSwJ9tqmXFZ/s-l1600.jpg" },
       { store: "eBay", price: 45.96, shipping: 17.68, currency: "USD", url: "https://www.ebay.com/itm/336246661327?_skw=Manchester+City+away+soccer+jersey&hash=item4e49dce0cf%3Ag%3ANAUAAeSwye5o-QYB&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGZ0VmYRG26ncj9iD23YomVQaoXAqXNHRrMTu4EroM1Fk%2FrN76A548aR%2FGtCZm6RrsUENo5CPHSkmVinzbP6Y7aXTpfHfksb8IrqMQ4lQbu9BwF%2BsffedvrKumlRXmfLnMpiUZNKON2%2BGqnpA0d7fKmCu4t2Xb85MxsN6ppXWzinkXHh%2FBZ8qzD6TfkpuVQxm2jWFLQSfk%2BneGthqXL%2BfDu55sMLOMMQQCKXO5BOVevFe11V2pJYY12wngB1lLWwnu8WutcK8ucLxl%2F1ksPNHsKU9%2FYwGbcMusEo3T0w%2BAg1N1yIr%2BEeK6fcjFQvYo76ZTg%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma Manchester City 2023 -24 Away Jersey - White/Aubergine Size M, Brand New!!", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/NAUAAeSwye5o-QYB/s-l1600.jpg" },
+      { store: "eBay", price: 115.0, shipping: 5.58, currency: "USD", url: "https://www.ebay.com/itm/168671982088?_skw=Manchester+City+away+soccer+jersey&hash=item2745a23208%3Ag%3AIMQAAeSwaklqnzc6&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Manchester City 2023/24 Away Jersey Puma – New With Tags", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/IMQAAeSwaklqnzc6/s-l1600.jpg" },
+      { store: "eBay IT", price: 79.34, shipping: 26.09, currency: "EUR", url: "https://www.ebay.it/itm/326401521630?_skw=Manchester+City+away+soccer+jersey&hash=item4bff0bf7de%3Ag%3AU38AAOSw9aVnggHu&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia Manchester City Autentica 2023/2024 Maglia Away Puma Uomo Slim XL/Large", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/U38AAOSw9aVnggHu/s-l1600.jpg" },
     ],
   },
 {
@@ -23190,20 +23165,6 @@ const productsData = [
     ],
   },
 {
-    id: "acmilan-retro-202324-away",
-    teamKey: "acmilan",
-    season: "2023/24",
-    typeKey: "retro",
-    colorHex: "#FB090B",
-    colorHexSecondary: "#000000",
-    jerseyPattern: "solid",
-    ageGroup: "women",
-    brand: "puma",
-    offers: [
-      { store: "eBay", price: 59.99, shipping: 7.0, currency: "USD", url: "https://www.ebay.com/itm/377481793446?_skw=AC+Milan+away+soccer+jersey&hash=item57e3ab0fa6%3Ag%3ARogAAeSwYDtqoEtL&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma AC Milan 2023/24 Away Soccer Football Jersey DRYCELL NWT Size Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/RogAAeSwYDtqoEtL/s-l1600.jpg" },
-    ],
-  },
-{
     id: "acmilan-retro-202324-away-mens",
     teamKey: "acmilan",
     season: "2023/24",
@@ -23217,6 +23178,7 @@ const productsData = [
       { store: "eBay GB", price: 31.9, shipping: 3.38, currency: "GBP", url: "https://www.ebay.co.uk/itm/336675322812?_skw=AC+Milan+2023+away+shirt&hash=item4e6369bbbc%3Ag%3A5jYAAeSwIRpqTAM6&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Classic 2023-24 AC Milan Away Shirt. L. BNWT", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/5jYAAeSwIRpqTAM6/s-l1600.jpg" },
       { store: "eBay", price: 154.99, shipping: 15.0, currency: "USD", url: "https://www.ebay.com/itm/266996599021?_skw=AC+Milan+away+soccer+jersey&hash=item3e2a3cc8ed%3Ag%3AtZ4AAOSwvBxm7Ddv&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGYUI%2BgMz4SI8hzXDvZfgpITGcf3woEp96tPo4bxaogWwC2FSyM1pvV9B4uTixMWuM9Tbg2ovIID0OeMcEYxFrU7J62siX%2Fw9Q8LomEVA0KBzfloluYAtd8qkAfztCKO5anzCht5SZktQ8j10MC6yK54lpE7oVkydp8t9mQFZBU5l5b3vMICENUT3oQiSlEVrAg2XEkWw2WLov1HUY3h3lEVbDGQtXeUHdRZPiGBfmOHFmK4T3OBfu49EeafGhf1yHdRoqX%2BxVrdqaEV49zFcoPMSDROpLYg45rp0UjhcXnUYU5BtzJYM7pA7eJrbyQkfFg%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "BNWT AC MILAN ITALY 2023 2024 AWAY FOOTBALL SHIRT JERSEY MAGLIA #11 PULISIC PUMA", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/tZ4AAOSwvBxm7Ddv/s-l1600.jpg" },
       { store: "eBay ES", price: 166.63, shipping: 12.9, currency: "EUR", url: "https://www.ebay.es/itm/267082066549?_skw=AC+Milan+away+soccer+jersey&hash=item3e2f54ea75%3Ag%3ArKAAAOSwKilnSxm9&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGZImItTZtHJwb6h8LBDita%2ByecEmFEikcALMQXPAcD7zsSl0WwOqGaPc6MydwSFxYSYq5FVh4dhii3GnHUDkwdRFgzNaxp2kD1IP11z4Nq37ZeP5RnVy9AJWXI%2BunKjskCfwdKi1qbd7%2BdK1CQ0Xmhr%2FMtkLcSP2Lyrxzs%2FkXHYghMQAsXsEpa1Oko3RpVxsE0PZnH%2BtJO2E%2BtM9UoAGjJTki5yHCNwVa0Fo0hV6KMwUgnm%2BWbYJERc9o8FPycg2hkhTvxiRKDlmXu66okS9Dd9p2fhsWC%2Fk77dIW1N5%2F56HaIvNGGH7990CncaSpkix7s%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FÚTBOL VISITANTE NUEVA CON ETIQUETAS AC MILAN ITALY 2023 2024 MAGLIA #19 THEO PUMA", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/rKAAAOSwKilnSxm9/s-l1600.jpg" },
+      { store: "eBay", price: 59.99, shipping: 7.0, currency: "USD", url: "https://www.ebay.com/itm/377481793446?_skw=AC+Milan+away+soccer+jersey&hash=item57e3ab0fa6%3Ag%3ARogAAeSwYDtqoEtL&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma AC Milan 2023/24 Away Soccer Football Jersey DRYCELL NWT Size Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/RogAAeSwYDtqoEtL/s-l1600.jpg" },
     ],
   },
 {
@@ -23339,7 +23301,6 @@ const productsData = [
     colorHex: "#FB090B",
     colorHexSecondary: "#000000",
     jerseyPattern: "solid",
-    ageGroup: "women",
     brand: "puma",
     offers: [
       { store: "eBay", price: 54.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/147545319004?_skw=AC+Milan+home+soccer+jersey&hash=item225a62e65c%3Ag%3AS0sAAeSwo8JqmHYl&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "AC Milan 2023/24 Home Shirt Puma Football Soccer Jersey XL BNWT", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/S0sAAeSwo8JqmHYl/s-l1600.jpg" },
@@ -24060,7 +24021,6 @@ const productsData = [
     colorHex: "#EF0107",
     colorHexSecondary: "#FFFFFF",
     jerseyPattern: "solid",
-    ageGroup: "women",
     brand: "adidas",
     offers: [
       { store: "SportIsGoodES", price: 52.5, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46877724591&a=3013769&m=65906", title: "Camiseta segunda equipación Authentic Arsenal 2023/24", inStock: true, sizes: ["XS"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_hr6926_1_apparel_photography_front_view_white.webp&feedId=89044&k=3d67a42fa43083cb68fe54acef81f4f3baf1625b" },
@@ -25524,7 +25484,6 @@ const productsData = [
     colorHex: "#FDE100",
     colorHexSecondary: "#000000",
     jerseyPattern: "solid",
-    ageGroup: "women",
     brand: "puma",
     offers: [
       { store: "eBay", price: 35.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/205777098023?_skw=Borussia+Dortmund+away+soccer+jersey&hash=item2fe9455527%3Ag%3AT5gAAeSwYIJo6Ul8&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Borussia Dortmund 24-25 Away Jersey, #25 Sule,  Puma Size S, New with Tag and Ba", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/T5gAAeSwYIJo6Ul8/s-l1600.jpg" },
@@ -25560,22 +25519,6 @@ const productsData = [
       { store: "eBay ES", price: 69.87, shipping: 26.38, currency: "EUR", url: "https://www.ebay.es/itm/257761513571?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item3c03c89063%3Ag%3ACUcAAeSwwHBqtEUw&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGbi0dXJPIq5QwkyKO0C22it373DOMTnGD5I%2FcLcLpm%2FK0qADAiZDAzVZ%2BzLfXVoAUsB5nK761IFI8y3Ol%2FcSpruMGyCQ203xhTorqvQDjKtaWW0DIyMFGEdpU3Nc0XQ80OZT%2BqU12PGG4PltG%2FEmpq7nO4ZUs6MUB6q5%2B4UEpsZpOEGOFB3U3pqeoLYNq07VzHr9EFGjgjbQDXjxLIuT%2BrhDGVmMA9pd%2Frp7pQ5wzDBZPyd1NEZhSLfUp%2FXVMP4QtpxvLdnpXy5FKFc4%2FZVBkexXrrhs1gmMOk%2F27ulckoRiLZNVf20FOzb%2F3RQTny6FhE%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva local auténtica Puma Borussia Dortmund BVB 2021/22 2x XXL $140 NUEVA CON ETIQUETAS", inStock: false, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/CUcAAeSwwHBqtEUw/s-l1600.jpg" },
       { store: "eBay IT", price: 84.84, shipping: 29.0, currency: "EUR", url: "https://www.ebay.it/itm/155428854157?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item243048198d%3Ag%3AiV4AAOSwvnBj-7Tn&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l7i%2FV7LTyoE9f91qDayzzV5%2FUi7o7Y%2FU9z5ZCz7jni4jJMHOzzFPn8%2FI%2B5fASbA5LWUAhDmyG1Aa%2BFeiwb8a7Wpskaqai1aySSxMwRl0fvapPdcEzfb33lRUph3N4%2BaZRQXVl94EEo1AvOrSrrS5a6CmwyAM1Wh4U%2B9xd53oGrDmxJXSZwopbqo0CKhi4XW9vYDa6ic3bnyMWy%2BGlgwAQy%2BArDQLySMR6wp2MCulbxU5OtX3TVstV%2FHMx8KHf4F0UpeD66%2FU14nCOB33%2BJJK9DDvy%2BwCWQqvkmppMaeUnhu%2B%2FL%2FsKonlqRHK0DU6y0Jz4%3D&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma Borussia Dortmund BVB 21/22 Home Jersey Ufficiale Autentica $140 Uomo ", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/iV4AAOSwvnBj-7Tn/s-l1600.jpg" },
       { store: "eBay DE", price: 39.0, shipping: 6.19, currency: "EUR", url: "https://www.ebay.de/itm/168891839469?_skw=Borussia+Dortmund+Heimtrikot&hash=item2752bcf3ed%3Ag%3AjmoAAeSwvctrCqDY&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "NEU BVB Trikot AUTHENTIC PROMO BVB Cup Heimtrikot 2021/22 Player Issue Herren XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/jmoAAeSwvctrCqDY/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "dortmund-retro-202425-home",
-    teamKey: "dortmund",
-    season: "2024/25",
-    typeKey: "retro",
-    colorHex: "#FDE100",
-    colorHexSecondary: "#000000",
-    jerseyPattern: "solid",
-    ageGroup: "women",
-    brand: "puma",
-    offers: [
-      { store: "eBay", price: 50.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/318753568217?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item4a373175d9%3Ag%3Aj7MAAeSwdK5qhZ4q&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGb7a8wAeOjyHnFAcRnS1JseKfNM1q9wSuSlm9zBiY2dGnYx2VkVvsbLtUkf5gwim2xK1sSELjIvP2NG80xoU6Wc4dsmb2GVtXWdxxerRPU1frqRaoTEHZ4FWdGPU3XWuQgYyviQkV5RIzAU3C0SO9wi%2B%2F7QK9Js5v%2BpOvgI%2Fsc5RusWMrzsTeTbnLrJN8xqtsf8SMf6rS%2FectkyTZWxGvv0qChxOxkdVK72M%2B8eUiVlo%2BKGgLWlrAIXFU0PDVgA5cv3f9JBRl1Flvp06AbcObpCy65sSX2mSn135LnTrnIxcDXUvxEs9vcAxc2lnTmJHb4%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA Borussia Dortmund Home Jersey 2024/25 Yellow Black Men’s Size S New", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/j7MAAeSwdK5qhZ4q/s-l1600.jpg" },
-      { store: "eBay DE", price: 69.0, shipping: 4.5, currency: "EUR", url: "https://www.ebay.de/itm/168542790810?_skw=Borussia+Dortmund+Heimtrikot&hash=item273deee49a%3Ag%3AKGAAAeSwl-1qWlnl&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lO5Hp7IfMSVVpac4LwT0%2B03P3O%2FR2RvYQ3qTWRSiBamqooA%2FHuDIvHIJZEKZ8awU3iPw%2FOQRzeYw5G%2Bm3QzvU9LJ4b07q9q7iu0eAEDCAXMn9Pzi9oY%2Fv3JDhtUybCWL3tdgDqRm2ZxyetwUvovdx9OTrIGkgeExs3DLNc2s3sG1dIuEnvs%2B5a9q%2BCtYRXwY%2Bu0BoOv02bvy6zQ95b2QoLi%2FIKl%2FXSwYcYP435SZyYjYRUy%2FilegsNPJX%2B6hWhv5MxKOVqQwotkxsVb%2BmrQi6bCA6GJviVGk85pyN4yhqBuUCg9jlJB0NFMJm%2FisJau1E%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA Borussia Dortmund Heimtrikot 2024/2025 Trikot Shirt Jersey Gr. XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/KGAAAeSwl-1qWlnl/s-l1600.jpg" },
-      { store: "eBay ES", price: 66.08, shipping: 28.53, currency: "EUR", url: "https://www.ebay.es/itm/376494129868?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item57a8cc82cc%3Ag%3Anz8AAeSwzeBopTUH&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local Puma Borussia Dortmund 2024/25 BVB 09 amarilla negra talla L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/nz8AAeSwzeBopTUH/s-l1600.jpg" },
     ],
   },
 {
@@ -25758,7 +25701,6 @@ const productsData = [
     colorHex: "#B22234",
     colorHexSecondary: "#3C3B6E",
     jerseyPattern: "solid",
-    ageGroup: "women",
     brand: "nike",
     offers: [
       { store: "eBay", price: 55.0, shipping: 10.5, currency: "USD", url: "https://www.ebay.com/itm/267789562377?_skw=United+States+home+soccer+jersey&hash=item3e59807209%3Ag%3AnAAAAeSwTadqrfZE&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGbvua750CtCflXMntsepCMdMHZ51MovVwfULxcCAdnH%2BT3EbJHnYL4Z0XAixrjYHTMUgKpGXWiVeEDoVHHTdSg4%2BxRqK5ZY4kxP%2FyJMtbeVtw2tL6QGEwSPFXEwjVugRcAYYV4EGHEw31Xb7Vx161PXvvxalWoc9UiWnLPtFomX4TK0VWdoLB0%2B%2F3FV2lW8bpq5aYdNKLz65YmDpt22h6UB5PP4l27%2FQKLD87ruWsADvLsnrnuYMZOnYsloiHR1SlAxJ1IuGT2vd3kalFib89w5YFzl%2BcYcxyl98x4ISiS5I3o6cPrsMdGrStQdjQuGzvQ%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike USA 2022/23 Home Soccer Jersey Size XS White", inStock: true, sizes: ["XS"], imageUrl: "https://i.ebayimg.com/images/g/nAAAAeSwTadqrfZE/s-l1600.jpg" },
@@ -26585,20 +26527,6 @@ const productsData = [
     ],
   },
 {
-    id: "italia-retro-202223-away",
-    teamKey: "italia",
-    season: "2022/23",
-    typeKey: "retro",
-    colorHex: "#003D7C",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    ageGroup: "women",
-    brand: "puma",
-    offers: [
-      { store: "eBay ES", price: 42.56, shipping: 21.67, currency: "EUR", url: "https://www.ebay.es/itm/145787376237?_skw=Italy+away+soccer+jersey&hash=item21f19ad26d%3Ag%3AgmkAAOSwpEtl%7EOlY&amdata=enc%3AAQALAAAA8ACCtXRWQnOEpyOqnQQ8KGYemOzDgWrwtmk0oYnjWG90bBXKT6rLHVUSakGnUN0lXvhED2xDDpyNZGfnJdMKUf%2F%2BPL2f882j13WDMn26xJAuzTgrupH7Ejq03a9B73K0redZZVGLiePZfEWoFzApWrv8qOb1H7bLUinkqFAmOERUMwdDrSnUs8JKVcni%2BROv18AOZxU7peK%2FMfpT5PVl5kqJHe%2BthlRsSj77pFgzGuTyrLM41twJhRCdVPoeeeXj5robdKbPh%2FkPdyqllvHVpMybeKcU5vaz3rZpgAOsEUVnqoHP5kExrQtyo1rBCEV6Ng%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol visitante de la selección nacional de Italia 2022-23 Puma para hombre pequeña Italia", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/gmkAAOSwpEtl~OlY/s-l1600.jpg" },
-    ],
-  },
-{
     id: "italia-retro-202223-away-mens",
     teamKey: "italia",
     season: "2022/23",
@@ -26610,6 +26538,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 39.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/307116998679?_skw=Italy+away+soccer+jersey&hash=item4781998017%3Ag%3AgdkAAeSwU21qeRdW&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "New Puma Italy National Team 22/23 Away White Soccer Jersey 765650-02 Mens Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/gdkAAeSwU21qeRdW/s-l1600.jpg" },
       { store: "eBay GB", price: 23.57, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/167881675150?_skw=Italy+2022+away+shirt&hash=item271687118e%3Ag%3ALBcAAeSwUlNo-2dE&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "⚽ Italy National Team Away Shirt – 2022/23 Season (Puma Authentic Licensed)", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/LBcAAeSwUlNo-2dE/s-l1600.jpg" },
+      { store: "eBay ES", price: 42.56, shipping: 21.67, currency: "EUR", url: "https://www.ebay.es/itm/145787376237?_skw=Italy+away+soccer+jersey&hash=item21f19ad26d%3Ag%3AgmkAAOSwpEtl%7EOlY&amdata=enc%3AAQALAAAA8ACCtXRWQnOEpyOqnQQ8KGYemOzDgWrwtmk0oYnjWG90bBXKT6rLHVUSakGnUN0lXvhED2xDDpyNZGfnJdMKUf%2F%2BPL2f882j13WDMn26xJAuzTgrupH7Ejq03a9B73K0redZZVGLiePZfEWoFzApWrv8qOb1H7bLUinkqFAmOERUMwdDrSnUs8JKVcni%2BROv18AOZxU7peK%2FMfpT5PVl5kqJHe%2BthlRsSj77pFgzGuTyrLM41twJhRCdVPoeeeXj5robdKbPh%2FkPdyqllvHVpMybeKcU5vaz3rZpgAOsEUVnqoHP5kExrQtyo1rBCEV6Ng%3D%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol visitante de la selección nacional de Italia 2022-23 Puma para hombre pequeña Italia", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/gmkAAOSwpEtl~OlY/s-l1600.jpg" },
     ],
   },
 {
@@ -26620,7 +26549,6 @@ const productsData = [
     colorHex: "#003D7C",
     colorHexSecondary: "#FFFFFF",
     jerseyPattern: "solid",
-    ageGroup: "women",
     brand: "adidas",
     offers: [
       { store: "eBay", price: 89.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/266697198822?_skw=Italy+away+soccer+jersey&hash=item3e18644ce6%3Ag%3AfFYAAOSwXyNlOxNI&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Italy 2023 Away Authentic Regular Fit Beige Soccer Jersey Sz - Med HT2198", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/fFYAAOSwXyNlOxNI/s-l1600.jpg" },
@@ -26847,7 +26775,6 @@ const productsData = [
     colorHex: "#000000",
     colorHexSecondary: "#FFFFFF",
     jerseyPattern: "stripes",
-    ageGroup: "women",
     brand: "adidas",
     offers: [
       { store: "eBay", price: 45.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/358600033231?_skw=Juventus+home+soccer+jersey&hash=item537e3a43cf%3Ag%3ALIwAAOSw%7EbpniY6N&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Juventus F.C. Black 2023/2024 Adidas Home Jersey - NWT (HR8256)  Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/LIwAAOSw~bpniY6N/s-l1600.jpg" },
@@ -26899,7 +26826,6 @@ const productsData = [
     colorHex: "#000000",
     colorHexSecondary: "#FFFFFF",
     jerseyPattern: "stripes",
-    ageGroup: "women",
     brand: "adidas",
     offers: [
       { store: "FootStoreES", price: 94.0, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=41332002346&a=3013769&m=65912", title: "Camiseta tercera equipación Juventus Turin 2023/24", inStock: true, sizes: ["XS"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2FH%2FR%2FHR8250.webp&feedId=89032&k=270fb03c2caa77ff5e9dbe144be0004a22ec0335" },
@@ -27252,7 +27178,6 @@ const productsData = [
     colorHex: "#C8102E",
     colorHexSecondary: "#F6EB61",
     jerseyPattern: "solid",
-    ageGroup: "women",
     brand: "nike",
     offers: [
       { store: "eBay", price: 90.0, shipping: 8.0, currency: "USD", url: "https://www.ebay.com/itm/198568855303?_skw=Liverpool+home+soccer+jersey&hash=item2e3ba04707%3Ag%3AmQAAAeSwIvJqfhNS&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Liverpool FC Home Soccer Jersey 2023/2024 Size L New withTags Mac Allister", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/mQAAAeSwIvJqfhNS/s-l1600.jpg" },
@@ -27379,21 +27304,6 @@ const productsData = [
     ],
   },
 {
-    id: "mancity-retro-202324-home",
-    teamKey: "mancity",
-    season: "2023/24",
-    typeKey: "retro",
-    colorHex: "#6CABDD",
-    colorHexSecondary: "#1C2C5B",
-    jerseyPattern: "solid",
-    ageGroup: "women",
-    brand: "puma",
-    offers: [
-      { store: "eBay", price: 79.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/407225128064?_skw=Manchester+City+home+soccer+jersey&hash=item5ed0825480%3Ag%3AnmUAAeSwMyBqrEVG&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGZeWzHByyO%2Fv7R34jGqJWnZ9HXOv%2F3RkFEq7FOvvgKNJsobe6ALaDz%2FWoKKv%2FOQ5IuusVl3Y9pkOnR2qUWxUT06nB6qLdYxfGZwQ1%2FavkpeIvb2oyTH3EYIRQFMwQgXZOuAyLeTYPMfBi8xS3NOYrHdt%2B553opqNcOeTh8FxOVyfdwmJMjd2QtQ31PQYbqFYwx%2F38SthZiVsGKM2aiEs%2Fw1yAzAjES%2BOv49fcsmnI%2FSe3jJcwg%2FKmsqL36stVeO1aveIMLX%2BdK5wggdFi59a56zrKdUpXGzJt227WVrbl0gbodXB4yatz6laBQLyYMMOrY%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "AUTHENTIC PUMA Manchester City Home Stadium Jersey 23/24 Size L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/nmUAAeSwMyBqrEVG/s-l1600.jpg" },
-      { store: "eBay IT", price: 56.67, shipping: 19.32, currency: "EUR", url: "https://www.ebay.it/itm/298704232228?_skw=Manchester+City+home+soccer+jersey&hash=item458c28df24%3Ag%3AQV4AAeSw%7EXRqtXX1&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia calcio Manchester City 23/24 Home Puma Ultraweave autentica taglia M nuova con etichetta", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/QV4AAeSw~XRqtXX1/s-l1600.jpg" },
-    ],
-  },
-{
     id: "mancity-retro-202324-home-mens",
     teamKey: "mancity",
     season: "2023/24",
@@ -27410,6 +27320,8 @@ const productsData = [
       { store: "FootStoreFR", price: 43.36, shipping: 6.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F770438-01-maillot-domicile-manchester-city-2023-24-bleu-blanc", title: "Maillot Domicile Manchester City 2023/24", inStock: false, sizes: ["L"], imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma_770438-01_bleu-blanc_1.webp" },
       { store: "SportIsGoodFR", price: 44.83, shipping: 6.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F770438-01-maillot-domicile-manchester-city-2023-24-bleu-blanc", title: "Maillot Domicile Manchester City 2023/24", inStock: false, sizes: ["L"], imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma_770438-01_bleu-blanc_1.webp" },
       { store: "eBay IT", price: 64.61, shipping: 25.57, currency: "EUR", url: "https://www.ebay.it/itm/157785874248?_skw=Manchester+City+home+soccer+jersey&hash=item24bcc55f48%3Ag%3ASO0AAeSwvpRpxIkh&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Autentica maglia calcio Manchester City Puma 2023 / 2024 Home Nirzhor XL ", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/SO0AAeSwvpRpxIkh/s-l1600.jpg" },
+      { store: "eBay", price: 79.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/407225128064?_skw=Manchester+City+home+soccer+jersey&hash=item5ed0825480%3Ag%3AnmUAAeSwMyBqrEVG&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGZeWzHByyO%2Fv7R34jGqJWnZ9HXOv%2F3RkFEq7FOvvgKNJsobe6ALaDz%2FWoKKv%2FOQ5IuusVl3Y9pkOnR2qUWxUT06nB6qLdYxfGZwQ1%2FavkpeIvb2oyTH3EYIRQFMwQgXZOuAyLeTYPMfBi8xS3NOYrHdt%2B553opqNcOeTh8FxOVyfdwmJMjd2QtQ31PQYbqFYwx%2F38SthZiVsGKM2aiEs%2Fw1yAzAjES%2BOv49fcsmnI%2FSe3jJcwg%2FKmsqL36stVeO1aveIMLX%2BdK5wggdFi59a56zrKdUpXGzJt227WVrbl0gbodXB4yatz6laBQLyYMMOrY%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "AUTHENTIC PUMA Manchester City Home Stadium Jersey 23/24 Size L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/nmUAAeSwMyBqrEVG/s-l1600.jpg" },
+      { store: "eBay IT", price: 56.67, shipping: 19.32, currency: "EUR", url: "https://www.ebay.it/itm/298704232228?_skw=Manchester+City+home+soccer+jersey&hash=item458c28df24%3Ag%3AQV4AAeSw%7EXRqtXX1&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia calcio Manchester City 23/24 Home Puma Ultraweave autentica taglia M nuova con etichetta", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/QV4AAeSw~XRqtXX1/s-l1600.jpg" },
     ],
   },
 {
@@ -27605,20 +27517,6 @@ const productsData = [
     ],
   },
 {
-    id: "manutd-retro-202122-away",
-    teamKey: "manutd",
-    season: "2021/22",
-    typeKey: "retro",
-    colorHex: "#DA020E",
-    colorHexSecondary: "#F5D142",
-    jerseyPattern: "solid",
-    ageGroup: "women",
-    brand: "adidas",
-    offers: [
-      { store: "eBay", price: 50.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/386263285962?_skw=Manchester+United+away+soccer+jersey&hash=item59ef1600ca%3Ag%3A4WoAAOSw%7EMdk9kmF&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Manchester United 2021-2022 Away Soccer Jersey", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/4WoAAOSw~Mdk9kmF/s-l1600.jpg" },
-    ],
-  },
-{
     id: "manutd-retro-202122-away-mens",
     teamKey: "manutd",
     season: "2021/22",
@@ -27630,20 +27528,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 49.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/146904687923?_skw=Manchester+United+away+soccer+jersey&hash=item223433a533%3Ag%3AWv4AAeSwQ1po8%7Eoq&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas 2021/22 Manchester United Away Soccer Jersey GM4621 Blue Mens Size XXL", inStock: false, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/Wv4AAeSwQ1po8~oq/s-l1600.jpg" },
       { store: "eBay GB", price: 21.5, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/188966400510?_skw=Manchester+United+2021+away+shirt&hash=item2bff4671fe%3Ag%3AUDIAAeSwwUZqsql8&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGblzE6PhWf5zQR%2F3sn45iDKm08p1rtL0PJ5GsrRpKXfNMwx5aWfcYMtwCbnCbBtvHYHNv%2B2aS7kV4VUAaCmsfz01AxEH%2BdLJURjELdPC0TLf3amUMzoDhsDWkKREcoIRc4fKKOQmSZTibwUqwwBEbt6X7DtF2NW2A9Ae%2B8dt2bxaBYirY2uOWjSLJ84xezTgYMeUK9kR6KZqYaA3N21Lu8fllt3v57FjhxQWTNYnxeeeSgZnleRfejhbh9eV08mvaA44i3e5YaE63sBUCnsfB0dfXuMB8ed4ZjeMiX8hNlCUQH8PBDRKHsddzzxEhWEtqw%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Manchester United 2021/22 Away Shirt XS", inStock: true, sizes: ["XS"], imageUrl: "https://i.ebayimg.com/images/g/UDIAAeSwwUZqsql8/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "manutd-retro-202223-away",
-    teamKey: "manutd",
-    season: "2022/23",
-    typeKey: "retro",
-    colorHex: "#DA020E",
-    colorHexSecondary: "#F5D142",
-    jerseyPattern: "solid",
-    ageGroup: "women",
-    brand: "adidas",
-    offers: [
-      { store: "eBay ES", price: 63.85, shipping: 24.87, currency: "EUR", url: "https://www.ebay.es/itm/155526066671?_skw=Manchester+United+away+soccer+jersey&hash=item24361371ef%3Ag%3Avv0AAOSwfMBkSpRV&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGY%2F5WKGBe%2F9jBedIyP81wQHptqBgwLRjYRREbLTeEp6BBC5fKHWN11fBHNewxIBAe82qVciUswP%2FE%2BgoWflp%2FtgTX9Gm41PWJaJiFOls98RcQRm7MP5DyKrHzU3z70BXk1ybdMH9fTzv8JyybdHH9qvhFwLGd9LcHin5hKcKbGX9XDwBGEUD7xnNw0uGvVvfKfBPBbG%2FdCiisNdCH7j1RQeLfbKy3%2BLCG2T7SU3Owd9QrqTAuR7ci7mWDO8ofKL7PA%2B7WTks39aQSKodhuvzF1XF%2FWTcCpE4ip8YRqyERBspgD1y56zX7gmkioUBbMK6vs%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta Adidas Manchester United 22/23 visitante para hombre", inStock: true, sizes: ["XS"], imageUrl: "https://i.ebayimg.com/images/g/vv0AAOSwfMBkSpRV/s-l1600.jpg" },
+      { store: "eBay", price: 50.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/386263285962?_skw=Manchester+United+away+soccer+jersey&hash=item59ef1600ca%3Ag%3A4WoAAOSw%7EMdk9kmF&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Manchester United 2021-2022 Away Soccer Jersey", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/4WoAAOSw~Mdk9kmF/s-l1600.jpg" },
     ],
   },
 {
@@ -27661,21 +27546,7 @@ const productsData = [
       { store: "eBay", price: 60.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/235762672425?_skw=Manchester+United+away+soccer+jersey&hash=item36e48ce329%3Ag%3AvYUAAOSwaAJm9vwA&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2022-23 Adidas Men’s Manchester United Away Authentic Version Soccer Jersey XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/vYUAAOSwaAJm9vwA/s-l1600.jpg" },
       { store: "eBay ES", price: 57.45, shipping: 10.64, currency: "EUR", url: "https://www.ebay.es/itm/227230495256?_skw=Manchester+United+away+soccer+jersey&hash=item34e7fe3218%3Ag%3ACH0AAeSwQ1dpnac1&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FÚTBOL VISITANTE NUEVA CON ETIQUETAS MANCHESTER UNITED 2022 2023 CAMISETA DE FÚTBOL ADIDAS TALLA S", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/CH0AAeSwQ1dpnac1/s-l1600.jpg" },
       { store: "eBay GB", price: 39.99, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/117118519184?_skw=Manchester+United+2022+away+shirt&hash=item1b44cec790%3Ag%3AodoAAOSwxLFnYWwU&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGb0cS0KutLZPHv8sfbvGLHR0Eo%2BGe9qTuSosSZYW8M7CzR5LemVd0uEJWGkzon9JpGcBLjWnvKqtuk3UVsfmOGEgvIxyZgfO5JjSyGks4bMdpdNJPV%2Bxihx4RWP8ex8V%2BxGicp3vL3ffEHp5JAB6MlTFxl1T35%2FZypE3CkzB1tBpoz%2F8mLrmJLInC92EdqZu3K5SzEbXAQOagqwQsAqpV5gU7FiccWVbYUo5nYogdK11N7Fqj0QQpbW9giwraGBMwGysEbP2mC%2B6kjhT%2BA9v%2F7jBiacyg1ZKIo0pvMsLjxVzRTv0%2BM0Bbv1OwLtJfItcus%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Manchester United Football Shirt Adidas 2XL XXL 3rd Away Jersey 2022 2023 W36", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/odoAAOSwxLFnYWwU/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "manutd-retro-202324-away",
-    teamKey: "manutd",
-    season: "2023/24",
-    typeKey: "retro",
-    colorHex: "#DA020E",
-    colorHexSecondary: "#F5D142",
-    jerseyPattern: "solid",
-    ageGroup: "women",
-    brand: "adidas",
-    offers: [
-      { store: "eBay", price: 49.49, shipping: 9.9, currency: "USD", url: "https://www.ebay.com/itm/318853838811?_skw=Manchester+United+away+soccer+jersey&hash=item4a3d2b77db%3Ag%3AgD4AAeSwzaRqou6M&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "23/24 Away Manchester United adidas Football Jersey Size Large GREEN HR3675 NEW", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/gD4AAeSwzaRqou6M/s-l1600.jpg" },
-      { store: "eBay ES", price: 48.8, shipping: 91.04, currency: "EUR", url: "https://www.ebay.es/itm/206562094716?_skw=Manchester+United+away+soccer+jersey&hash=item30180f6e7c%3Ag%3ARTIAAeSwSbhqqxlx&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "23/24 Away Manchester United Adidas Soccer Jersey Size Medium NEW with Tags", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/RTIAAeSwSbhqqxlx/s-l1600.jpg" },
+      { store: "eBay ES", price: 63.85, shipping: 24.87, currency: "EUR", url: "https://www.ebay.es/itm/155526066671?_skw=Manchester+United+away+soccer+jersey&hash=item24361371ef%3Ag%3Avv0AAOSwfMBkSpRV&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGY%2F5WKGBe%2F9jBedIyP81wQHptqBgwLRjYRREbLTeEp6BBC5fKHWN11fBHNewxIBAe82qVciUswP%2FE%2BgoWflp%2FtgTX9Gm41PWJaJiFOls98RcQRm7MP5DyKrHzU3z70BXk1ybdMH9fTzv8JyybdHH9qvhFwLGd9LcHin5hKcKbGX9XDwBGEUD7xnNw0uGvVvfKfBPBbG%2FdCiisNdCH7j1RQeLfbKy3%2BLCG2T7SU3Owd9QrqTAuR7ci7mWDO8ofKL7PA%2B7WTks39aQSKodhuvzF1XF%2FWTcCpE4ip8YRqyERBspgD1y56zX7gmkioUBbMK6vs%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta Adidas Manchester United 22/23 visitante para hombre", inStock: true, sizes: ["XS"], imageUrl: "https://i.ebayimg.com/images/g/vv0AAOSwfMBkSpRV/s-l1600.jpg" },
     ],
   },
 {
@@ -27690,6 +27561,8 @@ const productsData = [
     offers: [
       { store: "eBay", price: 100.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/166515571442?_skw=Manchester+United+away+soccer+jersey&hash=item26c519faf2%3Ag%3AJBMAAOSwkNZlhkk-&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Manchester United F.C. Premier League 23/24 Aeroready Away Jersey Men's HR3675", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/JBMAAOSwkNZlhkk-/s-l1600.jpg" },
       { store: "eBay GB", price: 22.5, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/298553550398?_skw=Manchester+United+2023+away+shirt&hash=item45832da63e%3Ag%3AUwIAAeSw2S9qb2hU&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Mason Mount Manchester United : Adidas ⚽ Away Shirt (2023/24) – 2XL", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/UwIAAeSw2S9qb2hU/s-l1600.jpg" },
+      { store: "eBay", price: 49.49, shipping: 9.9, currency: "USD", url: "https://www.ebay.com/itm/318853838811?_skw=Manchester+United+away+soccer+jersey&hash=item4a3d2b77db%3Ag%3AgD4AAeSwzaRqou6M&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "23/24 Away Manchester United adidas Football Jersey Size Large GREEN HR3675 NEW", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/gD4AAeSwzaRqou6M/s-l1600.jpg" },
+      { store: "eBay ES", price: 48.8, shipping: 91.04, currency: "EUR", url: "https://www.ebay.es/itm/206562094716?_skw=Manchester+United+away+soccer+jersey&hash=item30180f6e7c%3Ag%3ARTIAAeSwSbhqqxlx&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "23/24 Away Manchester United Adidas Soccer Jersey Size Medium NEW with Tags", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/RTIAAeSwSbhqqxlx/s-l1600.jpg" },
     ],
   },
 {
@@ -27855,7 +27728,6 @@ const productsData = [
     colorHex: "#DA020E",
     colorHexSecondary: "#F5D142",
     jerseyPattern: "solid",
-    ageGroup: "women",
     brand: "adidas",
     offers: [
       { store: "Amazon", price: 28.99, shipping: 0.0, currency: "EUR", url: "https://www.amazon.es/dp/B094KSK4S8?tag=footballcult-21", title: "adidas Manchester United, Camiseta Hombre, Temporada 2021/22, Primera Equipación Oficial", inStock: false, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://m.media-amazon.com/images/I/617TycKy-HL._AC_UL1000_.jpg" },
@@ -27978,7 +27850,6 @@ const productsData = [
     colorHex: "#DA020E",
     colorHexSecondary: "#F5D142",
     jerseyPattern: "solid",
-    ageGroup: "women",
     brand: "adidas",
     offers: [
       { store: "eBay", price: 38.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/236545369009?_skw=Manchester+United+third+soccer+jersey&hash=item371333e3b1%3Ag%3Azc4AAeSw%7EGZpTFAQ&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2022-23 Adidas Men’s Manchester United Man U Green Third Soccer Jersey Large L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/zc4AAeSw~GZpTFAQ/s-l1600.jpg" },
@@ -27987,21 +27858,6 @@ const productsData = [
       { store: "FootStoreES", price: 83.0, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44536059609&a=3013769&m=65912", title: "Camiseta tercera equipación Manchester United 2022/23", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_he2981_mag3961479_3.webp&feedId=89032&k=89825057881dbf6ca64bc4636cf4f86ca38341ef" },
       { store: "eBay", price: 42.49, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/318474285953?_skw=Manchester+United+third+soccer+jersey&hash=item4a268bf381%3Ag%3ArzsAAeSwyxBqNFlQ&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Men's Adidas Manchester United 2022/23 Third Jersey Sz Medium NEW w/ tags HE2981", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/rzsAAeSwyxBqNFlQ/s-l1600.jpg" },
       { store: "eBay DE", price: 41.3, shipping: 7.48, currency: "EUR", url: "https://www.ebay.de/itm/296890876784?_skw=Manchester+United+Ausweichtrikot&hash=item4520134370%3Ag%3AqtUAAOSwYhRnZG-k&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7ngdKqOlIc8z%2B6JKv7kYogEXa66RE%2F9mOVWiTSjYY9MYcJWBr%2BvZ5WQflxd9aFqKbp4Vv66UfoqyfQ4gbwndCbQ%2Bf0k01mgZ4ipzjHoTNsZZ4%2BTMeaynKVgzMCF4eizMt%2FlaRB9IwUAo9tr2ttvsU--AddAG77BLpFD0NNVTuOyCl%2BX4jxiMA06D6oNI1k1Hl5h%2By5m1l4Cwu4AGaAMCALBNdkuJOKwrudEgzL6EeThrTMcziDrW1fwMLX3qyvyjupF0ESQcxHDR5zOD%2BaaogJ217xzRRmvE3JsXP3vnthw2ewPnybcNVYk1hGyDb4qvTY%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidad Manchester United 2022 2023 drittes spiele Trikot Gr S Neu", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/qtUAAOSwYhRnZG-k/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "manutd-retro-202324-third",
-    teamKey: "manutd",
-    season: "2023/24",
-    typeKey: "retro",
-    colorHex: "#DA020E",
-    colorHexSecondary: "#F5D142",
-    jerseyPattern: "solid",
-    ageGroup: "women",
-    brand: "adidas",
-    offers: [
-      { store: "eBay", price: 50.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/800119669642?_skw=Manchester+United+third+soccer+jersey&hash=itemba4ad9438a%3Ag%3Af4oAAeSwxalqINNB&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Manchester United 23/24 Third Jersey White Soccer IP1741 Men's Size Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/f4oAAeSwxalqINNB/s-l1600.jpg" },
-      { store: "eBay DE", price: 49.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/388367173574?_skw=Manchester+United+Ausweichtrikot&hash=item5a6c7cc7c6%3Ag%3AytcAAOSwpa5oF6K5&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kQ1ZN2GyBsnjtU5bxERvIK83VSUEGfOilQEhJ5oaoKhXTn8stu0dmG7x9PX24M5Tvv%2BfVzG0CBmxdaSJw60k0wjQCi0A9b%2BevDx8JCQnCZf2ryYw6bfCeqNx4%2BX553eiQNbk6r5lDjrH2CXAmGngMaCoZnwaarLKqaT7vwt1Cx340o2dvhn%2FWZkTtwvlqr7nzUXHLWaGlF7ap1MvE%2Bzv7Z1jAFYIqhlbKgArMWnDFxCtG9yQRdkOacU6ALU3u07e5%2B0kr49o%2B73MxDylVwYBoGpLCS5ri5Q%2FHp6IjJhhGGGj%2FMIBzeqzXOiQI9tJGVXD4%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Manchester United Trikot Gr. M L 2023/24 2024 Manutd Adidas weiß 3. ausweich 23", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/ytcAAOSwpa5oF6K5/s-l1600.jpg" },
     ],
   },
 {
@@ -28018,6 +27874,8 @@ const productsData = [
       { store: "eBay", price: 59.85, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/187969345750?_skw=Manchester+United+third+soccer+jersey&hash=item2bc3d898d6%3Ag%3A0OsAAeSw16dpbwYq&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Manchester United 23/24 Third Soccer Football Jersey lifestyle Men's Sz L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/0OsAAeSw16dpbwYq/s-l1600.jpg" },
       { store: "eBay GB", price: 37.1, shipping: 3.38, currency: "GBP", url: "https://www.ebay.co.uk/itm/376381721740?_skw=Manchester+United+2023+third+shirt&hash=item57a2194c8c%3Ag%3AhVwAAeSw7XNoZvYb&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Excellent Genuine Manchester United 2023/24 Third Football Shirt Garnacho #17", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/hVwAAeSw7XNoZvYb/s-l1600.jpg" },
       { store: "eBay ES", price: 78.74, shipping: 27.43, currency: "EUR", url: "https://www.ebay.es/itm/167332028130?_skw=Manchester+United+third+soccer+jersey&hash=item26f5c41ee2%3Ag%3A4-EAAeSwqwlnuPxS&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva de fútbol Manchester United 2023 2024 tercer estilo de vida Adidas IP1741", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/4-EAAeSwqwlnuPxS/s-l1600.jpg" },
+      { store: "eBay", price: 50.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/800119669642?_skw=Manchester+United+third+soccer+jersey&hash=itemba4ad9438a%3Ag%3Af4oAAeSwxalqINNB&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Manchester United 23/24 Third Jersey White Soccer IP1741 Men's Size Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/f4oAAeSwxalqINNB/s-l1600.jpg" },
+      { store: "eBay DE", price: 49.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/388367173574?_skw=Manchester+United+Ausweichtrikot&hash=item5a6c7cc7c6%3Ag%3AytcAAOSwpa5oF6K5&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kQ1ZN2GyBsnjtU5bxERvIK83VSUEGfOilQEhJ5oaoKhXTn8stu0dmG7x9PX24M5Tvv%2BfVzG0CBmxdaSJw60k0wjQCi0A9b%2BevDx8JCQnCZf2ryYw6bfCeqNx4%2BX553eiQNbk6r5lDjrH2CXAmGngMaCoZnwaarLKqaT7vwt1Cx340o2dvhn%2FWZkTtwvlqr7nzUXHLWaGlF7ap1MvE%2Bzv7Z1jAFYIqhlbKgArMWnDFxCtG9yQRdkOacU6ALU3u07e5%2B0kr49o%2B73MxDylVwYBoGpLCS5ri5Q%2FHp6IjJhhGGGj%2FMIBzeqzXOiQI9tJGVXD4%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Manchester United Trikot Gr. M L 2023/24 2024 Manutd Adidas weiß 3. ausweich 23", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/ytcAAOSwpa5oF6K5/s-l1600.jpg" },
     ],
   },
 {
@@ -29014,7 +28872,6 @@ const productsData = [
     colorHex: "#001E62",
     colorHexSecondary: "#DA291C",
     jerseyPattern: "solid",
-    ageGroup: "women",
     brand: "nike",
     offers: [
       { store: "FootStoreES", price: 44.29, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=36490404553&a=3013769&m=65912", title: "Camiseta primera equipación PSG Dri-Fit Stadium 2023/24", inStock: true, sizes: ["XS", "S"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_dx9824-410-phsym006_s23.webp&feedId=89032&k=07291c341260194232017564e8fe964eeacf3373" },
@@ -29157,7 +29014,6 @@ const productsData = [
     colorHex: "#1D3E7C",
     colorHexSecondary: "#FFFFFF",
     jerseyPattern: "solid",
-    ageGroup: "women",
     brand: "other",
     offers: [
       { store: "eBay", price: 21.61, shipping: 9.24, currency: "USD", url: "https://www.ebay.com/itm/135619506566?_skw=Rangers+FC+away+soccer+jersey&hash=item1f938d7186%3Ag%3AsSQAAOSwhGNmNm%7EP&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC Rangers Glasgow, Away Jersey Castore 2022/23, SPFL Keane Gascoigne", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/sSQAAOSwhGNmNm~P/s-l1600.jpg" },
@@ -29184,7 +29040,6 @@ const productsData = [
     colorHex: "#1D3E7C",
     colorHexSecondary: "#FFFFFF",
     jerseyPattern: "solid",
-    ageGroup: "women",
     brand: "other",
     offers: [
       { store: "eBay", price: 32.27, shipping: 12.64, currency: "USD", url: "https://www.ebay.com/itm/318164255757?_skw=Rangers+FC+home+soccer+jersey&hash=item4a1411440d%3Ag%3A9hAAAeSwBXRp4qIv&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Rangers FC 2022/23 Home Shirt (No Sponsor)", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/9hAAAeSwBXRp4qIv/s-l1600.jpg" },
@@ -29198,7 +29053,6 @@ const productsData = [
     colorHex: "#1D3E7C",
     colorHexSecondary: "#FFFFFF",
     jerseyPattern: "solid",
-    ageGroup: "women",
     brand: "other",
     offers: [
       { store: "eBay", price: 35.0, shipping: 15.0, currency: "USD", url: "https://www.ebay.com/itm/377242359780?_skw=Rangers+FC+home+soccer+jersey&hash=item57d56597e4%3Ag%3AKoQAAeSwQcRqJZ-J&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Glasgow Rangers FC Home Jersey 2023/24 Castore NWT Size L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/KoQAAeSwQcRqJZ-J/s-l1600.jpg" },
@@ -29538,20 +29392,6 @@ const productsData = [
     ],
   },
 {
-    id: "roma-retro-202324-home",
-    teamKey: "roma",
-    season: "2023/24",
-    typeKey: "retro",
-    colorHex: "#8E1F2F",
-    colorHexSecondary: "#F0BC42",
-    jerseyPattern: "solid",
-    ageGroup: "women",
-    brand: "adidas",
-    offers: [
-      { store: "eBay", price: 74.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/137363069365?_skw=AS+Roma+home+soccer+jersey&hash=item1ffb7a19b5%3Ag%3AtWgAAeSwNOFqG6dn&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Authentic AS Roma 2023/2024 Home Italy IK7166 Jersey Men’s Sz: Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/tWgAAeSwNOFqG6dn/s-l1600.jpg" },
-    ],
-  },
-{
     id: "roma-retro-202324-home-mens",
     teamKey: "roma",
     season: "2023/24",
@@ -29565,6 +29405,7 @@ const productsData = [
       { store: "eBay", price: 100.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/157947690482?_skw=AS+Roma+home+soccer+jersey&hash=item24c66a7df2%3Ag%3ArYsAAeSw7kpqF5Wy&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "AS Roma Jersey 2023-24 Home Soccer Football Shirt Adidas Men Size XL", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/rYsAAeSw7kpqF5Wy/s-l1600.jpg" },
       { store: "eBay", price: 54.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/366481306941?_skw=AS+Roma+home+soccer+jersey&hash=item5553fcf53d%3Ag%3ANcwAAeSwGqVqMFE8&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas AS Roma Sebas  2023-24 Home Jersey Mens L Slim Fit Maroon Soccer Shirt", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/NcwAAeSwGqVqMFE8/s-l1600.jpg" },
       { store: "eBay GB", price: 37.09, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/407045755255?_skw=AS+Roma+2023+home+shirt&hash=item5ec5d15177%3Ag%3A%7EQ8AAeSwbJRqR70M&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Roma 2023/2024 Home Football Shirt - Medium - BNWT", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/~Q8AAeSwbJRqR70M/s-l1600.jpg" },
+      { store: "eBay", price: 74.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/137363069365?_skw=AS+Roma+home+soccer+jersey&hash=item1ffb7a19b5%3Ag%3AtWgAAeSwNOFqG6dn&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Authentic AS Roma 2023/2024 Home Italy IK7166 Jersey Men’s Sz: Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/tWgAAeSwNOFqG6dn/s-l1600.jpg" },
     ],
   },
 {
@@ -29745,7 +29586,6 @@ const productsData = [
     colorHex: "#FFFFFF",
     colorHexSecondary: "#132257",
     jerseyPattern: "solid",
-    ageGroup: "women",
     brand: "nike",
     offers: [
       { store: "FootStoreES", price: 90.0, shipping: 11.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=43829755150&a=3013769&m=65912", title: "Camiseta segunda equipación Tottenham 2022/23", inStock: false, sizes: ["L"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_dm1837-431-phsfh001_new.webp&feedId=89032&k=7e3e250f95b82ab7762a3f621c12f81bb102fbb5" },
@@ -29891,7 +29731,6 @@ const productsData = [
     colorHex: "#7A263A",
     colorHexSecondary: "#1BB1E7",
     jerseyPattern: "solid",
-    ageGroup: "women",
     brand: "umbro",
     offers: [
       { store: "eBay", price: 89.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/407225055153?_skw=West+Ham+United+away+soccer+jersey&hash=item5ed08137b1%3Ag%3A8wUAAeSwINFqrDxr&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGYdBDn7iADdFKKAS3hxiUtr1LT4So1qq%2FiFHLLfXZNdKTmdK4E2giNkrP6IzubXDl58Wn2U8xPQ3bFPz88yx6WO2PeiGO0k7D%2F7lkTiCMmHNSHh4HhuUW9V8sHhQGczeUovkNN%2F3jcLw4lSMh9S6ZA%2BG4N%2B7gDV6n0gIxbaVAgKSLWQijYcYF25%2B3E%2BGH0ORRXaYTv6c9mNU6xnZkY6JDrYrjifF6wuTNY%2BO3UluwCQ1MDnHZK2eRpNsMhxkwzixOxrGwQm8A6VnTLK2kamzTuGeXVHeDgS%2FwZkwtqt%2BaQr3Od5HjYXuUduNNVdtNA32NQ%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "AUTHENTIC UMBRO West Ham United FC Away Stadium Jersey 23/24 Size L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/8wUAAeSwINFqrDxr/s-l1600.jpg" },
@@ -34967,7 +34806,6 @@ const productsData = [
     colorHexSecondary: "#FFFFFF",
     jerseyPattern: "solid",
     offers: [
-      { store: "eBay GB", price: 18.29, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/407134814183?_skw=Japan+1998+away+shirt&hash=item5ecb203fe7%3Ag%3AI1kAAeSw5UJqekzH&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Japan 1998 ASICS Away Football Shirt Bad Bunny Collaboration Size XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/I1kAAeSw5UJqekzH/s-l1600.jpg" },
       { store: "eBay ES", price: 59.12, shipping: 26.18, currency: "EUR", url: "https://www.ebay.es/itm/158350235262?_skw=Japan+away+soccer+jersey&hash=item24de68d67e%3Ag%3A%7EzYAAeSw0F5p5-MI&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta retro de fútbol retro de ajuste grande de Japón Nakata #8 1998 L blanca visitante", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/~zYAAeSw0F5p5-MI/s-l1600.jpg" },
     ],
   },
@@ -52016,6 +51854,9 @@ const productsData = [
       { store: "FootStoreFR", price: 33.25, shipping: 6.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F774946-01-maillot-domicile-borussia-dortmund-2024-25-yellow", title: "Maillot Domicile Borussia Dortmund 2024/25", inStock: false, sizes: ["XS"], imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma_774946-01_1-nw051824.webp" },
       { store: "SportIsGoodFR", price: 61.75, shipping: 6.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F774946-01-maillot-domicile-borussia-dortmund-2024-25-yellow", title: "Maillot Domicile Borussia Dortmund 2024/25", inStock: false, sizes: ["XS"], imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma_774946-01_1-nw051824.webp" },
       { store: "Futbolmania", price: 38.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/774946-01", title: "Camiseta Puma Borussia Dortmund 2024 2025", inStock: true, sizes: ["M", "L", "XL", "XXL"] },
+      { store: "eBay", price: 50.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/318753568217?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item4a373175d9%3Ag%3Aj7MAAeSwdK5qhZ4q&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGb7a8wAeOjyHnFAcRnS1JseKfNM1q9wSuSlm9zBiY2dGnYx2VkVvsbLtUkf5gwim2xK1sSELjIvP2NG80xoU6Wc4dsmb2GVtXWdxxerRPU1frqRaoTEHZ4FWdGPU3XWuQgYyviQkV5RIzAU3C0SO9wi%2B%2F7QK9Js5v%2BpOvgI%2Fsc5RusWMrzsTeTbnLrJN8xqtsf8SMf6rS%2FectkyTZWxGvv0qChxOxkdVK72M%2B8eUiVlo%2BKGgLWlrAIXFU0PDVgA5cv3f9JBRl1Flvp06AbcObpCy65sSX2mSn135LnTrnIxcDXUvxEs9vcAxc2lnTmJHb4%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA Borussia Dortmund Home Jersey 2024/25 Yellow Black Men’s Size S New", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/j7MAAeSwdK5qhZ4q/s-l1600.jpg" },
+      { store: "eBay DE", price: 69.0, shipping: 4.5, currency: "EUR", url: "https://www.ebay.de/itm/168542790810?_skw=Borussia+Dortmund+Heimtrikot&hash=item273deee49a%3Ag%3AKGAAAeSwl-1qWlnl&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7lO5Hp7IfMSVVpac4LwT0%2B03P3O%2FR2RvYQ3qTWRSiBamqooA%2FHuDIvHIJZEKZ8awU3iPw%2FOQRzeYw5G%2Bm3QzvU9LJ4b07q9q7iu0eAEDCAXMn9Pzi9oY%2Fv3JDhtUybCWL3tdgDqRm2ZxyetwUvovdx9OTrIGkgeExs3DLNc2s3sG1dIuEnvs%2B5a9q%2BCtYRXwY%2Bu0BoOv02bvy6zQ95b2QoLi%2FIKl%2FXSwYcYP435SZyYjYRUy%2FilegsNPJX%2B6hWhv5MxKOVqQwotkxsVb%2BmrQi6bCA6GJviVGk85pyN4yhqBuUCg9jlJB0NFMJm%2FisJau1E%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA Borussia Dortmund Heimtrikot 2024/2025 Trikot Shirt Jersey Gr. XL", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/KGAAAeSwl-1qWlnl/s-l1600.jpg" },
+      { store: "eBay ES", price: 66.08, shipping: 28.53, currency: "EUR", url: "https://www.ebay.es/itm/376494129868?_skw=Borussia+Dortmund+home+soccer+jersey&hash=item57a8cc82cc%3Ag%3Anz8AAeSwzeBopTUH&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol local Puma Borussia Dortmund 2024/25 BVB 09 amarilla negra talla L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/nz8AAeSwzeBopTUH/s-l1600.jpg" },
     ],
   },
 {
@@ -60847,7 +60688,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay", price: 109.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/407100066100?_skw=Newcastle+United+home+soccer+jersey&hash=item5ec90e0934%3Ag%3A590AAeSw4NdqZl2R&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGa9DpjwXx8E45jtU%2FTjhuj8Mr7tTUasH91SB4x4wcW%2Fy49W2aCNZYT88XhKNc7iv4JXtde0hzA%2F%2B%2FY7q2Ul3NedF5ZwpK5V2p33z4XYtd2rPrY%2FkjXkfhZH2UOGpxRCoBemnWqq%2Bl2GASoe06Pb8Qc6K3LS6q%2BMFnMi7bYLo78IvfK7N4TB82cM9y%2FHd7kx8eKniq1Spy%2FWYC3kNmiKJXcYgS47yujiwf1WL7Wkljb753eM087pzdteo%2FWJ9t0FU3YU1cegPEmRnPV4wOzYG%2FFcATxQ5qq8wj4YVhthTZRxQmAsYzjpi2d6uGjTfGLbmQo%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Newcastle United 1995-1997 Shearer #9 Home Jersey Men’s Large", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/590AAeSw4NdqZl2R/s-l1600.jpg" },
-      { store: "eBay GB", price: 18.29, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/235030169784?_skw=Newcastle+United+1995+home+shirt&hash=item36b8e3c8b8%3Ag%3ApegAAOSwmlhkwD1v&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Newcastle United 1995-97 Home Shirt Bar Mat Runner", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/pegAAOSwmlhkwD1v/s-l1600.jpg" },
     ],
   },
 {

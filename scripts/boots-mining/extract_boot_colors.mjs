@@ -2,7 +2,8 @@
 // Mismo pipeline de análisis de píxel real ya probado con el catálogo de
 // camisetas (scripts/catalog-mining/extract_dominant_colors.mjs), para
 // las fotos reales de botas. Incremental: solo procesa ids que todavía
-// no están en bootDominantColors.json -- corre todas las noches vía el
+// no están en bootDominantColors.json, o cuya FOTO cambió desde que se
+// clasificaron (boot_color_photos.json) -- corre todas las noches vía el
 // scan diario, así que sólo hace falta fetchear las fotos de productos
 // realmente nuevos, no repetir el catálogo entero cada vez.
 //
@@ -22,6 +23,16 @@ import sharp from "sharp";
 const SCRIPT_DIR = path.dirname(fileURLToPath(import.meta.url));
 const PAIRS_PATH = path.join(SCRIPT_DIR, "boot_image_pairs.json");
 const OUT_PATH = path.join(SCRIPT_DIR, "..", "..", "src", "data", "bootDominantColors.json");
+
+const PHOTOS_PATH = path.join(SCRIPT_DIR, "boot_color_photos.json");
+
+// Nombre del archivo de la foto, sin el envoltorio de Awin ni parámetros. Los
+// ids "...-fg-2" se reasignan a otro color cuando cambia el surtido: con el
+// color atado solo al id, 700 de 5.660 botas decían otro color (2026-12-23).
+export function photoKey(url) {
+  const wrapped = /[?&]url=([^&]+)/.exec(url)?.[1];
+  return (wrapped ? decodeURIComponent(wrapped) : url).split("?")[0].split("/").pop();
+}
 
 const ALREADY_SMALL_HOSTS = ["i.ebayimg.com", "images2.productserve.com"];
 
@@ -216,11 +227,13 @@ async function mapWithConcurrency(items, limit, fn) {
 async function main() {
   const pairs = JSON.parse(fs.readFileSync(PAIRS_PATH, "utf8"));
   const existing = fs.existsSync(OUT_PATH) ? JSON.parse(fs.readFileSync(OUT_PATH, "utf8")) : {};
+  const photos = fs.existsSync(PHOTOS_PATH) ? JSON.parse(fs.readFileSync(PHOTOS_PATH, "utf8")) : {};
+  const stale = (p) => !(p.id in existing) || photos[p.id] !== photoKey(p.imageUrl);
   // --recheck gray: reclasifica los ids que hoy tienen ese color. --dry: no escribe. --limit N.
   const arg = (k) => { const i = process.argv.indexOf(k); return i > 0 ? process.argv[i + 1] : undefined; };
   const recheck = arg("--recheck");
   const dry = process.argv.includes("--dry");
-  let missing = pairs.filter((p) => (recheck ? existing[p.id] === recheck : !(p.id in existing)));
+  let missing = pairs.filter((p) => (recheck ? existing[p.id] === recheck : stale(p)));
   if (arg("--limit")) missing = missing.slice(0, Number(arg("--limit")));
   console.error(`boots with an image: ${pairs.length}, already classified: ${pairs.length - missing.length}, new to fetch: ${missing.length}`);
 
@@ -237,6 +250,7 @@ async function main() {
     return { id: p.id, ...r };
   });
 
+  const byId = new Map(missing.map((p) => [p.id, p.imageUrl]));
   let errors = 0;
   for (const r of results) {
     if (!r || r.error || !r.color) {
@@ -244,11 +258,17 @@ async function main() {
       continue;
     }
     if (dry) console.log(`${r.id}\t${existing[r.id] ?? "-"}\t${r.color}\t${r.tone ?? ""}`);
-    existing[r.id] = r.color;
+    // "gray" es la respuesta débil del clasificador: no pisa un color ya puesto
+    // (78 se corrigieron a mano, 2026-11-20).
+    if (r.color !== "gray" || !existing[r.id]) existing[r.id] = r.color;
+    photos[r.id] = photoKey(byId.get(r.id));
   }
   console.error(`ok: ${missing.length - errors}, errors: ${errors}`);
   if (dry) return;
   fs.writeFileSync(OUT_PATH, JSON.stringify(existing, null, 0));
+  // Solo ids vivos: el archivo no crece con lo retirado.
+  const live = new Set(pairs.map((p) => p.id));
+  fs.writeFileSync(PHOTOS_PATH, JSON.stringify(Object.fromEntries(Object.entries(photos).filter(([id]) => live.has(id))), null, 0));
   console.error(`wrote ${OUT_PATH}`);
 }
 

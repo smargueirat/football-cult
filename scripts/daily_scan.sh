@@ -127,10 +127,15 @@ if printf '%s' "$REFRESH_OUT" | grep -q '^AVISO amazon:'; then
 Sin PA-API no se puede leer el precio de Amazon en bloque: cada oferta caduca (inStock:false) a los 14 días sin verificar. Abrir cada enlace, corregir el precio en src/data/products.ts si cambió y marcarla verificada con el comando de arriba."
 fi
 
-if printf '%s' "$REFRESH_OUT" | grep -q '^STALE '; then
-  send_alert "Feeds sin actualizar (más de 48 h)" "$(printf '%s' "$REFRESH_OUT" | grep -E '^(STALE|FAIL) ')
+# Pro:Direct nos limita a ratos (429) y ya se resuelve solo: a los 7 días sin
+# feed sus ofertas se ocultan y vuelven cuando responde (PRODIRECT_MAX_DAYS).
+# Avisar cada noche hacía parecer que había algo que arreglar: un mail, el día 7.
+STALE_LINES="$(printf '%s' "$REFRESH_OUT" | grep -E '^STALE ' | grep -vE '^STALE PRODIRECT.* ([0-6]|[89]|[0-9]{2,}) días')"
+if [[ -n "$STALE_LINES" ]]; then
+  send_alert "Feeds sin actualizar (más de 48 h)" "$STALE_LINES
+$(printf '%s' "$REFRESH_OUT" | grep -E '^FAIL ')
 
-download_feeds.py conserva el archivo anterior cuando una descarga falla, así que esas tiendas no se refrescan. Revisar la URL en .env.local y el motivo del FAIL en scripts/daily_scan.log."
+download_feeds.py conserva el archivo anterior cuando una descarga falla, así que esas tiendas no se refrescan. Revisar la URL en .env.local y el motivo del FAIL en scripts/daily_scan.log. Si es PRODIRECT no hay que hacer nada: lleva 7 días sin responder y sus ofertas se ocultaron solas hasta que vuelva."
 fi
 
 if [[ -n "$(git status --porcelain)" ]]; then

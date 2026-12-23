@@ -47,7 +47,7 @@ export interface StudyCopy {
 export const STUDY: Record<HubLocale, StudyCopy> = {
   es: {
     title: "Cuánto cambia el precio de la misma camiseta según la tienda",
-    metaTitle: "Estudio: la misma camiseta, hasta un {max} € más cara según la tienda | Football Cult",
+    metaTitle: "Estudio: la misma camiseta, hasta {max} € más cara según la tienda | Football Cult",
     metaDescription:
       "Analizamos {n} camisetas oficiales de temporada actual vendidas por {stores} tiendas europeas. La diferencia media entre la más barata y la más cara es del {avg}%.",
     intro:

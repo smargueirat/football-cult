@@ -3,7 +3,7 @@
 import type { BootProduct } from "@/data/boots";
 import { formatOfferMoney, bootOfferTotalInEUR, previousOfferTotal, shippingNotMeasured, localizeShipping } from "@/lib/offerMoney";
 import { rankOffers } from "@/lib/offerOrder";
-import { isPriceDropped, priceDropPercent } from "@/lib/priceDrops";
+import { isPriceDropped, shownDropPercent } from "@/lib/priceDrops";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { useCountry } from "@/lib/country/CountryContext";
 import { offersForCountry } from "@/lib/productMeta";
@@ -29,13 +29,14 @@ export default function BootCard({
   const { t, locale } = useLanguage();
   const { countryCode } = useCountry();
   // En EUR (Pro Soccer cobra en USD); un envío sin dato no cuenta como 0 €.
-  const cheapest = rankOffers(offersForCountry(boot.offers, countryCode).map((o) => localizeShipping(o, countryCode)), bootOfferTotalInEUR, undefined, (o) =>
+  const offers = offersForCountry(boot.offers, countryCode);
+  const cheapest = rankOffers(offers.map((o) => localizeShipping(o, countryCode)), bootOfferTotalInEUR, undefined, (o) =>
     !shippingNotMeasured(o, countryCode),
   )[0];
   const total = cheapest.price + cheapest.shipping;
   const dropped = isPriceDropped(cheapest);
   const notMeasured = shippingNotMeasured(cheapest, countryCode);
-  const sizes = [...new Set(boot.offers.flatMap((o) => o.sizes))].sort((a, b) => parseFloat(a) - parseFloat(b));
+  const sizes = [...new Set(offers.flatMap((o) => o.sizes))].sort((a, b) => parseFloat(a) - parseFloat(b));
   const sizeRange = sizes.length ? (sizes.length === 1 ? sizes[0] : `${sizes[0]}–${sizes[sizes.length - 1]}`) : "";
 
   return (
@@ -50,7 +51,7 @@ export default function BootCard({
           <CardBadge>{boot.brand}</CardBadge>
           {/* adidas ES titula igual la de niño y la de adulto. */}
           {isKidsBoot(boot) && <CardBadge>{t.search.ageGroupKids}</CardBadge>}
-          {dropped && <CardBadge tone="drop">{t.priceDrop.badge.replace("{n}", String(priceDropPercent(cheapest)))}</CardBadge>}
+          {dropped && <CardBadge tone="drop">{t.priceDrop.badge.replace("{n}", String(shownDropPercent(previousOfferTotal(cheapest, total), total)))}</CardBadge>}
         </>
       }
       price={{
@@ -66,7 +67,7 @@ export default function BootCard({
       title={boot.model}
       info={
         <p className="text-[10px] text-[#675c44] sm:text-xs">
-          {retailerCountText(boot.offers, t.product)}
+          {retailerCountText(offers, t.product)}
           {sizeRange && ` · ${t.product.sizesRange.replace("{range}", sizeRange)}`}
           {colorLabel && (
             <>

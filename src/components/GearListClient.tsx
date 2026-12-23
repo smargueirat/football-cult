@@ -9,6 +9,7 @@ import FilterSheet from "./FilterSheet";
 import SortDropdown from "./SortDropdown";
 import { useCountry } from "@/lib/country/CountryContext";
 import { offersForCountry, shipsAnywhere } from "@/lib/productMeta";
+import { CONV, splitPlaceholder } from "@/lib/convStrings";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { localizeGearColour } from "@/lib/gearText";
 import { offerTotalInEUR } from "@/lib/offerMoney";
@@ -74,7 +75,7 @@ export default function GearListClient({
   relevance?: boolean;
 }) {
   const { t, locale } = useLanguage();
-  const { countryCode } = useCountry();
+  const { countryCode, country } = useCountry();
   const [query, setQuery] = useState("");
   const [visible, setVisible] = useState(PAGE_SIZE);
   const [filtersOpen, setFiltersOpen] = useState(false);
@@ -159,7 +160,7 @@ export default function GearListClient({
       <div className="vintage-card mt-5 flex flex-col gap-4 rounded-3xl p-5 sm:p-6">
         <div className="flex flex-col gap-2">
           <label htmlFor="gear-search" className="font-tagline text-sm not-italic text-[#5b5442]">
-            {t.search.label}
+            {splitPlaceholder(t.search.placeholderGear).label}
           </label>
           <div className="relative">
             <svg
@@ -178,7 +179,7 @@ export default function GearListClient({
                 setQuery(e.target.value);
                 resetPage();
               }}
-              placeholder={t.search.placeholderGear}
+              placeholder={splitPlaceholder(t.search.placeholderGear).example}
               className="w-full rounded-2xl border border-[#C9A24B]/30 bg-[#FFFDF8] py-4 pl-12 pr-11 text-base text-[#1a1a1a] placeholder-[#a8926a] outline-none transition focus:border-[#1B3B2B]/40 focus:bg-white focus:ring-2 focus:ring-[#1B3B2B]/10"
             />
           </div>
@@ -211,7 +212,17 @@ export default function GearListClient({
         </div>
       </div>
 
-      <p className="mt-4 text-xs text-[#675c44]">{t.search.resultsCountAll.replace("{n}", String(pending && !query.trim() && !activeFilterCount ? total : filtered.length))}</p>
+      {filtered.length === 0 && (
+        pending ? (
+          <div className="mt-4 h-72 w-full animate-pulse rounded-2xl bg-[#C9A24B]/10" />
+        ) : (
+          <p className="mt-6 text-sm text-[#675c44]">
+            {query.trim() || activeFilterCount ? CONV[locale].noGearMatch : CONV[locale].sectionNoShip.replace("{country}", country.name[locale])}
+          </p>
+        )
+      )}
+
+      {filtered.length > 0 && <p className="mt-4 text-xs text-[#675c44]">{t.search.resultsCountAll.replace("{n}", String(pending && !query.trim() && !activeFilterCount ? total : filtered.length))}</p>}
 
       <div className="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-5">
         {filtered.slice(0, visible).map((item, i) => (

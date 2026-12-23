@@ -10,7 +10,6 @@ import {
   isVintageRetro,
   kitTypeName,
   offerShipsTo,
-  priceDropPercent,
   teamNames,
 } from "@/lib/productMeta";
 import { formatOfferMoney, offerTotalInEUR, previousOfferTotal } from "@/lib/offerMoney";
@@ -21,6 +20,7 @@ import { useCountry } from "@/lib/country/CountryContext";
 import { useBestOfferForCountry } from "@/lib/useBestOfferForCountry";
 import { useInView } from "@/lib/useInView";
 import { bestPerRetailer, countDistinctRetailers, retailerCountText } from "@/lib/retailerFamily";
+import { shownDropPercent } from "@/lib/priceDrops";
 import CatalogCard, { CardBadge } from "./CatalogCard";
 import JerseyIcon from "./JerseyIcon";
 import JerseySkeleton from "./JerseySkeleton";
@@ -83,7 +83,7 @@ export default function ProductCard({ product, priority = false }: { product: Pr
           {ageGroup === "women" && <CardBadge tone="women">{t.search.ageGroupWomen}</CardBadge>}
           {/* El precio de la tarjeta es de la versión jugador: que se sepa. */}
           {best && versionApplies(product) && offerVersion(best) === "player" && <CardBadge tone="player">{t.detail.versionPlayer}</CardBadge>}
-          {dropped && <CardBadge tone="drop">{t.priceDrop.badge.replace("{n}", String(priceDropPercent(best)))}</CardBadge>}
+          {dropped && <CardBadge tone="drop">{t.priceDrop.badge.replace("{n}", String(shownDropPercent(previousOfferTotal(best, total), total)))}</CardBadge>}
         </>
       }
       price={

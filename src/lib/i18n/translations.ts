@@ -1075,7 +1075,7 @@ export const translations: Record<Locale, Translations> = {
   },
   pt: {
     brand: "Football Cult",
-    brandTagline: "Comparador de camisolas, chuteiras e equipamento.",
+    brandTagline: "Comparador de camisas, chuteiras e equipamento.",
     nav: {
       search: "Buscar",
       categories: "Categorias",
@@ -1135,12 +1135,12 @@ export const translations: Record<Locale, Translations> = {
         "Comparamos preços de camisas de seleções, clubes e ligas do mundo todo. Você compra direto onde quiser.",
       cta: "Ver catálogo",
       h1: "Comparador de preços de futebol:",
-      h1Accent: "camisolas, chuteiras e equipamento",
+      h1Accent: "camisas, chuteiras e equipamento",
       h1Sub: "Comparamos {n} produtos em {s} lojas e mostramos o preço final em cada uma.",
       cats: ["Chuteiras", "Clubes", "Seleções", "Luvas", "Bolas", "Roupa"],
       h1Free: "Grátis, sem registo",
       trustShipping: "Preço com envio para o seu país",
-      searchPlaceholder: "Camisola, clube ou época…",
+      searchPlaceholder: "Camisa, clube ou época…",
       searchCta: "Procurar",
       searchTry: "Mais procurados",
     },

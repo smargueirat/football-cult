@@ -49,7 +49,7 @@ export const CATALOG_INDEX: Record<HubLocale, IndexCopy> = {
   pt: {
     index: "Índice do catálogo",
     intro: "Todos os produtos que comparamos, por ordem alfabética. A lista completa, sem filtros.",
-    section: { camisetas: "Camisolas", botas: "Chuteiras", ropa: "Roupa", entrenamiento: "Treino", guantes: "Luvas", pelotas: "Bolas", tickets: "Ingressos" },
+    section: { camisetas: "Camisas", botas: "Chuteiras", ropa: "Roupa", entrenamiento: "Treino", guantes: "Luvas", pelotas: "Bolas", tickets: "Ingressos" },
     page: "Página",
     prev: "Anterior",
     next: "Seguinte",

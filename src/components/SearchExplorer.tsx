@@ -44,6 +44,7 @@ import { bootLinesOf, isKidsBoot } from "@/lib/bootLines";
 import ScrollArrowRow from "./ScrollArrowRow";
 import SectionIcon from "./SectionIcon";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
+import { splitPlaceholder } from "@/lib/convStrings";
 import {
   CATALOG_PAGE_SIZE,
   PRICE_RANGE_MAX,
@@ -801,12 +802,14 @@ export default function SearchExplorer({
         ]),
   ];
 
+  const searchHint = effectiveSection === "boots" ? t.search.placeholderBoots : t.search.placeholder;
+
   return (
     <div className="flex flex-col gap-6">
       <div className="vintage-card flex flex-col gap-4 rounded-3xl p-5 sm:p-6">
         <div className="flex flex-col gap-2">
           <label htmlFor="search" className="font-tagline text-sm not-italic text-[#5b5442]">
-            {t.search.label}
+            {splitPlaceholder(searchHint).label}
           </label>
           <div className="relative">
             <svg
@@ -827,7 +830,7 @@ export default function SearchExplorer({
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder={effectiveSection === "boots" ? t.search.placeholderBoots : t.search.placeholder}
+              placeholder={splitPlaceholder(searchHint).example}
               className="w-full rounded-2xl border border-[#C9A24B]/30 bg-[#FFFDF8] py-4 pl-12 pr-11 text-base text-[#1a1a1a] placeholder-[#a8926a] outline-none transition focus:border-[#1B3B2B]/40 focus:bg-white focus:ring-2 focus:ring-[#1B3B2B]/10"
             />
             {query && (

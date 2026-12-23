@@ -1,4 +1,3 @@
-import { storeDisplayName } from "@/lib/retailerFamily";
 import { MARKET } from "@/lib/seoMeta";
 import type { Metadata } from "next";
 import { HUB } from "@/lib/hubStrings";
@@ -47,7 +46,7 @@ export default async function WeekPage({ params }: P) {
                   price={r.price}
                   currency={r.currency}
                   pct={Math.round(r.pct)}
-                  store={storeDisplayName(r.store)}
+                  store={r.store}
                   locale={locale}
                   priority={i < 4 && sec === rows[0].section}
                 />

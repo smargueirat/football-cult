@@ -37,7 +37,7 @@ fi
 # Futbolmania y Unisport en botas y guantes (2026-12-16): después de reconstruirlos.
 python3 -u scripts/catalog-mining/attach_nocommission.py --gear --apply
 
-FILES=(src/data/products.ts src/data/boots.ts src/data/bootTierData.json src/data/bootDominantColors.json
+FILES=(src/data/products.ts src/data/boots.ts src/data/bootTierData.json src/data/bootDominantColors.json scripts/boots-mining/boot_color_photos.json
        src/data/bootAliases.json src/data/gloves.ts src/data/balls.ts src/data/apparel.ts src/data/training.ts
        src/data/gearAliases.json scripts/gear-mining/gear_ids.json)
 if [[ -n "${NO_COMMIT:-}" ]] || git diff --quiet -- "${FILES[@]}"; then

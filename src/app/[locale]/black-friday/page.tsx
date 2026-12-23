@@ -153,7 +153,7 @@ export default async function BlackFridayPage({ params }: P) {
                 price={r.price}
                 currency={r.currency}
                 pct={Math.round(r.pct)}
-                store={storeDisplayName(r.store)}
+                store={r.store}
                 locale={locale}
                 priority={i < 4}
               />
@@ -197,7 +197,7 @@ export default async function BlackFridayPage({ params }: P) {
                     price={r.price}
                     currency={r.currency}
                     pct={Math.round(r.pct)}
-                    store={storeDisplayName(r.store)}
+                    store={r.store}
                     locale={locale}
                   />
                 ))}

@@ -29,6 +29,9 @@ export const CONV: Record<
     before: string;
     lowestInDays: string;
     altSoldOut: string;
+    altNoShip: string;
+    sectionNoShip: string;
+    noGearMatch: string;
     altCheaper: string;
     details: string;
     alertTitle: string;
@@ -58,6 +61,9 @@ export const CONV: Record<
     before: "Antes {price}",
     lowestInDays: "Precio más bajo en {days} días",
     altSoldOut: "Agotada aquí: alternativas con precio directo",
+    altNoShip: "Alternativas que sí envían a {country}",
+    sectionNoShip: "Ninguna tienda de esta sección envía a {country} por ahora. Puedes cambiar el país con la bandera de arriba.",
+    noGearMatch: "Nada coincide con esa búsqueda o esos filtros.",
     altCheaper: "Parecidas y más baratas",
     details: "Ver ficha",
     alertTitle: "¿Todavía no? Te avisamos si baja",
@@ -86,6 +92,9 @@ export const CONV: Record<
     before: "Was {price}",
     lowestInDays: "Lowest price in {days} days",
     altSoldOut: "Sold out here: alternatives with a direct price",
+    altNoShip: "Alternatives that do ship to {country}",
+    sectionNoShip: "No store in this section ships to {country} yet. You can change the country with the flag at the top.",
+    noGearMatch: "Nothing matches that search or those filters.",
     altCheaper: "Similar and cheaper",
     details: "See details",
     alertTitle: "Not yet? We'll tell you when it drops",
@@ -114,6 +123,9 @@ export const CONV: Record<
     before: "Antes {price}",
     lowestInDays: "Preço mais baixo em {days} dias",
     altSoldOut: "Esgotada aqui: alternativas com preço direto",
+    altNoShip: "Alternativas que enviam para {country}",
+    sectionNoShip: "Nenhuma loja desta seção envia para {country} por enquanto. Você pode mudar o país na bandeira acima.",
+    noGearMatch: "Nada corresponde a essa busca ou a esses filtros.",
     altCheaper: "Parecidas e mais baratas",
     details: "Ver ficha",
     alertTitle: "Ainda não? Avisamos quando baixar",
@@ -142,6 +154,9 @@ export const CONV: Record<
     before: "Avant {price}",
     lowestInDays: "Prix le plus bas depuis {days} jours",
     altSoldOut: "Épuisé ici : alternatives avec prix direct",
+    altNoShip: "Alternatives livrées vers : {country}",
+    sectionNoShip: "Aucune boutique de cette rubrique ne livre vers ce pays pour l'instant : {country}. Vous pouvez changer de pays avec le drapeau en haut.",
+    noGearMatch: "Rien ne correspond à cette recherche ou à ces filtres.",
     altCheaper: "Similaires et moins chers",
     details: "Voir la fiche",
     alertTitle: "Pas encore ? On vous prévient si ça baisse",
@@ -170,6 +185,9 @@ export const CONV: Record<
     before: "Prima {price}",
     lowestInDays: "Prezzo più basso in {days} giorni",
     altSoldOut: "Esaurita qui: alternative con prezzo diretto",
+    altNoShip: "Alternative che spediscono in {country}",
+    sectionNoShip: "Nessun negozio di questa sezione spedisce in {country} per ora. Puoi cambiare paese con la bandiera in alto.",
+    noGearMatch: "Nessun risultato per questa ricerca o questi filtri.",
     altCheaper: "Simili e più economici",
     details: "Vedi scheda",
     alertTitle: "Non ancora? Ti avvisiamo se scende",
@@ -181,3 +199,10 @@ export const CONV: Record<
     tgBot: "Avvisi della tua squadra (bot Telegram)",
   },
 };
+
+/** "Busca una bota, una marca... (Ej: Predator, Puma)" -> rótulo "Busca una bota, una marca" y ejemplo "Ej: Predator, Puma":
+ *  el rótulo era siempre "tu selección, club o liga" (también en guantes y botas) y en el celular el texto largo se cortaba. */
+export function splitPlaceholder(s: string): { label: string; example: string } {
+  const [label, rest = ""] = s.split("... (");
+  return { label, example: rest.replace(/\)$/, "") };
+}

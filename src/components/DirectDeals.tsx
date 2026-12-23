@@ -6,6 +6,7 @@ import Link from "@/lib/i18n/LocaleLink";
 import type { DirectDeal } from "@/lib/directDeals";
 import { CONV } from "@/lib/convStrings";
 import { offerShipsTo } from "@/lib/productMeta";
+import { isReplica } from "@/lib/officialStores";
 import { formatOfferMoney, localizeShipping, shippingUnknown } from "@/lib/offerMoney";
 import { getDisplaySrc } from "@/lib/images";
 import { trackOfferClick } from "@/lib/analytics";
@@ -90,6 +91,7 @@ export default function DirectDeals({
                   ) : null}
                   {measured ? t.product.shippingIncluded : t.product.shippingNotIncluded}
                 </p>
+                {isReplica(o.store) && <p className="mt-0.5 text-[10px] font-semibold uppercase tracking-wide text-[#B45309]">{t.detail.replicaBadge}</p>}
                 <a
                   href={o.href}
                   target="_blank"

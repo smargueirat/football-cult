@@ -10,6 +10,19 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-23: fichas marcadas de mujer que solo tenían ofertas de hombre;
+  // sus ofertas pasaron a la ficha de hombre del mismo modelo.
+  "mancity-retro-202223-away": "mancity-retro-202223-away-mens",
+  "mancity-retro-202324-away": "mancity-retro-202324-away-mens",
+  "acmilan-retro-202324-away": "acmilan-retro-202324-away-mens",
+  "dortmund-retro-202425-home": "dortmund-retro-202425-home-mens",
+  "italia-retro-202223-away": "italia-retro-202223-away-mens",
+  "mancity-retro-202324-home": "mancity-retro-202324-home-mens",
+  "manutd-retro-202122-away": "manutd-retro-202122-away-mens",
+  "manutd-retro-202223-away": "manutd-retro-202223-away-mens",
+  "manutd-retro-202324-away": "manutd-retro-202324-away-mens",
+  "manutd-retro-202324-third": "manutd-retro-202324-third-mens",
+  "roma-retro-202324-home": "roma-retro-202324-home-mens",
   // 2026-12-23: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "shakhtar-third-202526": "shakhtar-retro-202425-third",
@@ -233,7 +246,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "speziacalcio-third-2026": "speziacalcio-third-202627",
   // 2026-12-09: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
-  "mancity-home-women": "mancity-retro-202324-home",
+  "mancity-home-women": "mancity-retro-202324-home-mens",
   "mkdons-away-202526": "mkdons-retro-201920-away",
   "japon-home-2025": "japon-home-2026",
   "monterrey-retro-2024-home": "monterrey-retro-202425-home",

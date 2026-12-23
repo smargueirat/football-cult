@@ -12,6 +12,8 @@ change between mining runs.
 """
 
 MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
+    "/itm/407134814183",  # 2026-12-23 no es la camiseta del equipo (Bad Bunny Collaboration) en japon-retro-1998-away
+    "/itm/235030169784",  # 2026-12-23 no es la camiseta del equipo (Bar Mat Runner) en newcastle-retro-199597-home
     "itm/286223859552",  # 2026-12-18 otra marca/prenda en italia-away-kids
     "itm/334764991947",  # 2026-12-18 otra marca/prenda en italia-home-kids
     "itm/117051112402",  # 2026-12-18 otra marca/prenda en liverpool-away-kids

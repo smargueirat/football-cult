@@ -167,7 +167,7 @@ export default function CatalogCard({
               placeholder
             )}
 
-            <span className="absolute left-3 top-3 flex flex-col items-start gap-1" style={{ transform: "translateZ(36px)" }}>
+            <span className="absolute left-3 right-11 top-3 flex flex-col items-start gap-1 sm:right-14" style={{ transform: "translateZ(36px)" }}>
               {badges}
             </span>
 
@@ -256,5 +256,5 @@ export function CardBadge({ children, tone = "plaque" }: { children: ReactNode; 
     women: "rounded bg-[#DB2777] text-white shadow-vintage-sm",
     player: "rounded bg-[#1B3B2B] text-[#F3E9C9] shadow-vintage-sm",
   }[tone];
-  return <span className={`${cls} px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wider`}>{children}</span>;
+  return <span className={`${cls} px-2 py-0.5 text-[10px] font-semibold uppercase leading-snug tracking-wider`}>{children}</span>;
 }

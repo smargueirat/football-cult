@@ -56,3 +56,8 @@ export function priceDropPercent(offer: DroppableOffer): number {
   if (prev === undefined) return 0;
   return Math.round(((prev - offer.price) / prev) * 100);
 }
+
+/** % entre el par que se VE en la tarjeta (los dos con envío): "Bajó 72 %" junto a 87,92 -> 43,77 era un 50 % (2026-12-23). */
+export function shownDropPercent(before: number, now: number): number {
+  return Math.max(1, Math.round((1 - now / before) * 100));
+}

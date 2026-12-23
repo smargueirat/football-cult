@@ -1,6 +1,8 @@
 import Link from "next/link";
 import { getDisplaySrc } from "@/lib/images";
-import type { Locale } from "@/lib/i18n/translations";
+import { translations, type Locale } from "@/lib/i18n/translations";
+import { isReplica } from "@/lib/officialStores";
+import { storeDisplayName } from "@/lib/retailerFamily";
 import { formatOfferMoney, type OfferCurrencyCode } from "@/lib/offerMoney";
 
 // Tarjeta de servidor para los listados de ofertas.
@@ -61,8 +63,11 @@ export default function DealCard({
       <div className="flex flex-1 flex-col gap-1 p-3">
         <span className="text-sm font-medium leading-snug text-[#1B3B2B]">{title}</span>
         <span className="mt-auto text-xs text-[#675c44]">
-          {formatOfferMoney(price, currency, locale)} · {store}
+          {formatOfferMoney(price, currency, locale)} · {storeDisplayName(store)}
         </span>
+        {isReplica(store) && (
+          <span className="text-[10px] font-semibold uppercase tracking-wide text-[#B45309]">{translations[locale].detail.replicaBadge}</span>
+        )}
       </div>
     </Link>
   );

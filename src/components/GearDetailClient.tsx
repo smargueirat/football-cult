@@ -260,9 +260,11 @@ export default function GearDetailClient({
           </button>
         </div>
           {/* Señal de confianza real junto a la foto: cuántas tiendas distintas. */}
-          <div className="vintage-card mt-3 flex items-center gap-1.5 rounded-2xl p-4 text-sm font-medium text-[#1B3B2B]">
-            {retailerCountText(sortedOffers, t.product)}
-          </div>
+          {shippable.length > 0 && (
+            <div className="vintage-card mt-3 flex items-center gap-1.5 rounded-2xl p-4 text-sm font-medium text-[#1B3B2B]">
+              {retailerCountText(shippable, t.product)}
+            </div>
+          )}
         </div>
         <div>
           <span className="text-xs uppercase tracking-wide text-[#B8933F]">

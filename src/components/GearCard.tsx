@@ -46,12 +46,13 @@ export default function GearCard({
   const { t, locale } = useLanguage();
   const { countryCode } = useCountry();
   // Un envío sin dato para este país no cuenta como 0 € (offerOrder.ts).
-  const cheapest = rankOffers(offersForCountry(item.offers, countryCode).map((o) => localizeShipping(o, countryCode)), offerTotalInEUR, undefined, (o) =>
+  const offers = offersForCountry(item.offers, countryCode);
+  const cheapest = rankOffers(offers.map((o) => localizeShipping(o, countryCode)), offerTotalInEUR, undefined, (o) =>
     !shippingNotMeasured(o, countryCode),
   )[0];
   const total = cheapest.price + cheapest.shipping;
   const notMeasured = shippingNotMeasured(cheapest, countryCode);
-  const sizes = sortedSizes(item.offers.flatMap((o) => o.sizes));
+  const sizes = sortedSizes(offers.flatMap((o) => o.sizes));
   const sizeRange = sizes.length ? (sizes.length === 1 ? sizes[0] : `${sizes[0]}–${sizes[sizes.length - 1]}`) : "";
   const name = localizeGearModel(item.model, item.brand, locale);
 
@@ -74,7 +75,7 @@ export default function GearCard({
       title={name}
       info={
         <p className="text-[10px] text-[#675c44] sm:text-xs">
-          {retailerCountText(item.offers, t.product)}
+          {retailerCountText(offers, t.product)}
           {sizeRange && ` · ${sizeRange}`}
         </p>
       }

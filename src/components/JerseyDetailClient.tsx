@@ -928,7 +928,7 @@ export default function JerseyDetailClient({
           {/* Agotada o sin envío aquí: alternativas del mismo equipo con
               botón directo, en vez de una lista de enlaces a más fichas. */}
           {buyableOffers.length === 0 && (
-            <DirectDeals deals={alternatives} title={CONV[locale].altSoldOut} max={4} surface="alt" />
+            <DirectDeals deals={alternatives} title={elsewhereOffers.length > 0 ? CONV[locale].altNoShip.replace("{country}", country.name[locale]) : CONV[locale].altSoldOut} max={4} surface="alt" />
           )}
 
           <ReturnCapture productId={product.id} team={{ key: product.teamKey, name: team }} />
