@@ -89130,6 +89130,8 @@ const productsData = [
     brand: "macron",
     offers: [
       { store: "eBay", price: 119.99, shipping: 8.0, currency: "USD", url: "https://www.ebay.com/itm/267786329278?_skw=Crystal+Palace+third+soccer+jersey&hash=item3e594f1cbe%3Ag%3AT8sAAeSwIgFrDEdN&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Macron 2026-27 Crystal Palace Men's Authentic Third Soccer Jersey", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/T8sAAeSwIgFrDEdN/s-l1600.jpg" },
+      { store: "FootStoreFR", price: 82.42, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F600153300001-maillot-third-crystal-palace-2026-27-blanc", title: "Maillot Third Crystal Palace 2026/27", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/m/a/macron-600153300001-6ad89822aee3c-1.webp" },
+      { store: "SportIsGoodFR", price: 83.52, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F600153300001-maillot-third-crystal-palace-2026-27-blanc", title: "Maillot Third Crystal Palace 2026/27", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/m/a/macron-600153300001-6ad89822aee3c-1.webp" },
     ],
   },
 {
