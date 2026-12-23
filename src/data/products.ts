@@ -94246,42 +94246,6 @@ const productsData = [
     ],
   },
 {
-    id: "kashimaantlers-home-202627",
-    teamKey: "kashimaantlers",
-    season: "2026/27",
-    typeKey: "home",
-    colorHex: "#C00000",
-    colorHexSecondary: "#000000",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay", price: 225.0, shipping: 9.99, currency: "USD", url: "https://www.ebay.com/itm/307213025669?_skw=Kashima+Antlers+home+soccer+jersey&hash=item478752c185%3Ag%3AzW4AAeSww8FqwfXi&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJj7jspjDMV5KDYgGYmrs6yWehfabPVl97ICUJITO9um%2BE2185prkMZh%2F%2BlW7cAPh3e6%2FV5v4ByuIlBmuXBiZIU7IPE9D%2FVvzrkQyIXyhZdtYug%2B%2FScx0Wgz1rCWUoEdf%2FI83g5NLm2LswPcdXYP2y6U%2Bt4K6dUH7PMcRve2w82AXWl587ilu9K5vfk5A6YOPo5bqN1rJrA9skZScRPfj0hEt7lgYj3LAqfSWp3YgyPk%2F6N8sgX6acM4KLaO5pxZCurUwz6vChI9BpxI7P%2BPOH0TSdRe%2Be2glt8axnZfaU6%2BfTSemTvMKX%2Fh29LyHDg1B4%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Kashima Antlers 2026 - 2027 Official Home Jersey Shirt Kit – Multiple Sizes", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/zW4AAeSww8FqwfXi/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "urawareds-home-2026",
-    teamKey: "urawareds",
-    season: "2026",
-    typeKey: "home",
-    colorHex: "#E4002B",
-    colorHexSecondary: "#000000",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay", price: 268.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/158308431524?_skw=Urawa+Red+Diamonds+home+soccer+jersey&hash=item24dbeaf6a4%3Ag%3AgW8AAeSweQVqrii3&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Urawa Red Diamonds Nike Home Jersey 2026  J.League Japan New Tags", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/gW8AAeSweQVqrii3/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "yokohamafmarinos-away-2026",
-    teamKey: "yokohamafmarinos",
-    season: "2026",
-    typeKey: "away",
-    colorHex: "#003DA5",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay", price: 291.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/158335993756?_skw=Yokohama+F.+Marinos+away+soccer+jersey&hash=item24dd8f879c%3Ag%3AIpIAAeSwJOVqtgrd&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Yokohama F. Marinos 2026 Away Jersey Adidas J.League Japan  KM2391", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/IpIAAeSwJOVqtgrd/s-l1600.jpg" },
-    ],
-  },
-{
     id: "alhilal-retro-202223-third",
     teamKey: "alhilal",
     season: "2022/23",
@@ -94327,18 +94291,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay", price: 65.0, shipping: 23.0, currency: "USD", url: "https://www.ebay.com/itm/285526589171?_skw=Kaizer+Chiefs+home+soccer+jersey&hash=item427ab5fef3%3Ag%3ANUoAAOSw6TZlNLaR&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Men's Nike Kaizer Chiefs Home Jersey 2021 Yellow CV7901 706 size MEDIUM", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/NUoAAOSw6TZlNLaR/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "kashimaantlers-retro-2021-third",
-    teamKey: "kashimaantlers",
-    season: "2021",
-    typeKey: "retro",
-    colorHex: "#C00000",
-    colorHexSecondary: "#000000",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay", price: 298.0, shipping: 29.99, currency: "USD", url: "https://www.ebay.com/itm/307293025507?_skw=Kashima+Antlers+third+soccer+jersey&hash=item478c1774e3%3Ag%3AAlYAAeSwGUBrAZ1E&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Kashima Antlers 2021 Official Third Jersey Shirt Kit – JPN M – J League", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/AlYAAeSwGUBrAZ1E/s-l1600.jpg" },
     ],
   },
 {
@@ -94450,18 +94402,6 @@ const productsData = [
     ],
   },
 {
-    id: "coventry-retro-199798-home",
-    teamKey: "coventry",
-    season: "1997/98",
-    typeKey: "retro",
-    colorHex: "#7EC0EE",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay DE", price: 272.59, shipping: 27.08, currency: "EUR", url: "https://www.ebay.de/itm/137736573333?_skw=Coventry+City+Heimtrikot&hash=item2011bd5195%3Ag%3AWgEAAeSwXfFqqBom&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Original Coventry City 1997-1998 Le Coq Sportif Home Football Shirt Trikot", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/WgEAAeSwXfFqqBom/s-l1600.jpg" },
-    ],
-  },
-{
     id: "coventry-retro-200001-home",
     teamKey: "coventry",
     season: "2000/01",
@@ -94567,7 +94507,6 @@ const productsData = [
     colorHexSecondary: "#FFFFFF",
     jerseyPattern: "solid",
     offers: [
-      { store: "eBay DE", price: 280.0, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/386853664076?_skw=Wrexham+AFC+Heimtrikot&hash=item5a1246754c%3Ag%3AVEQAAOSwTUtl8LXy&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKxSRq0Kd56LBJQtePvgYRc%2BLNGtyXDYjlMpPppi3xBOOI0dtAenQAOTZ4or8Hlkm26qgN1Ltq0sOFE5z4PcoKqnf8MmFDlxaC0pQZzg%2FWg1UWXr6Bj4HAIyrzhh7D5A02Bb28gxjS3C8rLm4B7%2BsVGXfz6lwWUVIr%2BQmiQTNjSMue9HMar8RUhAdRGIl5EuM%2Ft1lRLpr%2BLl3G8ZXW4SW8HlNt6h742qrvUFy0ubVbJjCISzQKfRE76A2YvQm1%2BAIFRsCc18a8SXq3D7%2BXN285XmQK%2FyrmNzFfmoTW1wZ4kjh3uoQNVjOfuMGFZ%2FYn7kDI%3D&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Wrexham AFC Home Trikot 23/24 Macron XL Red", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/VEQAAOSwTUtl8LXy/s-l1600.jpg" },
       { store: "eBay GB", price: 63.1, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/365764118578?_skw=Wrexham+AFC+2023+home+shirt&hash=item55293d8832%3Ag%3AzLcAAeSwoiloh6Jx&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Wrexham AFC 2023/24 Home Shirt XXL sealed Very Very Good Condition", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/zLcAAeSwoiloh6Jx/s-l1600.jpg" },
     ],
   },

@@ -2396,6 +2396,12 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/189040407388",  # 2026-12-23 rejected eBay GB monza-retro-202324-third
     "/itm/237237475019",  # 2026-12-23 rejected eBay GB ssvjahnregensburg-retro-202324-home
     "/itm/960062207573",  # 2026-12-23 rejected eBay GB hearts-retro-201011-home
+    "/itm/307213025669",  # 2026-12-23 rejected eBay outlier price (J-League import 225-298 USD / Coventry 97/98 272 EUR / Wrexham 23/24 DE 280 EUR)
+    "/itm/158308431524",  # 2026-12-23 rejected eBay outlier price (J-League import 225-298 USD / Coventry 97/98 272 EUR / Wrexham 23/24 DE 280 EUR)
+    "/itm/158335993756",  # 2026-12-23 rejected eBay outlier price (J-League import 225-298 USD / Coventry 97/98 272 EUR / Wrexham 23/24 DE 280 EUR)
+    "/itm/307293025507",  # 2026-12-23 rejected eBay outlier price (J-League import 225-298 USD / Coventry 97/98 272 EUR / Wrexham 23/24 DE 280 EUR)
+    "/itm/137736573333",  # 2026-12-23 rejected eBay outlier price (J-League import 225-298 USD / Coventry 97/98 272 EUR / Wrexham 23/24 DE 280 EUR)
+    "/itm/386853664076",  # 2026-12-23 rejected eBay outlier price (J-League import 225-298 USD / Coventry 97/98 272 EUR / Wrexham 23/24 DE 280 EUR)
 ]
 
 def is_manually_excluded(*links):
