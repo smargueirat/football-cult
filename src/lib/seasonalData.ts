@@ -4,7 +4,7 @@ import { ticketProducts } from "@/data/tickets";
 import { gloveProducts } from "@/data/gloves";
 import { ballProducts } from "@/data/balls";
 import type { HubLocale } from "@/data/teamMeta";
-import { MAX_EUR, MIN_PCT, eurOf, historicLowRows, itemName, verifiedDropRows, type AnyItem, type DealRow, type DealSection } from "@/lib/dealsData";
+import { itemImage, MAX_EUR, MIN_PCT, eurOf, historicLowRows, itemName, verifiedDropRows, type AnyItem, type DealRow, type DealSection } from "@/lib/dealsData";
 import { GIFT_BANDS, giftPicks, type GiftBand, type GiftOffer, type Giftable } from "@/lib/giftPicks";
 import { archive, offerPriceStats } from "@/lib/priceArchive";
 import { isVintageRetro, offerShipsTo, seasonSortValue, teamCategory } from "@/lib/productMeta";
@@ -163,7 +163,8 @@ export function giftCards(type: GiftType, locale: HubLocale, band: GiftBand, max
     id: x.id,
     href: `/${locale}/${section}/${x.id}`,
     title: itemName(section, x as unknown as AnyItem, locale),
-    image: x.pick.imageUrl ?? x.imageUrl ?? "",
+    // La misma foto que en el resto del sitio: la de la oferta más barata era a veces un detalle de la manga o la de marca de agua.
+    image: itemImage(section, x as unknown as AnyItem) || x.pick.imageUrl || "",
     total: x.pick.price + (x.pick.shipping ?? 0),
     price: x.pick.price,
     shipping: x.pick.shipping ?? 0,

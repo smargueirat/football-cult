@@ -6,7 +6,7 @@ import type { HubLocale } from "@/data/teamMeta";
 // teamNames/kitTypeName de productMeta, no del barrel @/data/products: importar
 // de ahí arrastra el catálogo entero a cualquier página que use estas piezas.
 import { displayTitleForCountry, getAgeGroup, teamNames, kitTypeName } from "@/lib/productMeta";
-import { formatOfferMoney } from "@/lib/offerMoney";
+import { formatOfferMoney, offerTotalInEUR } from "@/lib/offerMoney";
 import { getDisplaySrc } from "@/lib/images";
 import { mainPhoto } from "@/lib/officialStores";
 import { COLOR_LABEL_KEY } from "@/lib/colorClassify";
@@ -14,6 +14,8 @@ import { productColorKey } from "@/lib/catalogTags";
 import { translations } from "@/lib/i18n/translations";
 
 import { countDistinctRetailers } from "@/lib/retailerFamily";
+import HubPrice, { type HubOffer } from "@/components/hubs/HubPrice";
+import ShipFilter from "@/components/hubs/ShipFilter";
 import SeasonalBanner from "@/components/SeasonalBanner";
 import { todayIso } from "@/lib/seasonal";
 import { shortDate } from "@/lib/newStrings";
@@ -42,7 +44,17 @@ export function Crumbs({ locale, trail }: { locale: HubLocale; trail: { href?: s
   );
 }
 
-export function HubHeader({ h1, intro }: { h1: string; intro: string }) {
+/** Una oferta por tienda (la más barata): con eso alcanza para elegir por país. */
+function hubOffers(offers: HubItem["product"]["offers"]): HubOffer[] {
+  const best = new Map<string, HubItem["offer"]>();
+  for (const o of offers) {
+    const cur = best.get(o.store);
+    if (o.inStock && (!cur || offerTotalInEUR(o) < offerTotalInEUR(cur))) best.set(o.store, o);
+  }
+  return [...best.values()].map((o) => [o.store, o.price, o.shipping, o.currency]);
+}
+
+export function HubHeader({ h1, intro, locale }: { h1: string; intro: string; locale?: HubLocale }) {
   return (
     <header className="mb-8">
       <h1 className="font-vintage text-2xl text-[#1B3B2B] sm:text-4xl">{h1}</h1>
@@ -50,6 +62,7 @@ export function HubHeader({ h1, intro }: { h1: string; intro: string }) {
       <div className="mt-4 empty:hidden">
         <SeasonalBanner today={todayIso()} />
       </div>
+      {locale && <ShipFilter locale={locale} />}
     </header>
   );
 }
@@ -87,7 +100,7 @@ export function JerseyGrid({ items, locale, showTeam, badges }: { items: HubItem
         const photo = mainPhoto(offer, product.offers);
         const stores = countDistinctRetailers(product.offers.filter((o) => o.inStock));
         return (
-          <li key={product.id}>
+          <li key={product.id} data-store={badges ? offer.store : undefined}>
             <Link
               href={`/${locale}/camiseta/${product.id}`}
               className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#C9A24B]/35 bg-gradient-to-b from-[#fffdf8] to-[#f6efdd] shadow-sm transition-transform hover:-translate-y-0.5"
@@ -114,9 +127,18 @@ export function JerseyGrid({ items, locale, showTeam, badges }: { items: HubItem
               </div>
               <div className="flex flex-1 flex-col gap-1 p-3">
                 <span className="text-sm font-medium leading-snug text-[#1B3B2B]">{label}</span>
-                <span className="mt-auto text-xs text-[#675c44]">
-                  {s.from} {formatOfferMoney(offer.price + offer.shipping, offer.currency, locale)} · {s.stores(stores)}
-                </span>
+                {/* Con chapa de bajada el precio es el de ESA oferta: no se recalcula por país, se filtra (ShipFilter). */}
+                {badges ? (
+                  <span className="mt-auto text-xs text-[#675c44]">
+                    {s.from} {formatOfferMoney(offer.price + offer.shipping, offer.currency, locale)} · {s.stores(stores)}
+                  </span>
+                ) : (
+                  <HubPrice
+                    locale={locale}
+                    base={{ store: offer.store, total: offer.price + offer.shipping, currency: offer.currency, stores }}
+                    offers={hubOffers(product.offers)}
+                  />
+                )}
               </div>
             </Link>
           </li>

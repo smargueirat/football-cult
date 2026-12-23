@@ -43,6 +43,7 @@ export default function DealCard({
   return (
     <Link
       href={href}
+      data-store={store}
       className="group flex h-full flex-col overflow-hidden rounded-2xl border border-[#C9A24B]/35 bg-gradient-to-b from-[#fffdf8] to-[#f6efdd] shadow-sm transition-transform hover:-translate-y-0.5"
     >
       <div className="relative aspect-[4/5] overflow-hidden bg-[#fffdf8] p-2">

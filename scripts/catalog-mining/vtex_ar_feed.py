@@ -5,8 +5,12 @@ Newsport, Tienda River y Boca Shop (2026-12-15, decisión del dueño: se
 muestran siempre, solo para comparar, marcadas "sin comisión"). Su API
 pública de búsqueda (/api/catalog_system/pub/products/search, permitida por
 robots.txt) acepta varios `fq=alternateIds_RefId:<código>` en un pedido y los
-une con O; el RefId es el código del fabricante (adidas "JM5900"). Se
-preguntan solo NUESTROS códigos (offerMpns.json), BATCH por pedido.
+une con O; el RefId es el código del fabricante (adidas "JM5900"). A Newsport
+se le preguntan solo NUESTROS códigos (offerMpns.json + los que adidas pone en
+el nombre de sus fotos), BATCH por pedido. Tienda River y Boca Shop son de un
+solo club: se lista entero lo que responde a "camiseta" (2-3 pedidos). Hasta el
+2026-12-23 también se preguntaba por código y salía 1 camiseta de cada una de
+~70: la titular 26/27 tiene otro código en Argentina.
 
 Misma guarda que futbolmania_feed.py: 403/429 o >10 % de fallos -> esa
 tienda no escribe y queda su snapshot anterior (attach_nocommission.py lo
@@ -14,10 +18,12 @@ caduca por edad).
 
 Uso: python3 -u vtex_ar_feed.py [--only Newsport] [--limit N] [--test]
 """
-import json, os, sys, time, urllib.error, urllib.parse, urllib.request
+import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MPNS = os.path.join(HERE, "..", "..", "src", "data", "offerMpns.json")
+PRODUCTS_TS = os.path.join(HERE, "..", "..", "src", "data", "products.ts")
+CLUB_STORES = {"Tienda River", "Boca Shop"}
 FEEDS = os.path.expanduser("~/fc-data/feeds")
 UA = "Mozilla/5.0 (compatible; price-check/1.0; +https://football-cult.com)"
 DELAY = float(os.environ.get("VTEX_DELAY", "2"))
@@ -74,16 +80,42 @@ def fetch_store(dom, codes):
     return items
 
 
+def fetch_club_store(dom, limit=500):
+    """Todo lo que la tienda del club encuentra con "camiseta", de a 50."""
+    items = {}
+    for a in range(0, limit, 50):
+        time.sleep(DELAY)
+        try:
+            data = get_json(f"https://{dom}/api/catalog_system/pub/products/search?ft=camiseta&_from={a}&_to={a + 49}")
+        except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError) as e:  # HTTPError incluido
+            raise RuntimeError(f"falló la página {a // 50 + 1}: {e}")
+        for p in data:
+            d = parse(p)
+            if d["mpn"]:
+                items[d["mpn"]] = d
+        if len(data) < 50:
+            break
+    if not items:
+        raise RuntimeError("respuesta vacía")
+    return items
+
+
+def adidas_photo_codes(src):
+    """adidas CL/MX/CO/ES mandan un código interno en el feed; el de fabricante va en la foto ("..._KD1519_21_model.jpg")."""
+    return set(re.findall(r"assets\.adidas\.com[^\"\s]*?_([A-Z]{2}\d{4})_", src))
+
+
 def main(argv):
     only = argv[argv.index("--only") + 1] if "--only" in argv else None
     limit = int(argv[argv.index("--limit") + 1]) if "--limit" in argv else None
-    codes = sorted({c.strip().upper() for c in json.load(open(MPNS)).values() if c and len(c.strip()) >= 5})[:limit]
+    codes = sorted({c.strip().upper() for c in json.load(open(MPNS)).values() if c and len(c.strip()) >= 5}
+                   | adidas_photo_codes(open(PRODUCTS_TS, encoding="utf-8").read()))[:limit]
     rc = 0
     for store, dom in STORES.items():
         if only and store != only:
             continue
         try:
-            items = fetch_store(dom, codes)
+            items = fetch_club_store(dom) if store in CLUB_STORES else fetch_store(dom, codes)
         except RuntimeError as e:
             print(f"vtex_ar_feed: {store} {e}, no se escribe; queda el snapshot anterior")
             rc = 1
@@ -103,6 +135,7 @@ def _test():
     d = parse(p)
     assert d == dict(mpn="JM5900", brand="adidas", name="Camiseta", price=100.0, inStock=True, url="L", sizes=["XL"]), d
     assert parse({**p, "brand": "River Plate"})["brand"] == ""
+    assert adidas_photo_codes('x assets.adidas.com%2Fa%2FCamiseta_Visitante_KD1519_21_model.jpg&k "') == {"KD1519"}
     print("ok")
 
 

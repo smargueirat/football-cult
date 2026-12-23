@@ -32,6 +32,12 @@ export const CONV: Record<
     altNoShip: string;
     sectionNoShip: string;
     noGearMatch: string;
+    cardNoShip: string;
+    shipOnly: string;
+    shipAll: string;
+    shipNone: string;
+    shipShowAll: string;
+    shipShowOnly: string;
     altCheaper: string;
     details: string;
     alertTitle: string;
@@ -64,6 +70,12 @@ export const CONV: Record<
     altNoShip: "Alternativas que sí envían a {country}",
     sectionNoShip: "Ninguna tienda de esta sección envía a {country} por ahora. Puedes cambiar el país con la bandera de arriba.",
     noGearMatch: "Nada coincide con esa búsqueda o esos filtros.",
+    cardNoShip: "No envía a {country} por ahora",
+    shipOnly: "De estas ofertas, {n} de {total} envían a {country}: te mostramos solo esas.",
+    shipAll: "Estás viendo todas, también las que no envían a {country}.",
+    shipNone: "Son ofertas de tiendas que no envían a {country}.",
+    shipShowAll: "Ver todas",
+    shipShowOnly: "Solo las que envían a {country}",
     altCheaper: "Parecidas y más baratas",
     details: "Ver ficha",
     alertTitle: "¿Todavía no? Te avisamos si baja",
@@ -95,6 +107,12 @@ export const CONV: Record<
     altNoShip: "Alternatives that do ship to {country}",
     sectionNoShip: "No store in this section ships to {country} yet. You can change the country with the flag at the top.",
     noGearMatch: "Nothing matches that search or those filters.",
+    cardNoShip: "Doesn't ship to {country} yet",
+    shipOnly: "{n} of these {total} deals ship to {country}: we only show those.",
+    shipAll: "You're seeing all of them, including the ones that don't ship to {country}.",
+    shipNone: "These deals are from stores that don't ship to {country}.",
+    shipShowAll: "Show all",
+    shipShowOnly: "Only those shipping to {country}",
     altCheaper: "Similar and cheaper",
     details: "See details",
     alertTitle: "Not yet? We'll tell you when it drops",
@@ -126,6 +144,12 @@ export const CONV: Record<
     altNoShip: "Alternativas que enviam para {country}",
     sectionNoShip: "Nenhuma loja desta seção envia para {country} por enquanto. Você pode mudar o país na bandeira acima.",
     noGearMatch: "Nada corresponde a essa busca ou a esses filtros.",
+    cardNoShip: "Não envia para {country} por enquanto",
+    shipOnly: "Destas ofertas, {n} de {total} enviam para {country}: mostramos só essas.",
+    shipAll: "Você está vendo todas, também as que não enviam para {country}.",
+    shipNone: "São ofertas de lojas que não enviam para {country}.",
+    shipShowAll: "Ver todas",
+    shipShowOnly: "Só as que enviam para {country}",
     altCheaper: "Parecidas e mais baratas",
     details: "Ver ficha",
     alertTitle: "Ainda não? Avisamos quando baixar",
@@ -157,6 +181,12 @@ export const CONV: Record<
     altNoShip: "Alternatives livrées vers : {country}",
     sectionNoShip: "Aucune boutique de cette rubrique ne livre vers ce pays pour l'instant : {country}. Vous pouvez changer de pays avec le drapeau en haut.",
     noGearMatch: "Rien ne correspond à cette recherche ou à ces filtres.",
+    cardNoShip: "Pas de livraison pour l'instant : {country}",
+    shipOnly: "{n} de ces {total} offres sont livrées dans votre pays ({country}) : nous n'affichons que celles-là.",
+    shipAll: "Vous voyez toutes les offres, y compris celles non livrées dans votre pays ({country}).",
+    shipNone: "Ces offres viennent de boutiques qui ne livrent pas dans votre pays ({country}).",
+    shipShowAll: "Tout voir",
+    shipShowOnly: "Seulement celles livrées : {country}",
     altCheaper: "Similaires et moins chers",
     details: "Voir la fiche",
     alertTitle: "Pas encore ? On vous prévient si ça baisse",
@@ -188,6 +218,12 @@ export const CONV: Record<
     altNoShip: "Alternative che spediscono in {country}",
     sectionNoShip: "Nessun negozio di questa sezione spedisce in {country} per ora. Puoi cambiare paese con la bandiera in alto.",
     noGearMatch: "Nessun risultato per questa ricerca o questi filtri.",
+    cardNoShip: "Per ora non spedisce in {country}",
+    shipOnly: "Di queste offerte, {n} su {total} spediscono in {country}: mostriamo solo quelle.",
+    shipAll: "Stai vedendo tutte le offerte, anche quelle che non spediscono in {country}.",
+    shipNone: "Sono offerte di negozi che non spediscono in {country}.",
+    shipShowAll: "Vedi tutte",
+    shipShowOnly: "Solo quelle che spediscono in {country}",
     altCheaper: "Simili e più economici",
     details: "Vedi scheda",
     alertTitle: "Non ancora? Ti avvisiamo se scende",

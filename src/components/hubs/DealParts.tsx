@@ -50,7 +50,7 @@ export function DealTable({ rows, locale, mode }: { rows: DealRow[]; locale: Hub
         </thead>
         <tbody>
           {rows.map((r) => (
-            <tr key={`${r.section}/${r.item.id}`} className="dt-row">
+            <tr key={`${r.section}/${r.item.id}`} className="dt-row" data-store={r.store}>
               <td className={td}>
                 <div className="dt-cell">
                 <DealThumb src={dealImage(r)} alt={dealName(r, locale)} />

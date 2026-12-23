@@ -34,6 +34,11 @@ OUT_MPN = os.path.join(HERE, "..", "..", "src", "data", "offerMpns.json")
 # ficha nuestra agrupa todas las tallas, y el EAN es de UNA sola. Algunos
 # feeds (PlanetFoot) pegan la talla al final ("HR4607XS"); se le saca.
 SIZE_TAIL = re.compile(r"(?<=[0-9A-Z])(XXS|XS|XXL|XL|2XL|3XL|4XL|S|M|L)$")
+# adidas manda en "mpn" un código interno ("GE758"); el de fabricante, el que
+# sale en la etiqueta y en las demás tiendas ("KB2050"), va en el id del
+# artículo ("KB2050-0003_S") y en la foto. Con el interno, adidas no coincidía
+# con ninguna otra tienda y ese código salía en los títulos (2026-12-23).
+ADIDAS_REAL = re.compile(r"^[A-Z]{2}\d{4}$")
 VALID_MPN = re.compile(r"^[A-Z0-9][A-Z0-9.\-]{3,19}$")
 
 # Nombre de la columna del GTIN por feed: NO se llama igual en todos.
@@ -92,6 +97,9 @@ def main(feed_dir="/tmp/feeds"):
                 if url not in wanted:
                     continue
                 mpn = (r.get("mpn") or "").strip().upper()
+                if name.startswith("ADIDAS_"):
+                    real = (r.get("merchant_product_id") or r.get("id") or "").upper().split("-")[0]
+                    mpn = real if ADIDAS_REAL.match(real) else ""
                 mpn = SIZE_TAIL.sub("", mpn)
                 if VALID_MPN.match(mpn):
                     mpns[url] = mpn
@@ -120,6 +128,16 @@ def main(feed_dir="/tmp/feeds"):
 
     prev_m = json.load(open(OUT_MPN, encoding="utf-8")) if os.path.exists(OUT_MPN) else {}
     merged_m = {k: v for k, v in {**prev_m, **mpns}.items() if k in wanted}
+    # Ofertas de adidas que ya no están en el feed y guardan el código interno: el de la foto, o ninguno.
+    for name in CATALOGS:
+        with open(os.path.join(DATA, name + ".ts"), encoding="utf-8") as fh:
+            for url, rest in re.findall(r'store: "Adidas[A-Z]{2}",(?:(?!store: ).)*?url: "([^"]+)"((?:(?!store: ).)*)', fh.read(), re.S):
+                if url in merged_m and not ADIDAS_REAL.match(merged_m[url]):
+                    photo = re.search(r"assets\.adidas\.com[^\"\s]*?_([A-Z]{2}\d{4})_", rest)
+                    if photo:
+                        merged_m[url] = photo[1]
+                    else:
+                        del merged_m[url]
     json.dump(dict(sorted(merged_m.items())), open(OUT_MPN, "w", encoding="utf-8"),
               ensure_ascii=False, indent=0)
     print(f"ofertas con codigo del fabricante: {len(merged_m)} -> {OUT_MPN}")

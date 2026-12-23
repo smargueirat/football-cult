@@ -29,7 +29,7 @@ export default async function DropsPage({ params }: P) {
     <div className="mx-auto w-full max-w-5xl px-4 py-6 sm:px-8">
       <JsonLd data={[breadcrumbLd(locale, [{ name: HUB[locale].home, path: "" }, { name: s.dropsH1 }], "/bajadas-de-precio"), dealsListLd(rows, locale, s.dropsH1, "/bajadas-de-precio")]} />
       <Crumbs locale={locale} trail={[{ label: s.dropsH1 }]} />
-      <HubHeader h1={s.dropsH1} intro={rows.length ? s.dropsIntro(rows.length, longDate(archiveDates().last, locale)) : s.dropsEmpty} />
+      <HubHeader locale={locale} h1={s.dropsH1} intro={rows.length ? s.dropsIntro(rows.length, longDate(archiveDates().last, locale)) : s.dropsEmpty} />
       <FeedLink locale={locale} />
       <DealsCapture locale={locale} />
       <div className="mt-6">

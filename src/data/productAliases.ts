@@ -10,6 +10,11 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // fix_adidas_gender.py: la misma camiseta (mismo código adidas) en dos fichas.
+  "rma-goalkeeper-third-202526": "realmadrid-retro-202425-goalkeeper",
+  "realmadrid-training-warmup-202526": "realmadrid-prematch-202526",
+  "juventus-training-art-202526": "juventus-prematch-mural-202526",
+  "japon-home-202627": "japon-home-2026",
   // 2026-12-23: fichas marcadas de mujer que solo tenían ofertas de hombre;
   // sus ofertas pasaron a la ficha de hombre del mismo modelo.
   "mancity-retro-202223-away": "mancity-retro-202223-away-mens",
@@ -2151,7 +2156,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // 2026-09-30: fichas "2026" y "2026/27" de la misma camiseta (código o título).
   "levante-home-2026": "levante-home-202627",
   "torino-third-2026": "torino-third-202627",
-  "japon-home-202627": "japon-home-2026",
   "cruzazul-home-2026": "cruzazul-home-202627",
   "nashvillesc-third-202526": "nashvillesc-third-2025",
   // 2026-09-30: el mismo anuncio estaba en dos fichas (año suelto vs

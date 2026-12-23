@@ -17,7 +17,7 @@ import { translations } from "@/lib/i18n/translations";
 import { SITE_URL } from "@/lib/hubPages";
 import { OG_DEFAULT } from "@/lib/ogDefault";
 import { getAgeGroup } from "@/lib/productMeta";
-import { heroSuggestions } from "@/lib/heroSuggestions";
+import { countrySuggestions, heroSuggestions } from "@/lib/heroSuggestions";
 import { groupThousands, trustStats } from "@/lib/trustStrip";
 import { countries, type CountryCode } from "@/data/countries";
 import { homeMeta, siteFaq } from "@/lib/siteFacts";
@@ -235,7 +235,7 @@ export default async function Home({ params }: { params: Promise<{ locale: strin
 
             {/* Escribe en el mismo estado compartido que el catálogo de
                 abajo (no es un segundo buscador). */}
-            <HeroSearch suggestions={suggestions} />
+            <HeroSearch suggestions={suggestions} byCountry={countrySuggestions(locale)} />
             <HomeCategoryTiles locale={locale} labels={t.hero.cats} />
           </div>
 

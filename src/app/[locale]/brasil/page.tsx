@@ -1,6 +1,8 @@
 import { Metadata } from "next";
 import { Locale } from "@/lib/i18n/translations";
 import { buildAlternates, isLocale, DEFAULT_LOCALE } from "@/lib/i18n/locales";
+import CountryTeamLinks from "@/components/hubs/CountryTeamLinks";
+import { asLocale } from "@/lib/hubPages";
 import BrasilClient from "./BrasilClient";
 
 const META: Record<Locale, { title: string; description?: string }> = {
@@ -24,6 +26,12 @@ export async function generateMetadata({
   };
 }
 
-export default function Page() {
-  return <BrasilClient />;
+export default async function Page({ params }: { params: Promise<{ locale: string }> }) {
+  const locale = asLocale((await params).locale);
+  return (
+    <>
+      <BrasilClient />
+      <CountryTeamLinks country="brasil" locale={locale} />
+    </>
+  );
 }

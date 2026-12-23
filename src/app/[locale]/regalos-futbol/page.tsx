@@ -66,7 +66,7 @@ export default async function GiftsPage({ params }: P) {
         ]}
       />
       <Crumbs locale={locale} trail={[{ label: s.title }]} />
-      <HubHeader h1={s.title} intro={unique.size ? s.intro({ xmas: longDate(season.xmas, locale), kings: longDate(season.kings, locale), n: unique.size }) : s.empty} />
+      <HubHeader locale={locale} h1={s.title} intro={unique.size ? s.intro({ xmas: longDate(season.xmas, locale), kings: longDate(season.kings, locale), n: unique.size }) : s.empty} />
 
       <nav className="mb-8 flex flex-wrap gap-2 text-sm">
         {[...budget.map((b) => ({ id: b.band.key, label: SEASONAL[locale].bands[b.band.key] })), ...types.map((t) => ({ id: t.type, label: s.type[t.type] }))].map((x) => (

@@ -443,6 +443,62 @@ export function localizeGearColour(colour: string, locale: HubLocale): string {
   return COLOURS[norm(colour)]?.[locale] ?? colour;
 }
 
+// PlanetFoot titula en francés corrido ("Ensemble Maillot Short AC Milan
+// Entraînement Homme 2026/27 Gris Foncé"), sin la forma "tipo marca modelo -
+// color" del resto: va palabra por palabra, de la frase más larga a la más
+// corta. Es TODO lo que ve en ropa y casi todo en balones quien entra desde
+// Argentina (2026-12-23).
+const FRENCH_TITLE = /^(Mini Ballon|Ballon|Ensemble|Survêtement) /;
+const FRENCH: [RegExp, Record<Exclude<HubLocale, "fr">, string>][] = [
+  [/(?<!\p{L})(?:Ballon de beach soccer en néoprène)(?!\p{L})/gu, { es: "Balón de playa de neopreno", en: "Neoprene beach soccer ball", pt: "Bola de praia de neoprene", it: "Pallone da beach soccer in neoprene" }],
+  [/(?<!\p{L})(?:Mini Ballon)(?!\p{L})/gu, { es: "Minibalón", en: "Mini ball", pt: "Minibola", it: "Minipallone" }],
+  [/(?<!\p{L})(?:Ballon)(?!\p{L})/gu, { es: "Balón", en: "Ball", pt: "Bola", it: "Pallone" }],
+  [/(?<!\p{L})(?:Ensemble Maillot Short)(?!\p{L})/gu, { es: "Conjunto de camiseta y pantalón corto", en: "Shirt and shorts set", pt: "Conjunto de camisa e shorts", it: "Completo maglia e pantaloncini" }],
+  [/(?<!\p{L})(?:Ensemble)(?!\p{L})/gu, { es: "Conjunto", en: "Set", pt: "Conjunto", it: "Completo" }],
+  [/(?<!\p{L})(?:Survêtement Entier)(?!\p{L})/gu, { es: "Chándal completo", en: "Full tracksuit", pt: "Agasalho completo", it: "Tuta completa" }],
+  [/(?<!\p{L})(?:Haut \+ Pantalon)(?!\p{L})/gu, { es: "parte de arriba + pantalón", en: "top + pants", pt: "parte de cima + calça", it: "sopra + pantaloni" }],
+  [/(?<!\p{L})(?:Veste \+ Pantalon)(?!\p{L})/gu, { es: "chaqueta + pantalón", en: "jacket + pants", pt: "jaqueta + calça", it: "giacca + pantaloni" }],
+  [/\(\s*Ligue des champions\s*\)\s*/gu, { es: "", en: "", pt: "", it: "" }],
+  [/(?<!\p{L})(?:Coupe du Monde)(?!\p{L})/gu, { es: "Mundial", en: "World Cup", pt: "Copa do Mundo", it: "Mondiali" }],
+  [/(?<!\p{L})(?:Entraînement)(?!\p{L})/gu, { es: "de entrenamiento", en: "training", pt: "de treino", it: "da allenamento" }],
+  [/(?<!\p{L})(?:Homme)(?!\p{L})/gu, { es: "hombre", en: "men", pt: "masculino", it: "uomo" }],
+  [/(?<!\p{L})(?:Extérieur)(?!\p{L})/gu, { es: "segunda equipación", en: "away", pt: "reserva", it: "trasferta" }],
+  [/(?<!\p{L})(?:Domicile)(?!\p{L})/gu, { es: "primera equipación", en: "home", pt: "titular", it: "casa" }],
+  [/(?<!\p{L})(?:Taille)(?!\p{L})/gu, { es: "talla", en: "size", pt: "tamanho", it: "taglia" }],
+  [/(?<!\p{L})(?:Hologramme)(?!\p{L})/gu, { es: "Holograma", en: "Hologram", pt: "Holograma", it: "Ologramma" }],
+  [/(?<!\p{L})(?:100 Ans)(?!\p{L})/gu, { es: "100 años", en: "100 years", pt: "100 anos", it: "100 anni" }],
+  [/(?<!\p{L})(?:Algérie)(?!\p{L})/gu, { es: "Argelia", en: "Algeria", pt: "Argélia", it: "Algeria" }],
+  [/(?<!\p{L})(?:Italie)(?!\p{L})/gu, { es: "Italia", en: "Italy", pt: "Itália", it: "Italia" }],
+  [/(?<!\p{L})(?:Jamaïque)(?!\p{L})/gu, { es: "Jamaica", en: "Jamaica", pt: "Jamaica", it: "Giamaica" }],
+  [/(?<!\p{L})(?:Mexique)(?!\p{L})/gu, { es: "México", en: "Mexico", pt: "México", it: "Messico" }],
+  [/(?<!\p{L})(?:France)(?!\p{L})/gu, { es: "Francia", en: "France", pt: "França", it: "Francia" }],
+  [/(?<!\p{L})(?:Barcelone)(?!\p{L})/gu, { es: "Barcelona", en: "Barcelona", pt: "Barcelona", it: "Barcellona" }],
+  [/(?<!\p{L})(?:Bleu Marine)(?!\p{L})/gu, { es: "azul marino", en: "navy", pt: "azul-marinho", it: "blu navy" }],
+  [/(?<!\p{L})(?:Bleu Roi|Bleu Royal)(?!\p{L})/gu, { es: "azul real", en: "royal blue", pt: "azul royal", it: "blu royal" }],
+  [/(?<!\p{L})(?:Bleu Clair)(?!\p{L})/gu, { es: "azul claro", en: "light blue", pt: "azul-claro", it: "azzurro" }],
+  [/(?<!\p{L})(?:Bleu Glacé)(?!\p{L})/gu, { es: "azul hielo", en: "ice blue", pt: "azul gelo", it: "blu ghiaccio" }],
+  [/(?<!\p{L})(?:Bleu Ciel)(?!\p{L})/gu, { es: "celeste", en: "sky blue", pt: "azul-celeste", it: "celeste" }],
+  [/(?<!\p{L})(?:Bleu Lavande)(?!\p{L})/gu, { es: "azul lavanda", en: "lavender blue", pt: "azul lavanda", it: "blu lavanda" }],
+  [/(?<!\p{L})(?:Gris Foncé)(?!\p{L})/gu, { es: "gris oscuro", en: "dark grey", pt: "cinza-escuro", it: "grigio scuro" }],
+  [/(?<!\p{L})(?:Bleu)(?!\p{L})/gu, { es: "azul", en: "blue", pt: "azul", it: "blu" }],
+  [/(?<!\p{L})(?:Noir)(?!\p{L})/gu, { es: "negro", en: "black", pt: "preto", it: "nero" }],
+  [/(?<!\p{L})(?:Blanc)(?!\p{L})/gu, { es: "blanco", en: "white", pt: "branco", it: "bianco" }],
+  [/(?<!\p{L})(?:Rouge)(?!\p{L})/gu, { es: "rojo", en: "red", pt: "vermelho", it: "rosso" }],
+  [/(?<!\p{L})(?:Jaune)(?!\p{L})/gu, { es: "amarillo", en: "yellow", pt: "amarelo", it: "giallo" }],
+  [/(?<!\p{L})(?:Vert)(?!\p{L})/gu, { es: "verde", en: "green", pt: "verde", it: "verde" }],
+  [/(?<!\p{L})(?:Gris)(?!\p{L})/gu, { es: "gris", en: "grey", pt: "cinza", it: "grigio" }],
+  [/(?<!\p{L})(?:Rose)(?!\p{L})/gu, { es: "rosa", en: "pink", pt: "rosa", it: "rosa" }],
+  [/(?<!\p{L})(?:Marron)(?!\p{L})/gu, { es: "marrón", en: "brown", pt: "marrom", it: "marrone" }],
+  [/(?<!\p{L})(?:Doré|Or)(?!\p{L})/gu, { es: "dorado", en: "gold", pt: "dourado", it: "oro" }],
+  [/(?<!\p{L})(?:Orange)(?!\p{L})/gu, { es: "naranja", en: "orange", pt: "laranja", it: "arancione" }],
+  [/(?<!\p{L})(?:Beige)(?!\p{L})/gu, { es: "beige", en: "beige", pt: "bege", it: "beige" }],
+];
+
+function frenchTitle(title: string, locale: HubLocale): string {
+  if (locale === "fr" || !FRENCH_TITLE.test(title)) return title;
+  return FRENCH.reduce((t, [re, w]) => t.replace(re, w[locale]), title).replace(/\s+/g, " ").trim();
+}
+
 /** Traduce el sustantivo inicial y el color final; deja marca y modelo
  *  intactos. Si el prefijo no está en el glosario devuelve el título tal
  *  cual -- mejor el texto real del comercio que una traducción a medias. */
@@ -464,7 +520,7 @@ export function localizeGearModel(
     }
   }
   const at = norm(rest).indexOf(norm(brand));
-  if (!brand || at <= 0) return rest + tail;
+  if (!brand || at <= 0) return frenchTitle(rest, locale) + tail;
   // El prefijo se mide sobre el texto normalizado, que puede tener otra
   // longitud que el original (acentos compuestos), así que se recorta por
   // cantidad de palabras, no por índice de carácter.
@@ -474,6 +530,6 @@ export function localizeGearModel(
   const after = words.slice(prefixWords).join(" ");
   const key = norm(head);
   const out = TERMS[key]?.[locale] ?? composed(key, locale);
-  if (!out) return rest + tail;
+  if (!out) return frenchTitle(rest, locale) + tail;
   return `${out}${after ? ` ${after}` : ""}${tail}`;
 }

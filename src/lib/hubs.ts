@@ -62,6 +62,14 @@ export function countryTeams(country: string): string[] {
   return teamItems(country).length > 0 ? [country, ...clubs] : clubs;
 }
 
+/** Cifras de /argentina, /francia e /italia: fichas de la selección y tiendas que comparan su 1.ª y 2.ª de 2026. Estaban escritas a mano y envejecían. */
+export function nationalFacts(team: string): { n: number; a: number; b: number } {
+  const items = teamItems(team);
+  const stores = (kit: TypeKey) =>
+    Math.max(1, ...items.filter((it) => it.product.season === "2026" && it.product.typeKey === kit && getAgeGroup(it.product) === "men").map((it) => new Set(it.product.offers.filter((o) => o.inStock).map((o) => getRetailerFamily(o.store))).size));
+  return { n: items.length, a: stores("home"), b: stores("away") };
+}
+
 export interface HubStats {
   count: number;
   stores: number;

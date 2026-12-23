@@ -19,6 +19,8 @@ cd "$(dirname "${BASH_SOURCE[0]}")/.."
 
 echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) daily refresh start ==="
 [[ -n "${NO_DOWNLOAD:-}" ]] || python3 -u scripts/catalog-mining/download_feeds.py
+# adidas titula igual hombre, mujer y niño: cada oferta a su ficha antes de refrescar (2026-12-23).
+python3 -u scripts/catalog-mining/fix_adidas_gender.py --apply
 python3 -u scripts/catalog-mining/refresh_offers.py --apply
 # Camisetas nuevas de Futbol Emotion (2026-10-09): mismo feed y misma guarda;
 # solo añade ofertas/fichas, el precio y stock de mañana los pone refresh_offers.
@@ -38,7 +40,7 @@ fi
 python3 -u scripts/catalog-mining/attach_nocommission.py --gear --apply
 
 FILES=(src/data/products.ts src/data/boots.ts src/data/bootTierData.json src/data/bootDominantColors.json scripts/boots-mining/boot_color_photos.json
-       src/data/bootAliases.json src/data/gloves.ts src/data/balls.ts src/data/apparel.ts src/data/training.ts
+       src/data/productAliases.ts src/data/bootAliases.json src/data/gloves.ts src/data/balls.ts src/data/apparel.ts src/data/training.ts
        src/data/gearAliases.json scripts/gear-mining/gear_ids.json)
 if [[ -n "${NO_COMMIT:-}" ]] || git diff --quiet -- "${FILES[@]}"; then
   echo "=== daily refresh end (sin commit) ==="

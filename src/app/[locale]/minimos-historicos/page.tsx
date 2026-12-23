@@ -27,7 +27,7 @@ export default async function LowsPage({ params }: P) {
     <div className="mx-auto w-full max-w-5xl px-4 py-6 sm:px-8">
       <JsonLd data={[breadcrumbLd(locale, [{ name: HUB[locale].home, path: "" }, { name: s.lowsH1 }], "/minimos-historicos"), dealsListLd(rows, locale, s.lowsH1, "/minimos-historicos")]} />
       <Crumbs locale={locale} trail={[{ label: s.lowsH1 }]} />
-      <HubHeader h1={s.lowsH1} intro={rows.length ? s.lowsIntro(rows.length, LOW_MIN_DAYS, longDate(archiveDates().first, locale)) : s.lowsEmpty} />
+      <HubHeader locale={locale} h1={s.lowsH1} intro={rows.length ? s.lowsIntro(rows.length, LOW_MIN_DAYS, longDate(archiveDates().first, locale)) : s.lowsEmpty} />
       {DEAL_SECTIONS.map((sec) => {
         const list = rows.filter((r) => r.section === sec);
         if (!list.length) return null;

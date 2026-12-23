@@ -30,7 +30,7 @@ export default async function WeekPage({ params }: P) {
     <div className="mx-auto w-full max-w-[1400px] px-4 py-6 sm:px-8">
       <JsonLd data={[breadcrumbLd(locale, [{ name: HUB[locale].home, path: "" }, { name: s.weekH1 }], "/ofertas-de-la-semana"), dealsListLd(rows, locale, s.weekH1, "/ofertas-de-la-semana")]} />
       <Crumbs locale={locale} trail={[{ label: s.weekH1 }]} />
-      <HubHeader h1={s.weekH1} intro={rows.length ? s.weekIntro(rows.length, longDate(from, locale), longDate(last, locale)) : s.weekEmpty} />
+      <HubHeader locale={locale} h1={s.weekH1} intro={rows.length ? s.weekIntro(rows.length, longDate(from, locale), longDate(last, locale)) : s.weekEmpty} />
       {DEAL_SECTIONS.map((sec) => {
         const list = rows.filter((r) => r.section === sec);
         if (!list.length) return null;

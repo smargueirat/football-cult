@@ -10,6 +10,7 @@
 export function canonSize(s: string): string {
   return s
     .replace(/^(talla|tail+e)\s+/i, "")
+    .replace(/^(\S+) \/ \1$/, "$1") // conjuntos de PlanetFoot: "S / S" (parte de arriba / de abajo)
     .replace(/^(\d+) 1\/2$/, "$1.5")
     .replace(/^XXXL$/i, "3XL")
     .replace(/^XXL$/i, "2XL");

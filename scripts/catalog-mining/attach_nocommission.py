@@ -14,6 +14,8 @@ Reglas:
   - Solo se cuelgan de una ficha existente, por código de fabricante
     (offerMpns.json) que apunte a UNA sola ficha, con la misma marca, y si la
     ficha tiene otra oferta en stock: nunca crean fichas ni quedan solas.
+  - Tienda River y Boca Shop venden un solo club: si el código no está, la
+    ficha sale del título (titular 26/27, mujer, niños...), ver club_kit().
   - Sin foto de la tienda (sus fotos tienen derechos): la ficha usa la de
     las tiendas con feed aprobado.
 
@@ -31,6 +33,7 @@ from extract import match_team, team_re_all
 from mine_futbolemotion_jerseys import variant
 from refresh import split_blocks
 from refresh_offers import PRODUCTS_TS, js_ok, load_json
+from vtex_ar_feed import adidas_photo_codes
 
 MPNS = os.path.join(HERE, "..", "..", "src", "data", "offerMpns.json")
 FEEDS = os.path.expanduser("~/fc-data/feeds")
@@ -76,7 +79,7 @@ def jersey_sizes(sizes):
     out = []
     for s in sizes:
         s = SIZE_MAP.get(s.upper().strip(), s.upper().strip())
-        m = re.match(r"^(\d{1,2})\s*-\s*(\d{1,2})(?:\s*A(?:(?:Ñ|N)OS)?)?$", s)
+        m = re.match(r"^(\d{1,2})\s*[-/]\s*(\d{1,2})(?:\s*(?:A(?:(?:Ñ|N)OS)?|Y))?$", s)
         if s in ADULT:
             out.append(s)
         elif m:
@@ -114,6 +117,31 @@ OTHER_GARMENT = re.compile(r"entrenamiento|training|pre-?match|prepartido|warm|c
 KIT_TYPES = {"home", "away", "third", "fourth"}
 
 
+CLUB_STORES = {"Tienda River": "riverplate", "Boca Shop": "boca"}
+# Lo que venden esas tiendas y no es la camiseta de partido del club.
+NOT_KIT = re.compile(r"b[aá]squet|entrenamiento|pre-? ?partido|precalentamiento|estampa|remera|musculosa|sin mangas|\bcorta\b|\bcrop\b|"
+                     r"winterized|buzo|stadium|aniversario|termo|short|\btiro\b", re.I)
+
+
+def club_kit(name):
+    """'Camiseta Titular River Plate 26/27 Niños' -> ('home', '2026/27', 'kids'); None si no es una equipación clara."""
+    if NOT_KIT.search(name):
+        return None
+    y = re.search(r"\b(\d\d)/(\d\d)\b", name)
+    kit = ("goalkeeper" if re.search(r"arquero", name, re.I) else "third" if re.search(r"\btercera?\b", name, re.I)
+           else "home" if re.search(r"\btitular\b", name, re.I) else "away" if re.search(r"\balternativa\b", name, re.I) else None)
+    if not y or not kit or int(y[2]) != int(y[1]) + 1:
+        return None
+    age = "kids" if re.search(r"\bni[ñn]os?\b|\bjunior\b", name, re.I) else "women" if re.search(r"\bmujer\b", name, re.I) else "men"
+    return kit, f"20{y[1]}/{y[2]}", age
+
+
+def block_kit(b):
+    """Equipación de una ficha; las retro la llevan al final del id ("...-202425-home")."""
+    t = fld(b, "typeKey")
+    return re.sub(r"-mens$", "", fld(b, "id") or "").split("-")[-1] if t == "retro" else t
+
+
 def offer_line(store, cur, price, ship, url, title, sizes):
     esc = lambda s: s.replace("\\", "\\\\").replace('"', '\\"')
     return (f'      {{ store: "{store}", price: {price}, shipping: {ship}, currency: "{cur}", url: "{esc(url)}", '
@@ -131,11 +159,23 @@ def attach(src, mpn_of, snaps, verbose=False):
     for u, c in mpn_of.items():
         if u in url_ficha and c:
             fichas[c.strip().upper()].add(url_ficha[u])
+    # Código de la foto de adidas: solo si el de los feeds no lo conoce (una foto
+    # prestada entre fichas hermanas volvía ambiguos 25 códigos que estaban bien).
+    photo = defaultdict(set)
+    for i, b in enumerate(blocks):
+        for c in adidas_photo_codes(b):
+            photo[c].add(i)
+    by_kit = defaultdict(set)
+    for i, b in enumerate(blocks):
+        if fld(b, "teamKey") in CLUB_STORES.values():
+            by_kit[(fld(b, "teamKey"), block_kit(b), fld(b, "season"), fld(b, "ageGroup") or "men")].add(i)
     stats, add = defaultdict(int), defaultdict(dict)
     for store, items in snaps.items():
         _, cur, ship = STORES[store]
         for code, it in items.items():
-            idx = fichas.get(code, set())
+            idx = fichas.get(code) or photo.get(code, set())
+            if not idx and store in CLUB_STORES and (kit := club_kit(it["name"])):
+                idx = by_kit.get((CLUB_STORES[store], *kit), set())
             if not idx:
                 continue  # código de bota/guante/balón: no es de products.ts
             st = f"{store}: "
@@ -162,6 +202,9 @@ def attach(src, mpn_of, snaps, verbose=False):
                 continue
             if fld(b, "typeKey") in KIT_TYPES and OTHER_GARMENT.search(it["name"]):
                 stats[st + "otra prenda (entrenamiento/pre-match)"] += 1
+                continue
+            if re.match(r"(buzo|campera|short|pantal[oó]n)\b", it["name"], re.I):
+                stats[st + "no es una camiseta"] += 1
                 continue
             if "inStock: true" not in b:
                 stats[st + "ficha sin otra oferta en stock"] += 1
@@ -340,6 +383,12 @@ def main_gear(argv):
 def _test():
     assert jersey_sizes(["XS", "2XL", "40 EU", "9-10", "7-8 años", "13-14A"]) == ["XS", "XXL", "9-10", "7-8", "13-14"]
     assert clean_title("Camiseta adidas España 26 JN4390", "JN4390") == "Camiseta adidas España 26"
+    assert jersey_sizes(["7-8Y", "9/10A", "41/8.5UK", "2XS"]) == ["7-8", "9-10"]
+    assert club_kit("Camiseta Titular River Plate 26/27 Niños") == ("home", "2026/27", "kids")
+    assert club_kit("Tercera Camiseta Authentic Boca Jrs 25/26") == ("third", "2025/26", "men")
+    assert club_kit("Camiseta Arquero Alternativa River Plate 26/27") == ("goalkeeper", "2026/27", "men")
+    for bad in ("Camiseta de Básquet Titular River Plate 26/27", "Camiseta Titular Corta River Plate 26/27", "Camiseta River Plate 26/27 Prepartido", "Tercera Camiseta Boca Juniors 2026 Mujer"):
+        assert club_kit(bad) is None, bad
     src = ("x\nconst productsData = [\n"
            '  {\n    id: "a",\n    teamKey: "boca",\n    typeKey: "home",\n    brand: "adidas",\n    offers: [\n'
            '      { store: "X", price: 90, url: "u1", inStock: true },\n      { store: "Y", price: 95, url: "u1b", inStock: true },\n'

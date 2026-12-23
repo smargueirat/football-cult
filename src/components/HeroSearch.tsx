@@ -5,7 +5,8 @@ import { useRouter } from "next/navigation";
 import Link from "next/link";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { useSearchFilter } from "@/lib/search/SearchFilterContext";
-import type { HeroSuggestion } from "@/lib/heroSuggestions";
+import { useCountry } from "@/lib/country/CountryContext";
+import type { CountrySuggestions, HeroSuggestion } from "@/lib/heroSuggestions";
 import { getDisplaySrc } from "@/lib/images";
 import { matchTypeahead, prepare, TYPEAHEAD_UI, type Prepared } from "@/lib/search/typeahead";
 
@@ -32,7 +33,9 @@ import { matchTypeahead, prepare, TYPEAHEAD_UI, type Prepared } from "@/lib/sear
 // enfocar la caja: quien no busca no lo descarga. Enter sin nada resaltado
 // sigue filtrando el catálogo de abajo como antes. Sin debounce: el cruce es
 // local y tarda menos de un milisegundo (ver matchTypeahead).
-export default function HeroSearch({ suggestions }: { suggestions: HeroSuggestion[] }) {
+export default function HeroSearch({ suggestions: byLocale, byCountry }: { suggestions: HeroSuggestion[]; byCountry: CountrySuggestions }) {
+  const { countryCode } = useCountry();
+  const suggestions = byCountry[countryCode] ?? byLocale;
   const { t, locale } = useLanguage();
   const { query, setQuery } = useSearchFilter();
   const router = useRouter();

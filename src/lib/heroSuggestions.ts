@@ -1,4 +1,5 @@
 import { products, teamNames, type TeamKey } from "@/data/products";
+import type { CountryCode } from "@/data/countries";
 import type { HubLocale } from "@/data/teamMeta";
 import { countDistinctRetailers } from "@/lib/retailerFamily";
 
@@ -18,6 +19,16 @@ const POPULAR: Record<HubLocale, TeamKey[]> = {
   pt: ["benfica", "porto", "sportingcp", "portugal", "brasil", "realmadrid"],
   fr: ["psg", "marseille", "lyon", "francia", "monaco"],
   it: ["juventus", "intermilan", "acmilan", "roma", "italia"],
+};
+// En Latinoamérica manda el país, no el idioma: desde Argentina salía "Real
+// Madrid, FC Barcelona, Atlético" sin Boca ni River (2026-12-23).
+const BY_COUNTRY: Partial<Record<CountryCode, TeamKey[]>> = {
+  AR: ["boca", "riverplate", "argentina", "independiente", "racingclub", "sanlorenzo"],
+  MX: ["mexico", "clubamerica", "chivas", "tigresuanl", "cruzazul"],
+  CL: ["colocolo", "udechile", "chile", "realmadrid", "barcelona"],
+  CO: ["colombia", "atleticonacional", "realmadrid", "barcelona", "liverpool"],
+  BR: ["brasil", "corinthians", "flamengo", "palmeiras", "santos"],
+  US: ["intermiami", "estadosunidos", "lagalaxy", "mexico", "realmadrid"],
 };
 const MIN_COMPARABLE = 3;
 const SHOWN = 5;
@@ -59,4 +70,17 @@ export function heroSuggestions(locale: HubLocale): HeroSuggestion[] {
 
   cached.set(locale, list);
   return list;
+}
+
+export type CountrySuggestions = Partial<Record<CountryCode, HeroSuggestion[]>>;
+
+/** Atajos por país (solo equipos con alguna camiseta en stock). */
+export function countrySuggestions(locale: HubLocale): CountrySuggestions {
+  const live = new Set(products.filter((p) => p.offers.some((o) => o.inStock)).map((p) => p.teamKey));
+  return Object.fromEntries(
+    Object.entries(BY_COUNTRY).map(([code, teams]) => [
+      code,
+      teams.filter((k) => live.has(k)).slice(0, SHOWN).map((k) => ({ query: teamNames[k][locale], label: teamNames[k][locale] })),
+    ]),
+  );
 }
