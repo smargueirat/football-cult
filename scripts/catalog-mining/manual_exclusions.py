@@ -2325,6 +2325,77 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/800980153770",  # 2026-12-22 rejected eBay GB current nottinghamforest|away; Murillo print: Murillo Nottingham Forest 2025/26 Away Shirt - Size Medium
     "/itm/336947142068",  # 2026-12-22 rejected eBay GB current astonvilla|training; under 32 GBP: Aston Villa Adidas 2025/26 Training Shirt Jersey Blue Men's 
     "/itm/366860611481",  # 2026-12-22 rejected eBay FR retro sampdoria|home|2010; Kappa 301GNK0 without sponsor, season 09/10 vs 10/11 unverifiable
+    "/itm/198403455682",  # 2026-12-23 rejected eBay US palermo-retro-200304-home
+    "/itm/287595563868",  # 2026-12-23 rejected eBay US palermo-retro-201213-home
+    "/itm/800904745006",  # 2026-12-23 rejected eBay US palermo-retro-200708-home
+    "/itm/407029227947",  # 2026-12-23 rejected eBay US perugia-retro-200304-third
+    "/itm/820472658921",  # 2026-12-23 rejected eBay US spartaprague-retro-199697-home
+    "/itm/287701084219",  # 2026-12-23 rejected eBay US kaizerchiefs-retro-199899-home
+    "/itm/377640869162",  # 2026-12-23 rejected eBay US yokohamafmarinos-retro-2023-third
+    "/itm/960222168835",  # 2026-12-23 rejected eBay IT prestonnorthend-retro-202425-home
+    "/itm/900179410874",  # 2026-12-23 rejected eBay IT clubbrugge-retro-202425-third
+    "/itm/820093492413",  # 2026-12-23 rejected eBay IT hertaberlin-retro-199899-home
+    "/itm/287236800964",  # 2026-12-23 rejected eBay IT vflbochum-retro-202425-home
+    "/itm/287737127703",  # 2026-12-23 rejected eBay US yokohamafmarinos|home
+    "/itm/198660179665",  # 2026-12-23 rejected eBay US dinamozagreb|home
+    "/itm/198878279441",  # 2026-12-23 rejected eBay US palermo|away
+    "/itm/157241457464",  # 2026-12-23 rejected eBay ES leicester-retro-202324-third
+    "/itm/186831559978",  # 2026-12-23 rejected eBay ES mkdons-retro-201415-away
+    "/itm/405853889661",  # 2026-12-23 rejected eBay FR parisfc-retro-1900-third
+    "/itm/860239073727",  # 2026-12-23 rejected eBay FR psg-retro-201516-home
+    "/itm/336420960304",  # 2026-12-23 rejected eBay FR psg-retro-200304-home
+    "/itm/860221894969",  # 2026-12-23 rejected eBay FR psg-retro-201314-home
+    "/itm/860220744709",  # 2026-12-23 rejected eBay FR psg-retro-200405-home
+    "/itm/860241448798",  # 2026-12-23 rejected eBay FR psg-retro-201920-away
+    "/itm/257889265450",  # 2026-12-23 rejected eBay FR psg-retro-200304-third
+    "/itm/801054474097",  # 2026-12-23 rejected eBay FR marseille-retro-201920-home
+    "/itm/137577324008",  # 2026-12-23 rejected eBay FR marseille-retro-2020-home
+    "/itm/168914459339",  # 2026-12-23 rejected eBay FR marseille-retro-199293-home
+    "/itm/860213919222",  # 2026-12-23 rejected eBay FR marseille-retro-202324-away
+    "/itm/800692079374",  # 2026-12-23 rejected eBay FR marseille-retro-2024-third
+    "/itm/226824170763",  # 2026-12-23 rejected eBay FR marseille-retro-2011-third
+    "/itm/366700106191",  # 2026-12-23 rejected eBay FR lyon-retro-202021-home
+    "/itm/820268156119",  # 2026-12-23 rejected eBay FR lyon-retro-202122-home
+    "/itm/128173409057",  # 2026-12-23 rejected eBay FR lille-retro-202425-home
+    "/itm/236290919913",  # 2026-12-23 rejected eBay FR lille-retro-201819-home
+    "/itm/800666572362",  # 2026-12-23 rejected eBay FR lens-retro-201920-home
+    "/itm/840231047035",  # 2026-12-23 rejected eBay FR toulouse-retro-201213-home
+    "/itm/336830781802",  # 2026-12-23 rejected eBay FR toulouse-retro-201920-away
+    "/itm/377460220489",  # 2026-12-23 rejected eBay FR fcmetz-retro-200001-away
+    "/itm/178473464375",  # 2026-12-23 rejected eBay FR lorient-retro-202021-away
+    "/itm/960289395925",  # 2026-12-23 rejected eBay FR anderlecht-retro-201516-home
+    "/itm/287251393242",  # 2026-12-23 rejected eBay FR strasbourg|goalkeeper
+    "/itm/365797079240",  # 2026-12-23 rejected eBay FR parisfc|third
+    "/itm/287805680542",  # 2026-12-23 rejected eBay FR psg|home
+    "/itm/287805679375",  # 2026-12-23 rejected eBay FR psg|away
+    "/itm/900153671398",  # 2026-12-23 rejected eBay FR psg|third
+    "/itm/147715710960",  # 2026-12-23 rejected eBay FR psg|training
+    "/itm/318823098932",  # 2026-12-23 rejected eBay FR marseille|home
+    "/itm/137743355798",  # 2026-12-23 rejected eBay FR marseille|away
+    "/itm/206092192672",  # 2026-12-23 rejected eBay FR marseille|third
+    "/itm/801016717129",  # 2026-12-23 rejected eBay FR monaco|home
+    "/itm/237040678487",  # 2026-12-23 rejected eBay FR lille|home
+    "/itm/287626825844",  # 2026-12-23 rejected eBay FR strasbourg|home
+    "/itm/366533418803",  # 2026-12-23 rejected eBay FR kids psg|home
+    "/itm/137881955941",  # 2026-12-23 rejected eBay FR kids psg|away
+    "/itm/820405399804",  # 2026-12-23 rejected eBay DE coventry-retro-199496-home
+    "/itm/326724488321",  # 2026-12-23 rejected eBay DE coventry-retro-202324-away
+    "/itm/117530387308",  # 2026-12-23 rejected eBay DE hearts-retro-202324-home
+    "/itm/116889432872",  # 2026-12-23 rejected eBay DE hearts-retro-201819-away
+    "/itm/800384617610",  # 2026-12-23 rejected eBay DE dynamokyiv-retro-202425-home
+    "/itm/860162571258",  # 2026-12-23 rejected eBay GB sunderland|home
+    "/itm/407451162343",  # 2026-12-23 rejected eBay GB tottenham|third
+    "/itm/407265212343",  # 2026-12-23 rejected eBay GB westham|away
+    "/itm/377756294264",  # 2026-12-23 rejected eBay GB celtic|away
+    "/itm/960307227764",  # 2026-12-23 rejected eBay GB rangers|away
+    "/itm/860186706064",  # 2026-12-23 rejected eBay GB hullcity|home
+    "/itm/860186713121",  # 2026-12-23 rejected eBay GB hullcity|away
+    "/itm/128216599978",  # 2026-12-23 rejected eBay GB celtic|home
+    "/itm/327444976774",  # 2026-12-23 rejected eBay GB coventry|away
+    "/itm/157359595812",  # 2026-12-23 rejected eBay GB hearts-retro-201920-away
+    "/itm/189040407388",  # 2026-12-23 rejected eBay GB monza-retro-202324-third
+    "/itm/237237475019",  # 2026-12-23 rejected eBay GB ssvjahnregensburg-retro-202324-home
+    "/itm/960062207573",  # 2026-12-23 rejected eBay GB hearts-retro-201011-home
 ]
 
 def is_manually_excluded(*links):

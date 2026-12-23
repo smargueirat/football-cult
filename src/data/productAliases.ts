@@ -12,9 +12,7 @@
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // 2026-12-22: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
-  "mkdons-retro-201920-third": "mkdons-retro-2024-third",
   "realvalladolid-retro-202425-home": "realvalladolid-home-202526",
-  "dynamokyiv-retro-202425-away": "dynamokyiv-away-202526",
   "nycfc-retro-202324-home": "nycfc-home-202526",
   // 2026-12-21: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
@@ -34,7 +32,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // 2026-12-20: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "westbrom-retro-201617-home": "westbrom-retro-201718-home",
-  "coventry-retro-202324-third": "coventry-third-202627",
   "eslovenia-retro-200809-away": "eslovenia-retro-201011-away",
   "suecia-retro-201415-home": "suecia-retro-2016-home",
   "eslovaquia-retro-201516-home": "eslovaquia-retro-201617-home",
@@ -115,12 +112,10 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "sportingkc-retro-201718-home": "sportingkc-retro-201516-home",
   "hamburg-away-202526": "hamburg-away-202627",
   "nurnberg-home-202526": "nurnberg-retro-202122-home",
-  "blackburn-retro-202425-third": "blackburn-retro-202324-third",
   "huddersfield-home-202526": "huddersfield-retro-202425-home",
   "norwich-retro-201718-away": "norwich-retro-201920-away",
   // 2026-12-16: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
-  "mkdons-retro-201718-third": "mkdons-retro-2024-third",
   "brasil-retro-2004-home": "brasil-retro-200607-home",
   "manutd-retro-202122-training": "manutd-retro-202223-training",
   "freiburg-home-202627": "freiburg-retro-202324-home",
@@ -133,7 +128,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "nyredbulls-retro-202324-away": "nyredbulls-retro-202223-away",
   "hertaberlin-home-202627": "hertaberlin-home-202526",
   "asse-third-202526": "asse-third-202627",
-  "kaizerchiefs-retro-2021-home": "kaizerchiefs-retro-2018-home",
   "deportivo-retro-202425-home": "deportivo-home-202526",
   "fcmetz-retro-202324-away": "fcmetz-away-202526",
   "nycfc-away-202627": "nycfc-away-2026",
@@ -494,7 +488,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "ajax-training-202526": "ajax-training-jacket-202526",
   "ajax-retro-201617-home": "ajax-retro-201415-home",
-  "kashimaantlers-home-202627": "kashimaantlers-retro-2018-home",
   "peru-retro-202021-away": "peru-retro-202022-away",
   "tottenham-retro-201819-home": "tottenham-retro-201920-home",
   "sevilla-retro-202122-home": "sevilla-retro-201920-home",
@@ -528,7 +521,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "roma-retro-2001-home": "roma-retro-200001-home",
   "suiza-retro-202223-away": "suiza-retro-2022-away",
   "costarica-retro-201920-home": "costarica-retro-2019-home",
-  "yokohamafmarinos-away-2026": "yokohamafmarinos-retro-2020-away",
   "sportingcp-retro-200203-home": "sportingcp-retro-200103-home",
   "benfica-away-kids": "benfica-away-202627-kids",
   "udinese-retro-201819-home": "udinese-retro-202425-home",
@@ -671,7 +663,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "marseille-retro-202425-training": "marseille-training-202526",
   "venezia-retro-202223-third": "venezia-retro-202122-third",
   "canada-retro-200406-home": "canada-retro-2019-home",
-  "numancia-retro-200607-home": "numancia-retro-1999-home",
   "marseille-retro-202425-prematch": "marseille-prematch-202526",
   "espana-retro-200204-home": "espana-retro-2004-home",
   // 2026-11-12: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
@@ -964,7 +955,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // 2026-11-04: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "galatasaray-third-202627": "galatasaray-retro-202021-third",
-  "fcingolstadt-retro-202425-home": "fcingolstadt-retro-201516-home",
   "guatemala-retro-201920-away": "guatemala-retro-201718-away",
   "schalke04-home-202627": "schalke04-home-202526",
   "guatemala-home-202526": "guatemala-home-2025",
@@ -1021,7 +1011,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // 2026-10-31: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "kashimaantlers-home-2026": "kashimaantlers-retro-2018-home",
-  "urawareds-home-2026": "urawareds-retro-2008-home",
   "leicester-retro-202324-third": "leicester-retro-202122-third",
   "canada-retro-2023-home": "canada-retro-2022-home",
   // 2026-10-30: agotadas 14+ días y sin clics, retiradas por
@@ -1037,7 +1026,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "lagalaxy-retro-201820-home": "lagalaxy-retro-2018-home",
   "barcelona-retro-202324-home": "barcelona-retro-202223-home",
   "clubamerica-retro-200607-home": "clubamerica-retro-200708-home",
-  "dinamozagreb-retro-202425-home": "dinamozagreb-home-202526",
   "urawareds-away-2026": "urawareds-retro-2023-away",
   "sanjoseearthquakes-retro-201213-home": "sanjoseearthquakes-retro-2015-home",
   "yokohamafmarinos-retro-2023-away": "yokohamafmarinos-retro-2020-away",
@@ -1325,7 +1313,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "sanjoseearthquakes-retro-202223-home": "sanjoseearthquakes-retro-2023-home",
   "watford-retro-201112-away": "watford-retro-201617-away",
   "getafe-retro-2024-away": "getafe-away-202526",
-  "perugia-retro-202223-away": "perugia-retro-202425-away",
   "paraguay-retro-2010-home": "paraguay-retro-2006-home",
   "roma-retro-199192-third": "roma-retro-199920-third",
   "astonvilla-retro-201314-away": "astonvilla-retro-201415-away",
