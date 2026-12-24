@@ -10,6 +10,12 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-24: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
+  // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
+  "dortmund-retro-2024-away": "dortmund-retro-202425-away",
+  "manutd-retro-2022-third": "manutd-retro-202223-third",
+  "rangers-retro-2022-home": "rangers-retro-202223-home",
+  "arsenal-retro-2023-away": "arsenal-retro-202324-away",
   "norwich-retro-201718-away": "norwich-retro-201920-away",
   // fix_adidas_gender.py: la misma camiseta (mismo código adidas) en dos fichas.
   "rma-goalkeeper-third-202526": "realmadrid-retro-202425-goalkeeper",
