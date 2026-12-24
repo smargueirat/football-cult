@@ -19920,6 +19920,7 @@ const productsData = [
       { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fcr-flamengo-away-soccer-jersey-2025-26%3Fvariant%3D42737599283305", title: "CR Flamengo Away Soccer Jersey 2025/26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/CR_Flamengo_25_Away_Jersey_6.webp?v=1765258789" },
       { store: "Pro:Direct Soccer", price: 65.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/adidas-originals-flamengo-2026-away-shirt-white-mens-replica-4005172", title: "adidas Originals Flamengo 2026 Away Shirt", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/4005172_list.jpg?v=1792155963" },
       { store: "eBay ES", price: 53.97, shipping: 17.58, currency: "EUR", url: "https://www.ebay.es/itm/318704187643?_skw=Flamengo+away+soccer+jersey&hash=item4a343ff8fb%3Ag%3AXaEAAeSwpAlqeRER&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "C.R. Camiseta Flamengo Away ll - \"Urubu\" 2025/26 - Para hombre - Nueva", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/XaEAAeSwpAlqeRER/s-l1600.jpg" },
+      { store: "PlanetFoot", price: 79.99, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fmaillot-exterieur-cr-flamengo-homme-2026-blanc-jm5653%3Fvariant%3D54464908034389", title: "Maillot Extérieur CR Flamengo Homme 2026 Blanc", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/maillot-exterieur-cr-flamengo-homme-2026-blanc-rouge-noir-jm5653-1.avif?v=1789995679" },
     ],
   },
 {
@@ -22199,6 +22200,7 @@ const productsData = [
       { store: "FootStoreFR", price: 69.52, shipping: 6.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F372847w-p02-maillot-exterieur-real-valladolid-2026-black-violet-white-sponsor-2", title: "Maillot Extérieur Real Valladolid 2026", inStock: false, sizes: ["S", "L"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-372847w-a02-black-violet-white-1.webp" },
       { store: "PlanetFoot", price: 50.0, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fmaillot-real-valladolid-exterieur-kombat-homme-2025-26-violet%3Fvariant%3D51421281288533", title: "Maillot Real Valladolid Extérieur Kombat Homme 2025/26 Violet", inStock: false, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/maillot-away-real-valladolid-25-26-adulte-kappa-planetfoot3.webp?v=1757773672" },
       { store: "Futbol Emotion", price: 58.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fkappa%2Freal-valladolid-segunda-equipacion-2025-2026-purpura-negro", title: "Camiseta Kappa Real Valladolid Segunda Equipación 2025-2026", inStock: true, sizes: ["S"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/280221/750/camiseta-kappa-real-valladolid-segunda-equipacion-2025-2026-purpura-negro-1.jpg" },
+      { store: "SportIsGoodFR", price: 85.0, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F372847w-s02-maillot-exterieur-real-valladolid-kombat-2026-black-violet-white-sponsor-1", title: "Maillot Extérieur Real Valladolid Kombat 2026", inStock: true, sizes: ["S"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-372847w-s02-black-violet-white-sponsor-1-6b29b3a272c51-1.webp" },
     ],
   },
 {
@@ -30618,6 +30620,8 @@ const productsData = [
       { store: "Pro:Direct Soccer", price: 40.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/new-balance-losc-lille-25-26-ss-home-shirt-print-pattern-misc-mens-replica-1027681", title: "New Balance LOSC Lille 25/26 SS Home Shirt", inStock: false, sizes: ["S", "M", "XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/1027681_main.jpg?v=1787055796" },
       { store: "eBay", price: 63.0, shipping: 8.0, currency: "USD", url: "https://www.ebay.com/itm/267443439439?_skw=LOSC+Lille+home+soccer+jersey&hash=item3e44df074f%3Ag%3AdXsAAeSwTslq2Ae1&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "New Balance 2025-26 Lille Men's Stadium Home Soccer Jersey", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/dXsAAeSwTslq2Ae1/s-l1600.jpg" },
       { store: "eBay ES", price: 98.72, shipping: 28.88, currency: "EUR", url: "https://www.ebay.es/itm/227585970064?_skw=LOSC+Lille+home+soccer+jersey&hash=item34fd2e4f90%3Ag%3A-YMAAeSwwblq4OIK&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva de fútbol local New Balance 2025-26 Lille para hombre ropa de fútbol profesional", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/-YMAAeSwwblq4OIK/s-l1600.jpg" },
+      { store: "FootStoreES", price: 77.88, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=47276581740&a=3013769&m=65912", title: "Camiseta Primera Equipación LOSC 2025/26", inStock: true, sizes: ["L"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fe%2Fnew-balance_mt230454-hme_3.webp&feedId=89032&k=76d18c5fe689cb19cfe3e7e31f546e81b3f13d3b" },
+      { store: "FootStoreFR", price: 77.47, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fmt230454-hme-maillot-domicile-losc-2025-26-rouge-blanc", title: "Maillot Domicile LOSC 2025/26", inStock: true, sizes: ["L"], imageUrl: "https://cdn.blazimg.com/1800/product/n/e/new-balance_mt230454-hme_3.webp" },
     ],
   },
 {
@@ -54212,6 +54216,7 @@ const productsData = [
       { store: "SportIsGoodFR", price: 81.79, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fkb2000-maillot-third-eintracht-francfort-2026-27-halsil", title: "Maillot Third Eintracht Francfort 2026/27", inStock: true, sizes: ["S", "M", "L"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-kb2000-halsil-6a830da028c69-1.webp" },
       { store: "SportIsGoodES", price: 73.29, shipping: 11.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=47011502346&a=3013769&m=65906", title: "Camiseta Tercera Equipación Eintracht Frankfurt 2026/27", inStock: false, sizes: ["L"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-kb2000-halsil-6a830da028c69-1.webp&feedId=119546&k=288c80b5f9fec88a51adc8bd74698987e48376e3" },
       { store: "Unisport", price: 66.95, shipping: 4.99, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/eintracht-francfort-camiseta-tercera-202627/469102/", title: "Eintracht Fráncfort Camiseta Tercera 2026/27", inStock: true, sizes: ["S"] },
+      { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Feintracht-frankfurt-third-away-soccer-jersey-2026-27%3Fvariant%3D68296053162089", title: "Eintracht Frankfurt Third Away Soccer Jersey 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/EintrachtFrankfurtThirdJersey202627.webp?v=1796789356" },
     ],
   },
 {
@@ -93920,6 +93925,19 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay GB", price: 39.0, shipping: 2.95, currency: "GBP", url: "https://www.ebay.co.uk/itm/327260815528?_skw=Sunderland+goalkeeper+soccer+jersey&hash=item4c3243c0a8%3Ag%3Ab5wAAeSwbkxq-xnx&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Sunderland Football Shirt Goalkeeper 2026-27 Hummel Yellow Mens Premier League", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/b5wAAeSwbkxq-xnx/s-l1600.jpg" },
+    ],
+  },
+  {
+    id: "lens-training-202627",
+    teamKey: "lens",
+    season: "2026/27",
+    typeKey: "training",
+    colorHex: "#2B2B2B",
+    colorHexSecondary: "#FFD100",
+    jerseyPattern: "solid",
+    brand: "adidas",
+    offers: [
+      { store: "PlanetFoot", price: 40.99, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fmaillot-entrainement-rc-lens-homme-2026-27-noir%3Fvariant%3D54010393035093", title: "Maillot Entraînement RC Lens Homme 2026/27 Noir", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/maillot-entrainement-rc-lens-homme-carbone-jaune-km1927-1.webp?v=1785167482" },
     ],
   },
 ];
