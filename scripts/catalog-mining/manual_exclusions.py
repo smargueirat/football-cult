@@ -2413,6 +2413,7 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/307293025507",  # 2026-12-23 rejected eBay outlier price (J-League import 225-298 USD / Coventry 97/98 272 EUR / Wrexham 23/24 DE 280 EUR)
     "/itm/137736573333",  # 2026-12-23 rejected eBay outlier price (J-League import 225-298 USD / Coventry 97/98 272 EUR / Wrexham 23/24 DE 280 EUR)
     "/itm/386853664076",  # 2026-12-23 rejected eBay outlier price (J-League import 225-298 USD / Coventry 97/98 272 EUR / Wrexham 23/24 DE 280 EUR)
+    "/itm/377242359780",  # 2026-12-24 eBay rangers-retro-202324-home: es la de entrenamiento celeste 32Red, no la titular
 ]
 
 def is_manually_excluded(*links):

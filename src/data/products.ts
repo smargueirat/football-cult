@@ -28980,7 +28980,6 @@ const productsData = [
     jerseyPattern: "solid",
     brand: "other",
     offers: [
-      { store: "eBay", price: 35.0, shipping: 15.0, currency: "USD", url: "https://www.ebay.com/itm/377242359780?_skw=Rangers+FC+home+soccer+jersey&hash=item57d56597e4%3Ag%3AKoQAAeSwQcRqJZ-J&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Glasgow Rangers FC Home Jersey 2023/24 Castore NWT Size L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/KoQAAeSwQcRqJZ-J/s-l1600.jpg" },
       { store: "eBay GB", price: 16.0, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/128233553928?_skw=Rangers+FC+2023+home+shirt&hash=item1ddb50c008%3Ag%3A3d0AAeSwlvBpuoJU&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Rangers FC Home Shirt Mens Medium 2023 2024 BNWT Castore Unibet Jersey", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/3d0AAeSwlvBpuoJU/s-l1600.jpg" },
     ],
   },
