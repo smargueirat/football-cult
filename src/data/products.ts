@@ -23284,6 +23284,7 @@ const productsData = [
     brand: "puma",
     offers: [
       { store: "eBay", price: 54.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/147545319004?_skw=AC+Milan+home+soccer+jersey&hash=item225a62e65c%3Ag%3AS0sAAeSwo8JqmHYl&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "AC Milan 2023/24 Home Shirt Puma Football Soccer Jersey XL BNWT", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/S0sAAeSwo8JqmHYl/s-l1600.jpg" },
+      { store: "eBay GB", price: 21.5, shipping: 2.72, currency: "GBP", url: "https://www.ebay.co.uk/itm/287481221169?_skw=AC+Milan+2023+home+shirt&hash=item42ef375031%3Ag%3AjqkAAeSwBeNp6hQk&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "AC MILAN 2023/24 HOME SHIRT (SIZE MEDIUM) LOVELY CONDITION ", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/jqkAAeSwBeNp6hQk/s-l1600.jpg" },
     ],
   },
 {
@@ -25686,6 +25687,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 55.0, shipping: 10.5, currency: "USD", url: "https://www.ebay.com/itm/267789562377?_skw=United+States+home+soccer+jersey&hash=item3e59807209%3Ag%3AnAAAAeSwTadqrfZE&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGbvua750CtCflXMntsepCMdMHZ51MovVwfULxcCAdnH%2BT3EbJHnYL4Z0XAixrjYHTMUgKpGXWiVeEDoVHHTdSg4%2BxRqK5ZY4kxP%2FyJMtbeVtw2tL6QGEwSPFXEwjVugRcAYYV4EGHEw31Xb7Vx161PXvvxalWoc9UiWnLPtFomX4TK0VWdoLB0%2B%2F3FV2lW8bpq5aYdNKLz65YmDpt22h6UB5PP4l27%2FQKLD87ruWsADvLsnrnuYMZOnYsloiHR1SlAxJ1IuGT2vd3kalFib89w5YFzl%2BcYcxyl98x4ISiS5I3o6cPrsMdGrStQdjQuGzvQ%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike USA 2022/23 Home Soccer Jersey Size XS White", inStock: true, sizes: ["XS"], imageUrl: "https://i.ebayimg.com/images/g/nAAAAeSwTadqrfZE/s-l1600.jpg" },
       { store: "eBay", price: 75.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/336677473753?_skw=United+States+home+soccer+jersey&hash=item4e638a8dd9%3Ag%3AL8cAAeSw9f1qH4d3&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "2022 Men’s Nike United States Yunus Musah Home Soccer Jersey Large L USMNT USA", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/L8cAAeSw9f1qH4d3/s-l1600.jpg" },
+      { store: "eBay GB", price: 103.5, shipping: 21.44, currency: "GBP", url: "https://www.ebay.co.uk/itm/127887387862?_skw=United+States+2022+home+shirt&hash=item1dc6aeacd6%3Ag%3AEzMAAeSwZLVqFmUf&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Vapor Match USA 22/23 Home Soccer Jersey  Men's Medium Retail $170", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/EzMAAeSwZLVqFmUf/s-l1600.jpg" },
     ],
   },
 {
@@ -29037,6 +29039,7 @@ const productsData = [
     brand: "other",
     offers: [
       { store: "eBay", price: 35.0, shipping: 15.0, currency: "USD", url: "https://www.ebay.com/itm/377242359780?_skw=Rangers+FC+home+soccer+jersey&hash=item57d56597e4%3Ag%3AKoQAAeSwQcRqJZ-J&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Glasgow Rangers FC Home Jersey 2023/24 Castore NWT Size L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/KoQAAeSwQcRqJZ-J/s-l1600.jpg" },
+      { store: "eBay GB", price: 16.0, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/128233553928?_skw=Rangers+FC+2023+home+shirt&hash=item1ddb50c008%3Ag%3A3d0AAeSwlvBpuoJU&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Rangers FC Home Shirt Mens Medium 2023 2024 BNWT Castore Unibet Jersey", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/3d0AAeSwlvBpuoJU/s-l1600.jpg" },
     ],
   },
 {
@@ -94375,6 +94378,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay FR", price: 201.14, shipping: 14.94, currency: "EUR", url: "https://www.ebay.fr/itm/960289397641?_skw=Millwall+maillot+ext%C3%A9rieur&hash=itemdf95b55b89%3Ag%3Ak2kAAOSwaMNjffgj&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "MAILLOT DE FOOTBALL EXTÉRIEUR MILLWALL ENGLAND 1994 1995 TAILLE XL ADULTE", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/k2kAAOSwaMNjffgj/s-l1600.jpg" },
+      { store: "eBay GB", price: 99.5, shipping: 3.38, currency: "GBP", url: "https://www.ebay.co.uk/itm/407336975011?_skw=Millwall+1994+away+shirt&hash=item5ed72cfaa3%3Ag%3AEzUAAeSwTyZq6hdh&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Official Vintage Millwall FC 1994-95 Away Shirt L- Captain Morgan Sponsor Asics", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/EzUAAeSwTyZq6hdh/s-l1600.jpg" },
     ],
   },
 {
@@ -94447,6 +94451,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay DE", price: 70.92, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/307326254159?_skw=FC+St.+Pauli+Ausw%C3%A4rtstrikot&hash=item478e127c4f%3Ag%3Ad-MAAeSwtrVrGULj&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA FC St. Pauli Auswärtstrikot 24/25 Fußballtrikot Trikot Away Herren", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/d-MAAeSwtrVrGULj/s-l1600.jpg" },
+      { store: "eBay GB", price: 27.0, shipping: 2.7, currency: "GBP", url: "https://www.ebay.co.uk/itm/820472472898?_skw=FC+St.+Pauli+2024+away+shirt&hash=itembf07f86542%3Ag%3Acw0AAeSwgBlpg0H9&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "St Pauli Away Shirt Jersey 2024/25 Puma BNWT Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/cw0AAeSwgBlpg0H9/s-l1600.jpg" },
     ],
   },
 ];

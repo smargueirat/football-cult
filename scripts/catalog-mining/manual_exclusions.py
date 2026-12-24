@@ -12,6 +12,11 @@ change between mining runs.
 """
 
 MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
+    "/itm/880194815774",  # 2026-12-24 mujer (Ladies) en italia-retro-202324-away (ebay_gb_retro)
+    "/itm/396680207673",  # 2026-12-24 manga larga en rangers-retro-202223-away (ebay_gb_retro)
+    "/itm/147215564341",  # 2026-12-24 manga larga en rangers-retro-202223-home (ebay_gb_retro)
+    "/itm/407350526342",  # 2026-12-24 reedicion (Reissue) en alemania-retro-2014-away (ebay_gb_retro)
+    "/itm/335991903173",  # 2026-12-24 manga larga en norwich-retro-201718-away (ebay_gb_retro)
     "/itm/407134814183",  # 2026-12-23 no es la camiseta del equipo (Bad Bunny Collaboration) en japon-retro-1998-away
     "/itm/235030169784",  # 2026-12-23 no es la camiseta del equipo (Bar Mat Runner) en newcastle-retro-199597-home
     "itm/286223859552",  # 2026-12-18 otra marca/prenda en italia-away-kids
