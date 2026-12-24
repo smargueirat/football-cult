@@ -12,6 +12,10 @@ change between mining runs.
 """
 
 MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
+    "/itm/405693913966",  # 2026-12-24 sin sponsor (vendedor MN..., Norwich/ADO 17/18)
+    "/itm/405696436503",  # 2026-12-24 sin sponsor (vendedor MN..., Norwich/ADO 17/18)
+    "/itm/407412129287",  # 2026-12-24 sin sponsor (vendedor MN..., Norwich/ADO 17/18)
+    "/itm/366878218267",  # 2026-12-24 sin sponsor (vendedor MN..., Norwich/ADO 17/18)
     "/itm/880194815774",  # 2026-12-24 mujer (Ladies) en italia-retro-202324-away (ebay_gb_retro)
     "/itm/396680207673",  # 2026-12-24 manga larga en rangers-retro-202223-away (ebay_gb_retro)
     "/itm/147215564341",  # 2026-12-24 manga larga en rangers-retro-202223-home (ebay_gb_retro)

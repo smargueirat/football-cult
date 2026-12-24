@@ -10,6 +10,7 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  "norwich-retro-201718-away": "norwich-retro-201920-away",
   // fix_adidas_gender.py: la misma camiseta (mismo código adidas) en dos fichas.
   "rma-goalkeeper-third-202526": "realmadrid-retro-202425-goalkeeper",
   "realmadrid-training-warmup-202526": "realmadrid-prematch-202526",

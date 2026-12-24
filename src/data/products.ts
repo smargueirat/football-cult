@@ -84615,7 +84615,7 @@ const productsData = [
     offers: [
       { store: "eBay GB", price: 26.7, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/128199963049?_skw=Norwich+City+2017+home+shirt&hash=item1dd95031a9%3Ag%3AA%7EUAAeSwWZtqVKaZ&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Norwich City F.C. home shirt from the 2017-2018 size XXL Brand new With Tags", inStock: true, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/A~UAAeSwWZtqVKaZ/s-l1600.jpg" },
       { store: "eBay ES", price: 28.29, shipping: 14.98, currency: "EUR", url: "https://www.ebay.es/itm/960192955644?_skw=Norwich+City+home+soccer+jersey&hash=itemdf8ff5c4fc%3Ag%3AC3EAAOSwyNtlcGrD&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FUTBOL LOCAL NORWICH CITY 2017/2018 ERREA TALLA M ADULTO", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/C3EAAOSwyNtlcGrD/s-l1600.jpg" },
-      { store: "eBay FR", price: 81.47, shipping: 16.9, currency: "EUR", url: "https://www.ebay.fr/itm/366878218267?_skw=Norwich+City+maillot+domicile&hash=item556ba5581b%3Ag%3A%7EqkAAOSwnpln4-S3&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKKtbL1eo8Prj%2FmQ1zznoOTVsdKqCBMwA6EDJmJTqsO8rUodQ7DDiuGBIzNGRYsekT0mvSSWJcSsVBRkd5vjbpOqmX1DlUanuHMCtHh1vgpao5XqXcdgT55Bu%2BgGCapm7Bwmsgt1dExl0sJf2SzsNdqvDv%2Bx%2B4ACtoQvLLMGNcTrTHAsGx3Aoeu7p7POEWSuPnPyyLxVQLyHd0X%2BcfSpPOLH5klaYpoyaHy2FIbZA9geb1CUQq5VV4k8ECZTSOLt7rcBlb5Kvob9IxGJbUTPlZTNuBaE2P5R4YXQo253R0FukOQcb0YH1hWSsnS7TkJGLk%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "MN179 ERREA NORWICH CITY FC Maillot De Match Domicile Homme 2017/18", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/~qkAAOSwnpln4-S3/s-l1600.jpg" },
+      { store: "eBay FR", price: 48.88, shipping: 16.9, currency: "EUR", url: "https://www.ebay.fr/itm/407358864510?_skw=Norwich+City+maillot+domicile&hash=item5ed87afc7e%3Ag%3A%7EqkAAOSwnpln4-S3&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "MN179 ERREA NORWICH CITY FC Maillot De Match Domicile Homme 2017/18", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/~qkAAOSwnpln4-S3/s-l1600.jpg" },
     ],
   },
 {
@@ -94165,30 +94165,6 @@ const productsData = [
     ],
   },
 {
-    id: "adodenhaag-retro-201718-away",
-    teamKey: "adodenhaag",
-    season: "2017/18",
-    typeKey: "retro",
-    colorHex: "#FFF200",
-    colorHexSecondary: "#00843D",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay ES", price: 69.9, shipping: 16.9, currency: "EUR", url: "https://www.ebay.es/itm/405696436503?_skw=ADO+Den+Haag+away+soccer+jersey&hash=item5e75645917%3Ag%3AHisAAOSwX3Rn4-rI&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLKZrE%2Bvw%2BRWdMCyYYnoayP5IndAr3iMJVKH6h2cvF17n48r7dXR6jKAYYTPOHSW33tcz9eyyElgAuSHhrXOUiQBF%2FErPNiHPOMjmDjEjONE5NyIRp0hWA2oiNEp6QqJwHllS%2Ba44FkBTyqouHd%2F2hKjw5O5TAzfA9puTICRJZXz1erjvKwHoAqSRaKC%2Bo8jMUhyVinKIqPJbGc9%2BUia5oewMVGHPWAS0orVQtdbv6upLHOu5CAj8f1MI%2Bd5vowex7gBqO6dt8ScPirDhvcszZkn2LaVmo54XTHeLa8Zv%2B7dyBoGz6L8p1KzO0UUTRs7A4%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "MN184 ERREA ADO DEN HAAG 2' CAMISETA CARRERA FUERA DE CASA 2017/2018 HEREDIVISIE", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/HisAAOSwX3Rn4-rI/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "adodenhaag-retro-201718-home",
-    teamKey: "adodenhaag",
-    season: "2017/18",
-    typeKey: "retro",
-    colorHex: "#FFF200",
-    colorHexSecondary: "#00843D",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay ES", price: 69.9, shipping: 16.9, currency: "EUR", url: "https://www.ebay.es/itm/405693913966?_skw=ADO+Den+Haag+home+soccer+jersey&hash=item5e753ddb6e%3Ag%3Ap6IAAOSwGdpn4tYO&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiLVyfDWKXIyZgtwlru5EQXwKk366yBe8rBzs9HghT7DOvyKlY%2FX1C7d8wFG35tSOcF%2FYpNNx29LAHx1MxxIuvWrpcJ1g0RzOQ%2B9Ib9IPs5IKDsJrTrhBIdDZOjCyXyX%2F8N%2FSJBerEXbYXYtwYd4fCXnB1sKdwFojIMfHVffxWeCa%2B6EHkS3o1wGvrVJ79AlpVlrac6Q6C%2FoOQtSPFOEZFDqxapk89YI9vTaMTeeOSQ07vekkNFZCVtQV5Olitz9I2NgqI5084OTpoSZ3LiSXuP%2FRio3TgMiTFN8VrpKb1dlpmAb29RwK69TcdXSZ98h4tA%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "MN172 ERREA ADO DEN HAAG 1' CAMISETA CARRERA HOME 2017/2018 HEREDIVISIE.", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/p6IAAOSwGdpn4tYO/s-l1600.jpg" },
-    ],
-  },
-{
     id: "asse-retro-200304-home",
     teamKey: "asse",
     season: "2003/04",
@@ -94382,18 +94358,6 @@ const productsData = [
     ],
   },
 {
-    id: "norwich-retro-201718-away",
-    teamKey: "norwich",
-    season: "2017/18",
-    typeKey: "retro",
-    colorHex: "#FFF200",
-    colorHexSecondary: "#00A650",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay FR", price: 81.47, shipping: 16.9, currency: "EUR", url: "https://www.ebay.fr/itm/407412129287?_skw=Norwich+City+maillot+ext%C3%A9rieur&hash=item5edba7be07%3Ag%3AJXwAAOSwC7Zn4-bF&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiJ17JcOiHexXPSjPIn%2Fbj5AYHZORZ%2B62TYMBWsq38veGSEbwXWggLWQfoHFJhVpmavaIpsYSpTzTSvah5R7xoHNbaerevORnczLWX%2BDstOqvUsIiFHXwg7jp2%2BlnnbJfW6fjvAGLE8iO9hcj%2FostBY0%2F4HKXI8BVLceFxp%2FcJxzLFTf78bC8yt1Nl5vWgpL6mjI3HqcWfY000udZ6XX2YLVhtGSEn85P7Iozb2--RF6GEoqtN%2FQzi1sDTePHEavLUAXG1Mxmyk9OMCzdC%2FZCtSGY3VsVkO1RWEaOdPAalArX6B38k4Zq2Y3aeOebGh6DGo%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "MN181 ERREA NORWICH CITY FC Maillot De Match Extérieur Homme 2017/18", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/JXwAAOSwC7Zn4-bF/s-l1600.jpg" },
-    ],
-  },
-{
     id: "norwich-retro-201819-third",
     teamKey: "norwich",
     season: "2018/19",
@@ -94452,6 +94416,34 @@ const productsData = [
     offers: [
       { store: "eBay DE", price: 70.92, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/307326254159?_skw=FC+St.+Pauli+Ausw%C3%A4rtstrikot&hash=item478e127c4f%3Ag%3Ad-MAAeSwtrVrGULj&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA FC St. Pauli Auswärtstrikot 24/25 Fußballtrikot Trikot Away Herren", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/d-MAAeSwtrVrGULj/s-l1600.jpg" },
       { store: "eBay GB", price: 27.0, shipping: 2.7, currency: "GBP", url: "https://www.ebay.co.uk/itm/820472472898?_skw=FC+St.+Pauli+2024+away+shirt&hash=itembf07f86542%3Ag%3Acw0AAeSwgBlpg0H9&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "St Pauli Away Shirt Jersey 2024/25 Puma BNWT Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/cw0AAeSwgBlpg0H9/s-l1600.jpg" },
+    ],
+  },
+{
+    id: "partizanbelgrade-away-202627",
+    teamKey: "partizanbelgrade",
+    season: "2026/27",
+    typeKey: "away",
+    colorHex: "#000000",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    brand: "kappa",
+    offers: [
+      { store: "FootStoreES", price: 80.09, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=47276590563&a=3013769&m=65912", title: "Camiseta FK Partizan Belgrado Kombat 2027 Extérieur", inStock: true, sizes: ["S", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fk%2Fa%2Fkappa-382k5bw-s01-blue-sapphire-red-dk-sponsor-6b29b36e87c1e-1.webp&feedId=89032&k=d3a4b2781153e42b8040cbc2e5cca88d3a5ef732" },
+      { store: "FootStoreFR", price: 79.59, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F382k5bw-s01-maillot-fk-partizan-belgrade-kombat-2027-exterieur-blue-sapphire-red-dk-sponsor", title: "Maillot FK Partizan Belgrade Kombat 2027 Extérieur", inStock: true, sizes: ["S", "XL", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-382k5bw-s01-blue-sapphire-red-dk-sponsor-6b29b36e87c1e-1.webp" },
+      { store: "SportIsGoodFR", price: 80.8, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F382k5bw-s01-maillot-fk-partizan-belgrade-kombat-2027-exterieur-blue-sapphire-red-dk-sponsor", title: "Maillot FK Partizan Belgrade Kombat 2027 Extérieur", inStock: true, sizes: ["S", "XL", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-382k5bw-s01-blue-sapphire-red-dk-sponsor-6b29b36e87c1e-1.webp" },
+    ],
+  },
+{
+    id: "partizanbelgrade-home-202627",
+    teamKey: "partizanbelgrade",
+    season: "2026/27",
+    typeKey: "home",
+    colorHex: "#000000",
+    colorHexSecondary: "#FFFFFF",
+    jerseyPattern: "solid",
+    brand: "kappa",
+    offers: [
+      { store: "FootStoreES", price: 80.09, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=47276590559&a=3013769&m=65912", title: "Camiseta FK Partizan Belgrado Kombat 2027 Domicile", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fk%2Fa%2Fkappa-382k59w-s08-black-white-yellow-gold-rich-sponsor-6b29b36c72845-1.webp&feedId=89032&k=f76f73f27b7c1aa61331c32ae3b62d2421fbd858" },
     ],
   },
 ];
