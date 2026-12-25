@@ -2414,6 +2414,100 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/137736573333",  # 2026-12-23 rejected eBay outlier price (J-League import 225-298 USD / Coventry 97/98 272 EUR / Wrexham 23/24 DE 280 EUR)
     "/itm/386853664076",  # 2026-12-23 rejected eBay outlier price (J-League import 225-298 USD / Coventry 97/98 272 EUR / Wrexham 23/24 DE 280 EUR)
     "/itm/377242359780",  # 2026-12-24 eBay rangers-retro-202324-home: es la de entrenamiento celeste 32Red, no la titular
+    "/itm/158308280260",  # 2026-12-25 rejected eBay ES kashimaantlers|home: Camiseta deportiva local Nike de Kashima Antlers 2
+    "/itm/158336138809",  # 2026-12-25 rejected eBay ES yokohamafmarinos|home: Camiseta local Yokohama F. Marinos 2026 Adidas J.L
+    "/itm/267787249724",  # 2026-12-25 rejected eBay ES palermo|home|1993/94: JERSEY Palermo Retro 93-94 Home Hombre
+    "/itm/157260303071",  # 2026-12-25 rejected eBay ES palermo|third|2023/24: Camiseta de fútbol para hombre blanca 2023-2024 Pa
+    "/itm/296770846715",  # 2026-12-25 rejected eBay ES bari|home|2024/25: SSC Bari Errea Home 2024-25 Camiseta M #19 Fallett
+    "/itm/365229847790",  # 2026-12-25 rejected eBay ES bari|away|2011/12: Camiseta Camiseta Rara Camiseta Camiseta As Bari 2
+    "/itm/275190999778",  # 2026-12-25 rejected eBay ES numancia|away|2017/18: 2560/165 ERREA C.D.NUMANCIA DE SORIA CAMISETA CARR
+    "/itm/364478967024",  # 2026-12-25 rejected eBay ES numancia|third|2018/19: 4800/523 ERREA NUMANCIA DE SORIA CD TERCERA CAMISE
+    "/itm/205585267084",  # 2026-12-25 rejected eBay ES palermo|home|2024/25: Camiseta deportiva de fútbol local Puma Palermo au
+    "/itm/327479770778",  # 2026-12-25 rejected eBay ES perugia|home|2019/20: Perugia Jersey 2019/2020 Home NEW Football Soccer 
+    "/itm/318820162757",  # 2026-12-25 rejected eBay ES perugia|home|1998/99: Maglia Nakata Perugia 1998-1999 Home Taglia L
+    "/itm/900193995657",  # 2026-12-25 rejected eBay ES dinamozagreb|third|2024/25: Dinamo Zagreb 24/25 Castore Third Soccer Jersey Sh
+    "/itm/388065085682",  # 2026-12-25 rejected eBay ES numancia|away|2024/25: Numancia CD Errea visitante camiseta de fútbol 202
+    "/itm/157952822647",  # 2026-12-25 rejected eBay ES alhilal|home|2024/25: Camiseta Al Hilal Home 2024/25 Puma Neymar Jr 10 A
+    "/itm/157241472105",  # 2026-12-25 rejected eBay ES alhilal|away|2023/24: Camiseta de fútbol para hombre visitante blanca 20
+    "/itm/167714091945",  # 2026-12-25 rejected eBay ES alhilal|third|2023/24: Camiseta de fútbol para hombre Third negra 2023-20
+    "/itm/175137536696",  # 2026-12-25 rejected eBay US cuba|third|2013/15: CUBA 2013/15 THIRD KIT (3XL,2XL,XL,L,M) BLUE S/SLV
+    "/itm/156040575523",  # 2026-12-25 rejected eBay US cambodia|home|2024/25: Cambodia National Football Team Home Jersey 2024/2
+    "/itm/840223408949",  # 2026-12-25 rejected eBay US keralablasters|home|2023/24: 2023-24 Kerala Blasters Player Edition Home Shirt 
+    "/itm/900072299321",  # 2026-12-25 rejected eBay US brescia|home|2000/01: Brescia Calcio 00/01 Home #10 BAGGIO Jersey | BNWO
+    "/itm/900072306988",  # 2026-12-25 rejected eBay US brescia|home|2001/02: Brescia Calcio 01/02 Home #10 BAGGIO Jersey | BNWO
+    "/itm/900072300289",  # 2026-12-25 rejected eBay US brescia|away|2000/01: Brescia Calcio 00/01 Away #5 PIRLO Jersey | BNWOT 
+    "/itm/900072313858",  # 2026-12-25 rejected eBay US brescia|away|2001/02: Brescia Calcio 01/02 Away #10 BAGGIO Jersey | BNWO
+    "/itm/801060644807",  # 2026-12-25 rejected eBay US brescia|home|2003/04: BRESCIA Home/Away Jersey 2003/2004 #10 ROBY BAGGIO
+    "/itm/157318502407",  # 2026-12-25 rejected eBay US brescia|home|2024/25: Brescia Home Shirt 2024/25 Kappa Serie B Original 
+    "/itm/960086192468",  # 2026-12-25 rejected eBay IT jefunited|home: Maglia Home Jef United Chiba 2026-27 Hummel J.Leag
+    "/itm/168844831414",  # 2026-12-25 rejected eBay IT kawasakifrontale|home: JERSEY Kawasaki Frontale Mens Home 26-27
+    "/itm/801020215120",  # 2026-12-25 rejected eBay IT kawasakifrontale|away: MAGLIA KAWASAKI FRONTALE AWAY UOMO 26-27
+    "/itm/960082042983",  # 2026-12-25 rejected eBay IT omiyaardija|home: Maglia Home Red Bull Omiya Ardija 2026-2027 Nuova 
+    "/itm/366798483880",  # 2026-12-25 rejected eBay IT cerezoosaka|home: JERSEY Cerezo Osaka Home Mens 26-27
+    "/itm/801020213408",  # 2026-12-25 rejected eBay IT cerezoosaka|away: MAGLIA Cerezo Osaka Away Uomo 26-27
+    "/itm/960046912092",  # 2026-12-25 rejected eBay IT shimizuspulse|home: Shimizu S-Pulse 2026-2027 Home Jersey Puma J-Leagu
+    "/itm/900033991458",  # 2026-12-25 rejected eBay IT clubtijuana|home: Maglia calcio LIGA MX Club Tijuana personalizzata 
+    "/itm/366777298066",  # 2026-12-25 rejected eBay IT doradossinaloa|away: Keuka Dorados de Sinaloa 2026 Away Jersey White Bl
+    "/itm/366775446538",  # 2026-12-25 rejected eBay IT doradossinaloa|third|2022: Charly Dorados de Sinaloa 2022 Third Jersey Cream 
+    "/itm/389411686216",  # 2026-12-25 rejected eBay IT tampicomadero|home|2020/21: Maglia calcio uomo Charly Tampico Madero Home 20/2
+    "/itm/366805616107",  # 2026-12-25 rejected eBay IT tampicomadero|home|2023: Keuka Tampico Madero Jaibas Bravas 2023 Home Jerse
+    "/itm/366855291829",  # 2026-12-25 rejected eBay IT tampicomadero|away|2023: Maglia calcio away Keuka Tampico Madero 2023 bianc
+    "/itm/800958570303",  # 2026-12-25 rejected eBay IT kawasakifrontale|home|2023: Kit Maglia Maglia Home Ufficiale Kawasaki Frontale
+    "/itm/147736450649",  # 2026-12-25 rejected eBay IT clubtijuana|away|2019/20: CHARLY CLUB TIJUANA XOLOS 2019-2020 AWAY JERSEY
+    "/itm/389021909499",  # 2026-12-25 rejected eBay IT leonesnegros|home|2019/20: Maglia calcio LEONES NEGROS UDG Umbro Home 2019-20
+    "/itm/940127408939",  # 2026-12-25 rejected eBay IT forwardmadison|home|2024: Maglia calcio Forward Madison FC Hummel 2024 Home 
+    "/itm/168914471212",  # 2026-12-25 rejected eBay FR reading|home|2003/04: Maillot de foot domicile Reading 2003/2004 taille 
+    "/itm/940176969881",  # 2026-12-25 rejected eBay FR reading|third|2024/25: 10864 Macron Reading FC Maillot Course Third 24/25
+    "/itm/407446820139",  # 2026-12-25 rejected eBay FR adodenhaag|home|2017/18: MN172 ERREA ADO DEN HAAG 1' MAILLOT DE MATCH DOMIC
+    "/itm/940176970845",  # 2026-12-25 rejected eBay FR adodenhaag|away|2017/18: MN184 Erreà ADO Den Haag Maillot Extérieur 2017/20
+    "/itm/407434478182",  # 2026-12-25 rejected eBay FR reading|away|2024/25: 10855 MACRON READING FC Maillot De Match Extérieur
+    "/itm/168914459271",  # 2026-12-25 rejected eBay FR swansea|away|2015/16: MAILLOT DE FOOTBALL EXTÉRIEUR SWANSEA CITY 2015 20
+    "/itm/168914484278",  # 2026-12-25 rejected eBay FR swansea|away|2011/12: Maillot de football extérieur Swansea City 2011/20
+    "/itm/168914448698",  # 2026-12-25 rejected eBay FR huddersfield|home|2001/02: MAILLOT DE FOOTBALL DOMICILE HUDDERSFIELD TOWN 200
+    "/itm/366856160451",  # 2026-12-25 rejected eBay FR mkdons|home|2017/18: MN187 ERREA MK DONS Première Maillot Homme Match D
+    "/itm/960287515714",  # 2026-12-25 rejected eBay FR hibernian|away|2003/04: Maillot De Foot Extérieur Hibernian 2003-2004 Purp
+    "/itm/307345196650",  # 2026-12-25 rejected eBay DE nurnberg|goalkeeper: Adidas 1. FC Nürnberg Torwart Trikot 25/26 M / NEU
+    "/itm/900158824975",  # 2026-12-25 rejected eBay DE watford|home: Brand New With Tags 25/26 Watford FC Adults Home S
+    "/itm/117570729629",  # 2026-12-25 rejected eBay DE schalke04|home: Adidas FC Schalke 04 Heim-Trikot Kinder (Größe 140
+    "/itm/168654832725",  # 2026-12-25 rejected eBay DE hannover96|third|2018/19: Hannover 96 Jako Ausweich Trikot 2018/19 "Heinz vo
+    "/itm/168654832728",  # 2026-12-25 rejected eBay DE vflbochum|home|2010/11: VfL Bochum Original Langarm Heim Trikot 2010/11 "o
+    "/itm/158245384980",  # 2026-12-25 rejected eBay DE vflbochum|third|2015/16: VfL Bochum Nike Ausweich Trikot 2015/16 "BOOSTER" 
+    "/itm/158245385569",  # 2026-12-25 rejected eBay DE nurnberg|home|2011/12: 1.FC Nürnberg Adidas Heim Trikot 2011/12 "AREVA" +
+    "/itm/168654832335",  # 2026-12-25 rejected eBay DE nurnberg|away|2010/11: 1.FC Nürnberg Adidas Auswärts Trikot 2010/11 "AREV
+    "/itm/168617668885",  # 2026-12-25 rejected eBay DE schalke04|home|2017/18: FC Schalke 04 Adidas Heim Trikot 2017/18 "GAZPROM"
+    "/itm/168617668975",  # 2026-12-25 rejected eBay DE schalke04|home|2015/16: FC Schalke 04 Adidas Heim Trikot 2015/16 "GAZPROM"
+    "/itm/158245395670",  # 2026-12-25 rejected eBay DE schalke04|away|2007/08: FC Schalke 04 Adidas Auswärts Trikot 2007/08 "GAZP
+    "/itm/158194055914",  # 2026-12-25 rejected eBay DE schalke04|away|2015/16: FC Schalke 04 Adidas Auswärts Trikot 2015/16 "GAZP
+    "/itm/168904315975",  # 2026-12-25 rejected eBay DE leicester|home|2021/22: LEICESTER CITY 2021/22 Home Shirt BNWT #3 FOFANA L
+    "/itm/327333160206",  # 2026-12-25 rejected eBay DE watford|home|2005/06: Watford Home 2005/06 Play Off Final Football Shirt
+    "/itm/900172802582",  # 2026-12-25 rejected eBay DE southampton|home|1992: 🎄RARE NEW Southampton DEADSTOCK 1992 League Cup Fi
+    "/itm/406861929664",  # 2026-12-25 rejected eBay DE southampton|home|2003/04: Southampton FC 2003/2004 Home UEFA Cup Shirt Playe
+    "/itm/128144834998",  # 2026-12-25 rejected eBay DE norwich|home|2023/24: Norwich City 2023/24 Home Shirt ROWE 27 Joma Fußba
+    "/itm/206393179246",  # 2026-12-25 rejected eBay DE norwich|home|2024: Joma Norwich City 2024 Home Jersey Men's Football 
+    "/itm/407440690877",  # 2026-12-25 rejected eBay DE norwich|away|2017/18: MN178 ERREA NORWICH CITY FC 2017/18 Auswärts Triko
+    "/itm/287474134136",  # 2026-12-25 rejected eBay DE schalke04|home|2020/21: FC Schalke 04 Trikot 2020/2021 Heim Suat Serdar Um
+    "/itm/158194029959",  # 2026-12-25 rejected eBay DE schalke04|home|2016/17: FC Schalke 04 Adidas Heim Trikot 2016/17 "GAZPROM"
+    "/itm/158245391116",  # 2026-12-25 rejected eBay DE schalke04|home|2012/13: FC Schalke 04 Adidas Heim Trikot 2012/13 "GAZPROM"
+    "/itm/158245383377",  # 2026-12-25 rejected eBay DE schalke04|away|2018/19: FC Schalke 04 umbro Auswärts Trikot 2018/19 "GAZPR
+    "/itm/296459714091",  # 2026-12-25 rejected eBay DE schalke04|away|2019/20: Fc Schalke Trikot Größe 40 Auswärts 2019/2020
+    "/itm/158194055938",  # 2026-12-25 rejected eBay DE schalke04|third|2018/19: FC Schalke 04 umbro Ausweich Trikot 2018/19 "GAZPR
+    "/itm/168617657007",  # 2026-12-25 rejected eBay DE schalke04|third|2022/23: FC Schalke 04 Adidas Ausweich Trikot 2022/23 "Mein
+    "/itm/168617663453",  # 2026-12-25 rejected eBay DE schalke04|third|2013/14: FC Schalke 04 Adidas Ausweich Trikot 2013/14 "Gazp
+    "/itm/860249121245",  # 2026-12-25 rejected eBay DE leicester|away|2024/25: Adidas Leicester City Away Shirt 24/25 XXL Schwarz
+    "/itm/206743430359",  # 2026-12-25 rejected eBay DE watford|home|1986/87: Watford FC Heim Fußball Trikot 1986-87 Retro Le Co
+    "/itm/186668530541",  # 2026-12-25 rejected eBay DE watford|home|2023/24: Watford Fußballtrikot Größe 13-14 Jahre Fußball Tr
+    "/itm/188879418741",  # 2026-12-25 rejected eBay DE watford|home|2019/20: Watford Football Shirt Home 2019/20 Mens Size XL *
+    "/itm/840159479085",  # 2026-12-25 rejected eBay DE watford|away|2023/24: Watford FC Fußball Trikot Away weiß Gr:M ohne Spon
+    "/itm/377717048166",  # 2026-12-25 rejected eBay DE southampton|home|2019/20: Southampton FC 2019/20 Heim Fußball Trikot Under A
+    "/itm/147339045850",  # 2026-12-25 rejected eBay DE southampton|home|2021/22: Southampton 21/22 Home Jersey medium mens long sle
+    "/itm/267658060596",  # 2026-12-25 rejected eBay DE southampton|home|2016/17: Under Armour Medium Mens 2016/17 Southampton Home 
+    "/itm/168924451988",  # 2026-12-25 rejected eBay DE southampton|away|2017/18: SOUTHAMPTON 2017/18 Away Shirt #17 VIRGIL Medium A
+    "/itm/940157900754",  # 2026-12-25 rejected eBay DE norwich|away|2018/19: B218 ERREA NORWICH CITY FC Auswärts Trikot 2018/20
+    "/itm/327319548244",  # 2026-12-25 rejected eBay GB mancity|goalkeeper: Manchester City Football Shirt Goalkeeper 2025-26 
+    "/itm/327503733761",  # 2026-12-25 rejected eBay GB nottinghamforest|home: Nottingham Forest Home 2026/27 Long Sleeve Footbal
+    "/itm/327503734742",  # 2026-12-25 rejected eBay GB nottinghamforest|away: Nottingham Forest Away 2026/27 Long Sleeve Footbal
+    "/itm/940183096751",  # 2026-12-25 rejected eBay ES palermo|away: sin patrocinador
+    "/itm/366882769379",  # 2026-12-25 rejected eBay GB cheltenhamtown-retro-202223-home: misma foto que el anuncio eBay FR
 ]
 
 def is_manually_excluded(*links):

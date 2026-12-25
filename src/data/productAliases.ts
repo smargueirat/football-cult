@@ -36,7 +36,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "paisesbajos-retro-197475-home": "paisesbajos-retro-1988-home",
   "atleticonacional-retro-2024-third": "atleticonacional-third-202627",
   "napoli-retro-201011-home": "napoli-retro-201819-home",
-  "kaizerchiefs-retro-2021-home": "kaizerchiefs-retro-2018-home",
   "parmacalcio-retro-201415-home": "parmacalcio-retro-201213-home",
   "mkdons-retro-201718-third": "mkdons-retro-2024-third",
   "sunderland-retro-201415-home": "sunderland-retro-201213-home",
@@ -89,7 +88,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "parmacalcio-retro-1913-home": "parmacalcio-retro-1991-home",
   "shakhtar-home-202526": "shakhtar-retro-202122-home",
   "valencia-home-kids": "valencia-home-202627-kids",
-  "burnley-home-202526": "burnley-retro-202324-home",
   "augsburg-home-202627": "augsburg-retro-202425-home",
   "parmacalcio-retro-201920-third": "parmacalcio-retro-202223-third",
   // 2026-12-22: agotadas 14+ días y sin clics, retiradas por
@@ -186,7 +184,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "argentina-retro-202425-away": "argentina-away-women",
   "sanlorenzo-home-2026": "sanlorenzo-retro-2008-home",
   "sportingkc-retro-201718-home": "sportingkc-retro-201516-home",
-  "nurnberg-home-202526": "nurnberg-retro-202122-home",
   "huddersfield-home-202526": "huddersfield-retro-202425-home",
   // 2026-12-16: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
@@ -468,7 +465,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // 2026-11-26: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "lazio-retro-199900-away": "lazio-retro-199899-away",
-  "sportingkc-away-202627": "sportingkc-retro-202425-away",
   "manutd-retro-202324-home": "manutd-retro-202122-home",
   "china-retro-201617-away": "china-retro-202223-away",
   "fulham-retro-201516-home": "fulham-retro-201314-home",
@@ -647,7 +643,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "orlandocity-retro-201819-away": "orlandocity-retro-202324-away",
   "everton-retro-2008-home": "everton-retro-200910-home",
   "gremio-retro-202425-home": "gremio-retro-202324-home",
-  "myanmar-retro-201819-home": "myanmar-retro-2019-home",
   "charlton-retro-202122-home": "charlton-retro-202223-home",
   "sandiegofc-retro-202425-home": "sandiegofc-home-202526",
   "suecia-retro-202021-away": "suecia-retro-2019-away",
@@ -1311,7 +1306,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "liverpool-retro-201718-third": "liverpool-retro-201920-third",
   "pumasunam-retro-202324-third": "pumasunam-retro-202223-third",
   "monaco-retro-202324-third": "monaco-retro-202223-third",
-  "sportingkc-retro-2022-home": "sportingkc-retro-202324-home",
   "intermilan-retro-199192-away": "intermilan-retro-1992-away",
   "redstarbelgrade-retro-2024-home": "redstarbelgrade-retro-202324-home",
   "westham-retro-198587-home": "westham-retro-1990-home",
