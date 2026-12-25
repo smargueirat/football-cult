@@ -10,6 +10,28 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-25: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "stuttgart-away-202526": "stuttgart-retro-201011-away",
+  "fcingolstadt-retro-202425-home": "fcingolstadt-retro-201516-home",
+  "dinamozagreb-retro-202425-home": "dinamozagreb-home-202526",
+  "leonesnegros-retro-201920-home": "leonesnegros-retro-201617-home",
+  "hamburg-away-202526": "hamburg-away-202627",
+  "parmacalcio-retro-199597-third": "parmacalcio-retro-202223-third",
+  "suecia-retro-2002-home": "suecia-retro-200203-home",
+  "nurnberg-home-202526": "nurnberg-retro-202122-home",
+  "lazio-retro-201718-away": "lazio-retro-201516-away",
+  "independiente-retro-202425-away": "independiente-retro-202324-away",
+  "stpauli-retro-202122-away": "stpauli-retro-202425-away",
+  "suiza-retro-2004-home": "suiza-retro-200608-home",
+  "koln-retro-202021-third": "koln-retro-201415-third",
+  "millwall-home-202627": "millwall-retro-202425-home",
+  "intermilan-retro-202021-home": "intermilan-retro-202122-home",
+  "realzaragoza-training-negro-202526": "realzaragoza-training-202526",
+  "beerschot-retro-202223-home": "beerschot-retro-200809-home",
+  "hamburg-retro-1982-home": "hamburg-retro-2013-home",
+  "blackburn-retro-202425-third": "blackburn-retro-202324-third",
+  "nigeria-retro-201415-home": "nigeria-retro-2020-home",
   // 2026-12-24: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "clubtijuana-retro-201718-third": "clubtijuana-retro-2019-third",
@@ -1052,7 +1074,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "galatasaray-home-202526": "galatasaray-home-202627",
   "albania-retro-2024-home": "albania-retro-202324-home",
   "greenvilletriumph-retro-202425-home": "greenvilletriumph-retro-2024-home",
-  "lazio-retro-201819-away": "lazio-retro-201718-away",
+  "lazio-retro-201819-away": "lazio-retro-201516-away",
   "nycfc-retro-202324-away": "nycfc-retro-202223-away",
   // 2026-11-03: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
@@ -1598,7 +1620,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "lazio-retro-200001-away": "lazio-retro-199899-away",
   "corinthians-retro-1990-away": "corinthians-retro-2012-away",
   "bayern-retro-2000-away": "bayern-retro-1999-away",
-  "independiente-away-2025": "independiente-retro-202425-away",
+  "independiente-away-2025": "independiente-retro-202324-away",
   "croacia-retro-2016-home": "croacia-retro-201415-home",
   "clubamerica-retro-1996-home": "clubamerica-retro-199495-home",
   "brescia-retro-199495-home": "brescia-retro-2001-home",
@@ -1812,7 +1834,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "tottenham-home-kids": "tottenham-home-202526",
   "manutd-retro-2022-home": "manutd-retro-202223-home",
   "realmadrid-retro-2024-home": "realmadrid-retro-202425-home",
-  "parmacalcio-retro-1995-third": "parmacalcio-retro-199597-third",
+  "parmacalcio-retro-1995-third": "parmacalcio-retro-202223-third",
   "acmilan-retro-1995-away": "acmilan-retro-199596-away",
   "acmilan-retro-2003-third": "acmilan-retro-200304-third",
   "bologna-retro-2000-home": "bologna-retro-2020-home",
