@@ -71088,20 +71088,6 @@ const productsData = [
     ],
   },
 {
-    id: "eibar-home-kids",
-    teamKey: "eibar",
-    season: "2025/26",
-    typeKey: "home",
-    colorHex: "#A50044",
-    colorHexSecondary: "#004D98",
-    jerseyPattern: "solid",
-    ageGroup: "kids",
-    brand: "hummel",
-    offers: [
-      { store: "Futbol Emotion", price: 33.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fhummel%2Fsd-eibar-primera-equipacion-2025-2026-nino-red", title: "Camiseta Hummel SD Eibar Primera Equipación 2025-2026 Niño", inStock: false, sizes: ["9-10"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/284908/750/camiseta-hummel-sd-eibar-primera-equipacion-2025-2026-nino-red-1.jpg" },
-    ],
-  },
-{
     id: "espana-training-kids",
     teamKey: "espana",
     season: "2026",
@@ -73119,20 +73105,6 @@ const productsData = [
     brand: "puma",
     offers: [
       { store: "Futbol Emotion", price: 40.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fpalermo-segunda-equipacion-2025-2026-deep-navy-team-light-pink", title: "Camiseta Puma Palermo Segunda Equipación 2025-2026", inStock: true, sizes: ["7-8", "9-10", "15-16"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/302382/750/camiseta-puma-palermo-segunda-equipacion-2025-2026-deep-navy-team-light-pink-1.jpg" },
-    ],
-  },
-{
-    id: "palermo-home-kids",
-    teamKey: "palermo",
-    season: "2025/26",
-    typeKey: "home",
-    colorHex: "#FFC0CB",
-    colorHexSecondary: "#000000",
-    jerseyPattern: "solid",
-    ageGroup: "kids",
-    brand: "puma",
-    offers: [
-      { store: "Futbol Emotion", price: 29.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fpalermo-primera-equipacion-2025-2026-nino-team-light-pink-bright-pink", title: "Camiseta Puma Palermo Primera Equipación 2025-2026 Niño", inStock: false, sizes: ["13-14"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/319030/750/camiseta-puma-palermo-primera-equipacion-2025-2026-nino-team-light-pink-bright-pink-1.jpg" },
     ],
   },
 {
@@ -80279,19 +80251,6 @@ const productsData = [
     offers: [
       { store: "eBay", price: 44.59, shipping: 67.1, currency: "USD", url: "https://www.ebay.com/itm/820218026321?_skw=FC+St.+Pauli+home+soccer+jersey+kids+youth&hash=itembef8cdd951%3Ag%3AsdMAAeSwLhRpYs9w&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7l1QxV%2F416Ii7vbgsllpPUCyIyMWPi5duUPKFoYF42LZpwsk%2BQB8w3Ey6jscMxS7snLZU2MEOc1tUKWjZjePRilwvuZ9nBrYzcgieyGwKhQvB7W91zHDBhJgmhPmFkwb5RrilH79Gukhq%2FyTyTmKL0VDZFR57WMBhnqjGIFsNPcT6XDXsP4TVSYerFMoGOFGvgpPjMGNEaJUb%2BRWqk76y8XuEnGeyddbrGG3qjOyG4Znm9Jke6ZFKV1gWrFzXmnOcWjfC5cWtlSjylTuPhMoiC6IoHTmobMzYF0p09KN8hTtICpZIV2qzMId%2FRdc2%2FcA%2FQ%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA FC St. Pauli Home Kids Jersey Brown Kiezkicker Shirt Gr. 128", inStock: true, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/sdMAAeSwLhRpYs9w/s-l1600.jpg" },
       { store: "eBay DE", price: 59.9, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/407035428517?_skw=FC+St.+Pauli+Heimtrikot+Kinder&hash=item5ec533bea5%3Ag%3ATOAAAeSwsyhqQlwm&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma FC St. Pauli FCSP Kinder Trikot Jersey Home Heim braun 2026 2027 Gr.128 152", inStock: false, sizes: ["9-10", "11-12"], imageUrl: "https://i.ebayimg.com/images/g/TOAAAeSwsyhqQlwm/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "paisesbajos-prematch-2026",
-    teamKey: "paisesbajos",
-    season: "2026",
-    typeKey: "prematch",
-    colorHex: "#FF6600",
-    colorHexSecondary: "#1B3A6B",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "FootStoreES", price: 62.98, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46305663273&a=3013769&m=65912", title: "Camiseta Prematch Países Bajos Copa del Mundo 2026", inStock: false, sizes: ["XS", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fi%2Fh%2Fih1678-010.jpg&feedId=89032&k=3b2cac2a1ce3648dff3e38b6129880623ab69b73" },
-      { store: "FootStoreFR", price: 62.9, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fih1678-010-maillot-prematch-pays-bas-coupe-du-monde-2026-black-white", title: "Maillot Prematch Pays-Bas Coupe du monde 2026", inStock: false, sizes: ["XS", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/i/h/ih1678-010.webp" },
     ],
   },
 {
@@ -93734,18 +93693,6 @@ const productsData = [
     ],
   },
 {
-    id: "perugia-retro-202223-away",
-    teamKey: "perugia",
-    season: "2022/23",
-    typeKey: "retro",
-    colorHex: "#DA020E",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay IT", price: 79.98, shipping: 32.71, currency: "EUR", url: "https://www.ebay.it/itm/188036413206?_skw=Perugia+away+soccer+jersey&hash=item2bc7d7f716%3Ag%3AEuEAAeSwDCxph6JV&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "PERUGIA 2022/23 (EU 2XL) AWAY ITALY FG WHITE/RED S/SLEEVE SOCCER FOOTBALL SHIRT", inStock: false, sizes: ["XXL"], imageUrl: "https://i.ebayimg.com/images/g/EuEAAeSwDCxph6JV/s-l1600.jpg" },
-    ],
-  },
-{
     id: "stpauli-retro-202425-away",
     teamKey: "stpauli",
     season: "2024/25",
@@ -93801,18 +93748,6 @@ const productsData = [
     ],
   },
 {
-    id: "burnley-home-202526",
-    teamKey: "burnley",
-    season: "2025/26",
-    typeKey: "home",
-    colorHex: "#6C1D45",
-    colorHexSecondary: "#99D6EA",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay GB", price: 60.0, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/358817122372?_skw=Burnley+FC+home+soccer+jersey&hash=item538b2ac844%3Ag%3ApIUAAeSwnxdqXTXx&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "2025-26 Burnley Home Shirt [New] XL", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/pIUAAeSwnxdqXTXx/s-l1600.jpg" },
-    ],
-  },
-{
     id: "sportingkc-away-202627",
     teamKey: "sportingkc",
     season: "2026/27",
@@ -93858,18 +93793,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay FR", price: 64.68, shipping: 14.0, currency: "EUR", url: "https://www.ebay.fr/itm/168914478305?_skw=Hibernian+maillot+domicile&hash=item27541664e1%3Ag%3AtpsAAOSw5fZhI7qT&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiIKFzMRNk5sBwiTmWs9GsgRkK0mim5dzuz%2BSHBilLlm3M0To%2B5AfKZgVMsR8r4jgHNYgn7Wwemv%2Bkhn7tZBBU4ZlEgtM5VQ%2BpvbCzDorMFaSTSwajE0Ww4Qi4NyB6LN9lrmdGzX4kyHZ2QZOiFhiPZiKWrC68NaOWqVn0IxsiMLqkynkX9DkoNbkPwT1cCBR4sEq1gK8S1Ne9oZChfxi51rLzC2WtThMEQeZMxJkt6job4nxQk3CeUgDfvV4QiH%2B6wPfMDefRTfoR9mnfMqUAcShHb%2FYYBALS9%2BdodUYRuPhOTySL7vcVdSlum%2FuNM22PY%3D&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot de football domicile Hibernian Scotland 2018/2019 Macron taille M hau...", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/tpsAAOSw5fZhI7qT/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "kaizerchiefs-retro-2021-home",
-    teamKey: "kaizerchiefs",
-    season: "2021",
-    typeKey: "retro",
-    colorHex: "#FFB81C",
-    colorHexSecondary: "#000000",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay ES", price: 73.48, shipping: 33.92, currency: "EUR", url: "https://www.ebay.es/itm/285526589171?_skw=Kaizer+Chiefs+home+soccer+jersey&hash=item427ab5fef3%3Ag%3ANUoAAOSw6TZlNLaR&amdata=enc%3AAQAMAAABADjpraP0y%2FlFjxwOn%2FEnhiKIf%2BAHtqUX39qtVg7kMduQriZCg9mNgxsliBuzOkG5zIyihRJwY6iV0dYX9UxSC2sCIqQNNt0pPspmcyfns9IW2534%2FAeY3Ddbgp7ADUG%2F1ZqEtborhJuuoBl82mSqVd2NXhQ%2FDGv5zuUVduDWSURSXVIEuJp62Adb4ALBRa1xLsO0jccN3J9z%2BS6dtZ2bFLr9w03fKqdAFhEyHMcFdCnaFbmrmBaiWdldVIYWu2bJmjXCRjUXeeSyvIACatB%2BxvSN3FcqI595qDbStN%2FwdLAWOALi8G8Jy6uH9DhKMQWlaRnjtBNMLZT6jII5jIvVmk8%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Men's Nike Kaizer Chiefs Home Jersey 2021 Yellow CV7901 706 size MEDIUM", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/NUoAAOSw6TZlNLaR/s-l1600.jpg" },
     ],
   },
 {
@@ -94285,18 +94208,6 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay DE", price: 24.06, shipping: 14.01, currency: "EUR", url: "https://www.ebay.de/itm/920218120884?_skw=Wycombe+Wanderers+Ausw%C3%A4rtstrikot&hash=itemd6414632b4%3Ag%3AQyUAAeSwZsdqs-%7Ez&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "2023-24 Wycombe Wanderers Away Football Shirt Hummel Trikot Erwachsene Small", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/QyUAAeSwZsdqs-~z/s-l1600.jpg" },
-    ],
-  },
-{
-    id: "sunderland-goalkeeper-202627",
-    teamKey: "sunderland",
-    season: "2026/27",
-    typeKey: "goalkeeper",
-    colorHex: "#EB172B",
-    colorHexSecondary: "#FFFFFF",
-    jerseyPattern: "solid",
-    offers: [
-      { store: "eBay GB", price: 39.0, shipping: 2.95, currency: "GBP", url: "https://www.ebay.co.uk/itm/327260815528?_skw=Sunderland+goalkeeper+soccer+jersey&hash=item4c3243c0a8%3Ag%3Ab5wAAeSwbkxq-xnx&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Sunderland Football Shirt Goalkeeper 2026-27 Hummel Yellow Mens Premier League", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/b5wAAeSwbkxq-xnx/s-l1600.jpg" },
     ],
   },
 ];
