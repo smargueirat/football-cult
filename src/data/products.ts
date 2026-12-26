@@ -22762,21 +22762,6 @@ const productsData = [
     ],
   },
 {
-    id: "clermontfoot-home-2026",
-    teamKey: "clermontfoot",
-    season: "2026",
-    typeKey: "home",
-    colorHex: "#E30613",
-    colorHexSecondary: "#003DA5",
-    jerseyPattern: "solid",
-    brand: "kappa",
-    offers: [
-      { store: "FootStoreES", price: 78.5, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44179081097&a=3013769&m=65912", title: "Camiseta Primera Equipación Clermont Foot 63 2026", inStock: true, sizes: ["S", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fk%2Fa%2Fkappa-322d8yw-s00-red-dk-blue-md-cobalt-sponsor-1.jpg&feedId=89032&k=37b44e4377e93adbd5ef1fc8ad721484d7d41e73" },
-      { store: "FootStoreFR", price: 79.59, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F322d8yw-s00-maillot-domicile-clermont-foot-63-2026-red-dk-blue-md-cobalt-sponsor", title: "Maillot Domicile Clermont Foot 63 2026", inStock: true, sizes: ["S", "L", "XL", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322d8yw-s00-red-dk-blue-md-cobalt-sponsor-1.webp" },
-      { store: "SportIsGoodFR", price: 80.8, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F322d8yw-s00-maillot-domicile-clermont-foot-63-2026-red-dk-blue-md-cobalt-sponsor", title: "Maillot Domicile Clermont Foot 63 2026", inStock: true, sizes: ["S", "L", "XL", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322d8yw-s00-red-dk-blue-md-cobalt-sponsor-1.webp" },
-    ],
-  },
-{
     id: "clermontfoot-third-2026",
     teamKey: "clermontfoot",
     season: "2026",
@@ -22787,8 +22772,6 @@ const productsData = [
     brand: "kappa",
     offers: [
       { store: "FootStoreES", price: 72.04, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46381759687&a=3013769&m=65912", title: "Camiseta Tercera Clermont Foot 63 2025/26", inStock: true, sizes: ["L"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fk%2Fa%2Fkappa-322e81w-a02-blue-iris-yellow-gold-rich-6ad629b35f814-1.jpg&feedId=89032&k=90d4460e8bd84f84c4b3d2b9017eb877c547d8c8" },
-      { store: "FootStoreFR", price: 79.59, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F322e81w-s02-maillot-third-clermont-foot-63-2026-blue-iris-yellow-gold-rich-sponsor", title: "Maillot Third Clermont Foot 63 2026", inStock: true, sizes: ["S", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322e81w-s02-blue-iris-yellow-gold-rich-sponsor-1.webp" },
-      { store: "SportIsGoodFR", price: 80.8, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F322e81w-s02-maillot-third-clermont-foot-63-2026-blue-iris-yellow-gold-rich-sponsor", title: "Maillot Third Clermont Foot 63 2026", inStock: true, sizes: ["S", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322e81w-s02-blue-iris-yellow-gold-rich-sponsor-1.webp" },
       { store: "SportIsGoodES", price: 74.08, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=47054961538&a=3013769&m=65906", title: "Camiseta Tercera Clermont Foot 63 2025/26", inStock: true, sizes: ["L"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fk%2Fa%2Fkappa-322e81w-a02-blue-iris-yellow-gold-rich-6ad629b35f814-1.webp&feedId=119546&k=7d11440a7fd5afa777b6aa21aa75d33c5d172780" },
     ],
   },
@@ -94063,6 +94046,9 @@ const productsData = [
       { store: "FootStoreES", price: 78.5, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46945280773&a=3013769&m=65912", title: "Camiseta Primera Equipación Clermont Foot 63 2026/27", inStock: true, sizes: ["M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fk%2Fa%2Fkappa-322b3sw-a00-red-dk-blue-md-cobalt-white-6adb8089bb962-1.webp&feedId=89032&k=f0b92fb36985fcb03fcb035c547fa58c6f134ae1" },
       { store: "FootStoreFR", price: 78.28, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F322b3sw-a00-maillot-domicile-clermont-foot-63-2026-27-red-dk-blue-md-cobalt-white", title: "Maillot Domicile Clermont Foot 63 2026/27", inStock: true, sizes: ["M", "L", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322b3sw-a00-red-dk-blue-md-cobalt-white-6adb8089bb962-1.webp" },
       { store: "SportIsGoodFR", price: 78.28, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F322b3sw-a00-maillot-domicile-clermont-foot-63-2026-27-red-dk-blue-md-cobalt-white", title: "Maillot Domicile Clermont Foot 63 2026/27", inStock: true, sizes: ["M", "L", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322b3sw-a00-red-dk-blue-md-cobalt-white-6adb8089bb962-1.webp" },
+      { store: "FootStoreES", price: 78.5, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44179081097&a=3013769&m=65912", title: "Camiseta Primera Equipación Clermont Foot 63 2026", inStock: true, sizes: ["S", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fk%2Fa%2Fkappa-322d8yw-s00-red-dk-blue-md-cobalt-sponsor-1.jpg&feedId=89032&k=37b44e4377e93adbd5ef1fc8ad721484d7d41e73" },
+      { store: "FootStoreFR", price: 79.59, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F322d8yw-s00-maillot-domicile-clermont-foot-63-2026-red-dk-blue-md-cobalt-sponsor", title: "Maillot Domicile Clermont Foot 63 2026", inStock: true, sizes: ["S", "L", "XL", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322d8yw-s00-red-dk-blue-md-cobalt-sponsor-1.webp" },
+      { store: "SportIsGoodFR", price: 80.8, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F322d8yw-s00-maillot-domicile-clermont-foot-63-2026-red-dk-blue-md-cobalt-sponsor", title: "Maillot Domicile Clermont Foot 63 2026", inStock: true, sizes: ["S", "L", "XL", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322d8yw-s00-red-dk-blue-md-cobalt-sponsor-1.webp" },
     ],
   },
 {
@@ -94077,6 +94063,8 @@ const productsData = [
       { store: "FootStoreES", price: 78.5, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46905516326&a=3013769&m=65912", title: "Camiseta Tercera Clermont Foot 63 2026/27", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fk%2Fa%2Fkappa-322b3uw-a07-grey-magnet-white-pristine-r-6aff00b49134e-1.webp&feedId=89032&k=da3df75dd8a8a748962bf7a6087fc2456cfdec9b" },
       { store: "FootStoreFR", price: 78.28, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F322b3uw-a07-maillot-third-clermont-foot-63-2026-27-grey-magnet-white-pristine-r", title: "Maillot Third Clermont Foot 63 2026/27", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322b3uw-a07-grey-magnet-white-pristine-r-6aff00b49134e-1.webp" },
       { store: "SportIsGoodFR", price: 78.28, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F322b3uw-a07-maillot-third-clermont-foot-63-2026-27-grey-magnet-white-pristine-r", title: "Maillot Third Clermont Foot 63 2026/27", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322b3uw-a07-grey-magnet-white-pristine-r-6aff00b49134e-1.webp" },
+      { store: "FootStoreFR", price: 79.59, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F322e81w-s02-maillot-third-clermont-foot-63-2026-blue-iris-yellow-gold-rich-sponsor", title: "Maillot Third Clermont Foot 63 2026", inStock: true, sizes: ["S", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322e81w-s02-blue-iris-yellow-gold-rich-sponsor-1.webp" },
+      { store: "SportIsGoodFR", price: 80.8, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F322e81w-s02-maillot-third-clermont-foot-63-2026-blue-iris-yellow-gold-rich-sponsor", title: "Maillot Third Clermont Foot 63 2026", inStock: true, sizes: ["S", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322e81w-s02-blue-iris-yellow-gold-rich-sponsor-1.webp" },
     ],
   },
 {
