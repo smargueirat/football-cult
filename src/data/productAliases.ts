@@ -1269,7 +1269,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "dinamarca-retro-2012-home": "dinamarca-retro-201213-home",
   "espanyol-retro-2018-away": "espanyol-retro-202223-away",
-  "hoffenheim-home-202526": "hoffenheim-retro-202324-home",
   "clubamerica-retro-200506-away": "clubamerica-retro-200607-away",
   "bay-home-heritage-2025": "bay-home-2025",
   "kallithea-retro-202425-third": "kallithea-third-202526",

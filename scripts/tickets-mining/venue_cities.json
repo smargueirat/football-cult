@@ -633,6 +633,11 @@
   "desc": "football stadium in Stuttgart, Germany",
   "qid": "Q152349"
  },
+ "Mercedes-Benz Stadium": {
+  "city": "Atlanta",
+  "desc": "stadium in Atlanta, Georgia, U.S.",
+  "qid": "Q7007552"
+ },
  "Merck-Stadion am Bollenfalltor": {
   "city": "Darmstadt",
   "desc": "football stadium in Darmstadt, Germany",
@@ -837,6 +842,11 @@
   "city": "Newcastle upon Tyne",
   "desc": "football stadium in Newcastle upon Tyne, England, UK",
   "qid": "Q191774"
+ },
+ "St James Park (Exeter)": {
+  "city": "Exeter",
+  "desc": "football stadium in Exeter, Devon, England, UK",
+  "qid": "Q1856701"
  },
  "St Mary's Stadium": {
   "city": "Southampton",
