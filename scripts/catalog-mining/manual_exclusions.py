@@ -12,6 +12,54 @@ change between mining runs.
 """
 
 MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
+    "/itm/117150011197",  # 2026-12-26 rejected in photo/price review
+    "/itm/127557312373",  # 2026-12-26 rejected in photo/price review
+    "/itm/136160001287",  # 2026-12-26 rejected in photo/price review
+    "/itm/137725001359",  # 2026-12-26 rejected in photo/price review
+    "/itm/137725020948",  # 2026-12-26 rejected in photo/price review
+    "/itm/147546500944",  # 2026-12-26 rejected in photo/price review
+    "/itm/158300573397",  # 2026-12-26 rejected in photo/price review
+    "/itm/158313419997",  # 2026-12-26 rejected in photo/price review
+    "/itm/158368588360",  # 2026-12-26 rejected in photo/price review
+    "/itm/168844831430",  # 2026-12-26 rejected in photo/price review
+    "/itm/168935654340",  # 2026-12-26 rejected in photo/price review
+    "/itm/174987713326",  # 2026-12-26 rejected in photo/price review
+    "/itm/174987718133",  # 2026-12-26 rejected in photo/price review
+    "/itm/184413097047",  # 2026-12-26 rejected in photo/price review
+    "/itm/188441686168",  # 2026-12-26 rejected in photo/price review
+    "/itm/188441781612",  # 2026-12-26 rejected in photo/price review
+    "/itm/206420706574",  # 2026-12-26 rejected in photo/price review
+    "/itm/206623937203",  # 2026-12-26 rejected in photo/price review
+    "/itm/227375488706",  # 2026-12-26 rejected in photo/price review
+    "/itm/257646606238",  # 2026-12-26 rejected in photo/price review
+    "/itm/267850712327",  # 2026-12-26 rejected in photo/price review
+    "/itm/277790523290",  # 2026-12-26 rejected in photo/price review
+    "/itm/296595111031",  # 2026-12-26 rejected in photo/price review
+    "/itm/307252970857",  # 2026-12-26 rejected in photo/price review
+    "/itm/307344984418",  # 2026-12-26 rejected in photo/price review
+    "/itm/336597534943",  # 2026-12-26 rejected in photo/price review
+    "/itm/366758024258",  # 2026-12-26 rejected in photo/price review
+    "/itm/366869316907",  # 2026-12-26 rejected in photo/price review
+    "/itm/366874294545",  # 2026-12-26 rejected in photo/price review
+    "/itm/377519263372",  # 2026-12-26 rejected in photo/price review
+    "/itm/377701803386",  # 2026-12-26 rejected in photo/price review
+    "/itm/388538524080",  # 2026-12-26 rejected in photo/price review
+    "/itm/405696735692",  # 2026-12-26 rejected in photo/price review
+    "/itm/407409001201",  # 2026-12-26 rejected in photo/price review
+    "/itm/407434477976",  # 2026-12-26 rejected in photo/price review
+    "/itm/407440690273",  # 2026-12-26 rejected in photo/price review
+    "/itm/840083998826",  # 2026-12-26 rejected in photo/price review
+    "/itm/860148020246",  # 2026-12-26 rejected in photo/price review
+    "/itm/860169323564",  # 2026-12-26 rejected in photo/price review
+    "/itm/860184630847",  # 2026-12-26 rejected in photo/price review
+    "/itm/860250584517",  # 2026-12-26 rejected in photo/price review
+    "/itm/860252161312",  # 2026-12-26 rejected in photo/price review
+    "/itm/940006886539",  # 2026-12-26 rejected in photo/price review
+    "/itm/940148426721",  # 2026-12-26 rejected in photo/price review
+    "/itm/940157230471",  # 2026-12-26 rejected in photo/price review
+    "/itm/940173325768",  # 2026-12-26 rejected in photo/price review
+    "/itm/960289377308",  # 2026-12-26 rejected in photo/price review
+    "/itm/960346710600",  # 2026-12-26 rejected in photo/price review
     "/itm/405693913966",  # 2026-12-24 sin sponsor (vendedor MN..., Norwich/ADO 17/18)
     "/itm/405696436503",  # 2026-12-24 sin sponsor (vendedor MN..., Norwich/ADO 17/18)
     "/itm/407412129287",  # 2026-12-24 sin sponsor (vendedor MN..., Norwich/ADO 17/18)

@@ -97,6 +97,7 @@ export const TEAM_LEAGUE: Record<string, string> = {
   prestonnorthend: "efl",
   reading: "efl",
   rotherhamunited: "efl",
+  wycombe: "efl",
   southampton: "efl",
   stokecity: "efl",
   swansea: "efl",

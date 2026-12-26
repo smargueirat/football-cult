@@ -206,7 +206,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "argentina-retro-202425-away": "argentina-away-women",
   "sanlorenzo-home-2026": "sanlorenzo-retro-2008-home",
   "sportingkc-retro-201718-home": "sportingkc-retro-201516-home",
-  "huddersfield-home-202526": "huddersfield-retro-202425-home",
   // 2026-12-16: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "brasil-retro-2004-home": "brasil-retro-200607-home",
@@ -329,7 +328,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "liverpool-retro-200708-home": "liverpool-retro-200607-home",
   "albania-retro-202021-away": "albania-retro-202324-away",
-  "pumasunam-retro-201718-away": "pumasunam-retro-202223-away",
   "inglaterra-retro-2014-away": "inglaterra-retro-201415-away",
   "rbleipzig-retro-202223-away": "rbleipzig-retro-202324-away",
   "intermilan-retro-198586-home": "intermilan-retro-199091-home",
@@ -342,7 +340,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "stokecity-retro-201920-home": "stokecity-retro-202021-home",
   "gremio-retro-2001-home": "gremio-retro-202021-home",
   "chequia-retro-202425-away": "chequia-away-2026",
-  "ipswichtown-retro-201011-away": "ipswichtown-retro-200809-away",
   // 2026-12-06: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "flamengo-retro-2022-home": "flamengo-retro-202223-home",
@@ -1325,7 +1322,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "racingclub-retro-200102-away": "racingclub-retro-2018-away",
   "inglaterra-prematch-202627": "inglaterra-prematch-2026",
   "liverpool-retro-201718-third": "liverpool-retro-201920-third",
-  "pumasunam-retro-202324-third": "pumasunam-retro-202223-third",
   "monaco-retro-202324-third": "monaco-retro-202223-third",
   "intermilan-retro-199192-away": "intermilan-retro-1992-away",
   "redstarbelgrade-retro-2024-home": "redstarbelgrade-retro-202324-home",
