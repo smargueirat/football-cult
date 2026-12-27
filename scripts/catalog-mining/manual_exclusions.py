@@ -2556,6 +2556,70 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/327503734742",  # 2026-12-25 rejected eBay GB nottinghamforest|away: Nottingham Forest Away 2026/27 Long Sleeve Footbal
     "/itm/940183096751",  # 2026-12-25 rejected eBay ES palermo|away: sin patrocinador
     "/itm/366882769379",  # 2026-12-25 rejected eBay GB cheltenhamtown-retro-202223-home: misma foto que el anuncio eBay FR
+    "/itm/137907126313",  # 2026-12-27 rejected eBay IT aekathens|home JERSEY Aboubakary Koïta  AEK Athens Home Mens 26-27
+    "/itm/327339475136",  # 2026-12-27 rejected eBay IT pumasunam|home Pumas UNAM 2026/27 Home Jersey 
+    "/itm/327351226266",  # 2026-12-27 rejected eBay IT pumasunam|away Pumas UNAM 26/27 Away White Long Sleeve Jersey 
+    "/itm/389699815130",  # 2026-12-27 rejected eBay IT pumasunam|third NIKE PUMAS UNAM 2025/26 TOTAL 90 STADIUM THIRD JERSEY MEN’S SIZE XL
+    "/itm/286841758696",  # 2026-12-27 rejected eBay IT pumasunam|home|1964/65 Maglia calcio Pumas UNAM 1964-65 home football shirt top rara! Large X
+    "/itm/880219211379",  # 2026-12-27 rejected eBay IT pumasunam|away|2023/24 Nike Pumas UNAM 2023 - 24 Away Jersey -Obsidian/Truly Gold
+    "/itm/178106212135",  # 2026-12-27 rejected eBay IT pumasunam|third|2024/25 Nike Pumas UNAM 24/25 Third Chino Huerta Stadium Futbol Soccer Jersey 
+    "/itm/317133598920",  # 2026-12-27 rejected eBay IT venezia|home|2023/24 Venezia FC Home Jersey 2023-2024 – Classic Retro Football Shirt - Size
+    "/itm/358826230218",  # 2026-12-27 rejected eBay IT venezia|home|1992/93 Maglia Venezia FC 1992-93 Calcio Home Uomo Retro, per Uomo, Regalo Tif
+    "/itm/168673140281",  # 2026-12-27 rejected eBay IT sanjoseearthquakes|away|2010/11 Adidas San Jose Earthquakes Auswärtstrikot Trikot Shirt Jersey 2010 20
+    "/itm/177596265229",  # 2026-12-27 rejected eBay ES fcbasel|home Camiseta Macron FC Basel 2025-26 auténtica local - roja/azul real/dora
+    "/itm/389260193124",  # 2026-12-27 rejected eBay ES fcbasel|away Camiseta Macron FC Basel 2025-26 auténtica visitante - púrpura/negro
+    "/itm/860148010266",  # 2026-12-27 rejected eBay ES cuba|home|2019 Camiseta de fútbol local de la Selección Nacional de Cuba Joma 2019 Co
+    "/itm/860148025991",  # 2026-12-27 rejected eBay ES cuba|away|2019 Camiseta de fútbol visitante de la selección de Cuba PARADELA #23 Joma
+    "/itm/157221762266",  # 2026-12-27 rejected eBay ES gambia|away|2019/20 Men's Away Football Shirt Blue 2019-2020 Gambia Soccer Sport Jersey To
+    "/itm/405051775701",  # 2026-12-27 rejected eBay ES malta|home|2024/26 44483 ERREA MALTA 2024-26 CAMISETA CARRERA HOME CAMISETA MANGA CORTA J
+    "/itm/137719385420",  # 2026-12-27 rejected eBay ES brescia|home|1995/96 Maglia Brescia 95/96 Home Lele Adani talla L
+    "/itm/157165083772",  # 2026-12-27 rejected eBay ES brescia|home|2001 Camisa Brescia 2001–02 Garman Reedición Home LS Talla 10 Manga Larga R
+    "/itm/407314921989",  # 2026-12-27 rejected eBay ES brescia|home|1911 Camiseta Home Brescia 1911 Baggio 10
+    "/itm/318820134354",  # 2026-12-27 rejected eBay ES brescia|away|2003/04 Maglia Baggio Brescia 2003-2004 Away Taglia L
+    "/itm/227581947815",  # 2026-12-27 rejected eBay bahia|third JERSEY Bahia Mens Third 26
+    "/itm/298702819993",  # 2026-12-27 rejected eBay bahia|goalkeeper 2026 Bahia Goalkeeper Jersey Red
+    "/itm/820327221962",  # 2026-12-27 rejected eBay nashvillesc|third Adidas Nashville SC Eddi Tagseth #20 Authentic Third Jersey 2025/26 Me
+    "/itm/267823316140",  # 2026-12-27 rejected eBay auxerre|home JERSEY Auxerre Home Mens 26-27
+    "/itm/287672133563",  # 2026-12-27 rejected eBay auxerre|away JERSEY Auxerre Mens Away 26-27
+    "/itm/287734279523",  # 2026-12-27 rejected eBay auxerre|third JERSEY Auxerre Third Mens 26-27
+    "/itm/287667926345",  # 2026-12-27 rejected eBay cagliari|third JERSEY Cagliari Mens Third 26-27
+    "/itm/307284534615",  # 2026-12-27 rejected eBay cremonese|away Cremonese 2025-26 Away Jersey - Vardy 10, Men's L, NEW w/tags
+    "/itm/287734279569",  # 2026-12-27 rejected eBay hellasverona|away JERSEY Hellas Verona Away Mens 26-27
+    "/itm/377598072755",  # 2026-12-27 rejected eBay lecce|home JERSEY Lecce Home Mens 26-27
+    "/itm/198789280629",  # 2026-12-27 rejected eBay bahia|home|1998/99 JERSEY Bahia Home Retro Mens 98-99
+    "/itm/357583098321",  # 2026-12-27 rejected eBay munich1860|home|1995/96 Vintage Nike MUNCHEN 1860 MUNICH 1995/1996/1997 HOME FOOTBALL JERSEY M
+    "/itm/168614213127",  # 2026-12-27 rejected eBay stokecity|away|2015/16 STOKE CITY 2015 2016 AWAY FOOTBALL SHIRT NEW BALANCE SIZE S ADULT LONG
+    "/itm/206211035981",  # 2026-12-27 rejected eBay minnesotaunited|home|2017/18 2017-18 Minnesota United Adidas Home Shirt - 8/10 - (S)
+    "/itm/128263495627",  # 2026-12-27 rejected eBay minnesotaunited|away|2020/21 adidas Minnesota United Away Drift White 2020/21 Soccer Jersey
+    "/itm/198836506213",  # 2026-12-27 rejected eBay burnley|away|2023/24 Burnley Football Club Umbro Lyle Foster #12 Jersey Away 23/24 Mens Med
+    "/itm/407427647908",  # 2026-12-27 rejected eBay auxerre|home|1994/95 AJ Auxerre 1994 1995 Home Football Shirt Vintage Soccer Jersey Maillot
+    "/itm/800458252787",  # 2026-12-27 rejected eBay cagliari|home|1992/93 92-93 Cagliari Calcio Home Jersey Retro Soccer Mens
+    "/itm/267833719251",  # 2026-12-27 rejected eBay cagliari|home|1969/70 JERSEY Cagliari Mens White Home 69-70
+    "/itm/137420944280",  # 2026-12-27 rejected eBay hellasverona|third|2015/16 Nike 2015/16 Hellas Verona Luca Toni Third Jersey, Shirt, Size Large
+    "/itm/198548657103",  # 2026-12-27 rejected eBay lecce|home|1995/96 JERSEY Lecce Retro 95-96 Home Mens
+    "/itm/920279650669",  # 2026-12-27 rejected eBay parmacalcio|home|1999/00 Parma A.C. 1999-2000 Home Soccer Jersey Parmalat Long Sleeve Mens New 
+    "/itm/168791591098",  # 2026-12-27 rejected eBay parmacalcio|home|2003 Champion 02/2003 Parma FC Home Jersey Men’s Size 2XL (2XL EU XL US)
+    "/itm/298522887073",  # 2026-12-27 rejected eBay parmacalcio|away|2021/22 PARMA ERREA 2021/2022 AWAY FOOTBALL JERSEY #1 BUFFON NEW WITH TAG SIZE
+    "/itm/366903569385",  # 2026-12-27 rejected eBay FR alhilal|home Al Hilal SFC - Maillot domicile motif/style Puma 25/26 - Enfant (GT364
+    "/itm/147638371666",  # 2026-12-27 rejected eBay FR alhilal|home|2023/24 Maillot Al Hilal 2023-24 Domicile Neymar Jr 10 Puma Taille M Neuf Étiq
+    "/itm/366882768234",  # 2026-12-27 rejected eBay FR alhilal|home|2022/23 4800/935 ERREA AL HILAL UNITED Maillot Homme Domicile Édition 2022/23
+    "/itm/940141413449",  # 2026-12-27 rejected eBay FR alhilal|away|2024/25 4900/165 Erreà Al Hilal Maillot De Match Extérieur Homme 2024-25
+    "/itm/366869319923",  # 2026-12-27 rejected eBay FR alhilal|away|2022/23 4800/936 ERREA AL HILAL UNITED Maillot Homme Match Extérieur T-Shirt 2
+    "/itm/227312684120",  # 2026-12-27 rejected eBay DE adodenhaag|home|2010/11 ADO Den Haag 2010/2011 SONDER Trikot BEWEGEN TEGEN KANKER Heim LS Humm
+    "/itm/407414128947",  # 2026-12-27 rejected eBay DE adodenhaag|home|2020/21 7119 ERREA ADO DEN HAAG Heimtrikot 2020/2021 EREDIVISIE T-Shirt
+    "/itm/407434476734",  # 2026-12-27 rejected eBay DE adodenhaag|away|2020/21 7120 ERREA ADO Den Haag Auswärtstrikot 2020/2021 Eredivisie Trikot Shi
+    "/itm/407434476632",  # 2026-12-27 rejected eBay DE palermo|home|2012/13 7177 JOMA PALERMO Heimtrikot 2012/13 20 VAZQUEZ Kurzarm T-Shirt
+    "/itm/407270861578",  # 2026-12-27 rejected eBay DE bari|home|2024/25 7643 ERREA SSC BARI SET TRIKOT+HOSE HOME JUNGE 24/25.
+    "/itm/407437292865",  # 2026-12-27 rejected eBay DE bari|away|2024/25 ERREA SSC BARI Herren Trikot Auswärts Spiel 2024-25 Größe M 4900/169
+    "/itm/388978046805",  # 2026-12-27 rejected eBay DE dinamozagreb|home|2024/25 Dinamo Zagreb Castore Heimtrikot 2024-25 Neu Herrengrößen Trikot mit E
+    "/itm/377714562166",  # 2026-12-27 rejected eBay DE spartaprague|home|1996/97 AC Sparta Praha 1996/1997 Heimtrikot Retro Home Erwachsene rot Shirt
+    "/itm/366867604386",  # 2026-12-27 rejected eBay DE numancia|home|2020/21 ERREA C.D. NUMANCIA DE SORIA Heim Trikot 2020/2021 T-Shirt 7124
+    "/itm/366857748706",  # 2026-12-27 rejected eBay DE numancia|away|2016/17 ERREA B215 C.D. NUMANCIA 1945 Auswärts Trikot 2016/2017 Zweite Liga Sp
+    "/itm/366869316515",  # 2026-12-27 rejected eBay DE numancia|away|2018 Erreà 171/74 Trikot Auswärts Heimspiel Herren NUMANCIA 2018 Club Depor
+    "/itm/940186084393",  # 2026-12-27 rejected eBay DE numancia|away|2017/18 MN190 Erreà Club Deportivo Numancia de Soria Auswärts Trikot 2017/18
+    "/itm/940165072972",  # 2026-12-27 rejected eBay DE alhilal|home|2022/23 4800/935 Erreà AL HILAL UNITED Herren Spiel Heim Trikot 2022/23 Größe 
+    "/itm/377612940105",  # 2026-12-27 rejected eBay DE kaizerchiefs|home|1992/93 Kaizer Chiefs Retro Jersey 1992/93 Home Yellow Shirt
+    "/itm/336889371768",  # 2026-12-27 rejected eBay DE kaizerchiefs|home|2017/18 Kaizer Chiefs 2017/18 Home Jersey Unreleased Prototype Authentic Puma 
 ]
 
 def is_manually_excluded(*links):
