@@ -18,7 +18,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "palermo-home-kids": "palermo-home-202627-kids",
   // 2026-12-26: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
-  "clermontfoot-home-2026": "clermontfoot-home-202627",
+  "clermontfoot-home-2026": "clermontfoot-home-202526",
   // 2026-12-25: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "stuttgart-away-202526": "stuttgart-retro-201011-away",
