@@ -21,6 +21,7 @@ Uso: python3 scripts/catalog-mining/download_feeds.py [NOMBRE ...]
 """
 import concurrent.futures, csv, glob, gzip, http.client, os, re, shutil, sys, time, urllib.error, urllib.parse, urllib.request
 
+csv.field_size_limit(1 << 27)
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
 FEED_DIR = os.environ.get("FEED_DIR", "/tmp/feeds")
@@ -77,6 +78,13 @@ def lines(path):
         while b := f.read(1 << 22):
             n += b.count(b"\n")
     return n
+
+
+def rows(path):
+    """Productos (filas CSV), no líneas: una descripción puede traer saltos de línea."""
+    with open(path, newline="", encoding="utf-8-sig", errors="replace") as f:
+        d = ";" if f.readline().count(";") > 4 else ","
+        return sum(1 for _ in csv.reader(f, delimiter=d))
 
 
 # Las partes 2 y 3 de Sport Is Good FR (fid 119715/119717) no traen delivery_cost; la parte 1
@@ -203,8 +211,11 @@ def download(name, url):
         n, prev = lines(tmp), (lines(dst) if os.path.exists(dst) else 0)
         if len(re.split(r"[,;]", head)) < 5:
             raise ValueError(f"cabecera rara: {head[:60]!r}")
-        if n < 10 or (prev and n < 0.8 * prev):
-            raise ValueError(f"{n} líneas (el anterior tenía {prev})")
+        # Menos líneas no es menos productos: Sportsafe UK acortó sus descripciones el 2026-12-24
+        # (3.504 -> 2.351 líneas, los mismos 2.140 productos) y quedó 4 días sin refrescar.
+        # Contar filas es lento en los feeds de ~1 GB: solo cuando las líneas no alcanzan.
+        if n < 10 or (prev and n < 0.8 * prev and (a := rows(tmp)) < 0.8 * (b := rows(dst))):
+            raise ValueError(f"{n} líneas (el anterior tenía {prev})" + (f"; {a} productos contra {b}" if n >= 10 else ""))
         os.replace(tmp, dst)
         return f"OK {name} {n} líneas"
     except Exception as e:  # noqa: BLE001 -- cualquier fallo deja el archivo anterior
