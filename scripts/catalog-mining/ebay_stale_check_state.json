@@ -1,11 +1,11 @@
 {
- "last_id": "376014333790",
- "cycle": 27,
- "cycle_started": "2026-12-25",
+ "last_id": "168715674372",
+ "cycle": 28,
+ "cycle_started": "2026-12-27",
  "last_run": {
-  "date": "2026-12-26",
-  "checked": 3185,
-  "dead": 23,
-  "live_ids": 7045
+  "date": "2026-12-27",
+  "checked": 3218,
+  "dead": 24,
+  "live_ids": 7043
  }
 }
