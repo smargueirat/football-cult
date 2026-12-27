@@ -10,6 +10,20 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-27: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "santos-retro-2022-third": "santos-retro-2023-third",
+  "cruzazul-retro-201516-third": "cruzazul-retro-201819-third",
+  "charlton-goalkeeper-third-202526": "charlton-goalkeeper-away-202526",
+  "huesca-goalkeeper-kids": "huesca-goalkeeper-third-202526-kids",
+  "lafc-retro-2022-home": "lafc-retro-202223-home",
+  "charlton-goalkeeper-202526": "charlton-goalkeeper-away-202526",
+  "riverplate-retro-202122-home": "riverplate-retro-202223-home",
+  "riverplate-retro-202223-away": "riverplate-retro-202324-away",
+  "millwall-retro-201516-third": "millwall-retro-2020-third",
+  "alhilal-retro-201415-away": "alhilal-retro-202223-away",
+  "huesca-goalkeeper-away-202526-kids": "huesca-goalkeeper-third-202526-kids",
+  "chelsea-retro-199394-away": "chelsea-retro-199294-away",
   // 2026-12-26: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "kaizerchiefs-retro-2021-home": "kaizerchiefs-retro-2018-home",
@@ -1584,7 +1598,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // 2026-10-13: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
   "huddersfield-retro-2001-home": "huddersfield-retro-200102-home",
-  "millwall-retro-201516-away": "millwall-retro-201516-third",
+  "millwall-retro-201516-away": "millwall-retro-2020-third",
   "westbrom-retro-2002-home": "westbrom-retro-200203-home",
   "swansea-retro-2013-away": "swansea-retro-201314-away",
   "swansea-retro-2014-away": "swansea-retro-201314-away",
