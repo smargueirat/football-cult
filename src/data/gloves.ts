@@ -11731,6 +11731,15 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         sizes: ["9"],
       },
       {
+        store: "Futbolmania",
+        price: 35.0,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.futbolmania.com/es/hq0256-635",
+        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_hq0256-635_bright-crimson-black-royal-tint_1.webp",
+        sizes: ["8", "9"],
+      },
+      {
         store: "Newsport",
         price: 149999.0,
         shipping: 0.0,

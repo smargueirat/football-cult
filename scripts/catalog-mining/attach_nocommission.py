@@ -302,11 +302,17 @@ def glove_sizes(sizes):
 
 
 def gear_sizes(sizes):
-    """Ropa y medias: letras (XXL -> 2XL, como en apparel.ts), edades y tallas de media '39-42'."""
+    """Ropa y medias: letras (XXL -> 2XL, como en apparel.ts), edades y tallas de media ('39/42')."""
     up = {"XXL": "2XL", "XXXL": "3XL", "XXXXL": "4XL"}
     out = []
     for s in sizes:
-        s = re.sub(r"\s*(EU|años|A)\s*$", "", s.strip(), flags=re.I).replace("/", "-")
+        s = re.sub(r"^EU\s+|\s*(EU|años|(?<=\d)A)\s*$", "", s.strip(), flags=re.I)
+        if s.upper() in ("ÚNICA", "UNICA", "ONE SIZE", "UNICO", "ÚNICO"):
+            out.append("TU")
+        s = re.sub(r"\s*[-/]\s*", "-", s)
+        if re.fullmatch(r"[2-5]\d-[2-5]\d", s):  # media
+            out.append(s.replace("-", "/"))
+            continue
         if re.fullmatch(r"(\d?X{0,3}[SL]|M|XXXX?L|\d{1,2}-\d{1,2})", s):
             out.append(up.get(s, s))
     return out
@@ -466,7 +472,7 @@ def _test():
     assert boot_sizes(["40 EU", "40²´³ EU", "47¹´³ EU", "42,5 EU", "8 UK", "XL"]) == ["40", "40 2/3", "47 1/3", "42.5"]
     assert ar_boot_sizes(["43,5", "38", "50"], "adidas") == ["45 1/3", "39 1/3"] and ar_boot_sizes(["41.5"], "nike") == ["42.5"]
     assert ar_boot_sizes(["41"], "topper") == [] and ball_sizes(["N° 5"]) == ["5"] and ball_sizes(["0"]) == ["TU"]
-    assert gear_sizes(["XXL", "S", "39-42 EU", "7/8 años", "40 EU", "9"]) == ["2XL", "S", "39-42", "7-8"]
+    assert gear_sizes(["XXL", "S", "39 - 42 EU", "7/8 años", "40 EU", "9", "ÚNICA"]) == ["2XL", "S", "39/42", "7-8", "TU"]
     assert glove_sizes(["8,5", "Talla 9", "10", "M"]) == ["8.5", "9", "10"]
     g = ('x\nconst a = [\n  {\n    id: "b1",\n    brand: "adidas",\n    offers: [\n      {\n        store: "X",\n        price: 90,\n'
          '        url: "ub",\n        imageUrl: "img",\n        sizes: ["40"],\n      },\n'

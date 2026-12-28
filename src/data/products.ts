@@ -1427,6 +1427,7 @@ const productsData = [
     offers: [
       { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fdinamo-zagreb-home-soccer-jersey-2025-26%3Fvariant%3D42713173393513", title: "Dinamo Zagreb Home Soccer Jersey 2025/26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Dinamo_Zagreb_Home_Jersey_202526_2.webp?v=1764319446" },
       { store: "Futbol Emotion", price: 44.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fcastore%2Fdinamo-zagreb-primera-equipacion-2025-2026-surf-the-web-baltic-sea", title: "Camiseta Castore Dinamo Zagreb Primera Equipación 2025-2026", inStock: true, sizes: ["S"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/262718/750/camiseta-castore-dinamo-zagreb-primera-equipacion-2025-2026-surf-the-web-baltic-sea-1.jpg" },
+      { store: "Futbolmania", price: 45.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/tm12317-033", title: "Camiseta Castore Dinamo Zagreb 25 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -15224,6 +15225,7 @@ const productsData = [
       { store: "PlanetFoot", price: 99.99, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2F2430000096396%3Fvariant%3D56535075651925", title: "Spain 26 Home Winner Jersey FEF ADULT  KF4411", inStock: true, sizes: ["S", "M"], imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/big_9639-1.jpg?v=1798280941" },
       { store: "Futbolmania", price: 75.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jn4366", title: "Camiseta adidas España authentic Final WC 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jn4390", title: "Camiseta adidas España 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 66.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jz5786", title: "Camiseta manga larga adidas España 26", inStock: true, sizes: ["XS", "S", "M", "XL", "XXL"] },
       { store: "Unisport", price: 70.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/espana-camiseta-primera-equipacion-copa-del-mundo-2026-ganador/486200/", title: "España Camiseta Primera Equipación Copa del Mundo 2026 Ganador", inStock: true, sizes: ["S", "M", "L", "XL"] },
       { store: "Newsport", price: 104999.0, shipping: 10900.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-espana-adidas-rfef-fan-titular-2026-hombre-jn4390/p", title: "Camiseta EspaÑa Adidas Rfef Fan Titular 2026 Hombre", inStock: true, sizes: ["L", "XL", "S", "M", "XXL"] },
       { store: "Open Sports", price: 104999.0, shipping: 0.0, currency: "ARS", url: "https://www.opensports.com.ar/camiseta-adidas-espa-a-home-2026-jn4390.html", title: "Camiseta Adidas España Home 2026", inStock: true, sizes: ["S", "L"] },
@@ -15286,6 +15288,7 @@ const productsData = [
       { store: "AdidasPT", price: 65.0, shipping: 4.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=41530606346&a=3013769&m=77026", title: "Camisola Principal 25/26 do Real Madrid", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F09e87dc4f83e454284ef598ea3773d9d_9366%2FCamisola_Principal_25-26_do_Real_Madrid_Branco_JJ1931_21_model.jpg&feedId=92150&k=c18282ec75e2994d93898c4f371b8d90c817f4cb" },
       { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jj1931", title: "Camiseta adidas Real Madrid 25 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
       { store: "Futbolmania", price: 55.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jn8884", title: "Camiseta manga larga adidas Real Madrid 25 26", inStock: true, sizes: ["S", "M", "L"] },
+      { store: "Futbolmania", price: 75.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jv5918", title: "Camiseta adidas Real Madrid authentic 25 26", inStock: true, sizes: ["S", "M", "L", "XL"] },
     ],
   },
 {
@@ -15318,6 +15321,8 @@ const productsData = [
       { store: "SportIsGoodFR", price: 60.0, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjz7206-maillot-domicile-real-madrid-2026-27-blanc", title: "Maillot Domicile Real Madrid 2026/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jz7206_1_apparel_photography_front_center_view_white.webp" },
       { store: "ForumSport", price: 89.99, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44920501091&a=3013769&m=23805", title: "Adidas real madrid 26/27 primera equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001094455-00-S-M-20260521125402.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTkzOXxpbWFnZS9qcGVnfGFHWTRMMmhpTWk4eE16YzRNREV3TWpnM016RXhPQzl0WldScFlYTmZNVEF3TVRBNU5EUTFOVjh3TUY5VFgwMHRNakF5TmpBMU1qRXhNalUwTURJdWFuQm58YzdjNTVlZjNkZDdkN2M4MDk2Njg0ZWM1ZmY5Mjk2OTFlYTQ1YjhmNDhiMzlkYzcyNjE1NjJjNWE4NGE4Yzg2NA&feedId=58083&k=8c80c9a6381f431c5f8284f2cdcd685706ce3c43" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jz7206", title: "Camiseta adidas Real Madrid 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
+      { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/jz7218", title: "Camiseta adidas Real Madrid authentic 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
+      { store: "Futbolmania", price: 107.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/kc3952", title: "Camiseta manga larga adidas Real Madrid 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Unisport", price: 70.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/real-madrid-camiseta-primera-equipacion-202627/469065/", title: "Real Madrid Camiseta Primera Equipación 2026/27", inStock: true, sizes: ["XS", "S", "M", "XL", "XXL", "3XL"] },
       { store: "Newsport", price: 159999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-real-madrid-adidas-home-2026-hombre-jz7206/p", title: "Camiseta Real Madrid Adidas Home 2026 Hombre", inStock: true, sizes: ["XXL", "M", "L"] },
       { store: "Newsport", price: 239999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-real-madrid-adidas-home-authentic-2026-hombre-jz7218/p", title: "Camiseta Real Madrid Adidas Home Authentic 2026 Hombre", inStock: true, sizes: ["XXL", "S", "M", "L"] },
@@ -15444,6 +15449,7 @@ const productsData = [
       { store: "Subside Sports", price: 99.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46920770181&a=3013769&m=130968", title: "adidas Italy Home Shirt 2026", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/ItalyHSS2627_a.jpg?height=8000" },
       { store: "Amazon US", price: 121.80, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0F7XKT7K8?tag=footballcult-20", title: "adidas Men's Italy 26 Home Authentic Jersey", inStock: true, version: "player", sizes: ["M"], imageUrl: "https://m.media-amazon.com/images/I/81fSD5us3JL._AC_SL1500_.jpg" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jl6937", title: "Camiseta adidas Italia 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/jl6934", title: "Camiseta adidas Italia authentic 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Unisport", price: 60.95, shipping: 4.99, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/italia-camisa-primera-equipacion-202627/430301/", title: "Italia Camiseta Primera Equipación 2026/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL"] },
       { store: "Newsport", price: 153999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-italia-adidas-figc-authentic-titular-2026-hombre-jl6934/p", title: "Camiseta Italia Adidas Figc Authentic Titular 2026 Hombre", inStock: true, sizes: ["M", "S"] },
       { store: "Newsport", price: 104999.0, shipping: 10900.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-italia-adidas-figc-titular-2026-hombre-jl6937/p", title: "Camiseta Italia Adidas Figc Titular 2026 Hombre", inStock: true, sizes: ["M", "S"] },
@@ -16271,6 +16277,7 @@ const productsData = [
       { store: "AdidasCO", price: 189975.0, shipping: 0.0, currency: "COP", url: "https://www.awin1.com/pclick.php?p=44267883432&a=3013769&m=79924", title: "Camiseta Visitante España 26", inStock: false, sizes: ["M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fd3d30120532e4e4dbe9b5a0d51fe1df2_9366%2FCamiseta_Visitante_Espana_26_Blanco_JN4397_21_model.jpg&feedId=95017&k=305f3ca4ea44c472f23a55f5f1f7edb41be9076b" },
       { store: "Subside Sports", price: 99.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46920769499&a=3013769&m=130968", title: "adidas Spain Away Shirt 2026", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/SpainASS2627_new_a.jpg?height=8000" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/kf4413", title: "Camiseta adidas 2a España 26 2 estrellas", inStock: true, sizes: ["XS", "S", "M", "L", "XL"] },
+      { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/kf4412", title: "Camiseta adidas 2a España authentic 26 2 estrellas", inStock: true, sizes: ["XS"] },
       { store: "Newsport", price: 104999.0, shipping: 10900.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-federacion-espana-adidas-hincha-26-jn4397/p", title: "Camiseta Federacion EspaÑa Adidas Originals Hincha 26", inStock: true, sizes: ["XXL"] },
     ],
   },
@@ -16434,6 +16441,7 @@ const productsData = [
       { store: "AdidasCO", price: 171980.0, shipping: 0.0, currency: "COP", url: "https://www.awin1.com/pclick.php?p=42386642743&a=3013769&m=79924", title: "Tercera camiseta Juventus 25/26", inStock: false, sizes: ["S", "M"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Ff16db08d69d940d4bc2ab78e56cfa2e4_9366%2FTercera_camiseta_Juventus_25-26_Negro_KC3486_21_model.jpg&feedId=95017&k=f6bda4bfd37ae1261b7740aeccc5007467a3861c" },
       { store: "eBay IT", price: 72.99, shipping: 11.23, currency: "EUR", url: "https://www.ebay.it/itm/168661703125?_skw=Juventus+third+soccer+jersey&hash=item27450559d5%3Ag%3AOhAAAeSwxB9qmcWf&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Juventus 2025/26 Third Yildiz Maglia Calcio Calcio Nero Uomo M", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/OhAAAeSwxB9qmcWf/s-l1600.jpg" },
       { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/kc3486", title: "Camiseta adidas 3a Juventus 25 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL"] },
+      { store: "Futbolmania", price: 75.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/kc3487", title: "Camiseta adidas 3a Juventus authentic 25 26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -16557,6 +16565,7 @@ const productsData = [
       { store: "eBay DE", price: 78.74, shipping: 0.0, currency: "EUR", url: "https://www.ebay.de/itm/860221362041?_skw=Manchester+United+Ausw%C3%A4rtstrikot&hash=itemc849304f79%3Ag%3AUvYAAeSwlT9rGpw5&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "adidas Manchester United Auswärtstrikot 25/26 Trikot Fußballtrikot Herren", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/UvYAAeSwlT9rGpw5/s-l1600.jpg" },
       { store: "AdidasPT", price: 55.0, shipping: 4.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=41848202835&a=3013769&m=77026", title: "Camisola Alternativa 25/26 do Manchester United FC", inStock: true, sizes: ["M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F1623df85821444868c899b09fd5c9a3c_9366%2FCamisola_Alternativa_25-26_do_Manchester_United_FC_Branco_JI7423_21_model.jpg&feedId=92150&k=ac22b910263b63424e0870822ea97091db9e2825" },
       { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ji7423", title: "Camiseta adidas 2a Manchester United 25 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 75.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ji7424", title: "Camiseta adidas 2a Manchester United authentic 25 26", inStock: true, sizes: ["M"] },
       { store: "Newsport", price: 89999.0, shipping: 10900.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-manchester-united-adidas-alternativa-25-26-hombre-ji7423/p", title: "Camiseta Manchester United Adidas Alternativa 25/26 Hombre", inStock: true, sizes: ["XS"] },
     ],
   },
@@ -17887,6 +17896,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 59.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fac-milan-segunda-equipacion-authentic-2025-2026-white-for-all-time-red", title: "Camiseta Puma Authentic AC Milan Segunda Equipación 2025-2026", inStock: true, sizes: ["S", "L"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/263923/750/camiseta-puma-ac-milan-segunda-equipacion-authentic-2025-2026-white-for-all-time-red-1.jpg" },
       { store: "Subside Sports", price: 99.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46920770171&a=3013769&m=130968", title: "Puma AC Milan Away Shirt 2025-2026", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/ACMilanASS2526_a.jpg?height=8000" },
       { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/779971-02", title: "Camiseta Puma 2a Milan 25 26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 75.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/779970-02", title: "Camiseta Puma 2a Milan authentic 25 26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
       { store: "Newsport", price: 83999.0, shipping: 10900.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-ac-milan-puma-alternativa-1-25-26-hombre-77997102/p", title: "Camiseta Ac Milan Puma Alternativa 1 25/26 Hombre", inStock: true, sizes: ["XS"] },
       { store: "Open Sports", price: 83999.0, shipping: 0.0, currency: "ARS", url: "https://www.opensports.com.ar/camiseta-puma-ac-milan-away-2025-2026-77997102.html", title: "Camiseta Puma AC Milan Away 2025/2026", inStock: true, sizes: ["XS"] },
     ],
@@ -17972,6 +17982,8 @@ const productsData = [
       { store: "AdidasPT", price: 100.0, shipping: 4.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44753894730&a=3013769&m=77026", title: "Camisola Principal 26/27 do Arsenal FC", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fe6528a9d23f348579a16aa05dba72d2b_9366%2FCamisola_Principal_26-27_do_Arsenal_FC_Vermelho_JZ3168_21_model.jpg&feedId=92150&k=b6a3e334423e7806a5046260693ff4c14a81a855" },
       { store: "ForumSport", price: 99.99, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46430108260&a=3013769&m=23805", title: "Adidas arsenal 26/27 primera equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001094454-00-S-M-20260514133453.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODk4M3xpbWFnZS9qcGVnfGFESTVMMmd4Tmk4eE16YzJORFEwTURrME9EYzJOaTl0WldScFlYTmZNVEF3TVRBNU5EUTFORjh3TUY5VFgwMHRNakF5TmpBMU1UUXhNek0wTlRNdWFuQm58YjQzZjRiMDBkMWMzMDg5YzU1MDRhOTNiN2VmYjgwNjRjN2EzMTg2MmEwZTQxMmU1NWQ2NmM4MWUxYzBjYzY0Mg&feedId=58083&k=f3972fd1ff4a54aa1becc1b9f963cbf0b53d7115" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jz3168", title: "Camiseta adidas Arsenal 26 27", inStock: true, sizes: ["XS", "M", "L", "XXL"] },
+      { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/jz3165", title: "Camiseta adidas Arsenal authentic 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 107.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/kb9950", title: "Camiseta manga larga adidas Arsenal 26 27", inStock: true, sizes: ["XS", "S", "M", "L"] },
       { store: "Unisport", price: 66.95, shipping: 4.99, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/arsenal-camiseta-primera-equipacion-202627/469056/", title: "Arsenal Camiseta Primera Equipación 2026/27", inStock: true, sizes: ["XS", "S", "M", "XL", "XXL", "3XL"] },
       { store: "Newsport", price: 239999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-arsenal-fc-adidas-home-titular-hombre-jz3165/p", title: "Camiseta Arsenal Fc Adidas Authentic Home 26/27 Hombre", inStock: true, sizes: ["XL", "M", "L"] },
     ],
@@ -18195,6 +18207,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 49.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fmizuno%2Flazio-segunda-equipacion-2025-2026-white", title: "Camiseta Mizuno Lazio Segunda Equipación 2025-2026", inStock: true, sizes: ["S", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/266803/750/camiseta-mizuno-lazio-segunda-equipacion-2025-2026-white-1.jpg" },
       { store: "Pro:Direct ES", price: 40.0, shipping: 3.62, currency: "EUR", url: "https://www.prodirectsport.es/products/camiseta-de-visitante-mizuno-del-lazio-25-26-blanca-replica-para-hombre-1039781", title: "Mizuno Lazio 25/26 Away Shirt", inStock: false, sizes: ["XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/1039781_list.jpg?v=1795880468" },
       { store: "Pro:Direct Soccer", price: 27.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/mizuno-lazio-25-26-away-shirt-white-mens-replica-1039781", title: "Mizuno Lazio 25/26 Away Shirt", inStock: false, sizes: ["S"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/1039781_list.jpg?v=1788257522" },
+      { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/p2gacx08-01", title: "Camiseta Mizuno 2a Lazio 25 26", inStock: true, sizes: ["S", "XL"] },
     ],
   },
 {
@@ -18244,6 +18257,7 @@ const productsData = [
       { store: "eBay GB", price: 71.69, shipping: 18.64, currency: "GBP", url: "https://www.ebay.co.uk/itm/358856491334?_skw=Manchester+City+home+soccer+jersey&hash=item538d838146%3Ag%3ADZUAAeSwxUxqaXVN&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kyw515pQiku49DXGwTXIkBErNZ46FIqxlJr8OrCKF8teO%2BFFUJb2tCedpUshGSon6jUkZNJDc2cQktkpGSWNfJ%2F7nMJyFzwpbLz%2F7wHKiOgxQXVXFnVw3LhRrJLDEnWL9NRL1nsZ%2Bp2vITvguzZ03vCMLUn6AhLVahKio4NY8RgyrySPddyrmkNQ7JwclVmpuOAVqGcBsU62mLT%2BQC2CATCyKGVipbZ5xJuMa7E%2BvxVdAjxgEcLu4AWC0mlZJvJ9xJ6525XGdtXuRZL7cvX77Ajf9f9qhCaaOab1CKxE1SUBDIu4dJZHPicRsyb3lehWo%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Puma Unisex Manchester City Home Authentic Jersey 2025/26 Blue/White Size L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/DZUAAeSwxUxqaXVN/s-l1600.jpg" },
       { store: "eBay IT", price: 53.81, shipping: 25.5, currency: "EUR", url: "https://www.ebay.it/itm/307170839394?_skw=Manchester+City+home+soccer+jersey&hash=item4784cf0b62%3Ag%3AofQAAeSwBEFqoZJG&mkevt=1&mkcid=1&mkrid=724-53478-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maglia calcio Manchester City Home Kevin De Bruyne #17 25/26 taglia L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/ofQAAeSwBEFqoZJG/s-l1600.jpg" },
       { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/780338-01", title: "Camiseta Puma Manchester City 25 26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 75.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/780336-01", title: "Camiseta Puma Manchester City authentic 25 26", inStock: true, sizes: ["XS", "S", "M", "L"] },
     ],
   },
 {
@@ -18519,6 +18533,7 @@ const productsData = [
       { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fvalencia-third-away-soccer-jersey-2026-27%3Fvariant%3D47975550419049", title: "Valencia Third Away Soccer Jersey 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Valenciahomethird2026_27_2.webp?v=1788314080" },
       { store: "Pro:Direct ES", price: 70.0, shipping: 3.62, currency: "EUR", url: "https://www.prodirectsport.es/products/camiseta-tercera-de-puma-valencia-26-27-rosa-lila-rojo-intenso-replica-para-hombre-4000249", title: "Puma Valencia 26/27 Third Shirt", inStock: false, sizes: ["XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/4000249_list.jpg?v=1796033538" },
       { store: "Pro:Direct Soccer", price: 70.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/puma-valencia-26-27-third-shirt-pink-lilac-intense-red-mens-replica-4000249", title: "Puma Valencia 26/27 Third Shirt", inStock: false, sizes: ["S", "M", "L"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/4000249_list.jpg?v=1794504075" },
+      { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/790382-04", title: "Camiseta Puma 3a Valencia 26 27", inStock: true, sizes: ["S", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -18829,6 +18844,7 @@ const productsData = [
       { store: "Subside Sports", price: 99.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46920770632&a=3013769&m=130968", title: "adidas Arsenal Away Shirt 2025-2026", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/ArsenalASS2526_a.jpg?height=8000" },
       { store: "eBay ES", price: 66.33, shipping: 29.09, currency: "EUR", url: "https://www.ebay.es/itm/147722052450?_skw=Arsenal+away+soccer+jersey&hash=item2264eba362%3Ag%3A52sAAeSwazdrGhGb&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Arsenal FC 2025/26 Away Soccer Football Jersey Adidas AEROREADY XL Brand new", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/52sAAeSwazdrGhGb/s-l1600.jpg" },
       { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ji9511", title: "Camiseta adidas 2a Arsenal 25 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 75.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ji9510", title: "Camiseta adidas 2a Arsenal authentic 25 26", inStock: true, sizes: ["S", "M", "L", "XL"] },
       { store: "Unisport", price: 45.95, shipping: 4.99, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/arsenal-camiseta-segunda-equipacion-202526/396430/", title: "Arsenal Camiseta Segunda Equipación 2025/26", inStock: true, sizes: ["XS"] },
     ],
   },
@@ -21229,6 +21245,7 @@ const productsData = [
       { store: "Umbro UK", price: 35.0, shipping: 3.99, currency: "GBP", url: "https://umbro.onepath.io/c/7551770/4136804/60189?prodsku=s73004&u=https%3A%2F%2Fwww.umbro.co.uk%2Fitem%2F12696%2Fsports%2Frangers-fc-2526-home-short-sleeve-shirt-lapis-blue.html%3Fref%3DPPC&intsrc=CATF_39004", title: "Umbro Rangers Fc 25/26 Home Short Sleeve Shirt - Lapis Blue", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://www.umbro.co.uk/uploads/images/products/verylarge/umbro_rangersfc2526homeshortsleeveshirt_1757505488TM10993.jpg" },
       { store: "FootStoreFR", price: 85.0, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F1237150-60-0-maillot-domicile-rangers-fc-2025-26-bleu", title: "Maillot Domicile Rangers FC 2025/26", inStock: true, sizes: ["S", "M"], imageUrl: "https://cdn.blazimg.com/1800/product/1/2/1237150-60-0.webp" },
       { store: "SportIsGoodFR", price: 85.0, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F1237150-60-0-maillot-domicile-rangers-fc-2025-26-bleu", title: "Maillot Domicile Rangers FC 2025/26", inStock: true, sizes: ["S", "M"], imageUrl: "https://cdn.blazimg.com/1800/product/1/2/1237150-60-0.webp" },
+      { store: "Futbolmania", price: 48.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/tm10993-030", title: "Camiseta Umbro Rangers 25 26", inStock: true, sizes: ["XS", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -29990,6 +30007,7 @@ const productsData = [
       { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fathletic-club-de-bilbao-away-soccer-jersey-2025-26%3Fvariant%3D42605343801449", title: "Athletic Club De Bilbao Away Soccer Jersey 2025/26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Athletic_Club_de_Bilbao_Away_Soccer_Jersey_2025_26_2.png?v=1759809896" },
       { store: "eBay", price: 129.99, shipping: 19.99, currency: "USD", url: "https://www.ebay.com/itm/236886447133?_skw=Athletic+Bilbao+away+soccer+jersey&hash=item372788541d%3Ag%3AKGoAAeSw9SlqNUwO&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGaq1gW5%2BrF%2FK1aDoGt3OcWBS9IvowsA6X6RXE1q%2FF3QmeBFRCpXohAmvTP4tRvuR5oU1%2FcwA9mXUNZCBX%2BGT9pf8aKdp4HUxy1avOCRkfMgSnwnyDjfKx%2BS402AgucaZIx1zev8nVjLWccbtLAPxyx3gtnzD22B5qEa3fplNU6LV463n%2BJN0l1KTTT7nqO24YPfzqFfDelIhgYzaSwP3WAiokCnG8MFZMzjdfVWnTs7qaxFQGrR4fZS%2FSrioMHtw14WYQiwLBQVmCL9%2BCrpcQjAVbi1Fl0fuOFb7kQ2ruQKz0TYUA569Q0ky3MC2hLmLN8%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "ATHLETIC CLUB BILBAO - ORIGINAL AWAY Jersey 2026 - Castore - ASK FOR SIZES", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/KGoAAeSw9SlqNUwO/s-l1600.jpg" },
       { store: "Futbol Emotion", price: 48.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fcastore%2Fathletic-club-bilbao-segunda-equipacion-2025-2026-baritone-blue-blue-danube", title: "Camiseta Castore Athletic Club Bilbao Segunda Equipación 2025-2026", inStock: true, sizes: ["XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/262654/750/camiseta-castore-athletic-club-bilbao-segunda-equipacion-2025-2026-baritone-blue-blue-danube-1.jpg" },
+      { store: "Futbolmania", price: 45.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/tm11097-023", title: "Camiseta Castore 2a Athletic Club 25 26", inStock: true, sizes: ["M"] },
     ],
   },
 {
@@ -30616,6 +30634,7 @@ const productsData = [
       { store: "eBay", price: 159.99, shipping: 19.99, currency: "USD", url: "https://www.ebay.com/itm/236841212963?_skw=Lazio+home+soccer+jersey&hash=item3724d61c23%3Ag%3AtdoAAeSw3UtqFyfz&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "S S LAZIO - ORIGINAL HOME Jersey 2026 - Mizuno - ASK FOR SIZES -", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/tdoAAeSw3UtqFyfz/s-l1600.jpg" },
       { store: "Futbol Emotion", price: 49.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fmizuno%2Flazio-primera-equipacion-2025-2026-air-blue", title: "Camiseta Mizuno Lazio Primera Equipación 2025-2026", inStock: true, sizes: ["S"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/266797/750/camiseta-mizuno-lazio-primera-equipacion-2025-2026-air-blue-1.jpg" },
       { store: "Pro:Direct Soccer", price: 45.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/mizuno-lazio-25-26-home-shirt-air-blue-mens-replica-1039780", title: "Mizuno Lazio 25/26 Home Shirt", inStock: false, sizes: ["S", "M", "L"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/1039780_main.jpg?v=1789494514" },
+      { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/p2gacx07-49", title: "Camiseta Mizuno Lazio 25 26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -31656,6 +31675,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 60.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/198401185886?_skw=Torino+home+soccer+jersey&hash=item2e31a1d85e%3Ag%3ANokAAeSwVGZqISWt&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "NEW! - Joma Torino 2025-26 Home Jersey football soccer shirt maglia calcio - M", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/NokAAeSwVGZqISWt/s-l1600.jpg" },
       { store: "Futbol Emotion", price: 42.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fjoma%2Ftorino-primera-equipacion-2025-2026-red", title: "Camiseta Joma Torino Primera Equipación 2025-2026", inStock: true, sizes: ["S"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/282453/750/camiseta-joma-torino-primera-equipacion-2025-2026-red-1.jpg" },
+      { store: "Futbolmania", price: 37.5, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/a110601c0101", title: "Camiseta Joma Torino 25 26", inStock: true, sizes: ["XS", "S"] },
     ],
   },
 {
@@ -31935,6 +31955,7 @@ const productsData = [
       { store: "eBay", price: 60.0, shipping: 8.0, currency: "USD", url: "https://www.ebay.com/itm/267408365973?_skw=Hellas+Verona+away+soccer+jersey&hash=item3e42c7d995%3Ag%3AfOsAAeSwEXdq1V2%7E&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Joma 2025-26 Hellas Verona Men's Stadium Away Soccer Jersey", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/fOsAAeSwEXdq1V2~/s-l1600.jpg" },
       { store: "Futbol Emotion", price: 31.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fjoma%2Fhellas-verona-segunda-equipacion-2025-2026", title: "Camiseta Joma Hellas Verona Segunda Equipación 2025-2026", inStock: true, sizes: ["S"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/282465/750/camiseta-joma-hellas-verona-segunda-equipacion-2025-2026-1.jpg" },
       { store: "eBay ES", price: 91.93, shipping: 27.18, currency: "EUR", url: "https://www.ebay.es/itm/227586273347?_skw=Hellas+Verona+away+soccer+jersey&hash=item34fd32f043%3Ag%3AUqUAAeSwdsxq4S%7Ez&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta deportiva de fútbol visitante Joma 2025-26 Hellas Verona para hombre ropa de fútbol profesional", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/UqUAAeSwdsxq4S~z/s-l1600.jpg" },
+      { store: "Futbolmania", price: 40.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ti10601c0102", title: "Camiseta Joma 2a Hellas Verona 25 26", inStock: true, sizes: ["S"] },
     ],
   },
 {
@@ -37850,6 +37871,7 @@ const productsData = [
     offers: [
       { store: "eBay", price: 39.99, shipping: 7.95, currency: "USD", url: "https://www.ebay.com/itm/205955321169?_skw=Bayern+Munich+pre-match+soccer+jersey&hash=item2ff3e4cd51%3Ag%3AP-gAAeSw1oBpUbFA&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas FC Bayern Munich 25/26 Pre-Match Jersey Men’s Size Small New", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/P-gAAeSw1oBpUbFA/s-l1600.jpg" },
       { store: "Futbol Emotion", price: 37.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Ffc-bayern-pre-match-2025-2026-black", title: "Camiseta adidas FC Bayern Pre-Match 2025-2026", inStock: true, sizes: ["XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/264736/750/camiseta-adidas-fc-bayern-pre-match-2025-2026-black-1.jpg" },
+      { store: "Futbolmania", price: 35.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jn5630", title: "Camiseta adidas Bayern Pre-Match", inStock: true, sizes: ["S", "M", "L", "XL"] },
     ],
   },
 {
@@ -37985,6 +38007,7 @@ const productsData = [
     offers: [
       { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fparma-calcio-1913-away-jersey-2025-26%3Fvariant%3D42712270798953", title: "Parma Calcio 1913 Away Jersey 2025/26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Parma_Calcio_1913_Away_Jersey_202526_2.webp?v=1764224736" },
       { store: "Futbol Emotion", price: 43.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fparma-segunda-equipacion-2025-2026", title: "Camiseta Puma Parma Segunda Equipación 2025-2026", inStock: true, sizes: ["S"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/281343/750/camiseta-puma-parma-segunda-equipacion-2025-2026-1.jpg" },
+      { store: "Futbolmania", price: 40.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/785722-02", title: "Camiseta Puma 2a Parma Calcio 25 26", inStock: true, sizes: ["S"] },
     ],
   },
 {
@@ -39133,6 +39156,7 @@ const productsData = [
     offers: [
       { store: "ForumSport", price: 60.99, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45343195695&a=3013769&m=23805", title: "Puma al-hilal 25/26 primera equipacion camiseta de fútbol oficiales", inStock: false, sizes: ["S", "M"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001080386-00-S-M-20251023092517.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTk3MnxpbWFnZS9qcGVnfGFEWTBMMmd6WVM4eE16STJOVEE1TWprek5UY3hNQzl0WldScFlYTmZNVEF3TVRBNE1ETTRObDh3TUY5VFgwMHRNakF5TlRFd01qTXdPVEkxTVRjdWFuQm58Y2E5ZjNkYTQxZjc5YjY1N2ZhYzY4YzU3MzgyMmU2NDAxYmUwOWJkZTA1Y2YyMWMwMmFmODE1MWQzYjQ0OTVjMg&feedId=58083&k=7b65733acd456a9b351ffd80102096a94d199133" },
       { store: "Futbol Emotion", price: 49.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fal-hilal-primera-equipacion-2025-2026-blue-intense-blazing-blue", title: "Camiseta Puma Al-Hilal Primera Equipación 2025-2026", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/264122/750/camiseta-puma-al-hilal-primera-equipacion-2025-2026-blue-intense-blazing-blue-1.jpg" },
+      { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/779470-01", title: "Camiseta Puma Al-Hilal 25 26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -52249,6 +52273,7 @@ const productsData = [
       { store: "Subside Sports", price: 99.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46920768530&a=3013769&m=130968", title: "Puma AC Milan Away Shirt 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/ACMilanASS2627_a.jpg?height=8000" },
       { store: "ForumSport", price: 89.99, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46196973842&a=3013769&m=23805", title: "Puma milan 26/27 segunda equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102211-00-S-M-20260827112602.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODMxMXxpbWFnZS9qcGVnfGFEa3pMMmhtWlM4eE16azNPREkxT1RZMU1qWXpPQzl0WldScFlYTmZNVEF3TVRFd01qSXhNVjh3TUY5VFgwMHRNakF5TmpBNE1qY3hNVEkyTURJdWFuQm58YmZhMGU0YzRhMGQ1N2Q4NWFjYjA4NzQ5MjZhOTdkMTg3MGRlZjM1ZmIxN2I2NTZjZjViZTM2ZDdhZTAzNTI0NQ&feedId=58083&k=588fe7ab1c736d69ce47e445776e5c58b26288e1" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/784130-02", title: "Camiseta Puma 2a Milan 26 27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/784129-02", title: "Camiseta Puma 2a Milan authentic 26 27", inStock: true, sizes: ["M", "L", "XL"] },
       { store: "Newsport", price: 159999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-ac-milan-puma-away-26-27-hombre-78413002/p", title: "Camiseta Ac Milan Puma Away 26/27 Hombre", inStock: true, sizes: ["S", "XL", "L", "M"] },
     ],
   },
@@ -52279,6 +52304,8 @@ const productsData = [
       { store: "eBay DE", price: 99.9, shipping: 20.0, currency: "EUR", url: "https://www.ebay.de/itm/287782356357?_skw=AC+Milan+Heimtrikot&hash=item43012a4585%3Ag%3ARUwAAeSwKEtqIVVK&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "PUMA AC Milan Heim Trikot Replica Original 784121-01 Rot Schwarz 2026/27", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/RUwAAeSwKEtqIVVK/s-l1600.jpg" },
       { store: "ForumSport", price: 89.99, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44987920833&a=3013769&m=23805", title: "Puma milan 26/27 primera equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001101807-00-S-M-20260525115208.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODg1NnxpbWFnZS9qcGVnfGFHWTBMMmcwWXk4eE16YzROekE0TXpBM09UY3hNQzl0WldScFlYTmZNVEF3TVRFd01UZ3dOMTh3TUY5VFgwMHRNakF5TmpBMU1qVXhNVFV5TURndWFuQm58ZDgwMDY0MDVlYjJkNWJkYTU1MzY3ZTY2ZGJjNzMwOTA0NGJmN2UwNGQ5OWExZjBmY2ExOWYyZTUzYzM3ZGFkMg&feedId=58083&k=c418babddf5d51db472132343787b94c66b05206" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/784121-01", title: "Camiseta Puma Milan 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/784120-01", title: "Camiseta Puma Milan authentic 26 27", inStock: true, sizes: ["M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 107.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/784122-01", title: "Camiseta manga larga Puma Milan 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
       { store: "Open Sports", price: 159999.0, shipping: 0.0, currency: "ARS", url: "https://www.opensports.com.ar/camiseta-puma-mil-n-home-2026-2027-78412101.html", title: "Camiseta Puma Milán Home 2026/2027", inStock: true, sizes: ["S", "M", "L", "XL"] },
     ],
   },
@@ -52528,6 +52555,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 109.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Ffc-barcelona-segunda-equipacion-x-kobe-2026-2027-purple", title: "Camiseta Nike Fc Barcelona Segunda Equipación x Kobe 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/335973/750/camiseta-nike-fc-barcelona-segunda-equipacion-x-kobe-2026-2027-purple-1.jpg" },
       { store: "FootStoreFR", price: 125.02, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fii2752-505-maillot-exterieur-authentique-fc-barcelone-2026-27-field-purple-field-purple-metallic-gold", title: "Maillot Extérieur Authentique FC Barcelone 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-ii2752-505-field-purple-field-purple-metallic-gold-6a45a0ba9f7e9-1.webp" },
       { store: "Futbolmania", price: 107.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/ii1912-505", title: "Camiseta Nike 2a Barcelona 26 27 Dri-Fit Stadium", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 117.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/ir0045-505", title: "Camiseta manga larga Nike 2a Barcelona 26 27 Dri-Fit Stadium", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
       { store: "Unisport", price: 144.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/barcelona-camiseta-segunda-equipacion-202627-aero-fit-authentic/476126/", title: "Barcelona Camiseta Segunda Equipación 2026/27 Aero-FIT Authentic", inStock: true, sizes: ["XL", "XXL"] },
       { store: "Unisport", price: 109.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/barcelona-camiseta-segunda-equipacion-202627/476035/", title: "Barcelona Camiseta Segunda Equipación 2026/27", inStock: true, sizes: ["L", "XL"] },
     ],
@@ -52598,6 +52626,8 @@ const productsData = [
       { store: "ForumSport", price: 99.99, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45047149726&a=3013769&m=23805", title: "Adidas bayern de munich 26/27 primera equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001094480-00-S-M-20260514133453.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODk5OXxpbWFnZS9qcGVnfGFEUm1MMmhqTWk4eE16YzJORFEzTnprME16Z3pPQzl0WldScFlYTmZNVEF3TVRBNU5EUTRNRjh3TUY5VFgwMHRNakF5TmpBMU1UUXhNek0wTlRNdWFuQm58MmRlZTcyNmQzMWQ3ODExNTFmMzg5ZWQ2YTZlODc1ZGVlNTRkMjE2M2IwZTk2YzdjMzA1ZDc2NTYzOWMxNjQ5Nw&feedId=58083&k=ecfd69fd5298cbc10e964d8a51c6bfc73147445c" },
       { store: "AdidasES", price: 100.0, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44670755147&a=3013769&m=77008", title: "Camiseta primera equipación FC Bayern 26/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9ed01db78013461c8fe9c18647c23c6f_9366%2FCamiseta_primera_equipacion_FC_Bayern_26-27_Rojo_KQ6513_21_model.jpg&feedId=92152&k=3d4e981356da92aad07579595a98660d793f9187" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/kq6513", title: "Camiseta adidas Bayern 26 27", inStock: true, sizes: ["S", "M", "L", "XXL", "3XL"] },
+      { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/jz3070", title: "Camiseta adidas Bayern authentic 26 27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 107.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/jz3102", title: "Camiseta manga larga adidas Bayern 26 27", inStock: true, sizes: ["M", "L", "XL", "XXL"] },
       { store: "Unisport", price: 80.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/bayern-muenchen-camiseta-primera-equipacion-202627/469925/", title: "Bayern München Camiseta Primera Equipación 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Newsport", price: 239999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-bayern-munich-fc-adidas-home-hombre-jz3070/p", title: "Camiseta Bayern Munich Fc Adidas Authentic Home 26/27 Hombre", inStock: true, sizes: ["XS", "M", "XL", "L"] },
     ],
@@ -52941,6 +52971,8 @@ const productsData = [
       { store: "AdidasCO", price: 429950.0, shipping: 0.0, currency: "COP", url: "https://www.awin1.com/pclick.php?p=46388162777&a=3013769&m=79924", title: "Camiseta Visitante Juventus 26/27", inStock: true, sizes: ["M", "L"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F0c6aa623c7494fd98228ec22625ef41e_9366%2FCamiseta_Visitante_Juventus_26-27_Rosa_KR4647_21_model.jpg&feedId=95017&k=16ecd6698f882112462067f711b7fa5566a173c1" },
       { store: "eBay ES", price: 36.22, shipping: 21.97, currency: "EUR", url: "https://www.ebay.es/itm/840035108585?_skw=Juventus+away+soccer+jersey&hash=itemc395fe86e9%3Ag%3AwXQAAeSwRUxq1S9-&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7mV2d%2Fs2ehyd3%2BVJdXxBXWgTWSs61J4bJqABamdN4KurrIJCSo5%2BUuGufVivPygZxSUmzDvMR0JVT0yAXgrzHkrUNaZGOPshW%2FEm4qj4P8Cr7ivYYicsjpQqguo783e%2BomTXVfex4IMcJ8xNIQtP0Tl%2F1KOVP2a4WyTfuGM1cvm08%2BD29O89tzbuv8lYNTJ0Vl%2BT61uuXEpYM7AQUB3zrAL2dususD9HhbFE55OY63Ii1WDjmWzpZi1plgrANVpDE1ZlLUFqHOEpZeYVEZJqAFMVHz%2BchbiSx0q2tIzCM7jNG02eCWm%2Fl3XPzhQbOsI6Z4%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol Adidas Juventus 2026/2027 visitante para hombre 4XL NUEVA CON ETIQUETAS rosa cebra Jeep", inStock: false, sizes: ["4XL"], imageUrl: "https://i.ebayimg.com/images/g/wXQAAeSwRUxq1S9-/s-l1600.jpg" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/kr4647", title: "Camiseta adidas 2a Juventus 26 27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL"] },
+      { store: "Futbolmania", price: 107.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/kc1313", title: "Camiseta manga larga adidas 2a Juventus 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL"] },
+      { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/kr4646", title: "Camiseta adidas 2a Juventus authentic 26 27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
       { store: "Unisport", price: 85.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/juventus-camiseta-segunda-equipacion-202627/469960/", title: "Juventus Camiseta Segunda Equipación 2026/27", inStock: true, sizes: ["XS", "S", "XL", "XXL", "3XL"] },
       { store: "Newsport", price: 239999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-juventus-adidas-originals-authentic-away-hombre-kr4646/p", title: "Camiseta Juventus Adidas Originals Authentic Away Hombre", inStock: true, sizes: ["L", "XXL", "M", "XL", "S"] },
     ],
@@ -52992,6 +53024,7 @@ const productsData = [
       { store: "SportIsGoodFR", price: 60.4, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fkc2285-maillot-domicile-juventus-turin-2026-27-blanc-noir", title: "Maillot Domicile Juventus Turin 2026/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_kc2285_1_apparel_photography_front_center_view_white.webp" },
       { store: "ForumSport", price: 99.99, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44861877088&a=3013769&m=23805", title: "Adidas juventus 26/27 primera equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001094467-00-S-M-20260508135723.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODYwOXxpbWFnZS9qcGVnfGFESTBMMmhtT0M4eE16YzFNRGs1TlRreE1EWTROaTl0WldScFlYTmZNVEF3TVRBNU5EUTJOMTh3TUY5VFgwMHRNakF5TmpBMU1EZ3hNelUzTWpNdWFuQm58YTU5MDU1OGNmYmVlNGVkMjE2MTcxMTAwMzUxOTg0NTJmNjZjZjgxYWY0YTczM2NmMmQzZTk3ODEyNGQxNGVlZg&feedId=58083&k=87dfb6e6e7250b1639610d31aef5f5786afc0d64" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/kc2285", title: "Camiseta adidas Juventus 26 27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/kc2282", title: "Camiseta adidas Juventus authentic 26 27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
       { store: "Unisport", price: 60.95, shipping: 4.99, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/juventus-camiseta-primera-equipacion-202627/469216/", title: "Juventus Camiseta Primera Equipación 2026/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Newsport", price: 239999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-juventus-adidas-authentic-home-26-27-hombre-kc2282/p", title: "Camiseta Juventus Adidas Authentic Home 26/27 Hombre", inStock: true, sizes: ["L", "M", "XL", "S", "XXL"] },
     ],
@@ -53142,6 +53175,7 @@ const productsData = [
       { store: "eBay GB", price: 40.0, shipping: 3.38, currency: "GBP", url: "https://www.ebay.co.uk/itm/801035434632?_skw=Liverpool+away+soccer+jersey&hash=itemba816eba88%3Ag%3A-kIAAeSwEVNrHU%7Ee&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7ngqXQo2Zp1k1L1jxtwVzHleERHVe%2B1rsoQqCOeyWjz8OZqJ8kXe%2F1fIs1jq1cGyTtkwqeGkZni5S1xsDCVwMYdPoFCXr93Bx7AWesToUk9dCm88nqv1X74tKSFndIerzqVWwPkornoYH%2BWQOlBgPGMVSbk5bpVXm%2BQIqQHCOK5gkof4SnfNExKm9Q%2FSVWt07MWDjY0%2BdI9zY6O115LUTCFj0EQ4mXPR9LX%2FNPwxt6eri%2BeuV4lVKjei3Cn3wxufqPhNzNFzTY7ru%2BsmlGESmJobsS2Q3Ct1n3J%2BiLA6jrKCuz2r1akjXCLr7rn5kM6bB0%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Adidas Liverpool 26/27 Away Football Shirt Mens Size Large KA6860 ", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/-kIAAeSwEVNrHU~e/s-l1600.jpg" },
       { store: "ForumSport", price: 89.99, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45677083848&a=3013769&m=23805", title: "Adidas liverpool 26/27 segunda equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102041-00-S-M-20260727103834.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzIwMnxpbWFnZS9qcGVnfGFHVXhMMmhrTUM4eE16a3hOalV5TkRZM05URXdNaTl0WldScFlYTmZNVEF3TVRFd01qQTBNVjh3TUY5VFgwMHRNakF5TmpBM01qY3hNRE00TXpRdWFuQm58ZDY3MTlhY2JhOGEyOTJhOTliMGQzMTcxYjExMmIwYTI2NzZiYzM4ZWY3N2I3NWVlZmU0YmQ4OTU1ZGE5MTRhNg&feedId=58083&k=1e6082429af5b2e86e2f952bd738367d38ae4195" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ka6860", title: "Camiseta adidas 2a Liverpool 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
+      { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/ka6859", title: "Camiseta adidas 2a Liverpool authentic 26 27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
       { store: "Unisport", price: 60.95, shipping: 4.99, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/liverpool-camiseta-segunda-equipacion-202627/469083/", title: "Liverpool Camiseta Segunda Equipación 2026/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Newsport", price: 239999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-liverpool-fc-adidas-originals-away-authentic-26-27-hombre-ka6859/p", title: "Camiseta Liverpool Fc Adidas Originals Away Authentic 26/27 Hombre", inStock: true, sizes: ["XL", "XS", "M", "XXL", "L", "S"] },
     ],
@@ -53241,6 +53275,7 @@ const productsData = [
       { store: "eBay ES", price: 69.3, shipping: 18.13, currency: "EUR", url: "https://www.ebay.es/itm/168838762344?_skw=Manchester+City+away+soccer+jersey&hash=item274f930f68%3Ag%3AzOQAAeSwIK1qhnBJ&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol visitante Puma Manchester City 2026/27 nueva con etiquetas para hombre L", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/zOQAAeSwIK1qhnBJ/s-l1600.jpg" },
       { store: "ForumSport", price: 80.99, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45466191589&a=3013769&m=23805", title: "Puma manchester city 26/27 segunda equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102212-00-S-M-20260803133427.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDQzNnxpbWFnZS9qcGVnfGFEZ3lMMmhsTnk4eE16a3pNVGc1TkRRek9UazJOaTl0WldScFlYTmZNVEF3TVRFd01qSXhNbDh3TUY5VFgwMHRNakF5TmpBNE1ETXhNek0wTWpjdWFuQm58MjA5NTQyMmFjZDg3ZjU4NDhjOTdjOWEyZWE5YTcyOTYxZWQ2MzQ0ODA4MTk3MmFlNmE3MDZjZmRhYjI3NmE4Mw&feedId=58083&k=57af01dc92d767411e3515506d228d10f306b422" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/784339-03", title: "Camiseta Puma 2a Manchester City 26 27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/784336-03", title: "Camiseta Puma 2a Manchester City authentic 26 27", inStock: true, sizes: ["S", "M", "L", "XL"] },
     ],
   },
 {
@@ -53264,6 +53299,8 @@ const productsData = [
       { store: "SportIsGoodFR", price: 74.22, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F784326-01-maillot-domicile-manchester-city-2026-27-team-light-blue-icy-blue", title: "Maillot Domicile Manchester City 2026/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/7/8/784326-01.webp" },
       { store: "ForumSport", price: 80.99, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44812897364&a=3013769&m=23805", title: "Puma manchester city 26/27 primera equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001101808-00-S-M-20260521125402.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTY0MnxpbWFnZS9qcGVnfGFEYzVMMmd4TVM4eE16YzRNREUwTnpJM016YzFPQzl0WldScFlYTmZNVEF3TVRFd01UZ3dPRjh3TUY5VFgwMHRNakF5TmpBMU1qRXhNalUwTURJdWFuQm58ZmE1ODc0MDUwMjZmZTlkM2QwMjYxMzMzNzJkZDk2YzNkNzI0MDI1ZWJiNThjYzkyNDc4MTJhZjhhMGNhYmZlMQ&feedId=58083&k=3ec73d52425c94621191efb291db4eecdec16fcd" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/784326-01", title: "Camiseta Puma Manchester City 26 27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL"] },
+      { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/784323-01", title: "Camiseta Puma Manchester City authentic 26 27", inStock: true, sizes: ["S", "M", "L", "XL"] },
+      { store: "Futbolmania", price: 107.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/784327-01", title: "Camiseta manga larga Puma Manchester City 26 27", inStock: true, sizes: ["S", "M", "XL"] },
       { store: "Open Sports", price: 159999.0, shipping: 0.0, currency: "ARS", url: "https://www.opensports.com.ar/camiseta-puma-manchester-city-home-2026-2027-78432601.html", title: "Camiseta Puma Manchester City Home 2026/2027", inStock: true, sizes: ["S", "M", "L", "XL"] },
     ],
   },
@@ -53620,6 +53657,8 @@ const productsData = [
       { store: "eBay ES", price: 87.81, shipping: 31.52, currency: "EUR", url: "https://www.ebay.es/itm/198705048914?_skw=Real+Madrid+away+soccer+jersey&hash=item2e43be6d52%3Ag%3A6O8AAeSwA9Fqfg5V&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol visitante verde Real Madrid 26/27 adulto estadounidense mediana nueva con etiquetas", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/6O8AAeSwA9Fqfg5V/s-l1600.jpg" },
       { store: "ForumSport", price: 89.99, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45494294637&a=3013769&m=23805", title: "Adidas real madrid 26/27 segunda equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102038-00-S-M-20260723110626.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzY2NHxpbWFnZS9qcGVnfGFEWmpMMmczTlM4eE16a3hNREkyTkRrd05UYzFPQzl0WldScFlYTmZNVEF3TVRFd01qQXpPRjh3TUY5VFgwMHRNakF5TmpBM01qTXhNVEEyTWpZdWFuQm58YmNmZDgyODc0ZTA3ZTg3ZTM0MjM4MjNiMzllMDk1NzNmM2VmOThlZWVjZDAyNWM4MmYzMjUwYTU3ZTkzZGNhZA&feedId=58083&k=ee7f139b3bc44289088090392c35f5bcb1645122" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jz7205", title: "Camiseta adidas 2a Real Madrid 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/jz7219", title: "Camiseta adidas 2a Real Madrid authentic 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 107.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/kc3970", title: "Camiseta manga larga adidas 2a Real Madrid 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "3XL"] },
       { store: "Unisport", price: 85.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/real-madrid-camiseta-segunda-equipacion-202627/469064/", title: "Real Madrid Camiseta Segunda Equipación 2026/27", inStock: true, sizes: ["S", "L", "XL", "XXL", "3XL"] },
       { store: "Newsport", price: 239999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-real-madrid-adidas-originals-authentic-2026-hombre-jz7219/p", title: "Camiseta Real Madrid Adidas Originals Authentic 2026 Hombre", inStock: true, sizes: ["L", "XL", "S", "M"] },
     ],
@@ -53655,6 +53694,7 @@ const productsData = [
       { store: "Amazon US", price: 99.08, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0HGCB464X?tag=footballcult-20", title: "adidas Mens Real Madrid 2627 Third Jersey Soccer Cleats - Pink", inStock: true, sizes: ["L"], imageUrl: "https://m.media-amazon.com/images/I/51UbtJc-0BL._AC_SL1000_.jpg" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ia7520", title: "Camiseta adidas 3a Real Madrid 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL"] },
       { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/kq6946", title: "Camiseta adidas 3a Real Madrid authentic 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
+      { store: "Futbolmania", price: 107.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/kh1275", title: "Camiseta manga larga adidas 3a Real Madrid 26 27", inStock: true, sizes: ["S", "M", "L"] },
       { store: "Unisport", price: 105.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/real-madrid-camiseta-tercera-202627-authentic/469929/", title: "Real Madrid Camiseta Tercera 2026/27 Authentic", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Unisport", price: 70.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/real-madrid-camiseta-tercera-202627/468895/", title: "Real Madrid Camiseta Tercera 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Newsport", price: 239999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-real-madrid-authentic-away-3-adidas-26-27-hombre-kq6946/p", title: "Camiseta Real Madrid Authentic Away 3 Adidas 26/27 Hombre", inStock: true, sizes: ["L", "XXL", "XL", "M", "S"] },
@@ -53746,6 +53786,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 64.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fvalencia-cf-segunda-equipacion-2026-2027-ocean-tropic-dark-earth", title: "Camiseta Puma Valencia Cf Segunda Equipación 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332097/750/camiseta-puma-valencia-cf-segunda-equipacion-2026-2027-ocean-tropic-dark-earth-1.jpg" },
       { store: "Pro:Direct ES", price: 80.0, shipping: 3.62, currency: "EUR", url: "https://www.prodirectsport.es/products/camiseta-de-visitante-del-puma-valencia-26-27-ocean-tropic-dark-earth-replica-para-hombre-4000248", title: "Puma Valencia 26/27 Away Shirt", inStock: false, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/4000248_main.jpg?v=1795542619" },
       { store: "ForumSport", price: 80.99, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45494294585&a=3013769&m=23805", title: "Puma valencia 26/27 segunda equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001102215-00-S-M-20260805135047.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5Nzc2MHxpbWFnZS9qcGVnfGFEWTRMMmczTWk4eE16a3pOekl6T0Rrek16VXpOQzl0WldScFlYTmZNVEF3TVRFd01qSXhOVjh3TUY5VFgwMHRNakF5TmpBNE1EVXhNelV3TkRjdWFuQm58ZTBmMDNkODFmN2JmNzVkY2QyMmU3ZWQxNWVhM2E0Y2RkNGZlZGNiNWNmNDI2NGJiY2U0MzJjNGI4YTcwY2MyMg&feedId=58083&k=78ced5735a48d89cd82a248ecdc7ecdb9a22812c" },
+      { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/790378-03", title: "Camiseta Puma 2a Valencia 26 27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -53768,6 +53809,7 @@ const productsData = [
       { store: "Pro:Direct ES", price: 65.0, shipping: 3.62, currency: "EUR", url: "https://www.prodirectsport.es/products/camiseta-local-del-puma-valencia-26-27-puma-blanca-replica-para-hombre-4000247", title: "Puma Valencia 26/27 Home Shirt", inStock: false, sizes: ["M", "L", "XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/4000247_list.jpg?v=1795513151" },
       { store: "Futbol Emotion", price: 84.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fvalencia-cf-primera-equipacion-2026-2027-puma-white", title: "Camiseta Puma Valencia CF Primera Equipación 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332101/750/camiseta-puma-valencia-cf-primera-equipacion-2026-2027-puma-white-1.jpg" },
       { store: "Pro:Direct Soccer", price: 70.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/puma-valencia-26-27-home-shirt-puma-white-mens-replica-4000247", title: "Puma Valencia 26/27 Home Shirt", inStock: false, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/4000247_list.jpg?v=1795512887" },
+      { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/790473-01", title: "Camiseta Puma Valencia 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Newsport", price: 159999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-valencia-cf-puma-home-26-27-hombre-78452301/p", title: "Camiseta Valencia Cf Puma Home 26/27 Hombre", inStock: true, sizes: ["S", "XL", "L", "M"] },
     ],
   },
@@ -53901,6 +53943,7 @@ const productsData = [
       { store: "PlanetFoot", price: 103.0, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2F2430000093111%3Fvariant%3D54633128722773", title: "3RD THIRD JERSEY MONACO P2GADX79_15", inStock: false, sizes: ["XS", "S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/big_9311-1.jpg?v=1786635107" },
       { store: "Futbol Emotion", price: 49.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fmizuno%2Fas-monaco-tercera-equipacion-2025-2026-wax-yellow", title: "Camiseta Mizuno AS Monaco Tercera Equipación 2025-2026", inStock: true, sizes: ["XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/266843/750/camiseta-mizuno-as-monaco-tercera-equipacion-2025-2026-wax-yellow-1.jpg" },
       { store: "Pro:Direct Soccer", price: 30.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/mizuno-monaco-25-26-third-shirt-wax-yellow-mens-replica-1039785", title: "Mizuno Monaco 25/26 Third Shirt", inStock: false, sizes: ["XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/1039785_main.jpg?v=1791274523" },
+      { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/p2gacx79-48", title: "Camiseta Mizuno 3a Mónaco 25 26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -54217,6 +54260,8 @@ const productsData = [
       { store: "Amazon US", price: 99.99, shipping: 0.0, currency: "USD", url: "https://www.amazon.com/dp/B0HBWNPQSG?tag=footballcult-20", title: "adidas Men's Soccer Jersey", inStock: true, sizes: ["M", "XXL", "3XL"], imageUrl: "https://m.media-amazon.com/images/I/717Dcr+kg5L._AC_SL1500_.jpg" },
       { store: "ForumSport", price: 99.99, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44865631484&a=3013769&m=23805", title: "Adidas manchester unidted 26/27 primera equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001094458-00-S-M-20260514133453.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODczNXxpbWFnZS9qcGVnfGFHSTVMMmhoT0M4eE16YzJORFEwTWpNeU5UQXlNaTl0WldScFlYTmZNVEF3TVRBNU5EUTFPRjh3TUY5VFgwMHRNakF5TmpBMU1UUXhNek0wTlRNdWFuQm58YWYyMjExMGE1NmM1YzkxODQ0YjYwZjI2YWNlN2YxNzQ5Y2Q0ZDZiZWJiMjllZmE5YTA2ODU5NzA4YTEyNWRlNg&feedId=58083&k=e7a81d5597859148e0ecf5ab52912e72aa51c578" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ka6871", title: "Camiseta adidas Manchester United 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
+      { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/ka6868", title: "Camiseta adidas Manchester United authentic 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 107.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/kc4773", title: "Camiseta manga larga adidas Manchester United 26 27", inStock: true, sizes: ["S", "M", "L", "XL"] },
       { store: "Unisport", price: 60.95, shipping: 4.99, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/manchester-united-camiseta-primera-equipacion-202627/469088/", title: "Manchester United Camiseta Primera Equipación 2026/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
       { store: "Newsport", price: 239999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-manchester-united-fc-adidas-authentic-home-26-27-hombre-ka6868/p", title: "Camiseta Manchester United Fc Adidas Authentic Home 26/27 Hombre", inStock: true, sizes: ["L", "S", "XXL", "XL", "M"] },
     ],
@@ -54264,6 +54309,7 @@ const productsData = [
       { store: "ForumSport", price: 99.99, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44884217549&a=3013769&m=23805", title: "Adidas liverpool 26/27 primera equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001094457-00-S-M-20260513144218.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTcxM3xpbWFnZS9qcGVnfGFERTVMMmc0WkM4eE16YzJNakEwTURneU16Z3pPQzl0WldScFlYTmZNVEF3TVRBNU5EUTFOMTh3TUY5VFgwMHRNakF5TmpBMU1UTXhORFF5TVRndWFuQm58Yjk5NmU2YTA0NzNhY2NkYTg5N2NkMjRhYzVhYWU3MWVjNmRhY2Q2M2Q1ODJiMTBhMDM4NTg0YjIxMTZhNDdiZQ&feedId=58083&k=4192cb56e7d7ba397977046f3b94e53c5394d702" },
       { store: "AdidasES", price: 100.0, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=44781977609&a=3013769&m=77008", title: "Camiseta primera equipación Liverpool FC 26/27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F7e083827b22844499db6244f9b547763_9366%2FCamiseta_primera_equipacion_Liverpool_FC_26-27_Burgundy_KA6852_21_model.jpg&feedId=92152&k=543a4df995885a707792a5b2ebd61071e2f5fe0f" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ka6852", title: "Camiseta adidas Liverpool 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
+      { store: "Futbolmania", price: 147.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/ka6851", title: "Camiseta adidas Liverpool authentic 26 27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
       { store: "Unisport", price: 70.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/liverpool-camiseta-primera-equipacion-202627/469077/", title: "Liverpool Camiseta Primera Equipación 2026/27", inStock: true, sizes: ["S", "M", "3XL"] },
       { store: "Newsport", price: 159999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-liverpool-fc-adidas-home-26-27-hombre-ka6852/p", title: "Camiseta Liverpool Fc Adidas Home 26/27 Hombre", inStock: true, sizes: ["XL", "L", "M", "XXL", "S"] },
       { store: "Newsport", price: 239999.0, shipping: 0.0, currency: "ARS", url: "https://www.newsport.com.ar/camiseta-liverpool-fc-adidas-home-authentic-26-27-hombre-ka6851/p", title: "Camiseta Liverpool Fc Adidas Home Authentic 26/27 Hombre", inStock: true, sizes: ["XL", "M", "S", "L", "XXL"] },
@@ -54495,6 +54541,7 @@ const productsData = [
     offers: [
       { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fatalanta-bc-away-soccer-jersey-2025-26%3Fvariant%3D42689756364905", title: "Atalanta BC Away Soccer Jersey 2025/26", inStock: false, sizes: ["S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Atalanta_BC_Away_Soccer_Jersey_202526_10.webp?v=1763365151" },
       { store: "Futbol Emotion", price: 48.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnew-balance%2Fatalanta-segunda-equipacion-2025-2026-white", title: "Camiseta New Balance Atalanta Segunda Equipación 2025-2026", inStock: true, sizes: ["S"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/273791/750/camiseta-new-balance-atalanta-segunda-equipacion-2025-2026-white-1.jpg" },
+      { store: "Futbolmania", price: 45.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/mt230501-awy", title: "Camiseta New Balance 2a Atalanta 25 26", inStock: true, sizes: ["S"] },
     ],
   },
 {
@@ -54511,6 +54558,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 35.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnew-balance%2Fatalanta-primera-equipacion-2025-2026-blue", title: "Camiseta New Balance Atalanta Primera Equipación 2025-2026", inStock: true, sizes: ["M", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/273790/750/camiseta-new-balance-atalanta-primera-equipacion-2025-2026-blue-1.jpg" },
       { store: "eBay", price: 149.99, shipping: 19.99, currency: "USD", url: "https://www.ebay.com/itm/277854685741?_skw=Atalanta+home+soccer+jersey&hash=item40b16e0a2d%3Ag%3AR08AAeSwnmBpbQzs&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "ATALANTA - ORIGINAL HOME Jersey 2026 - NB - ASK FOR SIZES", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/R08AAeSwnmBpbQzs/s-l1600.jpg" },
       { store: "Pro:Direct Soccer", price: 56.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/new-balance-atalanta-25-26-ss-home-shirt-print-pattern-misc-mens-replica-1027687", title: "New Balance Atalanta 25/26 SS Home Shirt", inStock: false, sizes: ["M"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/1027687_main.jpg?v=1792100854" },
+      { store: "Futbolmania", price: 45.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/mt230500-hme", title: "Camiseta New Balance Atalanta 25 26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -54644,6 +54692,7 @@ const productsData = [
       { store: "Pro:Direct Soccer", price: 40.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/new-balance-bayer-leverkusen-25-26-ss-home-shirt-print-pattern-misc-mens-replica-1027691", title: "New Balance Bayer Leverkusen 25/26 SS Home Shirt", inStock: false, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/1027691_main.jpg?v=1791458233" },
       { store: "eBay DE", price: 44.99, shipping: 2.99, currency: "EUR", url: "https://www.ebay.de/itm/820388537828?_skw=Bayer+Leverkusen+Heimtrikot&hash=itembf02f7a5e4%3Ag%3AvI8AAeSw5YVqyTum&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Bayer 04 Leverkusen Heimtrikot 2025/26 Adli 21 Gr. M Trikot NEU Bundesliga", inStock: false, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/vI8AAeSw5YVqyTum/s-l1600.jpg" },
       { store: "eBay ES", price: 61.71, shipping: 17.76, currency: "EUR", url: "https://www.ebay.es/itm/820409849570?_skw=Bayer+Leverkusen+home+soccer+jersey&hash=itembf043cd6e2%3Ag%3AiMEAAeSw%7E5ZrCwaj&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta Maglia Bayer Leverkusen Home 2025/26 New Balance Talla XL NUEVA CON ETIQUETAS.      P20489", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/iMEAAeSw~5ZrCwaj/s-l1600.jpg" },
+      { store: "Futbolmania", price: 45.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/mt230541-hme", title: "Camiseta New Balance Bayer Leverkusen 25 26", inStock: true, sizes: ["XL"] },
     ],
   },
 {
@@ -54803,6 +54852,7 @@ const productsData = [
       { store: "eBay GB", price: 31.9, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/800843997545?_skw=West+Ham+United+away+soccer+jersey&hash=itemba7605a169%3Ag%3AHA8AAeSwRRpq4IWF&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7kngP%2BHPxVK2LdDkk7H%2BvHGwAdUlm6EqGRsheZDJY4RZSc7S3D4ZKcmMhn%2BZTQcNNuCu4i4QvPI803k2HcVudC7v2o%2FqhC6D8U7WHX49tHCGjnsiIne%2BN2gqvEW1c5yYhXenJjTuk9C0G4g%2BgvVZaxnet60iRCD39YnbJQcY1XwbtxANJ%2Ba4vWb5InLA9A8xmcqSspdRwMs%2BQDOaYjw5zUZiVU9o4xpB%2BYRrc0ieVVqGZ%2BW%2Fb7s04pxTIUrx5rteGe%2FtPcPGMQju5%2F9%2FpXEM0IwowSYuYC3AXzH9qaplfddrCU6rGAD2RB4ZAYkuzaKu4w%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "West Ham Utd Away Shirt 25/26 Season Umbro Size Men’s XL Brand New With Tags", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/HA8AAeSwRRpq4IWF/s-l1600.jpg" },
       { store: "Umbro UK", price: 52.5, shipping: 3.99, currency: "GBP", url: "https://umbro.onepath.io/c/7551770/4136804/60189?prodsku=s74920&u=https%3A%2F%2Fwww.umbro.co.uk%2Fitem%2F12978%2Ffootball%2Fwest-ham-united-2526-away-shirt-ecru.html%3Fref%3DPPC&intsrc=CATF_39004", title: "Umbro West Ham United 25/26 Away Shirt - Ecru", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://www.umbro.co.uk/uploads/images/products/verylarge/umbro_westhamunited2526awayshirt_1756733612TM12498_140_1.jpg" },
       { store: "eBay DE", price: 39.9, shipping: 6.19, currency: "EUR", url: "https://www.ebay.de/itm/960239201349?_skw=West+Ham+United+Ausw%C3%A4rtstrikot&hash=itemdf92b76c45%3Ag%3AWlkAAeSwKl9rBdyh&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "West Ham United Trikot 2025/26 Away Umbro XXL 2XL Ecru Neu mit Etikett", inStock: true, sizes: ["M", "L"], imageUrl: "https://i.ebayimg.com/images/g/WlkAAeSwKl9rBdyh/s-l1600.jpg" },
+      { store: "Futbolmania", price: 48.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/tm12498-140", title: "Camiseta Umbro 2a West Ham 25 26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -55163,6 +55213,7 @@ const productsData = [
       { store: "eBay ES", price: 54.7, shipping: 34.16, currency: "EUR", url: "https://www.ebay.es/itm/336741350917?_skw=England+training+soccer+jersey&hash=item4e67593e05%3Ag%3AFwYAAeSwFuJqaVMj&amdata=enc%3AAQALAAABAACCtXRWQnOEpyOqnQQ8KGYEvv%2B9BflhnFs53sIrfBOvHak%2FHdG0frKOolr3LRw3J6BQHxSP6d394wOIpnXSCfhK9WZPj0aEDnzeyy9d7nN%2FKypwXacvE6ftuCwzkA9sS0EYZ6NAd%2BzzUA4p%2BebbGXCDgn%2B7z4psvPeGszmqfeHWblcMCs9PeU6gVTgHdqPFIQa2S8vuhk0TZy35GkoaxWYoDNSuX%2F7KsikxMUFDbPNsAYcPzpLdeTqyaP%2BbSSf8l5yRi0iGB6YTRdbHNlgj62cRCsWUp281muDCdU9lbzxeDO0gMDDIEDTKLx93ULTzpGG9TOOW%2B5DRm1ww3%2BLkybo%3D&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Auth Nike England Team World Cup 2026 Men's Football Soccer Training Kit Jersey", inStock: false, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/FwYAAeSwFuJqaVMj/s-l1600.jpg" },
       { store: "Futbol Emotion", price: 32.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Finglaterra-training-mundial-2026-blue", title: "Camiseta Nike Inglaterra Training Mundial 2026", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/323360/750/camiseta-nike-inglaterra-training-mundial-2026-blue-1.jpg" },
       { store: "FootStoreFR", price: 48.98, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiu3903-453-maillot-d-entrainement-angleterre-dri-fit-strike-coupe-du-monde-2026-obsidian-work-blue-white", title: "Maillot d'entraînement Angleterre Dri-FIT Strike Coupe du Monde 2026", inStock: true, sizes: ["XL"], imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-iu3903-453-obsidian-work-blue-white-6a763ba2c397c-1.webp" },
+      { store: "Futbolmania", price: 53.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ib4971-486", title: "Camiseta Nike Inglaterra entrenamiento Dri-Fit Strike", inStock: true, sizes: ["S", "M", "L", "XL"] },
     ],
   },
 {
@@ -55295,6 +55346,7 @@ const productsData = [
       { store: "ForumSport", price: 56.99, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45721129054&a=3013769&m=23805", title: "Nike inter de milan 26/27 entrenamiento camiseta de fútbol oficiales", inStock: true, sizes: ["XS", "S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001103712-00-P-X-20260701115202.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODMwMnxpbWFnZS9qcGVnfGFETTRMMmhsWlM4eE16ZzJORGt5TnpFNU9USTJNaTl0WldScFlYTmZNVEF3TVRFd016Y3hNbDh3TUY5UVgxZ3RNakF5TmpBM01ERXhNVFV5TURJdWFuQm58YmJmNGUzMjNkMzQwYzQ3MjQ1NjE0MjgxYjc0MjRhNmQxOTJhOWMzOWRlZTM0YzBjNzYyNzE4MTc2YmM3NTg0YQ&feedId=58083&k=dd2e196f67e3f3dcae87254d07527a22ee75a0ca" },
       { store: "Futbol Emotion", price: 37.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Finter-milan-training-2026-2027-blue", title: "Camiseta Nike Inter Milan Training 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/323253/750/camiseta-nike-inter-milan-training-2026-2027-blue-1.jpg" },
       { store: "Futbol Factory", price: 49.95, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-camiseta-de-entrenamiento-inter-de-milan-20262027-hombre-nike-amarillo-258918", title: "Camiseta de entrenamiento Inter de Milán 2026/2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://static.futbolfactory.es/products/258918_1.jpg" },
+      { store: "Futbolmania", price: 53.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ii2289-439", title: "Camiseta Nike Inter entrenamiento Dri-Fit Strike", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -55978,6 +56030,7 @@ const productsData = [
       { store: "Subside Sports", price: 109.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46920769329&a=3013769&m=130968", title: "Nike Barcelona Home Shirt 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/BarcaHSS2627-LL_a.jpg?height=8000" },
       { store: "ForumSport", price: 98.99, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45179354896&a=3013769&m=23805", title: "Nike barcelona 26/27 primera equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001091652-00-S-M-20260615155843.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODkzOHxpbWFnZS9qcGVnfGFEVXhMMmc1TWk4eE16Z3lPVEkxTXpjMU9UQXdOaTl0WldScFlYTmZNVEF3TVRBNU1UWTFNbDh3TUY5VFgwMHRNakF5TmpBMk1UVXhOVFU0TkRNdWFuQm58MmQ3M2M5MGI5Y2ZhNTg4M2JjMjM3NjhhOGUyY2MyN2Y1ZGE4NTFhZDAxZjkyOGM3YzkxYjQ1OWIxYzg4NGU3MQ&feedId=58083&k=084871f19a2f82af7055bb4a6ca78877227ff889" },
       { store: "Futbolmania", price: 107.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/ii1872-683", title: "Camiseta Nike Barcelona 26 27 Dri-Fit Stadium", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 117.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/ir0044-683", title: "Camiseta manga larga Nike Barcelona 26 27 Dri-Fit Stadium", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
       { store: "Unisport", price: 99.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/barcelona-camiseta-primera-equipacion-202627/462384/", title: "Barcelona Camiseta Primera Equipación 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
     ],
   },
@@ -56055,6 +56108,7 @@ const productsData = [
     offers: [
       { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fcelta-vigo-away-soccer-jersey-2026-27%3Fvariant%3D47976430764137", title: "Celta Vigo Away Soccer Jersey 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL", "4XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/CeltaVigoawayfan2026_27_2.webp?v=1788329578" },
       { store: "Futbol Emotion", price: 75.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fhummel%2Fcelta-de-vigo-segunda-equipacion-2026-2027-peacoat", title: "Camiseta Hummel Celta De Vigo Segunda Equipación 2026-2027", inStock: true, sizes: ["M", "L"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/380236/750/camiseta-hummel-celta-de-vigo-segunda-equipacion-2026-2027-peacoat-1.jpg" },
+      { store: "Futbolmania", price: 78.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/236409-7666", title: "Camiseta Hummel 2a Celta de Vigo 26 27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -56119,6 +56173,7 @@ const productsData = [
       { store: "FootStoreES", price: 64.31, shipping: 8.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45931747633&a=3013769&m=65912", title: "Camiseta de entrenamiento Atlético Madrid Strike 2026/27", inStock: false, sizes: ["M"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fn%2Fi%2Fnike-ii2770-702-volt-deep-royal-blue-deep-royal-blue-6a763c2197c53-1.jpg&feedId=89032&k=f6448f2863ee579d3859870cf7e07d2c4442286c" },
       { store: "Futbol Factory", price: 34.95, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-camiseta-de-entrenamiento-atletico-de-madrid-20262027-tr-nino-nike-amarillo-258569", title: "Camiseta de entrenamiento Atlético de Madrid 2026/2027 TR", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://static.futbolfactory.es/products/258569_1.jpg" },
       { store: "Futbol Emotion", price: 43.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Fatl-madrid-training-2026-2027-volt-green", title: "Camiseta Nike Atlético de Madrid Training 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/323171/750/camiseta-nike-atl-madrid-training-2026-2027-volt-green-1.jpg" },
+      { store: "Futbolmania", price: 53.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ii2299-702", title: "Camiseta Nike Atlético entrenamiento Dri-Fit Strike", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -56487,6 +56542,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 37.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fcastore%2Feverton-fc-tercera-equipacion-2025-2026-black-onyx-surf-the-web-yellow", title: "Camiseta Castore Everton FC Tercera Equipación 2025-2026", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/262739/750/camiseta-castore-everton-fc-tercera-equipacion-2025-2026-black-onyx-surf-the-web-yellow-1.jpg" },
       { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Feverton-third-away-soccer-jersey-2025-26%3Fvariant%3D42689551728745", title: "Everton Third Away Soccer Jersey 2025/26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/Everton_Third_Away_Jersey_202526_1.png?v=1763358684" },
       { store: "eBay GB", price: 31.9, shipping: 2.94, currency: "GBP", url: "https://www.ebay.co.uk/itm/397378999891?_skw=Everton+third+soccer+jersey&hash=item5c85a25653%3Ag%3ACisAAeSwEE5pOcPh&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7nqXVELVd15aHe0zRMy8vh7uqhcP2IpFPcz4PCo5pGeNU8MzAPs6UiLrhPKMuB3kbLj70u1xBO92ILAkijXh6kI5R9xC169ug%2B9O5vWcJVZAyjzeuNR6BwfNsRDkFIk2V9d98PQH7OuPtDAIm%2FMB97BvLGUo5x7yjlaOOD07Fcf8tz3dcB7AvguhCf6UwI06RxSSEywUhN9AtwQapckKJbc%2Fs%2BwHCJZlH1HNlMQtalzZbod0XuNbElvl814qzl3t4HqqoHKHLFlKQ40Yx7H8wM4gm0Pljbj9n3oEZHToFfy8ns8CnF%2Fm2BwE1cCEMCwQH8%3D&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Everton Fc Castore 25/26 third shirt Brand new with tags Size Large mens", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/CisAAeSwEE5pOcPh/s-l1600.jpg" },
+      { store: "Futbolmania", price: 48.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/tm11519-013", title: "Camiseta Castore 3a Everton FC 25 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -56499,6 +56555,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "Futbol Emotion", price: 39.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fcastore%2Ffeyenoord-segunda-equipacion-2025-2026-polar-night", title: "Camiseta Castore Feyenoord Segunda Equipación 2025-2026", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/262723/750/camiseta-castore-feyenoord-segunda-equipacion-2025-2026-polar-night-1.jpg" },
+      { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/tm12229-128", title: "Camiseta Castore 2a Feyenoord 25 26", inStock: true, sizes: ["S", "M", "L", "XL"] },
     ],
   },
 {
@@ -56511,6 +56568,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "Futbol Emotion", price: 39.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fcastore%2Ffeyenoord-primera-equipacion-2025-2026-redwhite", title: "Camiseta Castore Feyenoord Primera Equipación 2025-2026", inStock: true, sizes: ["S"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/262722/750/camiseta-castore-feyenoord-primera-equipacion-2025-2026-redwhite-1.jpg" },
+      { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/tm12221-071", title: "Camiseta Castore Feyenoord 25 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -56550,6 +56608,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "Futbol Emotion", price: 39.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fjoma%2Fhellas-verona-primera-equipacion-2025-2026-yellow", title: "Camiseta Joma Hellas Verona Primera Equipación 2025-2026", inStock: true, sizes: ["XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/282464/750/camiseta-joma-hellas-verona-primera-equipacion-2025-2026-yellow-1.jpg" },
+      { store: "Futbolmania", price: 37.5, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ti10601c0101", title: "Camiseta Joma Hellas Verona 25 26", inStock: true, sizes: ["XS", "S", "M", "XL", "XXL"] },
     ],
   },
 {
@@ -56660,6 +56719,7 @@ const productsData = [
     offers: [
       { store: "Futbol Emotion", price: 36.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fjoma%2Fvillarreal-cf-tercera-equipacion-2025-2026-dark-blue", title: "Camiseta Joma Villarreal Cf Tercera Equipación 2025-2026", inStock: true, sizes: ["S"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/282463/750/camiseta-joma-villarreal-cf-tercera-equipacion-2025-2026-dark-blue-1.jpg" },
       { store: "eBay", price: 209.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/366776563584?_skw=Villarreal+third+soccer+jersey&hash=item5565963780%3Ag%3AqZYAAeSwr0dq53fo&amdata=enc%3AAQALAAABAOf5zIIojhOf%2BkQK%2Bxzjn7n4M9T1d6XPMR29byjKY4ezDSen7QRa5bkaePM5me7EV2DtM2%2FKTp2109hUjrlKknnyA19o8p20tQvPQJY7dTw6B0%2FUfPZc2T7jsCwYnIU%2BfavH9OWKMcwF%2BnaRCbrLPp0fjG%2BhTL5Z2BeHmssWebRT38aLYSKprB4YlobabE1NYjEgOP91R76TVI%2BCgg9RYDua%2FuznzLuhzqk9MXXibEQv9U4nPpJfwcWRO8ZrppfB%2Ba5PqYp79L9R9BvRhFpnMbSHkgVkO5b3NcEjKTqBiXqnrLHnpc8q3UfxXkG3jbH%2B8QiluSWBW%2Fy8n%2FE1Hs0E%2BmU%3D&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Joma Villarreal 2025-26 Third Jersey Navy LaLiga Spain New", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/qZYAAeSwr0dq53fo/s-l1600.jpg" },
+      { store: "Futbolmania", price: 37.5, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ai10601c0203", title: "Camiseta Joma 3a Villarreal 25 26", inStock: true, sizes: ["S", "M"] },
     ],
   },
 {
@@ -56684,6 +56744,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "Futbol Emotion", price: 35.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fcastore%2Fathletic-club-bilbao-tercera-equipacion-2025-2026-ocean-wave-cascade", title: "Camiseta Castore Athletic Club Bilbao Tercera Equipación 2025-2026", inStock: true, sizes: ["XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/262663/750/camiseta-castore-athletic-club-bilbao-tercera-equipacion-2025-2026-ocean-wave-cascade-1.jpg" },
+      { store: "Futbolmania", price: 45.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/tm11107-030", title: "Camiseta Castore 3a Athletic Club 25 26", inStock: true, sizes: ["S", "M", "L", "XL"] },
     ],
   },
 {
@@ -56704,6 +56765,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 143.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Fatl-madrid-primera-equipacion-authentic-2026-2027-white", title: "Camiseta Nike Authentic Atlético de Madrid Primera Equipación 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/335917/750/camiseta-nike-atl-madrid-primera-equipacion-authentic-2026-2027-white-1.jpg" },
       { store: "FootStoreFR", price: 97.98, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fiq6643-101-maillot-domicile-atletico-madrid-2026-27-white-university-red-deep-royal-blue", title: "Maillot Domicile Atlético Madrid 2026/27", inStock: false, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-iq6643-101-white-university-red-deep-royal-blue-6a7afb583b3dc-1.webp" },
       { store: "Futbolmania", price: 117.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/iq6643-101", title: "Camiseta manga larga Nike Atlético 26 27 Dri-Fit Stadium", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
+      { store: "Futbolmania", price: 107.99, shipping: 0.0, currency: "EUR", url: "https://www.futbolmania.com/es/ii1893-101", title: "Camiseta Nike Atlético 26 27 Dri-Fit Stadium", inStock: true, sizes: ["XS", "S", "M", "L", "XL"] },
       { store: "Unisport", price: 84.95, shipping: 0.0, currency: "EUR", url: "https://www.unisportstore.es/camisetas-de-futbol/atletico-madrid-camiseta-primera-equipacion-202627-mangas-largas/480317/", title: "Atletico Madrid Camiseta Primera Equipación 2026/27 Mangas largas", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
     ],
   },
@@ -56806,6 +56868,7 @@ const productsData = [
       { store: "Futbol Emotion", price: 57.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fcastore%2Feverton-fc-primera-equipacion-2025-2026-surf-the-web-blue", title: "Camiseta Castore Everton FC Primera Equipación 2025-2026", inStock: true, sizes: ["S", "M"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/262737/750/camiseta-castore-everton-fc-primera-equipacion-2025-2026-surf-the-web-blue-1.jpg" },
       { store: "eBay ES", price: 74.75, shipping: 29.16, currency: "EUR", url: "https://www.ebay.es/itm/188709964811?_skw=Everton+home+soccer+jersey&hash=item2beffd8c0b%3Ag%3A-uAAAeSwZlJqaVXv&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "CAMISETA DE FUTBOL EVERTON 2025/26 HOME XL AZUL GRISÁCEO CASTORE MANGA CORTA", inStock: false, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/-uAAAeSwZlJqaVXv/s-l1600.jpg" },
       { store: "eBay DE", price: 71.29, shipping: 18.52, currency: "EUR", url: "https://www.ebay.de/itm/358390800231?_skw=Everton+Heimtrikot&hash=item5371c19f67%3Ag%3AJFIAAeSwAUppym-l&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "2025-26 Everton Home Shirt [New]", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/JFIAAeSwAUppym-l/s-l1600.jpg" },
+      { store: "Futbolmania", price: 48.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/tm11499-033", title: "Camiseta Castore Everton FC 25 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -57020,6 +57083,7 @@ const productsData = [
     offers: [
       { store: "Futbol Factory", price: 54.95, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-camiseta-valencia-cf-20262027-prematch-nino-puma-rojo-260487", title: "Camiseta Valencia CF 2026/2027 Prematch", inStock: false, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://static.futbolfactory.es/products/260487_1_v2.jpg" },
       { store: "Futbol Emotion", price: 51.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fvalencia-cf-pre-match-home-2026-2027-puma-white", title: "Camiseta Puma Valencia Cf Pre-Match Home 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332118/750/camiseta-puma-valencia-cf-pre-match-home-2026-2027-blanco-1.jpg" },
+      { store: "Futbolmania", price: 63.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/786878-01", title: "Camiseta Puma Valencia Pre-Match", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -57034,6 +57098,7 @@ const productsData = [
       { store: "Futbol Factory", price: 39.95, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-camiseta-de-entrenamiento-valencia-cf-20262027-hombre-puma-blanco-260493", title: "Camiseta de entrenamiento Valencia CF 2026/2027", inStock: false, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://static.futbolfactory.es/products/260493_1_v2.jpg" },
       { store: "Futbol Emotion", price: 41.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fvalencia-cf-training-2026-2027-puma-white-flat-medium-gray-0", title: "Camiseta Puma Valencia Cf Training 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332124/750/camiseta-puma-valencia-cf-training-2026-2027-puma-white-flat-medium-gray-1.jpg" },
       { store: "Futbol Emotion", price: 28.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fvalencia-cf-training-2026-2027-puma-white-flat-medium-gray", title: "Camiseta Puma Valencia CF Training 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332126/750/camiseta-puma-valencia-cf-training-2026-2027-puma-white-flat-medium-gray-1.jpg" },
+      { store: "Futbolmania", price: 43.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/790407-08", title: "Camiseta sin mangas Puma Valencia entrenamiento", inStock: true, sizes: ["M", "L", "XXL"] },
     ],
   },
 {
@@ -57142,6 +57207,7 @@ const productsData = [
       { store: "Futbol Factory", price: 74.95, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-camiseta-1a-equipacion-malaga-cf-20262027-nino-hummel-azul-260937", title: "Camiseta 1ª Equipación Málaga CF 2026/2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://static.futbolfactory.es/products/260937_1.jpg" },
       { store: "ForumSport", price: 79.99, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46206713657&a=3013769&m=23805", title: "Hummel malaga 26/27 primera equipacion camiseta de fútbol oficiales", inStock: true, sizes: ["M", "L"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001139395-00-P-X-20260929112940.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzMxMHxpbWFnZS9qcGVnfGFHUTVMMmhrWVM4eE5EQTBOamMyT0RFMk9EazVNQzl0WldScFlYTmZNVEF3TVRFek9UTTVOVjh3TUY5UVgxZ3RNakF5TmpBNU1qa3hNVEk1TkRBdWFuQm58Y2MzYTRhOWM5NmY5MTdhNjRhNDIyNTc5OGI1ODFmNGQ3YTE1YTU4MDNhODI2ZmVhMDIyODFlMTM2N2IxNTBmMA&feedId=58083&k=bdd1578bddd1cdcd36c370675332700676fdd28b" },
       { store: "Futbol Emotion", price: 79.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fhummel%2Fmalaga-cf-primera-equipacion-2026-2027-little-boy-blue", title: "Camiseta Hummel Malaga Cf Primera Equipación 2026-2027", inStock: true, sizes: ["L"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/380269/750/camiseta-hummel-malaga-cf-primera-equipacion-2026-2027-little-boy-blue-1.jpg" },
+      { store: "Futbolmania", price: 78.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/236052-7433", title: "Camiseta Hummel Málaga 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL"] },
     ],
   },
 {
@@ -57173,6 +57239,7 @@ const productsData = [
     offers: [
       { store: "Futbol Factory", price: 49.95, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-camiseta-de-entrenamiento-manchester-city-20262027-nino-puma-negro-260531", title: "Camiseta de entrenamiento Manchester City 2026/2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://static.futbolfactory.es/products/260531_1.jpg" },
       { store: "Futbol Emotion", price: 36.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fmanchester-city-training-2026-2027-dewdrop-blue-jewel", title: "Camiseta Puma Manchester City Training 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332067/750/camiseta-puma-manchester-city-training-2026-2027-dewdrop-blue-jewel-1.jpg" },
+      { store: "Futbolmania", price: 48.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/786214-20", title: "Camiseta Puma Manchester City entrenamiento", inStock: true, sizes: ["M"] },
     ],
   },
 {
@@ -57214,6 +57281,7 @@ const productsData = [
       { store: "FootStoreES", price: 44.99, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45725057173&a=3013769&m=65912", title: "Camiseta de Entrenamiento PSG Energy 2026/27", inStock: true, sizes: ["S", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2Fcatalog%2Fproduct%2Fn%2Fi%2Fnike-io3451-674-6af33c2a5556e-1.jpg&feedId=89032&k=9b66df47dd48bd0848068e8c1a18b58b132951cb" },
       { store: "Futbol Emotion", price: 48.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Fpsg-training-2026-2027-black", title: "Camiseta Nike Psg Training 2026-2027", inStock: true, sizes: ["M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/323278/750/camiseta-nike-psg-training-2026-2027-black-1.jpg" },
       { store: "FootStoreFR", price: 44.99, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fio3451-674-maillot-d-entrainement-psg-energy-2026-27-pink-beam-black-black-field-silver", title: "Maillot d'entraînement PSG Energy 2026/27", inStock: true, sizes: ["S", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-io3451-674-6af33c2a5556e-1.webp" },
+      { store: "Futbolmania", price: 53.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ii2279-010", title: "Camiseta Nike PSG entrenamiento Dri-Fit Strike", inStock: true, sizes: ["M", "L", "XL"] },
     ],
   },
 {
@@ -57227,6 +57295,7 @@ const productsData = [
     offers: [
       { store: "Futbol Factory", price: 39.95, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-camiseta-real-betis-20262027-prematch-nino-hummel-verde-262122", title: "Camiseta Real Betis 2026/2027 Prematch", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://static.futbolfactory.es/products/262122_1.jpg" },
       { store: "Futbol Emotion", price: 49.95, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fhummel%2Freal-betis-pre-match-2026-2027-fern-green", title: "Camiseta Hummel Real Betis Pre-Match 2026-2027", inStock: true, sizes: ["S", "L", "XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/366319/750/camiseta-hummel-real-betis-pre-match-2026-2027-verde-1.jpg" },
+      { store: "Futbolmania", price: 48.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/237800-6029", title: "Camiseta Hummel Betis Pre-Match", inStock: true, sizes: ["S", "M", "L", "XL", "XXL", "3XL"] },
     ],
   },
 {
@@ -58490,6 +58559,7 @@ const productsData = [
       { store: "eBay", price: 38.99, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/407165532934?_skw=FC+Porto+away+soccer+jersey&hash=item5eccf4fb06%3Ag%3AtEAAAeSwZuRqi566&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "Fc Porto 26/27 Away Soccer Jersey", inStock: false, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/tEAAAeSwZuRqi566/s-l1600.jpg" },
       { store: "Pro:Direct ES", price: 68.0, shipping: 3.62, currency: "EUR", url: "https://www.prodirectsport.es/products/camiseta-de-visitante-del-fc-porto-de-new-balance-para-la-temporada-26-27-replica-para-hombre-4007264", title: "New Balance FC Porto 26/27 Away Shirt", inStock: false, sizes: ["L"], imageUrl: "https://cdn.shopify.com/s/files/1/0781/2900/4760/files/4007264_main.jpg?v=1790857503" },
       { store: "Futbol Emotion", price: 84.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnew-balance%2Ffc-porto-segunda-equipacion-2026-2027-sand", title: "Camiseta New Balance Fc Porto Segunda Equipación 2026-2027", inStock: true, sizes: ["S", "XL", "XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/323788/750/camiseta-new-balance-fc-porto-segunda-equipacion-2026-2027-sand-1.jpg" },
+      { store: "Futbolmania", price: 93.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/mt6286xy-awy", title: "Camiseta New Balance 2a Porto 26 27", inStock: true, sizes: ["S", "M", "L", "XXL"] },
     ],
   },
 {
@@ -63535,6 +63605,7 @@ const productsData = [
     offers: [
       { store: "PlanetFoot", price: 89.89, shipping: 0.0, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fmaillot-domicile-girona-fc-homme-2026-27-rouge-blanc-786186-01%3Fvariant%3D54556877750613", title: "Maillot Domicile Girona FC Homme 2026/27 Rouge Blanc", inStock: true, sizes: ["S", "M", "L"], imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/maillot-domicile-girona-fc-homme-2026-27-rouge-blanc-786186-01-2.webp?v=1790009821" },
       { store: "Futbol Emotion", price: 79.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fgirona-fc-primera-equipacion-2026-2027-puma-red-puma-white", title: "Camiseta Puma Girona Fc Primera Equipación 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332045/750/camiseta-puma-girona-fc-primera-equipacion-2026-2027-puma-red-puma-white-1.jpg" },
+      { store: "Futbolmania", price: 78.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/949225-01", title: "Camiseta Puma Girona 26 27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -69580,6 +69651,7 @@ const productsData = [
     brand: "puma",
     offers: [
       { store: "Futbol Emotion", price: 49.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fac-milan-primera-equipacion-2025-2026-mujer-red", title: "Camiseta Puma AC Milan Primera Equipación 2025-2026 Mujer", inStock: true, sizes: ["M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/263915/750/camiseta-puma-ac-milan-primera-equipacion-2025-2026-mujer-red-1.jpg" },
+      { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/779964-01", title: "Camiseta Puma Milan mujer 25 26", inStock: true, sizes: ["S", "M", "XL"] },
     ],
   },
 {
@@ -69613,6 +69685,7 @@ const productsData = [
     brand: "puma",
     offers: [
       { store: "Futbol Emotion", price: 84.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fac-milan-primera-equipacion-2026-2027-mujer-puma-black-for-all-time-red", title: "Camiseta Puma AC Milan Primera Equipación 2026-2027 Mujer", inStock: true, sizes: ["XS", "S", "M", "L"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/328566/750/camiseta-puma-ac-milan-primera-equipacion-2026-2027-mujer-puma-black-for-all-time-red-1.jpg" },
+      { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/784123-01", title: "Camiseta Puma Milan mujer 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL"] },
     ],
   },
 {
@@ -69799,6 +69872,7 @@ const productsData = [
     brand: "macron",
     offers: [
       { store: "Futbol Emotion", price: 33.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fmacron%2Fud-almeria-primera-equipacion-2025-2026-red-white", title: "Camiseta Macron Ud Almeria Primera Equipación 2025-2026", inStock: true, sizes: ["XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/290217/750/camiseta-macron-ud-almeria-primera-equipacion-2025-2026-red-white-1.jpg" },
+      { store: "Futbolmania", price: 42.5, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/600091560001", title: "Camiseta Macron Almeria 25 26", inStock: true, sizes: ["S", "XXL"] },
     ],
   },
 {
@@ -70071,6 +70145,7 @@ const productsData = [
     ageGroup: "women",
     offers: [
       { store: "Futbol Emotion", price: 89.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fcastore%2Fathletic-club-bilbao-primera-equipacion-2026-2027-mujer-red", title: "Camiseta Castore Athletic Club Bilbao Primera Equipación 2026-2027 Mujer", inStock: true, sizes: ["L"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/330367/750/camiseta-castore-athletic-club-bilbao-primera-equipacion-2026-2027-mujer-red-1.jpg" },
+      { store: "Futbolmania", price: 93.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/psw00422acb-g025", title: "Camiseta Castore Athletic Club mujer 26 27", inStock: true, sizes: ["XS", "S", "M", "L", "XL"] },
     ],
   },
 {
@@ -70384,6 +70459,7 @@ const productsData = [
     brand: "nike",
     offers: [
       { store: "Futbol Emotion", price: 37.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Ffc-barcelona-training-2026-2027-mujer-noble-red", title: "Camiseta Nike Fc Barcelona Training 2026-2027 Mujer", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/323232/750/camiseta-nike-fc-barcelona-training-2026-2027-mujer-noble-red-1.jpg" },
+      { store: "Futbolmania", price: 53.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ii2342-621", title: "Camiseta Nike Barcelona mujer entrenamiento Dri-Fit Strike", inStock: true, sizes: ["XS", "S", "M", "L", "XL"] },
     ],
   },
 {
@@ -70811,6 +70887,7 @@ const productsData = [
     brand: "hummel",
     offers: [
       { store: "Futbol Emotion", price: 29.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fhummel%2Fcelta-de-vigo-training-2026-2027-blue-bell", title: "Camiseta Hummel Celta De Vigo Training 2026-2027", inStock: true, sizes: ["XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/380244/750/camiseta-hummel-celta-de-vigo-training-2026-2027-blue-bell-1.jpg" },
+      { store: "Futbolmania", price: 29.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/238720-7431", title: "Camiseta Hummel Celta de Vigo entrenamiento Core 2.0", inStock: true, sizes: ["S", "M", "L", "XL"] },
     ],
   },
 {
@@ -70911,6 +70988,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "Futbol Emotion", price: 44.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fcastore%2Fclub-brujas-primera-equipacion-2025-2026-caviar-french-blue", title: "Camiseta Castore Club Brujas Primera Equipación 2025-2026", inStock: true, sizes: ["S"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/262714/750/camiseta-castore-club-brujas-primera-equipacion-2025-2026-caviar-french-blue-1.jpg" },
+      { store: "Futbolmania", price: 45.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/tm13661-013", title: "Camiseta Castore Club Brugge 25 26", inStock: true, sizes: ["XS", "S"] },
     ],
   },
 {
@@ -71186,6 +71264,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "Futbol Emotion", price: 35.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fcastore%2Ffc-zurich-primera-equipacion-2025-2026-white-sulate", title: "Camiseta Castore FC Zurich Primera Equipación 2025-2026", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/262720/750/camiseta-castore-fc-zurich-primera-equipacion-2025-2026-white-sulate-1.jpg" },
+      { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/tm12450-003", title: "Camiseta Castore FC Zurich 25 26", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -71287,6 +71366,7 @@ const productsData = [
     brand: "puma",
     offers: [
       { store: "Futbol Emotion", price: 79.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fgirona-fc-segunda-equipacion-2026-2027-puma-black-flat-dark-gray", title: "Camiseta Puma Girona Fc Segunda Equipación 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332043/750/camiseta-puma-girona-fc-segunda-equipacion-2026-2027-puma-black-flat-dark-gray-1.jpg" },
+      { store: "Futbolmania", price: 78.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/949227-05", title: "Camiseta Puma 2a Girona 26 27", inStock: true, sizes: ["L", "XL", "XXL"] },
     ],
   },
 {
@@ -71511,6 +71591,7 @@ const productsData = [
     offers: [
       { store: "Futbol Emotion", price: 39.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Finter-milan-primera-equipacion-2025-2026-mujer-lyon-blue-black-chlorine-blue-full-sponsor", title: "Camiseta Nike Inter Milan Primera Equipación 2025-2026 Mujer", inStock: true, sizes: ["XS", "L"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/260749/750/camiseta-nike-inter-milan-primera-equipacion-2025-2026-mujer-lyon-blue-black-chlorine-blue-full-sponsor-1.jpg" },
       { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Finter-milan-womens-home-soccer-jersey-2025-26%3Fvariant%3D42557131194473", title: "Inter Milan Women's Home Soccer Jersey 2025/26", inStock: false, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/f67680e1cae19300b5c138056d2749ec.png?v=1758073663" },
+      { store: "Futbolmania", price: 60.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/hj5097-439", title: "Camiseta Nike Inter mujer 25 26 Dri-Fit Stadium", inStock: true, sizes: ["S"] },
     ],
   },
 {
@@ -71738,6 +71819,7 @@ const productsData = [
     brand: "adidas",
     offers: [
       { store: "Futbol Emotion", price: 59.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fjuventus-tercera-equipacion-2025-2026-mujer-black-ecru-tint", title: "Camiseta adidas Juventus Tercera Equipación 2025-2026 Mujer", inStock: true, sizes: ["XS", "S"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/271443/750/camiseta-adidas-juventus-tercera-equipacion-2025-2026-mujer-black-ecru-tint-1.jpg" },
+      { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/kc3491", title: "Camiseta adidas 3a Juventus mujer 25 26", inStock: true, sizes: ["XS", "S", "L", "XL"] },
     ],
   },
 {
@@ -72036,6 +72118,7 @@ const productsData = [
     brand: "puma",
     offers: [
       { store: "Futbol Emotion", price: 67.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fcd-leganes-primera-equipacion-2026-2027-puma-white-clyde-royal", title: "Camiseta Puma Cd Leganés Primera Equipación 2026-2027", inStock: true, sizes: ["M", "L", "XL", "XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332051/750/camiseta-puma-cd-leganes-primera-equipacion-2026-2027-puma-white-clyde-royal-1.jpg" },
+      { store: "Futbolmania", price: 78.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/949230-01", title: "Camiseta Puma Leganés 26 27", inStock: true, sizes: ["XXL"] },
     ],
   },
 {
@@ -73652,6 +73735,7 @@ const productsData = [
     brand: "joma",
     offers: [
       { store: "Futbol Emotion", price: 79.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fjoma%2Freal-sociedad-segunda-equipacion-2026-2027-nino-black", title: "Camiseta Joma Real Sociedad Segunda Equipación 2026-2027 Niño", inStock: true, sizes: ["7-8", "9-10"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/362640/750/camiseta-joma-real-sociedad-segunda-equipacion-2026-2027-nino-black-1.jpg" },
+      { store: "Futbolmania", price: 83.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ux10601d0102", title: "Camiseta Joma 2a Real Sociedad 26 27", inStock: true, sizes: ["L", "XXL", "3XL"] },
     ],
   },
 {
@@ -74159,6 +74243,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "Futbol Emotion", price: 44.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fcastore%2Fslavia-praga-primera-equipacion-2025-2026-brillant-white-scarlet", title: "Camiseta Castore Slavia Praga Primera Equipación 2025-2026", inStock: true, sizes: ["S"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/262716/750/camiseta-castore-slavia-praga-primera-equipacion-2025-2026-brillant-white-scarlet-1.jpg" },
+      { store: "Futbolmania", price: 45.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/tm12981-005", title: "Camiseta Castore Slavia Praga 25 26", inStock: true, sizes: ["XS", "S", "XXL"] },
     ],
   },
 {
@@ -75907,6 +75992,7 @@ const productsData = [
     brand: "adidas",
     offers: [
       { store: "Futbol Emotion", price: 34.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fgermany-dfb-pre-match-away-mundial-2026-flash-aqua-flash-aqua", title: "Camiseta adidas Alemania Pre-Match Away Mundial 2026", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/311626/750/camiseta-adidas-germany-dfb-pre-match-away-mundial-2026-flash-aqua-flash-aqua-1.jpg" },
+      { store: "Futbolmania", price: 42.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jz4578", title: "Camiseta adidas 2a Alemania Pre-Match", inStock: true, sizes: ["S", "M", "XXL"] },
     ],
   },
 {
@@ -76423,6 +76509,7 @@ const productsData = [
     brand: "nike",
     offers: [
       { store: "Futbol Emotion", price: 58.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Finter-milan-pre-match-2026-2027-blue", title: "Camiseta Nike Inter Milan Pre-Match 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/323249/750/camiseta-nike-inter-milan-pre-match-2026-2027-blue-1.jpg" },
+      { store: "Futbolmania", price: 68.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/ii3114-409", title: "Camiseta Nike Inter Pre-Match Dri-Fit", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -76557,6 +76644,7 @@ const productsData = [
     brand: "puma",
     offers: [
       { store: "Futbol Emotion", price: 22.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fmanchester-city-pre-match-2025-2026-silver-sky", title: "Camiseta Puma Manchester City Pre-Match 2025-2026", inStock: true, sizes: ["L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/262461/750/camiseta-puma-manchester-city-pre-match-2025-2026-silver-sky-1.jpg" },
+      { store: "Futbolmania", price: 32.5, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/782167-10", title: "Camiseta Puma Manchester City Pre-Match 25 26", inStock: true, sizes: ["S", "M"] },
     ],
   },
 {
@@ -76636,6 +76724,7 @@ const productsData = [
     brand: "puma",
     offers: [
       { store: "Futbol Emotion", price: 44.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fpuma%2Fportugal-training-mundial-2026-ocean-tropic-silver-mist", title: "Camiseta Puma Portugal Training Mundial 2026", inStock: true, sizes: ["S", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/286608/750/camiseta-puma-portugal-training-mundial-2026-ocean-tropic-silver-mist-1.jpg" },
+      { store: "Futbolmania", price: 48.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/784767-15", title: "Camiseta Puma Portugal entrenamiento", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
     ],
   },
 {
@@ -76759,6 +76848,7 @@ const productsData = [
     brand: "adidas",
     offers: [
       { store: "Futbol Emotion", price: 48.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Freal-madrid-training-ucl-2026-2027-whiterich-green", title: "Camiseta adidas Real Madrid Training UCL 2026-2027", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/332461/750/camiseta-adidas-real-madrid-training-ucl-2026-2027-whiterich-green-1.jpg" },
+      { store: "Futbolmania", price: 53.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/kz2489", title: "Camiseta adidas Real Madrid entrenamiento UCL", inStock: true, sizes: ["XS", "S", "M", "L", "XL", "XXL", "3XL"] },
     ],
   },
 {
@@ -78992,6 +79082,7 @@ const productsData = [
     offers: [
       { store: "Futbol Emotion", price: 94.99, shipping: 0.0, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fadidas%2Fsevilla-fc-primera-equipacion-2026-2027-white", title: "Camiseta adidas Sevilla Fc Primera Equipación 2026-2027", inStock: true, sizes: ["XXL"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/401783/750/camiseta-adidas-sevilla-fc-primera-equipacion-2026-2027-white-1.jpg" },
       { store: "FansJerseyHub", price: 29.99, shipping: 0.0, currency: "USD", url: "https://www.awin1.com/cread.php?awinmid=126139&awinaffid=3013769&ued=https%3A%2F%2Ffansjerseyhub1.com%2Fproducts%2Fsevilla-home-soccer-jersey-2026-27%3Fvariant%3D68086139486313", title: "Sevilla Home Soccer Jersey 2026/27", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://cdn.shopify.com/s/files/1/0650/0725/5657/files/SevillahomeJersey202627_2.webp?v=1794809110" },
+      { store: "Futbolmania", price: 93.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/jz7290", title: "Camiseta adidas Sevilla 26 27", inStock: true, sizes: ["XXL"] },
     ],
   },
 {
@@ -90681,6 +90772,7 @@ const productsData = [
       { store: "ForumSport", price: 95.99, shipping: 3.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=43698238087&a=3013769&m=23805", title: "Puma manchester city 25/26 cuarta equipacion authentic camiseta de fútbol oficiales", inStock: true, sizes: ["S"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001080498-00-S-M-20251020153911.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NjIxMXxpbWFnZS9qcGVnfGFHWTRMMmhoWVM4eE16STFPRGszTmpBd01qQTNPQzl0WldScFlYTmZNVEF3TVRBNE1EUTVPRjh3TUY5VFgwMHRNakF5TlRFd01qQXhOVE01TVRFdWFuQm58NGM5ZGU0MTFjY2IyZmViYTQwNTE3MWViMzRhNGQxZTY4MGU2MmQyMjNiNDJkNTg0NDIyMWE4MTUwNjNjZTNiYw&feedId=58083&k=3716a60d8e5353625003eef0f97be16a7ea6af49" },
       { store: "Pro:Direct Soccer", price: 35.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/puma-manchester-city-25-26-fourth-shirt-green-terrain-mens-replica-1034140", title: "Puma Manchester City 25/26 Fourth Shirt", inStock: false, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/1034140_main.jpg?v=1796202488" },
       { store: "Futbolmania", price: 50.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/782692-04", title: "Camiseta Puma 4a Manchester City 25 26", inStock: true, sizes: ["S", "M", "L", "XL"] },
+      { store: "Futbolmania", price: 80.0, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/782691-04", title: "Camiseta Puma 4a Manchester City authentic 25 26", inStock: true, sizes: ["S", "M", "L"] },
       { store: "Open Sports", price: 99999.0, shipping: 0.0, currency: "ARS", url: "https://www.opensports.com.ar/camiseta-puma-manchester-city-4th-2025-2026-78269204.html", title: "Camiseta Puma Manchester City 4Th 2025/2026", inStock: true, sizes: ["S"] },
     ],
   },
