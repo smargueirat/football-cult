@@ -244,7 +244,8 @@ def main():
         current = parse(open(os.path.join(REPO, path), encoding="utf-8").read())
         live = {k for k, v in current.items() if v["urls"]}
         if section == "botas":  # Soicos vencido: boots.ts no lo publica (soicosFresh), su URL redirige hasta que vuelva
-            live -= {k for k, v in current.items() if v["urls"] & expired_soicos()}
+            gone = expired_soicos()
+            live -= {k for k, v in current.items() if v["urls"] and v["urls"] <= gone}
         history = {}
         for commit in git("log", "--format=%H", "--", path).split():
             try:

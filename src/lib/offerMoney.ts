@@ -195,6 +195,11 @@ export const SHIPPING_KNOWN_FOR: Record<string, readonly string[] | "all"> = {
   // River y Boca no publican el coste: la minería guarda 0, se calcula en la tienda.
   "Tienda River": [],
   "Boca Shop": [],
+  // Open Sports: gratis desde $149.999, por debajo no lo publica (2026-12-28).
+  "Open Sports": [],
+  // Dexter y Stock Center: a sucursal $10.999, gratis desde $159.999 (attach_nocommission.py).
+  Dexter: ["AR"],
+  "Stock Center": ["AR"],
 };
 
 // Tarifa a domicilio (EUR) a otros países, leída de la página de envíos de la

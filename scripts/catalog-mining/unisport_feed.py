@@ -21,8 +21,9 @@ import gzip, html, json, os, re, sys, time, urllib.error, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MPNS = os.path.join(HERE, "..", "..", "src", "data", "offerMpns.json")
+GEAR_MPNS = os.path.join(HERE, "..", "gear-mining", "gear_mpns.json")  # ropa y entrenamiento
 DATA = os.path.join(HERE, "..", "..", "src", "data")
-CATALOGS = ["products.ts", "boots.ts", "gloves.ts"]
+CATALOGS = ["products.ts", "boots.ts", "gloves.ts", "balls.ts", "apparel.ts", "training.ts"]
 OUT = os.path.expanduser("~/fc-data/feeds/UNISPORT.json")
 MAP = os.path.expanduser("~/fc-data/feeds/UNISPORT_MAP.json")
 UA = "Mozilla/5.0 (compatible; price-check/1.0; +https://football-cult.com)"
@@ -108,7 +109,8 @@ def main(argv):
     limit = int(argv[argv.index("--limit") + 1]) if "--limit" in argv else None
     out = next((a for a in argv if a.endswith(".json")), OUT)
     urls = {u for f in CATALOGS for u in re.findall(r'url: "([^"]+)"', open(os.path.join(DATA, f), encoding="utf-8").read())}
-    ours = {c.strip().upper() for u, c in json.load(open(MPNS)).items() if u in urls and c and len(c.strip()) >= 5}
+    codes = {**json.load(open(MPNS)), **json.load(open(GEAR_MPNS))}
+    ours = {c.strip().upper() for u, c in codes.items() if u in urls and c and len(c.strip()) >= 5}
     st, sm = get(SITEMAP)
     locs = re.findall(r"<loc>(https://www\.unisportstore\.es/([^/<]+)/[^<]+/(\d+)/)</loc>", sm)
     if st != 200 or len(locs) < 3000:

@@ -1,5 +1,5 @@
 import { offerHash } from "@/lib/go";
-import { offerTotalInEUR } from "@/lib/offerMoney";
+import { offerTotalInEUR, type OfferCurrencyCode } from "@/lib/offerMoney";
 import { teamNames } from "@/lib/productMeta";
 
 // Versión liviana de una ficha de equipamiento para los listados: el
@@ -8,7 +8,7 @@ import { teamNames } from "@/lib/productMeta";
 // Fuera: la URL por talla de sizePrices, la URL de cada oferta (va su hash de /go/) y una
 // foto por oferta (las ofertas de una ficha son el mismo producto, ya
 // fundido por EAN/foto: alcanza una).
-type Currency = "EUR" | "GBP" | "CLP" | "MXN" | "COP";
+type Currency = OfferCurrencyCode;
 type FullOffer = { store: string; price: number; priceMax?: number; shipping: number; currency: Currency; url: string; imageUrl: string; sizes: string[]; sizePrices?: { size: string; price: number }[] };
 type FullItem = { id: string; brand: string; model: string; colour: string; type?: string; offers: FullOffer[] };
 export type SlimGearItem = Omit<FullItem, "offers" | "type"> & {

@@ -19,6 +19,9 @@ Uso: python3 update_gtins.py [dir_de_feeds]     (por defecto /tmp/feeds)
 """
 import csv, json, os, re, sys
 
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "boots-mining"))
+from refresh_boots import soicos_style
+
 csv.field_size_limit(10**9)
 HERE = os.path.dirname(os.path.abspath(__file__))
 DATA = os.path.join(HERE, "..", "..", "src", "data")
@@ -26,6 +29,9 @@ DATA = os.path.join(HERE, "..", "..", "src", "data")
 # proposito: son casi 40.000 ofertas por talla de Foot-Store que triplicarian
 # estos JSON (11 MB) y se cargan en cada ruta de servidor que arma JSON-LD.
 CATALOGS = ["products", "boots", "gloves", "balls"]
+# Solo para cruzar con tiendas sin comisión: van a GEAR_MPN, que la web no importa.
+GEAR_CATALOGS = ["apparel", "training"]
+GEAR_MPN = os.path.join(HERE, "..", "gear-mining", "gear_mpns.json")
 OUT = os.path.join(HERE, "..", "..", "src", "data", "offerGtins.json")
 OUT_MPN = os.path.join(HERE, "..", "..", "src", "data", "offerMpns.json")
 
@@ -54,9 +60,10 @@ GTIN_COL = {
     # Botas de adidas Chile y Reebok Alemania (cabecera verificada 2026-10-19).
     "ADIDAS_CL": "product_GTIN", "ADIDAS_MX": "product_GTIN", "ADIDAS_CO": "product_GTIN", "REEBOK_DE": "product_GTIN",
     "REEBOK_UK": "product_GTIN",  # misma cabecera que DE (2026-10-25)
+    "futbolemotion_feed": "GTIN",  # TradeTracker: separado por ";", código en "MPN" (2026-12-28)
     "SUBSIDE_DE": "ean",  # casi siempre vacío en camisetas; el mpn sí viene (2026-12-03)
 }
-LINK_COLS = ["aw_deep_link", "aw_product_link", "link"]
+LINK_COLS = ["aw_deep_link", "aw_product_link", "link", "productURL"]
 # Un EAN/GTIN valido es numerico de 8, 12, 13 o 14 digitos. Los feeds meten de
 # todo en esa columna (SKUs internos, cadenas vacias, "0"), y mandarle a Google
 # un identificador invalido es peor que no mandar ninguno.
@@ -75,6 +82,10 @@ def main(feed_dir="/tmp/feeds"):
         with open(os.path.join(DATA, name + ".ts"), encoding="utf-8") as fh:
             wanted |= set(re.findall(r'url: "([^"]+)"', fh.read()))
     print(f"URLs de oferta en el catalogo: {len(wanted)}")
+    gear = set()
+    for name in GEAR_CATALOGS:
+        with open(os.path.join(DATA, name + ".ts"), encoding="utf-8") as fh:
+            gear |= set(re.findall(r'url: "([^"]+)"', fh.read()))
 
     out, rejected = {}, 0
     mpns = {}
@@ -84,7 +95,7 @@ def main(feed_dir="/tmp/feeds"):
             continue
         hit = 0
         with open(path, encoding="utf-8-sig", errors="replace") as fh:
-            rd = csv.DictReader(fh)
+            rd = csv.DictReader(fh, delimiter=";" if name == "futbolemotion_feed" else ",")
             if not rd.fieldnames or col not in rd.fieldnames:
                 print(f"{name:20} sin columna {col!r}, se saltea")
                 continue
@@ -94,15 +105,17 @@ def main(feed_dir="/tmp/feeds"):
                 continue
             for r in rd:
                 url = (r.get(link_col) or "").strip()
-                if url not in wanted:
+                if url not in wanted and url not in gear:
                     continue
-                mpn = (r.get("mpn") or "").strip().upper()
+                mpn = (r.get("mpn") or r.get("MPN") or "").strip().upper()
                 if name.startswith("ADIDAS_"):
                     real = (r.get("merchant_product_id") or r.get("id") or "").upper().split("-")[0]
                     mpn = real if ADIDAS_REAL.match(real) else ""
                 mpn = SIZE_TAIL.sub("", mpn)
                 if VALID_MPN.match(mpn):
                     mpns[url] = mpn
+                if url not in wanted:
+                    continue
                 g = (r.get(col) or "").strip().lstrip("'")
                 if not g:
                     continue
@@ -128,6 +141,8 @@ def main(feed_dir="/tmp/feeds"):
 
     prev_m = json.load(open(OUT_MPN, encoding="utf-8")) if os.path.exists(OUT_MPN) else {}
     merged_m = {k: v for k, v in {**prev_m, **mpns}.items() if k in wanted}
+    # Nike CL/AR y Puma AR (sin feed) llevan el código en la propia URL.
+    merged_m.update({u: c for u in wanted if "ad.soicos.com" in u and (c := soicos_style(u))})
     # Ofertas de adidas que ya no están en el feed y guardan el código interno: el de la foto, o ninguno.
     for name in CATALOGS:
         with open(os.path.join(DATA, name + ".ts"), encoding="utf-8") as fh:
@@ -141,6 +156,10 @@ def main(feed_dir="/tmp/feeds"):
     json.dump(dict(sorted(merged_m.items())), open(OUT_MPN, "w", encoding="utf-8"),
               ensure_ascii=False, indent=0)
     print(f"ofertas con codigo del fabricante: {len(merged_m)} -> {OUT_MPN}")
+    prev_g = json.load(open(GEAR_MPN, encoding="utf-8")) if os.path.exists(GEAR_MPN) else {}
+    merged_g = {k: v for k, v in {**prev_g, **mpns}.items() if k in gear}
+    json.dump(dict(sorted(merged_g.items())), open(GEAR_MPN, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print(f"ropa y entrenamiento con codigo: {len(merged_g)} de {len(gear)} -> {GEAR_MPN}")
 
 
 if __name__ == "__main__":

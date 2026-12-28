@@ -5,15 +5,18 @@ feeds Awin/Google-Shopping ya aprobados que tienen botas reales: adidas
 ES, Sport is Good ES/FR, Foot-Store ES/FR, Decathlon Irlanda, Deporte
 Outlet, Pro Soccer (USD), Gigasport DE/CH/FR, Clovis Calçados BR (BRL),
 Reebok DE/UK (GBP), adidas CL (CLP),
-más FutbolEmotion (TradeTracker) desde un snapshot manual. Reusa el
+más FutbolEmotion (TradeTracker). Reusa el
 mismo cache de feeds (`/tmp/feeds/*.csv`) que el scan diario de
 camisetas ya descarga -- no hace su propia descarga.
 
-Los 71 modelos "legacy" (cruzados por nombre entre FutbolEmotion y Forum
-Sport, comparación de precio real entre 2 tiendas de un mismo modelo)
-viven aparte, en `legacyBootProducts` dentro de `boots.ts`, y este
-pipeline nunca los toca. Lo mismo para `browserMinedBootProducts`
-(Nike CL, Nike AR, Puma AR) -- ver la sección dedicada más abajo.
+Desde el 2026-12-28 no quedan fichas aparte: FutbolEmotion emite EAN
+(`GTIN`) y código de fabricante (`MPN`), y Nike CL/AR y Puma AR llevan el
+código en su URL (`soicos_style`), así que todas entran en la fusión por
+código. Antes 563 de las 818 botas de FutbolEmotion estaban duplicadas en
+otra ficha y en Argentina no había ninguna comparación. Los 71 "legacy"
+cruzados a mano y `legacy_stock.py` se eliminaron.
+Las tiendas sin comisión se cuelgan después (`attach_nocommission.py --gear`);
+las argentinas usan otra escala de tallas (`AR_TO_EU`, medida por EAN).
 
 ## Forum Sport (2026-10-09)
 
@@ -23,8 +26,7 @@ en los legacy. Lee `product_type` ("fútbol > botas de futbol [niño] <terreno>"
 terreno sale del código del nombre (la categoría de Forum Sport no es fiable) y
 la categoría solo si el nombre no trae ninguno. Funde con las otras tiendas por
 EAN (`product_GTIN`); el `mpn` solo cuenta si es estilo-color de adidas
-("JQ0399"): el de Nike/Puma es el estilo sin color. Omite las ya cruzadas en
-los legacy (por el `p=` de su enlace). Primera corrida: 5.540 -> 6.068 fichas.
+("JQ0399") o Puma ("109121-03"): el de Nike es el estilo sin color. Primera corrida: 5.540 -> 6.068 fichas.
 
 ## Botas de niño y de fútbol sala (2026-10-09)
 
@@ -160,8 +162,6 @@ con equivalencia EU se descarta.
 - ProSoccer: una fila por talla ("Men Size 9.5", US) -> se agrupa por
   estilo (id sin la talla), talla US->EU con `US_TO_EU`. Sólo "Men Size":
   las "Youth/Kids" eran botas de niño.
-- Los 71 legacy: `legacy_stock.py` re-aplica tallas/precio de los feeds
-  de hoy y saca la oferta (o el modelo) si ya no hay filas en stock.
 - ProSoccer: 0 ofertas desde 2026-09-21. Su feed quedó congelado en el
   catálogo viejo (Magento): las fotos daban 404 ("No image available") y
   las fichas redirigen a Shopify con "Out of stock". `mine_prosoccer`
@@ -181,9 +181,9 @@ bloquea el fetch headless que usa el resto del pipeline -- pero no a un
 visitante real, así que los links funcionan igual en el sitio. Se
 minaron a mano vía una sesión real de Chrome (`claude-in-chrome`),
 navegando cada página de catálogo y transcribiendo nombre/precio/
-terreno/imagen reales. Viven en `browserMinedBootProducts` dentro de
-`boots.ts`, arriba del marcador `AUTO-GENERATED`, para que
-`refresh_boots.py` nunca las toque.
+terreno/imagen reales. `refresh_boots.py` las lee del `boots.ts` anterior
+(`soicos_offers`) y las vuelve a fundir cada noche sin cambiarles precio
+ni tallas; `soicosFresh` oculta las ofertas vencidas, no la ficha.
 
 **Cobertura completa a la fecha de mining (2026-09-15)**: 125 productos
 (41 Nike CL, 39 Nike AR, 45 Puma AR tras deduplicar variantes del mismo
@@ -229,7 +229,7 @@ nada):
   real: sin cambios reales en el feed, el archivo sale byte-idéntico.
 - **Nunca pisa lo de arriba del marcador**: `boots.ts` tiene una línea
   literal `// ===AUTO-GENERATED-BOOTS-BELOW===` -- todo lo de ARRIBA
-  (tipos, comentario de historia, `legacyBootProducts`) se lee del
+  (tipos, comentario de historia) se lee del
   archivo TAL COMO ESTÁ hoy y se deja intacto; todo lo de ABAJO se
   reconstruye entero. (Antes, durante el desarrollo de este pipeline a
   mano, hubo un bug real por usar una copia estática vieja del header en

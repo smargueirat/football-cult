@@ -2125,8 +2125,7 @@ and does not fit the CSV-feed pattern:**
 
 ### Refresh + 7-day expiry (2026-12-11)
 
-The 141 Soicos offers (16 jerseys in products.ts, 125 boots in the
-`browserMinedBootProducts` section of boots.ts) had not been refreshed since
+The 141 Soicos offers (16 jerseys in products.ts, 125 boots in boots.ts) had not been refreshed since
 ~08-31: every daily scan logged "Soicos skipped" because the scan has no
 Chrome. ar.puma.com also started requiring `?color=XX` on `/pd/...` URLs
 (502 without it, even in a real browser), so every Puma link was broken.
@@ -2145,7 +2144,7 @@ Chrome. ar.puma.com also started requiring `?color=XX` on `/pd/...` URLs
 - **Expiry (daily, no browser needed), one date per store since 2026-12-28:** if a
   store's date in `SOICOS_VERIFIED` is more than 7 days old, refresh_offers.py marks
   its jersey lines `inStock: false`, boots.ts stops publishing its boots
-  (`browserMinedBootProducts.filter(soicosFresh)`, written by refresh_boots.py,
+  (`.flatMap(soicosFresh)`, written by refresh_boots.py,
   which had silently dropped this rule from 12-12 to 12-28) and seo_redirects.py
   redirects their pages until they return. soicos_apply.py only stamps a store
   whose offers were ALL read. That way stock we
@@ -5586,3 +5585,10 @@ eBay rotation ES, US, IT, then FR, DE, GB (day-of-year 362 mod 3 = 2). CSV/Rakut
 - `ebay_gb_retro.py`: 5 fichas looked up, 0 inserted.
 - **Correction to the 12-24 note**: the 87 live ids that are also alias keys do NOT redirect away (the ones tried on the live site answer 200; the page looks up the live ficha first). Only `resolveProductId` in `FavoritesContext` follows the alias, so a favourite could move to another ficha. Not touched.
 - GTIN 28982 of 45391. Colours 56 new. Price drops 1406; Telegram posted 10. Totals: 6648 -> 6742 fichas.
+
+## Argentine stores and no-commission gear (2026-12-28)
+
+- `vtex_ar_feed.py` lists each store instead of asking code by code: Newsport and Open Sports (VTEX), Dexter and Stock Center (listing pages, product page only for our codes; `/on/demandware.store` is disallowed and never used), River and Boca. Always send `O=OrderByNameASC`: without a fixed order the pages overlap and products get lost.
+- Boot sizes there are Argentine, not EU, and each brand has its own table (`AR_TO_EU`, measured by EAN against FutbolEmotion, adidas ES and Forum Sport). A brand without a table gets no sizes and no offer.
+- `attach_nocommission.py --gear` also covers balls, apparel and training. Their codes live in `scripts/gear-mining/gear_mpns.json` (written by update_gtins.py), outside `src/` so the site never bundles them.
+- `futbolmania_feed.py` stops at 190 min (the cron kills it at 210), writes what it read and keeps the rest with its own date (`seen`); the next run starts with the oldest.

@@ -1,42 +1,73 @@
 #!/usr/bin/env python3
-"""Tiendas VTEX de Argentina SIN comisión -> snapshot por código de fabricante.
+"""Tiendas de Argentina SIN comisión -> snapshot por código de fabricante.
 
-Newsport, Tienda River y Boca Shop (2026-12-15, decisión del dueño: se
-muestran siempre, solo para comparar, marcadas "sin comisión"). Su API
-pública de búsqueda (/api/catalog_system/pub/products/search, permitida por
-robots.txt) acepta varios `fq=alternateIds_RefId:<código>` en un pedido y los
-une con O; el RefId es el código del fabricante (adidas "JM5900"). A Newsport
-se le preguntan solo NUESTROS códigos (offerMpns.json + los que adidas pone en
-el nombre de sus fotos), BATCH por pedido. Tienda River y Boca Shop son de un
-solo club: se lista entero lo que responde a "camiseta" (2-3 pedidos). Hasta el
-2026-12-23 también se preguntaba por código y salía 1 camiseta de cada una de
-~70: la titular 26/27 tiene otro código en Argentina.
+Se muestran siempre, solo para comparar, marcadas "sin comisión" (decisión del
+dueño, 2026-12-15). Todo con UA honesto, robots.txt respetado y una pausa entre
+pedidos. Se LISTA lo que la tienda vende (camisetas, botines, guantes de arquero, pelotas)
+en vez de preguntar código por código: ~20 pedidos en lugar de ~200.
 
-Misma guarda que futbolmania_feed.py: 403/429 o >10 % de fallos -> esa
-tienda no escribe y queda su snapshot anterior (attach_nocommission.py lo
-caduca por edad).
+  - Newsport, Tienda River, Boca Shop (VTEX): API pública de búsqueda
+    /api/catalog_system/pub/products/search, permitida por robots.txt.
+  - Open Sports (Magento, 2026-12-28): /search/?q=..., cada resultado trae ya el
+    precio y las tallas en stock. El código es el final de la URL.
+  - Dexter y Stock Center (Salesforce, mismo grupo, 2026-12-28): categorías con
+    ?start=; el listado no trae tallas, así que se abre la página SOLO de los
+    códigos que ya tenemos. robots.txt prohíbe /on/demandware.store: no se usa.
+
+Los códigos se guardan sin guiones ("HQ7017-101" = "HQ7017101"): Newsport no los
+pone, y por eso hasta 2026-12-28 ninguna Nike ni Puma suya coincidía. Las tallas
+de calzado van como las publica la tienda (escala argentina): las pasa a EU
+attach_nocommission.py.
+
+Misma guarda que futbolmania_feed.py: 403/429 o un fallo de red -> esa tienda no
+escribe y queda su snapshot anterior (attach_nocommission.py lo caduca por edad).
 
 Uso: python3 -u vtex_ar_feed.py [--only Newsport] [--limit N] [--test]
 """
-import json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import concurrent.futures as cf
+import html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MPNS = os.path.join(HERE, "..", "..", "src", "data", "offerMpns.json")
-PRODUCTS_TS = os.path.join(HERE, "..", "..", "src", "data", "products.ts")
-CLUB_STORES = {"Tienda River", "Boca Shop"}
+GEAR_MPNS = os.path.join(HERE, "..", "gear-mining", "gear_mpns.json")  # ropa y entrenamiento
+DATA = os.path.join(HERE, "..", "..", "src", "data")
+PRODUCTS_TS = os.path.join(DATA, "products.ts")
 FEEDS = os.path.expanduser("~/fc-data/feeds")
 UA = "Mozilla/5.0 (compatible; price-check/1.0; +https://football-cult.com)"
 DELAY = float(os.environ.get("VTEX_DELAY", "2"))
-BATCH = 40
-STORES = {"Newsport": "www.newsport.com.ar", "Tienda River": "www.tiendariver.com", "Boca Shop": "www.bocashop.com.ar"}
-SNAPSHOT = {"Newsport": "NEWSPORT_AR.json", "Tienda River": "TIENDARIVER_AR.json", "Boca Shop": "BOCASHOP_AR.json"}
-KIT_BRANDS = {"adidas", "nike", "puma", "kappa", "umbro", "joma", "macron", "hummel", "newbalance", "underarmour", "lecoqsportif"}
+# tienda -> (dominio, lo que se lista, snapshot)
+VTEX = {"Newsport": ("www.newsport.com.ar", ["camiseta", "botines", "guantes arquero", "pelota"], "NEWSPORT_AR.json"),
+        "Tienda River": ("www.tiendariver.com", ["camiseta"], "TIENDARIVER_AR.json"),
+        "Boca Shop": ("www.bocashop.com.ar", ["camiseta"], "BOCASHOP_AR.json")}
+DABRA = {"Dexter": ("www.dexter.com.ar", "DEXTER_AR.json"), "Stock Center": ("www.stockcenter.com.ar", "STOCKCENTER_AR.json")}
+DABRA_BRANDS = {"AD": "adidas", "NI": "nike", "PU": "puma"}  # prefijo de su id: "ADJS0425"
+KIT_BRANDS = {"adidas", "nike", "puma", "kappa", "umbro", "joma", "macron", "hummel", "newbalance", "underarmour", "lecoqsportif", "mizuno", "topper", "lotto", "reebok"}
+
+
+def norm(code):
+    return re.sub(r"[^A-Z0-9]", "", (code or "").upper())
+
+
+def get_text(url, accept="*/*"):
+    """Un 5xx o un corte se reintenta dos veces; un bloqueo (403/429) nunca."""
+    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept-Language": "es-AR", "Accept": accept})
+    for wait in (10, 30, None):
+        try:
+            with urllib.request.urlopen(req, timeout=60) as r:
+                return r.read().decode("utf-8", "replace")
+        except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
+            if wait is None or getattr(e, "code", 500) < 500:
+                raise
+            time.sleep(wait)
+
+
+def brand_in(text):
+    t = re.sub(r"[^a-z]", "", text.lower())
+    return next((b for b in sorted(KIT_BRANDS) if b in t), "")
 
 
 def get_json(url):
-    req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/json"})
-    with urllib.request.urlopen(req, timeout=30) as r:
-        return json.loads(r.read().decode("utf-8", "replace"))
+    return json.loads(get_text(url, "application/json"))
 
 
 def parse(p):
@@ -48,56 +79,103 @@ def parse(p):
             sizes.append((it.get("name") or "").split()[-1] if it.get("name") else "")
             prices.append(o["Price"])
     brand = "".join(c for c in (p.get("brand") or "").lower() if c.isalpha())
-    return dict(mpn=(p.get("productReference") or "").strip().upper(), brand=brand if brand in KIT_BRANDS else "",
+    return dict(mpn=norm(p.get("productReference")), brand=brand if brand in KIT_BRANDS else "",
                 name=(p.get("productName") or "").strip(), price=float(min(prices)) if prices else 0.0,
                 inStock=bool(prices), url=p.get("link") or "", sizes=[s for s in sizes if s])
 
 
-def fetch_store(dom, codes):
-    items, fails = {}, 0
-    batches = [codes[i:i + BATCH] for i in range(0, len(codes), BATCH)]
-    for n, b in enumerate(batches):
-        time.sleep(DELAY)
-        q = "&".join("fq=" + urllib.parse.quote(f"alternateIds_RefId:{c}") for c in b)
-        try:
-            data = get_json(f"https://{dom}/api/catalog_system/pub/products/search?{q}&_from=0&_to=49")
-        except urllib.error.HTTPError as e:
-            if e.code in (403, 429, 503):
-                raise RuntimeError(f"BLOQUEADO {e.code}")
-            fails += 1
-            continue
-        except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError):
-            fails += 1
-            if fails > max(3, len(batches) // 10):
-                raise RuntimeError("demasiados fallos de red")
-            continue
-        for p in data:
-            d = parse(p)
-            if d["mpn"] in b:
-                items[d["mpn"]] = d
-        if n % 50 == 0:
-            print(f"  {dom}: {n}/{len(batches)} pedidos, {len(items)} productos")
-    return items
-
-
-def fetch_club_store(dom, limit=500):
-    """Todo lo que la tienda del club encuentra con "camiseta", de a 50."""
+def fetch_vtex(dom, queries):
+    """Todo lo que la tienda encuentra con cada búsqueda, de a 50."""
     items = {}
-    for a in range(0, limit, 50):
+    for q in queries:
+        for a in range(0, 2500, 50):  # VTEX no pagina más allá de 2.500
+            time.sleep(DELAY)
+            # O=: sin orden fijo las páginas se pisan y se pierden productos.
+            data = get_json(f"https://{dom}/api/catalog_system/pub/products/search?ft={urllib.parse.quote(q)}"
+                            f"&O=OrderByNameASC&_from={a}&_to={a + 49}")
+            for p in data:
+                d = parse(p)
+                if d["mpn"]:
+                    items[d["mpn"]] = d
+            if len(data) < 50:
+                break
+    return items
+
+
+def parse_opensports(page):
+    out = {}
+    for li in re.split(r'<li class="item product', page)[1:]:
+        a = re.search(r'product-item-link" href="([^"]+)"[^>]*>\s*([^<]+?)\s*<', li)
+        price = re.search(r'data-price-amount="([\d.]+)" data-price-type="finalPrice"', li)
+        # ".../botines-puma-x-108900-01.html" -> 10890001; ".../botines-adidas-y-ki3743.html" -> KI3743
+        code = a and re.search(r"-(\d{6}-\d{2}|[a-z]{2}\d{4}-\d{3}|[a-z]*\d[a-z0-9]{4,}(?:-[a-z0-9]{1,4})?|[a-z]+\d[a-z0-9]{3,})\.html", a[1])
+        if not code or not price:
+            continue
+        sizes = [l for l, p in re.findall(r'"label":"([^"]+)","products":\[([^\]]*)\]', li) if p]
+        name = html.unescape(a[2])
+        out[norm(code[1])] = dict(mpn=norm(code[1]), brand=brand_in(name), name=name, price=float(price[1]),
+                                  inStock=bool(sizes), url=a[1], sizes=sizes)
+    return out
+
+
+def fetch_opensports():
+    items = {}
+    for q in ("botines", "camiseta futbol", "guantes arquero", "pelota futbol"):
+        for p in range(1, 60):
+            time.sleep(DELAY)
+            new = parse_opensports(get_text(f"https://www.opensports.com.ar/search/?q={urllib.parse.quote_plus(q)}&p={p}"))
+            if not set(new) - set(items):  # página vacía o repetida: se acabó
+                break
+            items.update(new)
+    return items
+
+
+def parse_dabra_list(page, dom):
+    out = {}
+    for t in re.split(r'<div class="product" data-pid="', page)[1:]:
+        pid = t[:t.index('"')]
+        a = re.search(r'class="link" href="([^"]+)"[^>]*>([^<]+)', t)
+        price = re.search(r'<span class="sales">\s*<span class="value" content="([\d.]+)"', t)
+        if a and price and pid[:2] in DABRA_BRANDS:
+            out[norm(pid[2:])] = dict(mpn=norm(pid[2:]), brand=DABRA_BRANDS[pid[:2]], name=html.unescape(a[2]).strip(),
+                                      price=float(price[1]), inStock=True, url=f"https://{dom}{a[1]}", sizes=[])
+    return out
+
+
+def dabra_sizes(page):
+    t = html.unescape(page)
+    m = re.search(r'"attributeId":"size".*?"values":(\[.*?\}\])', t, re.S)
+    return [v["displayValue"] for v in json.loads(m[1]) if v.get("selectable")] if m else []
+
+
+def fetch_dabra(dom, ours, limit=None):
+    items = {}
+    for cat in ("calzado/botines", "indumentaria/camisetas", "accesorios/pelotas"):
+        for start in range(0, 2000, 36):
+            time.sleep(DELAY)
+            new = parse_dabra_list(get_text(f"https://{dom}/{cat}?start={start}&sz=36"), dom)
+            fresh = set(new) - set(items)
+            items.update(new)
+            if not fresh and start:
+                break
+    mine = {c: d for c, d in items.items() if c in ours}
+    print(f"  {dom}: {len(items)} en el listado, {len(mine)} nuestros")
+    for d in list(mine.values())[:limit]:
         time.sleep(DELAY)
         try:
-            data = get_json(f"https://{dom}/api/catalog_system/pub/products/search?ft=camiseta&_from={a}&_to={a + 49}")
-        except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError) as e:  # HTTPError incluido
-            raise RuntimeError(f"falló la página {a // 50 + 1}: {e}")
-        for p in data:
-            d = parse(p)
-            if d["mpn"]:
-                items[d["mpn"]] = d
-        if len(data) < 50:
-            break
-    if not items:
-        raise RuntimeError("respuesta vacía")
-    return items
+            d["sizes"] = dabra_sizes(get_text(d["url"]))
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                raise
+        d["inStock"] = bool(d["sizes"])
+    return mine
+
+
+def our_codes():
+    """Códigos de fabricante de todo lo nuestro, sin guiones."""
+    codes = {norm(c) for f in (MPNS, GEAR_MPNS) for c in json.load(open(f)).values() if c}
+    codes |= adidas_photo_codes(open(PRODUCTS_TS, encoding="utf-8").read())
+    return {c for c in codes if len(c) >= 5}
 
 
 def adidas_photo_codes(src):
@@ -108,24 +186,30 @@ def adidas_photo_codes(src):
 def main(argv):
     only = argv[argv.index("--only") + 1] if "--only" in argv else None
     limit = int(argv[argv.index("--limit") + 1]) if "--limit" in argv else None
-    codes = sorted({c.strip().upper() for c in json.load(open(MPNS)).values() if c and len(c.strip()) >= 5}
-                   | adidas_photo_codes(open(PRODUCTS_TS, encoding="utf-8").read()))[:limit]
-    rc = 0
-    for store, dom in STORES.items():
-        if only and store != only:
-            continue
+    ours = our_codes()
+    jobs = {s: (snap, lambda dom=dom, qs=qs: fetch_vtex(dom, qs)) for s, (dom, qs, snap) in VTEX.items()}
+    jobs["Open Sports"] = ("OPENSPORTS_AR.json", fetch_opensports)
+    jobs |= {s: (snap, lambda dom=dom: fetch_dabra(dom, ours, limit)) for s, (dom, snap) in DABRA.items()}
+
+    def run(store):
+        snap, fetch = jobs[store]
         try:
-            items = fetch_club_store(dom) if store in CLUB_STORES else fetch_store(dom, codes)
-        except RuntimeError as e:
-            print(f"vtex_ar_feed: {store} {e}, no se escribe; queda el snapshot anterior")
-            rc = 1
-            continue
-        out = os.path.join(FEEDS, SNAPSHOT[store])
+            items = fetch()
+            if not items:
+                raise ValueError("respuesta vacía")
+        except (urllib.error.URLError, TimeoutError, ConnectionError, ValueError) as e:  # HTTPError incluido
+            print(f"vtex_ar_feed: {store} falló ({e}), no se escribe; queda el snapshot anterior")
+            return 1
+        out = os.path.join(FEEDS, snap)
         os.makedirs(FEEDS, exist_ok=True)
         json.dump({"fetched_at": time.strftime("%Y-%m-%d"), "items": items}, open(out + ".tmp", "w"), ensure_ascii=False)
         os.replace(out + ".tmp", out)
         print(f"vtex_ar_feed: {store} {len(items)} productos ({sum(i['inStock'] for i in items.values())} en stock) -> {out}")
-    return rc
+        return 0
+
+    # Cada tienda es otro servidor: a la vez, cada una con su propia pausa.
+    with cf.ThreadPoolExecutor(len(jobs)) as ex:
+        return max(ex.map(run, [s for s in jobs if not only or s == only]))
 
 
 def _test():
@@ -136,6 +220,15 @@ def _test():
     assert d == dict(mpn="JM5900", brand="adidas", name="Camiseta", price=100.0, inStock=True, url="L", sizes=["XL"]), d
     assert parse({**p, "brand": "River Plate"})["brand"] == ""
     assert adidas_photo_codes('x assets.adidas.com%2Fa%2FCamiseta_Visitante_KD1519_21_model.jpg&k "') == {"KD1519"}
+    assert norm("HQ7017-101") == norm("hq7017101")
+    li = ('<li class="item product product-item"><a class="product-item-link" href="https://x/botines-puma-ultra-108900-01.html"> Botines Puma Ultra </a>'
+          '<span data-price-amount="150000" data-price-type="finalPrice"></span>"options":[{"id":"1","label":"41,5","products":["9"]},{"id":"2","label":"42","products":[]}]')
+    assert parse_opensports(li)["10890001"] == dict(mpn="10890001", brand="puma", name="Botines Puma Ultra", price=150000.0,
+                                                    inStock=True, url="https://x/botines-puma-ultra-108900-01.html", sizes=["41,5"])
+    assert "KI3743" in parse_opensports(li.replace("puma-ultra-108900-01", "adidas-adipower-4-ki3743"))
+    tile = '<div class="product" data-pid="NIHJ4564-600">\n<a class="link" href="/b/NIHJ4564-600.html" title="B">Botines &aacute;</a><span class="sales">\n<span class="value" content="99999.00" />'
+    assert parse_dabra_list(tile, "d")["HJ4564600"]["url"] == "https://d/b/NIHJ4564-600.html"
+    assert dabra_sizes('"attributeId":"size","values":[{"displayValue":"39","selectable":false},{"displayValue":"41.5","selectable":true}]') == ["41.5"]
     print("ok")
 
 

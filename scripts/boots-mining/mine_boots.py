@@ -3,18 +3,9 @@
 (adidas ES, Sport is Good ES/FR, Foot-Store ES/FR, Decathlon Irlanda,
 Deporte Outlet, Pro Soccer, Gigasport DE/CH/FR, Clovis Calçados BR,
 Reebok DE/UK) desde el cache de feeds del scan diario (/tmp/feeds/*.csv), más
-FutbolEmotion (TradeTracker) desde un snapshot manual -- ver la nota en
-mine_futbolemotion() sobre por qué esa no se refresca sola todavía.
+FutbolEmotion (TradeTracker), cuyo feed baja refresh_boots.py.
 Escribe scripts/boots-mining/mined_boots.json -- entrada de
 refresh_boots.py, que lo fusiona con src/data/boots.ts.
-
-Los 71 modelos "legacy" (cruzados por nombre entre FutbolEmotion y Forum
-Sport) NO se re-minan acá -- viven como bloque fijo en
-legacyBootProducts dentro de boots.ts, nunca tocado por este pipeline.
-mine_futbolemotion() de más abajo SÍ mina FutbolEmotion, pero como
-tienda propia (sin cruzar por nombre con nadie) y descartando cualquier
-modelo que ya esté en esos 71 legacy, para no mostrar la misma bota dos
-veces.
 
 Reglas de exclusión (dos pasadas reales, ver el header de boots.ts para
 la historia completa): rugby/Kakari, fútbol americano.
@@ -177,6 +168,21 @@ UK_TO_EU = {
     11.5: 46.5, 12: 47, 12.5: 47.5, 13: 48,
 }
 
+# adidas no usa medios sino tercios: 6 UK = 39 1/3. Medido por EAN contra el
+# feed de adidas ES (2026-12-28, ~1.100 tallas, sin una excepción). Con la
+# tabla genérica la misma talla salía dos veces en una ficha ("39" y "39 1/3").
+ADIDAS_UK_TO_EU = {
+    3: "35.5", 3.5: "36", 4: "36 2/3", 4.5: "37 1/3", 5: "38", 5.5: "38 2/3", 6: "39 1/3", 6.5: "40",
+    7: "40 2/3", 7.5: "41 1/3", 8: "42", 8.5: "42 2/3", 9: "43 1/3", 9.5: "44", 10: "44 2/3",
+    10.5: "45 1/3", 11: "46", 11.5: "46 2/3", 12: "47 1/3", 12.5: "48", 13: "48 2/3",
+}
+
+
+def adidas_uk(v):
+    m = re.match(r'([\d,.]+)\s*UK\s*$', v.strip(), re.I)
+    return ADIDAS_UK_TO_EU.get(float(m.group(1).replace(',', '.'))) if m else None
+
+
 # Misma clase de tabla estándar, para US -- FutbolEmotion también da
 # algunas tallas en "USA" en vez de "UK".
 US_TO_EU = {
@@ -226,11 +232,14 @@ def eu_size_from_futbolemotion(v):
     # da (sin convertir nada), y sólo se convierte con una tabla
     # estándar de la industria cuando el feed únicamente da UK o USA.
     v = v.strip()
-    m = re.match(r'([\d,.]+)\s*(UK|USA|EUR)\b', v, re.I)
+    # Sin unidad ("42", todas las Joma) es EU: comprobado por EAN 2026-12-28.
+    m = re.match(r'([\d,.]+)\s*(UK|USA|EUR)?$', v, re.I)
     if not m:
         return None
     num = float(m.group(1).replace(',', '.'))
-    unit = m.group(2).upper()
+    unit = (m.group(2) or 'EUR').upper()
+    if not m.group(2) and not 34 <= num <= 50:
+        return None
     if unit == 'EUR':
         return _fmt_eu(num)
     table = UK_TO_EU if unit == 'UK' else US_TO_EU
@@ -906,24 +915,11 @@ def mine_clovis():
     print('ClovisCalcadosBR:', n)
 
 # ---------- FUTBOLEMOTION (TradeTracker, no Awin) ----------
-# A diferencia de todo lo de arriba, este feed NO vive en el cache
-# /tmp/feeds del scan diario -- es un export TradeTracker con su propio
-# esquema (CSV separado por ";", categoryPath/gender/size propios) y,
-# a la fecha de este pipeline, no hay credenciales/URL de TradeTracker
-# configuradas en .env.local para poder re-descargarlo solo. Esta
-# función lee un snapshot puntual (FUTBOLEMOTION_FEED_PATH, default un
-# archivo del scratchpad de la sesión que armó esto) SI existe, y se
-# salta entera si no -- para que una corrida automática (sin ese
-# archivo a mano) no rompa nada, simplemente no aporta nada nuevo de
-# FutbolEmotion esa noche. Ver scripts/boots-mining/README.md.
-#
-# Deduplicado contra legacyBootProducts por nombre normalizado: los 71
-# legacy YA tienen FutbolEmotion cruzado con Forum Sport para esos
-# modelos puntuales -- minarlos de nuevo acá los mostraría dos veces
-# como productos separados.
-def mine_futbolemotion(legacy_model_names):
+# Esquema propio: CSV separado por ";", categoryPath/gender/size propios. Lo
+# baja refresh_boots.py justo antes de llamar a este script.
+def mine_futbolemotion():
     if not os.path.exists(FUTBOLEMOTION_SNAPSHOT):
-        print('FutbolEmotion: snapshot not found, skipped (ver nota en mine_futbolemotion)')
+        print('FutbolEmotion: snapshot not found, skipped')
         return
     groups = {}
     with open(FUTBOLEMOTION_SNAPSHOT, newline='', encoding='utf-8', errors='replace') as f:
@@ -932,9 +928,7 @@ def mine_futbolemotion(legacy_model_names):
             if not cat.startswith(('Botas de fútbol', 'Zapatillas fútbol sala')):
                 continue
             name = (row.get('name') or '').strip()
-            if not name or name.lower() in legacy_model_names:
-                continue
-            if not classify(name):
+            if not name or not classify(name):
                 continue
             price = parse_price(row.get('price'))
             if not price:
@@ -966,7 +960,8 @@ def mine_futbolemotion(legacy_model_names):
         kids, indoor = classify(name, indoor=(rep.get('categoryPath') or '').startswith('Zapatillas fútbol sala'))
         to_eu = eu_size_from_futbolemotion_kids if kids else eu_size_from_futbolemotion
         sizes = sorted(
-            {s for s in (to_eu(r.get('size', '')) for r in rows) if s},
+            {s for s in ((brand.lower() == 'adidas' and adidas_uk(r.get('size', ''))) or to_eu(r.get('size', ''))
+                         for r in rows) if s},
             key=size_sort_key,
         )
         if not sizes:
@@ -979,6 +974,10 @@ def mine_futbolemotion(legacy_model_names):
             'price': parse_price(rep.get('price')), 'shipping': 0,
             'currency': 'EUR',
             'url': rep.get('productURL'), 'imageUrl': rep.get('imageURL_large') or rep.get('imageURL'), 'sizes': sizes,
+            # Sin esto (hasta 2026-12-28) sus botas nunca se fundían con las de
+            # otras tiendas: 563 de 818 estaban repetidas en otra ficha.
+            'eans': sorted({(r.get('GTIN') or '').strip() for r in rows} - {''}),
+            'style': (rep.get('MPN') or '').strip(),
         }, kids, indoor))
         n += 1
     print('FutbolEmotion:', n)
@@ -1250,18 +1249,6 @@ def forum_model(name):
                     for w in base.split())
 
 
-def legacy_forum_parents(by_parent):
-    """Padres del feed que ya son ofertas ForumSport de los 71 legacy (por el
-    p=<aw_product_id> del enlace), para no mostrar la misma bota dos veces."""
-    boots_ts = os.path.join(SCRIPT_DIR, "..", "..", "src", "data", "boots.ts")
-    if not os.path.exists(boots_ts):
-        return set()
-    src = open(boots_ts, encoding='utf-8').read()
-    legacy = src[:src.find('// ===AUTO-GENERATED-BOOTS-BELOW===')]
-    pids = set(re.findall(r'pclick\.php\?p=(\d+)&a=\d+&m=23805', legacy))
-    return {p for p, rows in by_parent.items() if any(r['aw_product_id'] in pids for r in rows)}
-
-
 def mine_forumsport():
     path = f"{FEEDS}/FORUMSPORT.csv"
     if not os.path.exists(path):
@@ -1277,11 +1264,8 @@ def mine_forumsport():
             if not classify(row.get('product_name')):
                 continue
             by_parent.setdefault(row.get('parent_product_id') or row.get('aw_product_id'), []).append(row)
-    skip = legacy_forum_parents(by_parent)
     n = 0
     for parent, rows in by_parent.items():
-        if parent in skip:
-            continue
         rep = min(rows, key=lambda r: (parse_price(r.get('search_price')), r.get('aw_product_id')))
         cat = rep.get('product_type') or ''
         sizes = sorted({dot_size(r.get('Fashion:size') or '') for r in rows if re.match(r'^\d', (r.get('Fashion:size') or '').strip())},
@@ -1298,23 +1282,12 @@ def mine_forumsport():
             'currency': 'EUR',
             'url': rep.get('aw_deep_link'), 'imageUrl': rep.get('aw_image_url'), 'sizes': sizes,
             'eans': sorted({(r.get('product_GTIN') or '').strip() for r in rows} - {''}),
-            **({'style': mpn} if rep.get('brand_name') == 'Adidas' and re.fullmatch(r'[A-Z]{2}\d{4}', mpn) else {}),
+            # Solo adidas y Puma: el de Nike ("DC8466") y Mizuno viene sin el color.
+            **({'style': mpn} if re.fullmatch({'Adidas': r'[A-Z]{2}\d{4}', 'Puma': r'\d{6}-\d{2}'}.get(rep.get('brand_name'), '$^'), mpn) else {}),
         }, *classify(model, kids='niño' in cat or rep.get('Fashion:suitable_for') == 'INFANTIL', indoor='sala' in cat)))
         n += 1
-    print(f'ForumSport: {n} (legacy ya cruzadas, omitidas: {len(skip)})')
+    print(f'ForumSport: {n}')
 
-
-def legacy_model_names_from_boots_ts():
-    """Nombres (en minúscula) de los 71 legacy, para que
-    mine_futbolemotion() no los duplique. Lee boots.ts directo en vez de
-    mantener una lista aparte que se puede desincronizar."""
-    boots_ts = os.path.join(SCRIPT_DIR, "..", "..", "src", "data", "boots.ts")
-    if not os.path.exists(boots_ts):
-        return set()
-    src = open(boots_ts, encoding='utf-8').read()
-    end = src.find('// ===AUTO-GENERATED-BOOTS-BELOW===')
-    legacy_src = src[:end] if end != -1 else src
-    return {m.lower() for m in re.findall(r'model: "([^"]+)"', legacy_src)}
 
 if __name__ == '__main__':
     mine_adidas_es()
@@ -1330,7 +1303,7 @@ if __name__ == '__main__':
     mine_gigasport('GIGASPORT_CH.csv', 'GigasportCH', GIGASPORT_DE_BOOT_CATS)
     mine_gigasport('GIGASPORT_FR.csv', 'GigasportFR', GIGASPORT_FR_BOOT_CATS)
     mine_clovis()
-    mine_futbolemotion(legacy_model_names_from_boots_ts())
+    mine_futbolemotion()
     mine_forumsport()
     # Último a propósito: si una bota de Pro:Direct es la misma (EAN) que una
     # de otra tienda, se suma a esa ficha y la ficha conserva su id.

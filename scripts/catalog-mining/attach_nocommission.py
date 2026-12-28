@@ -19,8 +19,9 @@ Reglas:
   - Sin foto de la tienda (sus fotos tienen derechos): la ficha usa la de
     las tiendas con feed aprobado.
 
-Botas y guantes (2026-12-16): con --gear cuelga Futbolmania y Unisport de
-boots.ts y gloves.ts, con la foto de la propia ficha (ver attach_gear).
+Botas y guantes (2026-12-16; tiendas argentinas desde 12-28): con --gear
+cuelga las de GEAR_STORES de boots.ts y gloves.ts, con la foto de la propia
+ficha (ver attach_gear).
 
 Uso: python3 scripts/catalog-mining/attach_nocommission.py [--gear] [--apply] [-v] [--test]
 """
@@ -33,9 +34,10 @@ from extract import match_team, team_re_all
 from mine_futbolemotion_jerseys import variant
 from refresh import split_blocks
 from refresh_offers import PRODUCTS_TS, js_ok, load_json
-from vtex_ar_feed import adidas_photo_codes
+from vtex_ar_feed import adidas_photo_codes, norm
 
 MPNS = os.path.join(HERE, "..", "..", "src", "data", "offerMpns.json")
+GEAR_MPNS = os.path.join(HERE, "..", "gear-mining", "gear_mpns.json")  # ropa y entrenamiento
 FEEDS = os.path.expanduser("~/fc-data/feeds")
 MAX_DAYS = 3
 SIZE_MAP = {"2XL": "XXL", "XXXL": "3XL", "XXXXL": "4XL"}
@@ -62,6 +64,13 @@ def newsport_shipping(price):
     return 0.0 if price > 149000 else 10900.0
 
 
+def dabra_shipping(price):
+    # dexter.com.ar/ayuda/entregas.html y stockcenter.com.ar/entregas.html (leído
+    # 2026-12-28, mismo texto): a sucursal de Correo Argentino $10.999 a todo el
+    # país, gratis desde $159.999.
+    return 0.0 if price >= 159999 else 10999.0
+
+
 # tienda -> (snapshot, moneda, envío(precio))
 STORES = {
     "Futbolmania": ("FUTBOLMANIA.json", "EUR", futbolmania_shipping),
@@ -71,6 +80,10 @@ STORES = {
     # calcular en la tienda" (SHIPPING_KNOWN_FOR vacío en offerMoney.ts).
     "Tienda River": ("TIENDARIVER_AR.json", "ARS", lambda p: 0.0),
     "Boca Shop": ("BOCASHOP_AR.json", "ARS", lambda p: 0.0),
+    # Gratis desde $149.999; por debajo no publica el coste (2026-12-28): igual que River y Boca.
+    "Open Sports": ("OPENSPORTS_AR.json", "ARS", lambda p: 0.0),
+    "Dexter": ("DEXTER_AR.json", "ARS", dabra_shipping),
+    "Stock Center": ("STOCKCENTER_AR.json", "ARS", dabra_shipping),
 }
 
 
@@ -94,7 +107,9 @@ def load_snapshot(fname, today):
     age = (today - datetime.date.fromisoformat(d["fetched_at"])).days
     if age > MAX_DAYS:
         return None, f"snapshot de hace {age} días"
-    return d["items"], None
+    fresh = {c: it for c, it in d["items"].items()  # Futbolmania puede guardar productos de otra noche
+             if (today - datetime.date.fromisoformat(it.get("seen", d["fetched_at"]))).days <= MAX_DAYS}
+    return {norm(c): it for c, it in fresh.items()}, None  # "108900-01" y "10890001" son el mismo
 
 
 def clean_title(name, code):
@@ -115,6 +130,9 @@ def fld(block, key):
 # en la segunda, 2026-12-15) -- no sumar otra encima.
 OTHER_GARMENT = re.compile(r"entrenamiento|training|pre-?match|prepartido|warm|calentamiento|\bpark\b|strike|academy", re.I)
 KIT_TYPES = {"home", "away", "third", "fourth"}
+# "Alternativa" en el título de una titular: uno de los dos (código o título) está mal cargado.
+HOME_WORD = re.compile(r"\b(home|titular|local|primera)\b", re.I)
+AWAY_WORD = re.compile(r"\b(away|alternativ[ao]|visitante|suplente|third|tercera?|segunda)\b", re.I)
 
 
 CLUB_STORES = {"Tienda River": "riverplate", "Boca Shop": "boca"}
@@ -158,7 +176,7 @@ def attach(src, mpn_of, snaps, verbose=False):
     fichas = defaultdict(set)
     for u, c in mpn_of.items():
         if u in url_ficha and c:
-            fichas[c.strip().upper()].add(url_ficha[u])
+            fichas[norm(c)].add(url_ficha[u])
     # Código de la foto de adidas: solo si el de los feeds no lo conoce (una foto
     # prestada entre fichas hermanas volvía ambiguos 25 códigos que estaban bien).
     photo = defaultdict(set)
@@ -203,6 +221,9 @@ def attach(src, mpn_of, snaps, verbose=False):
             if fld(b, "typeKey") in KIT_TYPES and OTHER_GARMENT.search(it["name"]):
                 stats[st + "otra prenda (entrenamiento/pre-match)"] += 1
                 continue
+            if fld(b, "typeKey") == "home" and AWAY_WORD.search(it["name"]) and not HOME_WORD.search(it["name"]):
+                stats[st + "el título dice otra equipación"] += 1
+                continue
             if re.match(r"(buzo|campera|short|pantal[oó]n)\b", it["name"], re.I):
                 stats[st + "no es una camiseta"] += 1
                 continue
@@ -221,7 +242,7 @@ def attach(src, mpn_of, snaps, verbose=False):
             else:
                 stats[st + "añadidas"] += 1
             add[i][k] = (it["price"], offer_line(store, cur, it["price"], ship(it["price"]), it["url"],
-                                                 clean_title(it["name"], code), sizes))
+                                                 clean_title(it["name"], it.get("mpn") or code), sizes))
             if verbose:
                 print(f"  + {fld(b, 'id'):40} {it['price']:>7} {it['name']}")
     for i, by_key in add.items():
@@ -233,7 +254,22 @@ def attach(src, mpn_of, snaps, verbose=False):
 # ---- Botas y guantes (2026-12-16): Futbolmania y Unisport. boots.ts y
 # gloves.ts los reconstruyen refresh_boots.py / refresh_gear.py cada noche (sin
 # estas ofertas), así que esto corre DESPUÉS de ellos (daily_refresh.sh).
-GEAR_STORES = ["Futbolmania", "Unisport"]
+GEAR_STORES = ["Futbolmania", "Unisport", "Newsport", "Open Sports", "Dexter", "Stock Center"]
+# Talla argentina -> EU, por marca. Medido por código de barras (2026-12-28):
+# la talla de Newsport contra la del mismo EAN en FutbolEmotion, adidas ES y Forum
+# Sport, ~2.000 pares sin contradicción. Marca o talla que no esté aquí: no se adivina.
+AR_TO_EU = {
+    "adidas": {"26.5": "28", "27": "28.5", "27.5": "29", "28.5": "30", "29": "30.5", "29.5": "31", "30.5": "31.5", "31": "32", "31.5": "33", "32": "33.5", "33": "34", "33.5": "35", "34": "35.5", "34.5": "36",
+               "35.5": "36 2/3", "36": "37 1/3", "36.5": "38", "37.5": "38 2/3", "38": "39 1/3", "38.5": "40", "39": "40 2/3",
+               "39.5": "41 1/3", "40": "42", "41": "42 2/3", "41.5": "43 1/3", "42": "44", "43": "44 2/3", "43.5": "45 1/3",
+               "44": "46", "45": "46 2/3", "45.5": "47 1/3", "46": "48", "47": "48 2/3"},
+    "nike": {"31": "32", "32": "33", "32.5": "33.5", "33": "34", "34": "35", "34.5": "35.5", "35": "36", "35.5": "36.5", "36.5": "37.5", "37": "38",
+             "37.5": "38.5", "38": "39", "39": "40", "39.5": "40.5", "40": "41", "41": "42", "41.5": "42.5", "42": "43", "43": "44",
+             "43.5": "44.5", "44": "45", "44.5": "45.5", "45": "46", "46": "47", "46.5": "47.5"},
+    "puma": {"27": "28", "28": "29", "29": "30", "30": "31", "31": "32", "32": "33", "33": "34", "34": "35", "34.5": "35.5", "35": "36",
+             "36": "37", "37": "38", "38": "39", "39": "40", "39.5": "40.5", "40": "41", "41": "42", "41.5": "42.5", "42": "43", "43": "44", "43.5": "44.5", "44": "45", "45": "46"},
+    "joma": {"41": "42", "41.5": "42.5", "42": "43", "43": "44"},
+}
 SUP = {"¹´³": " 1/3", "²´³": " 2/3", "½": ".5"}
 
 
@@ -251,6 +287,11 @@ def boot_sizes(sizes):
     return out
 
 
+def ar_boot_sizes(sizes, brand):
+    table = AR_TO_EU.get(brand, {})
+    return [table[k] for s in sizes if (k := s.strip().replace(",", ".")) in table]
+
+
 def glove_sizes(sizes):
     out = []
     for s in sizes:
@@ -260,12 +301,31 @@ def glove_sizes(sizes):
     return out
 
 
-GEAR = {"boots.ts": ("botas", boot_sizes), "gloves.ts": ("guantes", glove_sizes)}
+def gear_sizes(sizes):
+    """Ropa y medias: letras (XXL -> 2XL, como en apparel.ts), edades y tallas de media '39-42'."""
+    up = {"XXL": "2XL", "XXXL": "3XL", "XXXXL": "4XL"}
+    out = []
+    for s in sizes:
+        s = re.sub(r"\s*(EU|años|A)\s*$", "", s.strip(), flags=re.I).replace("/", "-")
+        if re.fullmatch(r"(\d?X{0,3}[SL]|M|XXXX?L|\d{1,2}-\d{1,2})", s):
+            out.append(up.get(s, s))
+    return out
+
+
+def ball_sizes(sizes):
+    """'N° 5' / '5' -> '5'. Una pelota sin talla publicada cuenta igual: talla única."""
+    return [m[1] for s in sizes if (m := re.search(r"\b([1-5])\b", s))] or ["TU"]
+
+
+GEAR = {"boots.ts": ("botas", boot_sizes), "gloves.ts": ("guantes", glove_sizes), "balls.ts": ("pelotas", ball_sizes),
+        "apparel.ts": ("ropa", gear_sizes), "training.ts": ("entrenamiento", gear_sizes)}
+
+
 def gear_offer(store, it, image, sizes):
     q, price = json.dumps, it["price"]
     pmax = f"        priceMax: {it['priceMax']},\n" if it.get("priceMax", price) > price else ""
     return (f'\n      {{\n        store: "{store}",\n        price: {price},\n{pmax}        shipping: {STORES[store][2](price)},\n'
-            f'        currency: "EUR",\n        url: {q(it["url"])},\n        imageUrl: {q(image)},\n'
+            f'        currency: "{STORES[store][1]}",\n        url: {q(it["url"])},\n        imageUrl: {q(image)},\n'
             f'        sizes: [{", ".join(q(x) for x in sizes)}],\n      }},')
 
 
@@ -289,7 +349,7 @@ def attach_gear(src, mpn_of, items, label, size_fn, store="Futbolmania", verbose
     fichas = defaultdict(set)
     for u, c in mpn_of.items():
         if u in url_ficha and c:
-            fichas[c.strip().upper()].add(url_ficha[u])
+            fichas[norm(c)].add(url_ficha[u])
     stats, best = defaultdict(int), {}
     st = f"{store} {label}: "
     for code, it in items.items():
@@ -302,7 +362,8 @@ def attach_gear(src, mpn_of, items, label, size_fn, store="Futbolmania", verbose
         i = next(iter(idx))
         a, b = spans[i]
         blk = src[a:b]
-        sizes = size_fn(it["sizes"])
+        ar_boots = STORES[store][1] == "ARS" and size_fn is boot_sizes
+        sizes = ar_boot_sizes(it["sizes"], it["brand"]) if ar_boots else size_fn(it["sizes"])
         brand = re.search(r'\n    brand: "([^"]*)"', blk)
         model = re.search(r'\n    model: "([^"]*)"', blk)
         g1, g2 = gamas(model.group(1) if model else ""), gamas(it["name"])
@@ -366,7 +427,7 @@ def main_gear(argv):
         if snaps[store] is None:
             print(f"attach_nocommission --gear: {store} sin ofertas hoy ({why})")
             snaps[store] = {}
-    mpn_of = load_json(MPNS, {})
+    mpn_of = {**load_json(MPNS, {}), **load_json(GEAR_MPNS, {})}
     for fname, (label, size_fn) in GEAR.items():
         path = os.path.join(os.path.dirname(PRODUCTS_TS), fname)
         src = out = open(path, encoding="utf-8").read()
@@ -403,6 +464,9 @@ def _test():
     assert newsport_shipping(149000) == 10900.0 and newsport_shipping(149999) == 0.0
     assert st["Futbolmania: ficha sin otra oferta en stock"] == 1, st
     assert boot_sizes(["40 EU", "40²´³ EU", "47¹´³ EU", "42,5 EU", "8 UK", "XL"]) == ["40", "40 2/3", "47 1/3", "42.5"]
+    assert ar_boot_sizes(["43,5", "38", "50"], "adidas") == ["45 1/3", "39 1/3"] and ar_boot_sizes(["41.5"], "nike") == ["42.5"]
+    assert ar_boot_sizes(["41"], "topper") == [] and ball_sizes(["N° 5"]) == ["5"] and ball_sizes(["0"]) == ["TU"]
+    assert gear_sizes(["XXL", "S", "39-42 EU", "7/8 años", "40 EU", "9"]) == ["2XL", "S", "39-42", "7-8"]
     assert glove_sizes(["8,5", "Talla 9", "10", "M"]) == ["8.5", "9", "10"]
     g = ('x\nconst a = [\n  {\n    id: "b1",\n    brand: "adidas",\n    offers: [\n      {\n        store: "X",\n        price: 90,\n'
          '        url: "ub",\n        imageUrl: "img",\n        sizes: ["40"],\n      },\n'
@@ -418,6 +482,8 @@ def _test():
     out2, st = attach_gear(out, {"ub": "C1"}, {"C1": ui}, "botas", boot_sizes, "Unisport")
     assert out2.count('store: "Futbolmania"') == 1 and out2.count('store: "Unisport"') == 1, out2
     assert 'price: 59.95,\n        priceMax: 64.95,\n        shipping: 4.99' in out2 and 'sizes: ["40 2/3", "28.5"]' in out2, out2
+    out3, st = attach_gear(out2, {"ub": "C-1"}, {"C1": dict(bi, sizes=["41"], price=200000.0)}, "botas", boot_sizes, "Dexter")
+    assert 'price: 200000.0,\n        shipping: 0.0,\n        currency: "ARS"' in out3 and 'sizes: ["42 2/3"]' in out3, out3
     assert attach_gear(out2, {"ub": "C1"}, {"C1": ui}, "botas", boot_sizes, "Unisport")[0] == out2
     print("ok")
 

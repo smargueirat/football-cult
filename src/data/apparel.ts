@@ -21,11 +21,11 @@
 // Gigasport quedan afuera de esta primera carga (sin categoría de ropa
 // confiable verificada todavía).
 export interface ApparelOffer {
-  store: "FootStoreES" | "SportIsGoodES" | "FootStoreFR" | "SportIsGoodFR" | "Reebok DE" | "Reebok UK" | "AdidasCL" | "AdidasMX" | "AdidasCO" | "ForumSport" | "PlanetFoot";
+  store: "FootStoreES" | "SportIsGoodES" | "FootStoreFR" | "SportIsGoodFR" | "Reebok DE" | "Reebok UK" | "AdidasCL" | "AdidasMX" | "AdidasCO" | "ForumSport" | "PlanetFoot" | "Futbolmania" | "Unisport" | "Newsport" | "Open Sports" | "Dexter" | "Stock Center";
   price: number;
   priceMax?: number;
   shipping: number;
-  currency: "EUR" | "GBP" | "CLP" | "MXN" | "COP";
+  currency: "EUR" | "GBP" | "CLP" | "MXN" | "COP" | "ARS";
   url: string;
   imageUrl: string;
   sizes: string[];

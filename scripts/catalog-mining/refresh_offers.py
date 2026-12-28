@@ -7,9 +7,9 @@ que nada miraba las demás ofertas de la misma tienda ni retiraba lo que el
 proveedor ya no vende. Medido el 10-08 contra los feeds de ese día: 542 de 3.172
 ofertas minoristas ya no estaban en su feed y seguían "en stock" (120 fichas con
 un "mejor precio" que no se vende) y 605 tenían otro precio. Las botas, que se
-refrescan por identidad de oferta (refresh_boots.py / legacy_stock.py), daban 0.
+refrescan por identidad de oferta (refresh_boots.py), daban 0.
 
-Mismo criterio que legacy_stock.py: cada oferta se busca en el feed de HOY de su
+Cada oferta se busca en el feed de HOY de su
 tienda por su propio identificador (aw_product_id del enlace pclick, el
 aw_deep_link exacto, la URL de producto `ued=` / `u=`), y se le reescriben
 precio, envío (si el feed lo trae), tallas y stock:

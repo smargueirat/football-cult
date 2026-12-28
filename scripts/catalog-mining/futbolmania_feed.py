@@ -20,13 +20,17 @@ import html, json, os, re, sys, time, urllib.error, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 MPNS = os.path.join(HERE, "..", "..", "src", "data", "offerMpns.json")
+GEAR_MPNS = os.path.join(HERE, "..", "gear-mining", "gear_mpns.json")  # ropa y entrenamiento
 DATA = os.path.join(HERE, "..", "..", "src", "data")
-# Camisetas, botas y guantes (botas/guantes desde 2026-12-16).
-CATALOGS = ["products.ts", "boots.ts", "gloves.ts"]
+# Camisetas, botas y guantes (desde 2026-12-16); pelotas, ropa y entrenamiento (2026-12-28).
+CATALOGS = ["products.ts", "boots.ts", "gloves.ts", "balls.ts", "apparel.ts", "training.ts"]
 OUT = os.path.expanduser("~/fc-data/feeds/FUTBOLMANIA.json")
 UA = "Mozilla/5.0 (compatible; price-check/1.0; +https://football-cult.com)"
 SITEMAP = "https://www.futbolmania.com/sitemap/site_map_productos.xml"
 DELAY = float(os.environ.get("FM_DELAY", "1.5"))
+# El cron corta a los 210 min: antes de eso se escribe lo leído y lo demás queda con su
+# fecha ("seen"; attach_nocommission la caduca). La próxima corrida empieza por lo más viejo.
+BUDGET = 190 * 60
 
 
 class Blocked(Exception):
@@ -68,17 +72,23 @@ def main(argv):
     limit = int(argv[argv.index("--limit") + 1]) if "--limit" in argv else None
     out = next((a for a in argv if a.endswith(".json")), OUT)
     urls = {u for f in CATALOGS for u in re.findall(r'url: "([^"]+)"', open(os.path.join(DATA, f), encoding="utf-8").read())}
-    ours = {c.strip().upper() for u, c in json.load(open(MPNS)).items() if u in urls and c and len(c.strip()) >= 5}
+    codes = {**json.load(open(MPNS)), **json.load(open(GEAR_MPNS))}
+    ours = {c.strip().upper() for u, c in codes.items() if u in urls and c and len(c.strip()) >= 5}
     st, sm = get(SITEMAP)
     theirs = {m.upper(): m for m in re.findall(r"<loc>https://www\.futbolmania\.com/es/([^<]+)</loc>", sm)}
     if st != 200 or len(theirs) < 5000:
         print(f"futbolmania_feed: sitemap raro ({st}, {len(theirs)} productos), no se escribe")
         return 1
-    todo = sorted(ours & set(theirs))[:limit]
+    prev = json.load(open(out)) if os.path.exists(out) else {"items": {}}
+    old = {c: {"seen": prev["fetched_at"], **it} for c, it in prev["items"].items()}
+    todo = sorted(ours & set(theirs), key=lambda c: (old.get(c, {}).get("seen", ""), c))[:limit]
     print(f"futbolmania_feed: {len(theirs)} en su sitemap, {len(ours)} códigos nuestros, {len(todo)} a consultar")
-    items, fails = {}, 0
+    items, fails, asked, t0, today = {}, 0, set(), time.monotonic(), time.strftime("%Y-%m-%d")
     try:
         for n, code in enumerate(todo):
+            if time.monotonic() - t0 > BUDGET:
+                print(f"  sin tiempo: {n} de {len(todo)} leídos, el resto queda con su fecha")
+                break
             time.sleep(DELAY)
             try:
                 st, page = get(f"https://www.futbolmania.com/es/{theirs[code]}")
@@ -89,29 +99,33 @@ def main(argv):
                     print("futbolmania_feed: demasiados fallos de red, no se escribe")
                     return 1
                 continue
+            asked.add(code)
             p = parse(page) if st == 200 else None
             if p and p["mpn"] == code:
-                items[code] = p
+                items[code] = {**p, "seen": today}
             if n % 200 == 0:
                 print(f"  {n}/{len(todo)} ({len(items)} productos)")
     except Blocked as e:
         print(f"futbolmania_feed: BLOQUEADO ({e}), no se escribe; queda el snapshot anterior")
         return 1
-    if len(items) < len(todo) * 0.5:
-        print(f"futbolmania_feed: solo {len(items)} de {len(todo)} leídos, no se escribe")
+    if len(items) < len(asked) * 0.5 or not items:
+        print(f"futbolmania_feed: solo {len(items)} de {len(asked)} leídos, no se escribe")
         return 1
+    items = {**{c: it for c, it in old.items() if c in ours and c not in asked}, **items}
     os.makedirs(os.path.dirname(out), exist_ok=True)
-    json.dump({"fetched_at": time.strftime("%Y-%m-%d"), "items": items}, open(out + ".tmp", "w"), ensure_ascii=False)
+    json.dump({"fetched_at": today, "items": items}, open(out + ".tmp", "w"), ensure_ascii=False)
     os.replace(out + ".tmp", out)
     print(f"futbolmania_feed: {len(items)} productos -> {out}")
     return 0
 
 
 def _test():
-    d = "/tmp/claude-1000/-home-piojo/e15a9575-3f30-4342-a219-97302322bb2d/scratchpad/stores/es/www.futbolmania.com/07.body"
-    p = parse(open(d, encoding="utf-8").read())
+    p = parse('<script type="application/ld+json">{"@type":"Product","mpn":"jn4390","name":"Camiseta","brand":{"name":"adidas"},'
+              '"offers":{"price":"50.00","availability":"https://schema.org/InStock"},"url":"u","image":"i"}</script>'
+              'var spConfig = new Product.Config({"attributes":{"1":{"options":[{"label":"XS","products":["1"]},'
+              '{"label":"S","products":["2"]},{"label":"M","products":[]}]}}});')
     assert p["mpn"] == "JN4390" and p["brand"] == "adidas" and p["price"] == 50.0 and p["inStock"], p
-    assert p["sizes"] == ["XS", "S", "M", "L", "XL", "2XL"], p["sizes"]
+    assert p["sizes"] == ["XS", "S"], p["sizes"]
     assert parse("<html>no</html>") is None
     print("ok")
 

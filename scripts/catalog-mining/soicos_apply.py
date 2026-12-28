@@ -21,7 +21,7 @@ Se guarda en un JSON:
 (0 = agotado o retirado; tallas vacías = agotado).
 
 Qué hace: camisetas (products.ts) -> precio/tallas/stock/URL; botas
-(browserMinedBootProducts en boots.ts, sin campo de stock) -> precio/URL, y
+(ofertas NikeCL/NikeAR/PumaAR de boots.ts, sin campo de stock) -> precio/URL, y
 saca la oferta si está agotada (y la ficha si se queda sin ofertas). Escribe
 SOICOS_VERIFIED con la fecha de hoy en cada tienda leída entera: refresh_offers.py pone inStock:false a
 las camisetas y boots.ts deja de publicar estas botas si pasan más de
@@ -98,9 +98,8 @@ PRODUCT_RE = re.compile(r"  \{\n    id: .*?\n  \},\n", re.S)
 
 def boots(data, stats):
     src = open(BOOTS_TS, encoding="utf-8").read()
-    a = src.index("const browserMinedBootProducts: BootProduct[] = [\n")
-    b = src.index("\n];\n", a) + 1
-    head, sec, tail = src[:a], src[a:b], src[b:]
+    a = src.index("// ===AUTO-GENERATED-BOOTS-BELOW===")
+    head, sec = src[:a], src[a:]
 
     def fix_offer(m):
         block, store = m.group(0), m.group(1)
@@ -130,7 +129,7 @@ def boots(data, stats):
         if not stats[f"sin_dato_{s}"]:
             head, n = re.subn(rf'(SOICOS_VERIFIED: .*?\b{s}: )"[\d-]+"', rf'\g<1>"{TODAY}"', head)
             assert n == 1, s
-    return head + sec + tail
+    return head + sec
 
 
 def main(path, do_apply):

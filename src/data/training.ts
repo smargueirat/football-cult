@@ -38,11 +38,17 @@ export interface TrainingOffer {
     | "SportIsGoodES"
     | "FootStoreFR"
     | "SportIsGoodFR"
-    | "Sportsafe UK";
+    | "Sportsafe UK"
+    | "Futbolmania"
+    | "Unisport"
+    | "Newsport"
+    | "Open Sports"
+    | "Dexter"
+    | "Stock Center";
   price: number;
   priceMax?: number;
   shipping: number;
-  currency: "EUR" | "GBP";
+  currency: "EUR" | "GBP" | "ARS";
   url: string;
   imageUrl: string;
   sizes: string[];

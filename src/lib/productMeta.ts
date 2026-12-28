@@ -495,11 +495,14 @@ export const storeShipping: Record<string, CountryCode[] | "all"> = {
   // gratis desde 69 EUR (ficha de producto, leído 2026-12-16). Cada país
   // tiene su propia web de Unisport, así que esta solo cuenta para España.
   Unisport: ["ES"],
-  // Newsport, Tienda River y Boca Shop (VTEX, SIN comisión): tiendas
+  // Newsport, Tienda River, Boca Shop, Open Sports, Dexter y Stock Center (SIN comisión): tiendas
   // argentinas, solo envían dentro de Argentina. Envío sin medir.
   Newsport: ["AR"],
   "Tienda River": ["AR"],
   "Boca Shop": ["AR"],
+  "Open Sports": ["AR"],
+  Dexter: ["AR"],
+  "Stock Center": ["AR"],
   // Reebok (reebok.eu, feed Awin "Reebok DE"): selector de país de la tienda
   // cruzado con los países del sitio. Envío estándar 5,99 EUR por debajo de
   // 50 EUR (9,95 a CZ/CH, 5,99 GBP a GB), gratis desde 50 -- medido en

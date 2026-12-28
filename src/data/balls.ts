@@ -39,11 +39,17 @@ export interface BallOffer {
     | "AdidasMX"
     | "AdidasCO"
     | "ForumSport"
-    | "Sportsafe UK";
+    | "Sportsafe UK"
+    | "Futbolmania"
+    | "Unisport"
+    | "Newsport"
+    | "Open Sports"
+    | "Dexter"
+    | "Stock Center";
   price: number;
   priceMax?: number;
   shipping: number;
-  currency: "EUR" | "GBP" | "CLP" | "MXN" | "COP";
+  currency: "EUR" | "GBP" | "CLP" | "MXN" | "COP" | "ARS";
   url: string;
   imageUrl: string;
   sizes: string[];
@@ -477,6 +483,15 @@ const minedBallProductsChunk1: BallProduct[] = [
           { size: "4", price: 21.65, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fkx5863-ballon-de-football-adidas-club-uefa-champions-league-2026-27-white-globlu-sgreen-iceblu" },
           { size: "5", price: 25.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fkx5863-ballon-de-football-adidas-club-uefa-champions-league-2026-27-white-globlu-sgreen-iceblu" },
         ],
+      },
+      {
+        store: "Newsport",
+        price: 59999.0,
+        shipping: 10900.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-adidas-champions-league-26-27-kx5863/p",
+        imageUrl: "https://cdn.blazimg.com/1800/product/k/x/kx5863.webp",
+        sizes: ["5"],
       },
     ],
   },
@@ -1048,6 +1063,15 @@ const minedBallProductsChunk1: BallProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F99acc6eb9a764d4dbe3005a26dc92890_9366%2FBalon_Local_Club_Liverpool_FC_Granate_KE5132_01_00_standard.jpg&feedId=95017&k=9b07578a34f1f9a6cad10fc97fc9121e14946902",
         sizes: ["5"],
       },
+      {
+        store: "Newsport",
+        price: 59999.0,
+        shipping: 10900.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-liverpool-fc-adidas-home-ke5132/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F99acc6eb9a764d4dbe3005a26dc92890_9366%2FBalon_1.a_equipacion_Liverpool_FC_Club_Burgundy_KE5132_01_00_standard.jpg&feedId=92152&k=db53f945da08c7bd186ba9feb52178a160e48bb2",
+        sizes: ["5"],
+      },
     ],
   },
   {
@@ -1167,6 +1191,15 @@ const minedBallProductsChunk1: BallProduct[] = [
         shipping: 0,
         currency: "MXN",
         url: "https://www.awin1.com/pclick.php?p=45320243334&a=3013769&m=79918",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F64871af66b4449d5bbfcf6612a3bc879_9366%2FBalon_Argentum_Gambeta_Pro_Seleccion_Argentina_Blanco_KE5103_01_00_standard.jpg&feedId=95013&k=9a6856a4da147e1fa5f919188b3fbbaf69bf7725",
+        sizes: ["5"],
+      },
+      {
+        store: "Newsport",
+        price: 329999.0,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-afa-adidas-argentum-gambeta-pro-ke5103/p",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F64871af66b4449d5bbfcf6612a3bc879_9366%2FBalon_Argentum_Gambeta_Pro_Seleccion_Argentina_Blanco_KE5103_01_00_standard.jpg&feedId=95013&k=9a6856a4da147e1fa5f919188b3fbbaf69bf7725",
         sizes: ["5"],
       },
@@ -2487,6 +2520,15 @@ const minedBallProductsChunk1: BallProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F0c98a5515e814abfa138c4ff954a8e1c_9366%2FBalon_Starlancer_Club_Blanco_IP1648_01_standard.jpg&feedId=95013&k=57dc1029c5e969d91f993d901b963a27e116a34a",
         sizes: ["4", "5"],
       },
+      {
+        store: "Newsport",
+        price: 44999.0,
+        shipping: 10900.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-adidas-starlancer-club-ip1648/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F0c98a5515e814abfa138c4ff954a8e1c_9366%2FBalon_Starlancer_Club_Blanco_IP1648_01_standard.jpg&feedId=95013&k=57dc1029c5e969d91f993d901b963a27e116a34a",
+        sizes: ["5"],
+      },
     ],
   },
   {
@@ -2625,6 +2667,15 @@ const minedBallProductsChunk1: BallProduct[] = [
         currency: "COP",
         url: "https://www.awin1.com/pclick.php?p=46343278827&a=3013769&m=79924",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fd30ada86204a48ef912ca7f500d2d487_9366%2FBalon_de_Futbol_Tango_Glider_Blanco_S12241_01_standard.jpg&feedId=95017&k=88f908a6e8fe417a6cef7ec3d6d713993831e611",
+        sizes: ["5"],
+      },
+      {
+        store: "Newsport",
+        price: 49999.0,
+        shipping: 10900.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-adidas-tango-glider-s12241/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fd30ada86204a48ef912ca7f500d2d487_9366%2FBalon_Tango_Glider_Blanco_S12241_01_standard.jpg&feedId=92152&k=61ddc4dd6553686910fcbf561c27c5e01b899015",
         sizes: ["5"],
       },
     ],
@@ -3451,6 +3502,15 @@ const minedBallProductsChunk1: BallProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_ke9757_1_hardware_photography_front_center_view_white.webp",
         sizes: ["5"],
       },
+      {
+        store: "Newsport",
+        price: 329999.0,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-adidas-uefa-champions-league-pro-26-27-ke9757/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fda2482fab86d455fa46c054fe7234653_9366%2FBalon_UEFA_Champions_League_26-27_Pro_Blanco_KE9757_01_00_standard.jpg&feedId=92152&k=0bb675627cbb055e4c307bc04c36713313af0347",
+        sizes: ["5"],
+      },
     ],
   },
   {
@@ -3659,6 +3719,15 @@ const minedBallProductsChunk1: BallProduct[] = [
         shipping: 0,
         currency: "COP",
         url: "https://www.awin1.com/pclick.php?p=47053772875&a=3013769&m=79924",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F56206c2f6e1942da84278ba5b3a0e4e4_9366%2FBalon_de_Futbol_Playa_Trionda_Pro_Copa_Mundial_de_la_FIFA_26tm_Multi_JD8036_01_00_standard.jpg&feedId=95017&k=0b3e8f834f61e6b580d5326c18a422e039e6ec16",
+        sizes: ["5"],
+      },
+      {
+        store: "Newsport",
+        price: 69999.0,
+        shipping: 10900.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-adidas-bch-world-cup-2026-jd8036/p",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F56206c2f6e1942da84278ba5b3a0e4e4_9366%2FBalon_de_Futbol_Playa_Trionda_Pro_Copa_Mundial_de_la_FIFA_26tm_Multi_JD8036_01_00_standard.jpg&feedId=95017&k=0b3e8f834f61e6b580d5326c18a422e039e6ec16",
         sizes: ["5"],
       },
@@ -5887,6 +5956,15 @@ const minedBallProductsChunk1: BallProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Ffa5659d887cb4767aeb6009a62602197_9366%2FBalon_League_Copa_Mundial_de_la_FIFA_26tm_Blanco_JD8045_41_detail.jpg&feedId=95017&k=9f18805606bb82c33a0158fe347b8f45eb78fe4f",
         sizes: ["4", "5"],
       },
+      {
+        store: "Newsport",
+        price: 62999.0,
+        shipping: 10900.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-adidas-futbol-world-cup-2026-league-box-jd8045/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fd%2Fjd8045_5.webp&feedId=89032&k=cb3adef376ce93998df6e5f75b3a72001cabec26",
+        sizes: ["5"],
+      },
     ],
   },
   {
@@ -6988,6 +7066,15 @@ const minedBallProductsChunk1: BallProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=41485922198&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F3203192c22984410ac1d1c3ba45263fb_9366%2FBalon_Starlancer_Club_Azul_IP1649_01_standard.jpg&feedId=95013&k=cf7821ddb81b995fd5817b17218ce10b6eca3080",
         sizes: ["4", "5"],
+      },
+      {
+        store: "Newsport",
+        price: 44999.0,
+        shipping: 10900.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-adidas-starlancer-club-ip1649/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-ip1649-blue-white-6b2a81fe15087-1.webp&feedId=89032&k=a1438c1d5a96a0a87ce8e833d3c10152ee98e6eb",
+        sizes: ["5"],
       },
     ],
   },
@@ -9098,6 +9185,15 @@ const minedBallProductsChunk2: BallProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F943032ef9a8a4128b644f4fa0946fb63_9366%2FPelota_Argentum_Gambeta_League_Seleccion_Argentina_Blanco_KE5087_01_00_standard.jpg&feedId=95016&k=2f7662e14136e61a4e70b582ffd7beb33b9c0bcb",
         sizes: ["4", "5"],
       },
+      {
+        store: "Newsport",
+        price: 99999.0,
+        shipping: 10900.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-afa-adidas-argentum-gambeta-league-ke5087/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F943032ef9a8a4128b644f4fa0946fb63_9366%2FPelota_Argentum_Gambeta_League_Seleccion_Argentina_Blanco_KE5087_01_00_standard.jpg&feedId=95016&k=2f7662e14136e61a4e70b582ffd7beb33b9c0bcb",
+        sizes: ["5"],
+      },
     ],
   },
   {
@@ -9173,6 +9269,15 @@ const minedBallProductsChunk2: BallProduct[] = [
         currency: "COP",
         url: "https://www.awin1.com/pclick.php?p=45239579079&a=3013769&m=79924",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fccc89847c3bb47d997fd367654133d90_9366%2FBalon_Copa_Mundial_de_la_FIFA_26tm_Trionda_Finals_Pro_Blanco_JY8928_01_00_standard.jpg&feedId=95017&k=335c60dba29a49e86e6797c5c9003d2438540595",
+        sizes: ["5"],
+      },
+      {
+        store: "Newsport",
+        price: 329999.0,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-adidas-world-cup-trionda-2026-final-pro-jy8928/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fccc89847c3bb47d997fd367654133d90_9366%2FPelota_Copa_Mundial_de_la_FIFA_26tm_Trionda_Finals_Pro_Blanco_JY8928_01_00_standard.jpg&feedId=95016&k=eaa614dadd852d8ab200883b37d7bc16ee606a80",
         sizes: ["5"],
       },
     ],
@@ -21522,6 +21627,15 @@ const minedBallProductsChunk4: BallProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_fz3023-100-phsfz001-nw112724.webp",
         sizes: ["5"],
       },
+      {
+        store: "Newsport",
+        price: 299999.0,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-nike-flight-fz3023100/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fz3023-100-phsfz001-nw112724.webp&feedId=89032&k=f34d9b888d229cfd0bf6a833e62da05d0ac1319a",
+        sizes: ["5"],
+      },
     ],
   },
   {
@@ -21538,6 +21652,15 @@ const minedBallProductsChunk4: BallProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=42529797170&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fj5547-718_lightening-smokey-blue-picante-red_1.webp&feedId=89032&k=d86a2fc154870f4b6d88f10467e8030c6342fa9f",
         sizes: ["Futsal adulto"],
+      },
+      {
+        store: "Newsport",
+        price: 69999.0,
+        shipping: 10900.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-nike-maestro-futsal-fj5547718/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fj5547-718_lightening-smokey-blue-picante-red_1.webp&feedId=89032&k=d86a2fc154870f4b6d88f10467e8030c6342fa9f",
+        sizes: ["TU"],
       },
     ],
   },
@@ -21564,6 +21687,15 @@ const minedBallProductsChunk4: BallProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffj5547-110-ballon-de-football-nike-maestro-pale-ivory-magic-ember-washed-coral",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_fj5547-110_pale-ivory-magic-ember-washed-coral_1.webp",
         sizes: ["5"],
+      },
+      {
+        store: "Newsport",
+        price: 69999.0,
+        shipping: 10900.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-nike-futsal-maestro-fj5547110/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fj5547-110_pale-ivory-magic-ember-washed-coral_1.webp&feedId=89032&k=8aceae02207b258c64bad677598f68ffb6ab3010",
+        sizes: ["TU"],
       },
     ],
   },
@@ -21676,6 +21808,15 @@ const minedBallProductsChunk4: BallProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=46696887377&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fz3036-101_white-ember-glow-aurora-green_1.webp&feedId=89032&k=605566f5fdb52d8d67e6c6540a735ef11a86fa76",
         sizes: ["Talla 5"],
+      },
+      {
+        store: "Newsport",
+        price: 39999.0,
+        shipping: 10900.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-nike-futbol-mercurial-fade-fz3036101/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fz3036-101_white-ember-glow-aurora-green_1.webp&feedId=89032&k=605566f5fdb52d8d67e6c6540a735ef11a86fa76",
+        sizes: ["4", "5"],
       },
     ],
   },
@@ -21836,6 +21977,15 @@ const minedBallProductsChunk4: BallProduct[] = [
           { size: "Talla 4", price: 21.0, url: "https://www.awin1.com/pclick.php?p=46995150102&a=3013769&m=65912" },
           { size: "Talla 5", price: 22.0, url: "https://www.awin1.com/pclick.php?p=46995150103&a=3013769&m=65912" },
         ],
+      },
+      {
+        store: "Newsport",
+        price: 49999.0,
+        shipping: 10900.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/pelota-nike-futbol-pitch-cu8034100/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fc%2Fu%2Fcu8034-100-phsfh001.webp&feedId=89032&k=e26a55758cfc6e2590223114afd05aac216947f6",
+        sizes: ["5"],
       },
     ],
   },

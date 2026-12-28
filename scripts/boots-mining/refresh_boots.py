@@ -12,14 +12,10 @@ camisetas, no hace su propia descarga).
 Qué hace, en orden:
 1. Corre mine_boots.py contra el feed cache fresco de hoy.
 2. Lee src/data/boots.ts, separa en el marcador
-   "===AUTO-GENERATED-BOOTS-BELOW===": todo lo de ARRIBA (header, tipos,
-   legacyBootProducts -- los 71 originales -- y browserMinedBootProducts
-   -- NikeCL/NikeAR/PumaAR, minadas a mano vía sesión real de Chrome
-   porque Cloudflare bloquea el fetch headless de esas 3, sin feed
-   CSV/XML para auto-refrescar) se deja intacto tal cual está HOY en el
-   archivo (nunca desde una copia vieja en disco -- ese fue un bug real
-   de la versión manual de este pipeline, ver el commit original). Todo
-   lo de ABAJO se tira y se reconstruye entero con el mine de hoy.
+   "===AUTO-GENERATED-BOOTS-BELOW===": todo lo de ARRIBA (header, tipos)
+   se deja intacto. Todo lo de ABAJO se tira y se reconstruye entero con
+   el mine de hoy, salvo las ofertas de NikeCL/NikeAR/PumaAR (sin feed,
+   solo se refrescan desde Chrome): se arrastran con soicos_offers().
 3. Ids deterministas (slugify(tienda-marca-modelo-terreno)) -- un mismo
    producto real conserva el mismo id de un día al otro mientras la
    tienda lo siga vendiendo, así que "reconstruir todo de cero" termina
@@ -38,8 +34,9 @@ Stock y tallas (2026-09-21): los feeds Awin sólo traen filas EN STOCK
 (una por talla), así que reconstruir cada noche ya saca lo agotado y deja
 sólo las tallas que quedan. Los huecos reales eran (a) FutbolEmotion, cuyo
 snapshot manual se quedaba viejo -> ahora se descarga acá mismo cada
-corrida, (b) los 71 legacy, congelados -> legacy_stock.py, (c) ProSoccer,
-que no traía tallas -> ahora sí. NikeCL/NikeAR/PumaAR (minadas a mano) no
+corrida, (b) los 71 originales, congelados -> desde 2026-12-28 se minan
+como las demás, (c) ProSoccer, que no traía tallas -> ahora sí. NikeCL/
+NikeAR/PumaAR (minadas a mano) no
 tienen feed ni tallas y no se pueden refrescar sin Chrome real.
 """
 import json, re, os, subprocess, sys, unicodedata
@@ -57,6 +54,8 @@ MINED_JSON_PATH = os.path.join(SCRIPT_DIR, "mined_boots.json")
 PAIRS_JSON_PATH = os.path.join(SCRIPT_DIR, "boot_image_pairs.json")
 SENTINEL = "// ===AUTO-GENERATED-BOOTS-BELOW==="
 CHUNK_SIZE = 180
+# Sin comisión: no vienen de lo minado, las cuelga attach_nocommission.py --gear.
+NO_COMMISSION = {"Futbolmania", "Unisport", "Newsport", "Open Sports", "Dexter", "Stock Center"}
 
 
 def slugify(s):
@@ -146,7 +145,7 @@ def split_boots_ts():
     if idx == -1:
         raise SystemExit(
             f"No se encontró el marcador {SENTINEL!r} en {BOOTS_PATH} -- "
-            "no se puede regenerar sin riesgo de pisar el bloque legacy. Revisar a mano."
+            "no se puede regenerar sin riesgo de pisar los tipos. Revisar a mano."
         )
     # el prefijo incluye la línea del marcador y su comentario explicativo
     marker_end = src.find("\n\n", idx)
@@ -176,8 +175,30 @@ def ensure_age_field(prefix):
     )
 
 
-def existing_legacy_ids(prefix):
-    return set(re.findall(r'id: "([^"]+)"', prefix))
+SOICOS_OFFER = re.compile(
+    r'store: "(NikeCL|NikeAR|PumaAR)",\s+price: ([\d.]+),\s+shipping: ([\d.]+),\s+currency: "([^"]+)",\s+'
+    r'url: "([^"]+)",\s+imageUrl: "([^"]*)",\s+sizes: \[([^\]]*)\]')
+
+
+def soicos_style(url):
+    """Código de fabricante en la URL de Nike CL/AR ("hj2146-600") o Puma AR ("109146.html?color=01")."""
+    u = unquote(url)
+    m = re.search(r"\b([a-z]{2}\d{4}-\d{3})\b", u, re.I) or re.search(r"/(\d{6})\.html\?color=(\d{2})", u)
+    return "-".join(m.groups()).upper() if m else ""
+
+
+def soicos_offers(src):
+    """Nike CL/AR y Puma AR no tienen feed: sus ofertas pasan de un boots.ts al
+    siguiente tal cual (las refresca soicos_apply.py desde Chrome, y boots.ts no
+    publica las vencidas). Entran a la fusión como una tienda más, con su código."""
+    out = []
+    for b in re.split(r'\n  \{\n(?=    id: ")', src)[1:]:
+        f = {k: (re.search(rf'\n    {k}: "([^"]*)"', b) or [None, ""])[1] for k in ("brand", "model", "groundType", "ageGroup")}
+        for store, price, ship, cur, url, img, sizes in SOICOS_OFFER.findall(b):
+            out.append({"store": store, **{k: v for k, v in f.items() if v or k != "ageGroup"}, "price": float(price),
+                        "shipping": float(ship) or 0, "currency": cur, "url": url, "imageUrl": img,
+                        "sizes": re.findall(r'"([^"]+)"', sizes), "style": soicos_style(url)})
+    return out
 
 
 IMAGE_OK_PATH = os.path.join(SCRIPT_DIR, "image_ok.json")
@@ -246,9 +267,12 @@ def merge_mirror_offers(mined):
 
 def _codes(d):
     """EANs de la oferta + su código de fabricante (estilo-color)."""
-    codes = set(d.get("eans", ()))
-    if d.get("style"):
-        codes.add("style:" + d["style"].upper())
+    codes = {e.lstrip("0") for e in d.get("eans", ())}
+    # Sin guiones: Puma "108900-01" es "10890001" en otra tienda. Con la marca:
+    # hay códigos solo numéricos ("015110") que otra marca podría repetir.
+    style = re.sub(r"[^A-Z0-9]", "", (d.get("style") or "").upper())
+    if len(style) >= 5:
+        codes.add(f"style:{re.sub(r'[^a-z]', '', (d.get('brand') or '').lower())}:{style}")
     return codes
 
 
@@ -398,11 +422,9 @@ def write_boots_ts(prefix, entries):
         out.append("];\n\n")
 
     out.append("export const bootProducts: BootProduct[] = [\n")
-    out.append("  ...legacyBootProducts,\n")
-    out.append("  ...browserMinedBootProducts.filter(soicosFresh),\n")  # vencimiento Soicos: no quitarlo
     for name in chunk_names:
         out.append(f"  ...{name},\n")
-    out.append("];\n")
+    out.append("].flatMap(soicosFresh);\n")  # vencimiento Soicos: no quitarlo
 
     with open(BOOTS_PATH, "w", encoding="utf-8") as f:
         f.write("".join(out))
@@ -411,7 +433,7 @@ def write_boots_ts(prefix, entries):
 def run_tier_classification():
     """Misma lógica que classify_boot_tier.py (real, transcripta de la
     hoja de referencia del usuario) -- se re-corre entera sobre el
-    boots.ts ya reconstruido, legacy incluido. Es sólo texto (sin red),
+    boots.ts ya reconstruido. Es sólo texto (sin red),
     así que no hace falta hacerla incremental."""
     print("--- classifying Tier/Horma ---")
     src = open(BOOTS_PATH, encoding="utf-8").read()
@@ -616,16 +638,12 @@ def main():
     mined = json.load(open(MINED_JSON_PATH, encoding="utf-8"))
 
     prefix = ensure_age_field(split_boots_ts())
-    # Los 71 legacy no se reconstruyen: se les re-aplican tallas/precio/stock
-    # de los feeds de hoy y se sacan las ofertas agotadas (ver legacy_stock.py).
-    from legacy_stock import refresh_legacy
-    prefix, legacy_stats = refresh_legacy(prefix)
-    legacy_ids = existing_legacy_ids(prefix)
 
     # Precios viejos de la sección auto-generada (para el reporte de abajo),
     # leídos ANTES de sobreescribir el archivo.
     full_old_src = open(BOOTS_PATH, encoding="utf-8").read()
-    old_auto_section = full_old_src[full_old_src.find(SENTINEL):]
+    old_auto_section = full_old_src[full_old_src.index("BootProduct[] = ["):]
+    mined += soicos_offers(old_auto_section)
     old_prices = old_prices_by_id(old_auto_section)
     old_auto_ids = set(old_prices.keys())
 
@@ -650,9 +668,9 @@ def main():
     # catalogo mutilado, parar y decir cual feed falta.
     old_stores = set(re.findall(r'store: "([^"]+)"', old_auto_section))
     today_stores = {b["store"] for b in mined if b.get("store")}
-    # Futbolmania y Unisport (sin comisión) no vienen de lo minado: las cuelga
+    # Las tiendas sin comisión no vienen de lo minado: las cuelga
     # después attach_nocommission.py --gear, así que nunca "aportan" nada aquí.
-    vanished = old_stores - today_stores - {"Futbolmania", "Unisport"}
+    vanished = old_stores - today_stores - NO_COMMISSION
     # Pro:Direct oculta a propósito (bloqueo de 7+ días), no feed perdido.
     if shop.prodirect_boots_hidden(os.path.join(FEEDS, "PRODIRECT_ES_BOOTS.json")):
         vanished.discard("Pro:Direct ES")
@@ -664,7 +682,7 @@ def main():
             "borraria esas ofertas del sitio. Reconstrui el feed que falte y volve a correr."
         )
 
-    entries = build_entries(mined, legacy_ids, old_ids_by_url(old_auto_section))
+    entries = build_entries(mined, set(), old_ids_by_url(old_auto_section))
     write_boots_ts(prefix, entries)
 
     new_ids = {e["id"] for e in entries}
@@ -686,7 +704,6 @@ def main():
     print(f"new products (not seen before): {len(added)}")
     print(f"products missing from today's feed (dropped, see docstring): {len(removed)}")
     print(f"existing products with a price change: {price_changed}")
-    print(f"legacy offers refreshed against today's feeds: {legacy_stats}")
     print(f"fichas fundidas con otra (URL vieja -> redirección 308): {n_alias}")
 
 

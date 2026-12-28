@@ -177,6 +177,9 @@ const RATES: Record<string, number> = {
   Newsport: 0,
   "Tienda River": 0,
   "Boca Shop": 0,
+  "Open Sports": 0,
+  Dexter: 0,
+  "Stock Center": 0,
   // Enlaces sovrn.co (Sovrn Commerce): SÍ monetizan (estaban en 0); tarifa
   // no publicada, se usa la de por defecto.
   "Classic Football Shirts": 0.03,

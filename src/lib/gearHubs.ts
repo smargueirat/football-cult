@@ -3,7 +3,7 @@ import { gloveProducts } from "@/data/gloves";
 import { ballProducts } from "@/data/balls";
 import { apparelProducts } from "@/data/apparel";
 import { trainingProducts } from "@/data/training";
-import { bootOfferTotalInEUR } from "@/lib/offerMoney";
+import { bootOfferTotalInEUR, type OfferCurrencyCode } from "@/lib/offerMoney";
 import { isComparableStore } from "@/lib/officialStores";
 import { servesEurope } from "@/lib/productMeta";
 import type { HubFacts } from "@/lib/hubFaq";
@@ -26,7 +26,7 @@ export interface GearItem {
   image: string;
   price: number;
   shipping: number;
-  currency: "EUR" | "USD" | "CLP" | "ARS" | "MXN" | "COP";
+  currency: OfferCurrencyCode;
   eur: number;
   stores: number;
   storeNames: string[];
@@ -54,7 +54,7 @@ export function slugify(s: string): string {
 interface RawOffer {
   price: number;
   shipping: number;
-  currency: "EUR" | "USD" | "CLP" | "ARS" | "MXN" | "COP";
+  currency: OfferCurrencyCode;
   imageUrl: string;
   store: string;
 }

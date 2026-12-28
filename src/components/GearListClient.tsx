@@ -12,7 +12,7 @@ import { offersForCountry, shipsAnywhere } from "@/lib/productMeta";
 import { CONV, splitPlaceholder } from "@/lib/convStrings";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { localizeGearColour } from "@/lib/gearText";
-import { offerTotalInEUR } from "@/lib/offerMoney";
+import { offerTotalInEUR, type OfferCurrencyCode } from "@/lib/offerMoney";
 import { markCatalogVisited } from "@/lib/search/catalogVisit";
 import { useSearchFilter } from "@/lib/search/SearchFilterContext";
 import { offersWithSize, sortedSizes } from "@/lib/sizeScope";
@@ -33,7 +33,7 @@ interface GearOffer {
   price: number;
   priceMax?: number;
   shipping: number;
-  currency: "EUR" | "GBP" | "CLP" | "MXN" | "COP";
+  currency: OfferCurrencyCode;
   imageUrl?: string;
   sizes: string[];
 }
