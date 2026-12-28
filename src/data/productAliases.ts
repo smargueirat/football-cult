@@ -10,6 +10,21 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-28: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "ajax-third-202526-kids": "ajax-third-202627-kids",
+  "atalanta-retro-200910-away": "atalanta-retro-201112-away",
+  "brasil-retro-2024-away": "brasil-retro-202425-away",
+  "intermilan-retro-202323-away": "intermilan-retro-202324-away",
+  "mainz-home-202627": "mainz-retro-202425-home",
+  "realsociedad-retro-201920-away": "realsociedad-retro-201516-away",
+  "islandia-retro-2008-home": "islandia-retro-2009-home",
+  "colombia-retro-200102-home": "colombia-retro-200304-home",
+  "napoli-retro-201314-home": "napoli-retro-201819-home",
+  "huddersfield-home-202526": "huddersfield-retro-202425-home",
+  "clubtijuana-retro-202425-away": "clubtijuana-retro-202223-away",
+  "lazio-retro-202324-third": "lazio-third-202526",
+  "lazio-retro-2019-away": "lazio-retro-202021-away",
   // 2026-12-27: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "santos-retro-2022-third": "santos-retro-2023-third",
@@ -1550,7 +1565,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "acmilan-away-kids": "acmilan-away-202526-kids",
   "ajax-away-kids": "ajax-away-202526-kids",
   "ajax-home-kids": "ajax-home-202526-kids",
-  "ajax-third-kids": "ajax-third-202526-kids",
+  "ajax-third-kids": "ajax-third-202627-kids",
   "arsenal-away-kids": "arsenal-away-202627-kids",
   "clubamerica-home-kids": "clubamerica-home-202526-kids",
   "dortmund-away-kids": "dortmund-away-202526-kids",
