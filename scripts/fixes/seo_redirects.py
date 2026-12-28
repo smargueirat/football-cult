@@ -224,6 +224,15 @@ def retire_sold_out_jerseys():
     return summary
 
 
+def expired_soicos():
+    """URLs de botas de tiendas Soicos con SOICOS_VERIFIED vencido."""
+    sys.path.insert(0, os.path.join(REPO, "scripts", "catalog-mining"))
+    from refresh_offers import SOICOS_MAX_DAYS, soicos_ages
+    ages = soicos_ages()
+    src = open(os.path.join(REPO, "src/data/boots.ts"), encoding="utf-8").read()
+    return {u for s, u in re.findall(r'store: "(Nike[CA][LR]|PumaAR)",.*?url: "([^"]+)"', src, re.S) if ages[s] > SOICOS_MAX_DAYS}
+
+
 def main():
     print(retire_sold_out_jerseys())
     gear_aliases = json.load(open(GEAR_ALIASES, encoding="utf-8"))
@@ -234,6 +243,8 @@ def main():
         path = f"src/data/{fname}.ts"
         current = parse(open(os.path.join(REPO, path), encoding="utf-8").read())
         live = {k for k, v in current.items() if v["urls"]}
+        if section == "botas":  # Soicos vencido: boots.ts no lo publica (soicosFresh), su URL redirige hasta que vuelva
+            live -= {k for k, v in current.items() if v["urls"] & expired_soicos()}
         history = {}
         for commit in git("log", "--format=%H", "--", path).split():
             try:

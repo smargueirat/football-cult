@@ -2142,9 +2142,13 @@ Chrome. ar.puma.com also started requiring `?color=XX` on `/pd/...` URLs
   `python3 soicos_apply.py data.json --apply`. It updates price/sizes/stock/url
   on the jerseys, drops sold-out boot offers (and fichas left empty), and
   stamps `SOICOS_VERIFIED` in boots.ts.
-- **Expiry (daily, no browser needed):** if `SOICOS_VERIFIED` is more than 7
-  days old, refresh_offers.py marks the Soicos jersey lines `inStock: false`
-  and boots.ts stops publishing `browserMinedBootProducts`. That way stock we
+- **Expiry (daily, no browser needed), one date per store since 2026-12-28:** if a
+  store's date in `SOICOS_VERIFIED` is more than 7 days old, refresh_offers.py marks
+  its jersey lines `inStock: false`, boots.ts stops publishing its boots
+  (`browserMinedBootProducts.filter(soicosFresh)`, written by refresh_boots.py,
+  which had silently dropped this rule from 12-12 to 12-28) and seo_redirects.py
+  redirects their pages until they return. soicos_apply.py only stamps a store
+  whose offers were ALL read. That way stock we
   can't verify is never shown. From day 5 onwards refresh_offers prints
   `AVISO soicos`.
 - Don't try curl/Playwright again: nike = Cloudflare 403, puma = 502.

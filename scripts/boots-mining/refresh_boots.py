@@ -399,7 +399,7 @@ def write_boots_ts(prefix, entries):
 
     out.append("export const bootProducts: BootProduct[] = [\n")
     out.append("  ...legacyBootProducts,\n")
-    out.append("  ...browserMinedBootProducts,\n")
+    out.append("  ...browserMinedBootProducts.filter(soicosFresh),\n")  # vencimiento Soicos: no quitarlo
     for name in chunk_names:
         out.append(f"  ...{name},\n")
     out.append("];\n")

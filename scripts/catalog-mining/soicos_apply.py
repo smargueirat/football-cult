@@ -23,7 +23,7 @@ Se guarda en un JSON:
 Qué hace: camisetas (products.ts) -> precio/tallas/stock/URL; botas
 (browserMinedBootProducts en boots.ts, sin campo de stock) -> precio/URL, y
 saca la oferta si está agotada (y la ficha si se queda sin ofertas). Escribe
-SOICOS_VERIFIED con la fecha de hoy: refresh_offers.py pone inStock:false a
+SOICOS_VERIFIED con la fecha de hoy en cada tienda leída entera: refresh_offers.py pone inStock:false a
 las camisetas y boots.ts deja de publicar estas botas si pasan más de
 SOICOS_MAX_DAYS sin un refresco así.
 
@@ -83,7 +83,7 @@ def jerseys(data, stats):
         image = re.search(r'imageUrl: "([^"]*)"', ln).group(1)
         new = resolve(data, m["store"], target(m["url"]), image)
         if new is None:
-            stats["sin_dato"] += 1
+            stats[f"sin_dato_{m['store']}"] += 1
             continue
         if new.get("sizes"):
             new["sizes"] = sort_sizes([ADULT_MAP.get(s.upper(), s) for s in new["sizes"]])
@@ -108,7 +108,7 @@ def boots(data, stats):
         image = (re.search(r'imageUrl: "([^"]*)"', block) or [None, ""])[1]
         new = resolve(data, store, target(url), image)
         if new is None:
-            stats["sin_dato"] += 1
+            stats[f"sin_dato_{store}"] += 1
             return block
         if new["stock"] == "false":
             stats["botas_retiradas"] += 1
@@ -125,14 +125,18 @@ def boots(data, stats):
         return p
 
     sec = PRODUCT_RE.sub(fix_product, sec)
-    head = re.sub(r'export const SOICOS_VERIFIED = "[\d-]+";', f'export const SOICOS_VERIFIED = "{TODAY}";', head)
+    # Solo sella la tienda leída entera: con una oferta sin dato, su fecha no se mueve.
+    for s in data:
+        if not stats[f"sin_dato_{s}"]:
+            head, n = re.subn(rf'(SOICOS_VERIFIED: .*?\b{s}: )"[\d-]+"', rf'\g<1>"{TODAY}"', head)
+            assert n == 1, s
     return head + sec + tail
 
 
 def main(path, do_apply):
     data = json.load(open(path))
     stats = dict(camisetas_en_stock=0, camisetas_agotadas=0, botas_en_stock=0, botas_retiradas=0,
-                 fichas_botas_quitadas=0, sin_dato=0)
+                 fichas_botas_quitadas=0, **{f"sin_dato_{s}": 0 for s in DOM})
     p, b = jerseys(data, stats), boots(data, stats)
     print(json.dumps(stats, ensure_ascii=False))
     if do_apply:

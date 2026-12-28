@@ -369,6 +369,15 @@ def js_ok(src):
     return r.returncode == 0, (r.stdout or r.stderr)[-300:]
 
 
+def soicos_ages():
+    """{tienda: días desde el último refresco hecho en Chrome} según SOICOS_VERIFIED de boots.ts."""
+    m = re.search(r"SOICOS_VERIFIED: Record<string, string> = \{([^}]*)\}", open(BOOTS_TS, encoding="utf-8").read())
+    if not m:
+        raise SystemExit("No encuentro SOICOS_VERIFIED en boots.ts")
+    return {s: (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(d)).days
+            for s, d in re.findall(r'(\w+): "([\d-]+)"', m[1])}
+
+
 def main(argv):
     apply = "--apply" in argv
     no_net = "--no-net" in argv
@@ -519,14 +528,14 @@ def main(argv):
     # boots.ts. Pasados SOICOS_MAX_DAYS sin eso, sus camisetas pasan a agotadas
     # (boots.ts deja de publicar sus botas con la misma fecha). 2026-12-11: estaban
     # "en stock" con precio de agosto.
-    soicos = [s for s in ("NikeCL", "NikeAR", "PumaAR") if s in by_store]
-    if soicos:
-        ver = re.search(r'SOICOS_VERIFIED = "([\d-]+)"', open(BOOTS_TS, encoding="utf-8").read())
-        age = (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(ver.group(1))).days if ver else 999
-        st = dict(ofertas=sum(len(by_store[s]) for s in soicos), caducadas=0, dias_sin_refrescar=age)
+    # Una fecha por tienda.
+    ages = soicos_ages()
+    if ages:
+        soicos = [s for s in ages if s in by_store]
+        st = dict(ofertas=sum(len(by_store[s]) for s in soicos), caducadas=0, dias_sin_refrescar=ages)
         stats["Soicos"] = st
-        if age > SOICOS_MAX_DAYS:
-            for s in soicos:
+        for s in soicos:
+            if ages[s] > SOICOS_MAX_DAYS:
                 for i in by_store[s]:
                     m = LINE_RE.match(lines[i])
                     if m and m["stock"] == "true":
@@ -534,8 +543,9 @@ def main(argv):
                         st["caducadas"] += 1
                         changed += 1
         print(f"{'Soicos':16} {json.dumps(st, ensure_ascii=False)}")
-        if age > SOICOS_MAX_DAYS - 2:
-            print(f"AVISO soicos: {age} días sin refrescar Nike CL/AR y Puma AR (a los {SOICOS_MAX_DAYS} se apagan); "
+        old = [f"{s} {a} días" for s, a in ages.items() if a > SOICOS_MAX_DAYS - 2]
+        if old:
+            print(f"AVISO soicos: sin refrescar {', '.join(old)} (pasados los {SOICOS_MAX_DAYS} se apagan solas); "
                   f"hace falta una sesión con Chrome: ver soicos_apply.py")
 
     tot = {k: sum(s.get(k, 0) for s in stats.values() if isinstance(s.get(k, 0), int))

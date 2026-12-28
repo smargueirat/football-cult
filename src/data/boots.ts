@@ -1005,8 +1005,12 @@ const legacyBootProducts: BootProduct[] = [
 // Soicos (Nike CL/AR, Puma AR): sus tiendas bloquean al scan (sin navegador), así que esta sección
 // solo se refresca desde Chrome con scripts/catalog-mining/soicos_apply.py, que pone la fecha acá.
 // Pasados SOICOS_MAX_DAYS sin refrescar no se publica: stock sin verificar (ver README "Soicos").
-export const SOICOS_VERIFIED = "2026-12-22";
+// Una fecha por tienda: refrescar Puma no puede dar por verificado a Nike (2026-12-28).
+export const SOICOS_VERIFIED: Record<string, string> = { NikeCL: "2026-12-22", NikeAR: "2026-12-22", PumaAR: "2026-12-28" };
 const SOICOS_MAX_DAYS = 7;
+// Días enteros, como refresh_offers.soicos_ages(). Lo aplica la lista del final, que escribe refresh_boots.py.
+const soicosFresh = (p: BootProduct) =>
+  p.offers.every((o) => Date.now() - Date.parse(SOICOS_VERIFIED[o.store]) < (SOICOS_MAX_DAYS + 1) * 864e5);
 
 const browserMinedBootProducts: BootProduct[] = [
   {
@@ -203806,7 +203810,7 @@ const minedBootProductsChunk29: BootProduct[] = [
 
 export const bootProducts: BootProduct[] = [
   ...legacyBootProducts,
-  ...browserMinedBootProducts,
+  ...browserMinedBootProducts.filter(soicosFresh),
   ...minedBootProductsChunk1,
   ...minedBootProductsChunk2,
   ...minedBootProductsChunk3,
