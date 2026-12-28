@@ -66,9 +66,15 @@ const TEAM_RE = new RegExp(`\\b(${TEAM_TERMS.sort((a, b) => b.length - a.length)
 const ACCESSORIES = new Set(["socks", "shinguards", "bag", "armband"]);
 const MAJOR_BRANDS = new Set("adidas nike puma umbro hummel kappa macron joma castore under armour new balance reebok jordan mizuno errea".split(" "));
 
+// "Joma Inter", "Jako Inter": modelo de camiseta lisa. El club viste Nike.
+const teamText = (p: SlimGearItem) => {
+  const t = norm(`${p.brand} ${p.model}`);
+  return norm(p.brand) === "nike" ? t : t.replace(/\binter\b(?! (milan|miami))/g, "");
+};
+
 function byRelevance(items: SlimGearItem[]): SlimGearItem[] {
   const rank = (p: SlimGearItem) =>
-    (TEAM_RE.test(norm(`${p.brand} ${p.model}`)) ? 0 : 4) + (ACCESSORIES.has(p.type) ? 2 : 0) + (MAJOR_BRANDS.has(norm(p.brand).split(" ")[0]) ? 0 : 1);
+    (TEAM_RE.test(teamText(p)) ? 0 : 4) + (ACCESSORIES.has(p.type) ? 2 : 0) + (MAJOR_BRANDS.has(norm(p.brand).split(" ")[0]) ? 0 : 1);
   const key = new Map(items.map((p) => [p, [rank(p), totalEUR(p)] as const]));
   return [...items].sort((a, b) => key.get(a)![0] - key.get(b)![0] || key.get(a)![1] - key.get(b)![1] || (a.id < b.id ? -1 : 1));
 }

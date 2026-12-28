@@ -23,6 +23,10 @@ sys_path_boots = os.path.join(SCRIPT_DIR, "..", "boots-mining")
 import sys
 sys.path.insert(0, os.path.abspath(sys_path_boots))
 from mine_boots import parse_price, dot_size, size_sort_key, norm_title, EXCLUDE_KEYWORDS  # noqa: E402
+sys.path.append(os.path.join(SCRIPT_DIR, "..", "catalog-mining"))
+from extract import match_team, team_re_all  # noqa: E402
+
+TEAMS = team_re_all()
 
 FEEDS = os.environ.get("FEED_DIR", "/tmp/feeds")
 
@@ -961,6 +965,15 @@ def mine_training(out_list):
                                   cat_ok=training_cat_ok, type_of=training_type_of)
 
 
+CLUB_SHIRT_RE = re.compile(r"equipaci[oó]n|domicile|ext[ée]rieur|\b(1|2|3)ª|\b(19|20)\d\d(/|-)\d\d|\b20[0-3]\d\b|\bFC\b|r[ée]plica|\b(x|lote de) ?\d"
+                           r"|^(camiseta|maillot|jersey) (de la )?copa\b|\b\d\d/\d{4}\b|chasuble|chaleco", re.I)
+
+
+def is_team_shirt(title):
+    """Camiseta lisa de equipación: ni de un club o selección (van en camisetas) ni un lote."""
+    return not CLUB_SHIRT_RE.search(title) and not match_team(title, TEAMS)
+
+
 def mine_apparel_type(type_key, category_kw, out_list):
     tmp = []
     mine_blaz_category('FOOTSTORE_ES.csv', 'FootStoreES', category_kw, tmp)
@@ -1428,6 +1441,13 @@ if __name__ == '__main__':
     mine_apparel_type('polo', 'Polo', apparel_results)
     mine_apparel_type('set', 'Ensemble', apparel_results)
     mine_apparel_type('tshirt', 'T-shirt', apparel_results)
+    # Camisetas lisas de equipación (Tiro, Estro, Squadra...), 2026-12-28. "Football > Maillot >" no
+    # incluye las de hincha ("Boutique du supporter > Maillot"); las de club que se cuelan van aparte.
+    team_shirts = []
+    mine_apparel_type('tshirt', 'Football > Maillot >', team_shirts)
+    for d in team_shirts:  # "Camisetaadidas", "Camisetaml Joma": pegado así en el feed
+        d['model'] = re.sub(r'^Camiseta(?=(ml|adidas|nike|puma|joma)\b)', 'Camiseta ', d['model'], flags=re.I)
+    apparel_results.extend(d for d in team_shirts if is_team_shirt(d['model']))
     # Accesorios (2026-09-21, pedido de ampliar catálogo): misma sección
     # "Ropa" (no hay una sección nueva), tipos extra. jacket suma las
     # chaquetas de abrigo que no se llaman "Veste".

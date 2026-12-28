@@ -329,6 +329,13 @@ const TERMS: Record<string, Record<HubLocale, string>> = {
   "veste de survetement": { es: "Chaqueta de chándal", en: "Track jacket", pt: "Casaco de fato de treino", fr: "Veste de survêtement", it: "Giacca della tuta" },
   "veste de survetement zippee": { es: "Chaqueta de chándal con cremallera", en: "Zip track jacket", pt: "Casaco de fato de treino com fecho", fr: "Veste de survêtement zippée", it: "Giacca della tuta con zip" },
   "veste impermeable": { es: "Chaqueta impermeable", en: "Waterproof jacket", pt: "Casaco impermeável", fr: "Veste imperméable", it: "Giacca impermeabile" },
+  "maillot de ciclismo": { es: "Camiseta", en: "Shirt", pt: "Camisa", fr: "Maillot", it: "Maglia" },
+  "camiseta de ciclismo": { es: "Camiseta", en: "Shirt", pt: "Camisa", fr: "Maillot", it: "Maglia" },
+  "camisa": { es: "Camiseta", en: "Shirt", pt: "Camisa", fr: "Maillot", it: "Maglia" },
+  "jersey": { es: "Camiseta", en: "Shirt", pt: "Camisa", fr: "Maillot", it: "Maglia" },
+  "camiseta de futbol": { es: "Camiseta", en: "Shirt", pt: "Camisa", fr: "Maillot", it: "Maglia" },
+  "camiseta vintage": { es: "Camiseta vintage", en: "Vintage shirt", pt: "Camisa vintage", fr: "Maillot vintage", it: "Maglia vintage" },
+  "maillot de ciclismo de rayas": { es: "Camiseta a rayas", en: "Striped shirt", pt: "Camisa às riscas", fr: "Maillot à rayures", it: "Maglia a righe" },
 };
 
 // Modificadores que van pegados al final del prefijo.
@@ -364,6 +371,25 @@ const SUFFIXES: Record<string, Record<HubLocale, string>> = {
   "para mujer": { es: "de mujer", en: "women's", pt: "de mulher", fr: "femme", it: "da donna" },
   "para ninos": { es: "infantil", en: "Kids'", pt: "para criança", fr: "enfant", it: "per bambini" },
   "reversible": { es: "reversible", en: "Reversible", pt: "reversível", fr: "réversible", it: "reversibile" },
+  "manga larga": { es: "de manga larga", en: "Long-sleeve", pt: "de manga comprida", fr: "manches longues", it: "a maniche lunghe" },
+  "de manga larga": { es: "de manga larga", en: "Long-sleeve", pt: "de manga comprida", fr: "manches longues", it: "a maniche lunghe" },
+  "de mangas largas": { es: "de manga larga", en: "Long-sleeve", pt: "de manga comprida", fr: "manches longues", it: "a maniche lunghe" },
+  "manches longues": { es: "de manga larga", en: "Long-sleeve", pt: "de manga comprida", fr: "manches longues", it: "a maniche lunghe" },
+  "ml": { es: "de manga larga", en: "Long-sleeve", pt: "de manga comprida", fr: "manches longues", it: "a maniche lunghe" },
+  "de manga corta": { es: "de manga corta", en: "Short-sleeve", pt: "de manga curta", fr: "manches courtes", it: "a maniche corte" },
+  "manches courtes": { es: "de manga corta", en: "Short-sleeve", pt: "de manga curta", fr: "manches courtes", it: "a maniche corte" },
+  "gardien": { es: "de portero", en: "Goalkeeper", pt: "de guarda-redes", fr: "de gardien", it: "da portiere" },
+  "gardien de but": { es: "de portero", en: "Goalkeeper", pt: "de guarda-redes", fr: "de gardien", it: "da portiere" },
+  "pour gardien": { es: "de portero", en: "Goalkeeper", pt: "de guarda-redes", fr: "de gardien", it: "da portiere" },
+  "portero": { es: "de portero", en: "Goalkeeper", pt: "de guarda-redes", fr: "de gardien", it: "da portiere" },
+  "d'arbitre": { es: "de árbitro", en: "Referee", pt: "de árbitro", fr: "d'arbitre", it: "da arbitro" },
+  "training": { es: "de entrenamiento", en: "Training", pt: "de treino", fr: "d'entraînement", it: "da allenamento" },
+  "eco": { es: "ecológica", en: "Eco", pt: "ecológica", fr: "éco", it: "ecologica" },
+  "de rayas": { es: "a rayas", en: "Striped", pt: "às riscas", fr: "à rayures", it: "a righe" },
+  "para mujeres": { es: "de mujer", en: "women's", pt: "de mulher", fr: "femme", it: "da donna" },
+  "con 1/4 de cremallera": { es: "con 1/4 de cremallera", en: "Quarter-zip", pt: "com fecho 1/4", fr: "1/4 zip", it: "con zip 1/4" },
+  "con media cremallera": { es: "con media cremallera", en: "Half-zip", pt: "com meio fecho", fr: "demi-zip", it: "con mezza zip" },
+  "de media cremallera": { es: "con media cremallera", en: "Half-zip", pt: "com meio fecho", fr: "demi-zip", it: "con mezza zip" },
 };
 
 // Los 29 valores de color que existen en el catálogo.

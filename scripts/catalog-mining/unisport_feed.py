@@ -28,8 +28,15 @@ OUT = os.path.expanduser("~/fc-data/feeds/UNISPORT.json")
 MAP = os.path.expanduser("~/fc-data/feeds/UNISPORT_MAP.json")
 UA = "Mozilla/5.0 (compatible; price-check/1.0; +https://football-cult.com)"
 SITEMAP = "https://www.unisportstore.es/sitemap-products.xml"
-CATS = ("botas-de-futbol", "calzado-de-interior", "camisetas-de-futbol", "guantes-de-portero")
+CATS = ("botas-de-futbol", "calzado-de-interior", "camisetas-de-futbol", "guantes-de-portero",
+        # Ropa, medias, espinilleras y pelotas (2026-12-28)
+        "camisetas", "camiseta", "camisetas-de-entrenamiento", "pantalones-de-entrenamiento", "pantalones-cortos-de-futbol",
+        "pantalones-cortos", "pantalones-cortos-de-entrenamiento", "pantalones-de-chandal", "track-pants", "calcetines-de-futbol",
+        "sudaderas", "sudaderas-con-capucha", "chaquetas-de-entrenamiento", "chaquetas", "chandal", "camisas-polo",
+        "capa-base", "espinilleras", "balones-de-futbol", "equipo-de-portero")
 DELAY = float(os.environ.get("US_DELAY", "1.5"))
+# El cron corta a las 3 h: primero lo nuestro, después lo que falta aprender; lo que no entre, otra noche.
+BUDGET = 170 * 60
 FRAC = {"⅓": " 1/3", "⅔": " 2/3", "½": ".5"}
 ADULT = {"X-SMALL": "XS", "SMALL": "S", "MEDIUM": "M", "LARGE": "L", "X-LARGE": "XL",
          "XX-LARGE": "XXL", "XXX-LARGE": "3XL", "3XL": "3XL", "4XL": "4XL"}
@@ -105,6 +112,11 @@ def our_code(mpn, ours):
     return next((c for c in cands if c in ours), cands[1])
 
 
+def save_map(known):
+    json.dump(known, open(MAP + ".tmp", "w"), ensure_ascii=False)
+    os.replace(MAP + ".tmp", MAP)
+
+
 def main(argv):
     limit = int(argv[argv.index("--limit") + 1]) if "--limit" in argv else None
     out = next((a for a in argv if a.endswith(".json")), OUT)
@@ -118,12 +130,20 @@ def main(argv):
         return 1
     known = json.load(open(MAP)) if os.path.exists(MAP) else {}
     mine = [(u, pid) for u, cat, pid in locs if cat in CATS]
-    todo = [(u, pid) for u, pid in mine if u not in known or our_code(known[u], ours) in ours][:limit]
-    print(f"unisport_feed: {len(locs)} en su sitemap, {len(mine)} de botas/camisetas/guantes, "
+    todo = [(u, pid) for u, pid in mine if u not in known or our_code(known[u], ours) in ours]
+    todo = sorted(todo, key=lambda x: x[0] not in known)[:limit]
+    ours_n = sum(u in known for u, _ in todo)
+    print(f"unisport_feed: {len(locs)} en su sitemap, {len(mine)} de fútbol, "
           f"{len(known)} en el mapa, {len(todo)} a consultar")
-    items, fails = {}, 0
+    items, fails, t0 = {}, 0, time.monotonic()
     try:
         for n, (u, pid) in enumerate(todo):
+            if time.monotonic() - t0 > BUDGET:
+                print(f"  sin tiempo: {n} de {len(todo)} leídos")
+                if n < ours_n:
+                    print("unisport_feed: no llegó a leer todo lo nuestro, no se escribe")
+                    return 1
+                break
             time.sleep(DELAY)
             try:
                 st, page = get(u)
@@ -143,12 +163,12 @@ def main(argv):
                     items[code] = {**p, "mpn": code, "url": u}
             if n % 200 == 0:
                 print(f"  {n}/{len(todo)} ({len(items)} productos nuestros)")
+                save_map(known)  # si el cron la corta, lo aprendido queda
     except Blocked as e:
         print(f"unisport_feed: BLOQUEADO ({e}), no se escribe; queda el snapshot anterior")
         return 1
     finally:
-        json.dump(known, open(MAP + ".tmp", "w"), ensure_ascii=False)
-        os.replace(MAP + ".tmp", MAP)
+        save_map(known)
     os.makedirs(os.path.dirname(out), exist_ok=True)
     json.dump({"fetched_at": time.strftime("%Y-%m-%d"), "items": items}, open(out + ".tmp", "w"), ensure_ascii=False)
     os.replace(out + ".tmp", out)
