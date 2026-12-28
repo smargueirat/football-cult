@@ -459,7 +459,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "estadosunidos-retro-201617-home": "estadosunidos-retro-2016-home",
   "astonvilla-retro-1997-home": "astonvilla-retro-1994-home",
   "juventus-retro-201415-away": "juventus-retro-201718-away",
-  "roma-third-202526-kids": "roma-third-202627-kids",
   "mallorca-away-202526": "mallorca-retro-202324-away",
   "nigeria-retro-1994-away": "nigeria-retro-1996-away",
   "brasil-home-202627": "bra-home-2026",
