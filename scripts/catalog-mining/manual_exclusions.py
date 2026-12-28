@@ -2620,6 +2620,69 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/940165072972",  # 2026-12-27 rejected eBay DE alhilal|home|2022/23 4800/935 Erreà AL HILAL UNITED Herren Spiel Heim Trikot 2022/23 Größe 
     "/itm/377612940105",  # 2026-12-27 rejected eBay DE kaizerchiefs|home|1992/93 Kaizer Chiefs Retro Jersey 1992/93 Home Yellow Shirt
     "/itm/336889371768",  # 2026-12-27 rejected eBay DE kaizerchiefs|home|2017/18 Kaizer Chiefs 2017/18 Home Jersey Unreleased Prototype Authentic Puma 
+    "/itm/366777638649",  # 2026-12-28 rejected eBay IT munich1860|home Joma TSV 1860 Munich 2026-27 Home Jersey Light Blue die Bayerische New
+    "/itm/366777663588",  # 2026-12-28 rejected eBay IT munich1860|away Joma TSV 1860 Munich 2025-26 Away Jersey Navy Light Blue die Bayerisch
+    "/itm/358355889413",  # 2026-12-28 rejected eBay IT parmacalcio|third|1995/97 Brand new! Men's Medium 1995-1997 Parma Calcio 1913 Reissue Third jers
+    "/itm/137867924571",  # 2026-12-28 rejected eBay ES aekathens|home JERSEY AEK Athens Home Hombre 26-27
+    "/itm/137867924562",  # 2026-12-28 rejected eBay ES aekathens|away JERSEY AEK Athens visitante para hombre 26-27
+    "/itm/137867924537",  # 2026-12-28 rejected eBay ES aekathens|third JERSEY AEK Athens Third Hombre 26-27
+    "/itm/407087090586",  # 2026-12-28 rejected eBay ES pumasunam|home Camiseta deportiva Pumas UNAM Home 2026
+    "/itm/366838571117",  # 2026-12-28 rejected eBay ES pumasunam|away Camiseta deportiva de visitante Puma Pumas UNAM 2026-27 para hombre S-
+    "/itm/840202278928",  # 2026-12-28 rejected eBay ES pumasunam|goalkeeper JERSEY Pumas UNAM Portero Naranja Hombre 2026
+    "/itm/128190665147",  # 2026-12-28 rejected eBay ES curacao|away World Cup 2026 Curaçao National Team Cream/Blue Soccer Away Jersey
+    "/itm/920253005118",  # 2026-12-28 rejected eBay ES venezia|third|2023/24 Camiseta de fútbol Venezia FC tercera edición limitada 2023/2024 gondo
+    "/itm/860257733626",  # 2026-12-28 rejected eBay schalke04|home FC SCHALKE 04 Home Jersey 2026/2027 Jersey 26/27 Home Jersey 1. Bundes
+    "/itm/920294081406",  # 2026-12-28 rejected eBay schalke04|away FC SCHALKE 04 Away Jersey 2026/2027 Jersey 26/27 Away Jersey S-XXXL
+    "/itm/198423033591",  # 2026-12-28 rejected eBay bolivia|away Bolivia 2026 Away Jersey
+    "/itm/800017218473",  # 2026-12-28 rejected eBay canada|third JERSEY Canada National Soccer Mens Third 2026
+    "/itm/287443048445",  # 2026-12-28 rejected eBay canada|training RARE 2026 Nike Canada Soccer Football Training Olive Green Jersey
+    "/itm/366353416359",  # 2026-12-28 rejected eBay honduras|home Honduras Soccer Jersey Home 2026 unisex Blue and White with tradicion
+    "/itm/168861760991",  # 2026-12-28 rejected eBay elsalvador|home JERSEY El Salvador Home Mens 27
+    "/itm/168861760978",  # 2026-12-28 rejected eBay elsalvador|away JERSEY El Salvador Away Mens 27
+    "/itm/287727726802",  # 2026-12-28 rejected eBay elsalvador|training JERSEY El Salvador Training Blue Mens 27
+    "/itm/377652743802",  # 2026-12-28 rejected eBay guatemala|home Umbro Men's 25/26 Guatemala National Team Home Long Sleeve Soccer Jers
+    "/itm/167533372451",  # 2026-12-28 rejected eBay guatemala|third JERSEY Guatemala Soccer Third Men 2025-26
+    "/itm/178130305742",  # 2026-12-28 rejected eBay guatemala|training JERSEY Guatemala Soccer Training Camouflage Men 2026
+    "/itm/137848318864",  # 2026-12-28 rejected eBay chequia|home JERSEY Czech Republic Home Mens 26-27
+    "/itm/137848318866",  # 2026-12-28 rejected eBay chequia|away JERSEY Czech Republic Away Mens 26-27
+    "/itm/800017190890",  # 2026-12-28 rejected eBay finlandia|home JERSEY Finland national team Mens Home Soccer 2026
+    "/itm/205582559323",  # 2026-12-28 rejected eBay finlandia|away JERSEY Finland national team Mens Away Soccer 2025-26
+    "/itm/198389700861",  # 2026-12-28 rejected eBay bosnia|away Bosnia and Herzegovina 2026 Away Jersey
+    "/itm/178130333919",  # 2026-12-28 rejected eBay iraq|home Iraq Home Mens Soccer Jersey 26
+    "/itm/137367116348",  # 2026-12-28 rejected eBay iraq|away Iraq Away Mens Soccer Jersey 26-27
+    "/itm/287299476900",  # 2026-12-28 rejected eBay canada|away Youth Team Canada Soccer 2026 Away White Stadium Replica Jersey - Mult
+    "/itm/306801391441",  # 2026-12-28 rejected eBay guatemala|home Umbro Guatemala 2025/26 Home Jersey Kids White
+    "/itm/800037103457",  # 2026-12-28 rejected eBay guatemala|away Umbro 2026 Guatemala Kids Away Soccer Jersey Set
+    "/itm/276642530947",  # 2026-12-28 rejected eBay albania|away NEW ALBANIA KIDS CHILDREN JERSEY T-SHIRT-WHITE NATIONAL JERSEY-ALBANIA
+    "/itm/198396225533",  # 2026-12-28 rejected eBay iraq|away Kids 2026 World Cup Iraq Away Jersey
+    "/itm/920197628728",  # 2026-12-28 rejected eBay schalke04|home|2004/05 SCHALKE 04 ADIDAS 2004/2005 FOOTBALL HOME JERSEY #10 LINCOLN SIZE “M”
+    "/itm/168656225173",  # 2026-12-28 rejected eBay schalke04|third|2021/22 Jersey FC Schalke 04 Umbro red 2021/2022 new S04 3rd third original si
+    "/itm/227581947792",  # 2026-12-28 rejected eBay schalke04|third|1998/99 JERSEY Schalke 04 Mens Third 98-99
+    "/itm/318768329972",  # 2026-12-28 rejected eBay schalke04|third|2015/16 Adidas 2015-16 FC Schalke 04 Goretzka #8 Third Jersey Player Issue!! S
+    "/itm/206646493089",  # 2026-12-28 rejected eBay schalke04|third|2018 Umbro FC Schalke 04 2018 19 Third Kit Soccer Jersey Mens M Green Bunde
+    "/itm/196354156132",  # 2026-12-28 rejected eBay paraguay|home|2024/25 Paraguay national team Home 2024-25 Jersey
+    "/itm/860236273559",  # 2026-12-28 rejected eBay paraguay|home|2024 Puma Cerro Porteno 2024 Home Football Soccer Jersey Paraguay Ueno Tigo
+    "/itm/307272166677",  # 2026-12-28 rejected eBay paraguay|away|2006/07 Valdez – Paraguay 2006 - 2007 Official Away Jersey Shirt Kit – US M –
+    "/itm/285263364898",  # 2026-12-28 rejected eBay canada|home|2023 JERSEY Canada Soccer Home 2023
+    "/itm/186333452349",  # 2026-12-28 rejected eBay canada|home|2018/19 NEW VAPORKNIT Nike Canada Home Soccer Football Jersey 2018 2019 S
+    "/itm/156370933438",  # 2026-12-28 rejected eBay elsalvador|home|2021/22 2021/22 El Salvador Home Jersey Umbro Long Sleeve Soccer La Selecta NE
+    "/itm/377635301730",  # 2026-12-28 rejected eBay elsalvador|home|2023/24 Umbro El Salvador 2023-24 Home Long Sleeve Soccer Jersey White Men's S
+    "/itm/267622333619",  # 2026-12-28 rejected eBay elsalvador|away|2023/24 NWT Official Umbro El Salvador 23/24 Away Long Sleeve Goalie Jersey Me
+    "/itm/920075267459",  # 2026-12-28 rejected eBay romania|home|1994/96 HAGI Jersey LARGE Romania Home Yellow 1994-96 Retro Vintage Kit Brand
+    "/itm/135989155860",  # 2026-12-28 rejected eBay romania|home|2000 jERSEY Men Romania Soccer Home Retro in 2000
+    "/itm/307311121386",  # 2026-12-28 rejected eBay eslovenia|home|2024 🇵🇹Nike Portugal FPF Cristiano Ronaldo #7 Euro 2024 Home Jersey Vs Slo
+    "/itm/377754240196",  # 2026-12-28 rejected eBay bosnia|home|2014 Bosnia Herzegovina 2014 World Cup Adidas Adizero Dzeko #11 Home Jersey
+    "/itm/296573437194",  # 2026-12-28 rejected eBay albania|away|2024 Albania 2024 Away Match Jersey Macron White Euros NEW M-XL Broja #11
+    "/itm/296379466281",  # 2026-12-28 rejected eBay georgia|home|2024/25 Georgia national team Home 2024-25 Jersey
+    "/itm/278118612126",  # 2026-12-28 rejected eBay georgia|away|2024/25 GEORGIA TEAM - ORIGINAL AWAY JERSEY - MACRON 2024/2025 - ASK FOR AVAIL
+    "/itm/296573449635",  # 2026-12-28 rejected eBay georgia|third|2023/24 Georgia 2023/2024 Third Match NEW M-2XL Red Jersey Kvaratskhelia #7
+    "/itm/366889473376",  # 2026-12-28 rejected eBay FR malta|away Erreà 4482 ERREA MALTA 2024-26 Maillot De Match Extérieur Manches Cour
+    "/itm/960129018428",  # 2026-12-28 rejected eBay FR botswana|home|2020/21 Umbro Botswana 2020-2021 Maillot Football Domicile Bleu (Neuf) M Manch
+    "/itm/407436069298",  # 2026-12-28 rejected eBay FR luxembourg|home|2018 Macron 6925 Nationale Calcio Luxembourg Maillot Domicile Homme 2018 M
+    "/itm/394214627647",  # 2026-12-28 rejected eBay DE yokohamafmarinos|home BRANDNEU: 2022 YOKOHAMA F. MARINOS HOME FUSSBALL TRIKOT ADIDAS KOIKE N
+    "/itm/860156383968",  # 2026-12-28 rejected eBay DE yokohamafmarinos|away Adidas Yokohama F. Marinos 26/27 Away Trikot weiß KM2391 Japan Größe
+    "/itm/820383535520",  # 2026-12-28 rejected eBay DE kawasakifrontale|goalkeeper Puma Kawasaki Frontale 26/27 Torwart Trikot T-Shirt 789446-13 Japan Gr
+    "/itm/820370548790",  # 2026-12-28 rejected eBay DE omiyaardija|home Adidas RB Omiya Ardija 26/27 Heim Trikot Royal Blau KM2392 Japan Größe
 ]
 
 def is_manually_excluded(*links):
