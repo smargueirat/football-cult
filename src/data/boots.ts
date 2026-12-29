@@ -106,7 +106,7 @@ export { bootOfferTotalInEUR } from "@/lib/offerMoney";
 // solo se refrescan desde Chrome con scripts/catalog-mining/soicos_apply.py, que pone la fecha acá.
 // Pasados SOICOS_MAX_DAYS sin refrescar no se publican: stock sin verificar (ver README "Soicos").
 // Una fecha por tienda: refrescar Puma no puede dar por verificado a Nike (2026-12-28).
-export const SOICOS_VERIFIED: Record<string, string> = { NikeCL: "2026-12-22", NikeAR: "2026-12-22", PumaAR: "2026-12-28" };
+export const SOICOS_VERIFIED: Record<string, string> = { NikeCL: "2026-12-29", NikeAR: "2026-12-29", PumaAR: "2026-12-28" };
 const SOICOS_MAX_DAYS = 7;
 // Días enteros, como refresh_offers.soicos_ages(). Lo aplica la lista del final, que escribe refresh_boots.py.
 // Por oferta y no por ficha: una bota de Nike AR también puede venderse en otra tienda (2026-12-28).
@@ -64168,7 +64168,7 @@ const minedBootProductsChunk8: BootProduct[] = [
       },
       {
         store: "NikeCL",
-        price: 80990.0,
+        price: 75990.0,
         shipping: 0,
         currency: "CLP",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fio1485-001-nike-mercurial-superfly-11-academy%2Fp",
@@ -71340,7 +71340,7 @@ const minedBootProductsChunk9: BootProduct[] = [
       },
       {
         store: "NikeCL",
-        price: 224990.0,
+        price: 209990.0,
         shipping: 0,
         currency: "CLP",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fhj2147-600-nike-phantom-6-high-elite%2Fp",
@@ -72531,7 +72531,7 @@ const minedBootProductsChunk9: BootProduct[] = [
       },
       {
         store: "NikeCL",
-        price: 64990.0,
+        price: 62990.0,
         shipping: 0,
         currency: "CLP",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fhq2314-603-nike-phantom-6-low-academy-erling-haaland%2Fp",
@@ -72751,7 +72751,7 @@ const minedBootProductsChunk9: BootProduct[] = [
       },
       {
         store: "NikeCL",
-        price: 64990.0,
+        price: 59990.0,
         shipping: 0,
         currency: "CLP",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fhj4564-600-nike-phantom-6-low-academy%2Fp",
@@ -78917,7 +78917,7 @@ const minedBootProductsChunk10: BootProduct[] = [
       },
       {
         store: "NikeCL",
-        price: 60990.0,
+        price: 56990.0,
         shipping: 0,
         currency: "CLP",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fib1600-001-nike-tiempo-maestro-academy%2Fp",
@@ -79161,7 +79161,7 @@ const minedBootProductsChunk10: BootProduct[] = [
       },
       {
         store: "NikeCL",
-        price: 42990.0,
+        price: 39990.0,
         shipping: 0,
         currency: "CLP",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fib1602-001-nike-tiempo-maestro-club%2Fp",
@@ -79746,7 +79746,7 @@ const minedBootProductsChunk10: BootProduct[] = [
       },
       {
         store: "NikeCL",
-        price: 165990.0,
+        price: 153990.0,
         shipping: 0,
         currency: "CLP",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fhq3157-101-nike-tiempo-maestro-elite%2Fp",
@@ -93248,7 +93248,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       },
       {
         store: "NikeCL",
-        price: 188990.0,
+        price: 174990.0,
         shipping: 0,
         currency: "CLP",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fhj2146-600-nike-phantom-6-low-elite%2Fp",
@@ -105248,7 +105248,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       },
       {
         store: "NikeCL",
-        price: 99990.0,
+        price: 92990.0,
         shipping: 0,
         currency: "CLP",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fim5811-001-nike-mercurial-vapor-17-pro%2Fp",
@@ -126158,15 +126158,6 @@ const minedBootProductsChunk19: BootProduct[] = [
     groundType: "",
     offers: [
       {
-        store: "NikeAR",
-        price: 99999.0,
-        shipping: 0,
-        currency: "ARS",
-        url: "https://ad.soicos.com/sclick?aid=56058&pid=14661&dl=https%3A%2F%2Fwww.nike.com.ar%2Fnike-mercurial-vapor-16-academy-fq8449-301%2Fp",
-        imageUrl: "https://nikearprod.vtexassets.com/arquivos/ids/1451955-800-800",
-        sizes: [],
-      },
-      {
         store: "Futbolmania",
         price: 45.0,
         shipping: 5.99,
@@ -126403,7 +126394,7 @@ const minedBootProductsChunk19: BootProduct[] = [
     offers: [
       {
         store: "NikeCL",
-        price: 58990.0,
+        price: 52990.0,
         shipping: 0,
         currency: "CLP",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fhj9351-001-black-and-white%2Fp",
@@ -126429,7 +126420,7 @@ const minedBootProductsChunk19: BootProduct[] = [
     offers: [
       {
         store: "NikeCL",
-        price: 49990.0,
+        price: 45990.0,
         shipping: 0,
         currency: "CLP",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Ffq8446-446-nike-mercurial-vapor-16-club%2Fp",
@@ -126446,7 +126437,7 @@ const minedBootProductsChunk19: BootProduct[] = [
     offers: [
       {
         store: "NikeCL",
-        price: 194990.0,
+        price: 179990.0,
         shipping: 0,
         currency: "CLP",
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fir0123-900-nike-mercurial-vapor-17-elite-se%2Fp",
