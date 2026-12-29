@@ -10,6 +10,28 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-29: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "cruzazul-retro-201920-home": "cruzazul-retro-202122-home",
+  "estadosunidos-retro-2020-away": "estadosunidos-retro-2019-away",
+  "realmadrid-retro-200405-away": "realmadrid-retro-200506-away",
+  "pumasunam-retro-201718-third": "pumasunam-retro-201516-third",
+  "burnley-home-202526": "burnley-retro-202425-home",
+  "cruzazul-retro-202021-away": "cruzazul-retro-202425-away",
+  "estadosunidos-retro-202021-home": "estadosunidos-retro-202223-home",
+  "nuevazelanda-retro-2022-home": "nuevazelanda-retro-202223-home",
+  "croacia-retro-1998-away": "croacia-retro-200405-away",
+  "nottinghamforest-retro-201920-away": "nottinghamforest-retro-202223-away",
+  "sassuolo-home-kids": "sassuolo-home-202627-kids",
+  "stpauli-away-202526": "stpauli-away-202627",
+  "honduras-retro-2010-away": "honduras-retro-202122-away",
+  "italia-retro-2014-away": "italia-retro-201617-away",
+  "estadosunidos-retro-2024-home": "estadosunidos-home-2026",
+  "lazio-retro-201011-home": "lazio-retro-200910-home",
+  "bologna-retro-2015-home": "bologna-retro-2020-home",
+  "atalanta-retro-200809-away": "atalanta-retro-201112-away",
+  "grecia-retro-201012-home": "grecia-retro-201011-home",
+  "paraguay-retro-2024-away": "paraguay-away-2026",
   // 2026-12-28: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "ajax-third-202526-kids": "ajax-third-202627-kids",
