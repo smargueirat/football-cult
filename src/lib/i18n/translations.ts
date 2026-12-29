@@ -865,7 +865,7 @@ export const translations: Record<Locale, Translations> = {
       retroText: "Incluimos camisetas retro de la Selección desde 1982 hasta hoy, entre ellas las dos ediciones (primera y segunda equipación) usadas en la consagración de Qatar 2022.",
       heritageTitle: "Camisetas con historia",
       heritageText: "La primera equipación de Qatar 2022 en el catálogo lleva la etiqueta 'La Crónica de la Prenda', citando el partido real en el que se usó — la final del 18 de diciembre de 2022 ante Francia, resuelta en la tanda de penaltis.",
-      note: "Football Cult no vende directamente: te redirigimos a la tienda para completar la compra ahí. Además de las tiendas europeas, comparamos tiendas que venden en Argentina y en pesos: Newsport, Open Sports, Dexter, Stock Center, Nike, Boca Shop y Tienda River. La tienda oficial argentina de Puma (ar.puma.com) también está integrada en el catálogo para camisetas de Independiente, el club que viste su marca.",
+      note: "Football Cult no vende directamente: te redirigimos a la tienda para completar la compra ahí. Además de las tiendas europeas, comparamos tiendas que venden en Argentina y en pesos: Newsport, Open Sports, Sporting, Sportotal, Dexter, Stock Center, Nike, Boca Shop y Tienda River. La tienda oficial argentina de Puma (ar.puma.com) también está integrada en el catálogo para camisetas de Independiente, el club que viste su marca.",
     },
     france: {
       title: "Fútbol francés",
@@ -1430,7 +1430,7 @@ export const translations: Record<Locale, Translations> = {
       retroText: "Adicionamos camisas retrô da seleção argentina desde 1982 até hoje, incluindo as duas edições (titular e visitante) usadas na conquista do Catar 2022.",
       heritageTitle: "Camisas com história",
       heritageText: "A camisa titular do Catar 2022 no catálogo traz o selo 'A Crônica da Camisa', citando a partida real em que foi usada — a final de 18 de dezembro de 2022 contra a França, decidida nos pênaltis.",
-      note: "A Football Cult não vende diretamente: redirecionamos você para a loja para concluir a compra lá. Além das lojas europeias, comparamos lojas que vendem na Argentina e em pesos: Newsport, Open Sports, Dexter, Stock Center, Nike, Boca Shop e Tienda River. A loja oficial argentina da Puma (ar.puma.com) também está integrada ao catálogo para camisas do Independiente, o clube que veste a marca.",
+      note: "A Football Cult não vende diretamente: redirecionamos você para a loja para concluir a compra lá. Além das lojas europeias, comparamos lojas que vendem na Argentina e em pesos: Newsport, Open Sports, Sporting, Sportotal, Dexter, Stock Center, Nike, Boca Shop e Tienda River. A loja oficial argentina da Puma (ar.puma.com) também está integrada ao catálogo para camisas do Independiente, o clube que veste a marca.",
     },
     france: {
       title: "Futebol francês",
@@ -1995,7 +1995,7 @@ export const translations: Record<Locale, Translations> = {
       retroText: "We've added retro Argentina jerseys from 1982 to today, including both the home and away editions worn during the Qatar 2022 title win.",
       heritageTitle: "Jerseys with history",
       heritageText: "The Qatar 2022 home jersey in the catalog carries the \"Shirt's Chronicle\" label, citing the actual match it was worn in — the final on 18 December 2022 against France, decided on penalties.",
-      note: "Football Cult doesn't sell directly — we redirect you to the store to complete your purchase there. Beyond the European stores, we compare shops that sell in Argentina and in pesos: Newsport, Open Sports, Dexter, Stock Center, Nike, Boca Shop and Tienda River. Puma's official Argentine store (ar.puma.com) is also integrated into the catalog for Independiente, the club whose kits Puma makes.",
+      note: "Football Cult doesn't sell directly — we redirect you to the store to complete your purchase there. Beyond the European stores, we compare shops that sell in Argentina and in pesos: Newsport, Open Sports, Sporting, Sportotal, Dexter, Stock Center, Nike, Boca Shop and Tienda River. Puma's official Argentine store (ar.puma.com) is also integrated into the catalog for Independiente, the club whose kits Puma makes.",
     },
     france: {
       title: "French Football",
@@ -2560,7 +2560,7 @@ export const translations: Record<Locale, Translations> = {
       retroText: "Nous avons ajouté des maillots rétro de l'Argentine de 1982 à aujourd'hui, y compris les deux éditions (domicile et extérieur) portées lors du sacre au Qatar 2022.",
       heritageTitle: "Des maillots chargés d'histoire",
       heritageText: "Le maillot domicile du Qatar 2022 du catalogue porte le label « La Chronique du Maillot », avec le contexte réel du match dans lequel il a été porté — la finale du 18 décembre 2022 face à la France, décidée aux tirs au but.",
-      note: "Football Cult ne vend pas directement : nous vous redirigeons vers la boutique pour finaliser votre achat là-bas. Au-delà des boutiques européennes, nous comparons des boutiques qui vendent en Argentine et en pesos : Newsport, Open Sports, Dexter, Stock Center, Nike, Boca Shop et Tienda River. La boutique officielle argentine de Puma (ar.puma.com) est aussi intégrée au catalogue pour les maillots de l'Independiente, le club dont Puma équipe les joueurs.",
+      note: "Football Cult ne vend pas directement : nous vous redirigeons vers la boutique pour finaliser votre achat là-bas. Au-delà des boutiques européennes, nous comparons des boutiques qui vendent en Argentine et en pesos : Newsport, Open Sports, Sporting, Sportotal, Dexter, Stock Center, Nike, Boca Shop et Tienda River. La boutique officielle argentine de Puma (ar.puma.com) est aussi intégrée au catalogue pour les maillots de l'Independiente, le club dont Puma équipe les joueurs.",
     },
     france: {
       title: "Football français",
@@ -3125,7 +3125,7 @@ export const translations: Record<Locale, Translations> = {
       retroText: "Abbiamo aggiunto maglie retro dell'Argentina dal 1982 a oggi, incluse entrambe le edizioni (titolare e trasferta) indossate nella conquista del Qatar 2022.",
       heritageTitle: "Maglie con una storia",
       heritageText: "La maglia titolare del Qatar 2022 nel catalogo porta l'etichetta \"La Cronaca della Maglia\", con il contesto reale della partita in cui è stata indossata — la finale del 18 dicembre 2022 contro la Francia, decisa ai rigori.",
-      note: "Football Cult non vende direttamente: ti reindirizziamo al negozio per completare l'acquisto lì. Oltre ai negozi europei, confrontiamo negozi che vendono in Argentina e in pesos: Newsport, Open Sports, Dexter, Stock Center, Nike, Boca Shop e Tienda River. Anche il negozio ufficiale argentino di Puma (ar.puma.com) è integrato nel catalogo per le maglie dell'Independiente, il club di cui Puma è sponsor tecnico.",
+      note: "Football Cult non vende direttamente: ti reindirizziamo al negozio per completare l'acquisto lì. Oltre ai negozi europei, confrontiamo negozi che vendono in Argentina e in pesos: Newsport, Open Sports, Sporting, Sportotal, Dexter, Stock Center, Nike, Boca Shop e Tienda River. Anche il negozio ufficiale argentino di Puma (ar.puma.com) è integrato nel catalogo per le maglie dell'Independiente, il club di cui Puma è sponsor tecnico.",
     },
     france: {
       title: "Calcio francese",

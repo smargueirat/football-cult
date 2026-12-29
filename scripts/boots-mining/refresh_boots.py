@@ -56,7 +56,7 @@ PAIRS_JSON_PATH = os.path.join(SCRIPT_DIR, "boot_image_pairs.json")
 SENTINEL = "// ===AUTO-GENERATED-BOOTS-BELOW==="
 CHUNK_SIZE = 180
 # Sin comisión: no vienen de lo minado, las cuelga attach_nocommission.py --gear.
-NO_COMMISSION = {"Futbolmania", "Unisport", "Newsport", "Open Sports", "Dexter", "Stock Center"}
+NO_COMMISSION = {"Futbolmania", "Unisport", "Newsport", "Open Sports", "Sporting", "Sportotal", "Dexter", "Stock Center"}
 
 
 def slugify(s):

@@ -82,6 +82,9 @@ STORES = {
     "Boca Shop": ("BOCASHOP_AR.json", "ARS", lambda p: 0.0),
     # Gratis desde $149.999; por debajo no publica el coste (2026-12-28): igual que River y Boca.
     "Open Sports": ("OPENSPORTS_AR.json", "ARS", lambda p: 0.0),
+    # Gratis desde $159.999; por debajo no publican el coste (2026-12-29).
+    "Sporting": ("SPORTING_AR.json", "ARS", lambda p: 0.0),
+    "Sportotal": ("SPORTOTAL_AR.json", "ARS", lambda p: 0.0),
     "Dexter": ("DEXTER_AR.json", "ARS", dabra_shipping),
     "Stock Center": ("STOCKCENTER_AR.json", "ARS", dabra_shipping),
 }
@@ -160,18 +163,19 @@ def block_kit(b):
     return re.sub(r"-mens$", "", fld(b, "id") or "").split("-")[-1] if t == "retro" else t
 
 
-def offer_line(store, cur, price, ship, url, title, sizes):
+def offer_line(store, cur, price, ship, url, title, sizes, image=None):
     esc = lambda s: s.replace("\\", "\\\\").replace('"', '\\"')
     return (f'      {{ store: "{store}", price: {price}, shipping: {ship}, currency: "{cur}", url: "{esc(url)}", '
-            f'title: "{esc(title)}", inStock: true, sizes: [{", ".join(chr(34) + s + chr(34) for s in sizes)}] }},\n')
+            f'title: "{esc(title)}", inStock: true, sizes: [{", ".join(chr(34) + s + chr(34) for s in sizes)}]' + (f', imageUrl: "{esc(image)}"' if image else "") + " },\n")
 
 
-def attach(src, mpn_of, snaps, verbose=False, wipe=True):
-    """wipe=False (Futbol Factory): no borra nada, solo suma donde la tienda aún no está."""
+def attach(src, mpn_of, snaps, verbose=False, where=None):
+    """where={código: nº de ficha} (attach_feeds.py, tiendas con feed): la ficha ya viene decidida, no se
+    borra nada y solo se suma donde la tienda aún no está."""
     head, blocks, tail = split_blocks(src)
     # 1) fuera todas las ofertas de estas tiendas
     pat = re.compile(r'^      \{ store: "(' + "|".join(map(re.escape, STORES)) + r')".*\n', re.M)
-    if wipe:
+    if where is None:
         blocks = [pat.sub("", b) for b in blocks]
     # 2) código -> ficha (solo si apunta a una sola)
     url_ficha = {u: i for i, b in enumerate(blocks) for u in re.findall(r'url: "([^"]+)"', b)}
@@ -193,7 +197,7 @@ def attach(src, mpn_of, snaps, verbose=False, wipe=True):
     for store, items in snaps.items():
         _, cur, ship = STORES[store]
         for code, it in items.items():
-            idx = fichas.get(code) or photo.get(code, set())
+            idx = {where[code]} if where is not None else fichas.get(code) or photo.get(code, set())
             if not idx and store in CLUB_STORES and (kit := club_kit(it["name"])):
                 idx = by_kit.get((CLUB_STORES[store], *kit), set())
             if not idx:
@@ -229,14 +233,14 @@ def attach(src, mpn_of, snaps, verbose=False, wipe=True):
             if re.match(r"(buzo|campera|short|pantal[oó]n)\b", it["name"], re.I):
                 stats[st + "no es una camiseta"] += 1
                 continue
-            if "inStock: true" not in b:
+            if where is None and "inStock: true" not in b:
                 stats[st + "ficha sin otra oferta en stock"] += 1
                 continue
             # Una oferta por tienda y variante (jugador/manga) en cada ficha: dos
             # códigos de la misma prenda (otra talla de niño, otro dorsal) se
             # quedan en la más barata. La web identifica las filas por tienda.
             k = (store, variant(it["name"]))
-            if not wipe and k[1] in {variant(t) for t in re.findall(rf'store: "{re.escape(store)}".*?title: "([^"]*)"', b)}:
+            if where is not None and k[1] in {variant(t) for t in re.findall(rf'store: "{re.escape(store)}".*?title: "([^"]*)"', b)}:
                 stats[st + "ya está en la ficha"] += 1
                 continue
             prev = add[i].get(k)
@@ -246,8 +250,8 @@ def attach(src, mpn_of, snaps, verbose=False, wipe=True):
                     continue
             else:
                 stats[st + "añadidas"] += 1
-            add[i][k] = (it["price"], offer_line(store, cur, it["price"], ship(it["price"]), it["url"],
-                                                 clean_title(it["name"], it.get("mpn") or code), sizes))
+            add[i][k] = (it["price"], offer_line(store, cur, it["price"], it["ship"] if where is not None else ship(it["price"]), it["url"],
+                                                 clean_title(it["name"], it.get("mpn") or code), sizes, it.get("image")))
             if verbose:
                 print(f"  + {fld(b, 'id'):40} {it['price']:>7} {it['name']}")
     for i, by_key in add.items():
@@ -259,7 +263,7 @@ def attach(src, mpn_of, snaps, verbose=False, wipe=True):
 # ---- Botas y guantes (2026-12-16): Futbolmania y Unisport. boots.ts y
 # gloves.ts los reconstruyen refresh_boots.py / refresh_gear.py cada noche (sin
 # estas ofertas), así que esto corre DESPUÉS de ellos (daily_refresh.sh).
-GEAR_STORES = ["Futbolmania", "Unisport", "Newsport", "Open Sports", "Dexter", "Stock Center"]
+GEAR_STORES = ["Futbolmania", "Unisport", "Newsport", "Open Sports", "Sporting", "Sportotal", "Dexter", "Stock Center"]
 # Talla argentina -> EU, por marca. Medido por código de barras (2026-12-28):
 # la talla de Newsport contra la del mismo EAN en FutbolEmotion, adidas ES y Forum
 # Sport, ~2.000 pares sin contradicción. Marca o talla que no esté aquí: no se adivina.

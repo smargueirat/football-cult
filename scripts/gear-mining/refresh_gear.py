@@ -382,8 +382,6 @@ def refresh_one(target, mined, registry, bad=None):
 # guarda, sus ofertas de hoy se descartan y se conservan las de ayer tal cual.
 FEED_DIR = os.environ.get("FEED_DIR", "/tmp/feeds")
 MAX_AGE_H = float(os.environ.get("FEED_MAX_AGE_H", "20"))
-MIN_RATIO = 0.8
-ROWS_STATE = os.path.join(SCRIPT_DIR, "gear_feed_rows.json")  # no versionado
 STORE_FEED = {
     "FootStoreES": "FOOTSTORE_ES.csv", "FootStoreFR": "FOOTSTORE_FR.csv",
     "SportIsGoodES": "SPORTISGOOD_ES.csv", "SportIsGoodFR": "SPORTISGOOD_FR.csv",
@@ -397,9 +395,10 @@ STORE_FEED = {
 }
 
 
-def feed_problem(fname, last_rows):
-    """None si el feed vale; si no, el motivo. Cuenta líneas (rápido): la
-    proporción solo se compara consigo misma."""
+def feed_problem(fname):
+    """None si el feed vale; si no, el motivo. Un feed cortado ya lo rechaza
+    download_feeds.py (compara productos con el anterior). Aquí hubo otra guarda por
+    líneas hasta 2026-12-29: DeporteOutlet achicó de verdad el 12-21 y quedó congelada."""
     path = os.path.join(FEED_DIR, fname)
     if not os.path.exists(path):
         return "feed ausente"
@@ -407,13 +406,8 @@ def feed_problem(fname, last_rows):
     if age_h > MAX_AGE_H:
         return f"feed de hace {age_h:.0f} h (no se descargó hoy)"
     with open(path, "rb") as f:
-        n = sum(chunk.count(b"\n") for chunk in iter(lambda: f.read(1 << 24), b""))
-    prev = last_rows.get(fname)
-    if n < 50:
-        return f"feed casi vacío ({n} líneas)"
-    if prev and n < MIN_RATIO * prev:
-        return f"feed truncado ({n} líneas, la última vez {prev})"
-    last_rows[fname] = n
+        if sum(1 for _, _ in zip(f, range(50))) < 50:
+            return "feed casi vacío"
     return None
 
 
@@ -448,10 +442,9 @@ def keep_old_offers(entries, old_entries, bad):
 
 def main():
     run_mine_gear()
-    last_rows = json.load(open(ROWS_STATE)) if os.path.exists(ROWS_STATE) else {}
     bad = {}
     for store, fname in STORE_FEED.items():
-        why = feed_problem(fname, last_rows)
+        why = feed_problem(fname)
         if why:
             bad[store] = why
             print(f"{store:14} SALTADA: {why} -- se conservan sus ofertas de ayer")
@@ -470,7 +463,6 @@ def main():
         refresh_one(target, mined, known, bad)
         print(f"ids conocidos: {before} -> {len(known)}")
     save_ids(registry)
-    json.dump(last_rows, open(ROWS_STATE, "w"), indent=1, sort_keys=True)
 
 
 if __name__ == "__main__":

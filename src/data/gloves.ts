@@ -41,9 +41,11 @@ export interface GloveOffer {
     | "Unisport"
     | "Newsport"
     | "Open Sports"
+    | "Sporting"
+    | "Sportotal"
     | "Dexter"
     | "Stock Center"
-    | "FutbolEmotion" | "Futbol Factory";
+    | "FutbolEmotion" | "Futbol Factory" | "PlanetFoot";
   price: number;
   // Precio real de la talla más barata del colorway -- mismo motivo que
   // BootOffer.priceMax, algunas tiendas cobran distinto según talla del
@@ -221,13 +223,13 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["8"],
       },
       {
-        store: "DeporteOutlet",
-        price: 11.99,
-        shipping: 8.0,
+        store: "PlanetFoot",
+        price: 26.99,
+        shipping: 5.95,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46000153605&a=3013769&m=19598",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2Fb6%2F5d%2F3e%2FJN5356-1_600x600.jpg&feedId=99907&k=51a4daa68224923c166e6e15198887e368f2122e",
-        sizes: ["8", "9", "10"],
+        url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fgants-de-gardien-predator-training-adidas%3Fvariant%3D52560920117589",
+        imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/gants-de-gardien-predator-training-officiel1.avif?v=1772466463",
+        sizes: ["8"],
       },
     ],
   },
@@ -507,6 +509,15 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=46679525762&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fa3093371753c4a0b81746d8c78bf8768_9366%2FGuantes_de_Arquero_Copa_Club_Negro_JY0626_21_model.jpg&feedId=95013&k=470303356ec9d9b661e7ef89213ad34e3327e7b3",
         sizes: ["3", "7"],
+      },
+      {
+        store: "Sportotal",
+        price: 69999.0,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.sportotal.com.ar/guantes-de-arquero-adidas-copa-club-jy0626-1074-black-white/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fa3093371753c4a0b81746d8c78bf8768_9366%2FGuantes_de_Arquero_Copa_Club_Negro_JY0626_21_model.jpg&feedId=95013&k=470303356ec9d9b661e7ef89213ad34e3327e7b3",
+        sizes: ["6"],
       },
     ],
   },
@@ -799,6 +810,15 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["8", "8 1/2", "9", "9 1/2", "10", "11", "12"],
       },
       {
+        store: "PlanetFoot",
+        price: 23.99,
+        shipping: 5.95,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2F2430000096242%3Fvariant%3D56407629726037",
+        imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/big_9624-1.jpg?v=1797604273",
+        sizes: ["7", "8"],
+      },
+      {
         store: "Futbolmania",
         price: 9.0,
         shipping: 5.99,
@@ -834,6 +854,24 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001054132-00-P-X-20250129154232.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTk0N3xpbWFnZS9qcGVnfGFETmlMMmhrTkM4eE1qY3hNREk0TkRnNE5qQTBOaTl0WldScFlYTmZNVEF3TVRBMU5ERXpNbDh3TUY5UVgxZ3RNakF5TlRBeE1qa3hOVFF5TXpJdWFuQm58OGFiZWI5ZGQ0MDMyZjlkNjI3MzlmNTYyY2RiMDQzNmI3NDIyMjRmNTQwMzFmOTU5Yjk2Yzc5NTkwYzA1ZDJjNQ&feedId=58083&k=3f124d96d700d182fbf5c7ee68091e4f3b331b91",
         sizes: ["8", "9", "10"],
       },
+      {
+        store: "Sporting",
+        price: 79999.0,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.sporting.com.ar/guantes-de-arquero-adidas-copa-gl-clb-unisex-6jy0625-000/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001054132-00-P-X-20250129154232.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTk0N3xpbWFnZS9qcGVnfGFETmlMMmhrTkM4eE1qY3hNREk0TkRnNE5qQTBOaTl0WldScFlYTmZNVEF3TVRBMU5ERXpNbDh3TUY5UVgxZ3RNakF5TlRBeE1qa3hOVFF5TXpJdWFuQm58OGFiZWI5ZGQ0MDMyZjlkNjI3MzlmNTYyY2RiMDQzNmI3NDIyMjRmNTQwMzFmOTU5Yjk2Yzc5NTkwYzA1ZDJjNQ&feedId=58083&k=3f124d96d700d182fbf5c7ee68091e4f3b331b91",
+        sizes: ["9", "11", "8", "10"],
+      },
+      {
+        store: "Sportotal",
+        price: 79999.0,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.sportotal.com.ar/guantes-arquero-adidas-copa-gl-clb-jy0625-1074-black-white/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001054132-00-P-X-20250129154232.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTk0N3xpbWFnZS9qcGVnfGFETmlMMmhrTkM4eE1qY3hNREk0TkRnNE5qQTBOaTl0WldScFlYTmZNVEF3TVRBMU5ERXpNbDh3TUY5UVgxZ3RNakF5TlRBeE1qa3hOVFF5TXpJdWFuQm58OGFiZWI5ZGQ0MDMyZjlkNjI3MzlmNTYyY2RiMDQzNmI3NDIyMjRmNTQwMzFmOTU5Yjk2Yzc5NTkwYzA1ZDJjNQ&feedId=58083&k=3f124d96d700d182fbf5c7ee68091e4f3b331b91",
+        sizes: ["9", "8", "7", "12", "11", "10"],
+      },
     ],
   },
   {
@@ -850,6 +888,24 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=47143533972&a=3013769&m=77008",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F5af2e5307ea542beb8cf7b9c091d0dcf_9366%2FGUANTES_DE_PORTERO_COPA_CLUB_Blanco_KA7804_21_model.jpg&feedId=92152&k=eb82ad4bd8b8315bf2af94a85d25ca75c16a1708",
         sizes: ["7", "9"],
+      },
+      {
+        store: "ForumSport",
+        price: 23.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47150575735&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112131-00-P-X-20260306145451.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5MzM5NHxpbWFnZS9qcGVnfGFHWTRMMmhrWWk4eE16WXlOVE15TnpNMU16ZzROaTl0WldScFlYTmZNVEF3TVRFeE1qRXpNVjh3TUY5UVgxZ3RNakF5TmpBek1EWXhORFUwTlRFdWFuQm58NTEzZmZhOGFlMmMwMGM3NzcyZDc3ZmRiMWQ1OGI5N2M5ZjlhZTZjZjNmMDljYjIwYTAyZmUxYmEzZGIxNmQ0OQ&feedId=58083&k=64195233f6a5d30203224757112a6462a437f76b",
+        sizes: ["7", "9"],
+      },
+      {
+        store: "PlanetFoot",
+        price: 19.99,
+        shipping: 5.95,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2Fgants-gardien-adidas-copa-club-noir-blanc-2026-ka7804%3Fvariant%3D53722791412053",
+        imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/gants-gardien-adidas-copa-club-noir-blanc-ka78041.webp?v=1777987773",
+        sizes: ["9"],
       },
     ],
   },
@@ -936,6 +992,15 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fguante-portero-futbol%2Fadidas%2Fcopa-club-black-white-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291632/750/guantes-adidas-copa-club-negro-1.jpg",
         sizes: ["9", "9.5"],
+      },
+      {
+        store: "Futbol Factory",
+        price: 17.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-adidas-copa-club-hombre-adidas-negro-260323",
+        imageUrl: "https://static.futbolfactory.es/products/260323_1.jpg",
+        sizes: ["7", "7.5", "8", "8.5", "9", "9.5"],
       },
       {
         store: "Unisport",
@@ -1206,6 +1271,15 @@ const minedGloveProductsChunk1: GloveProduct[] = [
           { size: "7", price: 36.91, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fka7811-gants-de-gardien-adidas-copa-league-black-lucred-white" },
           { size: "7.5", price: 65.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fka7811-gants-de-gardien-adidas-copa-league-black-lucred-white" },
         ],
+      },
+      {
+        store: "ForumSport",
+        price: 42.87,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46249376086&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112137-00-P-X-20260505160309.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODEyMXxpbWFnZS9qcGVnfGFEUTRMMmczWWk4eE16YzBORE0wTlRnME1UWTVOQzl0WldScFlYTmZNVEF3TVRFeE1qRXpOMTh3TUY5UVgxZ3RNakF5TmpBMU1EVXhOakF6TURrdWFuQm58ZGQ4YmNjN2M5MGRiM2MxMGNjZGNhNTVlZWFjN2IyZTQzYzAwYjFhNDY3MTUyMTExZDc4NzgyOWRiMjY5ZWJmMQ&feedId=58083&k=5aa31376478cd6a9184ffd73104667a23310bf4d",
+        sizes: ["7"],
       },
     ],
   },
@@ -2010,6 +2084,15 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         url: "https://www.opensports.com.ar/guantes-adidas-predator-goalkeeper-ka7786.html",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F2%2F0%2F2025_09_adidas_ix3878_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=746d0619006a1a904c8b274a953ef1cf0f7e11e1",
         sizes: ["8", "9", "10"],
+      },
+      {
+        store: "Sporting",
+        price: 45474.15,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.sporting.com.ar/guantes-de-arquero-adidas-predator-training-unisex-6ka7786-000/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F2%2F0%2F2025_09_adidas_ix3878_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=746d0619006a1a904c8b274a953ef1cf0f7e11e1",
+        sizes: ["8", "9", "10", "11"],
       },
     ],
   },
@@ -3572,6 +3655,15 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["5", "5 1/2", "6", "7", "7 1/2", "8", "8 1/2", "9", "9 1/2", "10", "10 1/2"],
       },
       {
+        store: "Futbol Factory",
+        price: 99.95,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-adidas-predator-pro-hombre-adidas-blanco-260315",
+        imageUrl: "https://static.futbolfactory.es/products/260315_1.jpg",
+        sizes: ["8.5"],
+      },
+      {
         store: "Futbolmania",
         price: 137.99,
         shipping: 0.0,
@@ -3865,7 +3957,24 @@ const minedGloveProductsChunk1: GloveProduct[] = [
   {
     id: "adidas-guantes-de-portero-adidas-predator-training-blanco",
     brand: "Adidas",
-    model: "Guantes de portero adidas Predator Training - Blanco",
+    model: "Guantes de portero adidas Predator Training - Blanco (KE9703)",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 19.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-adidas-predator-training-hombre-adidas-blanco-260303",
+        imageUrl: "https://static.futbolfactory.es/products/260303_1.jpg",
+        sizes: ["7", "7.5", "8", "8.5", "9", "9.5"],
+      },
+    ],
+  },
+  {
+    id: "adidas-guantes-de-portero-adidas-predator-training-blanco-2",
+    brand: "Adidas",
+    model: "Guantes de portero adidas Predator Training - Blanco (JH3806)",
     colour: "Blanco",
     offers: [
       {
@@ -4506,6 +4615,24 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["8.5"],
       },
       {
+        store: "Futbol Factory",
+        price: 19.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-adidas-predator-hombre-adidas-negro-260135",
+        imageUrl: "https://static.futbolfactory.es/products/260135_1_v2.jpg",
+        sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10"],
+      },
+      {
+        store: "PlanetFoot",
+        price: 29.99,
+        shipping: 5.95,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=123918&awinaffid=3013769&ued=https%3A%2F%2Fplanetfoot.com%2Fproducts%2F2430000096259%3Fvariant%3D56407630578005",
+        imageUrl: "https://cdn.shopify.com/s/files/1/0568/5012/0886/files/big_9625-1.jpg?v=1797604275",
+        sizes: ["7"],
+      },
+      {
         store: "Futbolmania",
         price: 29.5,
         shipping: 5.99,
@@ -4522,6 +4649,15 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         url: "https://www.opensports.com.ar/guantes-adidas-predator-goalkeeper-ka7787.html",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-ka7787-black-black-lucred-1.webp&feedId=89032&k=9397ade51346bf88db63aefdd25dd5537f1b05aa",
         sizes: ["8", "9", "10"],
+      },
+      {
+        store: "Sporting",
+        price: 72249.15,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.sporting.com.ar/guantes-de-arquero-adidas-predator-unisex--6ka7787-000/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-ka7787-black-black-lucred-1.webp&feedId=89032&k=9397ade51346bf88db63aefdd25dd5537f1b05aa",
+        sizes: ["9", "11", "8", "10"],
       },
     ],
   },
@@ -6494,6 +6630,74 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     ],
   },
   {
+    id: "elite-sport-soccer-guantes-de-portero-elite-sport-soccer-elite-orca-blanco",
+    brand: "Elite Sport Soccer",
+    model: "Guantes de portero Elite Sport Soccer Elite Orca - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 54.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-elite-orca-hombre-elite-sport-soccer-blanco-255132",
+        imageUrl: "https://static.futbolfactory.es/products/255132_1.jpg",
+        sizes: ["8", "9", "10"],
+      },
+    ],
+  },
+  {
+    id: "elite-sport-soccer-guantes-de-portero-elite-sport-soccer-elite-sport-t1w-knit-negative-2-0-blanco",
+    brand: "Elite Sport Soccer",
+    model: "Guantes de portero Elite Sport Soccer Elite Sport T1W Knit Negative 2.0 - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 129.95,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-elite-sport-t1w-knit-negative-20-hombre-elite-sport-soccer-blanco-262718",
+        imageUrl: "https://static.futbolfactory.es/products/262718_1.jpg",
+        sizes: ["8", "9"],
+      },
+    ],
+  },
+  {
+    id: "elite-sport-soccer-guantes-de-portero-elite-sport-soccer-elite-supreme-blanco",
+    brand: "Elite Sport Soccer",
+    model: "Guantes de portero Elite Sport Soccer Elite Supreme - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 99.95,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-elite-sport-soccer-elite-supreme-hombre-elite-sport-soccer-blanco-259404",
+        imageUrl: "https://static.futbolfactory.es/products/259404_1.jpg",
+        sizes: ["7", "8", "9", "10"],
+      },
+    ],
+  },
+  {
+    id: "elite-sport-soccer-guantes-de-portero-elite-sport-soccer-neo-revolution-x-negro",
+    brand: "Elite Sport Soccer",
+    model: "Guantes de portero Elite Sport Soccer Neo Revolution X - Negro",
+    colour: "Negro",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 119.95,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-elite-sport-soccer-neo-revolution-x-hombre-elite-sport-soccer-negro-259403",
+        imageUrl: "https://static.futbolfactory.es/products/259403_1.jpg",
+        sizes: ["8", "9", "10"],
+      },
+    ],
+  },
+  {
     id: "erima-gants-de-gardien-erima-flex-ray-hardground-gris",
     brand: "erima",
     model: "Guantes de portero Erima Flex-Ray Hardground - Gris",
@@ -7578,6 +7782,9 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
     ],
   },
+];
+
+const minedGloveProductsChunk2: GloveProduct[] = [
   {
     id: "ho-soccer-konstriktor-pro-negative-hazard-azul",
     brand: "Ho Soccer",
@@ -7663,9 +7870,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
     ],
   },
-];
-
-const minedGloveProductsChunk2: GloveProduct[] = [
   {
     id: "ho-soccer-kontrol-knit-tech",
     brand: "Ho Soccer",
@@ -10082,6 +10286,15 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/j/o/joma-401950-701-royal-6a91b59e29976-1.webp",
         sizes: ["4", "5", "6", "7", "8"],
       },
+      {
+        store: "Futbol Factory",
+        price: 9.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-joma-calcio-hombre-joma-azul-263360",
+        imageUrl: "https://static.futbolfactory.es/products/263360_01mahcqb0gk31jkedrkf53y0s3.jpg",
+        sizes: ["6", "7", "8"],
+      },
     ],
   },
   {
@@ -10256,6 +10469,15 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F401950-021-gants-de-gardien-joma-calcio-verde-fluor-negro",
         imageUrl: "https://cdn.blazimg.com/1800/product/j/o/joma-401950-021-verde-fluor-negro-6a91b5a67943a-1.webp",
         sizes: ["4", "5", "6", "7", "8"],
+      },
+      {
+        store: "Futbol Factory",
+        price: 9.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-joma-calcio-hombre-joma-verde-263150",
+        imageUrl: "https://static.futbolfactory.es/products/263150_1.jpg",
+        sizes: ["6", "7", "8"],
       },
     ],
   },
@@ -10432,6 +10654,15 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F401945-208-gants-de-gardien-joma-gk-pro-white-orange",
         imageUrl: "https://cdn.blazimg.com/1800/product/j/o/joma-401945-208-white-orange-6a91b5b4efed5-1.webp",
         sizes: ["7", "8", "9", "11", "12"],
+      },
+      {
+        store: "Futbol Factory",
+        price: 17.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-joma-gk-pro-individual-hombre-joma-blanco-263149",
+        imageUrl: "https://static.futbolfactory.es/products/263149_1.jpg",
+        sizes: ["7", "8", "9", "10", "11"],
       },
     ],
   },
@@ -12618,6 +12849,23 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     ],
   },
   {
+    id: "nike-guantes-de-portero-nike-grip3-blanco",
+    brand: "Nike",
+    model: "Guantes de portero Nike Grip3 - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 63.95,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-nike-grip3-hombre-nike-blanco-262500",
+        imageUrl: "https://static.futbolfactory.es/products/262500_1.jpg",
+        sizes: ["8", "9", "10"],
+      },
+    ],
+  },
+  {
     id: "nike-guantes-de-portero-nike-grip3-bleu",
     brand: "Nike",
     model: "Guantes de portero Nike Grip3 - Bleu",
@@ -12649,6 +12897,15 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fguante-portero-futbol%2Fnike%2Fgrip3-racer-blue-black-pink-blast",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/301137/750/guantes-nike-grip3-azul-1.jpg",
         sizes: ["11"],
+      },
+      {
+        store: "Futbol Factory",
+        price: 49.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-nike-grip-3-hombre-nike-azul-255551",
+        imageUrl: "https://static.futbolfactory.es/products/255551_1.jpg",
+        sizes: ["8"],
       },
       {
         store: "Futbolmania",
@@ -12829,6 +13086,15 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     colour: "Azul",
     offers: [
       {
+        store: "Futbol Factory",
+        price: 24.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-de-futbol-nike-match-hombre-nike-azul-257238",
+        imageUrl: "https://static.futbolfactory.es/products/257238_1.jpg",
+        sizes: ["7", "8"],
+      },
+      {
         store: "FutbolEmotion",
         price: 19.99,
         shipping: 4.99,
@@ -12853,6 +13119,23 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fguante-portero-futbol%2Fnike%2Fmatch-white-dusty-cactus-dusty-cactus",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/343868/750/guantes-nike-match-blanco-1.jpg",
         sizes: ["6"],
+      },
+    ],
+  },
+  {
+    id: "nike-guantes-de-portero-nike-match-blanco-2",
+    brand: "Nike",
+    model: "Guantes de portero Nike Match - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 29.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-de-futbol-nike-match-hombre-nike-blanco-262526",
+        imageUrl: "https://static.futbolfactory.es/products/262526_1.jpg",
+        sizes: ["7", "8", "9", "10"],
       },
     ],
   },
@@ -12905,6 +13188,15 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     model: "Guantes de portero Nike Match - Negro (HQ0257-011)",
     colour: "Negro",
     offers: [
+      {
+        store: "Futbol Factory",
+        price: 24.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-nike-match-hombre-nike-negro-258788",
+        imageUrl: "https://static.futbolfactory.es/products/258788_1.jpg",
+        sizes: ["8", "9"],
+      },
       {
         store: "FutbolEmotion",
         price: 19.99,
@@ -13040,6 +13332,24 @@ const minedGloveProductsChunk2: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhq0257-010-gants-de-gardien-nike-match-black-white-white",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_hq0257-010_black-white-white_1.webp",
         sizes: ["6", "7", "8", "9", "10", "11"],
+      },
+      {
+        store: "ForumSport",
+        price: 32.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=43808474973&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001055569-00-P-X-20241219111210.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5OTE3MHxpbWFnZS9qcGVnfGFETXhMMmhsTnk4eE1qWXdNakUyTkRJNE1UTTNOQzl0WldScFlYTmZNVEF3TVRBMU5UVTJPVjh3TUY5UVgxZ3RNakF5TkRFeU1Ua3hNVEV5TVRBdWFuQm58MjJiYWEzMmUyZGFlZTNlMTA3YjI4ODFmNWRjZmMyMTA5ZmM4YTIxZWJjMjRjMDUxNGM5NjUxOTQxODk5ZWIyYg&feedId=58083&k=565900f2a432dc146762ce3c0a559c0dc355930e",
+        sizes: ["6", "7", "8", "9", "10"],
+      },
+      {
+        store: "Sporting",
+        price: 59499.15,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.sporting.com.ar/guantes-nike-match-unisex--4hq0257-850/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_hq0257-010_black-white-white_1.webp&feedId=89032&k=7c0625ec9bdec922960d7a33209fe6982cad120d",
+        sizes: ["8", "9", "11", "10"],
       },
     ],
   },
@@ -13188,6 +13498,32 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     ],
   },
   {
+    id: "nike-guantes-de-portero-nike-vapor-grip3-negro",
+    brand: "Nike",
+    model: "Guantes de portero Nike Vapor Grip3 ACC - Negro",
+    colour: "Negro",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 99.95,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-nike-vapor-grip3-acc-hombre-nike-negro-258770",
+        imageUrl: "https://static.futbolfactory.es/products/258770_1.jpg",
+        sizes: ["8.5", "9"],
+      },
+      {
+        store: "FutbolEmotion",
+        price: 77.99,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fguante-portero-futbol%2Fnike%2Fvapor-grip3-black-bright-crimson-blur",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/336501/750/guantes-nike-vapor-grip3-negro-1.jpg",
+        sizes: ["8", "8.5", "9.5"],
+      },
+    ],
+  },
+  {
     id: "nike-guantes-de-portero-nike-vapor-grip3-azul",
     brand: "Nike",
     model: "Guantes de portero Nike Vapor Grip3 - Azul",
@@ -13265,23 +13601,6 @@ const minedGloveProductsChunk2: GloveProduct[] = [
     ],
   },
   {
-    id: "nike-guantes-de-portero-nike-vapor-grip3-negro",
-    brand: "Nike",
-    model: "Guantes de portero Nike Vapor Grip3 - Negro (HQ0304-010)",
-    colour: "Negro",
-    offers: [
-      {
-        store: "FutbolEmotion",
-        price: 77.99,
-        shipping: 0,
-        currency: "EUR",
-        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fguante-portero-futbol%2Fnike%2Fvapor-grip3-black-bright-crimson-blur",
-        imageUrl: "https://www.futbolemotion.com/imagesarticulos/336501/750/guantes-nike-vapor-grip3-negro-1.jpg",
-        sizes: ["8", "8.5", "9.5"],
-      },
-    ],
-  },
-  {
     id: "nike-guantes-de-portero-nike-vapor-grip3-negro-2",
     brand: "Nike",
     model: "Guantes de portero Nike Vapor Grip3 - Negro (FB2999-010)",
@@ -13343,6 +13662,9 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
     ],
   },
+];
+
+const minedGloveProductsChunk3: GloveProduct[] = [
   {
     id: "nike-guantes-de-portero-nike-vapor-grip3-negro-4",
     brand: "Nike",
@@ -13525,9 +13847,6 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
     ],
   },
-];
-
-const minedGloveProductsChunk3: GloveProduct[] = [
   {
     id: "precision-guantes-de-portero-de-corte-plano-precision-fusion-x-essential-amarillo-3",
     brand: "Precision",
@@ -13808,6 +14127,23 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fprg84508-gants-de-gardien-precision-elite-3-0-quartz-noir-blanc-bleu",
         imageUrl: "https://cdn.blazimg.com/1800/product/p/r/precision-prg84406-noir-blanc-bleu-1.webp",
         sizes: ["8", "8.5", "9", "9.5", "10", "10.5", "11"],
+      },
+    ],
+  },
+  {
+    id: "precision-guantes-de-portero-precision-fusion",
+    brand: "Precision",
+    model: "Guantes de portero Precision Fusion",
+    colour: "N/D",
+    offers: [
+      {
+        store: "Sportsafe UK",
+        price: 32.39,
+        shipping: 0,
+        currency: "GBP",
+        url: "https://www.awin1.com/pclick.php?p=42124683176&a=3013769&m=118941",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Asportsafeuk.com%2Fwp-content%2Fuploads%2F2025%2F02%2FPRG157PRG158_6f1IQqf1sE-scaled-1.jpg&feedId=109102&k=4125af734f189fb06a25b2bd0581d1e5397cfc99",
+        sizes: ["8"],
       },
     ],
   },
@@ -14301,23 +14637,6 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     ],
   },
   {
-    id: "puma-guantes-de-portero-puma-future-match-blanco",
-    brand: "Puma",
-    model: "Guantes de portero Puma Future Match - Blanco",
-    colour: "Blanco",
-    offers: [
-      {
-        store: "FutbolEmotion",
-        price: 29.99,
-        shipping: 4.99,
-        currency: "EUR",
-        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fguante-portero-futbol%2Fpuma%2Ffuture-match-sugared-almond-black-ultra-red",
-        imageUrl: "https://www.futbolemotion.com/imagesarticulos/334014/750/guantes-puma-future-match-blanco-1.jpg",
-        sizes: ["8", "9", "10", "11"],
-      },
-    ],
-  },
-  {
     id: "puma-future-match-nc-azul",
     brand: "Puma",
     model: "Guantes de portero Puma Future Match Nc - Azul (041926-04)",
@@ -14396,6 +14715,32 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     ],
   },
   {
+    id: "puma-guantes-de-portero-puma-future-match-blanco",
+    brand: "Puma",
+    model: "Guantes de portero Puma Future Match NC - Marrón",
+    colour: "Marrón",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 34.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-puma-future-match-nc-hombre-puma-marron-260536",
+        imageUrl: "https://static.futbolfactory.es/products/260536_1.jpg",
+        sizes: ["7", "8", "9", "10"],
+      },
+      {
+        store: "FutbolEmotion",
+        price: 29.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fguante-portero-futbol%2Fpuma%2Ffuture-match-sugared-almond-black-ultra-red",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/334014/750/guantes-puma-future-match-blanco-1.jpg",
+        sizes: ["8", "9", "10", "11"],
+      },
+    ],
+  },
+  {
     id: "puma-future-match-nc-naranja",
     brand: "Puma",
     model: "Guantes de portero Puma Future Match Nc - Naranja",
@@ -14470,6 +14815,40 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         url: "https://www.newsport.com.ar/guantes-puma-arquero-future-match-nc-unisex-04212401/p",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/286878/750/guantes-puma-future-match-nc-multicolor-1.jpg",
         sizes: ["4"],
+      },
+    ],
+  },
+  {
+    id: "puma-guantes-de-portero-puma-future-play-nc-azul",
+    brand: "Puma",
+    model: "Guantes de portero Puma FUTURE Play NC - Azul",
+    colour: "Azul",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 19.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-puma-future-play-nc-hombre-puma-azul-259628",
+        imageUrl: "https://static.futbolfactory.es/products/259628_1.jpg",
+        sizes: ["9", "10"],
+      },
+    ],
+  },
+  {
+    id: "puma-guantes-de-portero-puma-future-play-nc-blanco",
+    brand: "Puma",
+    model: "Guantes de portero Puma FUTURE Play NC - Blanco",
+    colour: "Blanco",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 19.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-puma-future-play-nc-hombre-puma-blanco-256935",
+        imageUrl: "https://static.futbolfactory.es/products/256935_1.jpg",
+        sizes: ["8", "9", "10"],
       },
     ],
   },
@@ -15112,6 +15491,15 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/r/e/reusch_5470815_4410_0.webp",
         sizes: ["7.5"],
       },
+      {
+        store: "Futbol Factory",
+        price: 24.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-reusch-attrakt-grip-reusch-negro-263234",
+        imageUrl: "https://static.futbolfactory.es/products/263234_01m8dtqj9nnz78a1jg084tb0h2.jpg",
+        sizes: ["9"],
+      },
     ],
   },
   {
@@ -15442,6 +15830,15 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         ],
       },
       {
+        store: "Futbol Factory",
+        price: 34.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-reusch-attrakt-advance-grip-advance-hombre-reusch-naranja-255956",
+        imageUrl: "https://static.futbolfactory.es/products/255956_1.jpg",
+        sizes: ["8.5", "9", "9.5", "10"],
+      },
+      {
         store: "Futbolmania",
         price: 38.99,
         shipping: 5.99,
@@ -15464,6 +15861,23 @@ const minedGloveProductsChunk3: GloveProduct[] = [
   {
     id: "reusch-guantes-de-portero-reusch-attrakt-aqua-evolution-negro",
     brand: "Reusch",
+    model: "Guantes de portero Reusch Attrakt Aqua Evolution - Negro (5770455-7736)",
+    colour: "Negro",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 59.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-reusch-attrakt-aqua-evolution-hombre-reusch-negro-263267",
+        imageUrl: "https://static.futbolfactory.es/products/263267_01mabqxakwzyjsrjvx7nvwm00m.jpg",
+        sizes: ["9"],
+      },
+    ],
+  },
+  {
+    id: "reusch-guantes-de-portero-reusch-attrakt-aqua-evolution-negro-2",
+    brand: "Reusch",
     model: "Guantes de portero Reusch Attrakt Aqua Evolution - Negro (5670455-7126)",
     colour: "Negro",
     offers: [
@@ -15479,7 +15893,7 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     ],
   },
   {
-    id: "reusch-guantes-de-portero-reusch-attrakt-aqua-evolution-negro-2",
+    id: "reusch-guantes-de-portero-reusch-attrakt-aqua-evolution-negro-3",
     brand: "Reusch",
     model: "Guantes de portero Reusch Attrakt Aqua Evolution - Negro (5470455-7410)",
     colour: "Negro",
@@ -15703,6 +16117,15 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/r/e/reusch_5470025_2211_7.webp",
         sizes: ["7.5", "8", "8.5", "9.5"],
       },
+      {
+        store: "Futbol Factory",
+        price: 59.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-reusch-attrakt-duo-hombre-reusch-blanco-263256",
+        imageUrl: "https://static.futbolfactory.es/products/263256_01m8dxfmyhfw0ns5qyvkp2pzd9.jpg",
+        sizes: ["9"],
+      },
     ],
   },
   {
@@ -15921,6 +16344,23 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fguante-portero-futbol%2Freusch%2Fattrakt-freegel-aqua-black-shocking-orange-aqua-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/287233/750/guantes-reusch-attrakt-freegel-aqua-negro-1.jpg",
         sizes: ["9", "9.5", "10", "10.5", "11"],
+      },
+    ],
+  },
+  {
+    id: "reusch-guantes-de-portero-reusch-attrakt-freegel-aqua-windproof-azul",
+    brand: "Reusch",
+    model: "Guantes de portero Reusch Attrakt Freegel Aqua Windproof - Azul",
+    colour: "Azul",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 69.95,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-reusch-attrakt-freegel-aqua-windproof-hombre-reusch-azul-259566",
+        imageUrl: "https://static.futbolfactory.es/products/259566_1.jpg",
+        sizes: ["9"],
       },
     ],
   },
@@ -16723,6 +17163,23 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     ],
   },
   {
+    id: "reusch-guantes-de-portero-reusch-attrakt-fusion-naranja",
+    brand: "Reusch",
+    model: "Guantes de portero Reusch Attrakt Fusion - Naranja",
+    colour: "Naranja",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 84.95,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-reusch-attrakt-fusion-hombre-reusch-naranja-255955",
+        imageUrl: "https://static.futbolfactory.es/products/255955_1.jpg",
+        sizes: ["8", "8.5", "9", "9.5"],
+      },
+    ],
+  },
+  {
     id: "reusch-guantes-de-portero-reusch-attrakt-fusion-nc-bleu",
     brand: "Reusch",
     model: "Guantes de portero Reusch Attrakt Fusion NC - Bleu",
@@ -16808,6 +17265,14 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/r/e/reusch-5670005-2290-orange-blue-6a2bf749df2cb-1.webp",
         sizes: ["11"],
       },
+    ],
+  },
+  {
+    id: "reusch-guantes-de-portero-reusch-attrakt-fusion-nc-naranja",
+    brand: "Reusch",
+    model: "Guantes de portero Reusch Attrakt Fusion Nc - Naranja",
+    colour: "Naranja",
+    offers: [
       {
         store: "FutbolEmotion",
         price: 69.99,
@@ -16816,24 +17281,6 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fguante-portero-futbol%2Freusch%2Fattrakt-fusion-nc-shocking-orange-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/321430/750/guantes-reusch-attrakt-fusion-nc-naranja-1.jpg",
         sizes: ["9.5"],
-      },
-      {
-        store: "Futbolmania",
-        price: 98.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.futbolmania.com/es/5670005-2290",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fe%2Freusch-5670005-2290-orange-blue-6a2bf749df2cb-1.webp&feedId=89032&k=4dc396eb79d061fda41ca8e8c3a63fddc61e8e92",
-        sizes: ["9", "9.5", "10", "10.5"],
-      },
-      {
-        store: "Unisport",
-        price: 103.95,
-        shipping: 0.0,
-        currency: "EUR",
-        url: "https://www.unisportstore.es/guantes-de-portero/reusch-guantes-de-portero-attrakt-fusion-nc-world-cup-line-naranja-impactanteazul/481681/",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fr%2Fe%2Freusch-5670005-2290-orange-blue-6a2bf749df2cb-1.webp&feedId=89032&k=4dc396eb79d061fda41ca8e8c3a63fddc61e8e92",
-        sizes: ["8.5", "9", "9.5"],
       },
     ],
   },
@@ -17009,6 +17456,15 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/r/e/reusch_5470945_4411_0.webp",
         sizes: ["8.5"],
       },
+      {
+        store: "Futbol Factory",
+        price: 59.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-reusch-attrakt-gold-x-hombre-reusch-blanco-263254",
+        imageUrl: "https://static.futbolfactory.es/products/263254_01m8dxa1m874xcq9j5bc7t16d0.jpg",
+        sizes: ["9"],
+      },
     ],
   },
   {
@@ -17060,6 +17516,15 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F5470964-4411-gants-de-gardien-reusch-attrakt-gold-x-evolution-premium-blue-gold-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/r/e/reusch_5470964_4411_0.webp",
         sizes: ["8"],
+      },
+      {
+        store: "Futbol Factory",
+        price: 59.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-reusch-attrakt-gold-hombre-reusch-azul-247817",
+        imageUrl: "https://static.futbolfactory.es/products/247817_1.jpg",
+        sizes: ["9"],
       },
     ],
   },
@@ -17709,6 +18174,23 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     ],
   },
   {
+    id: "reusch-guantes-de-portero-reusch-attrakt-grip-negro",
+    brand: "Reusch",
+    model: "Guantes de portero Reusch Attrakt Grip - Negro",
+    colour: "Negro",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 19.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-reusch-attrakt-grip-reusch-negro-263250",
+        imageUrl: "https://static.futbolfactory.es/products/263250_01m8dx0p404jbtnrn1v1ydcpkq.jpg",
+        sizes: ["9"],
+      },
+    ],
+  },
+  {
     id: "reusch-guantes-de-portero-reusch-attrakt-infinity-evolution-nc-bleu",
     brand: "Reusch",
     model: "Guantes de portero Reusch Attrakt Infinity Evolution NC - Bleu",
@@ -18027,6 +18509,40 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fguante-portero-futbol%2Freusch%2Fattrakt-silver-safety-yellow-silver-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/255675/750/guantes-reusch-attrakt-silver-amarillo-1.jpg",
         sizes: ["10", "10.5"],
+      },
+    ],
+  },
+  {
+    id: "reusch-guantes-de-portero-reusch-attrakt-silver-naranja",
+    brand: "Reusch",
+    model: "Guantes de portero Reusch Attrakt Silver - Naranja",
+    colour: "Naranja",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 39.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-reusch-attrakt-silver-reusch-naranja-263252",
+        imageUrl: "https://static.futbolfactory.es/products/263252_01m8dx684fjnr506m32hrv1dkf.jpg",
+        sizes: ["9"],
+      },
+    ],
+  },
+  {
+    id: "reusch-guantes-de-portero-reusch-attrakt-silver-nc-azul",
+    brand: "Reusch",
+    model: "Guantes de portero Reusch Attrakt Silver NC - Azul",
+    colour: "Azul",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 59.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-reusch-attrakt-silver-nc-hombre-reusch-azul-263266",
+        imageUrl: "https://static.futbolfactory.es/products/263266_01mabqzm36qh298vfwasxb2jb1.jpg",
+        sizes: ["9"],
       },
     ],
   },
@@ -18516,6 +19032,15 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         sizes: ["8.5", "9", "9.5", "10", "10.5"],
       },
       {
+        store: "Futbol Factory",
+        price: 24.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-reusch-attrakt-solid-hombre-reusch-naranja-255957",
+        imageUrl: "https://static.futbolfactory.es/products/255957_1.jpg",
+        sizes: ["7.5", "8", "8.5", "9", "9.5", "10.5"],
+      },
+      {
         store: "Futbolmania",
         price: 24.75,
         shipping: 5.99,
@@ -18946,6 +19471,26 @@ const minedGloveProductsChunk3: GloveProduct[] = [
     ],
   },
   {
+    id: "reusch-guantes-de-portero-reusch-pure-contact-gold-azul",
+    brand: "Reusch",
+    model: "Guantes de portero Reusch Pure Contact Gold - Azul",
+    colour: "Azul",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 59.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-reusch-pure-contact-gold-hombre-reusch-azul-259567",
+        imageUrl: "https://static.futbolfactory.es/products/259567_1.jpg",
+        sizes: ["9"],
+      },
+    ],
+  },
+];
+
+const minedGloveProductsChunk4: GloveProduct[] = [
+  {
     id: "reusch-guantes-de-portero-reusch-pure-contact-gold-x-glueprint-strapless-blanco",
     brand: "Reusch",
     model: "Guantes de portero Reusch Pure Contact Gold X GluePrint Strapless - Blanco",
@@ -19012,6 +19557,15 @@ const minedGloveProductsChunk3: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F5470200-4848-gants-de-gardien-reusch-pure-contact-silver-premi-blu-electr-oran-blc",
         imageUrl: "https://cdn.blazimg.com/1800/product/5/4/5470200-4848.webp",
         sizes: ["9.5", "10.5"],
+      },
+      {
+        store: "Futbol Factory",
+        price: 59.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-reusch-pure-contact-silver-hombre-reusch-blanco-247215",
+        imageUrl: "https://static.futbolfactory.es/products/247215_1.jpg",
+        sizes: ["9"],
       },
       {
         store: "Futbolmania",
@@ -19578,9 +20132,6 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
     ],
   },
-];
-
-const minedGloveProductsChunk4: GloveProduct[] = [
   {
     id: "rinat-guantes-de-portero-rinat-aries-prime-noir",
     brand: "Rinat",
@@ -24658,6 +25209,9 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
     ],
   },
+];
+
+const minedGloveProductsChunk5: GloveProduct[] = [
   {
     id: "stanno-guantes-de-portero-stanno-volare-negro",
     brand: "Stanno",
@@ -25306,9 +25860,6 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
     ],
   },
-];
-
-const minedGloveProductsChunk5: GloveProduct[] = [
   {
     id: "t1tan-guantes-de-portero-t1tan-classic-1-0-fp-blanco",
     brand: "T1TAN",
@@ -29056,6 +29607,15 @@ const minedGloveProductsChunk5: GloveProduct[] = [
         sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11"],
       },
       {
+        store: "Futbol Factory",
+        price: 54.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-uhlsport-aquasoft-hombre-uhlsport-azul-262715",
+        imageUrl: "https://static.futbolfactory.es/products/262715_1.jpg",
+        sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10"],
+      },
+      {
         store: "Futbolmania",
         price: 31.5,
         shipping: 5.99,
@@ -29721,6 +30281,15 @@ const minedGloveProductsChunk5: GloveProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=45854597515&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001068587-00-P-X-20250827104513.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODI5OXxpbWFnZS9qcGVnfGFHTTNMMmcxWmk4eE16RTBNakUxT1RJNU5EUTVOQzl0WldScFlYTmZNVEF3TVRBMk9EVTROMTh3TUY5UVgxZ3RNakF5TlRBNE1qY3hNRFExTVRNdWFuQm58MjAwNTMyZjYxZWExNGIyN2YzZTk4YTE5Y2I3ZmY2N2U4OTBmY2MwNWJmODE3MTVhMTAzYTU0YWY4NjZjODRhMQ&feedId=58083&k=62c15fb89f1e76b21cf2b72055230fe8d597d145",
         sizes: ["9", "10", "11"],
+      },
+      {
+        store: "Futbol Factory",
+        price: 29.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-uhlsport-cybertec-soft-flex-frame-hombre-uhlsport-blanco-254548",
+        imageUrl: "https://static.futbolfactory.es/products/254548_1.jpg",
+        sizes: ["6.5", "7.5", "8", "8.5", "9", "9.5", "10"],
       },
     ],
   },
@@ -30420,6 +30989,15 @@ const minedGloveProductsChunk5: GloveProduct[] = [
           { size: "11", price: 28.17, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101138901-gants-de-gardien-uhlsport-fm-uhlsport-soft-resist-flex-noir-orange-fluo" },
         ],
       },
+      {
+        store: "Futbol Factory",
+        price: 27.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-de-futbol-uhlsport-soft-resist-flex-frame-hombre-uhlsport-negro-262716",
+        imageUrl: "https://static.futbolfactory.es/products/262716_1.jpg",
+        sizes: ["6", "6.5", "7", "7.5", "8", "8.5", "9", "9.5", "10"],
+      },
     ],
   },
   {
@@ -30837,6 +31415,23 @@ const minedGloveProductsChunk5: GloveProduct[] = [
         url: "https://www.unisportstore.es/guantes-de-portero/fangmaschine-absolutgrip-hybd-rojo-palidoblancoamarillo-fluo/474459/",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fu%2Fh%2Fuhlsport-101141301-fluo-red-white-fluo-yellow-6a3e980214bdb-1.webp&feedId=89032&k=e2c434b31d450e4d5a53be5ea35096e264e987c2",
         sizes: ["8.5"],
+      },
+    ],
+  },
+  {
+    id: "uhlsport-guantes-de-portero-uhlsport-fm-zne-soft-flex-frame-rc-rojo",
+    brand: "Uhlsport",
+    model: "Guantes de portero Uhlsport FM ZNE Soft Flex Frame RC - Rojo",
+    colour: "Rojo",
+    offers: [
+      {
+        store: "Futbol Factory",
+        price: 39.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-uhlsport-fm-zne-soft-flex-frame-rc-hombre-uhlsport-rojo-260878",
+        imageUrl: "https://static.futbolfactory.es/products/260878_2_6a2a6cba0349d.jpg",
+        sizes: ["8", "8.5", "9", "9.5", "10"],
       },
     ],
   },
@@ -32124,6 +32719,15 @@ const minedGloveProductsChunk5: GloveProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/u/h/uhlsport_101136901_blanc-noir-vert-fluo_1.webp",
         sizes: ["9", "9.5", "10"],
       },
+      {
+        store: "Futbol Factory",
+        price: 19.95,
+        shipping: 4.5,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-guantes-de-portero-uhlsport-soft-advanced-hombre-uhlsport-blanco-250407",
+        imageUrl: "https://static.futbolfactory.es/products/250407_1.jpg",
+        sizes: ["7.5", "8", "9", "9.5"],
+      },
     ],
   },
   {
@@ -32345,6 +32949,9 @@ const minedGloveProductsChunk5: GloveProduct[] = [
       },
     ],
   },
+];
+
+const minedGloveProductsChunk6: GloveProduct[] = [
   {
     id: "uhlsport-soft-resist-naranja",
     brand: "Uhlsport",
@@ -32883,243 +33490,104 @@ const minedGloveProductsChunk5: GloveProduct[] = [
     ],
   },
   {
-    id: "precision-guantes-de-portero-precision-fusion",
-    brand: "Precision",
-    model: "Guantes de portero Precision Fusion",
+    id: "zeus-guantes-de-portero-para-zeus-zpro-azul-real",
+    brand: "Zeus",
+    model: "Guantes de portero para Zeus ZPro azul real",
     colour: "N/D",
     offers: [
       {
-        store: "Sportsafe UK",
-        price: 32.39,
+        store: "DeporteOutlet",
+        price: 38.99,
         shipping: 0,
-        currency: "GBP",
-        url: "https://www.awin1.com/pclick.php?p=42124683176&a=3013769&m=118941",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Asportsafeuk.com%2Fwp-content%2Fuploads%2F2025%2F02%2FPRG157PRG158_6f1IQqf1sE-scaled-1.jpg&feedId=109102&k=4125af734f189fb06a25b2bd0581d1e5397cfc99",
-        sizes: ["8"],
-      },
-    ],
-  },
-  {
-    id: "adidas-adidas-copa-gloves-clb-hombre-guantes-de-portero-jh3790-plata",
-    brand: "Adidas",
-    model: "adidas COPA Gloves CLB Hombre Guantes de portero JH3790 - plata",
-    colour: "plata",
-    offers: [
-      {
-        store: "DeporteOutlet",
-        price: 13.99,
-        shipping: 8.0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45457989012&a=3013769&m=19598",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2F60%2F46%2F08%2FJH3790-1_600x600.jpg&feedId=99907&k=0969b8129e14ec3d4a3c3cd96fdd12abfda9c4e2",
-        sizes: ["10"],
+        url: "https://www.awin1.com/pclick.php?p=47189663324&a=3013769&m=19598",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0849%2F6136%2F2250%2Ffiles%2FGUANTO-ZPRO-ROYAL-1.jpg%3Fv%3D1775820915%26width%3D600%26height%3D600&feedId=99907&k=fa182cb01a290915ef9135dcc42b5144eda928c1",
+        sizes: ["12"],
       },
     ],
   },
   {
-    id: "adidas-adidas-entrenamiento-con-guantes-predator-hombre-guantes-de-portero-ix3871-rojo",
-    brand: "Adidas",
-    model: "adidas Entrenamiento con guantes Predator Hombre Guantes de portero IX3871 - rojo",
-    colour: "rojo",
-    offers: [
-      {
-        store: "DeporteOutlet",
-        price: 13.99,
-        shipping: 8.0,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=45457988901&a=3013769&m=19598",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2F6c%2F03%2Ffc%2FIX3871-1_600x600.jpg&feedId=99907&k=35d4f910f78e8b8bcb1dd280b3686aa655a9eed3",
-        sizes: ["9", "9.5", "10", "10.5"],
-      },
-    ],
-  },
-  {
-    id: "adidas-adidas-predator-match-hc-fingersave-hombre-guantes-de-portero-jm6828-negro",
-    brand: "Adidas",
-    model: "adidas Predator Match HC FingerSave Hombre Guantes de portero JM6828 - negro",
-    colour: "negro",
-    offers: [
-      {
-        store: "DeporteOutlet",
-        price: 29.99,
-        shipping: 8.0,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46664306638&a=3013769&m=19598",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2Fdb%2Fe5%2Fd0%2FJM6828-1_600x600.jpg&feedId=99907&k=faa902b2bc0e524d36a1f1bd51b00f7c8b36c4da",
-        sizes: ["8.5", "9.5"],
-      },
-    ],
-  },
-];
-
-const minedGloveProductsChunk6: GloveProduct[] = [
-  {
-    id: "adidas-adidas-predator-pro-fingersave-hombre-guantes-de-portero-jn5354-amarillo",
-    brand: "Adidas",
-    model: "adidas Predator PRO Fingersave Hombre Guantes de portero JN5354 - amarillo",
-    colour: "amarillo",
-    offers: [
-      {
-        store: "DeporteOutlet",
-        price: 54.99,
-        shipping: 8.0,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47088999423&a=3013769&m=19598",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2Fc8%2Fac%2Ff7%2FJN5354-1_600x600.jpg&feedId=99907&k=2c66a8eecdf74541cf75ef30e76766603fdb822a",
-        sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11", "11.5", "12"],
-      },
-    ],
-  },
-  {
-    id: "zeus-zeus-eko-guantes-de-portero-bronce-blanco",
+    id: "zeus-guantes-de-portero-para-zeus-zpro-negros",
     brand: "Zeus",
-    model: "Zeus Eko Guantes de portero bronce blanco",
-    colour: "blanco",
+    model: "Guantes de portero para Zeus ZPro negros",
+    colour: "N/D",
+    offers: [
+      {
+        store: "DeporteOutlet",
+        price: 38.99,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47189663325&a=3013769&m=19598",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0849%2F6136%2F2250%2Ffiles%2F80592262-1.jpg%3Fv%3D1775820921%26width%3D600%26height%3D600&feedId=99907&k=63848c65b5550f7030d43839ee00164d13241480",
+        sizes: ["12"],
+      },
+    ],
+  },
+  {
+    id: "zeus-guantes-de-portero-zeus-eko-blanco-y-bronce",
+    brand: "Zeus",
+    model: "Guantes de portero Zeus Eko blanco y bronce",
+    colour: "N/D",
     offers: [
       {
         store: "DeporteOutlet",
         price: 11.99,
-        shipping: 8.0,
+        shipping: 0,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47189658450&a=3013769&m=19598",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2Fed%2F33%2F7c%2FGUANTO-EKO-BIANCO-BRONZE-1_600x600.jpg&feedId=99907&k=578ea512fd89b4baf1bef7fdb7b3eb4038bd1127",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0849%2F6136%2F2250%2Ffiles%2FGUANTO-EKO-BIANCO-BRONZE-1.jpg%3Fv%3D1775818460%26width%3D600%26height%3D600&feedId=99907&k=91969554da63c46607d20e004419588ab07e517a",
         sizes: ["10", "11"],
       },
     ],
   },
   {
-    id: "zeus-zeus-eko-guantes-de-portero-negro-amarillo-neon",
+    id: "zeus-guantes-de-portero-zeus-eko-blanco-y-dorado",
     brand: "Zeus",
-    model: "Zeus Eko Guantes de portero negro amarillo neón",
-    colour: "negro",
+    model: "Guantes de portero Zeus Eko blanco y dorado",
+    colour: "N/D",
     offers: [
       {
         store: "DeporteOutlet",
         price: 11.99,
-        shipping: 8.0,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47189658441&a=3013769&m=19598",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2Fb0%2Ff5%2F31%2FGUANTO-EKO-NERO-1-neuvtkyHfjYgJb3d_600x600.jpg&feedId=99907&k=ec95251b14a985109b10f4fd37197e8cbc2574de",
-        sizes: ["4", "5", "6", "7", "8", "9", "10", "11"],
-      },
-    ],
-  },
-  {
-    id: "zeus-zeus-eko-guantes-de-portero-oro-blanco",
-    brand: "Zeus",
-    model: "Zeus Eko Guantes de portero oro blanco",
-    colour: "blanco",
-    offers: [
-      {
-        store: "DeporteOutlet",
-        price: 11.99,
-        shipping: 8.0,
+        shipping: 0,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47189658434&a=3013769&m=19598",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2F6f%2F63%2Fe6%2FGUANTO-EKO-BIANCO-1_600x600.jpg&feedId=99907&k=d6824340dd73aefa84bee58ecbec94af8aab89cd",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0849%2F6136%2F2250%2Ffiles%2FGUANTO-EKO-BIANCO-1.jpg%3Fv%3D1775818189%26width%3D600%26height%3D600&feedId=99907&k=6a927eef933779bbf3d0836e4cea0b30dc8660e7",
         sizes: ["4", "5", "6", "7", "8", "9", "11"],
       },
     ],
   },
   {
-    id: "zeus-zeus-guanto-space-guantes-de-portero-amarillo-neon",
+    id: "zeus-guantes-de-portero-zeus-eko-negro-y-amarillo-neon",
     brand: "Zeus",
-    model: "Zeus Guanto Space Guantes de portero amarillo neón",
-    colour: "amarillo",
+    model: "Guantes de portero Zeus Eko negro y amarillo neón",
+    colour: "N/D",
     offers: [
       {
         store: "DeporteOutlet",
-        price: 17.99,
-        shipping: 8.0,
+        price: 11.99,
+        shipping: 0,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47189660458&a=3013769&m=19598",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2F99%2Fbd%2F17%2F1000003345-1_600x600.jpg&feedId=99907&k=15633c159bf26e74daca921f834a535b7a960654",
+        url: "https://www.awin1.com/pclick.php?p=47189658441&a=3013769&m=19598",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0849%2F6136%2F2250%2Ffiles%2FGUANTO-EKO-NERO-1-neu.jpg%3Fv%3D1775818195%26width%3D600%26height%3D600&feedId=99907&k=c1cdddc45b71787b8e3fcb35c20700643be96260",
         sizes: ["4", "5", "6", "7", "8", "9", "10", "11"],
       },
     ],
   },
   {
-    id: "zeus-zeus-guanto-space-guantes-de-portero-naranja-neon",
+    id: "zeus-guantes-de-portero-zeus-guanto-space-negros",
     brand: "Zeus",
-    model: "Zeus Guanto Space Guantes de portero naranja neón",
-    colour: "naranja",
+    model: "Guantes de portero Zeus Guanto Space negros",
+    colour: "N/D",
     offers: [
       {
         store: "DeporteOutlet",
         price: 17.99,
-        shipping: 8.0,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47189660450&a=3013769&m=19598",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2F3f%2F5f%2F35%2F1000003343-1_600x600.jpg&feedId=99907&k=d38d594d4d45eb60914b131a9de9866c82e68507",
-        sizes: ["4", "5", "6", "7", "8", "9", "10", "11"],
-      },
-    ],
-  },
-  {
-    id: "zeus-zeus-guanto-space-guantes-de-portero-negro",
-    brand: "Zeus",
-    model: "Zeus Guanto Space Guantes de portero negro",
-    colour: "negro",
-    offers: [
-      {
-        store: "DeporteOutlet",
-        price: 17.99,
-        shipping: 8.0,
+        shipping: 0,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=47189660466&a=3013769&m=19598",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2F30%2Fbb%2F68%2F1000003344-1_600x600.jpg&feedId=99907&k=ee8efba4d3fb6235c935c18c26cb7d772d3996d5",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.shopify.com%2Fs%2Ffiles%2F1%2F0849%2F6136%2F2250%2Ffiles%2F1000003344-1.jpg%3Fv%3D1775820231%26width%3D600%26height%3D600&feedId=99907&k=1456a961e1337ea4070babe6d632520cbb83d6df",
         sizes: ["4", "5", "6", "7", "8", "9", "10", "11"],
-      },
-    ],
-  },
-  {
-    id: "zeus-zeus-z1-hombre-guantes-de-portero-azul",
-    brand: "Zeus",
-    model: "Zeus Z1 Hombre Guantes de portero - azul",
-    colour: "azul",
-    offers: [
-      {
-        store: "DeporteOutlet",
-        price: 37.99,
-        shipping: 8.0,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47189663316&a=3013769&m=19598",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2F81%2Fb3%2F06%2FGUANTO-PORTIERE-Z1-1_600x600.jpg&feedId=99907&k=b621f5bfbee22b8cecc23416d36448b7471558c6",
-        sizes: ["7", "7.5", "8", "9", "9.5", "10", "10.5", "11"],
-      },
-    ],
-  },
-  {
-    id: "zeus-zeus-zpro-hombre-guantes-de-portero-negro",
-    brand: "Zeus",
-    model: "Zeus ZPro Hombre Guantes de portero negro",
-    colour: "negro",
-    offers: [
-      {
-        store: "DeporteOutlet",
-        price: 38.99,
-        shipping: 8.0,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47189663325&a=3013769&m=19598",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2F13%2Fa1%2F23%2F80592262-1_600x600.jpg&feedId=99907&k=3cbb4e2dbf8e09f378726122849490ad8fa8be6b",
-        sizes: ["12"],
-      },
-    ],
-  },
-  {
-    id: "zeus-zeus-zpro-hombre-guantes-de-portero-royal-blue-naranja",
-    brand: "Zeus",
-    model: "Zeus ZPro Hombre Guantes de portero royal blue - naranja",
-    colour: "naranja",
-    offers: [
-      {
-        store: "DeporteOutlet",
-        price: 38.99,
-        shipping: 8.0,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47189663324&a=3013769&m=19598",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.sportspar.de%2Fmedia%2Fimage%2F53%2F30%2Faf%2FGUANTO-ZPRO-ROYAL-1_600x600.jpg&feedId=99907&k=687f12df4249663947d058fe31d9e3412e7c849f",
-        sizes: ["12"],
       },
     ],
   },

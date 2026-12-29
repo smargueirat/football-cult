@@ -10,6 +10,8 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  "intermiami-third-202526-kids": "intermiami-third-kids",
+  "brasil-away-202627": "bra-away-2026",
   // 2026-12-29: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "cruzazul-retro-201920-home": "cruzazul-retro-202122-home",

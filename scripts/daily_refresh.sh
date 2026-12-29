@@ -21,6 +21,8 @@ echo "=== $(date -u +%Y-%m-%dT%H:%M:%SZ) daily refresh start ==="
 [[ -n "${NO_DOWNLOAD:-}" ]] || python3 -u scripts/catalog-mining/download_feeds.py
 # adidas titula igual hombre, mujer y niño: cada oferta a su ficha antes de refrescar (2026-12-23).
 python3 -u scripts/catalog-mining/fix_adidas_gender.py --apply
+# Tiendas con feed en fichas que ya existen, por EAN o código (2026-12-29): antes de refresh_offers, que afina precio, envío y tallas.
+python3 -u scripts/catalog-mining/attach_feeds.py --apply
 python3 -u scripts/catalog-mining/refresh_offers.py --apply
 # Camisetas nuevas de Futbol Emotion (2026-10-09): mismo feed y misma guarda;
 # solo añade ofertas/fichas, el precio y stock de mañana los pone refresh_offers.

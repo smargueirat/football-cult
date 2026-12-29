@@ -1349,7 +1349,7 @@ def mine_adidas_latam(store, fname, currency, gloves, balls, apparel):
 #    tienda" (SHIPPING_KNOWN_FOR vacío en offerMoney.ts).
 #  - Los productos "variable" (redes y porterías con precio según medida)
 #    traen solo el precio mínimo: fuera, el precio no sería el de la ficha.
-SPORTSAFE_CATS = ('Footballs', 'Football Accessories', 'Football Goals')
+SPORTSAFE_CATS = ('Footballs', 'Football Accessories', 'Football', 'Football Goals')  # 'Football' = el nombre nuevo de Accessories (2026-12)
 SPORTSAFE_BRANDS = ('Mitre', 'Precision', 'Samba', 'Slazenger', 'Fox 40', 'Spordas')
 # Lotes (el precio no es de una unidad), bolsas, y otros deportes que el
 # feed mete en fútbol: goalball ("with Bells"), críquet ("Airball", "Kick
@@ -1673,6 +1673,62 @@ def mine_futbolfactory_gear(gloves, balls, apparel, training):
     print('Futbol Factory:', n)
 
 
+# ---------- MISMO CÓDIGO DE BARRAS (2026-12-29) ----------
+# Prendas de equipo que ForumSport archiva en "ropa deportiva" y ropa de club de PlanetFoot: por
+# categoría traerían moda y otros deportes, así que solo suman oferta a la ficha que ya tiene ese
+# mismo EAN; nunca crean una.
+def _forum_rows():
+    with open(f'{FEEDS}/FORUMSPORT.csv', newline='', encoding='utf-8', errors='replace') as f:
+        for r in csv.DictReader(f):
+            if (r.get('stock_status') or 'in_stock') == 'in_stock' and r.get('Fashion:suitable_for') != 'INFANTIL':
+                yield (r.get('parent_product_id') or r.get('merchant_product_id'), r.get('product_GTIN'), r.get('Fashion:size'), parse_price(r.get('search_price')),
+                       parse_price(r.get('delivery_cost')) or 0, r.get('aw_deep_link'), r.get('aw_image_url'))
+
+
+def _planetfoot_rows():
+    with open(f'{FEEDS}/PLANETFOOT.csv', newline='', encoding='utf-8-sig', errors='replace') as f:
+        for r in csv.DictReader(f):
+            base, _, size = (r.get('title') or '').rpartition(' - ')
+            price = parse_price((r.get('sale_price') or r.get('price') or '').replace(' EUR', ''))
+            if r.get('availability') == 'in_stock' and not re.search(r'enfant|junior|b[ée]b[ée]', r.get('title') or '', re.I):
+                known = bool(fe_size(size)) and base
+                yield (r.get('item_group_id') or (base if known else r.get('title')), r.get('gtin'), size if known else '', price,
+                       planetfoot_shipping(price or 0), r.get('aw_deep_link'), r.get('image_link'))
+
+
+def odd_price(price, p):
+    """Mismo código pero otra cosa: la camiseta vendida ya estampada, o el lote de 12 contra la unidad."""
+    others = sorted(o['price'] for o in p['offers'] if o['currency'] == 'EUR')
+    return bool(others) and not 0.3 <= price / others[len(others) // 2] <= 2.2
+
+
+def attach_by_ean(products):
+    by_ean = {e.lstrip('0'): p for p in products for e in p.get('eans', ())}
+    for store, fname, reader in (('ForumSport', 'FORUMSPORT.csv', _forum_rows), ('PlanetFoot', 'PLANETFOOT.csv', _planetfoot_rows)):
+        groups, n = {}, 0
+        for gid, ean, size, price, ship, url, img in reader() if os.path.exists(f'{FEEDS}/{fname}') else ():
+            if gid and price and url:
+                groups.setdefault(gid, []).append(((ean or '').strip().lstrip('0'), fe_size(size), price, ship, url, img))
+        for rows in groups.values():
+            hit = {id(by_ean[r[0]]): by_ean[r[0]] for r in rows if r[0] in by_ean}
+            rows = [r for r in rows if r[1]]  # sin las tallas de niño
+            p = next(iter(hit.values())) if len(hit) == 1 else None
+            if not p or not rows or any(o['store'] == store for o in p['offers']):
+                continue
+            rep = min(rows, key=lambda r: r[2])
+            if odd_price(rep[2], p):
+                continue
+            by_size = {s: (pr, u) for _, s, pr, _, u, _ in rows if s != 'TU'}
+            sizes = sorted(by_size, key=size_sort_key)
+            offer = {'store': store, 'price': rep[2], 'shipping': rep[3], 'currency': 'EUR', 'url': rep[4], 'imageUrl': rep[5], 'sizes': sizes}
+            if max(r[2] for r in rows) > rep[2]:
+                offer['priceMax'] = max(r[2] for r in rows)
+                offer['sizePrices'] = [{'size': s, 'price': by_size[s][0], 'url': by_size[s][1]} for s in sizes]
+            p['offers'].append(offer)
+            n += 1
+        print(f'{store}: ofertas sumadas por EAN', n)
+
+
 # Marcas cuyo código de fabricante identifica el color, no solo el modelo.
 CODE_BRANDS = {'adidas', 'nike', 'puma', 'jordan', 'new balance', 'mizuno', 'under armour', 'joma', 'macron', 'reusch', 'uhlsport',
                'luanvi', 'hummel', 'munich', 'kappa'}
@@ -1694,7 +1750,7 @@ def merge_by_code(products):
         out, n = [], 0
         for p in products:
             hit = by.get(code(p), ()) if [o['store'] for o in p['offers']] == [store] else ()
-            if len(hit) == 1 and not sells(hit[0]):
+            if len(hit) == 1 and not sells(hit[0]) and not odd_price(p['offers'][0]['price'], hit[0]):
                 hit[0]['offers'] = hit[0]['offers'] + p['offers']
                 hit[0]['eans'] = sorted(set(hit[0]['eans']) | set(p['eans']))
                 n += 1
@@ -1799,6 +1855,7 @@ if __name__ == '__main__':
     balls_merged = merge_by_code(merge_by_ean(merge_mirror_locales(merge_by_model(balls_results))))
     apparel_merged = merge_by_code(merge_by_ean(merge_mirror_locales(merge_by_model(apparel_results))))
     training_merged = merge_by_code(merge_by_ean(merge_mirror_locales(merge_by_model(training_results))))
+    attach_by_ean(gloves_merged + balls_merged + apparel_merged + training_merged)
     for _lbl, _m in (('guantes', gloves_merged), ('pelotas', balls_merged), ('ropa', apparel_merged), ('entrenamiento', training_merged)):
         print(f'{_lbl}: {disambiguate_models(_m)} nombres repetidos con código de fabricante')
     print('TOTAL guantes:', len(gloves_results), '->', len(gloves_merged), 'productos tras fundir por tienda')

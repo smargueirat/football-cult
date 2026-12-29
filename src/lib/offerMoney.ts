@@ -197,6 +197,9 @@ export const SHIPPING_KNOWN_FOR: Record<string, readonly string[] | "all"> = {
   "Boca Shop": [],
   // Open Sports: gratis desde $149.999, por debajo no lo publica (2026-12-28).
   "Open Sports": [],
+  // Sporting y Sportotal: gratis desde $159.999, por debajo no lo publican (2026-12-29).
+  Sporting: [],
+  Sportotal: [],
   // Dexter y Stock Center: a sucursal $10.999, gratis desde $159.999 (attach_nocommission.py).
   Dexter: ["AR"],
   "Stock Center": ["AR"],
@@ -213,7 +216,8 @@ const FOOTSTORE_GROUP_RATES: Record<string, number> = {
   ES: 10.49, FR: 7.99, GR: 21.99, HU: 11.84, IE: 14.49, IS: 25.99, IT: 10.49, NL: 9.99,
   PL: 12.38, PT: 9.49, GB: 21.53, CZ: 10.69, RO: 25.99, SE: 20.1, CH: 18.48, TR: 25.99,
 };
-export const SHIPPING_RATES: Record<string, Record<string, number>> = {
+/** Tarifa, o [tarifa, gratis desde este precio]. */
+export const SHIPPING_RATES: Record<string, Record<string, number | [number, number]>> = {
   FootStoreES: FOOTSTORE_GROUP_RATES,
   FootStoreFR: FOOTSTORE_GROUP_RATES,
   SportIsGoodES: FOOTSTORE_GROUP_RATES,
@@ -226,6 +230,8 @@ export const SHIPPING_RATES: Record<string, Record<string, number>> = {
   },
   // subsidesports.de/de/versand: Suecia y Finlandia pagan la tarifa de fuera de la UE.
   "Subside Sports": { SE: 18, FI: 18 },
+  // Ayuda de futbolfactory.es (2026-12-29). A otros países cuesta de 31 a 65 EUR: no se ofrece.
+  "Futbol Factory": { PT: [5.95, 100], FR: [14.99, 150] },
 };
 
 function measuredInFeed(store: string, country: string): boolean {
@@ -235,9 +241,10 @@ function measuredInFeed(store: string, country: string): boolean {
 
 /** La oferta con el envío real a `country` cuando la tienda publica su tarifa
  *  para ese país (SHIPPING_RATES); si no, tal cual. Idempotente. */
-export function localizeShipping<T extends { store: string; shipping: number; currency: string }>(offer: T, country: string): T {
+export function localizeShipping<T extends { store: string; price?: number; shipping: number; currency: string }>(offer: T, country: string): T {
   if (offer.currency !== "EUR" || measuredInFeed(offer.store, country)) return offer;
-  const rate = SHIPPING_RATES[offer.store]?.[country];
+  const entry = SHIPPING_RATES[offer.store]?.[country];
+  const rate = Array.isArray(entry) ? ((offer.price ?? 0) >= entry[1] ? 0 : entry[0]) : entry;
   return rate === undefined || rate === offer.shipping ? offer : { ...offer, shipping: rate };
 }
 
