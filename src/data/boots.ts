@@ -45853,6 +45853,15 @@ const minedBootProductsChunk5: BootProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/k/k/kk1342.webp",
         sizes: ["25", "25.5", "26", "26.5"],
       },
+      {
+        store: "ForumSport",
+        price: 34.95,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46249384447&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135189-00-P-X-20260814125636.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDE0NHxpbWFnZS9qcGVnfGFHRTFMMmc1TWk4eE16azFOREk0TnpBME1qVTVNQzl0WldScFlYTmZNVEF3TVRFek5URTRPVjh3TUY5UVgxZ3RNakF5TmpBNE1UUXhNalUyTXpZdWFuQm58NWExNTg0NzVmMDU0M2UyMzc5ZmEyMTkyMzA2ZWFiNTVlZjdhOTk0N2Q0OTEwNTU0ZThjOWY3NjZiOTQwZjIyYw&feedId=58083&k=04330894dc0f52acdedf4bdd226e5d0078377c84",
+        sizes: ["25.5", "26", "26.5", "27", "31.5"],
+      },
     ],
   },
   {
@@ -45942,15 +45951,6 @@ const minedBootProductsChunk5: BootProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fkk1342-chaussures-de-football-mini-enfant-adidas-f50-hyperfast-club-hook-and-loop-fg-mg-cblack-cblack-lurabl",
         imageUrl: "https://cdn.blazimg.com/1800/product/k/k/kk1342.webp",
         sizes: ["27", "30.5", "31.5"],
-      },
-      {
-        store: "ForumSport",
-        price: 34.95,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249384447&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001135189-00-P-X-20260814125636.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDE0NHxpbWFnZS9qcGVnfGFHRTFMMmc1TWk4eE16azFOREk0TnpBME1qVTVNQzl0WldScFlYTmZNVEF3TVRFek5URTRPVjh3TUY5UVgxZ3RNakF5TmpBNE1UUXhNalUyTXpZdWFuQm58NWExNTg0NzVmMDU0M2UyMzc5ZmEyMTkyMzA2ZWFiNTVlZjdhOTk0N2Q0OTEwNTU0ZThjOWY3NjZiOTQwZjIyYw&feedId=58083&k=04330894dc0f52acdedf4bdd226e5d0078377c84",
-        sizes: ["25.5", "26", "26.5", "27", "31.5"],
       },
     ],
   },
@@ -47804,24 +47804,6 @@ const minedBootProductsChunk6: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fu%2Fhummel-234857-3638-pink-a-boo-7.webp&feedId=89032&k=f21b16246d5a1c5becff7c1446a28a15fd1fa113",
         sizes: ["24", "25", "26"],
       },
-      {
-        store: "FootStoreFR",
-        price: 33.4,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-pink-a-boo",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-3638-pink-a-boo-7.webp",
-        sizes: ["24", "25", "26"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 33.77,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-pink-a-boo",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-3638-pink-a-boo-7.webp",
-        sizes: ["24", "25", "26"],
-      },
     ],
   },
   {
@@ -47888,24 +47870,6 @@ const minedBootProductsChunk6: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fu%2Fhummel-234857-2001-black-4.webp&feedId=89032&k=a2d3fda072d7ba949d7445985aec973248afba63",
         sizes: ["24", "25", "26"],
       },
-      {
-        store: "FootStoreFR",
-        price: 33.4,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-bebe-hummel-top-star-2-0-vc-fg-black",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-4.webp",
-        sizes: ["24", "25", "26"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 33.77,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-bebe-hummel-top-star-2-0-vc-fg-black",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-4.webp",
-        sizes: ["24", "25", "26"],
-      },
     ],
   },
   {
@@ -47922,6 +47886,24 @@ const minedBootProductsChunk6: BootProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44301920679&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fu%2Fhummel-216568-6429-june-bug-pink-flambe-69c3b9df71195-1.webp&feedId=89032&k=725f45966ee41ca6b676b6da4ed1ba8ad0d18963",
+        sizes: ["26"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 22.48,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-bebe-hummel-top-star-fg-june-bug-pink-flambe",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-216568-6429-june-bug-pink-flambe-69c3b9df71195-1.webp",
+        sizes: ["26"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 23.69,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-bebe-hummel-top-star-fg-june-bug-pink-flambe",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-216568-6429-june-bug-pink-flambe-69c3b9df71195-1.webp",
         sizes: ["26"],
       },
     ],
@@ -61634,15 +61616,6 @@ const minedBootProductsChunk8: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fq8317-600-phsrh000.webp&feedId=89032&k=3bf607928507d74999b1efec7bbc951722e10fe7",
         sizes: ["44", "46"],
       },
-      {
-        store: "FootStoreFR",
-        price: 49.49,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffq8317-600-chaussures-de-football-nike-mercurial-superfly-10-club-tf-magic-flamingo-black-total-crimson",
-        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_fq8317-600-phsrh000.webp",
-        sizes: ["44", "46"],
-      },
     ],
   },
   {
@@ -61699,6 +61672,15 @@ const minedBootProductsChunk8: BootProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=46097860029&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fq8317-600-phsrh000.webp&feedId=89032&k=3bf607928507d74999b1efec7bbc951722e10fe7",
         sizes: ["36.5"],
+      },
+      {
+        store: "FootStoreFR",
+        price: 49.49,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffq8317-600-chaussures-de-football-nike-mercurial-superfly-10-club-tf-magic-flamingo-black-total-crimson",
+        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_fq8317-600-phsrh000.webp",
+        sizes: ["44", "46"],
       },
     ],
   },
@@ -99427,6 +99409,126 @@ const minedBootProductsChunk13: BootProduct[] = [
     ],
   },
   {
+    id: "footstorees-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-f-g-ninos-234857-2250",
+    brand: "Hummel",
+    model: "Hummel Top Star 2.0 VC F.G",
+    groundType: "",
+    ageGroup: "kids",
+    offers: [
+      {
+        store: "FootStoreFR",
+        price: 30.6,
+        priceMax: 35.11,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2250-black-silver-1.webp",
+        sizes: ["27", "29", "30", "31", "32", "33", "34", "35", "37", "38"],
+        sizePrices: [
+          { size: "27", price: 35.11, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "29", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "30", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "31", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "32", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "33", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "34", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "35", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "37", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "38", price: 30.6, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+        ],
+      },
+    ],
+  },
+  {
+    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-f-g-ninos-234857-3638",
+    brand: "Hummel",
+    model: "Hummel Top Star 2.0 VC F.G",
+    groundType: "",
+    ageGroup: "kids",
+    offers: [
+      {
+        store: "FootStoreFR",
+        price: 30.18,
+        priceMax: 33.4,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-3638-pink-a-boo-7.webp",
+        sizes: ["28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
+        sizePrices: [
+          { size: "28", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "29", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "30", price: 30.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "31", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "32", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "33", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "34", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "35", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "36", price: 30.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "37", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "38", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+        ],
+      },
+    ],
+  },
+  {
+    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-fg-fg-ninos-2",
+    brand: "Hummel",
+    model: "Hummel Top Star 2.0 VC FG",
+    groundType: "FG",
+    ageGroup: "kids",
+    offers: [
+      {
+        store: "FootStoreFR",
+        price: 23.28,
+        priceMax: 33.4,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-5.webp",
+        sizes: ["27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
+        sizePrices: [
+          { size: "27", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "28", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "29", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "30", price: 23.28, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "31", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "32", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "33", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "34", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "35", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "36", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "37", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "38", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+        ],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 23.55,
+        priceMax: 33.77,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-5.webp",
+        sizes: ["27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
+        sizePrices: [
+          { size: "27", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "28", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "29", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "30", price: 23.55, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "31", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "32", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "33", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "34", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "35", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "36", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "37", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+          { size: "38", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
+        ],
+      },
+    ],
+  },
+  {
     id: "footstorefr-hummel-hummel-top-star-fg-fg-ninos-216568-0480",
     brand: "Hummel",
     model: "Hummel Top Star FG",
@@ -99441,36 +99543,6 @@ const minedBootProductsChunk13: BootProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-0480-chaussures-de-football-enfant-hummel-top-star-fg-black-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel_216568-2042_black-black_5.webp",
         sizes: ["28", "29", "30", "33"],
-      },
-    ],
-  },
-  {
-    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-fg-fg-ninos-216568-6429",
-    brand: "Hummel",
-    model: "Hummel Top Star FG",
-    groundType: "FG",
-    ageGroup: "kids",
-    offers: [
-      {
-        store: "FootStoreFR",
-        price: 17.62,
-        priceMax: 22.48,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-216568-6429-june-bug-pink-flambe-69c3b9df71195-1.webp",
-        sizes: ["28", "30", "31", "32", "33", "34", "35", "36", "37"],
-        sizePrices: [
-          { size: "28", price: 20.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "30", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "31", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "32", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "33", price: 20.54, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "34", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "35", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "36", price: 20.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "37", price: 17.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-        ],
       },
     ],
   },
@@ -101244,6 +101316,9 @@ const minedBootProductsChunk13: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk14: BootProduct[] = [
   {
     id: "footstorefr-nike-nike-phantom-luna-2-academy-mg-mg-ninos",
     brand: "Nike",
@@ -101279,9 +101354,6 @@ const minedBootProductsChunk13: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk14: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-nike-phantom-luna-2-pro-fg-fg-fj2575-400",
     brand: "Nike",
@@ -104759,6 +104831,9 @@ const minedBootProductsChunk14: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk15: BootProduct[] = [
   {
     id: "forumsport-munich-munich-g-3-vco-profit-14-ic-ninos",
     brand: "Munich",
@@ -104795,9 +104870,6 @@ const minedBootProductsChunk14: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk15: BootProduct[] = [
   {
     id: "forumsport-munich-munich-g3-3-ic",
     brand: "Munich",
@@ -108029,6 +108101,9 @@ const minedBootProductsChunk15: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk16: BootProduct[] = [
   {
     id: "forumsport-puma-puma-future-8-match-fg-ag-fg-ag-ninos-3",
     brand: "Puma",
@@ -108065,9 +108140,6 @@ const minedBootProductsChunk15: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk16: BootProduct[] = [
   {
     id: "forumsport-puma-puma-future-8-match-ll-fg-fg-ninos",
     brand: "Puma",
@@ -111373,6 +111445,9 @@ const minedBootProductsChunk16: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk17: BootProduct[] = [
   {
     id: "forumsport-puma-puma-ultra-6-pro-fg-ag-fg-ag-ninos",
     brand: "Puma",
@@ -111426,9 +111501,6 @@ const minedBootProductsChunk16: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk17: BootProduct[] = [
   {
     id: "forumsport-puma-puma-ultra-6-pro-fg-ag-fg-ag-ninos-2",
     brand: "Puma",
@@ -114595,6 +114667,9 @@ const minedBootProductsChunk17: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk18: BootProduct[] = [
   {
     id: "futbolemotion-adidas-adidas-f50-league-mg-mg",
     brand: "adidas",
@@ -114629,9 +114704,6 @@ const minedBootProductsChunk17: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk18: BootProduct[] = [
   {
     id: "futbolemotion-adidas-adidas-f50-league-turf",
     brand: "adidas",
@@ -117722,6 +117794,9 @@ const minedBootProductsChunk18: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk19: BootProduct[] = [
   {
     id: "futbolemotion-mizuno-mizuno-morelia-neo-v-beta-elite-mix-3",
     brand: "Mizuno",
@@ -117756,9 +117831,6 @@ const minedBootProductsChunk18: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk19: BootProduct[] = [
   {
     id: "futbolemotion-mizuno-mizuno-morelia-neo-v-beta-made-in-japan-fg-fg-2",
     brand: "Mizuno",
@@ -120857,6 +120929,9 @@ const minedBootProductsChunk19: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk20: BootProduct[] = [
   {
     id: "futbolemotion-nike-nike-air-zoom-mercurial-vapor-17-academy-fg-mg-nino-fg-ninos-4",
     brand: "Nike",
@@ -120893,9 +120968,6 @@ const minedBootProductsChunk19: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk20: BootProduct[] = [
   {
     id: "futbolemotion-nike-nike-air-zoom-mercurial-vapor-17-academy-fg-mg-vini-jr-fg-ninos",
     brand: "Nike",
@@ -123992,6 +124064,9 @@ const minedBootProductsChunk20: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk21: BootProduct[] = [
   {
     id: "futbolemotion-nike-nike-tiempo-react-gato-ic-5",
     brand: "Nike",
@@ -124026,9 +124101,6 @@ const minedBootProductsChunk20: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk21: BootProduct[] = [
   {
     id: "futbolemotion-nike-nike-tiempo-street-gato-ic",
     brand: "Nike",
@@ -127128,6 +127200,9 @@ const minedBootProductsChunk21: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk22: BootProduct[] = [
   {
     id: "gigasportde-adidas-predator-pro-ft-fg-nocken-weiss-fg",
     brand: "Adidas",
@@ -127162,9 +127237,6 @@ const minedBootProductsChunk21: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk22: BootProduct[] = [
   {
     id: "gigasportde-nike-mercurial-vapor-16-academy-turf-pink-tf",
     brand: "Nike",
@@ -137021,6 +137093,9 @@ const minedBootProductsChunk22: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk23: BootProduct[] = [
   {
     id: "sportisgoodes-adidas-botas-de-futbol-adidas-f50-hyperfast-elite-sg-sg",
     brand: "Adidas",
@@ -137204,9 +137279,6 @@ const minedBootProductsChunk22: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk23: BootProduct[] = [
   {
     id: "adidases-adidas-bota-de-futbol-f50-hyperfast-league-cesped-artificial-ag-kk1360",
     brand: "Adidas",
@@ -148778,6 +148850,9 @@ const minedBootProductsChunk23: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk24: BootProduct[] = [
   {
     id: "sportisgoodes-adidas-botas-de-futbol-adidas-predator-elite-ll-fg-fg-js0408",
     brand: "Adidas",
@@ -148929,9 +149004,6 @@ const minedBootProductsChunk23: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk24: BootProduct[] = [
   {
     id: "sportisgoodes-adidas-botas-de-futbol-adidas-predator-elite-ll-fg-fg-js0407",
     brand: "Adidas",
@@ -149871,15 +149943,6 @@ const minedBootProductsChunk24: BootProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjr7902-chaussures-de-football-adidas-predator-league-ag-lucred-cblack-ftwwht",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jr7902_1_footwear_photography_side_lateral_center_view_white.webp",
         sizes: ["44 2/3", "45 1/3", "46"],
-      },
-      {
-        store: "ForumSport",
-        price: 63.9,
-        shipping: 3.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=43674597644&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001075147-00-P-X-20260108152000.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDkwOHxpbWFnZS9qcGVnfGFHRXlMMmd4TWk4eE16UTNPVGMwTlRVMU1qUXhOQzl0WldScFlYTmZNVEF3TVRBM05URTBOMTh3TUY5UVgxZ3RNakF5TmpBeE1EZ3hOVEl3TURBdWFuQm58MmI3Y2Y3NDIyNDBjMDY1OGEwYmI3YjhjYzQ4MzFhZDNmZDY3ZGVmYWIyZmFjZDU1NmZmNjJlY2JhMDgyNjVlNg&feedId=58083&k=24c0e5bcef2860d2a208174239891a2f2e157851",
-        sizes: ["42 2/3", "43 1/3", "44", "46"],
       },
     ],
   },
@@ -160423,6 +160486,9 @@ const minedBootProductsChunk24: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk25: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-para-ninos-adidas-copa-pure-2-league-fg-fg-ninos-ie7495",
     brand: "Adidas",
@@ -160525,9 +160591,6 @@ const minedBootProductsChunk24: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk25: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-para-ninos-adidas-copa-pure-4-ninos",
     brand: "Adidas",
@@ -170364,6 +170427,9 @@ const minedBootProductsChunk25: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk26: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-sin-cordones-para-ninos-adidas-f50-elite-fg-fg-ninos-jh7710",
     brand: "Adidas",
@@ -170476,9 +170542,6 @@ const minedBootProductsChunk25: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk26: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-sin-cordones-para-ninos-adidas-f50-elite-mg-mg-ninos",
     brand: "Adidas",
@@ -172515,36 +172578,6 @@ const minedBootProductsChunk26: BootProduct[] = [
           { size: "26", price: 34.93, url: "https://www.awin1.com/pclick.php?p=45526323860&a=3013769&m=65912" },
         ],
       },
-      {
-        store: "FootStoreFR",
-        price: 31.74,
-        priceMax: 35.11,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2250-black-silver-1.webp",
-        sizes: ["24", "25", "26"],
-        sizePrices: [
-          { size: "24", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "25", price: 31.74, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "26", price: 35.11, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver" },
-        ],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 32.08,
-        priceMax: 35.49,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2250-black-silver-1.webp",
-        sizes: ["24", "25", "26"],
-        sizePrices: [
-          { size: "24", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "25", price: 32.08, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "26", price: 35.49, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver" },
-        ],
-      },
     ],
   },
   {
@@ -172923,7 +172956,7 @@ const minedBootProductsChunk26: BootProduct[] = [
     ],
   },
   {
-    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-f-g-ninos-234857-3638",
+    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-f-g-ninos-4",
     brand: "Hummel",
     model: "Botas de fútbol para niños Hummel Top Star 2.0 VC F.G",
     groundType: "",
@@ -172963,49 +172996,21 @@ const minedBootProductsChunk26: BootProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 30.18,
-        priceMax: 33.4,
+        price: 33.4,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-pink-a-boo",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-3638-pink-a-boo-7.webp",
-        sizes: ["28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
-        sizePrices: [
-          { size: "28", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "29", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "30", price: 30.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "31", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "32", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "33", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "34", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "35", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "36", price: 30.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "37", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "38", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-        ],
+        sizes: ["24", "25", "26"],
       },
       {
         store: "SportIsGoodFR",
-        price: 30.52,
-        priceMax: 33.77,
+        price: 33.77,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-pink-a-boo",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-3638-pink-a-boo-7.webp",
-        sizes: ["28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
-        sizePrices: [
-          { size: "28", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "29", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "30", price: 30.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "31", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "32", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "33", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "34", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "35", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "36", price: 30.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "37", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "38", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-        ],
+        sizes: ["24", "25", "26"],
       },
     ],
   },
@@ -173175,7 +173180,7 @@ const minedBootProductsChunk26: BootProduct[] = [
     ],
   },
   {
-    id: "footstorees-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-f-g-ninos-234857-2250",
+    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-f-g-ninos-234857-2250",
     brand: "Hummel",
     model: "Botas de fútbol para niños Hummel Top Star 2.0 VC F.G",
     groundType: "",
@@ -173214,52 +173219,38 @@ const minedBootProductsChunk26: BootProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 30.6,
+        price: 31.74,
         priceMax: 35.11,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2250-black-silver-1.webp",
-        sizes: ["27", "29", "30", "31", "32", "33", "34", "35", "37", "38"],
+        sizes: ["24", "25", "26"],
         sizePrices: [
-          { size: "27", price: 35.11, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "29", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "30", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "31", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "32", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "33", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "34", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "35", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "37", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "38", price: 30.6, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "24", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "25", price: 31.74, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "26", price: 35.11, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver" },
         ],
       },
       {
         store: "SportIsGoodFR",
-        price: 30.95,
+        price: 32.08,
         priceMax: 35.49,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2250-black-silver-1.webp",
-        sizes: ["27", "29", "30", "31", "32", "33", "34", "35", "37", "38"],
+        sizes: ["24", "25", "26"],
         sizePrices: [
-          { size: "27", price: 35.49, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "29", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "30", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "31", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "32", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "33", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "34", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "35", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "37", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
-          { size: "38", price: 30.95, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "24", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "25", price: 32.08, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "26", price: 35.49, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-black-silver" },
         ],
       },
     ],
   },
   {
-    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-fg-fg-ninos-2",
+    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-fg-fg-ninos",
     brand: "Hummel",
     model: "Botas de fútbol para niños Hummel Top Star 2.0 VC FG",
     groundType: "FG",
@@ -173300,51 +173291,21 @@ const minedBootProductsChunk26: BootProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 23.28,
-        priceMax: 33.4,
+        price: 33.4,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-5.webp",
-        sizes: ["27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
-        sizePrices: [
-          { size: "27", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "28", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "29", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "30", price: 23.28, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "31", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "32", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "33", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "34", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "35", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "36", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "37", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "38", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-        ],
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-2001-chaussures-de-football-bebe-hummel-top-star-2-0-vc-fg-black",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-4.webp",
+        sizes: ["24", "25", "26"],
       },
       {
         store: "SportIsGoodFR",
-        price: 23.55,
-        priceMax: 33.77,
+        price: 33.77,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-5.webp",
-        sizes: ["27", "28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
-        sizePrices: [
-          { size: "27", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "28", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "29", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "30", price: 23.55, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "31", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "32", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "33", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "34", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "35", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "36", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "37", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-          { size: "38", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-enfant-hummel-top-star-2-0-vc-fg-black" },
-        ],
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2001-chaussures-de-football-bebe-hummel-top-star-2-0-vc-fg-black",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2001-black-4.webp",
+        sizes: ["24", "25", "26"],
       },
     ],
   },
@@ -173463,21 +173424,45 @@ const minedBootProductsChunk26: BootProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 22.48,
+        price: 17.62,
+        priceMax: 22.48,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-bebe-hummel-top-star-fg-june-bug-pink-flambe",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-216568-6429-june-bug-pink-flambe-69c3b9df71195-1.webp",
-        sizes: ["26"],
+        sizes: ["28", "30", "31", "32", "33", "34", "35", "36", "37"],
+        sizePrices: [
+          { size: "28", price: 20.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "30", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "31", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "32", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "33", price: 20.54, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "34", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "35", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "36", price: 20.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "37", price: 17.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+        ],
       },
       {
         store: "SportIsGoodFR",
-        price: 23.69,
+        price: 17.89,
+        priceMax: 23.69,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-bebe-hummel-top-star-fg-june-bug-pink-flambe",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-216568-6429-june-bug-pink-flambe-69c3b9df71195-1.webp",
-        sizes: ["26"],
+        sizes: ["28", "30", "31", "32", "33", "34", "35", "36", "37"],
+        sizePrices: [
+          { size: "28", price: 20.59, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "30", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "31", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "32", price: 23.69, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "33", price: 20.89, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "34", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "35", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "36", price: 20.59, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "37", price: 17.89, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+        ],
       },
     ],
   },
@@ -181306,6 +181291,9 @@ const minedBootProductsChunk26: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk27: BootProduct[] = [
   {
     id: "footstorees-mizuno-botas-de-futbol-mizuno-morelia-neo-fg-ag",
     brand: "Mizuno",
@@ -181418,9 +181406,6 @@ const minedBootProductsChunk26: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk27: BootProduct[] = [
   {
     id: "sportisgoodes-mizuno-botas-de-futbol-mizuno-morelia-neo-iv-b-elit-mix-p1gc264250",
     brand: "Mizuno",
@@ -192221,6 +192206,9 @@ const minedBootProductsChunk27: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk28: BootProduct[] = [
   {
     id: "sportisgoodes-puma-botas-de-futbol-puma-king-pro-fg-ag-fg-ag-108308-02",
     brand: "Puma",
@@ -192375,9 +192363,6 @@ const minedBootProductsChunk27: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk28: BootProduct[] = [
   {
     id: "footstorees-puma-botas-de-futbol-puma-king-ultimate",
     brand: "Puma",
@@ -202432,6 +202417,69 @@ const minedBootProductsChunk28: BootProduct[] = [
     ],
   },
   {
+    id: "sportisgoodfr-hummel-hummel-top-star-2-0-vc-f-g-ninos-234857-2250",
+    brand: "Hummel",
+    model: "Hummel Top Star 2.0 VC F.G",
+    groundType: "",
+    ageGroup: "kids",
+    offers: [
+      {
+        store: "SportIsGoodFR",
+        price: 30.95,
+        priceMax: 35.49,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-2250-black-silver-1.webp",
+        sizes: ["27", "29", "30", "31", "32", "33", "34", "35", "37", "38"],
+        sizePrices: [
+          { size: "27", price: 35.49, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "29", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "30", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "31", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "32", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "33", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "34", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "35", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "37", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+          { size: "38", price: 30.95, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-2250-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-black-silver" },
+        ],
+      },
+    ],
+  },
+  {
+    id: "sportisgoodfr-hummel-hummel-top-star-2-0-vc-f-g-ninos-234857-3638",
+    brand: "Hummel",
+    model: "Hummel Top Star 2.0 VC F.G",
+    groundType: "",
+    ageGroup: "kids",
+    offers: [
+      {
+        store: "SportIsGoodFR",
+        price: 30.52,
+        priceMax: 33.77,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-3638-pink-a-boo-7.webp",
+        sizes: ["28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
+        sizePrices: [
+          { size: "28", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "29", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "30", price: 30.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "31", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "32", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "33", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "34", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "35", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "36", price: 30.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "37", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "38", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+        ],
+      },
+    ],
+  },
+  {
     id: "sportisgoodfr-hummel-hummel-top-star-fg-fg-ninos-216568-0480",
     brand: "Hummel",
     model: "Hummel Top Star FG",
@@ -202446,36 +202494,6 @@ const minedBootProductsChunk28: BootProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-0480-chaussures-de-football-enfant-hummel-top-star-fg-black-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel_216568-2042_black-black_5.webp",
         sizes: ["28", "29", "30", "33"],
-      },
-    ],
-  },
-  {
-    id: "sportisgoodfr-hummel-hummel-top-star-fg-fg-ninos",
-    brand: "Hummel",
-    model: "Hummel Top Star FG",
-    groundType: "FG",
-    ageGroup: "kids",
-    offers: [
-      {
-        store: "SportIsGoodFR",
-        price: 17.89,
-        priceMax: 23.69,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-216568-6429-june-bug-pink-flambe-69c3b9df71195-1.webp",
-        sizes: ["28", "30", "31", "32", "33", "34", "35", "36", "37"],
-        sizePrices: [
-          { size: "28", price: 20.59, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "30", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "31", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "32", price: 23.69, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "33", price: 20.89, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "34", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "35", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "36", price: 20.59, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "37", price: 17.89, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-        ],
       },
     ],
   },
@@ -202678,6 +202696,9 @@ const minedBootProductsChunk28: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk29: BootProduct[] = [
   {
     id: "umbro-uk-umbro-speciali-eternal-team-firm-ground-black-white-tw-royal-fg",
     brand: "Umbro",
@@ -202729,9 +202750,6 @@ const minedBootProductsChunk28: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk29: BootProduct[] = [
   {
     id: "umbro-uk-umbro-speciali-eternal-team-soft-ground-black-white-tw-royal-sg",
     brand: "Umbro",
