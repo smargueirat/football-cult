@@ -13,7 +13,7 @@ Forum Sport, Decathlon Irlanda y Pro Soccer chequeados y descartados por
 volumen real bajo o nulo -- no vale la pena el mantenimiento de una
 función dedicada por tan poco.
 """
-import atexit, csv, html, re, json, os, shutil, tempfile
+import atexit, csv, glob, html, re, json, os, shutil, tempfile, time
 import unicodedata
 import urllib.parse
 
@@ -81,6 +81,9 @@ _slim_dir = None
 def _slim(fname):
     global _slim_dir
     if _slim_dir is None:
+        for old in glob.glob(os.path.join(os.path.realpath(FEEDS), 'gear_slim_*')):  # de una corrida matada
+            if time.time() - os.path.getmtime(old) > 7200:
+                shutil.rmtree(old, ignore_errors=True)
         _slim_dir = tempfile.mkdtemp(prefix='gear_slim_', dir=os.path.realpath(FEEDS))
         atexit.register(shutil.rmtree, _slim_dir, ignore_errors=True)
     out = os.path.join(_slim_dir, fname)
