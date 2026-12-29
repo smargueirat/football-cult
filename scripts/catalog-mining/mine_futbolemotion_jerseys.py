@@ -39,7 +39,7 @@ from extract import (EXCLUDE_RE, KIDS_EXCLUDE_RE, KIDS_SIGNAL_RE, WOMEN_EXCLUDE_
                      club_listing_for_national, match_team, team_re_all, type_re_all)
 from pick import score
 from refresh import split_blocks
-from refresh_offers import FEED_DIR, PRODUCTS_TS, ROWS_STATE, js_ok, load_json, read_feed, size_of, sort_sizes, tt_key
+from refresh_offers import FEED_DIR, FREE_FROM, PRODUCTS_TS, ROWS_STATE, js_ok, load_json, read_feed, size_of, sort_sizes, tt_key
 from split_picks import explicit_season, season_end_year, seasons_equivalent
 
 STORE = "Futbol Emotion"
@@ -210,7 +210,7 @@ def classify(rows, teams, types, known_teams):
 def offer_line(o):
     esc = lambda s: s.replace("\\", "\\\\").replace('"', '\\"')
     sizes = ", ".join(f'"{s}"' for s in o["sizes"])
-    return (f'      {{ store: "{STORE}", price: {o["price"]}, shipping: 0.0, currency: "EUR", url: "{esc(o["url"])}", '
+    return (f'      {{ store: "{STORE}", price: {o["price"]}, shipping: {0.0 if o["price"] >= FREE_FROM[STORE][0] else FREE_FROM[STORE][1]}, currency: "EUR", url: "{esc(o["url"])}", '
             f'title: "{esc(o["title"])}", inStock: true, sizes: [{sizes}], imageUrl: "{esc(o["image"])}" }},\n')
 
 

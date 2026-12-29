@@ -13,7 +13,7 @@ Forum Sport, Decathlon Irlanda y Pro Soccer chequeados y descartados por
 volumen real bajo o nulo -- no vale la pena el mantenimiento de una
 función dedicada por tan poco.
 """
-import csv, re, json, os
+import atexit, csv, html, re, json, os, shutil, tempfile
 import unicodedata
 import urllib.parse
 
@@ -22,7 +22,7 @@ REPO_ROOT = os.path.abspath(os.path.join(SCRIPT_DIR, "..", ".."))
 sys_path_boots = os.path.join(SCRIPT_DIR, "..", "boots-mining")
 import sys
 sys.path.insert(0, os.path.abspath(sys_path_boots))
-from mine_boots import parse_price, dot_size, size_sort_key, norm_title, EXCLUDE_KEYWORDS  # noqa: E402
+from mine_boots import futbolemotion_shipping, parse_price, dot_size, size_sort_key, norm_title, EXCLUDE_KEYWORDS  # noqa: E402
 sys.path.append(os.path.join(SCRIPT_DIR, "..", "catalog-mining"))
 from extract import match_team, team_re_all  # noqa: E402
 
@@ -69,6 +69,35 @@ def clean_size(v):
     v = re.sub(r'^taille\s+', '', v, flags=re.I)
     return dot_size(v)
 
+# Los feeds de Foot-Store/Sport is Good se recorren una vez por categoría (~30) y el de SIG FR pesa
+# 3 GB: 13 min solo de releerlo. Se lee una vez y se guarda la copia con las filas de los
+# departamentos que usamos y las columnas que se leen abajo (2026-12-29).
+_SLIM_COLS = {'merchant_category', 'parent_product_id', 'merchant_product_id', 'product_name', 'search_price', 'custom_1',
+              'brand_name', 'colour', 'delivery_cost', 'aw_deep_link', 'aw_image_url', 'ean', 'mpn', 'product_type', 'title',
+              'sale_price', 'price', 'size', 'item_group_id', 'brand', 'color', 'shipping', 'image_link', 'gtin'}
+_slim_dir = None
+
+
+def _slim(fname):
+    global _slim_dir
+    if _slim_dir is None:
+        _slim_dir = tempfile.mkdtemp(prefix='gear_slim_', dir=os.path.realpath(FEEDS))
+        atexit.register(shutil.rmtree, _slim_dir, ignore_errors=True)
+    out = os.path.join(_slim_dir, fname)
+    if not os.path.exists(out):
+        with open(f"{FEEDS}/{fname}", newline='', encoding='utf-8', errors='replace') as f, open(out, 'w', newline='', encoding='utf-8') as g:
+            rd = csv.reader(f)
+            head = next(rd)
+            keep = [i for i, c in enumerate(head) if c in _SLIM_COLS]
+            cat = next(i for i, c in enumerate(head) if c in ('merchant_category', 'product_type'))
+            w = csv.writer(g)
+            w.writerow([head[i] for i in keep])
+            for r in rd:
+                if len(r) > cat and r[cat].split('>')[0].strip() in TRAINING_DEPARTMENTS:
+                    w.writerow([r[i] if i < len(r) else '' for i in keep])
+    return out
+
+
 # ---------- ESQUEMA "BLAZ AWIN" (Foot-Store ES, Sport is Good ES) ----------
 # Mismo backend/esquema ya usado por mine_blaz_awin() en mine_boots.py:
 # merchant_category confiable ("Football > Ballon de football > Adulte >
@@ -80,7 +109,7 @@ def mine_blaz_category(fname, store_label, category_kw, out_list, exclude_extra=
         return
     groups = {}
     cat_by_key = {}
-    with open(f"{FEEDS}/{fname}", newline='', encoding='utf-8', errors='replace') as f:
+    with open(_slim(fname), newline='', encoding='utf-8', errors='replace') as f:
         for row in csv.DictReader(f):
             mc = row.get('merchant_category') or ''
             # cat_ok: filtro alternativo para equipamiento de entrenamiento,
@@ -162,7 +191,7 @@ def mine_google_shopping_category(fname, store_label, category_kw, out_list, exc
         return
     groups = {}
     cat_by_key = {}
-    with open(f"{FEEDS}/{fname}", newline='', encoding='utf-8', errors='replace') as f:
+    with open(_slim(fname), newline='', encoding='utf-8', errors='replace') as f:
         for row in csv.DictReader(f):
             pt = row.get('product_type') or ''
             # cat_ok: ver el comentario en mine_blaz_category (equipamiento

@@ -140,7 +140,7 @@ export const SHIPPING_KNOWN_FOR: Record<string, readonly string[] | "all"> = {
   FootStoreES: ["ES"],
   SportIsGoodES: ["ES"],
   AdidasES: ["ES"],
-  "Futbol Emotion": ["ES"],
+  "Futbol Emotion": ["ES"], // 4,99 / gratis desde 60 (2026-12-29)
   FutbolEmotion: ["ES"],
   ForumSport: ["ES"],
   DeporteOutlet: ["ES"],

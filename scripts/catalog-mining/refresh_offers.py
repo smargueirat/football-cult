@@ -104,6 +104,8 @@ PRODIRECT = {"Pro:Direct ES", "Pro:Direct Soccer"}
 # PlanetFoot (Francia): Mondial Relay gratis desde 30; debajo, domicilio 5,95 (carrito, 2026-11-17).
 # Umbro UK: Evri 3,99 GBP, gratis desde 60 (umbro.co.uk, 2026-11-18).
 FREE_FROM = {"Reebok DE": (50, 5.99), "Reebok UK": (50, 5.99), "PlanetFoot": (30, 5.95), "Umbro UK": (60, 3.99),
+             # Futbol Emotion: España 4,99, gratis desde 60 (/es/informacioncompra/envio, 2026-12-29).
+             "Futbol Emotion": (60, 4.99),
              # Subside: UE 10 EUR fijo, sin umbral de envío gratis fuera de Alemania (subsidesports.de/de/versand, 2026-12-03).
              "Subside Sports": (float("inf"), 10.0)}
 

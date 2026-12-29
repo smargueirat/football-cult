@@ -917,6 +917,12 @@ def mine_clovis():
 # ---------- FUTBOLEMOTION (TradeTracker, no Awin) ----------
 # Esquema propio: CSV separado por ";", categoryPath/gender/size propios. Lo
 # baja refresh_boots.py justo antes de llamar a este script.
+def futbolemotion_shipping(price):
+    """futbolemotion.com/es/informacioncompra/envio (España, 2026-12-29): 4,99 EUR, gratis desde 60.
+    El feed no trae envío y hasta ese día se guardaba 0 ("envío gratis" falso en 947 ofertas)."""
+    return 0 if price >= 60 else 4.99
+
+
 def mine_futbolemotion():
     if not os.path.exists(FUTBOLEMOTION_SNAPSHOT):
         print('FutbolEmotion: snapshot not found, skipped')
@@ -971,7 +977,7 @@ def mine_futbolemotion():
         ground = infer_ground(name, rep.get('categories', ''))
         results.append(tag({
             'store': 'FutbolEmotion', 'brand': brand, 'model': name, 'groundType': ground,
-            'price': parse_price(rep.get('price')), 'shipping': 0,
+            'price': parse_price(rep.get('price')), 'shipping': futbolemotion_shipping(parse_price(rep.get('price'))),
             'currency': 'EUR',
             'url': rep.get('productURL'), 'imageUrl': rep.get('imageURL_large') or rep.get('imageURL'), 'sizes': sizes,
             # Sin esto (hasta 2026-12-28) sus botas nunca se fundían con las de
