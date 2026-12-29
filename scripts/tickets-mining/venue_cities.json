@@ -543,6 +543,11 @@
   "desc": "sports stadium in Laeken, Brussels, Belgium",
   "qid": "Q622671"
  },
+ "King Power Stadium": {
+  "city": "Leicester",
+  "desc": "association football venue in Leicester, England",
+  "qid": "Q620031"
+ },
  "King Saud University Stadium": {
   "city": "Riyadh",
   "desc": "multi-purpose stadium in Riyadh, Saudi Arabia",
@@ -1217,6 +1222,11 @@
  },
  "Wirsol Rhein Neckar Arena": null,
  "Wroclaw Stadium": null,
+ "Yeni Adana Stadyumu": {
+  "city": "Adana",
+  "desc": "football stadium in Adana, Turkey",
+  "qid": "Q20988475"
+ },
  "Zimbru Stadium": null,
  "epet ARENA": {
   "city": "Prague",
