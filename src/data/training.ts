@@ -44,7 +44,8 @@ export interface TrainingOffer {
     | "Newsport"
     | "Open Sports"
     | "Dexter"
-    | "Stock Center";
+    | "Stock Center"
+    | "FutbolEmotion";
   price: number;
   priceMax?: number;
   shipping: number;
@@ -391,8 +392,44 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     ],
   },
   {
+    id: "adidas-bomba-adidas-hinchador-de-aire-universal-naranja",
+    brand: "adidas",
+    model: "Bomba adidas Hinchador de aire Universal - Naranja",
+    colour: "Naranja",
+    type: "infladores",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 8.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbomba%2Fadidas%2Funiversal-solar-red-black",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/128410/750/bomba-adidas-universal-solar-red-black-1.jpg",
+        sizes: [],
+      },
+    ],
+  },
+  {
+    id: "adidas-bomba-adidas-needle-repl-set-gris",
+    brand: "adidas",
+    model: "Bomba adidas Needle Repl Set - Gris",
+    colour: "Gris",
+    type: "infladores",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 3.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbomba%2Fadidas%2Fneedle-repl-set",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/145278/750/bomba-adidas-needle-repl-set-1.jpg",
+        sizes: [],
+      },
+    ],
+  },
+  {
     id: "adidas-peto-adidas-azul",
-    brand: "Adidas",
+    brand: "adidas",
     model: "Peto adidas - Azul",
     colour: "Azul",
     type: "petos",
@@ -453,7 +490,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
   },
   {
     id: "adidas-chasuble-adidas-bib22-blanc",
-    brand: "Adidas",
+    brand: "adidas",
     model: "Peto adidas BIB22 - Blanco",
     colour: "Blanco",
     type: "petos",
@@ -512,7 +549,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
   },
   {
     id: "adidas-peto-adidas-rosa",
-    brand: "Adidas",
+    brand: "adidas",
     model: "Peto adidas - Rosa",
     colour: "Rosa",
     type: "petos",
@@ -575,7 +612,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
   },
   {
     id: "adidas-peto-adidas-verde",
-    brand: "Adidas",
+    brand: "adidas",
     model: "Peto adidas - Verde",
     colour: "Verde",
     type: "petos",
@@ -634,7 +671,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
   },
   {
     id: "adidas-peto-adidas-violeta",
-    brand: "Adidas",
+    brand: "adidas",
     model: "Peto adidas - Violeta",
     colour: "Violeta",
     type: "petos",
@@ -3030,6 +3067,24 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F07125-elastique-de-resistance-cecotec-drumfit-resistance-band-set-noir-bleu-60x5-cm",
         imageUrl: "https://cdn.blazimg.com/1800/product/c/e/cecotec-7125-noir-bleu-6a4ba9bc9ea58-1.webp",
         sizes: ["60x5 cm"],
+      },
+    ],
+  },
+  {
+    id: "colorbaby-bomba-colorbaby-de-hinchado-doble-accion-amarillo",
+    brand: "Colorbaby",
+    model: "Bomba Colorbaby De Hinchado Doble Acción - Amarillo",
+    colour: "Amarillo",
+    type: "infladores",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 7.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbomba%2Fcolorbaby%2Fde-hinchado-doble-accion-yellow",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/255830/750/bomba-colorbaby-de-hinchado-doble-accion-yellow-0.jpg",
+        sizes: [],
       },
     ],
   },
@@ -5634,6 +5689,9 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk2: TrainingProduct[] = [
   {
     id: "endurance-bandes-elastique-endurance-light-gris",
     brand: "Endurance",
@@ -5688,9 +5746,6 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk2: TrainingProduct[] = [
   {
     id: "erima-cordon-del-silbato-erima-25-cm-multicolor",
     brand: "Erima",
@@ -11493,6 +11548,9 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk3: TrainingProduct[] = [
   {
     id: "hms-aro-magnetico-hms-hhm15-verde",
     brand: "HMS",
@@ -11619,9 +11677,6 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk3: TrainingProduct[] = [
   {
     id: "hms-banda-de-resistencia-de-goma-hms-gu04-amarillo",
     brand: "HMS",
@@ -14754,6 +14809,24 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
     ],
   },
   {
+    id: "jim-sports-bomba-jim-sports-de-hinchado-doble-accion-amarillo",
+    brand: "Jim Sports",
+    model: "Bomba Jim Sports de hinchado Doble Acción - Amarillo",
+    colour: "Amarillo",
+    type: "infladores",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 6.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbomba%2Fjim-sports%2Fde-hinchado-doble-accion-yellow",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/259915/750/bomba-jim-sports-de-hinchado-doble-accion-yellow-1.jpg",
+        sizes: [],
+      },
+    ],
+  },
+  {
     id: "joma-chaleco-de-entrenamiento-joma-amarillo",
     brand: "Joma",
     model: "Chaleco de entrenamiento Joma - Amarillo",
@@ -17573,6 +17646,9 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk4: TrainingProduct[] = [
   {
     id: "martes-mango-de-la-bomba-martes-bano-x2-negro",
     brand: "Martes",
@@ -17696,9 +17772,6 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk4: TrainingProduct[] = [
   {
     id: "megaform-casulla-megaform-bumball-rojo",
     brand: "Megaform",
@@ -18387,6 +18460,24 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     ],
   },
   {
+    id: "mercury-peto-mercury-gol-azul",
+    brand: "Mercury",
+    model: "Peto Mercury Gol - Azul",
+    colour: "Azul",
+    type: "petos",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 5.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fpeto%2Fmercury%2Fgonso-azul",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/99916/750/peto-mercury-gonso-azul-0.jpg",
+        sizes: ["2XS"],
+      },
+    ],
+  },
+  {
     id: "mikasa-silbato-mikasa-wh-2bk-negro",
     brand: "Mikasa",
     model: "Silbato Mikasa WH-2BK - Negro",
@@ -18486,6 +18577,150 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     ],
   },
   {
+    id: "nike-bomba-nike-essential-ball-amarillo",
+    brand: "Nike",
+    model: "Bomba Nike Essential Ball - Amarillo",
+    colour: "Amarillo",
+    type: "infladores",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 14.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbomba%2Fnike%2Fessential-ball-volt-volt-white",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/271303/750/bomba-nike-essential-ball-volt-volt-white-0.jpg",
+        sizes: [],
+      },
+    ],
+  },
+  {
+    id: "nike-bomba-nike-essential-ball-international-amarillo",
+    brand: "Nike",
+    model: "Bomba Nike Essential Ball International - Amarillo",
+    colour: "Amarillo",
+    type: "infladores",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 13.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbomba%2Fnike%2Fessential-ball-pump-international-volt-black",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/183745/750/bomba-nike-essential-ball-pump-international-volt-black-0.jpg",
+        sizes: [],
+      },
+    ],
+  },
+  {
+    id: "nike-bomba-nike-essential-ball-international-azul",
+    brand: "Nike",
+    model: "Bomba Nike Essential Ball International - Azul",
+    colour: "Azul",
+    type: "infladores",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 12.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbomba%2Fnike%2Fessential-ball-international-blue-fury-hyper-crimson-blackened-blue-hyper",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/236013/750/bomba-nike-essential-ball-international-azul-1.jpg",
+        sizes: [],
+      },
+    ],
+  },
+  {
+    id: "nike-bomba-nike-essential-ball-international-negro",
+    brand: "Nike",
+    model: "Bomba Nike Essential Ball International - Negro (N0001484091NS)",
+    colour: "Negro",
+    type: "infladores",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 14.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbomba%2Fnike%2Fessential-ball-international-black-black-white",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/271302/750/bomba-nike-essential-ball-pump-intl-negro-0.jpg",
+        sizes: [],
+      },
+    ],
+  },
+  {
+    id: "nike-bomba-nike-essential-ball-international-negro-2",
+    brand: "Nike",
+    model: "Bomba Nike Essential Ball International - Negro (NKJ02-475)",
+    colour: "Negro",
+    type: "infladores",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 17.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbomba%2Fnike%2Fessential-ball-international-whiteblack",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/332874/750/bomba-nike-essential-ball-international-blanco-0.jpg",
+        sizes: [],
+      },
+    ],
+  },
+  {
+    id: "nike-bomba-nike-essential-ball-international-negro-3",
+    brand: "Nike",
+    model: "Bomba Nike Essential Ball International - Negro (NKJ02-027)",
+    colour: "Negro",
+    type: "infladores",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 16.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbomba%2Fnike%2Fessential-ball-pump-international-black-white",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/183744/750/bomba-nike-essential-ball-pump-international-black-white-0.jpg",
+        sizes: [],
+      },
+    ],
+  },
+  {
+    id: "nike-bomba-nike-essential-ball-pump-intl",
+    brand: "Nike",
+    model: "Bomba Nike Essential Ball Pump Intl",
+    colour: "N/D",
+    type: "infladores",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 13.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbomba%2Fnike%2Fnike-essential-ball-pump-intl-white-black-white",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/325443/750/bomba-nike-nike-essential-ball-pump-intl-white-black-white-0.jpg",
+        sizes: [],
+      },
+    ],
+  },
+  {
+    id: "nike-bomba-nike-hyperspeed-ball-pump-swoosh-negro",
+    brand: "Nike",
+    model: "Bomba Nike Hyperspeed ball Pump Swoosh - Negro",
+    colour: "Negro",
+    type: "infladores",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 18.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbomba%2Fnike%2Fhyperspeed-ball-pump-swoosh-black-gold",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/269113/750/bomba-nike-hyperspeed-ball-pump-swoosh-black-gold-1.jpg",
+        sizes: [],
+      },
+    ],
+  },
+  {
     id: "nike-casulla-nike-dri-fit-park20-amarillo",
     brand: "Nike",
     model: "Casulla Nike Dri-Fit PARK20 - Amarillo",
@@ -18499,6 +18734,15 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=43846798854&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_dv7425-702_a.webp&feedId=89032&k=3d9e3d0bca874af9af1ef785bd1c5325c92c0de9",
+        sizes: ["L"],
+      },
+      {
+        store: "FutbolEmotion",
+        price: 7.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fpeto%2Fnike%2Ftraining-bib-park-20-volt-black",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/185332/750/peto-nike-training-bib-park-20-volt-black-1.jpg",
         sizes: ["L"],
       },
     ],
@@ -18563,6 +18807,168 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fn1000749-010-poignet-de-pompe-nike-grip-3-0-black-white-tu",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/1/n1000749-010_0.webp",
         sizes: ["TU"],
+      },
+    ],
+  },
+  {
+    id: "nike-peto-nike-park-20-3-unidades-azul",
+    brand: "Nike",
+    model: "Peto Nike Park 20 (3 Unidades) - Azul",
+    colour: "Azul",
+    type: "petos",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 19.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fpeto%2Fnike%2Fpark-20-training-bib-3-unidades-photo-blue-black",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/155289/750/peto-nike-park-20-training-bib-3-unidades-photo-blue-black-1.jpg",
+        sizes: ["S"],
+      },
+    ],
+  },
+  {
+    id: "nike-peto-nike-park-20-3-unidades-blanco",
+    brand: "Nike",
+    model: "Peto Nike Park 20 (3 Unidades) - Blanco",
+    colour: "Blanco",
+    type: "petos",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 19.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fpeto%2Fnike%2Fpark-20-training-bib-3-unidades-white-black",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/155287/750/peto-nike-park-20-training-bib-3-unidades-white-black-1.jpg",
+        sizes: ["S"],
+      },
+    ],
+  },
+  {
+    id: "nike-peto-nike-park-20-3-unidades-verde",
+    brand: "Nike",
+    model: "Peto Nike Park 20 (3 Unidades) - Verde",
+    colour: "Verde",
+    type: "petos",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 19.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fpeto%2Fnike%2Fpark-20-training-bib-pack-3-volt-black",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/155291/750/peto-nike-park-20-training-bib-pack-3-volt-black-1.jpg",
+        sizes: ["L"],
+      },
+    ],
+  },
+  {
+    id: "nike-peto-nike-park-20-azul",
+    brand: "Nike",
+    model: "Peto Nike Park 20 - Azul",
+    colour: "Azul",
+    type: "petos",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 7.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fpeto%2Fnike%2Ftraining-bib-park-20-photo-blue-black",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/185331/750/peto-nike-training-bib-park-20-photo-blue-black-1.jpg",
+        sizes: ["S", "2XL"],
+      },
+    ],
+  },
+  {
+    id: "nike-peto-nike-park-20-verde",
+    brand: "Nike",
+    model: "Peto Nike Park 20 - Verde",
+    colour: "Verde",
+    type: "petos",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 5.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fpeto%2Fnike%2Ftraining-bib-park-20-action-green-black",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/185335/750/peto-nike-training-bib-park-20-action-green-black-1.jpg",
+        sizes: ["S"],
+      },
+    ],
+  },
+  {
+    id: "nike-peto-nike-park-verde",
+    brand: "Nike",
+    model: "Peto Nike Park - Verde",
+    colour: "Verde",
+    type: "petos",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 7.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fpeto%2Fnike%2Fbib-26-action-green",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/329450/750/peto-nike-bib-26-action-green-1.jpg",
+        sizes: ["M"],
+      },
+    ],
+  },
+  {
+    id: "nike-peto-nike-small-logo-crew-amarillo",
+    brand: "Nike",
+    model: "Peto Nike Small Logo Crew - Amarillo",
+    colour: "Amarillo",
+    type: "petos",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 12.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fpeto%2Fnike%2Fsmall-logo-crew-tour-yellow-black",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/347412/750/peto-nike-small-logo-crew-amarillo-1.jpg",
+        sizes: ["S/M", "L/XL"],
+      },
+    ],
+  },
+  {
+    id: "nike-peto-nike-small-logo-crew-blanco",
+    brand: "Nike",
+    model: "Peto Nike Small Logo Crew - Blanco",
+    colour: "Blanco",
+    type: "petos",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 14.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fpeto%2Fnike%2Fsmall-logo-crew-white-black",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/347407/750/peto-nike-small-logo-crew-white-black-1.jpg",
+        sizes: ["L/XL"],
+      },
+    ],
+  },
+  {
+    id: "nike-peto-nike-small-logo-crew-verde",
+    brand: "Nike",
+    model: "Peto Nike Small Logo Crew - Verde",
+    colour: "Verde",
+    type: "petos",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 14.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fpeto%2Fnike%2Fsmall-logo-crew-action-green-white",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/347409/750/peto-nike-small-logo-crew-verde-1.jpg",
+        sizes: ["L/XL"],
       },
     ],
   },
@@ -22638,6 +23044,9 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk5: TrainingProduct[] = [
   {
     id: "powershot-muro-de-tiro-autobalastrado-powershot-rojo",
     brand: "Powershot",
@@ -23367,9 +23776,6 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk5: TrainingProduct[] = [
   {
     id: "powershot-red-de-aluminio-para-minigol-powershot-1-20m-x-0-80m-blanco",
     brand: "Powershot",
@@ -28768,6 +29174,9 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk6: TrainingProduct[] = [
   {
     id: "precision-sifflet-en-metal-et-laniere-precision-noir",
     brand: "Precision",
@@ -29386,9 +29795,6 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk6: TrainingProduct[] = [
   {
     id: "ptp-materiel-d-entrainement-ptp-microband-rose",
     brand: "PTP",
@@ -34306,6 +34712,9 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk7: TrainingProduct[] = [
   {
     id: "softee-banda-de-resistencia-en-tpe-softee-rouge",
     brand: "Softee",
@@ -35098,9 +35507,6 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk7: TrainingProduct[] = [
   {
     id: "softee-casulla-softee-verde",
     brand: "Softee",
@@ -40559,6 +40965,9 @@ const minedTrainingProductsChunk7: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk8: TrainingProduct[] = [
   {
     id: "softee-lote-de-5-petos-numerados-del-16-al-20-softee-rojo",
     brand: "Softee",
@@ -41351,9 +41760,6 @@ const minedTrainingProductsChunk7: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk8: TrainingProduct[] = [
   {
     id: "softee-paquete-de-10-conos-de-entrenamiento-redondos-softee-rojo",
     brand: "Softee",
@@ -43991,6 +44397,42 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
     ],
   },
   {
+    id: "soka-peto-soka-deportivo",
+    brand: "Soka",
+    model: "Peto Soka Deportivo",
+    colour: "N/D",
+    type: "petos",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 4.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fpeto%2Fsoka%2Fdeportivo-ice-white",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/193736/750/peto-soka-deportivo-ice-white-1.jpg",
+        sizes: ["S"],
+      },
+    ],
+  },
+  {
+    id: "sp-futbol-peto-sp-futbol-valor-verde",
+    brand: "SP Fútbol",
+    model: "Peto SP Fútbol Valor - Verde",
+    colour: "Verde",
+    type: "petos",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 3.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fpeto%2Fsp-futbol%2Fvalor-verde-fluor",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/171468/750/peto-sp-futbol-valor-verde-fluor-1.jpg",
+        sizes: ["S"],
+      },
+    ],
+  },
+  {
     id: "spacewheel-material-de-entrenamiento-isoinercial-spacewheel-infinity-easy-noir",
     brand: "SpaceWheel",
     model: "Material de entrenamiento isoinercial SpaceWheel Infinity Easy - Noir",
@@ -46598,6 +47040,9 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk9: TrainingProduct[] = [
   {
     id: "sporti-huchas-con-conos-numerados-x10-multicolor",
     brand: "Sporti",
@@ -47426,9 +47871,6 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk9: TrainingProduct[] = [
   {
     id: "sporti-par-de-redes-de-futbol-11-europeo-bicolor-pp-trenzado-4mm-simple-malla-120-nido-de-abeja-sporti-blanco-2",
     brand: "Sporti",
@@ -53009,6 +53451,9 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk10: TrainingProduct[] = [
   {
     id: "tanga-sports-accesorio-de-marcaje-de-linea-en-el-suelo-tanga-sports-x5-jaune",
     brand: "Tanga sports",
@@ -53648,9 +54093,6 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk10: TrainingProduct[] = [
   {
     id: "tanga-sports-cono-de-entrenamiento-tanga-sports-maxi-naranja",
     brand: "Tanga sports",
@@ -59201,6 +59643,9 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk11: TrainingProduct[] = [
   {
     id: "tremblay-ct-peto-alveolar-reversible-amarillo",
     brand: "Tremblay CT",
@@ -60083,9 +60528,6 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk11: TrainingProduct[] = [
   {
     id: "tremblay-ct-red-para-en459-tremblay-ct-azul",
     brand: "Tremblay CT",

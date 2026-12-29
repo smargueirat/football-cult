@@ -1518,7 +1518,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 34.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-club-hl-turf-nino-core-black-silver-metallic-pulse-mint",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/338978/750/bota-adidas-predator-club-hl-turf-nino-negro-1.jpg",
@@ -1732,7 +1732,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 46.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-club-ft-fgmg-nino-core-black-white-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291707/750/bota-adidas-predator-club-ft-fgmg-kinder-negro-1.jpg",
@@ -1786,7 +1786,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 46.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-club-ft-fg-mg-nino-footwear-white-tursol-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335856/750/bota-adidas-predator-club-ft-fg-mg-nino-footwear-white-tursol-core-black-1.jpg",
@@ -1904,7 +1904,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 54.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-club-ft-fgmg-core-black-white-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291336/750/bota-adidas-predator-club-ft-fgmg-negro-1.jpg",
@@ -6450,7 +6450,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-league-ft-fg-nino-tursol-croter-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/327351/750/bota-adidas-predator-league-ft-fg-nino-rosa-1.jpg",
@@ -7798,7 +7798,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 37.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-club-fgmg-core-black-white-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291353/750/bota-adidas-copa-pure-iv-club-fgmg-negro-1.jpg",
@@ -9165,7 +9165,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-league-fg-nino-tursol-marfil-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/327364/750/bota-adidas-copa-pure-iv-league-fg-nino-rosa-1.jpg",
@@ -9254,7 +9254,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 58.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-league-fg-tursol-marfil-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/327363/750/bota-adidas-copa-pure-iv-league-fg-rosa-1.jpg",
@@ -9422,7 +9422,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 47.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-league-fg-nino-zero-metallic-dark-blue-lucid-ray-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335793/750/bota-adidas-copa-pure-iv-league-fg-nino-blanco-1.jpg",
@@ -9527,7 +9527,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 54.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-league-fg-zero-met-core-black-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291297/750/bota-adidas-copa-pure-iv-league-fg-plata-1.jpg",
@@ -9665,7 +9665,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 50.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-league-fg-nino-core-black-white-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291360/750/bota-adidas-copa-pure-iv-league-fg-kinder-negro-1.jpg",
@@ -9719,7 +9719,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 50.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-league-fg-nino-taupe-met-zero-met-night-met",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291359/750/bota-adidas-copa-pure-iv-league-fg-kinder-plata-1.jpg",
@@ -9808,7 +9808,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 50.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-league-turf-clear-mint-core-black-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/339010/750/bota-adidas-copa-pure-iv-league-turf-verde-1.jpg",
@@ -10279,7 +10279,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 50.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-league-fg-nino-clear-mint-core-black-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/339014/750/bota-adidas-copa-pure-iv-league-fg-nino-verde-1.jpg",
@@ -10411,7 +10411,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 58.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-league-turf-zero-metallic-dark-blue-lucid-ray-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335790/750/bota-adidas-copa-pure-iv-league-turf-blanco-1.jpg",
@@ -13405,7 +13405,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-club-fgmg-pulse-mint-night-navy-solar-lemon",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/339018/750/bota-adidas-f50-hyperfast-club-fg-mg-verde-1.jpg",
@@ -13575,7 +13575,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 38.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-club-fgmg-white-solar-purple-tursol",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335838/750/bota-adidas-f50-hyperfast-club-fg-mg-blanco-1.jpg",
@@ -13848,7 +13848,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 31.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-club-fgmg-nino-white-solar-purple-tursol",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335858/750/bota-adidas-f50-hyperfast-club-fg-mg-nino-blanco-1.jpg",
@@ -16282,7 +16282,7 @@ const minedBootProductsChunk1: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 37.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-league-fg-nino-white-solar-purple-tursol",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335867/750/bota-adidas-f50-hyperfast-league-fg-nino-blanco-1.jpg",
@@ -16452,7 +16452,7 @@ const minedBootProductsChunk2: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-league-fg-white-solar-purple-tursol",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335840/750/bota-adidas-f50-hyperfast-league-fg-blanco-1.jpg",
@@ -16903,7 +16903,7 @@ const minedBootProductsChunk2: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-league-fg-nino-tursol-core-black-gold-metallic",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/327353/750/bota-adidas-f50-hyperfast-league-fg-nino-rosa-1.jpg",
@@ -18212,7 +18212,7 @@ const minedBootProductsChunk2: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-league-fgmg-nino-core-black-lucid-red-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291447/750/bota-adidas-f50-league-fgmg-nino-negro-1.jpg",
@@ -18323,7 +18323,7 @@ const minedBootProductsChunk2: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 53.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-league-fgmg-team-solar-yellow-core-black-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291440/750/bota-adidas-f50-league-fgmg-naranja-1.jpg",
@@ -18683,7 +18683,7 @@ const minedBootProductsChunk2: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 54.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-messi-club-fgmg-nino-ivory-semi-blue-burst-icey-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/333423/750/bota-adidas-f50-messi-club-fg-mg-nino-blanco-1.jpg",
@@ -19274,7 +19274,7 @@ const minedBootProductsChunk2: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-messi-league-fgmg-white-lucid-pink-flash-aqua",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291314/750/bota-adidas-f50-messi-league-fgmg-blanco-1.jpg",
@@ -20984,7 +20984,7 @@ const minedBootProductsChunk2: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 58.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-league-fg-nino-core-black-core-black-lucid-ray-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335869/750/bota-adidas-f50-hyperfast-league-fg-nino-negro-1.jpg",
@@ -23832,7 +23832,7 @@ const minedBootProductsChunk2: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 57.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-league-l-fg-white-tursol-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335824/750/bota-adidas-predator-league-fg-blanco-1.jpg",
@@ -24029,7 +24029,7 @@ const minedBootProductsChunk2: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 58.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-league-fg-nino-core-black-silver-metallic-pulse-mint",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/338979/750/bota-adidas-predator-league-fg-nino-negro-1.jpg",
@@ -25995,7 +25995,7 @@ const minedBootProductsChunk2: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 57.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Ff50-hyperfast-league-in-footwear-white-solar-purple-tursol",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335886/750/zapatilla-adidas-f50-hyperfast-league-indoor-blanco-1.jpg",
@@ -28526,7 +28526,7 @@ const minedBootProductsChunk2: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-league-ll-fgmg-team-solar-yellow-core-black-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291283/750/bota-adidas-f50-league-ll-fgmg-naranja-1.jpg",
@@ -30040,7 +30040,7 @@ const minedBootProductsChunk2: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 33.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-messi-league-fgmg-nino-ftwr-white-lucid-red-silver-met",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/266039/750/bota-adidas-f50-messi-league-fg-mg-nino-blanco-1.jpg",
@@ -33065,7 +33065,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-nino-off-white-solar-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/359010/750/zapatilla-adidas-super-sala-iii-nino-off-white-solar-blue-1.jpg",
@@ -33354,7 +33354,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-club-ft-turf-lucid-red-core-black-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291348/750/bota-adidas-predator-club-ft-turf-rojo-1.jpg",
@@ -33390,7 +33390,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-club-ft-turf-nino-lucid-red-core-black-ftwr-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291711/750/bota-adidas-predator-club-ft-turf-nino-rojo-1.jpg",
@@ -34590,7 +34590,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-club-turf-white-solar-purple-tursol",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335839/750/bota-adidas-f50-hyperfast-club-turf-blanco-1.jpg",
@@ -34831,7 +34831,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 58.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Ff50-hyperfast-league-in-nino-white-solar-purple-tursol",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335887/750/zapatilla-adidas-f50-hyperfast-league-indoor-nino-blanco-1.jpg",
@@ -34920,7 +34920,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 57.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-league-turf-core-black-core-black-lucid-ray-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335846/750/bota-adidas-f50-hyperfast-league-turf-negro-1.jpg",
@@ -35593,7 +35593,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 56.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fpredator-league-ft-in-crystal-sky-ray-blue-team-solar-yellow",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291340/750/zapatilla-adidas-predator-league-ft-in-azul-1.jpg",
@@ -35768,7 +35768,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 43.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-lucid-tangerine-core-black-lucid-orange",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/338973/750/zapatilla-adidas-super-sala-iii-naranja-1.jpg",
@@ -35885,7 +35885,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-nino-lucid-tangerine-core-black-lucid-orange",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/338974/750/zapatilla-adidas-super-sala-iii-nino-naranja-1.jpg",
@@ -35938,7 +35938,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 54.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-crystal-white-coral-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/359005/750/zapatilla-adidas-super-sala-iii-crystal-white-coral-black-1.jpg",
@@ -36000,7 +36000,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 54.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-off-white-preloved-violet-solar-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/359006/750/zapatilla-adidas-super-sala-iii-off-white-preloved-violet-solar-blue-1.jpg",
@@ -36111,7 +36111,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 55.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Ftop-sala-competition-ii-lucid-tangerine-core-black-lucid-orange",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/338975/750/zapatilla-adidas-top-sala-competition-ii-lucid-tangerine-core-black-lucid-orange-1.jpg",
@@ -36245,7 +36245,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 54.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Ftop-sala-competition-ii-nino-off-white-preloved-violet",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/359008/750/zapatilla-adidas-top-sala-competition-kinder-blanco-1.jpg",
@@ -36355,7 +36355,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Ftop-sala-competition-ii-crystal-white-hi-res-yellow-off-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335883/750/zapatilla-adidas-top-sala-competition-ii-crystal-white-hi-res-yellow-off-white-1.jpg",
@@ -36532,7 +36532,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 32.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-white-lucid-ray-blue-solar-yellow",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291221/750/zapatilla-adidas-super-sala-iii-blanco-1.jpg",
@@ -36648,7 +36648,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-white-pure-purple-solar-turbo",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291220/750/zapatilla-adidas-super-sala-iii-white-pure-purple-solar-turbo-1.jpg",
@@ -36788,7 +36788,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 43.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Ftop-sala-competition-ii-ftwr-white-lucid-ray-blue-solar-yellow",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291217/750/zapatilla-adidas-top-sala-competition-ii-white-lucid-ray-blue-solar-yellow-1.jpg",
@@ -36916,7 +36916,7 @@ const minedBootProductsChunk3: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Ftop-sala-competition-ii-white-pure-purple-solar-turbo",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291216/750/zapatilla-adidas-top-sala-competition-ii-white-pure-purple-solar-turbo-1.jpg",
@@ -45747,7 +45747,7 @@ const minedBootProductsChunk5: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Ff50-hyperfast-club-in-multicolor",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/372972/750/zapatilla-adidas-f50-hyperfast-club-in-multicolor-1.jpg",
@@ -46268,7 +46268,7 @@ const minedBootProductsChunk5: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-nino-cristal-white-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/359009/750/zapatilla-adidas-super-sala-iii-kinder-blanco-1.jpg",
@@ -46375,7 +46375,7 @@ const minedBootProductsChunk5: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 39.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-club-fg-mg-nino-zero-metallic-dark-blue-lucid-ray-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335796/750/bota-adidas-copa-pure-iv-club-fg-mg-nino-zero-metallic-dark-blue-lucid-ray-blue-1.jpg",
@@ -46574,7 +46574,7 @@ const minedBootProductsChunk5: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-league-mid-fg-nino-core-black-core-black-lucid-ray-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335872/750/bota-adidas-f50-hyperfast-league-mid-fg-nino-negro-1.jpg",
@@ -46862,7 +46862,7 @@ const minedBootProductsChunk5: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 30.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-nino-ftwr-white-lucid-ray-blue-solar-yellow",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291224/750/zapatilla-adidas-super-sala-iii-nino-blanco-1.jpg",
@@ -48927,24 +48927,6 @@ const minedBootProductsChunk6: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fu%2Fhummel-234857-3638-pink-a-boo-7.webp&feedId=89032&k=f21b16246d5a1c5becff7c1446a28a15fd1fa113",
         sizes: ["24", "25", "26"],
       },
-      {
-        store: "FootStoreFR",
-        price: 33.4,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-pink-a-boo",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-3638-pink-a-boo-7.webp",
-        sizes: ["24", "25", "26"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 33.77,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-pink-a-boo",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-3638-pink-a-boo-7.webp",
-        sizes: ["24", "25", "26"],
-      },
     ],
   },
   {
@@ -49045,24 +49027,6 @@ const minedBootProductsChunk6: BootProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44301920679&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fu%2Fhummel-216568-6429-june-bug-pink-flambe-69c3b9df71195-1.webp&feedId=89032&k=725f45966ee41ca6b676b6da4ed1ba8ad0d18963",
-        sizes: ["26"],
-      },
-      {
-        store: "FootStoreFR",
-        price: 22.48,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-bebe-hummel-top-star-fg-june-bug-pink-flambe",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-216568-6429-june-bug-pink-flambe-69c3b9df71195-1.webp",
-        sizes: ["26"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 23.69,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-bebe-hummel-top-star-fg-june-bug-pink-flambe",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-216568-6429-june-bug-pink-flambe-69c3b9df71195-1.webp",
         sizes: ["26"],
       },
     ],
@@ -51810,7 +51774,7 @@ const minedBootProductsChunk6: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 23.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Fmaxima-negro-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340475/750/zapatilla-joma-maxima-2621-negro-indoor-negro-1.jpg",
@@ -51983,7 +51947,7 @@ const minedBootProductsChunk6: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 31.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Fmundial-indoor-blanco",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340478/750/zapatilla-joma-mundial-2632-blanco-indoor-blanco-1.jpg",
@@ -54868,7 +54832,7 @@ const minedBootProductsChunk7: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 45.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-rebound-2604-royal-indoor-royal",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340483/750/zapatilla-joma-top-flex-rebound-2604-royal-indoor-royal-1.jpg",
@@ -62489,7 +62453,7 @@ const minedBootProductsChunk8: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 49.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-superfly-10-academy-turf-km-plum-eclipse-mtlc-silver",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/301075/750/bota-nike-air-zoom-mercurial-superfly-10-academy-turf-km-plata-1.jpg",
@@ -66160,7 +66124,7 @@ const minedBootProductsChunk8: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 53.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-16-academy-ag-racer-blue-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/301097/750/bota-nike-air-zoom-mercurial-vapor-16-academy-ag-azul-1.jpg",
@@ -68498,7 +68462,7 @@ const minedBootProductsChunk8: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 53.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-academy-fgmg-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336722/750/bota-nike-air-zoom-mercurial-vapor-17-academy-fgmg-negro-1.jpg",
@@ -69226,7 +69190,7 @@ const minedBootProductsChunk9: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-club-fgmg-brt-crimson-blur",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336726/750/bota-nike-air-zoom-mercurial-vapor-17-club-fgmg-rojo-1.jpg",
@@ -70862,7 +70826,7 @@ const minedBootProductsChunk9: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 57.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-academy-turf-brt-crimson-blur-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336679/750/bota-nike-phantom-6-low-academy-turf-rojo-1.jpg",
@@ -76733,7 +76697,7 @@ const minedBootProductsChunk9: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 46.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Ftiempo-legend-10-academy-fgmg-blue-eclipse-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/268872/750/bota-nike-tiempo-legend-10-akademie-fg-mg-azul-1.jpg",
@@ -79004,15 +78968,6 @@ const minedBootProductsChunk10: BootProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-ib4478-001-noir-noir-illusion-green-6aa55fdf35377-1.webp",
         sizes: ["44", "47.5"],
       },
-      {
-        store: "ForumSport",
-        price: 63.89,
-        shipping: 3.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46163033745&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001126039-00-P-X-20260708154308.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzQxNnxpbWFnZS9qcGVnfGFEUTFMMmhoTVM4eE16ZzRNRFF4TVRneE5UazJOaTl0WldScFlYTmZNVEF3TVRFeU5qQXpPVjh3TUY5UVgxZ3RNakF5TmpBM01EZ3hOVFF6TURndWFuQm58N2U0MTUwMGI0ZmU5YTA2ZmQwYzFhNzZmOTZmMmE5NThjOTE2OWI1NGE2YTAyOTExMTcxYTYxOGI3N2JhNTFlYQ&feedId=58083&k=609a69adac9aaf782fd94629e1b6d8025992f69f",
-        sizes: ["42", "44"],
-      },
     ],
   },
   {
@@ -79189,7 +79144,7 @@ const minedBootProductsChunk10: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Ftiempo-maestro-club-fgmg-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336713/750/bota-nike-tiempo-maestro-club-fgmg-negro-1.jpg",
@@ -79272,7 +79227,7 @@ const minedBootProductsChunk10: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 38.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Ftiempo-maestro-club-turf-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336714/750/bota-nike-tiempo-maestro-club-turf-negro-1.jpg",
@@ -80424,7 +80379,7 @@ const minedBootProductsChunk10: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 58.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Ftiempo-gato-black-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/299701/750/zapatilla-nike-tiempo-gato-black-white-1.jpg",
@@ -82883,7 +82838,7 @@ const minedBootProductsChunk10: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-academy-ag-nino-brt-crimson-blur",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336650/750/bota-nike-air-zoom-mercurial-vapor-17-academy-ag-kinder-rojo-1.jpg",
@@ -84267,7 +84222,7 @@ const minedBootProductsChunk10: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-superfly-11-academy-ag-nino-white-blur-brt-crimson",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336638/750/bota-nike-air-zoom-mercurial-superfly-11-academy-ag-kinder-blanco-1.jpg",
@@ -84326,7 +84281,7 @@ const minedBootProductsChunk10: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-superfly-11-academy-fgmg-nino-white-dusty-cactus",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/343520/750/bota-nike-air-zoom-mercurial-superfly-11-academy-fgmg-kinder-blanco-1.jpg",
@@ -84660,7 +84615,7 @@ const minedBootProductsChunk10: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 40.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-superfly-11-club-fgmg-nino-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336643/750/bota-nike-air-zoom-mercurial-superfly-11-club-fgmg-kinder-negro-1.jpg",
@@ -84714,7 +84669,7 @@ const minedBootProductsChunk10: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 46.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-superfly-11-club-turf-nino-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336645/750/bota-nike-air-zoom-mercurial-superfly-11-club-turf-kinder-negro-1.jpg",
@@ -85002,7 +84957,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 38.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fair-zoom-mercurial-vapor-16-academy-ic-nino-black-ice-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/268866/750/zapatilla-nike-kinder-air-zoom-mercurial-vapor-16-akademie-ic-negro-1.jpg",
@@ -85205,7 +85160,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 28.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-16-academy-turf-nino-magic-flamingo-black-total-crimson-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/268868/750/zapatilla-nike-air-zoom-mercurial-vapor-16-academy-turf-nino-rosa-1.jpg",
@@ -85694,7 +85649,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 31.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-16-club-fgmg-nino-racer-blue-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/301015/750/bota-nike-air-zoom-mercurial-vapor-16-club-fgmg-kinder-azul-1.jpg",
@@ -86092,7 +86047,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 53.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-16-pro-fg-nino-racer-blue-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/301024/750/bota-nike-air-zoom-mercurial-vapor-16-pro-fg-kinder-azul-1.jpg",
@@ -86245,7 +86200,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 54.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-academy-ag-nino-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336651/750/bota-nike-air-zoom-mercurial-vapor-17-academy-ag-kinder-negro-1.jpg",
@@ -86344,7 +86299,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-academy-turf-nino-brt-crimson-blur",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336655/750/bota-nike-air-zoom-mercurial-vapor-17-academy-turf-nino-rojo-1.jpg",
@@ -86821,7 +86776,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 39.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fvapor-17-club-ic-nino-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336350/750/zapatilla-nike-vapor-17-club-ic-nino-negro-1.jpg",
@@ -86875,7 +86830,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-club-turf-nino-brt-crimson-blur",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336659/750/bota-nike-air-zoom-mercurial-vapor-17-club-turf-nino-rojo-1.jpg",
@@ -86980,7 +86935,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 46.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-club-turf-nino-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336658/750/bota-nike-air-zoom-mercurial-vapor-17-club-turf-nino-negro-1.jpg",
@@ -87849,7 +87804,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 38.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-academy-fgmg-t-nino-multi-color-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/321458/750/bota-nike-phantom-6-low-academy-fgmg-t-nino-multi-color-black-1.jpg",
@@ -88176,7 +88131,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-high-academy-fgmg-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336626/750/bota-nike-phantom-6-high-academy-fgmg-kinder-negro-1.jpg",
@@ -88370,7 +88325,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-high-academy-fgmg-nino-white-dusty-cactus-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/343511/750/bota-nike-phantom-6-high-academy-fgmg-nino-blanco-1.jpg",
@@ -88449,7 +88404,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 37.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-high-club-fgmg-nino-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336628/750/bota-nike-phantom-6-high-club-fgmg-kinder-negro-1.jpg",
@@ -88494,7 +88449,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-high-club-fgmg-brt-crimson-black-brt-crimson",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336629/750/bota-nike-phantom-6-high-club-fgmg-rojo-1.jpg",
@@ -88620,7 +88575,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 39.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fphantom-6-low-club-ic-nino-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336345/750/zapatilla-nike-phantom-6-low-club-ic-nino-negro-1.jpg",
@@ -88739,7 +88694,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-academy-fgmg-nino-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336632/750/bota-nike-phantom-6-low-academy-fgmg-kinder-negro-1.jpg",
@@ -88803,7 +88758,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-academy-fgmg-nino-brt-crimson-black-brt-crimson",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336631/750/bota-nike-phantom-6-low-academy-fgmg-kinder-rojo-1.jpg",
@@ -88911,7 +88866,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fphantom-6-low-academy-ic-nino-crimson-black-btrs-crimson",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336343/750/zapatilla-nike-jr-phantom-6-low-acad-ic-rojo-1.jpg",
@@ -89001,7 +88956,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-academy-turf-brt-crimson-black-brt-crimson",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336633/750/bota-nike-phantom-6-low-academy-turf-rojo-1.jpg",
@@ -89227,7 +89182,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 29.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-club-fgmg-brt-crimson-black-brt-crimson",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336634/750/bota-nike-phantom-6-low-club-fgmg-rojo-1.jpg",
@@ -89985,7 +89940,7 @@ const minedBootProductsChunk11: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 31.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-gx-ii-academy-fgmg-nino-black-black-deep-jungle",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/232425/750/bota-nike-phantom-gx-ii-academy-fgmg-nino-negro-1.jpg",
@@ -91574,7 +91529,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Ftiempo-maestro-academy-fgmg-nino-multi-color-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/321469/750/bota-nike-tiempo-maestro-academy-fgmg-nino-multi-color-black-1.jpg",
@@ -91628,7 +91583,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Ftiempo-maestro-academy-fgmg-nino-black-ice-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/301009/750/bota-nike-tiempo-maestro-academy-fgmg-kinder-negro-1.jpg",
@@ -91718,7 +91673,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Ftiempo-maestro-academy-fgmg-nino-white-blur-brt-crimson",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336646/750/bota-nike-tiempo-maestro-academy-fuballschuhe-fgmg-kinder-blanco-1.jpg",
@@ -91826,7 +91781,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Ftiempo-maestro-academy-turf-nino-white-black-racer-blue-pink-blast",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/301012/750/bota-nike-tiempo-maestro-academy-turf-nino-blanco-1.jpg",
@@ -91871,7 +91826,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Ftiempo-maestro-academy-turf-nino-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336647/750/bota-nike-tiempo-maestro-academy-turf-kinder-negro-1.jpg",
@@ -92053,7 +92008,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 36.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Ftiempo-maestro-club-fgmg-nino-white-blur-brt-crimson",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336648/750/bota-nike-tiempo-maestro-club-fgmg-nino-blanco-1.jpg",
@@ -92346,7 +92301,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 58.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fnino-air-zoom-mercurial-vapor-17-academy-fgmg-nu4-multi-colorblack",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/343524/750/bota-nike-nino-air-zoom-mercurial-vapor-17-academy-fgmg-nu4-multi-colorblack-1.jpg",
@@ -92503,7 +92458,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 29.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fzoom-mercurial-vapor-16-club-vini-jr-fgmg-nino-sunset-pulse-old-royal",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/301018/750/bota-nike-zoom-mercurial-vapor-16-club-vini-jr-fgmg-nino-sunset-pulse-old-royal-1.jpg",
@@ -93061,7 +93016,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 55.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-16-academy-vini-jr-fgmg-nino-sunset-pulse-old-royal",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/301023/750/bota-nike-air-zoom-mercurial-vapor-16-academy-vini-jr-fgmg-nino-sunset-pulse-old-royal-1.jpg",
@@ -93420,7 +93375,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 38.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-academy-fgmg-nino-brt-crimson-blur",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336654/750/bota-nike-air-zoom-mercurial-vapor-17-academy-fgmg-kinder-rojo-1.jpg",
@@ -93500,7 +93455,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-academy-fgmg-nino-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336653/750/bota-nike-air-zoom-mercurial-vapor-17-academy-fgmg-kinder-negro-1.jpg",
@@ -94506,7 +94461,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 34.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fpuma%2Ffuture-9-play-it-nino-ultra-blue-white-luminous-blue-fizzy-mel",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/339262/750/zapatilla-puma-future-9-play-indoor-nino-azul-1.jpg",
@@ -95790,7 +95745,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-mxsg-sugared-almond-white-ultra-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329612/750/bota-puma-future-9-match-mxsg-sugared-almond-white-ultra-red-1.jpg",
@@ -96305,7 +96260,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fpuma%2Fpressing-v-puma-white-green-glare",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329682/750/zapatilla-puma-pressing-v-blanco-1.jpg",
@@ -97124,7 +97079,7 @@ const minedBootProductsChunk12: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 54.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Fultra-nitro-7-match-ag-ultra-red-black-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329634/750/bota-puma-ultra-nitro-7-match-ag-blanco-1.jpg",
@@ -102704,7 +102659,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 34.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-club-fgmg-nino-lucid-ray-blue-team-solar-yellow-2-lucid-aqua",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291520/750/bota-adidas-f50-club-fgmg-kinder-azul-1.jpg",
@@ -102829,7 +102784,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-league-mid-fg-nino-tursol-core-black-gold-metallic",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/327369/750/bota-adidas-f50-hyperfast-league-mid-fg-nino-rosa-1.jpg",
@@ -102970,7 +102925,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 53.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-league-turf-lucid-ray-blue-team-solar-yellow-lucid-aqua",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291428/750/bota-adidas-f50-league-turf-azul-1.jpg",
@@ -103050,7 +103005,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 57.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-league-turf-core-black-lucid-red-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291429/750/bota-adidas-f50-league-turf-negro-1.jpg",
@@ -103228,7 +103183,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-club-ft-fgmg-nino-white-zero-met-team-royal-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291708/750/bota-adidas-predator-club-ft-fgmg-kinder-jude-bellingham-blanco-1.jpg",
@@ -103263,7 +103218,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fpredator-club-ft-in-sala-core-black-white-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291698/750/zapatilla-adidas-predator-club-ft-in-sala-core-black-white-lucid-red-1.jpg",
@@ -103484,7 +103439,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Ftop-sala-competition-ii-white-lime-burst-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/273223/750/zapatilla-adidas-top-sala-competition-ii-blanco-1.jpg",
@@ -103583,6 +103538,66 @@ const minedBootProductsChunk13: BootProduct[] = [
     ],
   },
   {
+    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-f-g-ninos-4",
+    brand: "Hummel",
+    model: "Hummel Top Star 2.0 VC F.G",
+    groundType: "",
+    ageGroup: "kids",
+    offers: [
+      {
+        store: "FootStoreFR",
+        price: 30.18,
+        priceMax: 33.4,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-3638-pink-a-boo-7.webp",
+        sizes: ["28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
+        sizePrices: [
+          { size: "28", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "29", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "30", price: 30.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "31", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "32", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "33", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "34", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "35", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "36", price: 30.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "37", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "38", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+        ],
+      },
+    ],
+  },
+  {
+    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-f-g-ninos-2",
+    brand: "Hummel",
+    model: "Hummel Top Star 2.0 VC F.G",
+    groundType: "",
+    ageGroup: "kids",
+    offers: [
+      {
+        store: "FootStoreFR",
+        price: 30.18,
+        priceMax: 33.4,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-9639-white-multicolor-2.webp",
+        sizes: ["28", "29", "30", "31", "32", "35", "38"],
+        sizePrices: [
+          { size: "28", price: 30.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "29", price: 30.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "30", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "31", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "32", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "35", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "38", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+        ],
+      },
+    ],
+  },
+  {
     id: "footstorefr-hummel-hummel-top-star-fg-fg-ninos-216568-0480",
     brand: "Hummel",
     model: "Hummel Top Star FG",
@@ -103597,6 +103612,36 @@ const minedBootProductsChunk13: BootProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-0480-chaussures-de-football-enfant-hummel-top-star-fg-black-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel_216568-2042_black-black_5.webp",
         sizes: ["28", "29", "30", "33"],
+      },
+    ],
+  },
+  {
+    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-fg-fg-ninos-3",
+    brand: "Hummel",
+    model: "Hummel Top Star FG",
+    groundType: "FG",
+    ageGroup: "kids",
+    offers: [
+      {
+        store: "FootStoreFR",
+        price: 17.62,
+        priceMax: 22.48,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-216568-6429-june-bug-pink-flambe-69c3b9df71195-1.webp",
+        sizes: ["28", "30", "31", "32", "33", "34", "35", "36", "37"],
+        sizePrices: [
+          { size: "28", price: 20.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "30", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "31", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "32", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "33", price: 20.54, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "34", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "35", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "36", price: 20.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "37", price: 17.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+        ],
       },
     ],
   },
@@ -104689,7 +104734,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-club-turf-brt-crimson-blur",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336727/750/bota-nike-air-zoom-mercurial-vapor-17-club-turf-rojo-1.jpg",
@@ -104761,7 +104806,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-superfly-10-academy-fgmg-nino-racer-blue-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/301027/750/bota-nike-air-zoom-mercurial-superfly-10-academy-fgmg-kinder-azul-1.jpg",
@@ -104886,7 +104931,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 38.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-16-academy-fgmg-nino-racer-blue-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/301029/750/bota-nike-air-zoom-mercurial-vapor-16-academy-fgmg-kinder-azul-1.jpg",
@@ -104939,7 +104984,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 57.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-16-academy-turf-racer-blue-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/301098/750/bota-nike-air-zoom-mercurial-vapor-16-academy-turf-azul-1.jpg",
@@ -105294,7 +105339,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-high-academy-fgmg-nino-racer-blue-pink-blast-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/300999/750/bota-nike-schuhe-phantom-6-high-academy-fgmg-kinder-azul-1.jpg",
@@ -105356,7 +105401,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 57.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fphantom-6-low-academy-ic-moon-particle-black-lemon",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336351/750/zapatilla-nike-phantom-6-low-acad-ic-verde-1.jpg",
@@ -105383,7 +105428,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 39.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fphantom-6-low-club-ic-nino-brt-crimson-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336344/750/zapatilla-nike-jr-phantom-6-low-club-ic-rojo-1.jpg",
@@ -105427,7 +105472,7 @@ const minedBootProductsChunk13: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-club-fgmg-brt-crimson-blur-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336680/750/bota-nike-phantom-6-low-club-fgmg-rojo-1.jpg",
@@ -105577,6 +105622,9 @@ const minedBootProductsChunk13: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk14: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-nike-phantom-luna-2-academy-tf-tf",
     brand: "Nike",
@@ -105637,9 +105685,6 @@ const minedBootProductsChunk13: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk14: BootProduct[] = [
   {
     id: "footstorefr-nike-nike-streetgato-indoor-ic",
     brand: "Nike",
@@ -105658,7 +105703,7 @@ const minedBootProductsChunk14: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fstreet-gato-summit-white-night-forest",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/244937/750/zapatilla-nike-street-gato-summit-white-night-forest-1.jpg",
@@ -105877,7 +105922,7 @@ const minedBootProductsChunk14: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 47.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Ftiempo-maestro-club-ic-white-black-racer-blue-pink-blast",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/299694/750/zapatilla-nike-tiempo-maestro-club-ic-blanco-1.jpg",
@@ -105957,7 +106002,7 @@ const minedBootProductsChunk14: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 54.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Ftiempo-streetgato-ic-nino-multi-color-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/321474/750/zapatilla-nike-tiempo-streetgato-ic-t-nino-multicolor-1.jpg",
@@ -106010,7 +106055,7 @@ const minedBootProductsChunk14: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Ftiempo-streetgato-bleaced-lilac-black-total-orange",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336360/750/zapatilla-nike-tiempo-streetgato-bleaced-lilac-black-total-orange-1.jpg",
@@ -106126,7 +106171,7 @@ const minedBootProductsChunk14: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 31.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Funder-armour%2Fua-u-magnetico-select-5-fg-orange",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/271181/750/bota-under-armour-ua-u-magnetico-select-5-fg-naranja-1.jpg",
@@ -106162,7 +106207,7 @@ const minedBootProductsChunk14: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 23.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Funder-armour%2Fmagnetico-select-5-fg-nino-orange",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/271187/750/bota-under-armour-ua-magnetico-select-5-fg-nino-naranja-1.jpg",
@@ -109154,6 +109199,9 @@ const minedBootProductsChunk14: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk15: BootProduct[] = [
   {
     id: "forumsport-munich-munich-one-ic-3",
     brand: "Munich",
@@ -109205,9 +109253,6 @@ const minedBootProductsChunk14: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk15: BootProduct[] = [
   {
     id: "forumsport-munich-munich-prisma-29-ic",
     brand: "Munich",
@@ -112469,6 +112514,9 @@ const minedBootProductsChunk15: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk16: BootProduct[] = [
   {
     id: "forumsport-puma-puma-future-9-match-mg-mg",
     brand: "Puma",
@@ -112539,9 +112587,6 @@ const minedBootProductsChunk15: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk16: BootProduct[] = [
   {
     id: "forumsport-puma-puma-future-9-match-mg-mg-ninos-2",
     brand: "Puma",
@@ -115864,6 +115909,9 @@ const minedBootProductsChunk16: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk17: BootProduct[] = [
   {
     id: "futbolemotion-adidas-adidas-copa-pure-iv-league-fg-nino-fg-ninos-5",
     brand: "adidas",
@@ -115874,7 +115922,7 @@ const minedBootProductsChunk16: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-league-fg-nino-zero-met-core-black-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291358/750/bota-adidas-copa-pure-iv-league-fg-nino-zero-met-core-black-lucid-red-1.jpg",
@@ -115901,7 +115949,7 @@ const minedBootProductsChunk16: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 26.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-club-hl-turf-nino-team-solar-yellow-2-core-black-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291523/750/bota-adidas-f50-club-hl-turf-nino-naranja-1.jpg",
@@ -115935,9 +115983,6 @@ const minedBootProductsChunk16: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk17: BootProduct[] = [
   {
     id: "futbolemotion-adidas-adidas-f50-elite-fg-tunit-y-3-fg",
     brand: "adidas",
@@ -116183,7 +116228,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 38.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-club-ft-turf-nino-white-zero-met-team-royal-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291710/750/bota-adidas-predator-club-ft-turf-kinder-jude-bellingham-blanco-1.jpg",
@@ -116200,7 +116245,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-club-ft-turf-core-black-white-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291347/750/bota-adidas-predator-club-ft-turf-negro-1.jpg",
@@ -116254,7 +116299,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 39.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-club-hl-turf-nino-white-tursol-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335802/750/bota-adidas-predator-club-hl-turf-nino-blanco-1.jpg",
@@ -116361,7 +116406,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-league-ft-fg-nino-lucid-red-core-black-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291410/750/bota-adidas-predator-league-ft-fg-nino-rojo-1.jpg",
@@ -116423,7 +116468,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-league-l-mg-signal-core-ftwr-white-beam-orange",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/273029/750/bota-adidas-predator-league-mg-coral-1.jpg",
@@ -116554,7 +116599,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 43.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-lucid-ray-blue-ftwr-white-team-royal-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291222/750/zapatilla-adidas-super-sala-iii-lucid-ray-blue-ftwr-white-team-royal-blue-1.jpg",
@@ -116598,7 +116643,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 17.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Fcancha-nino-marino-blanco",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/273339/750/zapatilla-joma-cancha-nino-azul-oscuro-1.jpg",
@@ -116615,7 +116660,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 37.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Fmaxima-2622-blanco-indoor-blanco",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340476/750/zapatilla-joma-maxima-2622-blanco-indoor-blanco-1.jpg",
@@ -116632,7 +116677,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 34.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Fmundial-indoor-royal-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340479/750/zapatilla-joma-mundial-indoor-royal-1.jpg",
@@ -116650,7 +116695,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 24.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Fpowerful-nino-royal",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340497/750/zapatilla-joma-powerful-jr-2604-royal-indoor-azul-1.jpg",
@@ -116668,7 +116713,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 24.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Fsala-max-nino-azul-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340496/750/zapatilla-joma-sala-max-jr-2604-azul-indoor-azul-1.jpg",
@@ -116686,7 +116731,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 30.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftoledo-nino-blanco-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/273331/750/zapatilla-joma-toledo-nino-blanco-1.jpg",
@@ -116704,7 +116749,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 24.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftoledo-nino-marino-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340492/750/zapatilla-joma-toledo-jr-2603-marino-indoor-azul-1.jpg",
@@ -116731,7 +116776,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 15.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftoledo-nino-royal-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/273332/750/zapatilla-joma-toledo-nino-azul-electrico-1.jpg",
@@ -116749,7 +116794,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 15.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftoledo-nino-royal-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340494/750/zapatilla-joma-toledo-jr-2604-royal-indoor-azul-1.jpg",
@@ -116783,7 +116828,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-in-negro",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/165464/750/zapatilla-joma-top-flex-negro-1.jpg",
@@ -116809,7 +116854,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 57.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-marino-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/273313/750/zapatilla-joma-top-flex-marino-1.jpg",
@@ -116826,7 +116871,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 57.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-multicolor-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340485/750/zapatilla-joma-top-flex-multicolor-1.jpg",
@@ -116940,7 +116985,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 14.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-nino-azul-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/323011/750/zapatilla-joma-top-flex-nino-azul-1.jpg",
@@ -116958,7 +117003,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 21.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-nino-azul-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340491/750/zapatilla-joma-top-flex-jr-2634-azul-indoor-azul-1.jpg",
@@ -116976,7 +117021,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 24.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-nino-blanco",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/273333/750/zapatilla-joma-top-flex-nino-blanco-1.jpg",
@@ -116994,7 +117039,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 37.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-nino-blanco-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340493/750/zapatilla-joma-top-flex-jr-2602-blanco-indoor-blanco-1.jpg",
@@ -117021,7 +117066,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 28.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-nino-blanco-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340495/750/zapatilla-joma-top-flex-nino-blanco-1.jpg",
@@ -117039,7 +117084,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 21.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-nino-marino-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/273338/750/zapatilla-joma-top-flex-nino-marino-1.jpg",
@@ -117057,7 +117102,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 21.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-nino-marino-2",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/273334/750/zapatilla-joma-top-flex-nino-marino-1.jpg",
@@ -117075,7 +117120,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 45.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-nino-verde-fluor-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340498/750/zapatilla-joma-top-flex-junior-barefoot-2611-verde-fluor-indoor-verde-1.jpg",
@@ -117258,7 +117303,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 57.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-ultralight-2602-blanco-azul",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340482/750/zapatilla-joma-top-flex-ultralight-2602-blanco-azul-indoor-blanco-1.jpg",
@@ -117293,7 +117338,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 38.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fkelme%2Fprecision-blanco",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/225288/750/zapatilla-kelme-precision-blanco-1.jpg",
@@ -117742,7 +117787,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 58.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fcontinental-v2-blanco-12",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/330395/750/zapatilla-munich-continental-v2-blanco-1.jpg",
@@ -117769,7 +117814,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-cinta-adhesiva-nino-amarillo",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/251016/750/zapatilla-munich-g-3-nino-velcro-amarillo-1.jpg",
@@ -117787,7 +117832,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 38.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-cinta-adhesiva-nino-azul-marino",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/251015/750/zapatilla-munich-g-3-nino-velcro-azul-oscuro-1.jpg",
@@ -117805,7 +117850,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 52.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-cinta-adhesiva-nino-azul-marino-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/251019/750/zapatilla-munich-g-3-nino-velcro-azul-oscuro-1.jpg",
@@ -117823,7 +117868,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-cinta-adhesiva-nino-blanco-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/251017/750/zapatilla-munich-g-3-nino-velcro-blanco-1.jpg",
@@ -117841,7 +117886,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-cinta-adhesiva-nino-blanco-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/251018/750/zapatilla-munich-g-3-nino-velcro-blanco-1.jpg",
@@ -117884,7 +117929,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 55.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-blanco-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/330401/750/zapatilla-munich-g-3-blanco-1.jpg",
@@ -117910,7 +117955,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-multicolor",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/330400/750/zapatilla-munich-g-3-multicolor-1.jpg",
@@ -117927,7 +117972,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 42.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-negro-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340697/750/zapatilla-munich-g-3-negro-1.jpg",
@@ -117953,7 +117998,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 37.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-verde",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/278564/750/zapatilla-munich-g-3-verde-1.jpg",
@@ -117971,7 +118016,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 55.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-nino-amarillo",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/251021/750/zapatilla-munich-g-3-nino-amarillo-1.jpg",
@@ -117989,7 +118034,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 38.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-nino-azul",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/330408/750/zapatilla-munich-g-3-kid-azul-1.jpg",
@@ -118007,7 +118052,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 49.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-nino-azul-marino",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/251020/750/zapatilla-munich-g-3-nino-azul-oscuro-1.jpg",
@@ -118025,7 +118070,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 49.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-nino-blanco-3",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/330406/750/zapatilla-munich-g-3-kid-blanco-1.jpg",
@@ -118052,7 +118097,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 56.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-nino-green",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/251023/750/zapatilla-munich-g-3-nino-verde-1.jpg",
@@ -118070,7 +118115,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-nino-multicolor-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/330407/750/zapatilla-munich-g-3-kid-multicolor-1.jpg",
@@ -118088,7 +118133,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg3-profit-cinta-adhesiva-nino-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/154622/750/zapatilla-munich-g3-profit-cinta-adhesiva-nino-negro-1.jpg",
@@ -118115,7 +118160,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg3-profit-cinta-adhesiva-nino-blanco-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/174935/750/zapatilla-munich-g3-profit-cinta-adhesiva-nino-blanco-1.jpg",
@@ -118133,7 +118178,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg3-profit-velcro-nino-blanco-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/135159/750/zapatilla-munich-g3-profit-velcro-nino-blanco-1.jpg",
@@ -118160,7 +118205,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 30.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg3-profit-velcro-nino-marino-blanco",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/135171/750/zapatilla-munich-g3-profit-velcro-nino-marino-blanco-1.jpg",
@@ -118187,7 +118232,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 38.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg3-profit-velcro-nino-nulo",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/135160/750/zapatilla-munich-g3-profit-velcro-nino-nulo-1.jpg",
@@ -118213,7 +118258,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-profit-207-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/161059/750/zapatilla-munich-g-3-profit-207-blanco-1.jpg",
@@ -118230,7 +118275,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg3-profit-blanco-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/135184/750/zapatilla-munich-g3-profit-blanco-1.jpg",
@@ -118256,7 +118301,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg3-profit-marino-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/135202/750/zapatilla-munich-g3-profit-marino-1.jpg",
@@ -118273,7 +118318,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg3-profit-negro-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/135185/750/zapatilla-munich-g3-profit-negro-1.jpg",
@@ -118300,7 +118345,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 47.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg-3-profit-207-nino-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/161032/750/zapatilla-munich-g-3-kid-profit-207-blanco-1.jpg",
@@ -118318,7 +118363,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg3-profit-nino-blanco-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/135139/750/zapatilla-munich-g3-profit-nino-blanco-1.jpg",
@@ -118345,7 +118390,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg3-profit-nino-marino",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/135158/750/zapatilla-munich-g3-profit-nino-marino-1.jpg",
@@ -118372,7 +118417,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg3-profit-nino-negro-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/135140/750/zapatilla-munich-g3-profit-nino-negro-1.jpg",
@@ -118399,7 +118444,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 33.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fg3-profit-nino-negro-fucsia",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/135144/750/zapatilla-munich-g3-profit-nino-negro-fucsia-1.jpg",
@@ -118469,7 +118514,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fgresca-nino-velcro-negro-amarillo",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/123982/750/zapatilla-munich-gresca-nino-velcro-negro-amarillo-1.jpg",
@@ -118496,7 +118541,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 50.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fjr-gresca-vco-azul-blanca",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/101746/750/zapatilla-munich-jr-gresca-vco-azul-blanca-1.jpg",
@@ -118523,7 +118568,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fjr-gresca-vco-blanca-azul",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/101747/750/zapatilla-munich-jr-gresca-vco-blanca-azul-1.jpg",
@@ -118610,7 +118655,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 55.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fgresca-azul-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/278559/750/zapatilla-munich-gresca-azul-1.jpg",
@@ -118706,7 +118751,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 49.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fgresca-marino-nacar",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/119562/750/zapatilla-munich-gresca-marino-nacar-1.jpg",
@@ -118793,7 +118838,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 49.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla-de-futbol-sala%2Fmunich%2Fgresca-rojo-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/116456/750/zapatilla-de-futbol-sala-munich-gresca-rojo-1.jpg",
@@ -118847,7 +118892,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 49.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fgresca-nino-negro-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/251014/750/zapatilla-munich-gresca-nino-negro-1.jpg",
@@ -118865,7 +118910,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 45.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fgresca-nino-negro-amarillo",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/123980/750/zapatilla-munich-gresca-nino-negro-amarillo-1.jpg",
@@ -118892,7 +118937,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 52.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fjr-gresca-azul",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/96485/750/zapatilla-munich-jr-gresca-azul-1.jpg",
@@ -118919,7 +118964,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 55.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fjr-gresca-blanca",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/96484/750/zapatilla-munich-jr-gresca-blanca-1.jpg",
@@ -118988,7 +119033,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 32.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fmunich%2Fmundial-turf-black-yellow",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/154701/750/bota-munich-mundial-turf-black-yellow-1.jpg",
@@ -119005,7 +119050,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 38.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fmunich%2Fmundial-turf-blanco",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/174901/750/bota-munich-mundial-turf-blanco-1.jpg",
@@ -119032,7 +119077,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 37.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fone-2.0-nino-azul",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340699/750/zapatilla-munich-one-2.0-nino-azul-1.jpg",
@@ -119050,7 +119095,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 37.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fone-2.0-nino-blanco",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340700/750/zapatilla-munich-one-2.0-nino-blanco-1.jpg",
@@ -119067,7 +119112,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fone-blanco-4",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340701/750/zapatilla-munich-one-blanco-1.jpg",
@@ -119085,7 +119130,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 47.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fone-nino-blanco-2",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/330402/750/zapatilla-munich-one-kid-blanco-1.jpg",
@@ -119103,7 +119148,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fone-nino-blanco-3",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/330404/750/zapatilla-munich-one-kid-blanco-1.jpg",
@@ -119121,7 +119166,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fone-nino-gris-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/330405/750/zapatilla-munich-one-kid-gris-1.jpg",
@@ -119139,7 +119184,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 47.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Fone-nino-multicolor",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/330403/750/zapatilla-munich-one-kid-multicolor-1.jpg",
@@ -119182,7 +119227,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 47.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fmunich%2Frondo-multicolor",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/278574/750/zapatilla-munich-rondo-multicolor-1.jpg",
@@ -119199,7 +119244,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2F442-academy-fg-v2-navy",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/280544/750/bota-new-balance-442-akademie-fg-v2-azul-oscuro-1.jpg",
@@ -119217,7 +119262,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 17.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2F442-academy-fg-v2-nino-navy",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/280537/750/bota-new-balance-king-liga-it-azul-oscuro-1.jpg",
@@ -119380,7 +119425,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2F442-v2-pro-leather-fg-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/168949/750/bota-new-balance-442-v2-pro-leather-fg-negro-1.jpg",
@@ -119440,7 +119485,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 53.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2F442-pro-turf-v2-navy",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/280541/750/bota-new-balance-442-pro-turf-v2-navy-1.jpg",
@@ -119483,7 +119528,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 49.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2F442-v2-team-leather-turf-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/168953/750/bota-new-balance-442-v2-team-leather-turf-negro-1.jpg",
@@ -119527,7 +119572,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 23.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2F442-v2-academy-fg-nino-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/168944/750/bota-new-balance-442-v2-academy-fg-nino-negro-1.jpg",
@@ -119544,7 +119589,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 43.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2F442-v2-team-leather-fg-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/168952/750/bota-new-balance-442-v2-team-leather-fg-negro-1.jpg",
@@ -119561,7 +119606,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 29.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnew-balance%2Faudazo-v6-control-in-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/188547/750/zapatilla-new-balance-audazo-v6-control-in-white-1.jpg",
@@ -119578,7 +119623,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ffuron-destroy-fg-v7-white-solar-blue-solar-pink",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/231783/750/bota-new-balance-furon-destroy-fg-v7-naranja-1.jpg",
@@ -119596,7 +119641,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 20.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ffuron-dispatch-fg-v7-nino-white-gold-met.-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/231786/750/bota-new-balance-furon-dispatch-fg-v7-kinder-naranja-1.jpg",
@@ -119811,7 +119856,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 27.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ffuron-team-fg-v8-nino-energy-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/280553/750/bota-new-balance-furon-team-fg-v8-fur-kinder-rojo-1.jpg",
@@ -119829,7 +119874,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ffuron-team-fg-v9-nino-white-alkaline-green",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336488/750/bota-new-balance-furon-team-fg-v9-kinder-blanco-1.jpg",
@@ -119846,7 +119891,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ffuron-womens-tea-mg-punch-yellow",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/309117/750/bota-new-balance-furon-team-mg-frau-amarillo-1.jpg",
@@ -119864,7 +119909,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 27.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ffuron-team-nino-fg-punch-yellow",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/309108/750/bota-new-balance-furon-team-kinder-fg-amarillo-1.jpg",
@@ -119983,7 +120028,7 @@ const minedBootProductsChunk17: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 40.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ftekela-magique-fg-v4-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/220767/750/bota-new-balance-tekela-magique-fg-v4-black-1.jpg",
@@ -120035,6 +120080,9 @@ const minedBootProductsChunk17: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk18: BootProduct[] = [
   {
     id: "futbolemotion-new-balance-new-balance-tekela-pro-low-laced-fg-v5-fg-4",
     brand: "New Balance",
@@ -120086,9 +120134,6 @@ const minedBootProductsChunk17: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk18: BootProduct[] = [
   {
     id: "futbolemotion-new-balance-new-balance-tekela-pro-low-laced-mg-v5-mg",
     brand: "New Balance",
@@ -120124,7 +120169,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ftekela-team-fg-v5-blue-gemstone",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/280562/750/bota-new-balance-tekela-team-fg-v5-azul-1.jpg",
@@ -120150,7 +120195,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 53.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ftekela-team-low-fg-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/309105/750/bota-new-balance-tekela-team-low-laced-fg-v5-negro-1.jpg",
@@ -120168,7 +120213,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 27.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ftekela-team-low-fg-nino-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/309109/750/bota-new-balance-tekela-team-low-fg-nino-black-1.jpg",
@@ -120186,7 +120231,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 27.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ftekela-team-low-laced-fg-v5-nino-blue-gemstone",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/280555/750/bota-new-balance-tekela-team-low-schnursenkel-fg-v5-fur-kinder-azul-1.jpg",
@@ -120204,7 +120249,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ftekela-team-low-laced-fg-v5-nino-harbor-grey-black-cement",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336491/750/bota-new-balance-tekela-team-low-laced-fg-v5-nino-gris-1.jpg",
@@ -120222,7 +120267,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ftekela-team-low-laced-fg-v5-nino-metallic-blue-alkaline-green",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336490/750/bota-new-balance-tekela-team-low-laced-fg-v5-kinder-azul-1.jpg",
@@ -120240,7 +120285,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 27.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ftekela-team-low-laced-fg-v5-nino-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/280574/750/bota-new-balance-kinder-tekela-team-low-laced-fg-v5-blanco-1.jpg",
@@ -120257,7 +120302,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ftekela-womens-te-mg-black-100",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/309121/750/bota-new-balance-tekela-team-mg-damen-negro-1.jpg",
@@ -120300,7 +120345,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 57.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ftekela-team-turf-v5-blue-gemstone",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/280564/750/bota-new-balance-tekela-team-turf-v5-azul-1.jpg",
@@ -120458,7 +120503,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 58.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-16-academy-fgmg-nino-burgundy-crush-mtlc-silver-univ-red-fossil",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/321480/750/bota-nike-air-zoom-mercurial-vapor-16-academy-fgmg-kinder-rojo-1.jpg",
@@ -120484,7 +120529,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 53.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fair-zoom-mercurial-vapor-16-academy-ic-racer-blue-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/299708/750/zapatilla-nike-air-zoom-mercurial-vapor-16-academy-ic-azul-1.jpg",
@@ -120510,7 +120555,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 56.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-16-academy-turf-burgundy-crush-mtlc-silver-univ-red-fossil",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/321548/750/bota-nike-air-zoom-mercurial-vapor-16-academy-turf-rojo-1.jpg",
@@ -120564,7 +120609,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-16-pro-fg-nino-magic-flamingo-black-total-crimson",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/268855/750/bota-nike-zm-vapor-16-pro-fg-nino-rosa-1.jpg",
@@ -120671,7 +120716,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 55.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-academy-fgmg-nino-multi-color-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/321475/750/bota-nike-air-zoom-mercurial-vapor-17-academy-fgmg-t-nino-multicolor-1.jpg",
@@ -120778,7 +120823,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-club-fgmg-nino-white-dusty-cactus",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/343527/750/bota-nike-air-zoom-mercurial-vapor-17-club-fgmg-nino-blanco-1.jpg",
@@ -120946,7 +120991,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-academy-fgmg-x-lego-col-gs-nino-hyper-pink-univ-gold-green-strike-black-mtlc",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/321478/750/bota-nike-air-zoom-mercurial-vapor-academy-fgmg-x-lego-col-gs-nino-hyper-pink-univ-gold-green-strike-black-mtlc-1.jpg",
@@ -121080,7 +121125,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 55.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-high-academy-fgmg-t-nino-multi-color-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/321456/750/bota-nike-phantom-6-high-academy-fgmg-t-nino-multi-color-black-1.jpg",
@@ -121107,7 +121152,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-high-academy-turf-nino-brt-crimson-black-brt-crimson",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336627/750/bota-nike-phantom-6-high-academy-turf-rojo-1.jpg",
@@ -121134,7 +121179,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-high-academy-turf-nino-racer-blue-pink-blast-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/301000/750/bota-nike-phantom-6-high-academy-turf-nino-azul-1.jpg",
@@ -121274,7 +121319,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 57.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-academy-ag-nino-brt-crimson-black-brt-crimson",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336630/750/bota-nike-phantom-6-low-academy-ag-rojo-1.jpg",
@@ -121328,7 +121373,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 38.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-academy-fgmg-nino-black-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/268819/750/bota-nike-phantom-6-low-acad-fgmg-nino-negro-1.jpg",
@@ -121346,7 +121391,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 57.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-academy-fgmg-nino-burgundy-crush-univ-red-fossil",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/321461/750/bota-nike-phantom-6-low-academy-fgmg-kinder-rojo-1.jpg",
@@ -121373,7 +121418,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-academy-fgmg-nino-white-dusty-cactus-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/343512/750/bota-nike-phantom-6-low-academy-fgmg-nino-blanco-1.jpg",
@@ -121390,7 +121435,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fphantom-6-low-academy-ic-racer-blue-pink-blast-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/299693/750/zapatilla-nike-phantom-6-low-academy-ic-azul-1.jpg",
@@ -121408,7 +121453,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 57.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fphantom-6-low-academy-ic-nino-white-dusty-cactus-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/343438/750/zapatilla-nike-phantom-6-low-academy-ic-nino-blanco-1.jpg",
@@ -121603,7 +121648,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-pro-fgmg-nino-racer-blue-pink-blast-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/301005/750/bota-nike-phantom-6-low-pro-fgmg-nino-azul-1.jpg",
@@ -121673,7 +121718,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fnike-streetgato-nino-smoke-grey-metallic-silver-photon-dust",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/281091/750/zapatilla-nike-nike-streetgato-nino-smoke-grey-metallic-silver-photon-dust-1.jpg",
@@ -121691,7 +121736,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fstreet-gato-nino-black-summit-white-off-noir",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/158168/750/zapatilla-nike-street-gato-nino-negro-1.jpg",
@@ -121797,7 +121842,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fjr-tiempo-streetgato-whitegridiron-moon-particle",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336346/750/zapatilla-nike-jr-tiempo-streetgato-whitegridiron-moon-particle-1.jpg",
@@ -121851,7 +121896,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 37.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Ftiempo-legend-10-academy-fgmg-nino-black-black-deep-jungle",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/232506/750/bota-nike-tiempo-legend-10-akademie-fg-mg-fur-kinder-negro-1.jpg",
@@ -121886,7 +121931,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 38.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Flegend-10-academy-ic-nino-black-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/268801/750/zapatilla-nike-kinder-legend-10-akademie-ic-negro-1.jpg",
@@ -122058,6 +122103,15 @@ const minedBootProductsChunk18: BootProduct[] = [
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336709/750/bota-nike-tiempo-maestro-academy-sg-pro-anti-clog-negro-1.jpg",
         sizes: ["39", "40", "40.5", "41", "42", "42.5", "43"],
       },
+      {
+        store: "ForumSport",
+        price: 63.89,
+        shipping: 3.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46163033745&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001126039-00-P-X-20260708154308.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzQxNnxpbWFnZS9qcGVnfGFEUTFMMmhoTVM4eE16ZzRNRFF4TVRneE5UazJOaTl0WldScFlYTmZNVEF3TVRFeU5qQXpPVjh3TUY5UVgxZ3RNakF5TmpBM01EZ3hOVFF6TURndWFuQm58N2U0MTUwMGI0ZmU5YTA2ZmQwYzFhNzZmOTZmMmE5NThjOTE2OWI1NGE2YTAyOTExMTcxYTYxOGI3N2JhNTFlYQ&feedId=58083&k=609a69adac9aaf782fd94629e1b6d8025992f69f",
+        sizes: ["42", "44"],
+      },
     ],
   },
   {
@@ -122070,7 +122124,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Ftiempo-maestro-academy-turf-nino-multi-color-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/321470/750/bota-nike-tiempo-maestro-academy-turf-t-nino-multicolor-1.jpg",
@@ -122132,7 +122186,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Ftiempo-maestro-club-ic-whiteblur-brt-crimson",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336353/750/zapatilla-nike-tiempo-maestro-club-ic-whiteblur-brt-crimson-1.jpg",
@@ -122168,7 +122222,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 37.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Ftiempo-maestro-club-turf-nino-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336649/750/bota-nike-tiempo-maestro-club-turf-kinder-negro-1.jpg",
@@ -122413,7 +122467,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Ftiempo-streetgato-nino-chalk-lemon-venom-moon-particle",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336347/750/zapatilla-nike-tiempo-streetgato-nino-chalk-lemon-venom-moon-particle-1.jpg",
@@ -122502,7 +122556,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 27.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fzoom-mercurial-vapor-16-club-fgmg-nino-black-ice-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/268840/750/zapatilla-nike-vapor-16-club-fgmg-nino-negro-1.jpg",
@@ -122519,7 +122573,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpantofola-doro%2Femidio-fg-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/300313/750/bota-pantofola-doro-emidio-on-fg-putp-nera-vitello-neroverde-negro-1.jpg",
@@ -122536,7 +122590,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 30.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpantofola-doro%2Flazzarini-premio-fg-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/304275/750/bota-pantofola-doro-lazzarini-premio-fg-negro-1.jpg",
@@ -122571,7 +122625,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 20.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpantofola-doro%2Flazzarini-squadra-fg-nino-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/304276/750/bota-pantofola-doro-junior-lazzarini-squadra-fg-negro-1.jpg",
@@ -122622,7 +122676,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpantofola-doro%2Flazzarini-x-tacchettee-fgag-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/324632/750/bota-pantofola-doro-lazzarini-tacchettee-fgag-puct-verde-vitello-neroverde-negro-1.jpg",
@@ -122769,7 +122823,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 43.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-8-pro-fgag-nino-heat-fire-black-ravish",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/271548/750/bota-puma-kinder-future-8-pro-fgag-naranja-1.jpg",
@@ -122796,7 +122850,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 49.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-8-pro-fgag-nino-white-black-glowing-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/265070/750/bota-puma-kinder-future-8-pro-fg-ag-blanco-1.jpg",
@@ -122814,7 +122868,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 40.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-creativity-fgag-nino-puma-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/285621/750/bota-puma-future-9-match-creativity-fgag-kinder-blanco-1.jpg",
@@ -122831,7 +122885,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 42.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-fgag-mujer-sugared-almond-white-ultra-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329614/750/bota-puma-future-9-match-fgag-damen-beige-1.jpg",
@@ -122857,7 +122911,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 42.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-fusion-fgag-puma-black-intense-mint-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329653/750/bota-puma-future-9-match-fusion-fgag-negro-1.jpg",
@@ -122875,7 +122929,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 28.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-ll-mg-nino-puma-red-puma-white-glowing-red-puma-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/285643/750/bota-puma-future-9-match-ll-mg-kinder-rojo-1.jpg",
@@ -122893,7 +122947,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-ll-mg-nino-sugared-almond-white-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329622/750/bota-puma-future-9-match-ll-mg-kinder-beige-1.jpg",
@@ -122920,7 +122974,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 31.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-ll-turf-mid-nino-sugared-almond-white-red-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329623/750/bota-puma-future-9-match-ll-turf-mid-kinder-beige-1.jpg",
@@ -122946,7 +123000,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 56.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-mg-puma-black-intense-mint-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329652/750/bota-puma-future-9-match-mg-negro-1.jpg",
@@ -122963,7 +123017,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-mg-sugared-almond-white-ultra-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329611/750/bota-puma-future-9-match-mg-beige-1.jpg",
@@ -122998,7 +123052,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 34.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-mg-nino-sugared-almond-puma-white-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329619/750/bota-puma-future-9-match-mg-nino-beige-1.jpg",
@@ -123024,7 +123078,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 56.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-playmaker-mg-white-vibrant-blue-sunstream",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329679/750/bota-puma-future-9-match-playmaker-mg-blanco-1.jpg",
@@ -123041,7 +123095,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 42.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-turf-puma-black-glowing-red-strong-gray",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/285573/750/bota-puma-future-9-match-turf-negro-1.jpg",
@@ -123058,7 +123112,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-turf-sugared-almond-white-ultra-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329613/750/bota-puma-future-9-match-turf-beige-1.jpg",
@@ -123084,7 +123138,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 38.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fpuma%2Ffuture-9-play-it-ultra-blue-white-luminous-blue-fizzy-mel",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/339260/750/zapatilla-puma-future-9-play-indoor-azul-1.jpg",
@@ -123119,7 +123173,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-play-mg-sugared-almond-white-ultra-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329616/750/bota-puma-future-9-play-mg-beige-1.jpg",
@@ -123137,7 +123191,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 26.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-play-mg-nino-sugared-almond-puma-white-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329624/750/bota-puma-future-9-play-mg-kinder-beige-1.jpg",
@@ -123164,7 +123218,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-pro-fgag-nino-black-intense-mint-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329654/750/bota-puma-future-9-pro-fgag-kinder-negro-1.jpg",
@@ -123236,7 +123290,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 43.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-pro-fgag-nino-red-white-glowing-red-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/285531/750/bota-puma-future-9-pro-fgag-kinder-rojo-1.jpg",
@@ -123263,7 +123317,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-pro-fgag-nino-sugared-almond-puma-white-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329617/750/bota-puma-future-9-pro-fgag-kinder-beige-1.jpg",
@@ -123290,7 +123344,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 54.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-pro-fgag-nino-ultra-blue-white-luminous-blue-fizzy-mel",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/338926/750/bota-puma-future-9-pro-fgag-kinder-azul-1.jpg",
@@ -123542,7 +123596,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 39.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fpuma%2Fibero-v-puma-white-green-glare",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329681/750/zapatilla-puma-ibero-v-blanco-1.jpg",
@@ -123568,7 +123622,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 55.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Fking-20-match-fgag-sugared-almond-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329644/750/bota-puma-king-20-match-fgag-beige-1.jpg",
@@ -123603,7 +123657,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 39.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Fking-20-match-fgag-ultra-blue-lime-squeeze-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/338954/750/bota-puma-king-20-match-fgag-azul-1.jpg",
@@ -123639,7 +123693,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 29.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Fking-20-match-fgag-nino-sugared-almond-puma-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329645/750/bota-puma-king-20-match-fgag-kinder-beige-1.jpg",
@@ -123666,7 +123720,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 32.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Fking-20-match-fgag-nino-white-poison-pink-bright-aqua",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/307311/750/bota-puma-king-20-match-fgag-nino-blanco-1.jpg",
@@ -123884,7 +123938,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 25.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fpuma%2Ftruco-iv-white-green-glare",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329683/750/zapatilla-puma-truco-iv-blanco-1.jpg",
@@ -123920,7 +123974,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 20.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fpuma%2Ftruco-iv-nino-white-green-glare-blue-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329684/750/zapatilla-puma-truco-iv-nino-blanco-1.jpg",
@@ -123947,7 +124001,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Fultra-7-match-fgag-nino-puma-black-intense-mint",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329660/750/bota-puma-ultra-7-match-fgag-kinder-negro-1.jpg",
@@ -123983,7 +124037,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Fultra-7-match-fgag-nino-ultra-red-black-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329639/750/bota-puma-ultra-7-match-fgag-kinder-blanco-1.jpg",
@@ -124046,7 +124100,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Fultra-7-match-mg-nino-ultra-red-puma-black-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329640/750/bota-puma-ultra-7-match-mg-nino-blanco-1.jpg",
@@ -124064,7 +124118,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 31.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Fultra-7-match-turf-nino-ultra-red-puma-black-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329641/750/bota-puma-ultra-7-match-turf-kinder-blanco-1.jpg",
@@ -124090,7 +124144,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 46.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fpuma%2Fultra-7-play-it-ultra-blue-icy-blue-black-lime-squeeze",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/339263/750/zapatilla-puma-ultra-7-play-it-azul-1.jpg",
@@ -124161,7 +124215,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 50.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Fultra-nitro-7-match-advanced-level-mg-white-blue-pink-yellow",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329671/750/bota-puma-ultra-nitro-7-match-advanced-level-mg-white-blue-pink-yellow-1.jpg",
@@ -124502,7 +124556,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Fultra-nitro-7-ultimate-nino-fg-ultra-red-black-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329637/750/bota-puma-ultra-nitro-7-ultimate-nino-fg-ultra-red-black-white-1.jpg",
@@ -124554,7 +124608,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Funder-armour%2Fmagnetico-pro-4-fg-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/263552/750/bota-under-armour-magnetico-pro-4-fg-black-1.jpg",
@@ -124571,7 +124625,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 55.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Funder-armour%2Fmagnetico-pro-4-fg-green",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/263553/750/bota-under-armour-magnetico-pro-4-fg-verde-1.jpg",
@@ -124588,7 +124642,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Funder-armour%2Fmagnetico-pro-4-fg-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/263554/750/bota-under-armour-magnetico-pro-4-fg-rojo-1.jpg",
@@ -124606,7 +124660,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Funder-armour%2Fmagnetico-select-6-fg-nino-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/387939/750/bota-under-armour-magnetico-select-6-fg-jr-multicolor-1.jpg",
@@ -124624,7 +124678,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Funder-armour%2Fmagnetico-select-6-fg-nino-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/411673/750/bota-under-armour-magnetico-select-6-fg-nino-blanco-1.jpg",
@@ -124702,7 +124756,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 28.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Funder-armour%2Fshadow-select-4-fg-jr-grey",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/387940/750/bota-under-armour-shadow-select-4-fg-kinder-multicolor-1.jpg",
@@ -124720,7 +124774,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 47.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Funder-armour%2Fshadow-select-4-fg-nino-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/411672/750/bota-under-armour-shadow-select-4-fg-nino-azul-1.jpg",
@@ -124728,6 +124782,9 @@ const minedBootProductsChunk18: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk19: BootProduct[] = [
   {
     id: "futbolemotion-under-armour-under-armour-ua-magnetico-select-5-fg-nino-fg-ninos",
     brand: "Under Armour",
@@ -124738,7 +124795,7 @@ const minedBootProductsChunk18: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 26.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Funder-armour%2Fua-magnetico-select-5-fg-nino-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/271186/750/bota-under-armour-kinder-ua-magnetico-auswahlen-5-fg-negro-1.jpg",
@@ -124780,9 +124837,6 @@ const minedBootProductsChunk18: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk19: BootProduct[] = [
   {
     id: "gigasportch-adidas-f50-league-fg7mg-nocken-gelb-ag",
     brand: "Adidas",
@@ -131446,6 +131500,9 @@ const minedBootProductsChunk19: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk20: BootProduct[] = [
   {
     id: "sportisgoodes-adidas-botas-de-futbol-adidas-copa-pure-iii-club-fg-mg-fg-mg",
     brand: "Adidas",
@@ -131587,9 +131644,6 @@ const minedBootProductsChunk19: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk20: BootProduct[] = [
   {
     id: "sportisgoodes-adidas-botas-de-futbol-adidas-copa-pure-iii-elite-fg-fg-id9041",
     brand: "Adidas",
@@ -132757,7 +132811,7 @@ const minedBootProductsChunk20: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 54.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-club-fg-mg-zero-metallic-dark-blue-lucid-ray-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335794/750/bota-adidas-copa-pure-iv-club-fg-mg-zero-metallic-dark-blue-lucid-ray-blue-1.jpg",
@@ -134340,7 +134394,7 @@ const minedBootProductsChunk20: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-club-fgmg-lucid-ray-blue-team-solar-yellow-2-lucid-aqua",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291519/750/bota-adidas-f50-club-fgmg-azul-1.jpg",
@@ -138093,7 +138147,7 @@ const minedBootProductsChunk20: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-league-fgmg-beam-orange-lucid-blue-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/272943/750/bota-adidas-f50-league-fg-mg-naranja-1.jpg",
@@ -139100,7 +139154,7 @@ const minedBootProductsChunk20: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Ff50-league-in-beam-orange-lucid-blue-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/272929/750/zapatilla-adidas-f50-league-in-naranja-1.jpg",
@@ -139178,7 +139232,7 @@ const minedBootProductsChunk20: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Ff50-league-in-lucid-ray-blue-team-solar-yellow-lucid-aqua",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291426/750/zapatilla-adidas-f50-league-in-azul-1.jpg",
@@ -139455,7 +139509,7 @@ const minedBootProductsChunk20: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-league-mg-team-solar-yellow-2-core-black-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291433/750/bota-adidas-f50-league-mg-naranja-1.jpg",
@@ -139631,7 +139685,7 @@ const minedBootProductsChunk20: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 56.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-league-mid-fgmg-team-solar-yellow-core-black-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291284/750/bota-adidas-f50-league-mid-fgmg-naranja-1.jpg",
@@ -143622,6 +143676,9 @@ const minedBootProductsChunk20: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk21: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-adidas-predator-accuracy-sg-sg",
     brand: "Adidas",
@@ -143819,9 +143876,6 @@ const minedBootProductsChunk20: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk21: BootProduct[] = [
   {
     id: "sportisgoodes-adidas-botas-de-futbol-adidas-predator-club-fg-fg-ig7758",
     brand: "Adidas",
@@ -144042,7 +144096,7 @@ const minedBootProductsChunk21: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 50.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-club-l-fgmg-white-tursol-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335810/750/bota-adidas-predator-club-fg-mg-blanco-1.jpg",
@@ -145531,7 +145585,7 @@ const minedBootProductsChunk21: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 47.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-club-turf-white-tursol-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335811/750/bota-adidas-predator-club-turf-white-tursol-core-black-1.jpg",
@@ -152144,7 +152198,7 @@ const minedBootProductsChunk21: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fpredator-league-ft-in-lucid-red-core-black-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291339/750/zapatilla-adidas-predator-league-ft-in-rojo-1.jpg",
@@ -153461,7 +153515,7 @@ const minedBootProductsChunk21: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 42.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-league-l-turf-signal-core-white-beam-orange",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/272957/750/bota-adidas-predator-league-turf-coral-1.jpg",
@@ -155701,6 +155755,9 @@ const minedBootProductsChunk21: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk22: BootProduct[] = [
   {
     id: "adidases-adidas-zapatilla-de-futbol-predator-pro-moqueta-tf",
     brand: "Adidas",
@@ -155895,9 +155952,6 @@ const minedBootProductsChunk21: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk22: BootProduct[] = [
   {
     id: "adidases-adidas-zapatilla-de-futbol-sala-super-sala-iii-indoor-ic",
     brand: "Adidas",
@@ -155975,7 +156029,7 @@ const minedBootProductsChunk22: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-crystal-white-hi-res-yellow-off-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335881/750/zapatilla-adidas-super-sala-iii-blanco-1.jpg",
@@ -156266,7 +156320,7 @@ const minedBootProductsChunk22: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 32.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-white-lime-burst-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/273225/750/zapatilla-adidas-super-sala-iii-white-lime-burst-core-black-1.jpg",
@@ -161328,7 +161382,7 @@ const minedBootProductsChunk22: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-league-turf-nino-clear-mint-core-black-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/339013/750/bota-adidas-copa-pure-iv-league-turf-nino-verde-1.jpg",
@@ -161391,7 +161445,7 @@ const minedBootProductsChunk22: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-league-turf-nino-zero-metallic-dark-blue-lucid-ray-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335792/750/bota-adidas-copa-pure-iv-league-turf-nino-zero-metallic-dark-blue-lucid-ray-blue-1.jpg",
@@ -162359,7 +162413,7 @@ const minedBootProductsChunk22: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 36.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-club-fgmg-nino-pulse-mint-night-navy-solar-lemon",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/339029/750/bota-adidas-f50-hyperfast-club-fg-mg-nino-verde-1.jpg",
@@ -162449,7 +162503,7 @@ const minedBootProductsChunk22: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-club-cinta-adhesiva-fgmg-nino-footwear-white-solar-purple-tursol",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335864/750/bota-adidas-f50-hyperfast-club-velcro-fg-mg-nino-blanco-1.jpg",
@@ -162512,7 +162566,7 @@ const minedBootProductsChunk22: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 39.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-club-turf-nino-white-solar-purple-tursol",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335865/750/bota-adidas-f50-hyperfast-club-turf-nino-blanco-1.jpg",
@@ -162693,7 +162747,7 @@ const minedBootProductsChunk22: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 55.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-league-fg-nino-pulse-mint-night-navy-solar-lemon",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/339037/750/bota-adidas-f50-hyperfast-league-fg-nino-verde-1.jpg",
@@ -163242,7 +163296,7 @@ const minedBootProductsChunk22: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 37.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-league-fgmg-nino-lucid-ray-blue-team-solar-yellow-2-lucid-aqua",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291448/750/bota-adidas-f50-league-fgmg-kinder-azul-1.jpg",
@@ -163323,7 +163377,7 @@ const minedBootProductsChunk22: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-league-fgmg-nino-team-solar-yellow-core-black-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291449/750/bota-adidas-f50-league-fgmg-nino-naranja-1.jpg",
@@ -164069,7 +164123,7 @@ const minedBootProductsChunk22: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 54.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-messi-club-turf-nino-ivory-semi-blue-burst-icey-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/333420/750/bota-adidas-f50-messi-club-turf-nino-blanco-1.jpg",
@@ -164212,7 +164266,7 @@ const minedBootProductsChunk22: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 33.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-messi-league-fgmg-nino-white-lucid-pink-flash-aqua",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291307/750/bota-adidas-f50-messi-league-fgmg-kinder-blanco-1.jpg",
@@ -165330,7 +165384,7 @@ const minedBootProductsChunk22: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-club-ft-turf-nino-core-black-white-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291703/750/bota-adidas-predator-club-ft-turf-kinder-negro-1.jpg",
@@ -165739,7 +165793,7 @@ const minedBootProductsChunk22: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-club-l-turf-nino-white-tursol-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335803/750/bota-adidas-predator-club-turf-nino-blanco-1.jpg",
@@ -166749,6 +166803,9 @@ const minedBootProductsChunk22: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk23: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-para-ninos-adidas-predator-elite-ll-fg-fg-ninos",
     brand: "Adidas",
@@ -166922,9 +166979,6 @@ const minedBootProductsChunk22: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk23: BootProduct[] = [
   {
     id: "sportisgoodes-adidas-botas-de-futbol-para-ninos-adidas-predator-league-ag-ag-ninos-ji1147",
     brand: "Adidas",
@@ -167160,7 +167214,7 @@ const minedBootProductsChunk23: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 41.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-league-fg-nino-footwear-white-tursol-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335804/750/bota-adidas-predator-league-fg-nino-footwear-white-tursol-core-black-1.jpg",
@@ -168109,7 +168163,7 @@ const minedBootProductsChunk23: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fpredator-league-ft-in-nino-core-black-white-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291407/750/zapatilla-adidas-predator-league-ft-in-nino-negro-1.jpg",
@@ -168408,7 +168462,7 @@ const minedBootProductsChunk23: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 40.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-league-ll-turf-nino-signal-core-white-beam-orange",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/272958/750/bota-adidas-predator-league-ll-turf-nino-coral-1.jpg",
@@ -172261,7 +172315,7 @@ const minedBootProductsChunk23: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Ftop-sala-competition-ii-nino-ftwr-white-lucid-ray-blue-solar-yellow",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291219/750/zapatilla-adidas-top-sala-competition-ii-kinder-blanco-1.jpg",
@@ -172387,7 +172441,7 @@ const minedBootProductsChunk23: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-league-ag-nino-white-solar-purple-tursol",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335866/750/bota-adidas-f50-hyperfast-league-ag-nino-blanco-1.jpg",
@@ -172450,7 +172504,7 @@ const minedBootProductsChunk23: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 55.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Ff50-hyperfast-league-in-nino-pulse-mint-night-navy-solar-lemon",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/339033/750/zapatilla-adidas-f50-hyperfast-league-indoor-nino-verde-1.jpg",
@@ -172531,7 +172585,7 @@ const minedBootProductsChunk23: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 59.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-league-mid-fg-nino-pulse-mint-night-navy-solar-lemon",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/339375/750/bota-adidas-f50-hyperfast-league-mid-fg-nino-verde-1.jpg",
@@ -172603,7 +172657,7 @@ const minedBootProductsChunk23: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 51.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-league-mid-fg-nino-white-solar-purple-tursol",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335861/750/bota-adidas-f50-hyperfast-league-mid-fg-nino-blanco-1.jpg",
@@ -172711,7 +172765,7 @@ const minedBootProductsChunk23: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 40.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Ftop-sala-competition-ii-nino-crystal-white-hi-res-yellow-off-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335880/750/zapatilla-adidas-top-sala-competition-ii-nino-blanco-1.jpg",
@@ -172779,7 +172833,7 @@ const minedBootProductsChunk23: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 35.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-nino-crystal-white-hi-res-yellow-off-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335882/750/zapatilla-adidas-super-sala-iii-nino-blanco-1.jpg",
@@ -173485,36 +173539,6 @@ const minedBootProductsChunk23: BootProduct[] = [
           { size: "27", price: 29.89, url: "https://www.awin1.com/pclick.php?p=45229568260&a=3013769&m=65912" },
         ],
       },
-      {
-        store: "FootStoreFR",
-        price: 30.18,
-        priceMax: 33.4,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-9639-white-multicolor-2.webp",
-        sizes: ["24", "26", "27"],
-        sizePrices: [
-          { size: "24", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "26", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "27", price: 30.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-        ],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 30.52,
-        priceMax: 33.77,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor",
-        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-9639-white-multicolor-2.webp",
-        sizes: ["24", "26", "27"],
-        sizePrices: [
-          { size: "24", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "26", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "27", price: 30.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-        ],
-      },
     ],
   },
   {
@@ -173830,7 +173854,7 @@ const minedBootProductsChunk23: BootProduct[] = [
     ],
   },
   {
-    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-f-g-ninos-4",
+    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-f-g-ninos-234857-3638",
     brand: "Hummel",
     model: "Botas de fútbol para niños Hummel Top Star 2.0 VC F.G",
     groundType: "",
@@ -173870,49 +173894,21 @@ const minedBootProductsChunk23: BootProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 30.18,
-        priceMax: 33.4,
+        price: 33.4,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-pink-a-boo",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-3638-pink-a-boo-7.webp",
-        sizes: ["28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
-        sizePrices: [
-          { size: "28", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "29", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "30", price: 30.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "31", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "32", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "33", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "34", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "35", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "36", price: 30.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "37", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "38", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-        ],
+        sizes: ["24", "25", "26"],
       },
       {
         store: "SportIsGoodFR",
-        price: 30.52,
-        priceMax: 33.77,
+        price: 33.77,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-pink-a-boo",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-3638-pink-a-boo-7.webp",
-        sizes: ["28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
-        sizePrices: [
-          { size: "28", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "29", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "30", price: 30.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "31", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "32", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "33", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "34", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "35", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "36", price: 30.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "37", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-          { size: "38", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
-        ],
+        sizes: ["24", "25", "26"],
       },
     ],
   },
@@ -174007,7 +174003,7 @@ const minedBootProductsChunk23: BootProduct[] = [
     ],
   },
   {
-    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-f-g-ninos-2",
+    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-2-0-vc-f-g-ninos-234857-9639",
     brand: "Hummel",
     model: "Botas de fútbol para niños Hummel Top Star 2.0 VC F.G",
     groundType: "",
@@ -174047,17 +174043,13 @@ const minedBootProductsChunk23: BootProduct[] = [
         priceMax: 33.4,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-9639-white-multicolor-2.webp",
-        sizes: ["28", "29", "30", "31", "32", "35", "38"],
+        sizes: ["24", "26", "27"],
         sizePrices: [
-          { size: "28", price: 30.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "29", price: 30.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "30", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "31", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "32", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "35", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "38", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "24", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "26", price: 33.4, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "27", price: 30.18, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor" },
         ],
       },
       {
@@ -174066,17 +174058,13 @@ const minedBootProductsChunk23: BootProduct[] = [
         priceMax: 33.77,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-9639-white-multicolor-2.webp",
-        sizes: ["28", "29", "30", "31", "32", "35", "38"],
+        sizes: ["24", "26", "27"],
         sizePrices: [
-          { size: "28", price: 30.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "29", price: 30.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "30", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "31", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "32", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "35", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
-          { size: "38", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "24", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "26", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "27", price: 30.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-bebe-hummel-top-star-2-0-vc-f-g-white-multicolor" },
         ],
       },
     ],
@@ -174325,7 +174313,7 @@ const minedBootProductsChunk23: BootProduct[] = [
     ],
   },
   {
-    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-fg-fg-ninos-3",
+    id: "sportisgoodes-hummel-botas-de-futbol-para-ninos-hummel-top-star-fg-fg-ninos-216568-6429",
     brand: "Hummel",
     model: "Botas de fútbol para niños Hummel Top Star FG",
     groundType: "FG",
@@ -174370,45 +174358,21 @@ const minedBootProductsChunk23: BootProduct[] = [
       },
       {
         store: "FootStoreFR",
-        price: 17.62,
-        priceMax: 22.48,
+        price: 22.48,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-bebe-hummel-top-star-fg-june-bug-pink-flambe",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-216568-6429-june-bug-pink-flambe-69c3b9df71195-1.webp",
-        sizes: ["28", "30", "31", "32", "33", "34", "35", "36", "37"],
-        sizePrices: [
-          { size: "28", price: 20.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "30", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "31", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "32", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "33", price: 20.54, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "34", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "35", price: 22.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "36", price: 20.25, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "37", price: 17.62, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-        ],
+        sizes: ["26"],
       },
       {
         store: "SportIsGoodFR",
-        price: 17.89,
-        priceMax: 23.69,
+        price: 23.69,
         shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-bebe-hummel-top-star-fg-june-bug-pink-flambe",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-216568-6429-june-bug-pink-flambe-69c3b9df71195-1.webp",
-        sizes: ["28", "30", "31", "32", "33", "34", "35", "36", "37"],
-        sizePrices: [
-          { size: "28", price: 20.59, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "30", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "31", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "32", price: 23.69, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "33", price: 20.89, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "34", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "35", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "36", price: 20.59, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-          { size: "37", price: 17.89, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
-        ],
+        sizes: ["26"],
       },
     ],
   },
@@ -177359,6 +177323,9 @@ const minedBootProductsChunk23: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk24: BootProduct[] = [
   {
     id: "footstorees-joma-botas-de-futbol-para-ninos-joma-gol-2622-turf-ag-ninos",
     brand: "Joma",
@@ -177494,9 +177461,6 @@ const minedBootProductsChunk23: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk24: BootProduct[] = [
   {
     id: "footstorees-joma-futbol-sala-joma-fs-reactive-2401-indoor-ic",
     brand: "Joma",
@@ -187190,7 +187154,7 @@ const minedBootProductsChunk24: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 37.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-fgag-nino-sugared-almond-white-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329618/750/bota-puma-future-9-match-fgag-kinder-beige-1.jpg",
@@ -187253,7 +187217,7 @@ const minedBootProductsChunk24: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-fgag-nino-puma-black-intense-mint-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329655/750/bota-puma-future-9-match-fgag-nino-puma-black-intense-mint-white-1.jpg",
@@ -187325,7 +187289,7 @@ const minedBootProductsChunk24: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 48.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-fgag-nino-ultra-blue-white-luminous-blue-fizzy-mel",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/338927/750/bota-puma-future-9-match-fgag-kinder-azul-1.jpg",
@@ -187388,7 +187352,7 @@ const minedBootProductsChunk24: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 31.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-ll-fgag-nino-sugared-almond-white-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329621/750/bota-puma-future-9-match-ll-fgag-kinder-beige-1.jpg",
@@ -188377,6 +188341,9 @@ const minedBootProductsChunk24: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk25: BootProduct[] = [
   {
     id: "sportisgoodes-puma-botas-de-futbol-para-ninos-puma-ultra-7-fg-ag-fg-ag-ninos-109163-01",
     brand: "Puma",
@@ -188423,7 +188390,7 @@ const minedBootProductsChunk24: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 44.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Fultra-7-match-ll-fgag-nino-ultra-red-black-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329638/750/bota-puma-ultra-7-match-ll-fgag-kinder-blanco-1.jpg",
@@ -188623,9 +188590,6 @@ const minedBootProductsChunk24: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk25: BootProduct[] = [
   {
     id: "footstorees-puma-botas-de-futbol-para-ninos-puma-ultra-7-fg-ag-fg-ag-ninos-109163-03",
     brand: "Puma",
@@ -190846,7 +190810,7 @@ const minedBootProductsChunk25: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 56.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-advanced-level-fgag-white-blue-pink-yellow",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329669/750/bota-puma-future-9-match-advanced-level-fgag-white-blue-pink-yellow-1.jpg",
@@ -191240,7 +191204,7 @@ const minedBootProductsChunk25: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 46.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-fgag-sugared-almond-white-ultra-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329610/750/bota-puma-future-9-match-fgag-beige-1.jpg",
@@ -191607,7 +191571,7 @@ const minedBootProductsChunk25: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 32.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-play-fgag-sugared-almond-white-ultra-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329615/750/bota-puma-future-9-play-fgag-beige-1.jpg",
@@ -191815,7 +191779,7 @@ const minedBootProductsChunk25: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 56.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-playmker-fgag-white-vibrant-blue-sunstream",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329677/750/bota-puma-future-9-match-playmaker-fgag-blanco-1.jpg",
@@ -195189,7 +195153,7 @@ const minedBootProductsChunk25: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 54.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Fultra-6-match-fgag-white-metallic-gold-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/285608/750/bota-puma-ultra-6-match-fgag-blanco-1.jpg",
@@ -195393,7 +195357,7 @@ const minedBootProductsChunk25: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 56.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Fultra-6-match-fgag-icy-blue-blue-jewel",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/307263/750/bota-puma-ultra-6-match-fgag-azul-1.jpg",
@@ -197066,7 +197030,7 @@ const minedBootProductsChunk25: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 58.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Fultra-nitro-7-match-fgag-ultra-red-puma-black-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329633/750/bota-puma-ultra-nitro-7-match-fgag-blanco-1.jpg",
@@ -200066,6 +200030,9 @@ const minedBootProductsChunk25: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk26: BootProduct[] = [
   {
     id: "sportisgoodes-skechers-botas-de-futbol-skechers-elite-mg-mg",
     brand: "Skechers",
@@ -200250,9 +200217,6 @@ const minedBootProductsChunk25: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk26: BootProduct[] = [
   {
     id: "sportisgoodes-skechers-botas-de-futbol-skechers-razor-1-5-academy-fg-fg",
     brand: "Skechers",
@@ -202219,7 +202183,7 @@ const minedBootProductsChunk26: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 17.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Funder-armour%2Fmagnetico-select-5-fg-nino-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/271185/750/bota-under-armour-magnetico-auswahlen-5-fg-fur-kinder-negro-1.jpg",
@@ -204500,6 +204464,66 @@ const minedBootProductsChunk26: BootProduct[] = [
     ],
   },
   {
+    id: "sportisgoodfr-hummel-hummel-top-star-2-0-vc-f-g-ninos-234857-3638",
+    brand: "Hummel",
+    model: "Hummel Top Star 2.0 VC F.G",
+    groundType: "",
+    ageGroup: "kids",
+    offers: [
+      {
+        store: "SportIsGoodFR",
+        price: 30.52,
+        priceMax: 33.77,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-3638-pink-a-boo-7.webp",
+        sizes: ["28", "29", "30", "31", "32", "33", "34", "35", "36", "37", "38"],
+        sizePrices: [
+          { size: "28", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "29", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "30", price: 30.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "31", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "32", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "33", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "34", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "35", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "36", price: 30.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "37", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+          { size: "38", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-3638-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-pink-a-boo" },
+        ],
+      },
+    ],
+  },
+  {
+    id: "sportisgoodfr-hummel-hummel-top-star-2-0-vc-f-g-ninos-234857-9639",
+    brand: "Hummel",
+    model: "Hummel Top Star 2.0 VC F.G",
+    groundType: "",
+    ageGroup: "kids",
+    offers: [
+      {
+        store: "SportIsGoodFR",
+        price: 30.52,
+        priceMax: 33.77,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-234857-9639-white-multicolor-2.webp",
+        sizes: ["28", "29", "30", "31", "32", "35", "38"],
+        sizePrices: [
+          { size: "28", price: 30.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "29", price: 30.52, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "30", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "31", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "32", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "35", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+          { size: "38", price: 33.77, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F234857-9639-chaussures-de-football-enfant-hummel-top-star-2-0-vc-f-g-white-multicolor" },
+        ],
+      },
+    ],
+  },
+  {
     id: "sportisgoodfr-hummel-hummel-top-star-fg-fg-ninos-216568-0480",
     brand: "Hummel",
     model: "Hummel Top Star FG",
@@ -204514,6 +204538,36 @@ const minedBootProductsChunk26: BootProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-0480-chaussures-de-football-enfant-hummel-top-star-fg-black-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel_216568-2042_black-black_5.webp",
         sizes: ["28", "29", "30", "33"],
+      },
+    ],
+  },
+  {
+    id: "sportisgoodfr-hummel-hummel-top-star-fg-fg-ninos-216568-6429",
+    brand: "Hummel",
+    model: "Hummel Top Star FG",
+    groundType: "FG",
+    ageGroup: "kids",
+    offers: [
+      {
+        store: "SportIsGoodFR",
+        price: 17.89,
+        priceMax: 23.69,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe",
+        imageUrl: "https://cdn.blazimg.com/1800/product/h/u/hummel-216568-6429-june-bug-pink-flambe-69c3b9df71195-1.webp",
+        sizes: ["28", "30", "31", "32", "33", "34", "35", "36", "37"],
+        sizePrices: [
+          { size: "28", price: 20.59, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "30", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "31", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "32", price: 23.69, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "33", price: 20.89, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "34", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "35", price: 22.85, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "36", price: 20.59, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+          { size: "37", price: 17.89, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F216568-6429-chaussures-de-football-enfant-hummel-top-star-fg-june-bug-pink-flambe" },
+        ],
       },
     ],
   },
@@ -204535,7 +204589,7 @@ const minedBootProductsChunk26: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 30.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Fdribling-blanco-3",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340474/750/zapatilla-joma-dribling-2602-blanco-indoor-blanco-1.jpg",
@@ -204579,7 +204633,7 @@ const minedBootProductsChunk26: BootProduct[] = [
       {
         store: "FutbolEmotion",
         price: 49.99,
-        shipping: 0,
+        shipping: 4.99,
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-2602-blanco-indoor-blanco",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340489/750/zapatilla-joma-top-flex-2602-blanco-indoor-blanco-1.jpg",

@@ -22,7 +22,7 @@ REPO_ROOT = os.path.abspath(os.path.join(SCRIPT_DIR, "..", ".."))
 sys_path_boots = os.path.join(SCRIPT_DIR, "..", "boots-mining")
 import sys
 sys.path.insert(0, os.path.abspath(sys_path_boots))
-from mine_boots import futbolemotion_shipping, parse_price, dot_size, size_sort_key, norm_title, EXCLUDE_KEYWORDS  # noqa: E402
+from mine_boots import SPORT_EXCLUDE, futbolemotion_shipping, parse_price, dot_size, size_sort_key, norm_title, EXCLUDE_KEYWORDS  # noqa: E402
 sys.path.append(os.path.join(SCRIPT_DIR, "..", "catalog-mining"))
 from extract import match_team, team_re_all  # noqa: E402
 
@@ -661,6 +661,8 @@ def merge_by_model(results):
         # Academy - Negro" juntaba 8 publicaciones con 8 fotos distintas y
         # precios de 15 a 32 EUR (2026-09-30). Por nombre solo se junta entre
         # tiendas distintas; la identidad fuerte la dan la foto y el EAN.
+        if d['store'] == 'FutbolEmotion':  # títulos sin detalle ("Nike Academy 25"): solo por EAN o código
+            key = key + (d['url'],)
         n = 0
         while key in groups and any(x['store'] == d['store'] for x in groups[key]):
             n += 1
@@ -1435,6 +1437,159 @@ def mine_sportsafe(balls, training, gloves):
     print(f'{store}:', n)
 
 
+# ---------- FUTBOL EMOTION (TradeTracker 2066871), 2026-12-29 ----------
+# Hasta hoy solo entraban sus botas y camisetas; el feed trae además ~3.000
+# prendas, guantes, balones y accesorios de fútbol de adulto. El título no dice
+# qué es ("Nike Academy 25"), pero la URL sí ("comprar/pantalon-corto/nike/...").
+# Fuera: calle (Lifestyle), gimnasio, merchandising sin sección (gorras, tazas),
+# niño (estas secciones son de adulto) y las retro (van en camisetas).
+FE_NOUNS = {  # sustantivo de la URL -> (sección, type, sustantivo del glosario de gearText.ts)
+    'camiseta': ('apparel', 'tshirt', 'Camiseta'),
+    'pantalon-corto': ('apparel', 'shorts', 'Pantalón corto'), 'bermuda': ('apparel', 'shorts', 'Pantalón corto'),
+    'pantalon-largo': ('apparel', 'pants', 'Pantalón largo'),
+    'sudadera': ('apparel', 'sweatshirt', 'Sudadera'), 'chaqueta': ('apparel', 'jacket', 'Chaqueta'),
+    'cazadora': ('apparel', 'jacket', 'Chaqueta'), 'chaqueton': ('apparel', 'jacket', 'Parka'),
+    'chubasquero': ('apparel', 'jacket', 'Chubasquero'), 'chaleco': ('apparel', 'jacket', 'Chaleco'),
+    'polo': ('apparel', 'polo', 'Polo'), 'chandal': ('apparel', 'set', 'Chándal'),
+    'medias': ('apparel', 'socks', 'Medias'), 'calcetines': ('apparel', 'socks', 'Calcetines'),
+    'espinillera': ('apparel', 'shinguards', 'Espinilleras'),
+    'mochila': ('apparel', 'bag', 'Mochila'), 'gymsack': ('apparel', 'bag', 'Bolsa'),
+    'bolsa': ('apparel', 'bag', 'Bolsa'), 'bolsa-de-deporte': ('apparel', 'bag', 'Bolsa de deporte'),
+    'brazalete': ('apparel', 'armband', 'Brazalete de capitán'),
+    'malla': ('apparel', 'baselayer', 'Mallas'), 'malla-larga': ('apparel', 'baselayer', 'Mallas'),
+    'malla-corta': ('apparel', 'baselayer', 'Mallas'),
+    'guante-portero-futbol': ('gloves', None, 'Guantes de portero'), 'balon': ('balls', None, 'Balón de fútbol'),
+    'peto': ('training', 'petos', 'Peto'), 'bomba': ('training', 'infladores', 'Bomba'),
+}
+FE_DEPARTMENTS = ('Fans > ', 'Training > ', 'Accesorios > ', 'Guantes de portero > ')
+FE_SKIP_CAT_RE = re.compile(r'^Fans > Camisetas oficiales|^Training > Paseo > Ropa interior|^Accesorios > Salud')
+# En "Fitness y Running" solo las líneas de fútbol.
+FE_FOOTBALL_LINE_RE = re.compile(r'academy|\bstrike\b|\bpark\b|\btiro\b|squadra|entrada|estro|tabela|condivo|team(goal|cup|liga|final)', re.I)
+FE_KIDS_RE = re.compile(r'\bni[ñn][oa]s?\b|\bjunior\b|\bjr\b|\bbaby\b|\bbeb[eé]s?\b|\binfantil\b|\bjuvenil\b|\bkids?\b', re.I)
+FE_RETRO_RE = re.compile(r'score draw|\bretro\b|\b(19[3-9]\d|200\d)\b|\bicon', re.I)
+FE_COLOURS = {'dorado': 'Amarillo', 'purpura': 'Violeta', 'multicolor': 'Multicolor'}
+
+
+def fe_size(raw):
+    """Talla de adulto normalizada, 'TU' si es única, o '' si es de niño o no se reconoce."""
+    s = (raw or '').strip().upper()
+    if s in ('', 'UNICA', 'ÚNICA', 'OSFA', 'OSFM', 'SENIOR'):
+        return 'TU'
+    if s == 'MINI':
+        return 'mini'
+    m = re.search(r'\b([2-5]\d)\s*-\s*([2-5]\d)\b', s)  # medias: "M [38 - 42]", "5 (46-48)", "41-45"
+    if m:
+        return f'{m[1]}/{m[2]}'
+    m = re.fullmatch(r'([1-5]) \(\d+ CM\)', s)  # balón "4 (62 cm)"
+    if m:
+        return m[1]
+    if re.fullmatch(r'\d{1,2}([.,]5)?', s):
+        return dot_size(s)
+    s = {'XXL': '2XL', 'XXXL': '3XL', 'XXS': '2XS'}.get(s, s).replace('-', '/')
+    return s if re.fullmatch(r'(\dXS|XS|S|M|L|XL|\dXL)(/(XS|S|M|L|XL|\dXL))?', s) else ''
+
+
+def fe_model(noun, brand, name, colour):
+    """'<sustantivo> <marca> <resto> - <color>', como los de Foot-Store, para que gearText.ts lo traduzca."""
+    rest = html.unescape(name).strip()
+    while rest.lower().startswith(brand.lower() + ' '):
+        rest = rest[len(brand):].strip()
+    if noun == 'Camiseta térmica':  # el título repite el sustantivo: "Soka Térmica Soul"
+        rest = re.sub(r'\b(t[ée]rmica|t[ée]cnica)\b\s*', '', rest, flags=re.I).strip()
+    for rx, suf in ((r'\s*\bm/l\b', ' de manga larga'), (r'\s*\bm/c\b', ''), (r'\s*\bmujer\b', ' de mujer')):
+        if re.search(rx, rest, re.I):
+            rest = re.sub(rx, '', rest, count=1, flags=re.I).strip()
+            if suf and _translatable(_norm(noun + suf)):
+                noun += suf
+    return re.sub(r'\s+', ' ', f'{noun} {brand} {rest}').strip() + (f' - {colour}' if colour != 'N/D' else '')
+
+
+def mine_futbolemotion_gear(gloves, balls, apparel, training):
+    path = f'{FEEDS}/futbolemotion_feed.csv'
+    if not os.path.exists(path):
+        print('FutbolEmotion: feed not found, skipped')
+        return
+    groups = {}
+    with open(path, newline='', encoding='utf-8', errors='replace') as f:
+        for row in csv.DictReader(f, delimiter=';'):
+            cat, name = row.get('categoryPath') or '', (row.get('name') or '').strip()
+            if not cat.startswith(FE_DEPARTMENTS) or FE_SKIP_CAT_RE.search(cat):
+                continue
+            if cat.startswith('Training > Fitness') and not FE_FOOTBALL_LINE_RE.search(name):
+                continue
+            if (row.get('availability') or 'in stock') != 'in stock' or not parse_price(row.get('price')):
+                continue
+            if not name or FE_KIDS_RE.search(name) or SPORT_EXCLUDE.search(name) or (row.get('stock') or '1').startswith(('0', '-')):
+                continue
+            m = re.search(r'comprar%2F([a-z-]+)%2F', row.get('productURL') or '')
+            dest = FE_NOUNS.get(m[1]) if m else None
+            if not dest or (dest[0] == 'gloves') != cat.startswith('Guantes de portero'):
+                continue
+            size = fe_size(row.get('size'))
+            if not size or (dest[0] == 'gloves' and re.match(r'[1-5](\.5)?$', size)):  # guantes 3-5: niño
+                continue
+            groups.setdefault((row.get('product ID') or '').split('_')[0] or name, (dest, cat, []))[2].append((size, row))
+    n = {}
+    for (dest, typ, noun), cat, items in groups.values():
+        rep = min((r for _, r in items), key=lambda r: parse_price(r['price']))
+        brand, name = html.unescape(rep.get('brand') or '').strip(), rep['name'].strip()
+        if dest == 'apparel' and typ == 'tshirt' and (brand in ('Score Draw', 'COPA') or FE_RETRO_RE.search(name)):
+            continue  # réplicas retro: camisetas, no ropa
+        if not brand or brand == 'Unbranded':
+            continue
+        if cat.startswith('Training > Ropa térmica') and dest == 'apparel' and typ in ('tshirt', 'sweatshirt'):
+            typ, noun = 'baselayer', 'Camiseta térmica'
+        by_size = {}
+        for s, r in items:
+            by_size.setdefault(s, r)
+        if dest == 'balls' and set(by_size) == {'mini'}:
+            noun = 'Minibalón'
+        raw = _norm((rep.get('color') or '').split('/')[0])
+        colour = FE_COLOURS.get(raw) or (adidas_cl_colour(raw) if raw else 'N/D')
+        price = parse_price(rep['price'])
+        price_max = max(parse_price(r['price']) for r in by_size.values())
+        sizes = sorted((s for s in by_size if s != 'TU'), key=size_sort_key)
+        entry = {
+            'store': 'FutbolEmotion', 'brand': brand, 'model': fe_model(noun, brand, name, colour), 'colour': colour,
+            'price': price, 'shipping': futbolemotion_shipping(price), 'currency': 'EUR',
+            'url': rep['productURL'], 'imageUrl': rep.get('imageURL_large') or rep.get('imageURL'), 'sizes': sizes,
+            'eans': _eans([r for _, r in items], 'GTIN'), 'mpns': _eans([r for _, r in items], 'MPN'),
+        }
+        if price_max > price:
+            entry['priceMax'] = price_max
+            entry['sizePrices'] = [{'size': s, 'price': parse_price(by_size[s]['price']), 'url': by_size[s]['productURL']} for s in sizes]
+        if typ:
+            entry['type'] = typ
+        {'gloves': gloves, 'balls': balls, 'apparel': apparel, 'training': training}[dest].append(entry)
+        n[typ or dest] = n.get(typ or dest, 0) + 1
+    print('FutbolEmotion:', n)
+
+
+# Marcas cuyo código de fabricante identifica el color, no solo el modelo.
+CODE_BRANDS = {'adidas', 'nike', 'puma', 'jordan', 'new balance', 'mizuno', 'under armour', 'joma', 'macron', 'reusch', 'uhlsport'}
+
+
+def merge_fe_by_code(products):
+    """Futbol Emotion con el mismo código que UNA sola ficha (los EAN no siempre coinciden:
+    cada tienda publica las tallas que tiene). Va después de merge_by_ean."""
+    code = lambda p: (p['brand'].lower(), p.get('type')) + tuple(re.sub(r'[^A-Z0-9]', '', m.upper()) for m in p.get('mpns', ())[:1])
+    by = {}
+    for p in products:
+        if p['brand'].lower() in CODE_BRANDS and len(p.get('mpns', ())) == 1 and not any(o['store'] == 'FutbolEmotion' for o in p['offers']):
+            by.setdefault(code(p), []).append(p)
+    out, n = [], 0
+    for p in products:
+        hit = by.get(code(p), ()) if [o['store'] for o in p['offers']] == ['FutbolEmotion'] and p.get('mpns') else ()
+        if len(hit) == 1 and not any(o['store'] == 'FutbolEmotion' for o in hit[0]['offers']):
+            hit[0]['offers'] = hit[0]['offers'] + p['offers']
+            hit[0]['eans'] = sorted(set(hit[0]['eans']) | set(p['eans']))
+            n += 1
+        else:
+            out.append(p)
+    print('FutbolEmotion: fundidas por código', n)
+    return out
+
+
 if __name__ == '__main__':
     print('=== GUANTES DE ARQUERO ===')
     mine_blaz_category('FOOTSTORE_ES.csv', 'FootStoreES', 'Gants de gardien', gloves_results)
@@ -1504,6 +1659,7 @@ if __name__ == '__main__':
     print('=== ENTRENAMIENTO ===')
     mine_training(training_results)
     mine_sportsafe(balls_results, training_results, gloves_results)
+    mine_futbolemotion_gear(gloves_results, balls_results, apparel_results, training_results)
 
     # 2026-11-10 (captura del dueño): 7 "Zeus Kit Pumero Balón de fútbol Conjunto de
     # fútbol 2 piezas" (camiseta+short, talla 2XS) de Deporte Outlet entraban como
@@ -1521,10 +1677,10 @@ if __name__ == '__main__':
     canonicalize_brands(balls_results)
     canonicalize_brands(apparel_results)
     canonicalize_brands(training_results)
-    gloves_merged = merge_by_ean(merge_mirror_locales(merge_by_model(gloves_results)))
-    balls_merged = merge_by_ean(merge_mirror_locales(merge_by_model(balls_results)))
-    apparel_merged = merge_by_ean(merge_mirror_locales(merge_by_model(apparel_results)))
-    training_merged = merge_by_ean(merge_mirror_locales(merge_by_model(training_results)))
+    gloves_merged = merge_fe_by_code(merge_by_ean(merge_mirror_locales(merge_by_model(gloves_results))))
+    balls_merged = merge_fe_by_code(merge_by_ean(merge_mirror_locales(merge_by_model(balls_results))))
+    apparel_merged = merge_fe_by_code(merge_by_ean(merge_mirror_locales(merge_by_model(apparel_results))))
+    training_merged = merge_fe_by_code(merge_by_ean(merge_mirror_locales(merge_by_model(training_results))))
     for _lbl, _m in (('guantes', gloves_merged), ('pelotas', balls_merged), ('ropa', apparel_merged), ('entrenamiento', training_merged)):
         print(f'{_lbl}: {disambiguate_models(_m)} nombres repetidos con código de fabricante')
     print('TOTAL guantes:', len(gloves_results), '->', len(gloves_merged), 'productos tras fundir por tienda')

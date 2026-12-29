@@ -391,6 +391,7 @@ STORE_FEED = {
     "AdidasMX": "ADIDAS_MX.csv", "AdidasCO": "ADIDAS_CO.csv",
     "Sportsafe UK": "SPORTSAFE_UK.csv",
     "ForumSport": "FORUMSPORT.csv", "AdidasES": "ADIDAS_ES.csv", "PlanetFoot": "PLANETFOOT.csv",
+    "FutbolEmotion": "futbolemotion_feed.csv",
 }
 
 

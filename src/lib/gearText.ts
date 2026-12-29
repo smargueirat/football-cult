@@ -32,6 +32,7 @@ const TERMS: Record<string, Record<HubLocale, string>> = {
   "guantes arquero": { es: "Guantes de portero", en: "Goalkeeper gloves", pt: "Luvas de guarda-redes", fr: "Gants de gardien", it: "Guanti da portiere" },
   "pelota": { es: "Balón", en: "Football", pt: "Bola de futebol", fr: "Ballon de football", it: "Pallone da calcio" },
   "pelota de entrenamiento": { es: "Balón de entrenamiento", en: "Training football", pt: "Bola de treino", fr: "Ballon d'entraînement", it: "Pallone da allenamento" },
+  "camiseta termica": { es: "Camiseta térmica", en: "Base layer top", pt: "Camisola térmica", fr: "Sous-maillot thermique", it: "Maglia termica" },
   "minipelota": { es: "Minibalón", en: "Mini football", pt: "Mini bola", fr: "Mini ballon", it: "Mini pallone" },
   "canilleras": { es: "Canilleras", en: "Shin guards", pt: "Caneleiras", fr: "Protège-tibias", it: "Parastinchi" },
   "shorts": { es: "Shorts", en: "Shorts", pt: "Calção", fr: "Short", it: "Pantaloncini" },
