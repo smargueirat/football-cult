@@ -44,6 +44,7 @@ from urllib.parse import unquote
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(SCRIPT_DIR, "..", "catalog-mining"))
+import futbolfactory_feed as ff
 import shopify_feed_to_csv as shop
 
 FEEDS = os.environ.get("FEED_DIR", "/tmp/feeds")
@@ -674,6 +675,10 @@ def main():
     # Pro:Direct oculta a propósito (bloqueo de 7+ días), no feed perdido.
     if shop.prodirect_boots_hidden(os.path.join(FEEDS, "PRODIRECT_ES_BOOTS.json")):
         vanished.discard("Pro:Direct ES")
+    # Futbol Factory depende de su lectura de tallas: si caducó, sus botas se quitan y el resto sigue.
+    if "Futbol Factory" in vanished and not ff.load():
+        print("WARNING: Futbol Factory sin tallas recientes (futbolfactory_feed.py): sus botas salen hoy")
+        vanished.discard("Futbol Factory")
     if vanished:
         sys.exit(
             "ABORTADO: estas tiendas tenian ofertas en boots.ts y hoy aportaron CERO: "

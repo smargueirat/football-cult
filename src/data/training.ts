@@ -45,7 +45,7 @@ export interface TrainingOffer {
     | "Open Sports"
     | "Dexter"
     | "Stock Center"
-    | "FutbolEmotion";
+    | "FutbolEmotion" | "Futbol Factory";
   price: number;
   priceMax?: number;
   shipping: number;
@@ -394,7 +394,7 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
   {
     id: "adidas-bomba-adidas-hinchador-de-aire-universal-naranja",
     brand: "adidas",
-    model: "Bomba adidas Hinchador de aire Universal - Naranja",
+    model: "Bomba adidas Hinchador de balones Air Pump Rojo - Naranja",
     colour: "Naranja",
     type: "infladores",
     offers: [

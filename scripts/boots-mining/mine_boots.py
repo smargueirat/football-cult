@@ -22,6 +22,7 @@ Gigasport (su categoría mezcla balonmano y voley).
 """
 import csv, re, json, unicodedata, os, sys
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "catalog-mining"))
+import futbolfactory_feed as ff
 import shopify_feed_to_csv as shop
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -988,6 +989,35 @@ def mine_futbolemotion():
         n += 1
     print('FutbolEmotion:', n)
 
+# ---------- FUTBOL FACTORY (TradeTracker 32066), 2026-12-29 ----------
+# El feed no trae tallas: salen de futbolfactory_feed.py (sin ellas la bota no entra).
+def ff_eu_size(size, eq):
+    """'8 US' + 'EU 41 · UK 7' -> '41'; '40 1/2' -> '40.5'. Sin sistema es EU (lo dice la tienda)."""
+    m = re.search(r'\bEU (\d{2}(?: [12]/[23])?)', eq) or re.fullmatch(r'(\d{2}(?:[.,]5| [12]/[23])?)', size.strip())
+    return m[1].replace(' 1/2', '.5').replace(',', '.') if m else ''
+
+
+def mine_futbolfactory():
+    snap, n = ff.load(), 0
+    for r in ff.rows() if snap and os.path.exists(ff.FEED) else ():
+        cat, s = r['categories'], snap.get(r['sku'])
+        if cat not in ('Botas de fútbol', 'Botas de fútbol multitaco', 'Zapatillas de fútbol sala') or not s or not classify(r['name']):
+            continue
+        sizes = sorted({x for a, eq, _ in s['sizes'] if (x := ff_eu_size(a, eq))}, key=size_sort_key)
+        if not sizes:
+            continue
+        model = re.sub(r'^(botas|zapatillas) de f[uú]tbol( sala)?\s+', '', r['name'], flags=re.I)
+        price = ff.price_of(r)
+        results.append(tag({
+            'store': 'Futbol Factory', 'brand': r['brand'], 'model': model,
+            'groundType': infer_ground(model) or ('TF' if 'multitaco' in cat else ''),
+            'price': price, 'shipping': ff.shipping(price), 'currency': 'EUR',
+            'url': r['productURL'], 'imageUrl': r['imageURL'], 'sizes': sizes, 'eans': [], 'style': r['MPN'].strip(),
+        }, *classify(model, kids=ff.is_kids(r), indoor='sala' in cat)))
+        n += 1
+    print('Futbol Factory:', n)
+
+
 # ---------- PRO:DIRECT ESPAÑA (Shopify, sin feed de afiliados) ----------
 # prodirect_es_boots_feed.py deja el JSON (sábado todo el sitemap, las demás
 # noches solo lo que tenía stock). Enlace directo: lo monetiza Skimlinks.
@@ -1311,6 +1341,7 @@ if __name__ == '__main__':
     mine_clovis()
     mine_futbolemotion()
     mine_forumsport()
+    mine_futbolfactory()
     # Último a propósito: si una bota de Pro:Direct es la misma (EAN) que una
     # de otra tienda, se suma a esa ficha y la ficha conserva su id.
     mine_prodirect()

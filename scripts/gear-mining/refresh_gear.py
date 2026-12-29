@@ -12,6 +12,8 @@ sumar lo decorativo si hace falta después").
 Uso: python3 scripts/gear-mining/refresh_gear.py
 """
 import json, re, os, subprocess, sys, time, unicodedata, urllib.parse
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "catalog-mining"))
+import futbolfactory_feed as ff
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.abspath(os.path.join(SCRIPT_DIR, "..", ".."))
@@ -391,7 +393,7 @@ STORE_FEED = {
     "AdidasMX": "ADIDAS_MX.csv", "AdidasCO": "ADIDAS_CO.csv",
     "Sportsafe UK": "SPORTSAFE_UK.csv",
     "ForumSport": "FORUMSPORT.csv", "AdidasES": "ADIDAS_ES.csv", "PlanetFoot": "PLANETFOOT.csv",
-    "FutbolEmotion": "futbolemotion_feed.csv",
+    "FutbolEmotion": "futbolemotion_feed.csv", "Futbol Factory": "FUTBOLFACTORY.csv",
 }
 
 
@@ -453,6 +455,10 @@ def main():
         if why:
             bad[store] = why
             print(f"{store:14} SALTADA: {why} -- se conservan sus ofertas de ayer")
+    # Sus tallas vienen de otra lectura (futbolfactory_feed.py): caducada = no se sabe, no "agotado".
+    if "Futbol Factory" not in bad and len(ff.load()) < 500:
+        bad["Futbol Factory"] = "sin tallas recientes"
+        print("Futbol Factory SALTADA: sin tallas recientes -- se conservan sus ofertas de ayer")
     registry = load_ids()
     for target in TARGETS:
         mined = json.load(open(target["mined_path"], encoding="utf-8"))

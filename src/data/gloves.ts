@@ -43,7 +43,7 @@ export interface GloveOffer {
     | "Open Sports"
     | "Dexter"
     | "Stock Center"
-    | "FutbolEmotion";
+    | "FutbolEmotion" | "Futbol Factory";
   price: number;
   // Precio real de la talla más barata del colorway -- mismo motivo que
   // BootOffer.priceMax, algunas tiendas cobran distinto según talla del
@@ -219,15 +219,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjn5356-gants-de-gardien-adidas-predator-glove-luclem-white-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jn5356_luclem-white-black_1.webp",
         sizes: ["8"],
-      },
-      {
-        store: "FutbolEmotion",
-        price: 11.99,
-        shipping: 4.99,
-        currency: "EUR",
-        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fguante-portero-futbol%2Fadidas%2Fpredator-training-lucid-lemon-white-black",
-        imageUrl: "https://www.futbolemotion.com/imagesarticulos/267223/750/guantes-adidas-predator-training-amarillo-1.jpg",
-        sizes: ["9.5"],
       },
       {
         store: "DeporteOutlet",
@@ -775,6 +766,77 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     ],
   },
   {
+    id: "adidas-guantes-de-portero-adidas-copa-club-negro",
+    brand: "Adidas",
+    model: "Guantes de portero Adidas Copa Club - Negro",
+    colour: "Negro",
+    offers: [
+      {
+        store: "ForumSport",
+        price: 23.99,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46249370825&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001054132-00-P-X-20250129154232.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTk0N3xpbWFnZS9qcGVnfGFETmlMMmhrTkM4eE1qY3hNREk0TkRnNE5qQTBOaTl0WldScFlYTmZNVEF3TVRBMU5ERXpNbDh3TUY5UVgxZ3RNakF5TlRBeE1qa3hOVFF5TXpJdWFuQm58OGFiZWI5ZGQ0MDMyZjlkNjI3MzlmNTYyY2RiMDQzNmI3NDIyMjRmNTQwMzFmOTU5Yjk2Yzc5NTkwYzA1ZDJjNQ&feedId=58083&k=3f124d96d700d182fbf5c7ee68091e4f3b331b91",
+        sizes: ["9", "10"],
+      },
+      {
+        store: "AdidasMX",
+        price: 719.0,
+        shipping: 0,
+        currency: "MXN",
+        url: "https://www.awin1.com/pclick.php?p=42111793346&a=3013769&m=79918",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fb0d9318e6ed2494a8380b024ee1d5c19_9366%2FGuantes_de_portero_Copa_Club_Negro_JN5340_21_model.jpg&feedId=95013&k=a5746e707575ebb446393f9e3cfb6d3f3f24bf5c",
+        sizes: ["8", "9"],
+      },
+      {
+        store: "AdidasES",
+        price: 11.5,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46411030077&a=3013769&m=77008",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9690783d3dc74e0093f965e8921503d8_9366%2FGuantes_portero_Copa_Club_Negro_JY0625_01_00_standard.jpg&feedId=92152&k=a10f55f88c6e913e5c8e96efde5991021fbfe4be",
+        sizes: ["8", "8 1/2", "9", "9 1/2", "10", "11", "12"],
+      },
+      {
+        store: "Futbolmania",
+        price: 9.0,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.futbolmania.com/es/jy0625",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001054132-00-P-X-20250129154232.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTk0N3xpbWFnZS9qcGVnfGFETmlMMmhrTkM4eE1qY3hNREk0TkRnNE5qQTBOaTl0WldScFlYTmZNVEF3TVRBMU5ERXpNbDh3TUY5UVgxZ3RNakF5TlRBeE1qa3hOVFF5TXpJdWFuQm58OGFiZWI5ZGQ0MDMyZjlkNjI3MzlmNTYyY2RiMDQzNmI3NDIyMjRmNTQwMzFmOTU5Yjk2Yzc5NTkwYzA1ZDJjNQ&feedId=58083&k=3f124d96d700d182fbf5c7ee68091e4f3b331b91",
+        sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10", "10.5", "11", "11.5", "12"],
+      },
+      {
+        store: "Unisport",
+        price: 9.95,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://www.unisportstore.es/guantes-de-portero/adidas-guantes-de-portero-copa-club-negroblanco/377532/",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001054132-00-P-X-20250129154232.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTk0N3xpbWFnZS9qcGVnfGFETmlMMmhrTkM4eE1qY3hNREk0TkRnNE5qQTBOaTl0WldScFlYTmZNVEF3TVRBMU5ERXpNbDh3TUY5UVgxZ3RNakF5TlRBeE1qa3hOVFF5TXpJdWFuQm58OGFiZWI5ZGQ0MDMyZjlkNjI3MzlmNTYyY2RiMDQzNmI3NDIyMjRmNTQwMzFmOTU5Yjk2Yzc5NTkwYzA1ZDJjNQ&feedId=58083&k=3f124d96d700d182fbf5c7ee68091e4f3b331b91",
+        sizes: ["8.5", "9.5"],
+      },
+      {
+        store: "Newsport",
+        price: 55999.0,
+        shipping: 10900.0,
+        currency: "ARS",
+        url: "https://www.newsport.com.ar/guantes-arquero-futbol-gl-club-jy0625/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001054132-00-P-X-20250129154232.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTk0N3xpbWFnZS9qcGVnfGFETmlMMmhrTkM4eE1qY3hNREk0TkRnNE5qQTBOaTl0WldScFlYTmZNVEF3TVRBMU5ERXpNbDh3TUY5UVgxZ3RNakF5TlRBeE1qa3hOVFF5TXpJdWFuQm58OGFiZWI5ZGQ0MDMyZjlkNjI3MzlmNTYyY2RiMDQzNmI3NDIyMjRmNTQwMzFmOTU5Yjk2Yzc5NTkwYzA1ZDJjNQ&feedId=58083&k=3f124d96d700d182fbf5c7ee68091e4f3b331b91",
+        sizes: ["10", "11", "8", "9"],
+      },
+      {
+        store: "Open Sports",
+        price: 64999.0,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.opensports.com.ar/guantes-adidas-copa-jy0625.html",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001054132-00-P-X-20250129154232.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTk0N3xpbWFnZS9qcGVnfGFETmlMMmhrTkM4eE1qY3hNREk0TkRnNE5qQTBOaTl0WldScFlYTmZNVEF3TVRBMU5ERXpNbDh3TUY5UVgxZ3RNakF5TlRBeE1qa3hOVFF5TXpJdWFuQm58OGFiZWI5ZGQ0MDMyZjlkNjI3MzlmNTYyY2RiMDQzNmI3NDIyMjRmNTQwMzFmOTU5Yjk2Yzc5NTkwYzA1ZDJjNQ&feedId=58083&k=3f124d96d700d182fbf5c7ee68091e4f3b331b91",
+        sizes: ["8", "9", "10"],
+      },
+    ],
+  },
+  {
     id: "adidas-guantes-de-portero-adidas-copa-club-negro-2",
     brand: "Adidas",
     model: "Guantes De Portero adidas Copa Club - Negro (KA7804)",
@@ -858,15 +920,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         ],
       },
       {
-        store: "ForumSport",
-        price: 23.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46249370825&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001054132-00-P-X-20250129154232.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTk0N3xpbWFnZS9qcGVnfGFETmlMMmhrTkM4eE1qY3hNREk0TkRnNE5qQTBOaTl0WldScFlYTmZNVEF3TVRBMU5ERXpNbDh3TUY5UVgxZ3RNakF5TlRBeE1qa3hOVFF5TXpJdWFuQm58OGFiZWI5ZGQ0MDMyZjlkNjI3MzlmNTYyY2RiMDQzNmI3NDIyMjRmNTQwMzFmOTU5Yjk2Yzc5NTkwYzA1ZDJjNQ&feedId=58083&k=3f124d96d700d182fbf5c7ee68091e4f3b331b91",
-        sizes: ["9", "10"],
-      },
-      {
         store: "AdidasES",
         price: 13.8,
         shipping: 4.99,
@@ -876,15 +929,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["7", "7 1/2", "8", "8 1/2", "9", "9 1/2", "10", "10 1/2", "11", "11 1/2"],
       },
       {
-        store: "AdidasMX",
-        price: 719.0,
-        shipping: 0,
-        currency: "MXN",
-        url: "https://www.awin1.com/pclick.php?p=42111793346&a=3013769&m=79918",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fb0d9318e6ed2494a8380b024ee1d5c19_9366%2FGuantes_de_portero_Copa_Club_Negro_JN5340_21_model.jpg&feedId=95013&k=a5746e707575ebb446393f9e3cfb6d3f3f24bf5c",
-        sizes: ["8", "9"],
-      },
-      {
         store: "FutbolEmotion",
         price: 12.99,
         shipping: 4.99,
@@ -892,15 +936,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fguante-portero-futbol%2Fadidas%2Fcopa-club-black-white-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291632/750/guantes-adidas-copa-club-negro-1.jpg",
         sizes: ["9", "9.5"],
-      },
-      {
-        store: "Futbolmania",
-        price: 10.0,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.futbolmania.com/es/jn5340",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ka7805_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=7b6eb7c9d0bd8b911aed574603996909c8bf39e5",
-        sizes: ["7", "8", "9", "9.5", "10", "10.5", "11", "11.5", "12"],
       },
       {
         store: "Unisport",
@@ -1078,15 +1113,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         sizes: ["7"],
       },
       {
-        store: "AdidasES",
-        price: 32.5,
-        shipping: 4.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46381361957&a=3013769&m=77008",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9f0aa85707e7463d83a34e29a9cca68f_9366%2FGUANTES_DE_PORTERO_COPA_LEAGUE_Negro_KA7811_21_model.jpg&feedId=92152&k=82eebc819476ffcab758ded6bce2075bece74b01",
-        sizes: ["7", "8", "9", "10", "11"],
-      },
-      {
         store: "FootStoreFR",
         price: 57.0,
         shipping: 7.99,
@@ -1103,6 +1129,15 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjn5344-gants-de-gardien-adidas-copa-league-black-black-luclem",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jn5344_1_hardware_photography_front_center_view_white.webp",
         sizes: ["10"],
+      },
+      {
+        store: "AdidasES",
+        price: 32.5,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46381361957&a=3013769&m=77008",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9f0aa85707e7463d83a34e29a9cca68f_9366%2FGUANTES_DE_PORTERO_COPA_LEAGUE_Negro_KA7811_21_model.jpg&feedId=92152&k=82eebc819476ffcab758ded6bce2075bece74b01",
+        sizes: ["7", "8", "9", "10", "11"],
       },
       {
         store: "Futbolmania",
@@ -2397,7 +2432,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
   {
     id: "adidas-guantes-de-portero-adidas-predator-match-blanc-2",
     brand: "Adidas",
-    model: "Guantes de portero adidas Predator Match - Blanc (HY062)",
+    model: "Guantes de portero adidas Predator Match - Blanc (KE9702)",
     colour: "Blanc",
     offers: [
       {
@@ -2459,7 +2494,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
   {
     id: "adidas-guantes-de-portero-adidas-predator-match-blanc-3",
     brand: "Adidas",
-    model: "Guantes de portero adidas Predator Match - Blanc (KA7783)",
+    model: "Guantes de portero adidas Predator Match - Blanc (KE9700)",
     colour: "Blanc",
     offers: [
       {
@@ -2488,15 +2523,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fke9700-gants-de-gardien-adidas-predator-match-white-black-soltur",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas-ke9700-white-black-soltur-6a444d8126885-2.webp",
         sizes: ["6.5", "7", "8", "8.5", "9", "9.5", "10", "10.5", "11", "11.5"],
-      },
-      {
-        store: "ForumSport",
-        price: 45.99,
-        shipping: 0,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47153200980&a=3013769&m=23805",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112114-00-P-X-20260331113936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODEwNnxpbWFnZS9qcGVnfGFEZzJMMmc1WkM4eE16WTNNVEUzTXpFMk1EazVNQzl0WldScFlYTmZNVEF3TVRFeE1qRXhORjh3TUY5UVgxZ3RNakF5TmpBek16RXhNVE01TXpZdWFuQm58NWMxOGU4M2VmMThmMWFiNTE3MjYxZmIxNzA3ZjU3YWQ1YWZiZGU4NTM3MzU0ODE1ZDFjNDg4NDU1MDE5NTBjZA&feedId=58083&k=576dd20f2509a6d313b737c5b342f781b4fb2d54",
-        sizes: ["6.5", "11"],
       },
       {
         store: "AdidasES",
@@ -2530,9 +2556,18 @@ const minedGloveProductsChunk1: GloveProduct[] = [
   {
     id: "adidas-guantes-de-portero-adidas-predator-match-blanco",
     brand: "Adidas",
-    model: "Guantes De Portero adidas Predator Match - Blanco",
+    model: "Guantes de portero Adidas Predator Match - Blanco",
     colour: "Blanco",
     offers: [
+      {
+        store: "ForumSport",
+        price: 45.99,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47153200980&a=3013769&m=23805",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001112114-00-P-X-20260331113936.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODEwNnxpbWFnZS9qcGVnfGFEZzJMMmc1WkM4eE16WTNNVEUzTXpFMk1EazVNQzl0WldScFlYTmZNVEF3TVRFeE1qRXhORjh3TUY5UVgxZ3RNakF5TmpBek16RXhNVE01TXpZdWFuQm58NWMxOGU4M2VmMThmMWFiNTE3MjYxZmIxNzA3ZjU3YWQ1YWZiZGU4NTM3MzU0ODE1ZDFjNDg4NDU1MDE5NTBjZA&feedId=58083&k=576dd20f2509a6d313b737c5b342f781b4fb2d54",
+        sizes: ["6.5", "11"],
+      },
       {
         store: "AdidasES",
         price: 20.25,
@@ -3237,7 +3272,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
   {
     id: "adidas-guantes-de-portero-adidas-predator-pro-noir",
     brand: "Adidas",
-    model: "Guantes de portero adidas Predator Pro - Noir (K7899)",
+    model: "Guantes de portero adidas Predator Pro - Noir (KA7780)",
     colour: "Noir",
     offers: [
       {
@@ -3769,6 +3804,23 @@ const minedGloveProductsChunk1: GloveProduct[] = [
   },
   {
     id: "adidas-guantes-de-portero-adidas-predator-training-amarillo",
+    brand: "Adidas",
+    model: "Guantes de portero adidas Predator Training - Amarillo",
+    colour: "Amarillo",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 11.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fguante-portero-futbol%2Fadidas%2Fpredator-training-lucid-lemon-white-black",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/267223/750/guantes-adidas-predator-training-amarillo-1.jpg",
+        sizes: ["9.5"],
+      },
+    ],
+  },
+  {
+    id: "adidas-guantes-de-portero-adidas-predator-training-amarillo-2",
     brand: "Adidas",
     model: "Guantes de portero adidas Predator Training - Amarillo",
     colour: "Amarillo",
@@ -4435,6 +4487,42 @@ const minedGloveProductsChunk1: GloveProduct[] = [
           { size: "10", price: 19.73, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fka7787-gants-de-gardien-d-entrainement-adidas-predator-2026-black-black-lucred" },
         ],
       },
+      {
+        store: "AdidasES",
+        price: 19.5,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=44701250418&a=3013769&m=77008",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F78f6f79596424947b9dfb2aaed1275a5_9366%2FGUANTES_DE_PORTERO_DE_ENTRENAMIENTO_PREDATOR_Negro_KA7787_21_model.jpg&feedId=92152&k=b37da049c8dd1c4d2b388aa06a44b7b7921b975b",
+        sizes: ["7", "7 1/2", "8", "8 1/2", "9", "10", "10 1/2", "11 1/2", "12"],
+      },
+      {
+        store: "FutbolEmotion",
+        price: 15.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fguante-portero-futbol%2Fadidas%2Fpredator-training-black-lucid-red",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/291614/750/guantes-adidas-predator-training-negro-1.jpg",
+        sizes: ["8.5"],
+      },
+      {
+        store: "Futbolmania",
+        price: 29.5,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.futbolmania.com/es/ka7787",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-ka7787-black-black-lucred-1.webp&feedId=89032&k=9397ade51346bf88db63aefdd25dd5537f1b05aa",
+        sizes: ["7", "7.5", "8", "8.5", "9", "9.5", "10"],
+      },
+      {
+        store: "Open Sports",
+        price: 89999.0,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.opensports.com.ar/guantes-adidas-predator-goalkeeper-ka7787.html",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas-ka7787-black-black-lucred-1.webp&feedId=89032&k=9397ade51346bf88db63aefdd25dd5537f1b05aa",
+        sizes: ["8", "9", "10"],
+      },
     ],
   },
   {
@@ -4491,7 +4579,7 @@ const minedGloveProductsChunk1: GloveProduct[] = [
     ],
   },
   {
-    id: "adidas-guantes-de-portero-de-entrenamiento-predator-negro",
+    id: "adidas-gants-de-gardien-d-entrainement-adidas-predator-noir",
     brand: "Adidas",
     model: "Guantes de portero de entrenamiento adidas Predator - Negro",
     colour: "Negro",
@@ -4513,15 +4601,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=46890440104&a=3013769&m=65906",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fj%2Fm%2Fjm6827.webp&feedId=119546&k=3c75a30e2f408953028153e162160a14cff91307",
         sizes: ["Talla 10", "Talla 10.5", "Talla 11", "Talla 11.5", "Talla 8", "Talla 8.5", "Talla 9.5"],
-      },
-      {
-        store: "AdidasES",
-        price: 19.5,
-        shipping: 4.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=44701250418&a=3013769&m=77008",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F78f6f79596424947b9dfb2aaed1275a5_9366%2FGUANTES_DE_PORTERO_DE_ENTRENAMIENTO_PREDATOR_Negro_KA7787_21_model.jpg&feedId=92152&k=b37da049c8dd1c4d2b388aa06a44b7b7921b975b",
-        sizes: ["7", "7 1/2", "8", "8 1/2", "9", "10", "10 1/2", "11 1/2", "12"],
       },
       {
         store: "FootStoreFR",
@@ -4560,15 +4639,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
           { size: "11", price: 30.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjm6827-gants-de-gardien-d-entrainement-adidas-predator-black" },
           { size: "11.5", price: 29.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjm6827-gants-de-gardien-d-entrainement-adidas-predator-black" },
         ],
-      },
-      {
-        store: "FutbolEmotion",
-        price: 15.99,
-        shipping: 4.99,
-        currency: "EUR",
-        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fguante-portero-futbol%2Fadidas%2Fpredator-training-black-lucid-red",
-        imageUrl: "https://www.futbolemotion.com/imagesarticulos/291614/750/guantes-adidas-predator-training-negro-1.jpg",
-        sizes: ["8.5"],
       },
       {
         store: "Futbolmania",
@@ -5011,23 +5081,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
         url: "https://www.futbolmania.com/es/jj3532",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jj3532_1_hardware_photography_front_center_view_white.webp&feedId=89032&k=32c27b1314d6fea122e0a5567ef74a4314c9e770",
         sizes: ["12"],
-      },
-    ],
-  },
-  {
-    id: "adidas-guantes-arquero-adidas-copa-club-negro",
-    brand: "Adidas",
-    model: "Guantes portero Copa Club - Negro",
-    colour: "Negro",
-    offers: [
-      {
-        store: "AdidasES",
-        price: 11.5,
-        shipping: 4.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46411030077&a=3013769&m=77008",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9690783d3dc74e0093f965e8921503d8_9366%2FGuantes_portero_Copa_Club_Negro_JY0625_01_00_standard.jpg&feedId=92152&k=a10f55f88c6e913e5c8e96efde5991021fbfe4be",
-        sizes: ["8", "8 1/2", "9", "9 1/2", "10", "11", "12"],
       },
     ],
   },
@@ -7610,6 +7663,9 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
     ],
   },
+];
+
+const minedGloveProductsChunk2: GloveProduct[] = [
   {
     id: "ho-soccer-kontrol-knit-tech",
     brand: "Ho Soccer",
@@ -7627,9 +7683,6 @@ const minedGloveProductsChunk1: GloveProduct[] = [
       },
     ],
   },
-];
-
-const minedGloveProductsChunk2: GloveProduct[] = [
   {
     id: "ho-soccer-krotalus-ii-fl-hardground",
     brand: "Ho Soccer",
@@ -13472,6 +13525,9 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
     ],
   },
+];
+
+const minedGloveProductsChunk3: GloveProduct[] = [
   {
     id: "precision-guantes-de-portero-de-corte-plano-precision-fusion-x-essential-amarillo-3",
     brand: "Precision",
@@ -13489,9 +13545,6 @@ const minedGloveProductsChunk2: GloveProduct[] = [
       },
     ],
   },
-];
-
-const minedGloveProductsChunk3: GloveProduct[] = [
   {
     id: "precision-guantes-de-portero-de-corte-plano-precision-fusion-x-essential-amarillo-4",
     brand: "Precision",
@@ -19525,6 +19578,9 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
     ],
   },
+];
+
+const minedGloveProductsChunk4: GloveProduct[] = [
   {
     id: "rinat-guantes-de-portero-rinat-aries-prime-noir",
     brand: "Rinat",
@@ -19560,9 +19616,6 @@ const minedGloveProductsChunk3: GloveProduct[] = [
       },
     ],
   },
-];
-
-const minedGloveProductsChunk4: GloveProduct[] = [
   {
     id: "rinat-guantes-de-portero-rinat-aries-pro-bleu",
     brand: "Rinat",
@@ -25253,6 +25306,9 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
     ],
   },
+];
+
+const minedGloveProductsChunk5: GloveProduct[] = [
   {
     id: "t1tan-guantes-de-portero-t1tan-classic-1-0-fp-blanco",
     brand: "T1TAN",
@@ -25288,9 +25344,6 @@ const minedGloveProductsChunk4: GloveProduct[] = [
       },
     ],
   },
-];
-
-const minedGloveProductsChunk5: GloveProduct[] = [
   {
     id: "t1tan-guantes-de-portero-t1tan-classic-1-0-fp-negro",
     brand: "T1TAN",
@@ -32897,6 +32950,9 @@ const minedGloveProductsChunk5: GloveProduct[] = [
       },
     ],
   },
+];
+
+const minedGloveProductsChunk6: GloveProduct[] = [
   {
     id: "adidas-adidas-predator-pro-fingersave-hombre-guantes-de-portero-jn5354-amarillo",
     brand: "Adidas",
@@ -32914,9 +32970,6 @@ const minedGloveProductsChunk5: GloveProduct[] = [
       },
     ],
   },
-];
-
-const minedGloveProductsChunk6: GloveProduct[] = [
   {
     id: "zeus-zeus-eko-guantes-de-portero-bronce-blanco",
     brand: "Zeus",

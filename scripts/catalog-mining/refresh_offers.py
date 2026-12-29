@@ -46,6 +46,8 @@ Estado (no versionado, ver .gitignore): feed_rows.json, offer_seen.json.
 import csv, datetime, json, os, re, subprocess, sys, time
 from urllib.parse import parse_qs, unquote, urlparse
 
+import futbolfactory_feed
+
 csv.field_size_limit(10**9)
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, "..", ".."))
@@ -95,8 +97,8 @@ SIZE_COL = {"FOOTSTORE_ES": "custom_1", "SPORTISGOOD_ES": "custom_1", "DEPORTEOU
 # FansJerseyHub: su campo availability está siempre mal (memoria del proyecto),
 # la presencia en el feed es lo único que vale.
 IGNORE_AVAILABILITY = {"FansJerseyHub"}
-# Futbol Factory no trae columna de tallas (rango fijo validado a mano).
-KEEP_SIZES = {"Futbol Factory", "Subside Sports"}  # Subside: una fila por producto, sin talla
+# Futbol Factory: las tallas no vienen en el feed sino en futbolfactory_feed.py (ver ff_sizes).
+KEEP_SIZES = {"Subside Sports"}  # Subside: una fila por producto, sin talla
 PRODIRECT = {"Pro:Direct ES", "Pro:Direct Soccer"}
 # Envío real medido en la tienda cuando el delivery_cost del feed es falso:
 # reebok.eu cobra 5,99 por debajo de 50 y nada desde 50 (EUR en la UE, GBP en
@@ -106,6 +108,8 @@ PRODIRECT = {"Pro:Direct ES", "Pro:Direct Soccer"}
 FREE_FROM = {"Reebok DE": (50, 5.99), "Reebok UK": (50, 5.99), "PlanetFoot": (30, 5.95), "Umbro UK": (60, 3.99),
              # Futbol Emotion: España 4,99, gratis desde 60 (/es/informacioncompra/envio, 2026-12-29).
              "Futbol Emotion": (60, 4.99),
+             # Futbol Factory: península 4,50, gratis desde 60 (su ayuda, 2026-12-29).
+             "Futbol Factory": (60, 4.5),
              # Subside: UE 10 EUR fijo, sin umbral de envío gratis fuera de Alemania (subsidesports.de/de/versand, 2026-12-03).
              "Subside Sports": (float("inf"), 10.0)}
 
@@ -183,6 +187,14 @@ def load_json(path, default):
 
 # ---------------------------------------------------------------- feeds
 
+def ff_sizes(link, snap):
+    """Tallas de catálogo de un producto de Futbol Factory, [] si está agotado, None si no se miró."""
+    s = snap.get(futbolfactory_feed.sku_of({"productURL": link}))
+    if s is None:
+        return None
+    return [x for a, eq, _ in s["sizes"] if (x := futbolfactory_feed.ages(eq) or size_of(a))]
+
+
 def read_feed(store, fname, fmt, last_rows):
     """Devuelve (index, motivo). index=None si el feed no pasa la guarda."""
     path = os.path.join(FEED_DIR, f"{fname}.csv")
@@ -229,6 +241,12 @@ def read_feed(store, fname, fmt, last_rows):
                                  price=num(r.get("price")) or num(r.get("fromPrice")),
                                  ship=None, size=size_of(r.get("size")), ok=ok))
     n, prev = len(rows), last_rows.get(fname)
+    if store == "Futbol Factory":  # una fila por talla con stock; lo no mirado conserva las que tenía
+        snap = futbolfactory_feed.load()
+        base, rows = rows, []
+        for r in base:
+            sizes = ff_sizes(r["link"], snap)
+            rows += [r] if sizes is None else [dict(r, size=s) for s in sizes] or [dict(r, ok=False)]
     if n < 50:
         return None, f"feed casi vacío ({n} filas)"
     if prev and n < MIN_RATIO * prev:
@@ -303,7 +321,7 @@ def refreshed(store, fmt, row, group, old):
     if store not in KEEP_SIZES:
         old_sizes = re.findall(r'"([^"]+)"', old["sizes"])
         kids = any(KIDS_RE.search(s) for s in old_sizes)
-        sizes = [r["size"] for r in live if r["size"] and (KIDS_RE.search(r["size"]) is not None) == kids]
+        sizes = [r["size"] for r in live if r["size"] and (store == "Futbol Factory" or (KIDS_RE.search(r["size"]) is not None) == kids)]
         if sizes:
             out["sizes"] = sort_sizes(sizes)
     return out

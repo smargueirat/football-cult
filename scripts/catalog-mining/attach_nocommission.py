@@ -166,11 +166,13 @@ def offer_line(store, cur, price, ship, url, title, sizes):
             f'title: "{esc(title)}", inStock: true, sizes: [{", ".join(chr(34) + s + chr(34) for s in sizes)}] }},\n')
 
 
-def attach(src, mpn_of, snaps, verbose=False):
+def attach(src, mpn_of, snaps, verbose=False, wipe=True):
+    """wipe=False (Futbol Factory): no borra nada, solo suma donde la tienda aún no está."""
     head, blocks, tail = split_blocks(src)
     # 1) fuera todas las ofertas de estas tiendas
     pat = re.compile(r'^      \{ store: "(' + "|".join(map(re.escape, STORES)) + r')".*\n', re.M)
-    blocks = [pat.sub("", b) for b in blocks]
+    if wipe:
+        blocks = [pat.sub("", b) for b in blocks]
     # 2) código -> ficha (solo si apunta a una sola)
     url_ficha = {u: i for i, b in enumerate(blocks) for u in re.findall(r'url: "([^"]+)"', b)}
     fichas = defaultdict(set)
@@ -234,6 +236,9 @@ def attach(src, mpn_of, snaps, verbose=False):
             # códigos de la misma prenda (otra talla de niño, otro dorsal) se
             # quedan en la más barata. La web identifica las filas por tienda.
             k = (store, variant(it["name"]))
+            if not wipe and k[1] in {variant(t) for t in re.findall(rf'store: "{re.escape(store)}".*?title: "([^"]*)"', b)}:
+                stats[st + "ya está en la ficha"] += 1
+                continue
             prev = add[i].get(k)
             if prev:
                 stats[st + "dudosa (misma tienda y variante en la ficha)"] += 1

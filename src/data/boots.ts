@@ -33,7 +33,7 @@
 // producto (Decathlon IE), se dejó en 0 con el motivo documentado en el
 // código en vez de inventar un número.
 export interface BootOffer {
-  store: "FutbolEmotion" | "ForumSport" | "AdidasES" | "SportIsGoodES" | "FootStoreES" | "DecathlonIE" | "FootStoreFR" | "SportIsGoodFR" | "DeporteOutlet" | "ProSoccer" | "NikeCL" | "NikeAR" | "PumaAR" | "GigasportDE" | "GigasportCH" | "GigasportFR" | "ClovisCalcadosBR" | "Pro:Direct ES" | "Reebok DE" | "Reebok UK" | "Umbro UK" | "AdidasCL" | "AdidasMX" | "AdidasCO" | "AdidasPT" | "Futbolmania" | "Unisport" | "Newsport" | "Open Sports" | "Dexter" | "Stock Center";
+  store: "FutbolEmotion" | "Futbol Factory" | "ForumSport" | "AdidasES" | "SportIsGoodES" | "FootStoreES" | "DecathlonIE" | "FootStoreFR" | "SportIsGoodFR" | "DeporteOutlet" | "ProSoccer" | "NikeCL" | "NikeAR" | "PumaAR" | "GigasportDE" | "GigasportCH" | "GigasportFR" | "ClovisCalcadosBR" | "Pro:Direct ES" | "Reebok DE" | "Reebok UK" | "Umbro UK" | "AdidasCL" | "AdidasMX" | "AdidasCO" | "AdidasPT" | "Futbolmania" | "Unisport" | "Newsport" | "Open Sports" | "Dexter" | "Stock Center";
   price: number;
   // precio real de la talla MÁS BARATA del colorway -- algunas tiendas
   // (confirmado en FootStoreES/SportIsGoodES/FootStoreFR) cobran distinto
@@ -126157,15 +126157,6 @@ const minedBootProductsChunk19: BootProduct[] = [
     model: "Nike Mercurial Vapor 16 Academy",
     groundType: "",
     offers: [
-      {
-        store: "Futbolmania",
-        price: 45.0,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.futbolmania.com/es/fq8449-301",
-        imageUrl: "https://nikearprod.vtexassets.com/arquivos/ids/1451955-800-800",
-        sizes: ["43", "44", "46"],
-      },
     ],
   },
   {
