@@ -32,6 +32,7 @@ export const CONV: Record<
     altNoShip: string;
     sectionNoShip: string;
     noGearMatch: string;
+    searchAll: string;
     cardNoShip: string;
     shipOnly: string;
     shipAll: string;
@@ -70,6 +71,7 @@ export const CONV: Record<
     altNoShip: "Alternativas que sí envían a {country}",
     sectionNoShip: "Ninguna tienda de esta sección envía a {country} por ahora. Puedes cambiar el país con la bandera de arriba.",
     noGearMatch: "Nada coincide con esa búsqueda o esos filtros.",
+    searchAll: "Buscar en todo el catálogo",
     cardNoShip: "No envía a {country} por ahora",
     shipOnly: "De estas ofertas, {n} de {total} envían a {country}: te mostramos solo esas.",
     shipAll: "Estás viendo todas, también las que no envían a {country}.",
@@ -107,6 +109,7 @@ export const CONV: Record<
     altNoShip: "Alternatives that do ship to {country}",
     sectionNoShip: "No store in this section ships to {country} yet. You can change the country with the flag at the top.",
     noGearMatch: "Nothing matches that search or those filters.",
+    searchAll: "Search the whole catalogue",
     cardNoShip: "Doesn't ship to {country} yet",
     shipOnly: "{n} of these {total} deals ship to {country}: we only show those.",
     shipAll: "You're seeing all of them, including the ones that don't ship to {country}.",
@@ -144,6 +147,7 @@ export const CONV: Record<
     altNoShip: "Alternativas que enviam para {country}",
     sectionNoShip: "Nenhuma loja desta seção envia para {country} por enquanto. Você pode mudar o país na bandeira acima.",
     noGearMatch: "Nada corresponde a essa busca ou a esses filtros.",
+    searchAll: "Buscar em todo o catálogo",
     cardNoShip: "Não envia para {country} por enquanto",
     shipOnly: "Destas ofertas, {n} de {total} enviam para {country}: mostramos só essas.",
     shipAll: "Você está vendo todas, também as que não enviam para {country}.",
@@ -181,6 +185,7 @@ export const CONV: Record<
     altNoShip: "Alternatives livrées vers : {country}",
     sectionNoShip: "Aucune boutique de cette rubrique ne livre vers ce pays pour l'instant : {country}. Vous pouvez changer de pays avec le drapeau en haut.",
     noGearMatch: "Rien ne correspond à cette recherche ou à ces filtres.",
+    searchAll: "Chercher dans tout le catalogue",
     cardNoShip: "Pas de livraison pour l'instant : {country}",
     shipOnly: "{n} de ces {total} offres sont livrées dans votre pays ({country}) : nous n'affichons que celles-là.",
     shipAll: "Vous voyez toutes les offres, y compris celles non livrées dans votre pays ({country}).",
@@ -218,6 +223,7 @@ export const CONV: Record<
     altNoShip: "Alternative che spediscono in {country}",
     sectionNoShip: "Nessun negozio di questa sezione spedisce in {country} per ora. Puoi cambiare paese con la bandiera in alto.",
     noGearMatch: "Nessun risultato per questa ricerca o questi filtri.",
+    searchAll: "Cerca in tutto il catalogo",
     cardNoShip: "Per ora non spedisce in {country}",
     shipOnly: "Di queste offerte, {n} su {total} spediscono in {country}: mostriamo solo quelle.",
     shipAll: "Stai vedendo tutte le offerte, anche quelle che non spediscono in {country}.",

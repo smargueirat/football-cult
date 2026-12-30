@@ -1,6 +1,6 @@
 "use client";
 
-import { createContext, ReactNode, useContext, useState } from "react";
+import { createContext, ReactNode, useCallback, useContext, useRef, useState } from "react";
 // `import type`, no un import normal -- este provider envuelve TODO el
 // sitio (layout.tsx de [locale]) y lo único que necesita de products.ts
 // son 5 tipos, ningún valor real. Un import sin "type" no se puede
@@ -35,6 +35,8 @@ function toggle<T>(list: T[], value: T): T[] {
 interface SearchFilterValue {
   query: string;
   setQuery: (q: string) => void;
+  /** Página en la que se escribió `query`: otra sección no la hereda (SearchExplorer). */
+  queryPath: { readonly current: string };
   // Cada filtro es multi-selección (array = OR entre sus valores; array
   // vacío = sin filtrar, equivalente al viejo "all"). El usuario pidió
   // poder elegir, por ejemplo, Nike Y Adidas a la vez en Marca — antes
@@ -119,7 +121,12 @@ export const CATALOG_PAGE_SIZE = 24;
 const SearchFilterContext = createContext<SearchFilterValue | undefined>(undefined);
 
 export function SearchFilterProvider({ children }: { children: ReactNode }) {
-  const [query, setQuery] = useState("");
+  const [query, setQueryState] = useState("");
+  const queryPath = useRef("");
+  const setQuery = useCallback((q: string) => {
+    queryPath.current = window.location.pathname;
+    setQueryState(q);
+  }, []);
   const [typeFilter, setTypeFilter] = useState<TypeKey[]>([]);
   const [categoryFilter, setCategoryFilter] = useState<CategoryKey[]>([]);
   const [seasonFilter, setSeasonFilter] = useState<string[]>([]);
@@ -158,6 +165,7 @@ export function SearchFilterProvider({ children }: { children: ReactNode }) {
       value={{
         query,
         setQuery,
+        queryPath,
         typeFilter,
         toggleTypeFilter: (t) => setTypeFilter((cur) => toggle(cur, t)),
         setTypeFilter,

@@ -12,7 +12,10 @@ import { countries } from "@/data/countries";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { useCountry } from "@/lib/country/CountryContext";
 import Portal from "./Portal";
+import { fold } from "@/lib/search/typeahead";
 import { useAnchoredDropdown } from "@/lib/useAnchoredDropdown";
+
+const ALIASES: Record<string, string> = { US: "eeuu usa", GB: "uk inglaterra england escocia gales gran bretaña", NL: "holanda" };
 
 export default function CountrySelector() {
   const { locale, t } = useLanguage();
@@ -28,13 +31,12 @@ export default function CountrySelector() {
   );
 
   const filtered = useMemo(() => {
-    const normalized = search.trim().toLowerCase();
+    const normalized = fold(search);
     if (!normalized) return sorted;
     return sorted.filter(
       (c) =>
-        c.name[locale].toLowerCase().includes(normalized) ||
-        c.code.toLowerCase().includes(normalized) ||
-        c.currency.toLowerCase().includes(normalized)
+        // Sin acentos y en cualquiera de los cinco idiomas: "mexico", "spain", "eeuu".
+        fold(`${Object.values(c.name).join(" ")} ${c.code} ${c.currency} ${ALIASES[c.code] ?? ""}`).includes(normalized)
     );
   }, [search, locale, sorted]);
 

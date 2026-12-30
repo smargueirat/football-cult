@@ -11,11 +11,12 @@ import { useCountry } from "@/lib/country/CountryContext";
 import { offersForCountry, shipsAnywhere } from "@/lib/productMeta";
 import { CONV, splitPlaceholder } from "@/lib/convStrings";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
-import { localizeGearColour } from "@/lib/gearText";
+import { localizeGearColour, localizeGearModel } from "@/lib/gearText";
 import { offerTotalInEUR, type OfferCurrencyCode } from "@/lib/offerMoney";
 import { markCatalogVisited } from "@/lib/search/catalogVisit";
 import { useSearchFilter } from "@/lib/search/SearchFilterContext";
 import { useKeepScroll, useKept } from "@/lib/search/backRestore";
+import { gearHay, hasWords, splitWords } from "@/lib/search/words";
 import { offersWithSize, sortedSizes } from "@/lib/sizeScope";
 
 // Listado de equipamiento: guantes, pelotas, ropa y entrenamiento. Grilla +
@@ -129,14 +130,14 @@ export default function GearListClient({
   );
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const words = splitWords(query);
     // Con talla filtrada, cada ficha se queda solo con las tiendas que la
     // tienen: precio, orden y "mejor oferta" salen de ellas (sizeScope.ts).
     const pool = sizeFilter
       ? items.map((i) => ({ ...i, offers: offersWithSize(i.offers, [sizeFilter]) })).filter((i) => i.offers.length > 0)
       : items;
     const base = pool.filter((i) => {
-      if (q && !`${i.brand} ${i.model}`.toLowerCase().includes(q)) return false;
+      if (words.length && !hasWords(gearHay(i, localizeGearModel(i.model, i.brand, locale)), words)) return false;
       if (typeFilter && i.type !== typeFilter) return false;
       if (!shipsAnywhere(i.offers, countryCode)) return false;
       if (brandFilter && i.brand !== brandFilter) return false;
@@ -146,7 +147,7 @@ export default function GearListClient({
     const total = (p: GearProductLike) => Math.min(...offersForCountry(p.offers, countryCode).map(offerTotalInEUR));
     if (sortBy === "relevance") return base; // el orden del array ya es el de relevancia
     return [...base].sort((a, b) => (sortBy === "priceAsc" ? total(a) - total(b) : total(b) - total(a)));
-  }, [items, query, typeFilter, brandFilter, sizeFilter, colourFilter, sortBy, countryCode]);
+  }, [items, query, typeFilter, brandFilter, sizeFilter, colourFilter, sortBy, countryCode, locale]);
 
   useKeepScroll(!pending || filtered.length >= visible);
 
@@ -225,7 +226,8 @@ export default function GearListClient({
         )
       )}
 
-      {filtered.length > 0 && <p className="mt-4 text-xs text-[#675c44]">{t.search.resultsCountAll.replace("{n}", String(pending && !query.trim() && !activeFilterCount ? total : filtered.length))}</p>}
+      {/* Con filtros puestos y el listado a medio bajar el número no vale: "3 artículos" donde hay 825. */}
+      {filtered.length > 0 && <p className="mt-4 min-h-4 text-xs text-[#675c44]">{(!pending || (!query.trim() && !activeFilterCount)) && t.search.resultsCountAll.replace("{n}", String(pending ? total : filtered.length))}</p>}
 
       <div className="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-5">
         {filtered.slice(0, visible).map((item, i) => (

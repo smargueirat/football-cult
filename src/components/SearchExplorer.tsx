@@ -1,7 +1,8 @@
 "use client";
 
 import { isPriceDropped } from "@/lib/priceDrops";
-import { useDeferredValue, useEffect, useMemo, useRef, useState } from "react";
+import { useDeferredValue, useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 import type { AgeGroup, CategoryKey, Product, TeamKey, TypeKey } from "@/data/products";
 import {
   SIZES,
@@ -44,7 +45,7 @@ import { bootLinesOf, isKidsBoot } from "@/lib/bootLines";
 import ScrollArrowRow from "./ScrollArrowRow";
 import SectionIcon from "./SectionIcon";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
-import { splitPlaceholder } from "@/lib/convStrings";
+import { CONV, splitPlaceholder } from "@/lib/convStrings";
 import {
   CATALOG_PAGE_SIZE,
   PRICE_RANGE_MAX,
@@ -54,6 +55,7 @@ import {
 } from "@/lib/search/SearchFilterContext";
 import { markCatalogVisited } from "@/lib/search/catalogVisit";
 import { useKeepScroll } from "@/lib/search/backRestore";
+import { bootHay, hasWords, jerseyHay, sectionForQuery, splitWords } from "@/lib/search/words";
 import { COLOR_LABEL_KEY, COLOR_ORDER, COLOR_SWATCH, type ColorKey } from "@/lib/colorClassify";
 import PriceRangeSlider from "./PriceRangeSlider";
 import { useCountry } from "@/lib/country/CountryContext";
@@ -63,99 +65,6 @@ import TeamBadge from "./TeamBadge";
 import Portal from "./Portal";
 import Link from "@/lib/i18n/LocaleLink";
 import { SECTION_PATHS } from "@/lib/sections";
-
-
-// Sinónimos latinoamericanos de la equipación: el texto de /es ya dice
-// "primera/segunda equipación" y "portero", pero quien busque "titular",
-// "suplente" o "arquero" tiene que seguir encontrando la camiseta.
-const TYPE_SEARCH_ALIASES: Partial<Record<TypeKey, string>> = {
-  home: "titular local",
-  away: "suplente visitante alternativa",
-  third: "alternativa",
-  fourth: "cuarta 4th",
-  goalkeeper: "arquero",
-  prematch: "pre-match",
-};
-
-// Apodos y siglas con los que la gente busca de verdad: "xeneize" o
-// "albiceleste" no aparecen en ningún título de tienda.
-const TEAM_SEARCH_ALIASES: Partial<Record<TeamKey, string>> = {
-  boca: "xeneize bostero cabj",
-  riverplate: "millonario carp",
-  racingclub: "academia",
-  independiente: "rojo diablos",
-  sanlorenzo: "ciclon cuervo casla",
-  estudiantes: "pincha",
-  realmadrid: "merengue merengues blancos madridista",
-  barcelona: "barca culer cule blaugrana fcb",
-  atleticomadrid: "atleti colchonero colchoneros",
-  athleticbilbao: "leones",
-  realbetis: "verdiblanco",
-  manutd: "man utd united red devils mufc",
-  mancity: "man city citizens",
-  arsenal: "gunners",
-  chelsea: "blues",
-  liverpool: "reds lfc",
-  tottenham: "spurs",
-  juventus: "juve bianconeri vecchia signora",
-  acmilan: "rossoneri",
-  intermilan: "nerazzurri",
-  roma: "giallorossi",
-  lazio: "biancocelesti",
-  napoli: "partenopei",
-  bayern: "bayern munich munchen fcb",
-  dortmund: "bvb",
-  psg: "paris saint-germain",
-  marseille: "om olympique",
-  lyon: "ol olympique",
-  argentina: "albiceleste afa",
-  brasil: "canarinha selecao verdeamarela cbf",
-  francia: "les bleus",
-  espana: "la roja",
-  alemania: "die mannschaft dfb",
-  inglaterra: "three lions",
-  italia: "azzurri",
-  uruguay: "celeste charruas",
-  paisesbajos: "oranje holanda",
-  portugal: "selecao das quinas",
-  mexico: "tri",
-  colombia: "cafeteros",
-  chile: "la roja",
-  estadosunidos: "usa usmnt",
-  flamengo: "mengao",
-  corinthians: "timao",
-  palmeiras: "verdao",
-  saopaulo: "tricolor paulista",
-  santos: "peixe",
-  atleticomineiro: "galo",
-  cruzeiro: "raposa",
-  vascodagama: "vasco gigante da colina",
-  gremio: "tricolor gaucho",
-  internacional: "colorado",
-  colocolo: "cacique",
-  chivas: "rebano sagrado",
-  clubamerica: "aguilas",
-  tigresuanl: "felinos",
-  pumasunam: "universitarios",
-  penarol: "manya carbonero",
-  nacional: "bolso tricolor",
-  celtic: "bhoys",
-  rangers: "gers",
-  benfica: "aguias encarnados",
-  porto: "dragoes",
-  sportingcp: "leoes sporting lisboa",
-  galatasaray: "cimbom",
-};
-
-// Saca tildes/diacríticos y pasa a minúsculas -- para que buscar "Japon"
-// (sin acento, como escribe la mayoría) encuentre "Japón" igual, y para
-// que la búsqueda no dependa de en qué idioma esté puesta la página.
-function normalizeSearchText(text: string): string {
-  return text
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase();
-}
 
 
 export interface SearchExplorerProps {
@@ -215,6 +124,7 @@ export default function SearchExplorer({
   const {
     query,
     setQuery,
+    queryPath,
     typeFilter,
     toggleTypeFilter,
     setTypeFilter,
@@ -338,6 +248,13 @@ export default function SearchExplorer({
     markCatalogVisited();
   }, []);
 
+  // Una búsqueda escrita en otra sección no se arrastra a esta: "boca" en la
+  // home abría Botas vacía. Con ?q= en la URL (enlace, atrás) manda la URL.
+  const pathname = usePathname();
+  useLayoutEffect(() => {
+    if (queryPath.current && queryPath.current !== pathname && !new URLSearchParams(window.location.search).get("q")) setQuery("");
+  }, [pathname, queryPath, setQuery]);
+
   // El input sigue atado a `query` (así el texto tipeado no se atrasa
   // nunca), pero el filtro pesado de abajo -- recorre las 5500+ camisetas
   // en cada letra -- usa esta versión "diferida": React la actualiza
@@ -361,9 +278,7 @@ export default function SearchExplorer({
   );
 
   const results = useMemo(() => {
-    const queryWords = normalizeSearchText(deferredQuery.trim())
-      .split(/\s+/)
-      .filter(Boolean);
+    const queryWords = splitWords(deferredQuery);
 
     // Mismo recorte que en botas (más abajo): con talle filtrado, precio,
     // orden, envío y "mejor oferta" salen solo de las tiendas que lo tienen
@@ -382,41 +297,7 @@ export default function SearchExplorer({
       // encuentra por jugador ("messi"), por variante ("pre-match") o
       // cualquier otra palabra que solo aparezca en el título tal como
       // lo puso la tienda, no en nuestros campos curados.
-      const matchesQuery =
-        queryWords.length === 0
-          ? true
-          : (() => {
-              // La palabra "retro" (nuestra categoría interna, no el título
-              // real de la tienda) solo entra al haystack cuando la prenda
-              // es vintage de verdad -- si no, buscar "retro" traería
-              // reediciones modernas etiquetadas typeKey:"retro" por error
-              // de la minería. El título real de la oferta (offer.title)
-              // sigue intacto siempre, diga lo que diga la tienda.
-              // Las de 2007+ etiquetadas "retro" se buscan por su
-              // equipación real (kitOf: "segunda", "away"...).
-              const typeKeys = [
-                ...(p.typeKey !== "retro" || isVintageRetro(p) ? [p.typeKey] : []),
-                ...(p.typeKey === "retro" && kitOf(p) ? [kitOf(p)!] : []),
-              ];
-              const typeWords = typeKeys.flatMap((k) => [typeNames[k].es, typeNames[k].en, typeNames[k].pt, typeNames[k].fr, typeNames[k].it, TYPE_SEARCH_ALIASES[k] ?? ""]);
-              const haystack = normalizeSearchText(
-                [
-                  teamNames[p.teamKey].es,
-                  teamNames[p.teamKey].en,
-                  teamNames[p.teamKey].pt,
-                  teamNames[p.teamKey].fr,
-                  teamNames[p.teamKey].it,
-                  TEAM_SEARCH_ALIASES[p.teamKey] ?? "",
-                  // "maglia italia" o "maillot boca": el sustantivo solo estaba en
-                  // el título de las tiendas de ese idioma.
-                  "camiseta camisa camisola maillot maglia shirt jersey trikot",
-                  ...typeWords,
-                  p.season,
-                  ...p.offers.map((o) => o.title ?? ""),
-                ].join(" ")
-              );
-              return queryWords.every((w) => haystack.includes(w));
-            })();
+      const matchesQuery = queryWords.length === 0 || hasWords(jerseyHay(p), queryWords);
       // "retro" además exige temporada 2006 o anterior -- una camiseta de
       // 2023/24 ya reemplazada por la actual no es "retro" en el sentido
       // en que el usuario espera navegar esa categoría (vintage real, no
@@ -564,7 +445,7 @@ export default function SearchExplorer({
   // camiseta, donde una bota no pinta nada).
   const filteredBoots = useMemo(() => {
     if (effectiveSection === "jerseys") return [];
-    const queryWords = normalizeSearchText(deferredQuery.trim()).split(/\s+/).filter(Boolean);
+    const queryWords = splitWords(deferredQuery);
     // Con talla filtrada, cada bota se queda solo con las tiendas que tienen
     // esa talla: si no, la tarjeta (precio, "N tiendas") y el orden salían
     // de una oferta sin la talla (reportado: filtro 40, mejor precio en
@@ -580,9 +461,7 @@ export default function SearchExplorer({
       if (isKidsBoot(b) !== effectiveBootKids) return false;
       if (!shipsAnywhere(b.offers, countryCode)) return false;
       if (forcedBootLine && !bootLinesOf(b).includes(forcedBootLine)) return false;
-      const matchesQuery =
-        queryWords.length === 0 ||
-        queryWords.every((w) => normalizeSearchText(`${b.brand} ${b.model}`).includes(w));
+      const matchesQuery = queryWords.length === 0 || hasWords(bootHay(b), queryWords);
       const matchesBrand =
         brandFilter.length === 0 || brandFilter.some((bf) => bf.toLowerCase() === b.brand.toLowerCase());
       const matchesColor = (() => {
@@ -761,13 +640,26 @@ export default function SearchExplorer({
   }, [catalogFull, catalogItems.length]);
   // Hasta que llega el catálogo entero (useCatalogPool), el total es el que
   // contó el servidor para esta misma vista sin filtros.
-  const totalCount = catalogFull
+  // Con una búsqueda o un filtro puesto ese número no vale: no se muestra
+  // ninguno hasta tener el catálogo (decía "9271 artículos" con una tarjeta).
+  const countKnown = catalogFull || (activeFilterCount === 0 && !query.trim());
+  const totalCount = catalogFull || !countKnown
     ? catalogItems.length
     : effectiveSection === "boots"
       ? seed.bootsTotal
       : effectiveSection === "jerseys"
         ? seed.jerseysTotal
         : seed.jerseysTotal + seed.bootsTotal;
+
+  // Sin nada que mostrar: a la sección que nombra la búsqueda ("guantes") o,
+  // desde una categoría, a la misma búsqueda en todo el catálogo.
+  const named = sectionForQuery(query);
+  const elsewhere =
+    named && !(named.path === "/botas" && effectiveSection === "boots")
+      ? { href: named.path, label: t[named.key].navLabel }
+      : query.trim() && (forcedSection || forcedType || forcedCategory || forcedAgeGroup || forcedTeam || forcedDecade)
+        ? { href: `/${locale}?q=${encodeURIComponent(query.trim())}`, label: CONV[locale].searchAll }
+        : undefined;
 
   // "Más nueva"/"Más antigua" ordenan por temporada -- un campo que no
   // existe en BootProduct (las botas no tienen season real), así que en
@@ -988,13 +880,20 @@ export default function SearchExplorer({
           <div className="h-16 w-full animate-pulse rounded-2xl bg-[#f6efdd]" />
         </div>
       ) : catalogItems.length === 0 ? (
-        <p className="text-[#8a8a84]">
-          {t.search.noResults.replace("{query}", query)}
-        </p>
+        <div className="flex flex-col items-start gap-3">
+          <p className="text-[#675c44]">
+            {query.trim() ? t.search.noResults.replace("{query}", query.trim()) : CONV[locale].noGearMatch}
+          </p>
+          {elsewhere && (
+            <Link href={elsewhere.href} className="vintage-plaque rounded-xl px-5 py-2.5 text-sm font-semibold">
+              {elsewhere.label} →
+            </Link>
+          )}
+        </div>
       ) : (
         <>
-          <p className="text-xs text-[#675c44]">
-            {(effectiveSection === "boots"
+          <p className="min-h-4 text-xs text-[#675c44]">
+            {countKnown && (effectiveSection === "boots"
               ? t.search.resultsCountBoots
               : effectiveSection === "all"
                 ? t.search.resultsCountAll
@@ -1122,7 +1021,7 @@ export default function SearchExplorer({
                     <span className="text-xs text-[#675c44]">{t.search.quickSelectLabel}:</span>
                     <ScrollArrowRow className="-mx-5 gap-2 px-5">
                       {QUICK_PICK_TEAMS.map((key) => {
-                        const active = query.toLowerCase() === teamNames[key].es.toLowerCase();
+                        const active = query.toLowerCase() === teamNames[key][locale].toLowerCase();
                         return (
                           <Chip
                             key={key}

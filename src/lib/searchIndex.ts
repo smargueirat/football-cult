@@ -8,6 +8,7 @@ import { mainPhoto } from "@/lib/officialStores";
 import { localizeGearModel } from "@/lib/gearText";
 import { HUB } from "@/lib/hubStrings";
 import type { TypeaheadEntry } from "@/lib/search/typeahead";
+import { TEAM_SEARCH_ALIASES } from "@/lib/search/words";
 
 // Índice del autocompletado de la home, uno por idioma. SOLO servidor: lo
 // sirve como JSON estático src/app/api/search-index/[locale]/route.ts y el
@@ -24,6 +25,9 @@ import type { TypeaheadEntry } from "@/lib/search/typeahead";
 const others = (names: Record<HubLocale, string>, shown: string) =>
   [...new Set(Object.values(names))].filter((n) => n !== shown).join(" ") || undefined;
 
+/** "psg", "xeneize", "united": los mismos apodos que el buscador del catálogo. */
+const withAliases = (team: string, k?: string) => [k, TEAM_SEARCH_ALIASES[team as TeamKey]].filter(Boolean).join(" ") || undefined;
+
 /** Foto de la camiseta de local más reciente del equipo (adulto), o la que haya. */
 function teamPhoto(team: string): string | undefined {
   const items = teamItems(team);
@@ -38,7 +42,7 @@ export function searchIndex(locale: HubLocale): TypeaheadEntry[] {
   const teams: TypeaheadEntry[] = byVolume(teamKeysWithItems().filter((k) => teamCategory[k as TeamKey] !== "national")).map((k) => {
     const n = teamName(k, locale);
     const names = allNames(k);
-    return { g: "t", n, h: `/equipo/${k}`, i: teamPhoto(k), k: names && others(names, n) };
+    return { g: "t", n, h: `/equipo/${k}`, i: teamPhoto(k), k: withAliases(k, names && others(names, n)) };
   });
 
   // Selecciones: la página de país (/pais/x) cuando existe -- lleva arriba
@@ -55,7 +59,7 @@ export function searchIndex(locale: HubLocale): TypeaheadEntry[] {
       n,
       h: countryPages.includes(k) ? `/pais/${k}` : `/equipo/${k}`,
       ...(flag ? { f: flag } : { i: teamPhoto(k) }),
-      k: names && others(names, n),
+      k: withAliases(k, names && others(names, n)),
     };
   });
 

@@ -12,6 +12,7 @@ import SortDropdown from "@/components/SortDropdown";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { markCatalogVisited } from "@/lib/search/catalogVisit";
 import { useKeepScroll, useKept } from "@/lib/search/backRestore";
+import { hasWords, splitWords, ticketHay } from "@/lib/search/words";
 import { useCatalogPool } from "@/lib/useCatalogPool";
 import { ticketHasRealComparison } from "@/lib/offerMoney";
 
@@ -35,6 +36,9 @@ function splitTeams(event: string): [string, string] {
   const [a, b] = event.split(/\s+vs\s+/i);
   return [a?.trim() ?? event, b?.trim() ?? ""];
 }
+
+// Cruces sin definir del feed ("1A", "W53", "Winner ESP/FRA", "TBC"): no son un club.
+const PLACEHOLDER = /^(\d[A-H]|W\d+|TBC|TBD|Winner .*)$/;
 
 type SortKey = "dateAsc" | "dateDesc";
 
@@ -86,7 +90,7 @@ export default function TicketsPageClient({
   }
 
   const clubs = useMemo(
-    () => [...new Set(pool.flatMap((tk) => splitTeams(tk.event)))].filter((c) => c && c !== forcedClub).sort((a, b) => a.localeCompare(b)),
+    () => [...new Set(pool.flatMap((tk) => splitTeams(tk.event)))].filter((c) => c && c !== forcedClub && !PLACEHOLDER.test(c)).sort((a, b) => a.localeCompare(b)),
     [pool, forcedClub],
   );
   const leagues = useMemo(
@@ -103,9 +107,9 @@ export default function TicketsPageClient({
   );
 
   const filtered = useMemo(() => {
-    const q = query.trim().toLowerCase();
+    const words = splitWords(query);
     const base = pool.filter((tk) => {
-      if (q && !`${tk.event} ${tk.competition} ${tk.venue} ${tk.city ?? ""}`.toLowerCase().includes(q)) return false;
+      if (words.length && !hasWords(ticketHay(tk), words)) return false;
       if (clubFilter && !splitTeams(tk.event).includes(clubFilter)) return false;
       if (leagueFilter && tk.competition !== leagueFilter) return false;
       if (venueFilter && tk.venue !== venueFilter) return false;

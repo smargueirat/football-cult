@@ -149,7 +149,7 @@ export default function FloatingFilterButtonContent({ seasons }: { seasons: stri
                 <p className="text-xs text-[#9a9a94]">{t.search.quickSelectLabel}</p>
                 <ScrollArrowRow className="gap-1.5">
                   {QUICK_PICK_TEAMS.map((key) => {
-                    const active = query.toLowerCase() === teamNames[key].es.toLowerCase();
+                    const active = query.toLowerCase() === teamNames[key][locale].toLowerCase();
                     return (
                       <Chip
                         key={key}
