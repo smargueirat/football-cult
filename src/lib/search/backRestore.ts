@@ -8,10 +8,14 @@ import { usePathname } from "next/navigation";
 // altura. Entrar por un enlace empieza de cero. En memoria: dura lo que la
 // pestaña sin recargar.
 let popAt = -Infinity;
+let onLatePop: (() => void) | null = null;
 // En Botas la página se monta ANTES de que llegue popstate (medido 2026-12-30: 20 ms):
 // el aviso "navigate" del navegador sí llega primero. popstate queda para los que no lo tienen.
 if (typeof window !== "undefined") {
-  const mark = () => (popAt = performance.now());
+  const mark = () => {
+    popAt = performance.now();
+    onLatePop?.();
+  };
   window.addEventListener("popstate", mark, true);
   const nav = (window as { navigation?: EventTarget }).navigation;
   nav?.addEventListener("navigate", (e) => (e as Event & { navigationType?: string }).navigationType === "traverse" && mark());
@@ -20,7 +24,7 @@ const cameBack = () => performance.now() - popAt < 5000;
 
 const kept = new Map<string, unknown>();
 
-// La tarjeta que estaba arriba en pantalla, no solo los píxeles: las que
+// La tarjeta tocada (o la de arriba en pantalla), no solo los píxeles: las que
 // quedan fuera de pantalla miden una estimación (content-visibility en
 // CatalogCard) y al volver la página no mide lo mismo que al irse.
 type Spot = { y: number; href?: string; top: number };
@@ -66,20 +70,31 @@ export function useKeepScroll(ready: boolean) {
   // (Botas, 2026-12-30). La limpieza queda para lo que no es un clic (atrás/adelante).
   useLayoutEffect(() => {
     const spot = spots.get(path);
+    const mountedAt = performance.now();
     if (cameBack() && spot?.y) target.current = spot;
+    // Sin "navigate" (iOS y Firefox viejos) popstate avisa con la página ya montada.
+    const late = () => {
+      if (spot?.y && !target.current && performance.now() - mountedAt < 1000) requestAnimationFrame(() => restore(spot));
+      onLatePop = null;
+    };
+    onLatePop = cameBack() ? null : late;
     let clickAt = -Infinity;
-    const save = () => {
-      const card = window.scrollY ? cards().find((c) => c.getBoundingClientRect().bottom > 120) : undefined;
+    // Mejor la tarjeta tocada que la de arriba: si entre medio llegó el catálogo
+    // completo, puede haberse colado una ficha entre las dos.
+    const save = (tapped?: Element | null) => {
+      const card = window.scrollY ? (tapped ?? cards().find((c) => c.getBoundingClientRect().bottom > 120)) : undefined;
       spots.set(path, { y: window.scrollY, href: card?.getAttribute("href") ?? undefined, top: card?.getBoundingClientRect().top ?? 0 });
     };
     const onClick = (e: MouseEvent) => {
-      if (!(e.target as Element | null)?.closest?.("a[href]")) return;
+      const el = e.target as Element | null;
+      if (!el?.closest?.("a[href]")) return;
       clickAt = performance.now();
-      save();
+      save(el.closest("main a.group[href]"));
     };
     document.addEventListener("click", onClick, true);
     return () => {
       document.removeEventListener("click", onClick, true);
+      if (onLatePop === late) onLatePop = null;
       if (performance.now() - clickAt > 10_000) save();
     };
   }, [path]);
