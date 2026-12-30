@@ -10,6 +10,22 @@
 // Point every entry at the CURRENT id directly, not at another alias, so a
 // single lookup always resolves (see resolveProductId below).
 export const PRODUCT_ID_ALIASES: Record<string, string> = {
+  // 2026-12-30: agotadas 14+ días y sin clics, retiradas por
+  // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
+  "minnesotaunited-retro-2024-home": "minnesotaunited-home-2026",
+  "seattlesounders-retro-2024-third": "seattlesounders-retro-201920-third",
+  "leicester-away-202627": "leicester-away-202526",
+  "romania-retro-201617-home": "romania-retro-201516-home",
+  "mancity-retro-202223-home": "mancity-retro-202324-home-mens",
+  "schalke04-retro-202324-home": "schalke04-home-202526",
+  "realvalladolid-home-202526": "realvalladolid-retro-202021-home",
+  "eslovenia-retro-200809-away": "eslovenia-retro-201011-away",
+  "eslovenia-retro-201011-home": "eslovenia-retro-201617-home",
+  "blackburn-retro-201415-home": "blackburn-retro-201819-home",
+  "manutd-retro-201314-away": "manutd-retro-201213-away",
+  "realmadrid-retro-200910-home": "realmadrid-retro-201011-home",
+  "seattlesounders-retro-2015-away": "seattlesounders-retro-201516-away",
+  "atleticomineiro-retro-2024-home": "atleticomineiro-home-202627",
   // fix_adidas_gender.py: la misma camiseta (mismo código adidas) en dos fichas.
   "juventus-goalkeeper-202526": "juv-goalkeeper-third-202526",
   "benfica-prematch-heritage-202526": "benfica-prematch-202627",
@@ -175,7 +191,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "parmacalcio-retro-201920-third": "parmacalcio-retro-202223-third",
   // 2026-12-22: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
-  "realvalladolid-retro-202425-home": "realvalladolid-home-202526",
+  "realvalladolid-retro-202425-home": "realvalladolid-retro-202021-home",
   "nycfc-retro-202324-home": "nycfc-home-202526",
   // 2026-12-21: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
@@ -518,7 +534,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "fluminense-retro-2021-home": "fluminense-retro-2023-home",
   "velez-retro-2018-home": "velez-home-2026",
-  "mancity-retro-2022-home": "mancity-retro-202223-home",
+  "mancity-retro-2022-home": "mancity-retro-202324-home-mens",
   "feyenoord-retro-200708-away": "feyenoord-retro-200607-away",
   // 2026-11-27: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
@@ -1540,7 +1556,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "ajax-training-2026": "ajax-training-jacket-202526",
   "ajax-training-jacket-2026": "ajax-training-jacket-202526",
   "realvalladolid-away-2026": "realvalladolid-away-202526",
-  "realvalladolid-home-2026": "realvalladolid-home-202526",
+  "realvalladolid-home-2026": "realvalladolid-retro-202021-home",
   "realvalladolid-third-2026": "realvalladolid-third-202526",
   "speziacalcio-away-2026": "speziacalcio-away-202526",
   "speziacalcio-home-2026": "speziacalcio-home-202526",
@@ -2110,7 +2126,7 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "realmadrid-retro-2012-away": "realmadrid-retro-201213-away",
   "realmadrid-retro-2014-away": "realmadrid-retro-201415-away",
   "realmadrid-retro-2024-away": "realmadrid-retro-202425-away",
-  "realmadrid-retro-2009-home": "realmadrid-retro-200910-home",
+  "realmadrid-retro-2009-home": "realmadrid-retro-201011-home",
   "realmadrid-retro-2019-home": "realmadrid-retro-201819-home",
   "roma-retro-2024-home": "roma-retro-202425-home",
   "sunderland-retro-2008-away": "sunderland-retro-200809-away",
