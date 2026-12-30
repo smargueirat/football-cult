@@ -53,6 +53,7 @@ import {
   useSearchFilter,
 } from "@/lib/search/SearchFilterContext";
 import { markCatalogVisited } from "@/lib/search/catalogVisit";
+import { useKeepScroll } from "@/lib/search/backRestore";
 import { COLOR_LABEL_KEY, COLOR_ORDER, COLOR_SWATCH, type ColorKey } from "@/lib/colorClassify";
 import PriceRangeSlider from "./PriceRangeSlider";
 import { useCountry } from "@/lib/country/CountryContext";
@@ -63,7 +64,6 @@ import Portal from "./Portal";
 import Link from "@/lib/i18n/LocaleLink";
 import { SECTION_PATHS } from "@/lib/sections";
 
-const SCROLL_KEY = "football-cult-catalog-scroll";
 
 // Sinónimos latinoamericanos de la equipación: el texto de /es ya dice
 // "primera/segunda equipación" y "portero", pero quien busque "titular",
@@ -745,32 +745,15 @@ export default function SearchExplorer({
   // más" había cargado el usuario (visibleCount vive en el contexto de
   // filtros, que no se desmonta, así que sobrevive solo si no lo
   // reseteamos acá).
-  const isFirstRun = useRef(true);
+  const filterKey = JSON.stringify([query, typeFilter, categoryFilter, seasonFilter, ageGroupFilter, brandFilter, sizeFilter, bootSizeFilter, colorFilter, bootTierFilter, bootGroundTypeFilter, bootKidsFilter, sectionFilter, priceRange, onSaleFilter, countryCode, sortBy]);
+  const lastKey = useRef(filterKey);
   useEffect(() => {
-    if (isFirstRun.current) {
-      isFirstRun.current = false;
-      return;
-    }
+    if (lastKey.current === filterKey) return;
+    lastKey.current = filterKey;
     setVisibleCount(CATALOG_PAGE_SIZE);
-    sessionStorage.removeItem(SCROLL_KEY);
-  }, [query, typeFilter, categoryFilter, seasonFilter, ageGroupFilter, brandFilter, sizeFilter, bootSizeFilter, colorFilter, bootTierFilter, bootGroundTypeFilter, bootKidsFilter, sectionFilter, priceRange, onSaleFilter, countryCode, sortBy]);
+  }, [filterKey, setVisibleCount]);
 
-  // Restaura la posición de scroll al volver de una camiseta -- Next.js
-  // solo restaura scroll nativamente en navegación "atrás" del navegador,
-  // no cuando se vuelve por el link "volver al catálogo" (es una
-  // navegación nueva, no un pop), así que lo hacemos a mano. Se guarda al
-  // desmontar (que es cuando el usuario se va de esta página) y se
-  // restaura al montar, después de que las cartas de visibleCount ya
-  // restaurado le dieron a la página el mismo alto que tenía antes.
-  useEffect(() => {
-    const saved = sessionStorage.getItem(SCROLL_KEY);
-    if (saved) {
-      requestAnimationFrame(() => window.scrollTo(0, parseInt(saved, 10)));
-    }
-    return () => {
-      sessionStorage.setItem(SCROLL_KEY, String(window.scrollY));
-    };
-  }, []);
+  useKeepScroll(catalogFull || catalogItems.length >= visibleCount);
 
   const visibleItems = catalogItems.slice(0, visibleCount);
   useEffect(() => {

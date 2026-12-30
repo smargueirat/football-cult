@@ -15,6 +15,7 @@ import { localizeGearColour } from "@/lib/gearText";
 import { offerTotalInEUR, type OfferCurrencyCode } from "@/lib/offerMoney";
 import { markCatalogVisited } from "@/lib/search/catalogVisit";
 import { useSearchFilter } from "@/lib/search/SearchFilterContext";
+import { useKeepScroll, useKept } from "@/lib/search/backRestore";
 import { offersWithSize, sortedSizes } from "@/lib/sizeScope";
 
 // Listado de equipamiento: guantes, pelotas, ropa y entrenamiento. Grilla +
@@ -76,17 +77,17 @@ export default function GearListClient({
 }) {
   const { t, locale } = useLanguage();
   const { countryCode, country } = useCountry();
-  const [query, setQuery] = useState("");
-  const [visible, setVisible] = useState(PAGE_SIZE);
+  const [query, setQuery] = useKept("q", "");
+  const [visible, setVisible] = useKept("n", PAGE_SIZE);
   const [filtersOpen, setFiltersOpen] = useState(false);
-  const [sortBy, setSortBy] = useState<SortKey>(relevance ? "relevance" : "priceAsc");
-  const [typeFilter, setTypeFilter] = useState<string>("");
-  const [brandFilter, setBrandFilter] = useState("");
+  const [sortBy, setSortBy] = useKept<SortKey>("sort", relevance ? "relevance" : "priceAsc");
+  const [typeFilter, setTypeFilter] = useKept("type", "");
+  const [brandFilter, setBrandFilter] = useKept("brand", "");
   // En el contexto (por sección) para que la ficha sepa con qué talla se llegó.
   const { gearSize, setGearSize } = useSearchFilter();
   const sizeFilter = gearSize[basePath] ?? "";
   const setSizeFilter = (s: string) => setGearSize(basePath, s);
-  const [colourFilter, setColourFilter] = useState("");
+  const [colourFilter, setColourFilter] = useKept("colour", "");
 
   useEffect(() => {
     markCatalogVisited();
@@ -146,6 +147,8 @@ export default function GearListClient({
     if (sortBy === "relevance") return base; // el orden del array ya es el de relevancia
     return [...base].sort((a, b) => (sortBy === "priceAsc" ? total(a) - total(b) : total(b) - total(a)));
   }, [items, query, typeFilter, brandFilter, sizeFilter, colourFilter, sortBy, countryCode]);
+
+  useKeepScroll(!pending || filtered.length >= visible);
 
   function resetPage() {
     setVisible(PAGE_SIZE);

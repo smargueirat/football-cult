@@ -11,6 +11,8 @@ import FilterSheet from "@/components/FilterSheet";
 import SortDropdown from "@/components/SortDropdown";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { markCatalogVisited } from "@/lib/search/catalogVisit";
+import { useKeepScroll, useKept } from "@/lib/search/backRestore";
+import { useCatalogPool } from "@/lib/useCatalogPool";
 import { ticketHasRealComparison } from "@/lib/offerMoney";
 
 const PAGE_SIZE = 24;
@@ -48,21 +50,7 @@ export default function TicketsPageClient({
   const isHub = !!(forcedClub || forcedCompetition);
   // Primera tanda del HTML; si hay más, el catálogo entero llega del JSON
   // (antes iba como JavaScript en el bundle: 1,5 MB en cada página de entradas).
-  const [all, setAll] = useState<TicketProduct[]>(seed.items);
-  const loaded = !seed.url || all !== seed.items;
-  useEffect(() => {
-    if (!seed.url) return;
-    let cancelled = false;
-    fetch(seed.url)
-      .then((r) => (r.ok ? r.json() : null))
-      .then((data: TicketProduct[] | null) => {
-        if (data && !cancelled) setAll(data);
-      })
-      .catch(() => {});
-    return () => {
-      cancelled = true;
-    };
-  }, [seed.url]);
+  const { items: all, full: loaded } = useCatalogPool<TicketProduct>(seed.items, seed.url, true);
   const pool = useMemo(
     () =>
       all.filter(
@@ -71,16 +59,16 @@ export default function TicketsPageClient({
     [all, forcedClub, forcedCompetition],
   );
   const comparedCount = useMemo(() => (loaded ? pool.filter((p) => ticketHasRealComparison(p.offers)).length : seed.compared), [pool, loaded, seed.compared]);
-  const [query, setQuery] = useState("");
-  const [visible, setVisible] = useState(PAGE_SIZE);
+  const [query, setQuery] = useKept("q", "");
+  const [visible, setVisible] = useKept("n", PAGE_SIZE);
   const [filtersOpen, setFiltersOpen] = useState(false);
-  const [sortBy, setSortBy] = useState<SortKey>("dateAsc");
-  const [clubFilter, setClubFilter] = useState("");
-  const [leagueFilter, setLeagueFilter] = useState("");
-  const [venueFilter, setVenueFilter] = useState("");
-  const [cityFilter, setCityFilter] = useState("");
-  const [dateFrom, setDateFrom] = useState("");
-  const [dateTo, setDateTo] = useState("");
+  const [sortBy, setSortBy] = useKept<SortKey>("sort", "dateAsc");
+  const [clubFilter, setClubFilter] = useKept("club", "");
+  const [leagueFilter, setLeagueFilter] = useKept("league", "");
+  const [venueFilter, setVenueFilter] = useKept("venue", "");
+  const [cityFilter, setCityFilter] = useKept("city", "");
+  const [dateFrom, setDateFrom] = useKept("from", "");
+  const [dateTo, setDateTo] = useKept("to", "");
 
   useEffect(() => {
     markCatalogVisited();
@@ -131,6 +119,7 @@ export default function TicketsPageClient({
       return sortBy === "dateAsc" ? cmp : -cmp;
     });
   }, [pool, query, clubFilter, leagueFilter, venueFilter, cityFilter, dateFrom, dateTo, sortBy]);
+  useKeepScroll(loaded || filtered.length >= visible);
 
   return (
     <div className={isHub ? "mb-10" : "mx-auto w-full max-w-[1800px] px-4 py-6 sm:px-8"}>
