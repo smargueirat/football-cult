@@ -24924,7 +24924,6 @@ const productsData = [
     offers: [
       { store: "eBay ES", price: 77.76, shipping: 28.8, currency: "EUR", url: "https://www.ebay.es/itm/920028851729?_skw=FC+Barcelona+third+soccer+jersey&hash=itemd635fe2e11%3Ag%3A8Y4AAOSw9Hpmyk6Y&mkevt=1&mkcid=1&mkrid=1185-53479-19255-0&campid=5339184386&customid=&toolid=10049", title: "Camiseta de fútbol 2022/2023 FC Barcelona Tercera Nike Hombre MedianaDN2713-043", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/8Y4AAOSw9Hpmyk6Y/s-l1600.jpg" },
       { store: "eBay GB", price: 34.99, shipping: 0.0, currency: "GBP", url: "https://www.ebay.co.uk/itm/204625634120?_skw=FC+Barcelona+2022+third+shirt&hash=item2fa4a36348%3Ag%3AjPwAAOSwO6hlrWsu&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Nike Strike Dri-Fit FC Barcelona 2022/23 Third Football Top Shirt [DN2713-043]", inStock: false, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/jPwAAOSwO6hlrWsu/s-l1600.jpg" },
-      { store: "eBay", price: 350.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/800784007567?_skw=FC+Barcelona+third+soccer+jersey&hash=itemba7272418f%3Ag%3AVAwAAeSwHZRqy947&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC Barcelona 2023–24 Third Lamine Yamal Jersey Men’s Large UCL Nike ADV NWT", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/VAwAAeSwHZRqy947/s-l1600.jpg" },
     ],
   },
 {
@@ -97255,6 +97254,7 @@ const productsData = [
     jerseyPattern: "solid",
     offers: [
       { store: "eBay", price: 70.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/940200782720?_skw=FC+Barcelona+third+soccer+jersey&hash=itemdae8556b80%3Ag%3AVGYAAeSwwPBrMpN4&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "NWT Nike FC Barcelona 2023/24 Stadium Third Kit Soccer Jersey Kit Size Medium", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/VGYAAeSwwPBrMpN4/s-l1600.jpg" },
+      { store: "eBay", price: 350.0, shipping: 0.0, currency: "USD", url: "https://www.ebay.com/itm/800784007567?_skw=FC+Barcelona+third+soccer+jersey&hash=itemba7272418f%3Ag%3AVAwAAeSwHZRqy947&mkevt=1&mkcid=1&mkrid=711-53200-19255-0&campid=5339184386&customid=&toolid=10049", title: "FC Barcelona 2023–24 Third Lamine Yamal Jersey Men’s Large UCL Nike ADV NWT", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/VAwAAeSwHZRqy947/s-l1600.jpg" },
     ],
   },
 {
