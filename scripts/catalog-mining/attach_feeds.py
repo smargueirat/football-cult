@@ -31,12 +31,13 @@ from mine_futbolemotion_jerseys import BRANDS, SEASON_TOKEN, fld, slug_of, team_
 from refresh import split_blocks
 from refresh_offers import FEED_DIR, FEEDS, SIZE_COL, ff_sizes, num, size_of, tt_key, ued_key
 from split_picks import explicit_season, season_end_year, seasons_equivalent
-from update_gtins import GTIN_COL, SIZE_TAIL
+from update_gtins import GTIN_COL, strip_size
 
 STORES = ["AdidasES", "AdidasPT", "AdidasCL", "AdidasMX", "AdidasCO", "ForumSport", "PlanetFoot", "FootStoreES", "FootStoreFR",
           "SportIsGoodES", "SportIsGoodFR", "BSTNIT", "BSTNUK", "Futbol Factory"]
 SIZE_IN_CODE = {"PlanetFoot", "BSTNIT", "BSTNUK"}  # "KB5772S": la talla pegada al código, que así no coincidía con ninguna ficha (2026-12-30)
 TYPES, TEAMS = type_re_all(), team_re_all()
+BRANDS = {**BRANDS, "nike acg": "nike", "castore": "other"}  # Castore no está en el tipo Brand: la web lo lee del título
 KIDS_TITLE = re.compile(r"ni[ñn][oa]s?\b|infantil|enfant|junior|crian|\bkid|adolesc|ragazz", re.I)
 RATIO = 1.7  # más caro que esto respecto a la mediana de la ficha: estampada, versión jugador o lote
 PRINTED = re.compile(r"\bN&N\b|dorsal|parche|flock|personali[sz]|floc?age|\bnom\b|\bname\b|\bnúmero\b", re.I)
@@ -111,7 +112,7 @@ def feed_products(store):
                 continue
             code = g("merchant_product_id").split("-")[0].split("_")[0] if store.startswith("Adidas") else g("mpn")
             if store in SIZE_IN_CODE:
-                code = SIZE_TAIL.sub("", code.upper())
+                code = strip_size(code.upper())
             m = re.search(r"([\d.]+)\s*[A-Z]{3}", g("shipping"))
             out[g("parent_product_id", "item_group_id", "link", "merchant_deep_link").split("?")[0] + "|" + code].append(
                 dict(color=g("colour", "color"), who=audience(r) if "Fashion:suitable_for" in r else None, other=bool(TRAIN.search(title)) and is_other_sport(r), ean=g(ean_col), code=code, title=clean(title), brand=g("brand_name", "brand"), image=g("aw_image_url", "image_link"), price=price,
@@ -159,7 +160,7 @@ def candidates(products, store, blocks, by, have):
             why["excluida a mano"] += 1
             continue
         kids = fld(b, "ageGroup") == "kids"
-        sizes = [r["size"] for r in rows if ("-" in r["size"]) == kids]
+        sizes = [r["size"] for r in rows if ("-" in r["size"]) == kids or kids and KIDS_TITLE.search(rep["title"])]  # Nike y Castore: niño en S/M/L
         cur = nc.STORES[store][1]
         others = [float(p) for p in re.findall(rf'price: ([\d.]+), shipping: [\d.]+, currency: "{cur}"', b)]
         season, said = fld(b, "season") or "", explicit_season(rep["title"])
@@ -192,7 +193,7 @@ def full_code(code, brand):
 
 def newcomers(feeds, blocks, mpn_of, gtin_of, taken, colors, teams_known, sure=()):
     """([(bloque nuevo, {url: código})], motivos) para los códigos de entrenamiento/prepartido sin ficha.
-    sure: códigos ya mirados por foto, que no son ninguna de las fichas sin código (--sure "A,B")."""
+    sure: códigos ya mirados por foto (--sure "A,B"): ni les falta el color ni son otra ficha."""
     codes = [{nc.norm(mpn_of[u]) for u in re.findall(r'url: "([^"]+)"', b) if mpn_of.get(u)} | nc.adidas_photo_codes(b) for b in blocks]
     known = {c for cs in codes for c in cs if len(c) > 5}
     eans = {gtin_of[u].lstrip("0") for b in blocks for u in re.findall(r'url: "([^"]+)"', b) if gtin_of.get(u)}
@@ -219,9 +220,9 @@ def newcomers(feeds, blocks, mpn_of, gtin_of, taken, colors, teams_known, sure=(
             why["otra prenda o deporte"] += 1
         elif not team or team not in teams_known or team not in colors or any(club_listing_for_national(t, team, TEAMS) for t in titles):
             why["sin equipo claro"] += 1
-        elif not brand or not full_code(c, brand):
+        elif not brand or c not in sure and not full_code(c, brand):
             why["código sin color o marca desconocida"] += 1
-        elif any(k.startswith(c) or c.startswith(k) for k in known):
+        elif c not in sure and any(k.startswith(c) or c.startswith(k) for k in known):
             why["código parecido a otro que ya está"] += 1
         elif team not in national_teams() and "/" not in season:
             why["club con año suelto"] += 1
@@ -229,10 +230,11 @@ def newcomers(feeds, blocks, mpn_of, gtin_of, taken, colors, teams_known, sure=(
             typ = "prematch" if any(PRE.search(t) for t in titles) else "training"
             who = Counter(r["who"] for _, rs in group for r in rs if r["who"]).most_common(1)
             dashed = [("-" in r["size"]) for _, rs in group for r in rs]
-            age = "kids" if all(dashed) else "women" if any(WOMEN_SIGNAL_RE.search(t) for t in titles) or who and who[0][0] == "women" else None
+            small = all(dashed) or all(KIDS_TITLE.search(t) for t in titles)
+            age = "kids" if small else "women" if any(WOMEN_SIGNAL_RE.search(t) for t in titles) or who and who[0][0] == "women" else None
             peers = [i for i, b in enumerate(blocks) if fld(b, "teamKey") == team and fld(b, "typeKey") != "retro" and seasons_equivalent(fld(b, "season") or "", season)]
             brands = {fld(blocks[i], "brand") for i in peers} - {None, "other"}
-            if any(dashed) != all(dashed) or (age != "kids" and any(KIDS_TITLE.search(t) for t in titles)):
+            if not small and any(dashed) or (age != "kids" and any(KIDS_TITLE.search(t) for t in titles)):
                 why["tallas o título de niño y adulto a la vez"] += 1
                 continue
             if brands and brand not in brands:
@@ -320,7 +322,7 @@ def main(argv):
 
 def _test():
     assert full_code("KB5772", "adidas") and full_code("78621420", "puma") and not full_code("II6829", "nike") and not full_code("784789", "puma")
-    assert color_of(["Bleu / Rouge", "Azul", "Rojo"]) == "azul" and color_of(["Homme Beige"]) == "crema" and SIZE_TAIL.sub("", "KB5772S") == "KB5772"
+    assert color_of(["Bleu / Rouge", "Azul", "Rojo"]) == "azul" and color_of(["Homme Beige"]) == "crema" and strip_size("KB5772S") == "KB5772" and strip_size("786214-22XL") == strip_size("786214-222XL") == "786214-22"
     assert PRE.search("Maillot Pré-Match Extérieur") and NOT_SHIRT.search("Pantalón de entrenamiento") and not NOT_SHIRT.search("Camiseta de entrenamiento Tiro")
     row = dict(ean="", code="KC0003", title="Camiseta de entrenamiento Arsenal 2026/27", brand="Adidas", image="img", price=55.0, ship=0.0, link="n1", size="M", color="Naranja", who=None, other=False)
     nc.STORES["ForumSport"] = (None, "EUR", None)

@@ -5659,3 +5659,7 @@ en la línea "attach_feeds fichas nuevas" y no se crea; `-v` las lista.
   si es la misma, se pasan sus ofertas a la ficha que ya está. Las 31 del primer día: 16 nuevas, 10 que ya estaban y 5
   que no son camiseta (`NOT_SHIRT_CODES`).
 - Las ofertas de Futbol Factory no tenían código (update_gtins.py no lee ese feed): ahora se apunta aquí (297).
+- "código sin color o marca desconocida" (36 el primer día): 30 fichas nuevas, 2 que ya estaban, 1 repetida y 3 camisetas
+  de hincha con licencia (PlanetFoot "FC BARCELONE"/"PSG"), que no son las de entrenamiento del club y se dejan fuera.
+  ForumSport manda el código de Nike/Puma sin color: solo se crean con `--sure`, tras mirar la foto.
+- Nike y Castore de niño vienen en S/M/L: valen para una ficha de niño si el título lo dice (+36 ofertas de ForumSport).

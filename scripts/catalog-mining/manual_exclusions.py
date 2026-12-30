@@ -2993,6 +2993,9 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/801073129522",  # 2026-12-30 rejected eBay DE venezia|home|2022/23 Venezia FC 2022-23 Kappa Home Long Sleeve Jersey Gara Football Italy L
     "/itm/960322550011",  # 2026-12-30 rejected eBay GB nottinghamforest|away Nottingham Forest Away Shirt 26/27. 2XL
     "/itm/298658223897",  # 2026-12-30 rejected eBay GB astonvilla|home|2020/21 es la 2021/22 a 16 GBP
+    "/itm/116483121815",  # 2026-12-30 eBay inglaterra-home-kids: es la de 2022 (DN0831)
+    "/itm/377484240682",  # 2026-12-30 eBay ES inglaterra-home-kids: conjunto de 2024
+    "/itm/158041493153",  # 2026-12-30 eBay estadosunidos-home-kids: la blanca de manga larga de 2024
     "/itm/397323283974",  # 2026-12-30 rejected eBay GB barcelona|third cromo, no camiseta
 ]
 

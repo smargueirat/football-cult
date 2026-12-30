@@ -40,6 +40,14 @@ OUT_MPN = os.path.join(HERE, "..", "..", "src", "data", "offerMpns.json")
 # ficha nuestra agrupa todas las tallas, y el EAN es de UNA sola. Algunos
 # feeds (PlanetFoot) pegan la talla al final ("HR4607XS"); se le saca.
 SIZE_TAIL = re.compile(r"(?<=[0-9A-Z])(XXS|XS|XXL|XL|2XL|3XL|4XL|S|M|L)$")
+
+
+def strip_size(code):
+    """"786214-22XL" es la 22 en XL, no la 2 en 2XL (2026-12-30)."""
+    m = re.match(r"(\d{6}-?\d\d)(?:XXS|XS|XXL|XL|2XL|3XL|4XL|S|M|L)$", code)
+    return m[1] if m else SIZE_TAIL.sub("", code)
+
+
 # adidas manda en "mpn" un código interno ("GE758"); el de fabricante, el que
 # sale en la etiqueta y en las demás tiendas ("KB2050"), va en el id del
 # artículo ("KB2050-0003_S") y en la foto. Con el interno, adidas no coincidía
@@ -111,7 +119,7 @@ def main(feed_dir="/tmp/feeds"):
                 if name.startswith("ADIDAS_"):
                     real = (r.get("merchant_product_id") or r.get("id") or "").upper().split("-")[0]
                     mpn = real if ADIDAS_REAL.match(real) else ""
-                mpn = SIZE_TAIL.sub("", mpn)
+                mpn = strip_size(mpn)
                 if VALID_MPN.match(mpn):
                     mpns[url] = mpn
                 if url not in wanted:
