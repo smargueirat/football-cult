@@ -5606,6 +5606,18 @@ eBay rotation US, IT, ES, then FR, DE, GB (day-of-year 363 mod 3 = 0). CSV/Rakut
 - **Same-listing eBay prices**: `ebay_proc.py` discards picks whose item id is already on file, so their new price was being lost (no entry since 12-12 mentions patching them). 68 lines patched in place today by item id + store label (ES 37, GB 11, IT 10, US 9, DE 1). Do it every night, before `track_price_drops.mts`.
 - **Follow-up:** `inglaterra-retro-201012-away` was a twin of `inglaterra-retro-2010-away` and was merged into it: a neighbour check by end year (2012) misses the ficha keyed by start year (2010). Check both ends of a range.
 
+## Daily pass (2026-12-30)
+
+eBay rotation IT, ES, US, then FR, DE, GB (day-of-year 364 mod 3 = 1). No 429s: IT 180/412 and ES 160/412 cycle 5, US 200/412 cycle 8, FR 160/412 and DE 140/412 cycle 2, GB 52/52 (closes cycle 23). Pro:Direct skipped (files from 12-20, store answers 429/403) and Soicos too (no Chrome in the headless run; Nike CL/AR 1 day old, Puma AR 2 days).
+
+- CSV feeds, 11 new fichas: `tunez-home-2026` and `tunez-away-2026` (Kombat 34255VW/34255SW, the World Cup kits, were sitting on the 25/26 fichas, which keep 322237W/322238W), `nice-away-202526`, `estunis-training-202526`, `udechile-home-2026`, `udechile-home-kids`, `brentford-home-202627` and four women's (`frankfurt-third-women`, `colocolo-home-women`, `tigresuanl-away-202526-women`, `bayern-away-202526-women`). Two Clermont 322E81W lines moved off `third-202627` to `clermontfoot-third-2026`.
+- **A two-year season is not a typo**: Subside sells the Brentford home as "2026-2028" (Joma T810601D0101) and it had been skipped for that. File it under the first season.
+- **Closes the open Finland point of 12-29**: Nike IO4561-100 (white, blue shoulder/sleeve blocks) is the 2026 home (footyheadlines, nike.com). The centre-stripe shirt and the mythological blue one are the **2025** kits -> `finlandia-home-2025`, `finlandia-away-2025`; `finlandia-away-2026` is now an alias.
+- eBay: 41 new fichas and 52 offers (IT 6+18, ES 8+6, US 19+25, FR 2+1, DE 3+2, GB 3+0). 192 rejected item ids went to `manual_exclusions.py`. Prices patched in place on 90 lines.
+- `ebay_gb_retro.py`: 2 inserted, both removed and blocklisted (a Villa shirt from another season; a Barcelona "ETO'O" that was a **trading card**: open the photo of every insert).
+- **Known, not touched:** 3704 aliases in `productAliases.ts` point to an id that no longer exists (same number before today), so those old URLs do not redirect. `findProduct` is one hop only.
+- Tickets 1790 (14 new, 15 dropped). GTIN 32034 of 48897. Colours 29 new. Price drops 1514; Telegram posted 10. Totals: 6716 -> 6769 fichas.
+
 ## 2026-12-29 -- offers by exact code from the feeds we already have
 
 - **`attach_feeds.py`** (nightly in `daily_refresh.sh`, before `refresh_offers.py`): hangs every in-stock jersey of 14 approved feeds on the ficha that already has the same EAN or manufacturer code (adult, women, kids, training, goalkeeper). ~850 offers on day one. Skips: codes in several fichas, another season/kit/team in the title, titles that do not name the team (plain Tiro/Academy shirts share the code), kids sizes on adult fichas and prices over 1.7x the median.
