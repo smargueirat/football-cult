@@ -5615,7 +5615,7 @@ eBay rotation IT, ES, US, then FR, DE, GB (day-of-year 364 mod 3 = 1). No 429s: 
 - **Closes the open Finland point of 12-29**: Nike IO4561-100 (white, blue shoulder/sleeve blocks) is the 2026 home (footyheadlines, nike.com). The centre-stripe shirt and the mythological blue one are the **2025** kits -> `finlandia-home-2025`, `finlandia-away-2025`; `finlandia-away-2026` is now an alias.
 - eBay: 41 new fichas and 52 offers (IT 6+18, ES 8+6, US 19+25, FR 2+1, DE 3+2, GB 3+0). 192 rejected item ids went to `manual_exclusions.py`. Prices patched in place on 90 lines.
 - `ebay_gb_retro.py`: 2 inserted, both removed and blocklisted (a Villa shirt from another season; a Barcelona "ETO'O" that was a **trading card**: open the photo of every insert).
-- **Known, not touched:** 3704 aliases in `productAliases.ts` point to an id that no longer exists (same number before today), so those old URLs do not redirect. `findProduct` is one hop only.
+- 3704 aliases point to an id that no longer exists (same number before today). Not an outage: checked on the live site, those URLs answer 308 to the team page instead of the closest ficha.
 - Tickets 1790 (14 new, 15 dropped). GTIN 32034 of 48897. Colours 29 new. Price drops 1514; Telegram posted 10. Totals: 6716 -> 6769 fichas.
 
 ## 2026-12-29 -- offers by exact code from the feeds we already have
