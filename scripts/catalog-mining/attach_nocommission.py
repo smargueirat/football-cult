@@ -391,6 +391,10 @@ def attach_gear(src, mpn_of, items, label, size_fn, store="Futbolmania", verbose
             stats[st + "otra marca"] += 1
         elif g1 and g2 and not g1 & g2:
             stats[st + "otra gama en el nombre"] += 1
+        elif re.fullmatch(r"[A-Z]{2}\d{4}", code) and it["brand"] in ("nike", "jordan"):
+            stats[st + "código sin color"] += 1  # Nike: "IB4482" son todos los colores del modelo
+        elif size_fn is boot_sizes and 'ageGroup: "kids"' not in blk and max(float(re.match(r"\d+", s)[0]) for s in sizes) < 36:
+            stats[st + "tallas de niño en ficha de adulto"] += 1
         elif not image or image.group(1) == '""':
             stats[st + "ficha sin foto"] += 1
         elif i in best and best[i][0] <= it["price"]:
@@ -494,6 +498,8 @@ def _test():
     assert st == {"Futbolmania botas: añadidas": 1, "Futbolmania botas: otra marca": 1}, st
     assert out.index('store: "Futbolmania"') < out.index('id: "b2"')
     ui = dict(bi, price=59.95, priceMax=64.95, sizes=["40 2/3", "28.5"], url="us")
+    assert attach_gear(g, {"ub": "C1"}, {"C1": dict(bi, sizes=["28 EU", "31 EU"])}, "botas", boot_sizes)[1] == {"Futbolmania botas: tallas de niño en ficha de adulto": 1}
+    assert attach_gear(g, {"ub2": "IB4482"}, {"IB4482": dict(bi, brand="nike")}, "botas", boot_sizes)[1] == {"Futbolmania botas: código sin color": 1}
     out2, st = attach_gear(out, {"ub": "C1"}, {"C1": ui}, "botas", boot_sizes, "Unisport")
     assert out2.count('store: "Futbolmania"') == 1 and out2.count('store: "Unisport"') == 1, out2
     assert 'price: 59.95,\n        priceMax: 64.95,\n        shipping: 4.99' in out2 and 'sizes: ["40 2/3", "28.5"]' in out2, out2

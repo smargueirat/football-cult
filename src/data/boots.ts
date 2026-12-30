@@ -331,6 +331,15 @@ const minedBootProductsChunk1: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F81a2aef8f79240abb58c72bad6a86ff0_9366%2FZapatos_de_Futbol_Deportivo_III_Pasto_Sintetico_Negro_IH0790_01_standard_hover.jpg&feedId=95016&k=87b85ec0d9d5dcfef7fa65301eb836a88e40f2f7",
         sizes: ["40", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3", "46"],
       },
+      {
+        store: "Open Sports",
+        price: 99999.0,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.opensports.com.ar/botines-adidas-deportivo-iii-tf-ih0790.html",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F81a2aef8f79240abb58c72bad6a86ff0_9366%2FZapatos_de_Futbol_Deportivo_III_Pasto_Sintetico_Negro_IH0790_01_standard_hover.jpg&feedId=95016&k=87b85ec0d9d5dcfef7fa65301eb836a88e40f2f7",
+        sizes: ["47 1/3"],
+      },
     ],
   },
   {
@@ -1376,7 +1385,7 @@ const minedBootProductsChunk1: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fadipure-elite-ag-white-black-team-solar-yellow",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/358119/750/bota-adidas-adipure-elite-ag-white-black-team-solar-yellow-1.jpg",
-        sizes: ["40", "40 2/3", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3"],
+        sizes: ["40", "40 2/3", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3", "46"],
       },
       {
         store: "Unisport",
@@ -2442,7 +2451,7 @@ const minedBootProductsChunk1: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-elite-ft-fg-tech-indigo-white-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/358295/750/bota-adidas-predator-elite-ft-ag-multicolor-1.jpg",
-        sizes: ["40 2/3", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3", "46 2/3"],
+        sizes: ["40 2/3", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3", "46", "46 2/3"],
       },
       {
         store: "ForumSport",
@@ -4563,7 +4572,7 @@ const minedBootProductsChunk1: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-elite-ft-fg-nino-core-black-silver-metallic-pulse-mint",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/338985/750/1789599626bota-adidas-predator-elite-ft-fg-kinder-negro-1.jpg",
-        sizes: ["32", "33", "36", "36 2/3", "38", "38 2/3"],
+        sizes: ["32", "33", "35", "36", "36 2/3", "37 1/3", "38", "38 2/3"],
       },
       {
         store: "ForumSport",
@@ -4902,7 +4911,7 @@ const minedBootProductsChunk1: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-league-ft-ag-nino-core-black-ftwr-white-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291401/750/bota-adidas-predator-league-ft-ag-kinder-negro-1.jpg",
-        sizes: ["30", "32", "33", "34"],
+        sizes: ["30", "32", "33", "34", "35", "36"],
       },
       {
         store: "ForumSport",
@@ -4991,7 +5000,7 @@ const minedBootProductsChunk1: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-league-ft-ag-tech-indigo-white-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/358296/750/bota-adidas-predator-league-ft-ag-multicolor-1.jpg",
-        sizes: ["40 2/3", "43 1/3", "44", "44 2/3"],
+        sizes: ["40 2/3", "42 2/3", "43 1/3", "44", "44 2/3"],
       },
       {
         store: "ForumSport",
@@ -7072,7 +7081,7 @@ const minedBootProductsChunk1: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-pro-ft-fg-core-black-silver-metallic-pulse-mint",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/339001/750/bota-adidas-predator-pro-ft-fg-negro-1.jpg",
-        sizes: ["41 1/3", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3"],
+        sizes: ["40", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3"],
       },
       {
         store: "ForumSport",
@@ -10594,7 +10603,7 @@ const minedBootProductsChunk1: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fcopa-pure-iv-league-turf-zero-metallic-dark-blue-lucid-ray-blue",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335790/750/bota-adidas-copa-pure-iv-league-turf-blanco-1.jpg",
-        sizes: ["40", "40 2/3", "41 1/3", "42 2/3", "43 1/3", "44", "44 2/3", "46"],
+        sizes: ["40", "40 2/3", "41 1/3", "42 2/3", "44", "44 2/3", "46"],
       },
       {
         store: "AdidasMX",
@@ -21527,7 +21536,7 @@ const minedBootProductsChunk2: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fkaiser-liga-2-core-black-core-white-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291718/750/bota-adidas-kaiser-liga-2-negro-1.jpg",
-        sizes: ["40 2/3", "41 1/3", "42", "43 1/3", "44", "44 2/3", "45 1/3", "46"],
+        sizes: ["40 2/3", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3", "46"],
       },
       {
         store: "Futbol Factory",
@@ -21537,15 +21546,6 @@ const minedBootProductsChunk2: BootProduct[] = [
         url: "https://tc.tradetracker.net/?c=32066&m=2551751&a=514692&r=&u=https%3A%2F%2Fwww.futbolfactory.es%2Fcomprar-botas-de-futbol-adidas-kaiser-liga-2-fg-hombre-adidas-negro-255604",
         imageUrl: "https://static.futbolfactory.es/products/255604_1.jpg",
         sizes: ["40", "42"],
-      },
-      {
-        store: "Unisport",
-        price: 78.95,
-        shipping: 0.0,
-        currency: "EUR",
-        url: "https://www.unisportstore.es/botas-de-futbol/adidas-kaiser-liga-2-fg-core-blackcore-whitecore-black/431992/",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F0aa0295037c14213b44c5762a4a84b2f_9366%2FBota_de_futbol_Kaiser_Liga_2_cesped_natural_seco_Negro_KJ1441_22_model.jpg&feedId=92152&k=b9439abd6fc415cfe37e6b5c2d1fd0015947f085",
-        sizes: ["36", "36 2/3", "38", "38 2/3", "39 1/3", "40 2/3", "41 1/3", "44", "44 2/3", "45 1/3", "46", "46 2/3"],
       },
     ],
   },
@@ -24314,7 +24314,7 @@ const minedBootProductsChunk2: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-league-l-fg-white-tursol-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335824/750/bota-adidas-predator-league-fg-blanco-1.jpg",
-        sizes: ["39 1/3", "40 2/3", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3"],
+        sizes: ["39 1/3", "40", "40 2/3", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3"],
       },
       {
         store: "Futbolmania",
@@ -27265,7 +27265,7 @@ const minedBootProductsChunk2: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-elite-ll-ag-footwear-white-solar-purple-tursol",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335854/750/bota-adidas-f50-hyperfast-elite-ll-ag-footwear-white-solar-purple-tursol-1.jpg",
-        sizes: ["39 1/3", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3", "46", "46 2/3"],
+        sizes: ["40 2/3", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3", "46", "46 2/3"],
       },
       {
         store: "Futbolmania",
@@ -32266,7 +32266,7 @@ const minedBootProductsChunk2: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-elite-ll-fg-pulse-mint-core-black-solar-lemon",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/339023/750/bota-adidas-f50-hyperfast-elite-ll-fg-pulse-mint-core-black-solar-lemon-1.jpg",
-        sizes: ["40 2/3", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3", "46"],
+        sizes: ["40", "40 2/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3", "46"],
       },
       {
         store: "Futbolmania",
@@ -37048,7 +37048,7 @@ const minedBootProductsChunk3: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-white-lucid-ray-blue-solar-yellow",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291221/750/zapatilla-adidas-super-sala-iii-blanco-1.jpg",
-        sizes: ["40 2/3", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3", "46 2/3"],
+        sizes: ["40 2/3", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3"],
       },
       {
         store: "Futbolmania",
@@ -38454,6 +38454,15 @@ const minedBootProductsChunk3: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fc4cfaaebccd7410e8076974124a9ded8_9366%2FTacos_de_Futbol_F50_Messi_Club_para_Pasto_Artificial_Blanco_JQ0947_01_00_standard_hover.jpg&feedId=95013&k=f969656fa36a9c163761f03ba3a52334f9cb112d",
         sizes: ["42 2/3", "43 1/3", "44", "44 2/3", "45 1/3", "46", "46 2/3"],
       },
+      {
+        store: "Sportotal",
+        price: 89999.0,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.sportotal.com.ar/botines-adidas-hombre-f50-messi-club-tf-jq0947-1074-ftwwht-lucpnk-flaaqu/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2Fc4cfaaebccd7410e8076974124a9ded8_9366%2FTacos_de_Futbol_F50_Messi_Club_para_Pasto_Artificial_Blanco_JQ0947_01_00_standard_hover.jpg&feedId=95013&k=f969656fa36a9c163761f03ba3a52334f9cb112d",
+        sizes: ["46", "45 1/3", "44 2/3", "42 2/3", "42"],
+      },
     ],
   },
   {
@@ -38582,6 +38591,24 @@ const minedBootProductsChunk3: BootProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=47026387934&a=3013769&m=79918",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9d31947400264efb92bc11b5929d7436_9366%2FCalzado_de_futbol_Goletto_IX_Cancha_Cubierta_Negro_IH0097_01_00_standard_hover.jpg&feedId=95013&k=c35c96e987f2bd4826930b086dc8c4937dccb7d3",
         sizes: ["39 1/3", "40", "40 2/3", "42 2/3", "44", "46", "46 2/3", "47 1/3"],
+      },
+      {
+        store: "Open Sports",
+        price: 69999.0,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.opensports.com.ar/botines-adidas-goletto-ix-in-ih0097.html",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9d31947400264efb92bc11b5929d7436_9366%2FCalzado_de_futbol_Goletto_IX_Cancha_Cubierta_Negro_IH0097_01_00_standard_hover.jpg&feedId=95013&k=c35c96e987f2bd4826930b086dc8c4937dccb7d3",
+        sizes: ["43 1/3", "45 1/3", "46", "47 1/3"],
+      },
+      {
+        store: "Sportotal",
+        price: 99999.0,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.sportotal.com.ar/botines-adidas-hombre-goletto-indoor-ih0097-1074-core-black-cloud-white-core-black/p",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Aassets.adidas.com%2Fimages%2Fw_1080%2Ch_1080%2Cf_auto%2Cq_auto%3Asensitive%2Cfl_lossy%2F9d31947400264efb92bc11b5929d7436_9366%2FCalzado_de_futbol_Goletto_IX_Cancha_Cubierta_Negro_IH0097_01_00_standard_hover.jpg&feedId=95013&k=c35c96e987f2bd4826930b086dc8c4937dccb7d3",
+        sizes: ["47 1/3"],
       },
     ],
   },
@@ -39366,24 +39393,6 @@ const minedBootProductsChunk3: BootProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=39551271219&a=3013769&m=107702",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acloviscalcados.vteximg.com.br%2Farquivos%2Fids%2F1042983_2&feedId=98680&k=dc322248289dbb00999d9bc656566cce9278b1b1",
         sizes: ["29"],
-      },
-    ],
-  },
-  {
-    id: "cloviscalcadosbr-dray-infantil-indoor-spedy-dray-ic-ninos-3",
-    brand: "Dray",
-    model: "Infantil Indoor Spedy Dray",
-    groundType: "IC",
-    ageGroup: "kids",
-    offers: [
-      {
-        store: "ClovisCalcadosBR",
-        price: 99.99,
-        shipping: 0,
-        currency: "BRL",
-        url: "https://www.awin1.com/pclick.php?p=39551273577&a=3013769&m=107702",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acloviscalcados.vteximg.com.br%2Farquivos%2Fids%2F1041058_2&feedId=98680&k=2ccd8239fb5e5d1a427dce31c7e20624fb14de0e",
-        sizes: ["28"],
       },
     ],
   },
@@ -40322,9 +40331,6 @@ const minedBootProductsChunk3: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk4: BootProduct[] = [
   {
     id: "cloviscalcadosbr-penalty-lider-penalty-ag",
     brand: "Penalty",
@@ -40342,6 +40348,9 @@ const minedBootProductsChunk4: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk4: BootProduct[] = [
   {
     id: "cloviscalcadosbr-penalty-lider-xxi-penalty-ag",
     brand: "Penalty",
@@ -43451,9 +43460,6 @@ const minedBootProductsChunk4: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk5: BootProduct[] = [
   {
     id: "decathlonie-kipsta-kids-lace-up-football-boots-viralto-i-turf-tf-blue-white-ag-ninos",
     brand: "KIPSTA",
@@ -43472,6 +43478,9 @@ const minedBootProductsChunk5: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk5: BootProduct[] = [
   {
     id: "decathlonie-kipsta-kids-lace-up-football-boots-viralto-i-turf-tf-ice-green-ag-ninos",
     brand: "KIPSTA",
@@ -47324,7 +47333,7 @@ const minedBootProductsChunk5: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-nino-ftwr-white-lucid-ray-blue-solar-yellow",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291224/750/zapatilla-adidas-super-sala-iii-nino-blanco-1.jpg",
-        sizes: ["32", "33"],
+        sizes: ["32", "33", "34", "36 2/3"],
       },
       {
         store: "Unisport",
@@ -47378,7 +47387,7 @@ const minedBootProductsChunk5: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Ff50-hyperfast-league-ll-in-nino-white-solar-purple-tursol",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335888/750/zapatilla-adidas-f50-hyperfast-league-ll-indoor-nino-blanco-1.jpg",
-        sizes: ["31", "32", "33", "34", "36 2/3"],
+        sizes: ["31", "32", "33", "34", "36 2/3", "37 1/3"],
       },
       {
         store: "ForumSport",
@@ -48249,9 +48258,6 @@ const minedBootProductsChunk5: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk6: BootProduct[] = [
   {
     id: "footstorees-huari-botas-de-futbol-para-ninos-huari-artificial-grass-dagano-teen-ag-ag-ninos",
     brand: "Huari",
@@ -48288,6 +48294,9 @@ const minedBootProductsChunk6: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk6: BootProduct[] = [
   {
     id: "footstorees-huari-botas-de-futbol-para-ninos-huari-blaktoro-tm-fg-fg-ninos",
     brand: "Huari",
@@ -52301,7 +52310,7 @@ const minedBootProductsChunk6: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Fmaxima-negro-1",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340475/750/zapatilla-joma-maxima-2621-negro-indoor-negro-1.jpg",
-        sizes: ["44", "45"],
+        sizes: ["42", "44", "45"],
       },
     ],
   },
@@ -55067,9 +55076,6 @@ const minedBootProductsChunk6: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk7: BootProduct[] = [
   {
     id: "footstorees-joma-botas-de-futbol-para-ninos-joma-top-flex-2703-indoor-ic-ninos",
     brand: "Joma",
@@ -55106,6 +55112,9 @@ const minedBootProductsChunk7: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk7: BootProduct[] = [
   {
     id: "footstorees-joma-botas-de-futbol-para-ninos-joma-top-flex-2776-in-ic-ninos",
     brand: "Joma",
@@ -55289,7 +55298,7 @@ const minedBootProductsChunk7: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-rebound-2604-royal-indoor-royal",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340483/750/zapatilla-joma-top-flex-rebound-2604-royal-indoor-royal-1.jpg",
-        sizes: ["42"],
+        sizes: ["42", "43", "45"],
       },
     ],
   },
@@ -61857,9 +61866,6 @@ const minedBootProductsChunk7: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk8: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-nike-17-academy-indoor-ic",
     brand: "Nike",
@@ -61911,6 +61917,9 @@ const minedBootProductsChunk8: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk8: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-nike-gx-ii-academy-eh-fg-mg-fg",
     brand: "Nike",
@@ -69576,24 +69585,6 @@ const minedBootProductsChunk8: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001124398-00-P-X-20260619112012.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzQ4MXxpbWFnZS9qcGVnfGFEVTNMMmd6TlM4eE16Z3pPRE00TkRRek1URXpOQzl0WldScFlYTmZNVEF3TVRFeU5ETTVPRjh3TUY5UVgxZ3RNakF5TmpBMk1Ua3hNVEl3TVRJdWFuQm58ZmRiZTg1ZGRjZTlmZWY1NTc2NzBjNzY0MzEwOTgzNTIyMmRiM2MwMDMyZmNmYjc0NmQwMmVmNzM3YWRhNmU2Zg&feedId=58083&k=173b71537478ba7897111261eb572748b8a4a988",
         sizes: ["43", "46"],
       },
-      {
-        store: "Futbolmania",
-        price: 45.5,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.futbolmania.com/es/im0357-001",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-im0357-001-black-illusion-green-black-6a3c04ec67d1e-1.webp&feedId=89032&k=58343beb093ab2a17f358af878601e950c075abc",
-        sizes: ["39", "40"],
-      },
-      {
-        store: "Unisport",
-        price: 39.95,
-        shipping: 4.99,
-        currency: "EUR",
-        url: "https://www.unisportstore.es/botas-de-futbol/nike-mercurial-vapor-17-club-mg-shadow-negroillusion-green/475681/",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-im0357-001-black-illusion-green-black-6a3c04ec67d1e-1.webp&feedId=89032&k=58343beb093ab2a17f358af878601e950c075abc",
-        sizes: ["37.5", "38", "38.5", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45", "45.5", "46"],
-      },
     ],
   },
   {
@@ -69705,15 +69696,6 @@ const minedBootProductsChunk8: BootProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=46167869994&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001118808-00-P-X-20260619091415.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODYyN3xpbWFnZS9qcGVnfGFHUmpMMmhpTXk4eE16Z3pPREUzTkRjeE5Ua3pOQzl0WldScFlYTmZNVEF3TVRFeE9EZ3dPRjh3TUY5UVgxZ3RNakF5TmpBMk1Ua3dPVEUwTVRVdWFuQm58MzZjNDczODA0NjI3NzYyNTVkMThiNmVkMzFmYzQ0YTllZDJmYzVhY2VhZjZmMTBjNTVhNDZmMTI2ZTgzMDljZQ&feedId=58083&k=70bbc6ebc6b7990c65ec19398009db1bbf5b7fa4",
         sizes: ["39", "40", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45"],
-      },
-      {
-        store: "Unisport",
-        price: 55.95,
-        shipping: 4.99,
-        currency: "EUR",
-        url: "https://www.unisportstore.es/botas-de-futbol/nike-mercurial-vapor-17-club-ic-shadow-negroillusion-green/475671/",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-im5964-001-noir-noir-illusion-green-6a6b5cba3747c-1.webp&feedId=89032&k=c25d2cee916cb2c15f1952bc1f12255fe6a30dfb",
-        sizes: ["36", "36.5", "37.5", "38", "38.5", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45", "45.5", "46", "47", "47.5"],
       },
     ],
   },
@@ -69871,24 +69853,6 @@ const minedBootProductsChunk8: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001103728-00-P-X-20260722151919.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODM1MHxpbWFnZS9qcGVnfGFERmlMMmhoWlM4eE16a3dPRGMzTWpFNU1qSTROaTl0WldScFlYTmZNVEF3TVRFd016Y3lPRjh3TUY5UVgxZ3RNakF5TmpBM01qSXhOVEU1TVRrdWFuQm58N2M0ODhhYmIwYmQ0OTJhMDc3NTdiMGJjMTMyMTg2MjQzYjk0YzU0YjRkMjgzYjZmZGYyZmRhNTdiNDdjZmQ4Yw&feedId=58083&k=2fe4d63047bb3281502351949a91f0cfc4629438",
         sizes: ["40", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45", "45.5"],
       },
-      {
-        store: "Futbolmania",
-        price: 42.25,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.futbolmania.com/es/im0357-600",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-im0357-600-bright-crimson-blur-6a60d9111f305-1.webp&feedId=89032&k=b9f7a4bf923fed5752b9103ac3830c70ef266e26",
-        sizes: ["38", "40", "42", "43", "44", "45", "46"],
-      },
-      {
-        store: "Unisport",
-        price: 33.95,
-        shipping: 4.99,
-        currency: "EUR",
-        url: "https://www.unisportstore.es/botas-de-futbol/nike-mercurial-vapor-17-club-mg-break-em/475719/",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-im0357-600-bright-crimson-blur-6a60d9111f305-1.webp&feedId=89032&k=b9f7a4bf923fed5752b9103ac3830c70ef266e26",
-        sizes: ["37.5", "38", "38.5", "40.5", "42", "42.5", "43", "44", "44.5", "45", "45.5", "46"],
-      },
     ],
   },
   {
@@ -69984,7 +69948,7 @@ const minedBootProductsChunk8: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-elite-ag-pro-brt-crimson-blur",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336729/750/bota-nike-air-zoom-mercurial-vapor-17-elite-ag-pro-brt-crimson-blur-1.jpg",
-        sizes: ["39", "40", "42", "43", "44", "44.5", "45"],
+        sizes: ["39", "40", "43", "44", "44.5", "45"],
       },
       {
         store: "Futbol Factory",
@@ -70269,7 +70233,7 @@ const minedBootProductsChunk8: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-elite-fg-white-dusty-cactus",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/343578/750/bota-nike-air-zoom-mercurial-vapor-17-elite-fg-blanco-1.jpg",
-        sizes: ["40", "44", "44.5", "45", "45.5", "46"],
+        sizes: ["40", "42", "43", "44", "44.5", "45", "45.5", "46"],
       },
       {
         store: "Futbol Factory",
@@ -70759,13 +70723,10 @@ const minedBootProductsChunk8: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-pro-ag-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336736/750/bota-nike-air-zoom-mercurial-vapor-17-pro-ag-negro-1.jpg",
-        sizes: ["38.5", "40", "42", "43", "44", "44.5"],
+        sizes: ["38.5", "40", "41", "42", "43", "44"],
       },
     ],
   },
-];
-
-const minedBootProductsChunk9: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-nike-mercurial-vapor-17-pro-ag-ag-im5810-600",
     brand: "Nike",
@@ -70853,6 +70814,9 @@ const minedBootProductsChunk9: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk9: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-nike-mercurial-vapor-17-pro-ag-ag-im5810-102",
     brand: "Nike",
@@ -71577,7 +71541,7 @@ const minedBootProductsChunk9: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-academy-turf-brt-crimson-blur-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336679/750/bota-nike-phantom-6-low-academy-turf-rojo-1.jpg",
-        sizes: ["39", "40.5", "41", "42.5", "43", "44", "44.5"],
+        sizes: ["38.5", "39", "40.5", "41", "42.5", "43", "44", "44.5"],
       },
       {
         store: "Unisport",
@@ -72443,24 +72407,6 @@ const minedBootProductsChunk9: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001125550-00-P-X-20260619112012.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5ODE4N3xpbWFnZS9qcGVnfGFESTJMMmhrTmk4eE16Z3pPRFF3TVRBeE1UYzBNaTl0WldScFlYTmZNVEF3TVRFeU5UVTFNRjh3TUY5UVgxZ3RNakF5TmpBMk1Ua3hNVEl3TVRJdWFuQm58ZmFlZmM3OGE0MjliZDEzN2YwN2FjZGMyNzdkMDJiMmNhZWYxOTUxNTg2MDQ4NTJlYTgyNjI4NTczNTk0NGI5Mg&feedId=58083&k=a24120bc280822f1289694b8eefff47e7449f969",
         sizes: ["40.5", "42", "43", "44", "44.5", "45", "45.5", "46", "47", "47.5"],
       },
-      {
-        store: "Futbolmania",
-        price: 66.5,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.futbolmania.com/es/hq2278-001",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fq%2Fhq2278-001.webp&feedId=89032&k=bbd143de5b8bb3e5e4d50c6b8ccc4ece194acd69",
-        sizes: ["38"],
-      },
-      {
-        store: "Unisport",
-        price: 62.95,
-        shipping: 4.99,
-        currency: "EUR",
-        url: "https://www.unisportstore.es/botas-de-futbol/nike-phantom-6-academy-high-cut-mg-shadow-negroillusion-green/475927/",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fh%2Fq%2Fhq2278-001.webp&feedId=89032&k=bbd143de5b8bb3e5e4d50c6b8ccc4ece194acd69",
-        sizes: ["36", "38", "40.5", "42", "42.5", "43", "44", "44.5", "45"],
-      },
     ],
   },
   {
@@ -72504,24 +72450,6 @@ const minedBootProductsChunk9: BootProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=46394664940&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001127653-00-P-X-20261019155418.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NzIxMXxpbWFnZS9qcGVnfGFHUTNMMmczTUM4eE5EQTROamt5TWpVek5EazBNaTl0WldScFlYTmZNVEF3TVRFeU56WTFNMTh3TUY5UVgxZ3RNakF5TmpFd01Ua3hOVFUwTVRndWFuQm58YTZhNDJmNmM0MDcxNzU1ZjZjMzAxMTdmYTE3ODAzMjg1NTE1YjlmMmY5OTYyYTJiNjMyNzEyYTNmYzI2M2U2NQ&feedId=58083&k=4fa44fb0240f70b3499c2cdd54f8bf420d956296",
         sizes: ["44"],
-      },
-      {
-        store: "Futbolmania",
-        price: 98.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.futbolmania.com/es/iq7650-900",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-iq7650-900-multi-color-black-6ae8a094f0ce1-1.webp&feedId=89032&k=c4c83032aefc757a7c6c11f90c3a905264975e9c",
-        sizes: ["38", "39", "40", "41", "42", "43", "44"],
-      },
-      {
-        store: "Unisport",
-        price: 70.95,
-        shipping: 0.0,
-        currency: "EUR",
-        url: "https://www.unisportstore.es/camisetas-de-futbol/nike-phantom-6-academy-high-cut-fgag-united/485752/",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-iq7650-900-multi-color-black-6ae8a094f0ce1-1.webp&feedId=89032&k=c4c83032aefc757a7c6c11f90c3a905264975e9c",
-        sizes: ["41", "42", "42.5", "43", "44", "44.5", "45", "45.5", "46"],
       },
     ],
   },
@@ -72768,7 +72696,7 @@ const minedBootProductsChunk9: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-high-pro-ag-brt-crimson-blur-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336673/750/bota-nike-phantom-6-high-pro-ag-rojo-1.jpg",
-        sizes: ["38.5", "40", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45", "45.5", "46"],
+        sizes: ["38.5", "39", "40", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45", "45.5", "46"],
       },
       {
         store: "Unisport",
@@ -72971,7 +72899,7 @@ const minedBootProductsChunk9: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-high-pro-fg-white-dusty-cactus-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/343538/750/bota-nike-phantom-6-high-pro-fg-blanco-1.jpg",
-        sizes: ["39", "40", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45", "45.5"],
+        sizes: ["40", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45", "45.5"],
       },
       {
         store: "Futbol Factory",
@@ -73472,15 +73400,6 @@ const minedBootProductsChunk9: BootProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fhm9203-400-chaussures-de-football-nike-phantom-6-low-academy-mg-royal-tint-bright-crimson-black",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_hm9203-400_royal-tint-bright-crimson-black_1.webp",
         sizes: ["38"],
-      },
-      {
-        store: "Sportotal",
-        price: 139999.0,
-        shipping: 0.0,
-        currency: "ARS",
-        url: "https://www.sportotal.com.ar/botines-nike-nino-jr-phantom-6-low-academy-hm9203-400-14028-royal-tint/p",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_hm9203-400_royal-tint-bright-crimson-black_1.webp&feedId=89032&k=7ba519736b1787661eff851baab6692bcfecf327",
-        sizes: ["34", "33", "32"],
       },
     ],
   },
@@ -74082,25 +74001,7 @@ const minedBootProductsChunk9: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-elite-ag-pro-white-dusty-cactus-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/343544/750/bota-nike-phantom-6-low-elite-ag-pro-blanco-1.jpg",
-        sizes: ["40", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45", "45.5", "46"],
-      },
-      {
-        store: "Futbolmania",
-        price: 265.99,
-        shipping: 0.0,
-        currency: "EUR",
-        url: "https://www.futbolmania.com/es/hq2335-102",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hq2335-102-white-dusty-cactus-white-6ab2a07795ee8-1.webp&feedId=89032&k=460a25e44dbd76dc65267d050900dac947493ce7",
-        sizes: ["40", "41", "43", "44", "45", "46", "47"],
-      },
-      {
-        store: "Unisport",
-        price: 189.95,
-        shipping: 0.0,
-        currency: "EUR",
-        url: "https://www.unisportstore.es/botas-de-futbol/nike-phantom-6-low-cut-elite-ag-pro-white-pack/485565/",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hq2335-102-white-dusty-cactus-white-6ab2a07795ee8-1.webp&feedId=89032&k=460a25e44dbd76dc65267d050900dac947493ce7",
-        sizes: ["40", "41", "45"],
+        sizes: ["39", "40", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45", "45.5", "46"],
       },
     ],
   },
@@ -74264,7 +74165,7 @@ const minedBootProductsChunk9: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-elite-fg-white-dusty-cactus-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/343547/750/bota-nike-phantom-6-low-elite-fg-blanco-1.jpg",
-        sizes: ["39"],
+        sizes: ["39", "40.5"],
       },
       {
         store: "ForumSport",
@@ -74274,24 +74175,6 @@ const minedBootProductsChunk9: BootProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=46230523164&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001118798-00-P-X-20260922093139.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTE5NXxpbWFnZS9qcGVnfGFERTBMMmhoWkM4eE5EQXpNalUzT1RZNU1EVXlOaTl0WldScFlYTmZNVEF3TVRFeE9EYzVPRjh3TUY5UVgxZ3RNakF5TmpBNU1qSXdPVE14TXprdWFuQm58YzM3NGRiODYyNTMzMjVkZDBjYWZmODkzZDAwMzRiMmVjNzVhYzNiZmQ5MzRiMmZlZWMxM2QwZjdhOGE3M2ViNQ&feedId=58083&k=67d52f985818bd838f0679e0970064514db654d2",
         sizes: ["40", "40.5", "41", "42", "46"],
-      },
-      {
-        store: "Futbolmania",
-        price: 265.99,
-        shipping: 0.0,
-        currency: "EUR",
-        url: "https://www.futbolmania.com/es/hj2146-100",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hj2146-100-white-dusty-cactus-white-6ab2a079df59d-1.webp&feedId=89032&k=8641943be4e1ebcabce631b8b613b7d855cceaf4",
-        sizes: ["38", "39", "40", "41", "46", "47"],
-      },
-      {
-        store: "Unisport",
-        price: 203.95,
-        shipping: 0.0,
-        currency: "EUR",
-        url: "https://www.unisportstore.es/botas-de-futbol/nike-phantom-6-elite-low-cut-fg-white-pack/484962/",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hj2146-100-white-dusty-cactus-white-6ab2a079df59d-1.webp&feedId=89032&k=8641943be4e1ebcabce631b8b613b7d855cceaf4",
-        sizes: ["41", "42", "42.5", "43", "44", "44.5", "45", "46"],
       },
     ],
   },
@@ -74978,7 +74861,7 @@ const minedBootProductsChunk9: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-pro-fg-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336691/750/bota-nike-phantom-6-low-pro-fg-negro-1.jpg",
-        sizes: ["38.5", "39", "40", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45.5", "46"],
+        sizes: ["38.5", "39", "40", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45", "45.5", "46"],
       },
       {
         store: "Futbol Factory",
@@ -77264,15 +77147,6 @@ const minedBootProductsChunk9: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_dv4337-040-phsrh000_x1.webp&feedId=89032&k=09bf8577d768d206e2e157a8fcba78b3366e7b88",
         sizes: ["39", "40", "40.5", "43"],
       },
-      {
-        store: "Futbolmania",
-        price: 34.0,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.futbolmania.com/es/dv4337-040",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_dv4337-040-phsrh000_x1.webp&feedId=89032&k=09bf8577d768d206e2e157a8fcba78b3366e7b88",
-        sizes: ["36", "40"],
-      },
     ],
   },
   {
@@ -78759,9 +78633,6 @@ const minedBootProductsChunk9: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk10: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-nike-tiempo-ligera-pro-fg-fg-hq3158-010",
     brand: "Nike",
@@ -78830,6 +78701,9 @@ const minedBootProductsChunk10: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk10: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-nike-tiempo-ligera-pro-fg-fg-hq3158-106",
     brand: "Nike",
@@ -79042,33 +78916,6 @@ const minedBootProductsChunk10: BootProduct[] = [
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Ftiempo-ligera-pro-fg-white-blur-brt-crimson",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336703/750/bota-nike-tiempo-maestro-pro-fg-blanco-1.jpg",
         sizes: ["39", "40", "40.5", "42", "45", "45.5"],
-      },
-      {
-        store: "Futbolmania",
-        price: 102.0,
-        shipping: 0.0,
-        currency: "EUR",
-        url: "https://www.futbolmania.com/es/hq3158-102",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hq3158-102-white-blur-bright-crimson-6a60d9b45b056-1.webp&feedId=89032&k=0632af40859a00db4718d9ffff66c826e30b8826",
-        sizes: ["47"],
-      },
-      {
-        store: "Unisport",
-        price: 77.95,
-        shipping: 0.0,
-        currency: "EUR",
-        url: "https://www.unisportstore.es/botas-de-futbol/nike-tiempo-ligera-profesional-fg-break-em/475701/",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hq3158-102-white-blur-bright-crimson-6a60d9b45b056-1.webp&feedId=89032&k=0632af40859a00db4718d9ffff66c826e30b8826",
-        sizes: ["36", "36.5", "37.5", "38", "38.5", "39", "40", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45", "45.5", "47.5"],
-      },
-      {
-        store: "Newsport",
-        price: 319999.0,
-        shipping: 0.0,
-        currency: "ARS",
-        url: "https://www.newsport.com.ar/botins-nike-tiempo-ligera-pro-fg-hombre-hq3158102/p",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-hq3158-102-white-blur-bright-crimson-6a60d9b45b056-1.webp&feedId=89032&k=0632af40859a00db4718d9ffff66c826e30b8826",
-        sizes: ["42.5", "44", "41", "44.5", "42", "43", "40.5", "45"],
       },
     ],
   },
@@ -79772,7 +79619,7 @@ const minedBootProductsChunk10: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Ftiempo-maestro-academy-fgmg-white-dusty-cactus-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/343564/750/bota-nike-tiempo-maestro-academy-fgmg-blanco-1.jpg",
-        sizes: ["39", "40", "40.5", "44.5", "45", "45.5", "46"],
+        sizes: ["39", "40", "40.5", "44", "44.5", "45", "45.5", "46"],
       },
       {
         store: "Futbol Factory",
@@ -79878,24 +79725,6 @@ const minedBootProductsChunk10: BootProduct[] = [
         url: "https://ad.soicos.com/sclick?aid=56058&pid=14271&dl=https%3A%2F%2Fwww.nike.cl%2Fib1600-001-nike-tiempo-maestro-academy%2Fp",
         imageUrl: "https://nikeclprod.vtexassets.com/arquivos/ids/1767729-800-800",
         sizes: [],
-      },
-      {
-        store: "Futbolmania",
-        price: 83.99,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.futbolmania.com/es/ib1600-001",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fi%2Fb%2Fib1600-001.webp&feedId=89032&k=94075991296e4fb309388d3ccdb249bac142fe1d",
-        sizes: ["39", "40", "42", "43", "47"],
-      },
-      {
-        store: "Unisport",
-        price: 57.95,
-        shipping: 4.99,
-        currency: "EUR",
-        url: "https://www.unisportstore.es/botas-de-futbol/nike-tiempo-maestro-academy-mg-shadow-negroillusion-green/475971/",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fi%2Fb%2Fib1600-001.webp&feedId=89032&k=94075991296e4fb309388d3ccdb249bac142fe1d",
-        sizes: ["36.5", "38", "38.5", "39", "40.5", "42", "42.5", "43", "44", "44.5", "45", "45.5", "47", "47.5"],
       },
     ],
   },
@@ -80243,15 +80072,6 @@ const minedBootProductsChunk10: BootProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=45586032760&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001103677-00-P-X-20260619074024.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTE5NXxpbWFnZS9qcGVnfGFEbGhMMmd6Tnk4eE16Z3pPREEwTWpJek5Ea3hNQzl0WldScFlYTmZNVEF3TVRFd016WTNOMTh3TUY5UVgxZ3RNakF5TmpBMk1Ua3dOelF3TWpRdWFuQm58NTUxNmU1MjZkZjY3YTYwOTgyYWEwNDExMjVlMzJkZmY5N2ZkYTg0NDczM2ZkZTQxM2NhOWMxZjNlYjNkZjc5Ng&feedId=58083&k=1d4b6058926561afa5c17f0df1365dc1a9208bd0",
         sizes: ["39", "40", "40.5", "41", "42", "43", "44", "44.5", "45.5", "46", "47", "47.5"],
-      },
-      {
-        store: "Sportotal",
-        price: 139999.0,
-        shipping: 0.0,
-        currency: "ARS",
-        url: "https://www.sportotal.com.ar/botines-nike-unisex-tiempo-maestro-club-tf-ib4482-100-14028-white/p",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-ib4482-001-black-illusion-green-black-6aa01622d2a5b-1.webp&feedId=89032&k=a55631a1ec701ad0c05aaa9595f86ba0079aa2f0",
-        sizes: ["45.5", "45", "44.5", "44", "43", "42.5", "42", "41", "40.5", "40", "38.5"],
       },
     ],
   },
@@ -81482,7 +81302,7 @@ const minedBootProductsChunk10: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Ftiempo-gato-black-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/299701/750/zapatilla-nike-tiempo-gato-black-white-1.jpg",
-        sizes: ["38.5", "42", "43", "44", "44.5"],
+        sizes: ["38.5", "39", "42", "43", "44", "44.5"],
       },
       {
         store: "ForumSport",
@@ -81536,6 +81356,15 @@ const minedBootProductsChunk10: BootProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=47178680613&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_hq7017-046_01.webp&feedId=89032&k=041c904540d26fd93589c463507b09ccf9598512",
         sizes: ["38.5"],
+      },
+      {
+        store: "FutbolEmotion",
+        price: 58.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Ftiempo-gato-black-obsidian-ice-blue",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/299702/750/zapatilla-nike-tiempo-streetgato-black-obsidian-ice-blue-1.jpg",
+        sizes: ["40.5"],
       },
     ],
   },
@@ -82015,7 +81844,7 @@ const minedBootProductsChunk10: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-elite-fg-multicolor-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/343579/750/bota-nike-air-zoom-mercurial-vapor-17-elite-fg-multicolor-black-1.jpg",
-        sizes: ["40", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45", "45.5", "46"],
+        sizes: ["39", "40", "40.5", "41", "42", "42.5", "43", "44", "44.5", "45", "45.5", "46"],
       },
       {
         store: "Futbol Factory",
@@ -82318,7 +82147,7 @@ const minedBootProductsChunk10: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Ftiempo-maestro-elite-fg-multicolor-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/344491/750/bota-nike-tiempo-maestro-elite-fg-multicolor-black-1.jpg",
-        sizes: ["40.5", "41", "45"],
+        sizes: ["40.5", "41", "42", "45"],
       },
       {
         store: "ForumSport",
@@ -84029,6 +83858,15 @@ const minedBootProductsChunk10: BootProduct[] = [
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_fq8289-600-phsrh000.webp",
         sizes: ["32"],
       },
+      {
+        store: "Futbolmania",
+        price: 25.0,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.futbolmania.com/es/fq8289-600",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fq8289-600-phsrh000.webp&feedId=89032&k=b5bfde8277858122aea93fa7e8a4450b607cf8d5",
+        sizes: ["38"],
+      },
     ],
   },
   {
@@ -85387,7 +85225,7 @@ const minedBootProductsChunk10: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-superfly-11-academy-fgmg-nino-white-dusty-cactus",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/343520/750/bota-nike-air-zoom-mercurial-superfly-11-academy-fgmg-kinder-blanco-1.jpg",
-        sizes: ["32", "33", "34", "35", "36", "36.5", "37.5", "38", "38.5"],
+        sizes: ["32", "33", "34", "35", "35.5", "36", "36.5", "37.5", "38", "38.5"],
       },
       {
         store: "Unisport",
@@ -86216,15 +86054,6 @@ const minedBootProductsChunk10: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fq8364-600_magic-flamingo-black-total-crimson_1.webp&feedId=89032&k=5a574c97b520d45468eee52b1b0f5e8d083314a9",
         sizes: ["39"],
       },
-      {
-        store: "Futbolmania",
-        price: 45.0,
-        shipping: 5.99,
-        currency: "EUR",
-        url: "https://www.futbolmania.com/es/fq8364-600",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike_fq8364-600_magic-flamingo-black-total-crimson_1.webp&feedId=89032&k=5a574c97b520d45468eee52b1b0f5e8d083314a9",
-        sizes: ["42"],
-      },
     ],
   },
   {
@@ -86923,9 +86752,6 @@ const minedBootProductsChunk10: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk11: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-para-ninos-nike-mercurial-vapor-16-club-kylian-mbappe-mg-mg-ninos-fq8288-801",
     brand: "Nike",
@@ -86953,6 +86779,9 @@ const minedBootProductsChunk11: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk11: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-para-ninos-nike-mercurial-vapor-16-club-kylian-mbappe-mg-mg-ninos-fq8288-200",
     brand: "Nike",
@@ -89984,7 +89813,7 @@ const minedBootProductsChunk11: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-high-club-fgmg-nino-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336628/750/bota-nike-phantom-6-high-club-fgmg-kinder-negro-1.jpg",
-        sizes: ["32", "33", "34", "35", "36.5"],
+        sizes: ["32", "33", "34", "35"],
       },
       {
         store: "Futbol Factory",
@@ -90128,7 +89957,7 @@ const minedBootProductsChunk11: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fphantom-6-low-club-ic-nino-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336345/750/zapatilla-nike-phantom-6-low-club-ic-nino-negro-1.jpg",
-        sizes: ["32", "33", "34", "36.5", "38"],
+        sizes: ["32", "33", "34", "36", "36.5", "38"],
       },
       {
         store: "ForumSport",
@@ -90561,7 +90390,7 @@ const minedBootProductsChunk11: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-low-academy-turf-brt-crimson-black-brt-crimson",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336633/750/bota-nike-phantom-6-low-academy-turf-rojo-1.jpg",
-        sizes: ["32", "33", "34", "35", "35.5", "36", "36.5", "37.5", "38", "38.5"],
+        sizes: ["33", "34", "35", "35.5", "36", "36.5", "37.5", "38", "38.5"],
       },
       {
         store: "ForumSport",
@@ -93485,9 +93314,6 @@ const minedBootProductsChunk11: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk12: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-para-ninos-nike-tiempo-maestro-academy-sg-sg-ninos",
     brand: "Nike",
@@ -93515,6 +93341,9 @@ const minedBootProductsChunk12: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk12: BootProduct[] = [
   {
     id: "footstorees-nike-botas-de-futbol-para-ninos-nike-tiempo-maestro-academy-tf-tf-ninos-ib5028-146",
     brand: "Nike",
@@ -94834,7 +94663,7 @@ const minedBootProductsChunk12: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-16-academy-vini-jr-fgmg-nino-sunset-pulse-old-royal",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/301023/750/bota-nike-air-zoom-mercurial-vapor-16-academy-vini-jr-fgmg-nino-sunset-pulse-old-royal-1.jpg",
-        sizes: ["38.5"],
+        sizes: ["35", "38.5"],
       },
       {
         store: "Unisport",
@@ -96300,7 +96129,7 @@ const minedBootProductsChunk12: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fpuma%2Ffuture-9-play-it-nino-ultra-blue-white-luminous-blue-fizzy-mel",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/339262/750/zapatilla-puma-future-9-play-indoor-nino-azul-1.jpg",
-        sizes: ["35", "36", "38"],
+        sizes: ["33", "35", "36", "38"],
       },
       {
         store: "ForumSport",
@@ -101245,9 +101074,6 @@ const minedBootProductsChunk12: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk13: BootProduct[] = [
   {
     id: "footstorees-vizari-botas-de-futbol-nino-vizari-bolt-fg-fg-ninos-vzseu93366y-1",
     brand: "Vizari",
@@ -101347,6 +101173,9 @@ const minedBootProductsChunk13: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk13: BootProduct[] = [
   {
     id: "footstorees-vizari-botas-de-futbol-nino-vizari-bolt-fg-fg-ninos-vzseu93369y-1-5",
     brand: "Vizari",
@@ -104871,7 +104700,7 @@ const minedBootProductsChunk13: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-league-ll-fgmg-lucid-ray-blue-team-solar-yellow-2-lucid-aqua",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291436/750/bota-adidas-f50-league-ll-fgmg-azul-1.jpg",
-        sizes: ["43 1/3", "44", "45 1/3", "46"],
+        sizes: ["44", "45 1/3", "46"],
       },
       {
         store: "AdidasMX",
@@ -105203,24 +105032,6 @@ const minedBootProductsChunk13: BootProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fif6423-chaussures-de-football-adidas-predator-club-fg-mg-plamet-aurbla-turbo",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_if6423_1_footwear_photography_side_lateral_center_view_white.webp",
         sizes: ["38", "38 2/3"],
-      },
-      {
-        store: "Dexter",
-        price: 49999.0,
-        shipping: 10999.0,
-        currency: "ARS",
-        url: "https://www.dexter.com.ar/botines-futbol-adidas-predator-club-ff-infantil/ADIF6423.html",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_if6423_1_footwear_photography_side_lateral_center_view_white.webp",
-        sizes: ["28", "28.5", "29", "30", "30.5", "31", "31.5"],
-      },
-      {
-        store: "Stock Center",
-        price: 49999.0,
-        shipping: 10999.0,
-        currency: "ARS",
-        url: "https://www.stockcenter.com.ar/botines-futbol-adidas-predator-club-ff-infantil/ADIF6423.html",
-        imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_if6423_1_footwear_photography_side_lateral_center_view_white.webp",
-        sizes: ["28", "28.5", "29", "30", "30.5", "31", "31.5"],
       },
     ],
   },
@@ -107322,7 +107133,7 @@ const minedBootProductsChunk13: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-pro-turf-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336742/750/bota-nike-air-zoom-mercurial-vapor-17-pro-turf-negro-1.jpg",
-        sizes: ["39", "40", "41", "42", "42.5", "44", "44.5"],
+        sizes: ["39", "40", "41", "42", "44", "44.5"],
       },
       {
         store: "NikeCL",
@@ -107980,9 +107791,6 @@ const minedBootProductsChunk13: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk14: BootProduct[] = [
   {
     id: "pro-direct-es-nike-nike-tiempo-ligera-pro-tongue-fg-fg",
     brand: "Nike",
@@ -108045,6 +107853,9 @@ const minedBootProductsChunk14: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk14: BootProduct[] = [
   {
     id: "futbolemotion-nike-nike-tiempo-maestro-academy-turf-nino-ninos-2",
     brand: "Nike",
@@ -108325,6 +108136,15 @@ const minedBootProductsChunk14: BootProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffq1454-800-chaussures-de-football-nike-zm-superfly-10-elite-fg-ember-glow-aurora-green",
         imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_fq1454-800-phsrh000.webp",
         sizes: ["44.5"],
+      },
+      {
+        store: "Open Sports",
+        price: 249999.0,
+        shipping: 0.0,
+        currency: "ARS",
+        url: "https://www.opensports.com.ar/botines-nike-zm-superfly-10-elite-fg-fq1454-800.html",
+        imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike_fq1454-800-phsrh000.webp",
+        sizes: ["46"],
       },
     ],
   },
@@ -109331,6 +109151,15 @@ const minedBootProductsChunk14: BootProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=44427968505&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001075408-00-P-X-20260219085143.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTE4NHxpbWFnZS9qcGVnfGFHRmxMMmcxTWk4eE16VTRPRGMyTWpreE9EazBNaTl0WldScFlYTmZNVEF3TVRBM05UUXdPRjh3TUY5UVgxZ3RNakF5TmpBeU1Ua3dPRFV4TkRNdWFuQm58MWRjNjdlYjk1OTQ4YWJmZjY0OTBiZjFjMmI1ODExOTYyNTBmNGQ5NzlhNmZjNzIyODBmYjcwNjlkM2MxNzc2Yw&feedId=58083&k=9018e857f2716cc75046bc660d48c616a6ea95f0",
         sizes: ["28", "29", "30", "31"],
+      },
+      {
+        store: "Unisport",
+        price: 56.95,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://www.unisportstore.es/botas-de-futbol/f50-league-ll-fgmg-ftwwhtcblacklucred/432000/",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001075408-00-P-X-20260219085143.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NTE4NHxpbWFnZS9qcGVnfGFHRmxMMmcxTWk4eE16VTRPRGMyTWpreE9EazBNaTl0WldScFlYTmZNVEF3TVRBM05UUXdPRjh3TUY5UVgxZ3RNakF5TmpBeU1Ua3dPRFV4TkRNdWFuQm58MWRjNjdlYjk1OTQ4YWJmZjY0OTBiZjFjMmI1ODExOTYyNTBmNGQ5NzlhNmZjNzIyODBmYjcwNjlkM2MxNzc2Yw&feedId=58083&k=9018e857f2716cc75046bc660d48c616a6ea95f0",
+        sizes: ["28"],
       },
     ],
   },
@@ -111668,9 +111497,6 @@ const minedBootProductsChunk14: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk15: BootProduct[] = [
   {
     id: "forumsport-munich-munich-trick-fg-ag-fg-ag",
     brand: "Munich",
@@ -111688,6 +111514,9 @@ const minedBootProductsChunk15: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk15: BootProduct[] = [
   {
     id: "forumsport-new-balance-new-balance-442-v2-academy-fg-fg",
     brand: "New Balance",
@@ -112801,15 +112630,6 @@ const minedBootProductsChunk15: BootProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=46237075428&a=3013769&m=23805",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001072982-00-P-X-20250807134857.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDExOXxpbWFnZS9qcGVnfGFHVm1MMmd5Wmk4eE16RXdOVEl3TnprMk56YzNOQzl0WldScFlYTmZNVEF3TVRBM01qazRNbDh3TUY5UVgxZ3RNakF5TlRBNE1EY3hNelE0TlRjdWFuQm58YWIzNTc0YzhiNGNmOTljNmU2NzhhYWY2NDg0N2MzODBiYTViZDExMjkwM2IwZTAzMjYzZjg5MjUyNDQ4YTdmZg&feedId=58083&k=209c213694e3a268fd5d484afd51e430860facc2",
         sizes: ["38"],
-      },
-      {
-        store: "Sportotal",
-        price: 149999.0,
-        shipping: 0.0,
-        currency: "ARS",
-        url: "https://www.sportotal.com.ar/botines-nike-legend-10-academy-dv4337-001-14028-metallic-silver/p",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Awww.forumsport.com%2Fmedias%2Fmedias-1001072982-00-P-X-20250807134857.jpg%3Fcontext%3DbWFzdGVyfGltYWdlc3w5NDExOXxpbWFnZS9qcGVnfGFHVm1MMmd5Wmk4eE16RXdOVEl3TnprMk56YzNOQzl0WldScFlYTmZNVEF3TVRBM01qazRNbDh3TUY5UVgxZ3RNakF5TlRBNE1EY3hNelE0TlRjdWFuQm58YWIzNTc0YzhiNGNmOTljNmU2NzhhYWY2NDg0N2MzODBiYTViZDExMjkwM2IwZTAzMjYzZjg5MjUyNDQ4YTdmZg&feedId=58083&k=209c213694e3a268fd5d484afd51e430860facc2",
-        sizes: ["45"],
       },
     ],
   },
@@ -115075,9 +114895,6 @@ const minedBootProductsChunk15: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk16: BootProduct[] = [
   {
     id: "forumsport-puma-puma-future-9-play-it-ic-ninos",
     brand: "Puma",
@@ -115096,6 +114913,9 @@ const minedBootProductsChunk16: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk16: BootProduct[] = [
   {
     id: "forumsport-puma-puma-future-9-play-it-ic-ninos-2",
     brand: "Puma",
@@ -118411,9 +118231,6 @@ const minedBootProductsChunk16: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk17: BootProduct[] = [
   {
     id: "futbol-factory-nike-nike-mercurial-vapor-17-academy-in-ic-ninos",
     brand: "Nike",
@@ -118432,6 +118249,9 @@ const minedBootProductsChunk17: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk17: BootProduct[] = [
   {
     id: "futbol-factory-nike-nike-mercurial-vapor-17-academy-turf-tf",
     brand: "Nike",
@@ -119820,6 +119640,23 @@ const minedBootProductsChunk17: BootProduct[] = [
     ],
   },
   {
+    id: "futbolemotion-adidas-adidas-predator-elite-ft-fg-zz-fg",
+    brand: "adidas",
+    model: "adidas Predator Elite FT FG ZZ",
+    groundType: "FG",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 216.99,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-elite-ft-fg-zz-footwear-white-footwear-white-dormet",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/341409/750/bota-adidas-predator-elite-ft-fg-zz-footwear-white-footwear-white-dormet-1.jpg",
+        sizes: ["42 2/3"],
+      },
+    ],
+  },
+  {
     id: "sportisgoodes-adidas-botas-de-futbol-para-ninos-adidas-predator-league-ft-fg-mg-ag-ninos",
     brand: "adidas",
     model: "adidas Predator League FT AG Niño",
@@ -119941,7 +119778,7 @@ const minedBootProductsChunk17: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-league-ft-fg-nino-tech-indigo-white-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/358301/750/bota-adidas-predator-league-ft-fg-nino-tech-indigo-white-lucid-red-1.jpg",
-        sizes: ["30", "32", "38"],
+        sizes: ["30", "32"],
       },
       {
         store: "Unisport",
@@ -119967,7 +119804,7 @@ const minedBootProductsChunk17: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-precision-fg-fe-smu-plamet-rojint",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/349099/750/bota-adidas-predator-precision-fg-25-aniversario-fe-plamet-rojint-8.jpg",
-        sizes: ["40 2/3", "41 1/3", "42 2/3", "43 1/3"],
+        sizes: ["40 2/3", "41 1/3"],
       },
     ],
   },
@@ -120050,6 +119887,23 @@ const minedBootProductsChunk17: BootProduct[] = [
     ],
   },
   {
+    id: "futbolemotion-diadora-diadora-maximus-elite-ita-t-slx-fg-fg",
+    brand: "Diadora",
+    model: "Diadora Maximus Elite ITA T SLX FG",
+    groundType: "FG",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 89.99,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fdiadora%2Fmaximus-elite-ita-t-slx-black-blacksilver",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/304166/750/bota-diadora-maximus-elite-ita-t-slx-black-blacksilver-1.jpg",
+        sizes: ["46"],
+      },
+    ],
+  },
+  {
     id: "futbolemotion-joma-joma-cancha-nino-ic-ninos",
     brand: "Joma",
     model: "Joma Cancha Niño",
@@ -120080,7 +119934,7 @@ const minedBootProductsChunk17: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Fmaxima-2622-blanco-indoor-blanco",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340476/750/zapatilla-joma-maxima-2622-blanco-indoor-blanco-1.jpg",
-        sizes: ["41", "42", "42.5", "43", "44", "44.5", "45"],
+        sizes: ["41", "42", "42.5", "43", "44", "44.5", "45", "46"],
       },
     ],
   },
@@ -120097,7 +119951,7 @@ const minedBootProductsChunk17: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Fmundial-indoor-royal-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340479/750/zapatilla-joma-mundial-indoor-royal-1.jpg",
-        sizes: ["42", "43", "44", "45"],
+        sizes: ["41", "42", "43", "44", "45"],
       },
     ],
   },
@@ -120231,7 +120085,7 @@ const minedBootProductsChunk17: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-2602-blanco-indoor-blanco",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340489/750/zapatilla-joma-top-flex-2602-blanco-indoor-blanco-1.jpg",
-        sizes: ["42.5", "43", "44", "44.5", "45"],
+        sizes: ["39", "42", "42.5", "43", "44", "44.5", "45"],
       },
       {
         store: "Futbolmania",
@@ -120430,7 +120284,7 @@ const minedBootProductsChunk17: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-2682-blanco-indoor-lucao-blanco",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340487/750/zapatilla-joma-top-flex-2682-blanco-indoor-lucao-blanco-1.jpg",
-        sizes: ["42", "42.5"],
+        sizes: ["42", "42.5", "44"],
       },
       {
         store: "Futbolmania",
@@ -120750,7 +120604,7 @@ const minedBootProductsChunk17: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fjoma%2Ftop-flex-rebound-2605-azul-indoor-azul",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/340477/750/zapatilla-joma-top-flex-rebound-2605-azul-indoor-azul-1.jpg",
-        sizes: ["42", "44"],
+        sizes: ["42", "43", "44"],
       },
       {
         store: "Futbolmania",
@@ -120871,7 +120725,7 @@ const minedBootProductsChunk17: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fmizuno%2Fmizuno-alpha-iii-elite-fg-blue-finch-cornflower-blue-lav",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336324/750/bota-mizuno-mizuno-alpha-iii-elite-fg-blue-finch-cornflower-blue-lav-1.jpg",
-        sizes: ["43", "44", "44.5", "45"],
+        sizes: ["40", "43", "44", "44.5", "45"],
       },
       {
         store: "Unisport",
@@ -122511,6 +122365,9 @@ const minedBootProductsChunk17: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk18: BootProduct[] = [
   {
     id: "futbolemotion-munich-munich-mundial-2-0-ag-ag-2155039",
     brand: "Munich",
@@ -122528,9 +122385,6 @@ const minedBootProductsChunk17: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk18: BootProduct[] = [
   {
     id: "futbolemotion-munich-munich-mundial-turf-tf-2150512",
     brand: "Munich",
@@ -123372,6 +123226,24 @@ const minedBootProductsChunk18: BootProduct[] = [
     ],
   },
   {
+    id: "futbolemotion-new-balance-new-balance-furon-team-fg-v9-nino-fg-ninos-yf3f96w",
+    brand: "New Balance",
+    model: "New Balance Furon Team FG V9 Niño",
+    groundType: "FG",
+    ageGroup: "kids",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 41.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ffuron-team-fg-v9-nino-fresh-air-satsuma-orange",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/336489/750/bota-new-balance-furon-team-fg-v9-nino-blanco-1.jpg",
+        sizes: ["36", "36.5"],
+      },
+    ],
+  },
+  {
     id: "futbolemotion-new-balance-new-balance-furon-team-fg-v9-nino-fg-ninos-2",
     brand: "New Balance",
     model: "New Balance Furon Team FG V9 Niño",
@@ -123454,7 +123326,7 @@ const minedBootProductsChunk18: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnew-balance%2Ftekela-elite-low-laced-fg-v5-black-0",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336493/750/bota-new-balance-tekela-elite-low-laced-fg-v5-black-1.jpg",
-        sizes: ["39", "40", "41", "42", "42.5"],
+        sizes: ["39", "40", "41", "42", "42.5", "44.5"],
       },
     ],
   },
@@ -123841,6 +123713,23 @@ const minedBootProductsChunk18: BootProduct[] = [
     ],
   },
   {
+    id: "futbolemotion-nike-nike-air-zoom-mercurial-superfly-10-academy-ic-ic",
+    brand: "Nike",
+    model: "Nike Air Zoom Mercurial Superfly 10 Academy IC",
+    groundType: "IC",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 46.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fair-zoom-mercurial-superfly-10-academy-ic-magic-flamingo-black-total-crimson",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/268963/750/zapatilla-nike-air-zoom-mercurial-superfly-10-akademie-ic-rosa-1.jpg",
+        sizes: ["44"],
+      },
+    ],
+  },
+  {
     id: "futbolemotion-nike-nike-air-zoom-mercurial-superfly-11-academy-ag-ag",
     brand: "Nike",
     model: "Nike Air Zoom Mercurial Superfly 11 Academy AG",
@@ -123933,7 +123822,24 @@ const minedBootProductsChunk18: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-superfly-11-elite-ag-pro-tse-multi-color-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336747/750/bota-nike-air-zoom-mercurial-superfly-11-elite-ag-pro-multi-color-white-6.jpg",
-        sizes: ["44", "44.5"],
+        sizes: ["44"],
+      },
+    ],
+  },
+  {
+    id: "futbolemotion-nike-nike-air-zoom-mercurial-superfly-11-elite-ag-pro-ag-im2513-100",
+    brand: "Nike",
+    model: "Nike Air Zoom Mercurial Superfly 11 Elite AG-Pro",
+    groundType: "AG",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 289.99,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-superfly-11-elite-ag-pro-white-blur-brt-crimson",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/336745/750/bota-nike-air-zoom-mercurial-superfly-11-elite-ag-pro-white-blur-brt-crimson-1.jpg",
+        sizes: ["45"],
       },
     ],
   },
@@ -124363,23 +124269,6 @@ const minedBootProductsChunk18: BootProduct[] = [
     ],
   },
   {
-    id: "futbolemotion-nike-nike-air-zoom-mercurial-vapor-17-elite-fg-se-mambacurial-fg",
-    brand: "Nike",
-    model: "Nike Air Zoom Mercurial Vapor 17 Elite FG Se Mambacurial",
-    groundType: "FG",
-    offers: [
-      {
-        store: "FutbolEmotion",
-        price: 299.99,
-        shipping: 0,
-        currency: "EUR",
-        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fair-zoom-mercurial-vapor-17-elite-fg-se-mambacurial-hyper-pinkelectric-green-red-plum",
-        imageUrl: "https://www.futbolemotion.com/imagesarticulos/343580/750/bota-nike-air-zoom-mercurial-vapor-17-elite-fg-se-mambacurial-hyper-pink-electric-green-red-6.jpg",
-        sizes: ["44"],
-      },
-    ],
-  },
-  {
     id: "footstorees-nike-botas-de-futbol-con-tacos-nike-mercurial-vapor-17-elite-sg-sg",
     brand: "Nike",
     model: "Nike Air Zoom Mercurial Vapor 17 Elite SG-Pro",
@@ -124579,7 +124468,7 @@ const minedBootProductsChunk18: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fnike%2Fphantom-6-high-academy-ag-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336624/750/bota-nike-phantom-6-high-academy-ag-kinder-negro-1.jpg",
-        sizes: ["32", "33", "34", "35", "35.5", "36", "36.5", "37.5", "38", "38.5"],
+        sizes: ["32", "33", "34", "35", "36", "36.5", "37.5", "38", "38.5"],
       },
       {
         store: "Futbol Factory",
@@ -124872,7 +124761,7 @@ const minedBootProductsChunk18: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fphantom-6-low-club-ic-black-illusion-green-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336352/750/zapatilla-nike-phantom-6-low-club-ic-negro-1.jpg",
-        sizes: ["38.5", "40", "44", "44.5", "45"],
+        sizes: ["38.5", "40", "42", "44", "44.5", "45"],
       },
       {
         store: "ForumSport",
@@ -125087,15 +124976,6 @@ const minedBootProductsChunk18: BootProduct[] = [
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/280386/750/bota-nike-the-nike-premier-iii-fg-beige-1.jpg",
         sizes: ["38.5"],
       },
-      {
-        store: "Unisport",
-        price: 57.95,
-        shipping: 4.99,
-        currency: "EUR",
-        url: "https://www.unisportstore.es/botas-de-futbol/nike-premier-iii-fg-greyrojo-picante/427219/",
-        imageUrl: "https://www.futbolemotion.com/imagesarticulos/280386/750/bota-nike-the-nike-premier-iii-fg-beige-1.jpg",
-        sizes: ["38.5", "47"],
-      },
     ],
   },
   {
@@ -125199,7 +125079,7 @@ const minedBootProductsChunk18: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Ftiempo-gato-white-racer-blue-pink-blast",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/299700/750/zapatilla-nike-tiempo-gato-white-racer-blue-pink-blast-1.jpg",
-        sizes: ["44.5", "45.5"],
+        sizes: ["44.5"],
       },
       {
         store: "Futbolmania",
@@ -125226,7 +125106,7 @@ const minedBootProductsChunk18: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Fjr-tiempo-streetgato-whitegridiron-moon-particle",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336346/750/zapatilla-nike-jr-tiempo-streetgato-whitegridiron-moon-particle-1.jpg",
-        sizes: ["32", "33", "34", "35"],
+        sizes: ["32", "33", "34", "35", "36", "37.5"],
       },
       {
         store: "ForumSport",
@@ -125746,7 +125626,7 @@ const minedBootProductsChunk18: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fnike%2Ftiempo-street-gato-coconut-milk-blue-crystal",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/321527/750/zapatilla-nike-tiempo-street-gato-coconut-milk-blue-crystal-1.jpg",
-        sizes: ["40.5", "41", "42.5", "44", "44.5"],
+        sizes: ["40.5", "41", "42", "42.5", "44", "44.5"],
       },
       {
         store: "Futbolmania",
@@ -126310,6 +126190,24 @@ const minedBootProductsChunk18: BootProduct[] = [
     ],
   },
   {
+    id: "futbolemotion-puma-puma-future-9-match-ll-turf-mid-nino-tf-ninos-108930-05",
+    brand: "Puma",
+    model: "Puma Future 9 Match LL Turf + Mid Niño",
+    groundType: "TF",
+    ageGroup: "kids",
+    offers: [
+      {
+        store: "FutbolEmotion",
+        price: 38.99,
+        shipping: 4.99,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-ll-turf-mid-nino-poison-pink-sun-stream-bright-aqua",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/307291/750/bota-puma-future-9-match-ll-turf-mid-nino-rosa-1.jpg",
+        sizes: ["33"],
+      },
+    ],
+  },
+  {
     id: "futbolemotion-puma-puma-future-9-match-ll-turf-mid-nino-ninos",
     brand: "Puma",
     model: "Puma Future 9 Match LL Turf +Mid Niño",
@@ -126786,6 +126684,9 @@ const minedBootProductsChunk18: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk19: BootProduct[] = [
   {
     id: "futbolemotion-puma-puma-future-9-pro-fg-ag-nino-fg-ag-ninos-5",
     brand: "Puma",
@@ -126800,7 +126701,7 @@ const minedBootProductsChunk18: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-pro-fgag-nino-ultra-blue-white-luminous-blue-fizzy-mel",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/338926/750/bota-puma-future-9-pro-fgag-kinder-azul-1.jpg",
-        sizes: ["33.5", "35", "36", "37.5"],
+        sizes: ["33.5", "35", "36", "36.5", "37.5"],
       },
       {
         store: "ForumSport",
@@ -126927,9 +126828,6 @@ const minedBootProductsChunk18: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk19: BootProduct[] = [
   {
     id: "futbolemotion-puma-puma-future-9-ultimate-brillance-fg-mujer-fg",
     brand: "Puma",
@@ -131782,6 +131680,9 @@ const minedBootProductsChunk19: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk20: BootProduct[] = [
   {
     id: "sportisgoodes-adidas-botas-de-futbol-adidas-copa-pure-2-elite-fg-fg-ig6403",
     brand: "Adidas",
@@ -132111,9 +132012,6 @@ const minedBootProductsChunk19: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk20: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-adidas-copa-pure-2-elite-fg-fg-ig8711",
     brand: "Adidas",
@@ -134242,33 +134140,6 @@ const minedBootProductsChunk20: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ig6412_1_footwear_photography_side_lateral_center_view_white.webp&feedId=119546&k=28ad596e1fd0dc6b302554f5186c74a78ec12fe6",
         sizes: ["36", "36 2/3", "37 1/3", "38", "38 2/3", "46"],
       },
-      {
-        store: "Newsport",
-        price: 56999.0,
-        shipping: 10900.0,
-        currency: "ARS",
-        url: "https://www.newsport.com.ar/botines-adidas-copa-pure-2-club-fxg-nino-a-ig6412/p",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ig6412_1_footwear_photography_side_lateral_center_view_white.webp&feedId=119546&k=28ad596e1fd0dc6b302554f5186c74a78ec12fe6",
-        sizes: ["30.5"],
-      },
-      {
-        store: "Dexter",
-        price: 49999.0,
-        shipping: 10999.0,
-        currency: "ARS",
-        url: "https://www.dexter.com.ar/botines-futbol-adidas-copa-pure-2-club-fg-infantil/ADIG6412.html",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ig6412_1_footwear_photography_side_lateral_center_view_white.webp&feedId=119546&k=28ad596e1fd0dc6b302554f5186c74a78ec12fe6",
-        sizes: ["28", "28.5", "29", "30", "30.5", "31"],
-      },
-      {
-        store: "Stock Center",
-        price: 49999.0,
-        shipping: 10999.0,
-        currency: "ARS",
-        url: "https://www.stockcenter.com.ar/botines-futbol-adidas-copa-pure-2-club-fg-infantil/ADIG6412.html",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_ig6412_1_footwear_photography_side_lateral_center_view_white.webp&feedId=119546&k=28ad596e1fd0dc6b302554f5186c74a78ec12fe6",
-        sizes: ["28", "28.5", "29", "30", "30.5", "31"],
-      },
     ],
   },
   {
@@ -136164,15 +136035,6 @@ const minedBootProductsChunk20: BootProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fjr6197-chaussures-de-football-adidas-copa-pure-iv-club-fg-mg-zeromt-cblack-lucred",
         imageUrl: "https://cdn.blazimg.com/1800/product/a/d/adidas_jr6197_1_footwear_photography_side_lateral_center_view_white.webp",
         sizes: ["35.5", "38 2/3"],
-      },
-      {
-        store: "Newsport",
-        price: 74999.0,
-        shipping: 10900.0,
-        currency: "ARS",
-        url: "https://www.newsport.com.ar/botines-adidas-copa-pure-iv-club-fg-mg-nino-a-jr6197/p",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jr6197_1_footwear_photography_side_lateral_center_view_white.webp&feedId=119546&k=322fbd64c73c137bd8ffcf69c3710c1f6d07a2a5",
-        sizes: ["30.5", "31"],
       },
     ],
   },
@@ -142468,33 +142330,6 @@ const minedBootProductsChunk20: BootProduct[] = [
           { size: "38 2/3", price: 67.0, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Fif6919-chaussures-de-football-adidas-f50-league-fg-mg-dore" },
         ],
       },
-      {
-        store: "Open Sports",
-        price: 59999.0,
-        shipping: 0.0,
-        currency: "ARS",
-        url: "https://www.opensports.com.ar/botines-adidas-f50-league-fg-mg-jr-if6919.html",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_if6919_1_footwear_photography_side_lateral_center_view_white.webp&feedId=119546&k=d76ae5b98014126e4872140ab6c6d59c2ade41f5",
-        sizes: ["28", "29", "30.5"],
-      },
-      {
-        store: "Dexter",
-        price: 34999.0,
-        shipping: 10999.0,
-        currency: "ARS",
-        url: "https://www.dexter.com.ar/botines-futbol-adidas-f50-league-messi-fg-infantil/ADIF6919.html",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_if6919_1_footwear_photography_side_lateral_center_view_white.webp&feedId=119546&k=d76ae5b98014126e4872140ab6c6d59c2ade41f5",
-        sizes: ["28.5"],
-      },
-      {
-        store: "Stock Center",
-        price: 34999.0,
-        shipping: 10999.0,
-        currency: "ARS",
-        url: "https://www.stockcenter.com.ar/botines-futbol-adidas-f50-league-messi-fg-infantil/ADIF6919.html",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_if6919_1_footwear_photography_side_lateral_center_view_white.webp&feedId=119546&k=d76ae5b98014126e4872140ab6c6d59c2ade41f5",
-        sizes: ["28.5"],
-      },
     ],
   },
   {
@@ -143832,6 +143667,9 @@ const minedBootProductsChunk20: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk21: BootProduct[] = [
   {
     id: "sportisgoodes-adidas-botas-de-futbol-adidas-f50-messi-club-fg-mg-mg-jq0946",
     brand: "Adidas",
@@ -144210,9 +144048,6 @@ const minedBootProductsChunk20: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk21: BootProduct[] = [
   {
     id: "sportisgoodes-adidas-botas-de-futbol-adidas-f50-messi-elite-fg-fg-jp5593",
     brand: "Adidas",
@@ -148053,24 +147888,6 @@ const minedBootProductsChunk21: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_if6424_1_footwear_photography_side_lateral_center_view_white.webp&feedId=89032&k=b85dad152e5af546641ec814785f878255ccdba9",
         sizes: ["36", "36 2/3", "38", "38 2/3"],
       },
-      {
-        store: "Dexter",
-        price: 49999.0,
-        shipping: 10999.0,
-        currency: "ARS",
-        url: "https://www.dexter.com.ar/botines-futbol-adidas-predator-club-l-fg-infantil/ADIF6424.html",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_if6424_1_footwear_photography_side_lateral_center_view_white.webp&feedId=119546&k=b85dad152e5af546641ec814785f878255ccdba9",
-        sizes: ["28", "28.5", "29", "30", "30.5", "31"],
-      },
-      {
-        store: "Stock Center",
-        price: 49999.0,
-        shipping: 10999.0,
-        currency: "ARS",
-        url: "https://www.stockcenter.com.ar/botines-futbol-adidas-predator-club-l-fg-infantil/ADIF6424.html",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_if6424_1_footwear_photography_side_lateral_center_view_white.webp&feedId=119546&k=b85dad152e5af546641ec814785f878255ccdba9",
-        sizes: ["28", "28.5", "29", "30", "30.5", "31", "31.5"],
-      },
     ],
   },
   {
@@ -149756,7 +149573,7 @@ const minedBootProductsChunk21: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-elite-ft-ag-core-black-silver-metallic-pulse-mint",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/338992/750/bota-adidas-predator-elite-ft-ag-core-black-silver-metallic-pulse-mint-1.jpg",
-        sizes: ["42", "42 2/3", "43 1/3", "44", "44 2/3"],
+        sizes: ["41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3"],
       },
       {
         store: "Futbol Factory",
@@ -151705,7 +151522,7 @@ const minedBootProductsChunk21: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-elite-ft-fg-lucid-red-core-black-ftwr-white",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291495/750/bota-adidas-predator-elite-ft-fg-lucid-red-core-black-ftwr-white-1.jpg",
-        sizes: ["39 1/3", "40", "40 2/3", "41 1/3", "42 2/3", "43 1/3", "44"],
+        sizes: ["39 1/3", "40", "40 2/3", "41 1/3", "42 2/3", "43 1/3"],
       },
       {
         store: "ForumSport",
@@ -152367,7 +152184,7 @@ const minedBootProductsChunk21: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-elite-ll-fg-core-black-ftwr-white-lucid-red",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291502/750/bota-adidas-predator-elite-ll-fg-core-black-ftwr-white-lucid-red-1.jpg",
-        sizes: ["39 1/3", "40", "40 2/3", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3"],
+        sizes: ["39 1/3", "40", "40 2/3", "41 1/3", "42", "42 2/3", "43 1/3", "44", "44 2/3", "45 1/3"],
       },
       {
         store: "Futbol Factory",
@@ -154846,6 +154663,15 @@ const minedBootProductsChunk21: BootProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jh6471_1_footwear_photography_side_lateral_center_view_white.webp&feedId=89032&k=298e27e5a0bb4e292f0106ab70c9366ade57e126",
         sizes: ["42 2/3"],
       },
+      {
+        store: "Futbolmania",
+        price: 42.75,
+        shipping: 5.99,
+        currency: "EUR",
+        url: "https://www.futbolmania.com/es/jh6471",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fd%2Fadidas_jh6471_1_footwear_photography_side_lateral_center_view_white.webp&feedId=119546&k=298e27e5a0bb4e292f0106ab70c9366ade57e126",
+        sizes: ["43 1/3", "44", "44 2/3", "45 1/3", "46", "48"],
+      },
     ],
   },
   {
@@ -156175,6 +156001,9 @@ const minedBootProductsChunk21: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk22: BootProduct[] = [
   {
     id: "sportisgoodes-adidas-botas-de-futbol-adidas-predator-league-mg-mg-id3774",
     brand: "Adidas",
@@ -156444,9 +156273,6 @@ const minedBootProductsChunk21: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk22: BootProduct[] = [
   {
     id: "footstorees-adidas-botas-de-futbol-adidas-predator-league-mg-mg-if6411",
     brand: "Adidas",
@@ -159807,7 +159633,7 @@ const minedBootProductsChunk22: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fzapatilla%2Fadidas%2Fsuper-sala-iii-white-lime-burst-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/273225/750/zapatilla-adidas-super-sala-iii-white-lime-burst-core-black-1.jpg",
-        sizes: ["45 1/3", "46", "46 2/3"],
+        sizes: ["44", "45 1/3", "46", "46 2/3"],
       },
       {
         store: "ForumSport",
@@ -165487,7 +165313,7 @@ const minedBootProductsChunk22: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-elite-fg-nino-core-black-lucid-red-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/291422/750/bota-adidas-f50-elite-fg-nino-core-black-lucid-red-core-black-1.jpg",
-        sizes: ["31", "32", "34", "36"],
+        sizes: ["31", "32", "34"],
       },
       {
         store: "Unisport",
@@ -166135,7 +165961,7 @@ const minedBootProductsChunk22: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-league-ag-nino-pulse-mint-night-navy-solar-lemon",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/338976/750/bota-adidas-f50-hyperfast-league-ag-nino-verde-1.jpg",
-        sizes: ["28", "32", "35"],
+        sizes: ["28", "35"],
       },
       {
         store: "ForumSport",
@@ -168006,6 +167832,9 @@ const minedBootProductsChunk22: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk23: BootProduct[] = [
   {
     id: "sportisgoodes-adidas-botas-de-futbol-para-ninos-adidas-f50-pro-fg-fg-ninos-if6917",
     brand: "Adidas",
@@ -168232,9 +168061,6 @@ const minedBootProductsChunk22: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk23: BootProduct[] = [
   {
     id: "sportisgoodes-adidas-botas-de-futbol-para-ninos-adidas-nemeziz-19-4-fg-fg-ninos",
     brand: "Adidas",
@@ -170802,7 +170628,7 @@ const minedBootProductsChunk23: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-league-fg-nino-footwear-white-tursol-core-black",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335804/750/bota-adidas-predator-league-fg-nino-footwear-white-tursol-core-black-1.jpg",
-        sizes: ["30", "32", "33", "34", "35", "36", "36 2/3", "37 1/3", "38", "38 2/3"],
+        sizes: ["30", "31", "32", "33", "34", "35", "36", "36 2/3", "37 1/3", "38", "38 2/3"],
       },
       {
         store: "Unisport",
@@ -176063,7 +175889,7 @@ const minedBootProductsChunk23: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-league-ag-nino-white-solar-purple-tursol",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/335866/750/bota-adidas-f50-hyperfast-league-ag-nino-blanco-1.jpg",
-        sizes: ["36 2/3", "37 1/3", "38"],
+        sizes: ["35", "36", "36 2/3", "37 1/3", "38"],
       },
       {
         store: "Futbol Factory",
@@ -176135,7 +175961,7 @@ const minedBootProductsChunk23: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Ff50-hyperfast-league-mid-fg-nino-pulse-mint-night-navy-solar-lemon",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/339375/750/bota-adidas-f50-hyperfast-league-mid-fg-nino-verde-1.jpg",
-        sizes: ["35"],
+        sizes: ["35", "38"],
       },
       {
         store: "ForumSport",
@@ -176463,15 +176289,6 @@ const minedBootProductsChunk23: BootProduct[] = [
         url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F101-180693-96009-chaussures-de-football-diadora-m-winner-ita-og-94-lt-plus-mdpu-fg-argento-dd",
         imageUrl: "https://cdn.blazimg.com/1800/product/d/i/diadora_101.180693-96009_argento-dd_1.webp",
         sizes: ["45.5"],
-      },
-      {
-        store: "FutbolEmotion",
-        price: 89.99,
-        shipping: 0,
-        currency: "EUR",
-        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fdiadora%2Fmaximus-elite-ita-t-slx-black-blacksilver",
-        imageUrl: "https://www.futbolemotion.com/imagesarticulos/304166/750/bota-diadora-maximus-elite-ita-t-slx-black-blacksilver-1.jpg",
-        sizes: ["46"],
       },
     ],
   },
@@ -178434,6 +178251,9 @@ const minedBootProductsChunk23: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk24: BootProduct[] = [
   {
     id: "sportisgoodes-hummel-botas-de-futbol-para-bebes-hummel-top-star-vc-2-0-m-g-ninos",
     brand: "Hummel",
@@ -178702,9 +178522,6 @@ const minedBootProductsChunk23: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk24: BootProduct[] = [
   {
     id: "footstorees-joma-botas-de-futbol-joma-aguila-2521-turf-mg",
     brand: "Joma",
@@ -185395,7 +185212,7 @@ const minedBootProductsChunk24: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fmizuno%2Fmorelia-ii-elite-fg-white-arcadia-lava-orange",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/336322/750/bota-mizuno-morelia-ii-elite-fg-white-arcadia-lava-orange-1.jpg",
-        sizes: ["42", "42.5", "43", "44", "44.5"],
+        sizes: ["42", "42.5", "43", "44", "44.5", "45"],
       },
     ],
   },
@@ -189273,6 +189090,9 @@ const minedBootProductsChunk24: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk25: BootProduct[] = [
   {
     id: "footstorees-mizuno-botas-de-futbol-mizuno-mrl-sala-club-in-ic-q1ga240391",
     brand: "Mizuno",
@@ -189455,9 +189275,6 @@ const minedBootProductsChunk24: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk25: BootProduct[] = [
   {
     id: "footstorees-mizuno-botas-de-futbol-mizuno-mrl-sala-tf-ic",
     brand: "Mizuno",
@@ -194844,7 +194661,7 @@ const minedBootProductsChunk25: BootProduct[] = [
         currency: "EUR",
         url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fpuma%2Ffuture-9-match-advanced-level-fgag-white-blue-pink-yellow",
         imageUrl: "https://www.futbolemotion.com/imagesarticulos/329669/750/bota-puma-future-9-match-advanced-level-fgag-white-blue-pink-yellow-1.jpg",
-        sizes: ["40", "41", "42", "42.5", "43", "44", "44.5"],
+        sizes: ["40", "41", "42", "42.5", "43", "44", "44.5", "45"],
       },
       {
         store: "ForumSport",
@@ -200864,6 +200681,9 @@ const minedBootProductsChunk25: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk26: BootProduct[] = [
   {
     id: "footstorees-puma-botas-de-futbol-puma-ultra-nitro-7-fg-ag-fg-ag",
     brand: "Puma",
@@ -201241,9 +201061,6 @@ const minedBootProductsChunk25: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk26: BootProduct[] = [
   {
     id: "sportisgoodes-puma-botas-de-futbol-puma-ultra-nitro-7-match-ll-fg-ag-fg-ag",
     brand: "Puma",
@@ -208607,6 +208424,15 @@ const minedBootProductsChunk26: BootProduct[] = [
         sizes: ["41 1/3"],
       },
       {
+        store: "FutbolEmotion",
+        price: 167.99,
+        shipping: 0,
+        currency: "EUR",
+        url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fbota-de-futbol%2Fadidas%2Fpredator-elite-ll-fg-lucid-red-core-black-ftwr-white",
+        imageUrl: "https://www.futbolemotion.com/imagesarticulos/291501/750/bota-adidas-predator-elite-ll-fg-lucid-red-core-black-ftwr-white-1.jpg",
+        sizes: ["41 1/3"],
+      },
+      {
         store: "Futbolmania",
         price: 168.0,
         shipping: 0.0,
@@ -209727,6 +209553,9 @@ const minedBootProductsChunk26: BootProduct[] = [
       },
     ],
   },
+];
+
+const minedBootProductsChunk27: BootProduct[] = [
   {
     id: "umbro-uk-umbro-velocita-elixir-pro-fg-black-alexandrite-toucan-white-fg",
     brand: "Umbro",
@@ -209795,9 +209624,6 @@ const minedBootProductsChunk26: BootProduct[] = [
       },
     ],
   },
-];
-
-const minedBootProductsChunk27: BootProduct[] = [
   {
     id: "umbro-uk-umbro-velocita-elixir-pro-sg-black-alexandrite-toucan-white-sg",
     brand: "Umbro",

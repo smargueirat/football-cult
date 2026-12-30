@@ -12,6 +12,7 @@ sumar lo decorativo si hace falta después").
 Uso: python3 scripts/gear-mining/refresh_gear.py
 """
 import json, re, os, subprocess, sys, time, unicodedata, urllib.parse
+from collections import Counter
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "catalog-mining"))
 import futbolfactory_feed as ff
 
@@ -164,7 +165,7 @@ def split_ts(ts_path, sentinel):
     return prefix
 
 
-def build_entries(mined, used_ids, known=None):
+def build_entries(mined, used_ids, known=None, old=None):
     # mine_gear.py ya funde las tiendas espejo (Foot-Store/Sport is Good
     # ES+FR) por (marca, modelo) antes de escribir el JSON -- acá cada
     # `d` es un producto con 1+ ofertas reales, no una fila por tienda.
@@ -182,13 +183,22 @@ def build_entries(mined, used_ids, known=None):
     bare = lambda m: re.sub(r" \([^()]+\)$", "", m)
     mined = sorted(mined, key=lambda d: (slugify(f"{d['brand']}-{bare(d['model'])}"), d['offers'][0]['url']))
     known = {} if known is None else known
-    for d in mined:
+    # Primero lo publicado: cada id se queda con la ficha que hoy tiene más de sus ofertas de ayer. Si
+    # una ficha mezclada se parte (mine_gear.clash), la URL es de la mitad grande (2026-12-30).
+    votes = Counter((n, sid) for n, d in enumerate(mined) for o in d["offers"] if (sid := (old or {}).get(o["url"])))
+    sticky = {}
+    for (n, sid), _ in sorted(votes.items(), key=lambda v: (-v[1], v[0])):
+        if n not in sticky and sid not in seen_ids:
+            sticky[n] = sid
+            seen_ids.add(sid)
+    count = Counter(k for d in mined for k in photo_keys(d))
+    for n, d in enumerate(mined):
         keys = photo_keys(d)
         # Si alguna de sus fotos ya tuvo id, se reusa: la URL no se mueve
         # aunque el proveedor haya reescrito el titulo entero. Ordenado
         # para que la eleccion no dependa del orden de un set.
-        sid = next((known[k] for k in sorted(keys)
-                    if k in known and known[k] not in seen_ids), None)
+        sid = sticky.get(n) or next((known[k] for k in sorted(keys)
+                                     if k in known and known[k] not in seen_ids), None)
         if sid is None:
             base = slugify(f"{d['brand']}-{bare(d['model'])}")
             sid = base
@@ -200,6 +210,8 @@ def build_entries(mined, used_ids, known=None):
         # Se registran TODAS sus fotos, no solo la que acerto: manana el
         # feed puede traer otra de las mismas y tiene que reconocerla.
         for k in keys:
+            if count[k] == 1:  # foto de esta ficha sola (los conos comparten una entre colores)
+                known[k] = sid
             known.setdefault(k, sid)
         entry = {
             "id": sid,
@@ -235,11 +247,11 @@ def _merge_offers(a, b):
     return out
 
 
-def merge_same_product(entries):
+def merge_same_product(entries, live=()):
     """Fichas que son el MISMO artículo y quedaron separadas (2026-10-09): mismo
     modelo y color y al menos una foto en común (el nombre de la foto es el SKU
     del fabricante, la clave de gear_ids.json). Hasta hoy solo se distinguían
-    poniendo la tienda en el <title>. Se queda el id con más tiendas (a
+    poniendo la tienda en el <title>. Se queda el id ya publicado, luego el de más tiendas (a
     igualdad, el más corto) y el otro pasa a alias (308). Devuelve
     (entries, {id_fundido: id_que_queda})."""
     key = lambda e: (e["brand"].lower(), e["model"].lower(), e["colour"].lower(), e.get("type"))
@@ -264,7 +276,7 @@ def merge_same_product(entries):
         if len(g) == 1:
             out.append(g[0])
             continue
-        g.sort(key=lambda e: (-len({o["store"] for o in e["offers"]}), len(e["id"]), e["id"]))
+        g.sort(key=lambda e: (e["id"] not in live, -len({o["store"] for o in e["offers"]}), len(e["id"]), e["id"]))
         keep = dict(g[0], offers=[])
         by_store = {}
         for e in g:
@@ -350,11 +362,13 @@ def refresh_one(target, mined, registry, bad=None):
     old_prices = old_prices_by_id(old_auto_section)
     old_ids = set(old_prices.keys())
 
-    entries = build_entries(mined, set(), registry)
+    old_by_url = {u: m[1] for m in re.finditer(r'\n    id: "([^"]+)"(.*?)(?=\n    id: "|\Z)', old_auto_section, re.S)
+                  for u in re.findall(r'\n        url: "([^"]+)"', m[2])}
+    entries = build_entries(mined, set(), registry, old_by_url)
     if bad:
         kept = keep_old_offers(entries, parse_entries(old_auto_section), bad)
         print(f"{target['name']}: {kept} ofertas de ayer conservadas ({', '.join(sorted(bad))})")
-    entries, merged = merge_same_product(entries)
+    entries, merged = merge_same_product(entries, old_ids)
     write_ts(target["ts_path"], prefix, entries, target["export_name"], target["type_name"], target["chunk_var"])
 
     new_ids = {e["id"] for e in entries}

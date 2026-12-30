@@ -106,7 +106,9 @@ def fetch_vtex(dom, queries, ours=()):
                 d = parse(p)
                 if dom in NO_ORDER:
                     ref = (p.get("productReference") or "").split("-")
-                    d["mpn"] = next((c for c in (norm("".join(ref[:2])), norm(ref[0])) if c in ours), "")
+                    # Nike sin color en la referencia ("IB4482"): el color va en la URL ("...-ib4482-100-...")
+                    full = re.search(re.escape(ref[0]) + r"-\d{3}\b", d["url"], re.I) if ref[0] else None
+                    d["mpn"] = next((c for c in (norm(full[0] if full else ""), norm("".join(ref[:2])), norm(ref[0])) if c in ours), "")
                 if d["mpn"]:
                     items[d["mpn"]] = d
             if len(data) < 50:

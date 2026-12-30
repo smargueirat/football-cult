@@ -40,6 +40,8 @@ if ! python3 scripts/gear-mining/check_gear_ids.py; then
 fi
 # Futbolmania y Unisport en botas y guantes (2026-12-16): después de reconstruirlos.
 python3 -u scripts/catalog-mining/attach_nocommission.py --gear --apply
+# Fichas que juntan dos productos distintos (2026-12-30): solo avisa, con la lista.
+python3 -u scripts/gear-mining/check_mixed.py || echo "check_mixed FALLÓ: revisar mine_gear.clash"
 
 FILES=(src/data/products.ts src/data/boots.ts src/data/bootTierData.json src/data/bootDominantColors.json scripts/boots-mining/boot_color_photos.json
        src/data/productAliases.ts src/data/bootAliases.json src/data/gloves.ts src/data/balls.ts src/data/apparel.ts src/data/training.ts

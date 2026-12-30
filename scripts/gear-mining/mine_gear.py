@@ -678,9 +678,39 @@ def drop_no_image(results, label):
         print(f'{label}: sin foto (descartadas) {before - len(results)}')
 
 
+# Foot-Store y Sport is Good: mismo proveedor, mismos nombres de foto y mismos códigos.
+MIRROR_STORES = {'FootStoreES', 'FootStoreFR', 'SportIsGoodES', 'SportIsGoodFR'}
+
+
+def _code_set(d):
+    m = re.search(r'assets\.adidas\.com.*_([A-Z]{2}\d{4})_', urllib.parse.unquote(d.get('imageUrl') or ''))
+    if m:  # adidas CL/MX/CO mandan un código interno; el de fabricante va en la foto
+        return {m[1]}
+    return {re.sub(r'[^A-Z0-9]', '', m.upper()) for m in d.get('mpns', ())} - {''}
+
+
+def clash(a, b):
+    """True si dos ofertas con el mismo nombre son productos distintos: ningún código en común Y
+    otra foto. "Guantes Predator - Azul" juntaba el IX3878 (60 EUR) con el KA7786 (12 EUR), 2026-12-30.
+    Con la misma foto el código cambia por talla (Vizari, Rinat, Precision), no por producto. Entre
+    tiendas ajenas solo vale en CODE_BRANDS: en las demás cada tienda escribe el código a su manera."""
+    ca, cb = _code_set(a), _code_set(b)
+    pa, pb = _img_key(a.get('imageUrl')), _img_key(b.get('imageUrl'))
+    if not ca or not cb or not pa or not pb or pa == pb:
+        return False
+    if not ({a['store'], b['store']} <= MIRROR_STORES or a['brand'].strip().lower() in CODE_BRANDS):
+        return False
+    # "UF3F51W" dentro de "UF3FV9UF3F51W", "DN3608" (sin color) en "DN3608850", el código dentro de la foto
+    # y el cero de más de Futbol Emotion ("10113810-01" es "101138101")
+    flat = lambda p: re.sub(r'[^A-Z0-9]', '', (p or '').upper())
+    return not (any(x in y or y in x or x.replace('0', '') == y.replace('0', '') for x in ca for y in cb)
+                or any(x in flat(pb) for x in ca) or any(y in flat(pa) for y in cb))
+
+
 def merge_by_model(results):
     order = []
     groups = {}
+    split = set()  # nombres que resultaron ser varios productos
     for d in results:
         # `type` entra en la key para ropa (shorts/chaqueta/pantalón/
         # medias no deberían fundirse entre sí aunque compartan texto de
@@ -695,13 +725,27 @@ def merge_by_model(results):
         if d['store'] in CODE_STORES:  # títulos sin detalle ("Nike Academy 25"): solo por EAN o código
             key = key + (d['url'],)
         n = 0
-        while key in groups and any(x['store'] == d['store'] for x in groups[key]):
+        while key in groups and any(x['store'] == d['store'] or clash(x, d) for x in groups[key]):
+            split |= {key[:3]} if any(clash(x, d) for x in groups[key]) else set()
             n += 1
             key = key[:3] + (n,)
         if key not in groups:
             groups[key] = []
             order.append(key)
         groups[key].append(d)
+    # Nombre repartido en varios productos: la oferta que no dice de cuál es (sin código, o "DN3608"
+    # sin el color) no se adivina, va aparte y la junta después su EAN.
+    print(f'nombres con varios productos, separados por código: {len(split)}')
+    for key in [k for k in order if k[:3] in split and len(groups[k]) > 1]:
+        def known(d):
+            return any(x is not d and (_code_set(x) & _code_set(d) or (_img_key(d.get('imageUrl')) or 0) == _img_key(x.get('imageUrl')))
+                       for x in groups[key])
+        for i, d in enumerate([d for d in groups[key] if not known(d)]):
+            if len(groups[key]) > 1:
+                groups[key] = [x for x in groups[key] if x is not d]
+                solo = key + ('sin código', i)
+                groups[solo] = [d]
+                order.append(solo)
     merged = []
     for key in order:
         rows = groups[key]
@@ -889,11 +933,17 @@ def merge_by_ean(products):
     de las marcas chicas a veces es del modelo y no del color. Nunca junta
     dos ofertas de la misma tienda; el producto que queda es el primero
     (el que ya tenía su id) y los demás suman sus ofertas."""
-    out, by_ean = [], {}
+    def other(a, b):  # tiendas que repiten el EAN de otro producto: mochila Nike IO0912 y IO0915
+        return a['brand'].lower() in CODE_BRANDS and all(
+            clash(dict(x, brand=a['brand'], mpns=a.get('mpns', ())), dict(y, brand=b['brand'], mpns=b.get('mpns', ())))
+            for x in a['offers'] for y in b['offers'])
+    out, by_ean, refused = [], {}, []
     for p in products:
         stores = {o['store'] for o in p['offers']}
-        tgt = next((by_ean[e] for e in p.get('eans', ()) if e in by_ean
-                    and not stores & {o['store'] for o in out[by_ean[e]]['offers']}), None)
+        hits = [by_ean[e] for e in p.get('eans', ()) if e in by_ean and not stores & {o['store'] for o in out[by_ean[e]]['offers']}]
+        tgt = next((i for i in hits if not other(p, out[i])), None)
+        if hits and tgt is None:
+            refused.append((p['model'], p['mpns'][:2], out[hits[0]]['mpns'][:2]))
         if tgt is None:
             by_idx = len(out)
             out.append(dict(p))
@@ -904,6 +954,7 @@ def merge_by_ean(products):
                             mpns=sorted(set(out[tgt].get('mpns', ())) | set(p.get('mpns', ()))))
         for e in p.get('eans', ()):
             by_ean.setdefault(e, tgt)
+    print('mismo EAN pero otro código y otra foto, no se funden:', len(refused), refused[:12])
     return out
 
 def _sku_code(p):
@@ -1322,7 +1373,7 @@ def mine_adidas_latam(store, fname, currency, gloves, balls, apparel):
             'price': price, 'shipping': 0, 'currency': currency,
             'url': rep.get('aw_deep_link'), 'imageUrl': rep.get('aw_image_url'),
             'sizes': list(sort(sz)),
-            'eans': _eans(rows, 'product_GTIN'), 'mpns': _eans(rows, 'mpn'),
+            'eans': _eans(rows, 'product_GTIN'), 'mpns': sorted(_code_set({'imageUrl': rep.get('aw_image_url'), 'mpns': _eans(rows, 'mpn')})),
         }
         if price_max > price:
             entry['priceMax'] = price_max
@@ -1733,6 +1784,8 @@ def attach_by_ean(products):
 CODE_BRANDS = {'adidas', 'nike', 'puma', 'jordan', 'new balance', 'mizuno', 'under armour', 'joma', 'macron', 'reusch', 'uhlsport',
                'luanvi', 'hummel', 'munich', 'kappa'}
 CODE_STORES = ('FutbolEmotion', 'AdidasES', 'Futbol Factory')
+# Estas sí se funden por nombre; las que clash() separó buscan aquí la ficha de su código.
+CODE_JOIN = CODE_STORES + ('AdidasMX', 'AdidasCO', 'AdidasCL', 'ForumSport')
 
 
 def merge_by_code(products):
@@ -1741,7 +1794,7 @@ def merge_by_code(products):
     def code(p):  # "108900-01" y "10890001" son el mismo
         cs = {re.sub(r'[^A-Z0-9]', '', m.upper()) for m in p.get('mpns', ())}
         return (p['brand'].lower(), p.get('type'), *cs) if len(cs) == 1 and p['brand'].lower() in CODE_BRANDS else None
-    for store in CODE_STORES:
+    for store in CODE_JOIN:
         sells = lambda p: any(o['store'] == store for o in p['offers'])
         by = {}
         for p in products:
@@ -1750,7 +1803,7 @@ def merge_by_code(products):
         out, n = [], 0
         for p in products:
             hit = by.get(code(p), ()) if [o['store'] for o in p['offers']] == [store] else ()
-            if len(hit) == 1 and not sells(hit[0]) and not odd_price(p['offers'][0]['price'], hit[0]):
+            if len(hit) == 1 and not sells(hit[0]) and not (p['offers'][0]['currency'] == 'EUR' and odd_price(p['offers'][0]['price'], hit[0])):
                 hit[0]['offers'] = hit[0]['offers'] + p['offers']
                 hit[0]['eans'] = sorted(set(hit[0]['eans']) | set(p['eans']))
                 n += 1

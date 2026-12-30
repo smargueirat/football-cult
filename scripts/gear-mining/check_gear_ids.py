@@ -73,6 +73,28 @@ ids = [e["id"] for e in build_entries(juntos, set(), registry)]
 if len(set(ids)) != 2:
     failures.append(f"dos fichas de la misma corrida comparten URL: {ids}")
 
+# --- una ficha que mezclaba dos productos se parte (2026-12-30): la URL es de la mitad con mas
+# tiendas, la otra recibe una propia y la conserva manana, venga en el orden que venga ---------
+P1, P2 = "x%2Fadidas_ix3878_1.jpg", "x%2Fadidas_ka7786_1.jpg"
+reg, ayer = {}, {"https://a": "predator-azul", "https://b": "predator-azul"}
+chica, grande = product("Guantes - Azul", "Azul", P2), product("Guantes - Azul", "Azul", P1)
+grande["offers"] *= 2
+for d, u in ((chica, "https://a"), (grande, "https://b")):  # la chica ordena primero
+    d["offers"] = [dict(o, url=u) for o in d["offers"]]
+dias = []
+for ds in ([chica, grande], [grande, chica], [chica, grande]):
+    es = build_entries(copy.deepcopy(ds), set(), reg, ayer)
+    dias.append({len(e["offers"]): e["id"] for e in es})
+    ayer = {o["url"]: e["id"] for e in es for o in e["offers"]}
+check("la mitad grande conserva la URL", dias[0][2], "predator-azul")
+check("la mitad chica no la comparte", dias[0][1] != dias[0][2], True)
+check("al dia siguiente nada se mueve", dias[1:], dias[:1] * 2)
+# --- un producto nuevo no le quita la URL a la ficha que ya la tenia, aunque ordene antes ---
+reg = {}
+nuevo, viejo = product("Guantes", "Azul", "x%2Ffoto_nueva_1.jpg"), product("Guantes", "Azul", "x%2Ffoto_vieja_1.jpg")
+nuevo["offers"][0]["url"], viejo["offers"][0]["url"] = "https://a", "https://b"
+check("la URL es de quien la tenia", [e["id"] for e in build_entries([nuevo, viejo], set(), reg, {"https://b": "acerbis-guantes"})], ["acerbis-guantes-2", "acerbis-guantes"])
+
 # --- una foto sin nombre util no ancla nada, pero no revienta -------------
 sin_foto = [product("Bolsa para 18 pelotas Erima", "Negro", "cdn.x%2Fa%2F1.jpg")]
 check("una foto con nombre corto no se usa como ancla",

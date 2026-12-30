@@ -40,6 +40,7 @@ NikeAR/PumaAR (minadas a mano) no
 tienen feed ni tallas y no se pueden refrescar sin Chrome real.
 """
 import json, re, os, subprocess, sys, unicodedata
+from collections import Counter
 from urllib.parse import unquote
 
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
@@ -277,6 +278,13 @@ def _codes(d):
     return codes
 
 
+def _same_style(a, b):
+    """False si dos grupos traen códigos de fabricante que no tienen nada que ver: Futbol Emotion
+    repite en una Diadora de 90 EUR el EAN de otra de 236 (2026-12-30). "UF3F51W" sí es "UF3FV9UF3F51W"."""
+    sa, sb = ({re.sub(r"[^A-Z0-9]", "", (d.get("style") or "").upper()) for d in g} - {""} for g in (a, b))
+    return not sa or not sb or any(x in y or y in x for x in sa for y in sb)
+
+
 def merge_by_code(groups):
     """Segunda pasada (2026-09-30): funde grupos que venden EXACTAMENTE la
     misma bota, por dos llaves:
@@ -296,8 +304,10 @@ def merge_by_code(groups):
         stores = {d["store"] for d in g}
         # niño con adulto nunca (tallas distintas), aunque un código coincida
         age = g[0].get("ageGroup")
-        target = next((by_code[c] for c in codes if c in by_code
-                       and out[by_code[c]][0].get("ageGroup") == age
+        # Primero EAN y en orden fijo: el código es igual en bebé y niño, y recorrer el set tal cual
+        # elegía al azar en cada corrida (Hummel Top Star 216568-6429, 2026-12-30).
+        target = next((by_code[c] for c in sorted(codes, key=lambda c: (c.startswith("style:"), c)) if c in by_code
+                       and out[by_code[c]][0].get("ageGroup") == age and _same_style(g, out[by_code[c]])
                        and not stores & {d["store"] for d in out[by_code[c]]}), None)
         if target is None:
             target = len(out)
@@ -350,8 +360,15 @@ def build_entries(mined, used_ids, old_id_by_url=None):
     # ~1.000 fichas indexadas. Se reservan antes que los ids calculados, para
     # que uno calculado no le quite a otra ficha el suyo de ayer.
     sticky = {}
+    # Si una ficha se partió en dos, la URL es de la mitad con más ofertas de ayer.
+    votes = {}
     for k, g in enumerate(groups):
-        o = next((o for x in g if (o := old_id_by_url.get(x["url"])) and o not in seen_ids), None)
+        for x in g:
+            if o := old_id_by_url.get(x["url"]):
+                votes.setdefault(o, Counter())[k] += 1
+    owner = {o: max(v, key=lambda k: (v[k], -k)) for o, v in votes.items()}
+    for k, g in enumerate(groups):
+        o = next((o for x in g if (o := old_id_by_url.get(x["url"])) and o not in seen_ids and owner[o] == k), None)
         if o:
             sticky[k] = o
             seen_ids.add(o)

@@ -1295,6 +1295,24 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
     ],
   },
   {
+    id: "avento-equipo-de-entrenamiento-avento-noir",
+    brand: "Avento",
+    model: "Equipo de entrenamiento Avento - Noir",
+    colour: "Noir",
+    type: "material",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 26.1,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=44507730128&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fv%2Favento-42hh-blk-black-69e08e55ab265-1.webp&feedId=89032&k=f464951ea868605bf3eeb03f8c0951c8931fbdd5",
+        sizes: [],
+      },
+    ],
+  },
+  {
     id: "avento-equipo-de-entrenamiento-avento-noir-2",
     brand: "Avento",
     model: "Equipo de entrenamiento Avento - Noir",
@@ -1304,15 +1322,20 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       {
         store: "FootStoreES",
         price: 13.2,
-        priceMax: 26.1,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=44507730129&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fv%2Favento-75bc-zzr-black-silver-grey-69e091a05d471-1.webp&feedId=89032&k=8264124b00dc2ca823a6208e1b69704b4bbcca7c",
         sizes: ["115x76x76 cm"],
-        sizePrices: [
-          { size: "115x76x76 cm", price: 13.2, url: "https://www.awin1.com/pclick.php?p=44507730129&a=3013769&m=65912" },
-        ],
+      },
+      {
+        store: "SportIsGoodES",
+        price: 14.6,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47276671196&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fv%2Favento-75bc-zzr-black-silver-grey-69e091a05d471-1.webp&feedId=119546&k=8264124b00dc2ca823a6208e1b69704b4bbcca7c",
+        sizes: ["115x76x76 cm"],
       },
       {
         store: "FootStoreFR",
@@ -1341,15 +1364,6 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
           { size: "TU", price: 27.26, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F42hh-blk-materiel-d-entrainement-avento-black-tu" },
           { size: "115x76x76 cm", price: 14.45, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F75bc-zzr-materiel-d-entrainement-avento-black-silver-grey-115x76x76-cm" },
         ],
-      },
-      {
-        store: "SportIsGoodES",
-        price: 14.6,
-        shipping: 10.49,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47276671196&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fa%2Fv%2Favento-75bc-zzr-black-silver-grey-69e091a05d471-1.webp&feedId=119546&k=8264124b00dc2ca823a6208e1b69704b4bbcca7c",
-        sizes: ["115x76x76 cm"],
       },
     ],
   },
@@ -5704,6 +5718,9 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk2: TrainingProduct[] = [
   {
     id: "endurance-bandes-elastique-endurance-light-gris",
     brand: "Endurance",
@@ -5722,9 +5739,6 @@ const minedTrainingProductsChunk1: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk2: TrainingProduct[] = [
   {
     id: "endurance-bandes-elastique-endurance-medium-gris",
     brand: "Endurance",
@@ -11482,6 +11496,9 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk3: TrainingProduct[] = [
   {
     id: "hms-aro-magnetico-hms-hhm15-rosa",
     brand: "HMS",
@@ -11518,9 +11535,6 @@ const minedTrainingProductsChunk2: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk3: TrainingProduct[] = [
   {
     id: "hms-aro-magnetico-hms-hhm15-verde",
     brand: "HMS",
@@ -17576,6 +17590,9 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk4: TrainingProduct[] = [
   {
     id: "martes-mango-de-la-bomba-martes-bano-x2-negro",
     brand: "Martes",
@@ -17612,9 +17629,6 @@ const minedTrainingProductsChunk3: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk4: TrainingProduct[] = [
   {
     id: "martes-material-de-entrenamiento-cojin-de-equilibrio-martes-fitpad-vert",
     brand: "Martes",
@@ -21575,9 +21589,9 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     ],
   },
   {
-    id: "powershot-estadio-de-futbol-red-powershot-4mm-blanco",
+    id: "powershot-estadio-de-futbol-red-powershot-4mm-blanco-3",
     brand: "Powershot",
-    model: "Estadio de fútbol red Powershot 4mm - Blanco (FNB1111U)",
+    model: "Estadio de fútbol red Powershot 4mm - Blanco",
     colour: "Blanco",
     type: "redes",
     offers: [
@@ -21591,20 +21605,29 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
         sizes: [],
       },
       {
-        store: "SportIsGoodES",
-        price: 85.8,
-        shipping: 10.49,
+        store: "FootStoreFR",
+        price: 84.69,
+        shipping: 7.99,
         currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877152696&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ff%2Fn%2Ffnb1123u_0.webp&feedId=119546&k=ab4d30462ec62efa3683fe03a68f7fb041cb39c9",
-        sizes: [],
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffnb1111u-filet-de-foot-de-stades-powershot-4mm-blanc-noir-tu",
+        imageUrl: "https://cdn.blazimg.com/1800/product/f/n/fn1112u_0.webp",
+        sizes: ["TU"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 85.9,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffnb1111u-filet-de-foot-de-stades-powershot-4mm-blanc-noir-tu",
+        imageUrl: "https://cdn.blazimg.com/1800/product/f/n/fn1112u_0.webp",
+        sizes: ["TU"],
       },
     ],
   },
   {
     id: "powershot-estadio-de-futbol-red-powershot-4mm-blanco-2",
     brand: "Powershot",
-    model: "Estadio de fútbol red Powershot 4mm - Blanco (FNB1123U)",
+    model: "Estadio de fútbol red Powershot 4mm - Blanco",
     colour: "Blanco",
     type: "redes",
     offers: [
@@ -21615,6 +21638,15 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=38127514988&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ff%2Fn%2Ffnb1123u_0.webp&feedId=89032&k=ab4d30462ec62efa3683fe03a68f7fb041cb39c9",
+        sizes: [],
+      },
+      {
+        store: "SportIsGoodES",
+        price: 85.8,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46877152696&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ff%2Fn%2Ffnb1123u_0.webp&feedId=119546&k=ab4d30462ec62efa3683fe03a68f7fb041cb39c9",
         sizes: [],
       },
       {
@@ -21638,9 +21670,9 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
     ],
   },
   {
-    id: "powershot-estadio-de-futbol-red-powershot-4mm-blanco-3",
+    id: "powershot-estadio-de-futbol-red-powershot-4mm-blanco",
     brand: "Powershot",
-    model: "Estadio de fútbol red Powershot 4mm - Blanco (FNB1107U)",
+    model: "Estadio de fútbol red Powershot 4mm - Blanco",
     colour: "Blanco",
     type: "redes",
     offers: [
@@ -21652,24 +21684,6 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=40012877271&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2FF%2FN%2FFNB1107U.webp&feedId=89032&k=dfb2b932507b3849e079bb0c279caa36810c0df0",
         sizes: [],
-      },
-      {
-        store: "FootStoreFR",
-        price: 84.69,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffnb1111u-filet-de-foot-de-stades-powershot-4mm-blanc-noir-tu",
-        imageUrl: "https://cdn.blazimg.com/1800/product/f/n/fn1112u_0.webp",
-        sizes: ["TU"],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 85.9,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2Ffnb1111u-filet-de-foot-de-stades-powershot-4mm-blanc-noir-tu",
-        imageUrl: "https://cdn.blazimg.com/1800/product/f/n/fn1112u_0.webp",
-        sizes: ["TU"],
       },
     ],
   },
@@ -22965,6 +22979,9 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk5: TrainingProduct[] = [
   {
     id: "powershot-muro-de-tiro-autobalastrado-powershot-rojo",
     brand: "Powershot",
@@ -23001,9 +23018,6 @@ const minedTrainingProductsChunk4: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk5: TrainingProduct[] = [
   {
     id: "powershot-muro-de-tiro-powershot-7-32-x-2-44-m-azul",
     brand: "Powershot",
@@ -23398,6 +23412,15 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ft%2Fa%2Fta936_0.webp&feedId=89032&k=3230fd539aecbccfb7fbe9c25c22d3a152959eb2",
         sizes: ["2XL"],
       },
+      {
+        store: "SportIsGoodES",
+        price: 8.54,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46877768861&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ft%2Fa%2Fta936_0.webp&feedId=119546&k=3230fd539aecbccfb7fbe9c25c22d3a152959eb2",
+        sizes: ["2XL"],
+      },
     ],
   },
   {
@@ -23415,15 +23438,6 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
         url: "https://www.awin1.com/pclick.php?p=42529229036&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ft%2Fa%2Fta920_0.webp&feedId=89032&k=e05b069796dbf52d26019e2192ae64263fb94e22",
         sizes: [],
-      },
-      {
-        store: "SportIsGoodES",
-        price: 8.54,
-        shipping: 10.49,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46877768861&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Ft%2Fa%2Fta936_0.webp&feedId=119546&k=3230fd539aecbccfb7fbe9c25c22d3a152959eb2",
-        sizes: ["2XL"],
       },
       {
         store: "FootStoreFR",
@@ -24330,7 +24344,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
   {
     id: "powershot-filet-football-powershot-blanc",
     brand: "Powershot",
-    model: "Red de fútbol Powershot - Blanco",
+    model: "Red de fútbol Powershot - Blanco (FGM04N)",
     colour: "Blanco",
     type: "redes",
     offers: [
@@ -24380,9 +24394,27 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
     ],
   },
   {
+    id: "powershot-red-de-futbol-powershot-blanco",
+    brand: "Powershot",
+    model: "Red de fútbol PowerShot - Blanco (FN711U)",
+    colour: "Blanco",
+    type: "redes",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 37.63,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=37923930549&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fl%2Fy%2Flynx-sport_fn711u_1.webp&feedId=89032&k=409af09f081b6ad85b14acb9c42b1d99cdb32fbc",
+        sizes: ["3 x 2 3 mm"],
+      },
+    ],
+  },
+  {
     id: "powershot-red-de-futbol-powershot-blanco-2",
     brand: "Powershot",
-    model: "Red de fútbol Powershot - Blanco",
+    model: "Red de fútbol Powershot - Blanco (FN1109U)",
     colour: "Blanco",
     type: "redes",
     offers: [
@@ -24400,23 +24432,27 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
   {
     id: "powershot-red-de-futbol-powershot-blanco-3",
     brand: "Powershot",
-    model: "Red de fútbol PowerShot - Blanco",
+    model: "Red de fútbol PowerShot - Blanco (FGM66N)",
     colour: "Blanco",
     type: "redes",
     offers: [
       {
         store: "FootStoreES",
         price: 35.0,
-        priceMax: 37.63,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=42529294954&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fl%2Fy%2Flynx-sport_fgm66n_0.webp&feedId=89032&k=3676394486578abcd4450585e448f95f19dfa2bf",
-        sizes: ["2.4x1.2 m", "3 x 2 3 mm"],
-        sizePrices: [
-          { size: "2.4x1.2 m", price: 35.0, url: "https://www.awin1.com/pclick.php?p=42529294954&a=3013769&m=65912" },
-          { size: "3 x 2 3 mm", price: 37.63, url: "https://www.awin1.com/pclick.php?p=37923930549&a=3013769&m=65912" },
-        ],
+        sizes: ["2.4x1.2 m"],
+      },
+      {
+        store: "SportIsGoodES",
+        price: 35.0,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=47189137188&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fl%2Fy%2Flynx-sport_fgm66n_0.webp&feedId=119546&k=3676394486578abcd4450585e448f95f19dfa2bf",
+        sizes: ["2.4x1.2 m"],
       },
       {
         store: "FootStoreFR",
@@ -24432,15 +24468,6 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
           { size: "3 x 2 3 mm", price: 37.48, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn711u-filet-football-powershot-blanc-3-x-2-3-mm" },
           { size: "5 x 2 m - 4 mm", price: 53.21, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Ffn719u-filet-football-powershot-blanc-5-x-2-m-4-mm" },
         ],
-      },
-      {
-        store: "SportIsGoodES",
-        price: 35.0,
-        shipping: 10.49,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=47189137188&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fl%2Fy%2Flynx-sport_fgm66n_0.webp&feedId=119546&k=3676394486578abcd4450585e448f95f19dfa2bf",
-        sizes: ["2.4x1.2 m"],
       },
       {
         store: "SportIsGoodFR",
@@ -24462,7 +24489,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
   {
     id: "powershot-red-de-futbol-powershot-blanco-4",
     brand: "Powershot",
-    model: "Red de fútbol Powershot - Blanco",
+    model: "Red de fútbol Powershot - Blanco (FN702RWU)",
     colour: "Blanco",
     type: "redes",
     offers: [
@@ -24480,7 +24507,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
   {
     id: "powershot-red-de-futbol-powershot-blanco-5",
     brand: "Powershot",
-    model: "Red de fútbol Powershot - Blanco",
+    model: "Red de fútbol Powershot - Blanco (FN706U)",
     colour: "Blanco",
     type: "redes",
     offers: [
@@ -24498,7 +24525,7 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
   {
     id: "powershot-red-de-futbol-powershot-blanco-6",
     brand: "Powershot",
-    model: "Red de fútbol PowerShot - Blanco",
+    model: "Red de fútbol PowerShot - Blanco (FN719U)",
     colour: "Blanco",
     type: "redes",
     offers: [
@@ -29041,6 +29068,9 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk6: TrainingProduct[] = [
   {
     id: "precision-seto-plano-precision-x6-rojo",
     brand: "Precision",
@@ -29104,9 +29134,6 @@ const minedTrainingProductsChunk5: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk6: TrainingProduct[] = [
   {
     id: "precision-sifflet-avec-cordon-en-plastique-precision-noir",
     brand: "Precision",
@@ -31099,15 +31126,6 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
         sizes: [],
       },
       {
-        store: "SportIsGoodES",
-        price: 19.0,
-        shipping: 10.49,
-        currency: "EUR",
-        url: "https://www.awin1.com/pclick.php?p=46878188237&a=3013769&m=65906",
-        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2F2%2Fp2i800120_h_front.webp&feedId=119546&k=ec78a66723bffead874bdf48e2c4ecf06f03737d",
-        sizes: [],
-      },
-      {
         store: "FootStoreFR",
         price: 12.16,
         priceMax: 19.0,
@@ -31151,6 +31169,15 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=37923903651&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2F2%2Fp2i800120_h_front.webp&feedId=89032&k=ec78a66723bffead874bdf48e2c4ecf06f03737d",
+        sizes: [],
+      },
+      {
+        store: "SportIsGoodES",
+        price: 19.0,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=46878188237&a=3013769&m=65906",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fp%2F2%2Fp2i800120_h_front.webp&feedId=119546&k=ec78a66723bffead874bdf48e2c4ecf06f03737d",
         sizes: [],
       },
     ],
@@ -34300,6 +34327,9 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk7: TrainingProduct[] = [
   {
     id: "softee-aro-ritmico-softee-85cm-rojo",
     brand: "Softee",
@@ -34372,9 +34402,6 @@ const minedTrainingProductsChunk6: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk7: TrainingProduct[] = [
   {
     id: "softee-aro-softee-cerceaus-multicolor",
     brand: "Softee",
@@ -40580,6 +40607,9 @@ const minedTrainingProductsChunk7: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk8: TrainingProduct[] = [
   {
     id: "softee-lote-de-5-petos-numerados-del-1-al-5-softee-amarillo",
     brand: "Softee",
@@ -40619,45 +40649,18 @@ const minedTrainingProductsChunk7: TrainingProduct[] = [
   {
     id: "softee-lote-de-5-petos-numerados-del-1-al-5-softee-verde",
     brand: "Softee",
-    model: "Lote de 5 petos numerados del 1 al 5 Softee - Verde",
+    model: "Lote de 5 petos numerados del 1 al 5 Softee - Verde (79008.004.2)",
     colour: "Verde",
     type: "petos",
     offers: [
       {
         store: "FootStoreES",
         price: 15.11,
-        priceMax: 28.24,
         shipping: 10.49,
         currency: "EUR",
         url: "https://www.awin1.com/pclick.php?p=41098844424&a=3013769&m=65912",
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F7%2F9%2F79008.004.2.webp&feedId=89032&k=32328545f1e06a8f1188b7d773e689fa1f0372e8",
         sizes: [],
-      },
-      {
-        store: "FootStoreFR",
-        price: 15.35,
-        priceMax: 27.75,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F79008-004-2-lot-de-5-chasubles-numerotees-de-1-a-5-softee-verde-tu",
-        imageUrl: "https://cdn.blazimg.com/1800/product/7/9/79008.004.2.webp",
-        sizes: ["TU"],
-        sizePrices: [
-          { size: "TU", price: 15.35, url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F79008-004-2-lot-de-5-chasubles-numerotees-de-1-a-5-softee-verde-tu" },
-        ],
-      },
-      {
-        store: "SportIsGoodFR",
-        price: 15.35,
-        priceMax: 27.75,
-        shipping: 7.99,
-        currency: "EUR",
-        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F79008-004-2-lot-de-5-chasubles-numerotees-de-1-a-5-softee-verde-tu",
-        imageUrl: "https://cdn.blazimg.com/1800/product/7/9/79008.004.2.webp",
-        sizes: ["TU"],
-        sizePrices: [
-          { size: "TU", price: 15.35, url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F79008-004-2-lot-de-5-chasubles-numerotees-de-1-a-5-softee-verde-tu" },
-        ],
       },
       {
         store: "SportIsGoodES",
@@ -40668,11 +40671,98 @@ const minedTrainingProductsChunk7: TrainingProduct[] = [
         imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2F7%2F9%2F79008.004.2.webp&feedId=119546&k=32328545f1e06a8f1188b7d773e689fa1f0372e8",
         sizes: [],
       },
+      {
+        store: "FootStoreFR",
+        price: 15.35,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F79008-004-2-lot-de-5-chasubles-numerotees-de-1-a-5-softee-verde-tu",
+        imageUrl: "https://cdn.blazimg.com/1800/product/7/9/79008.004.2.webp",
+        sizes: ["TU"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 15.35,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F79008-004-2-lot-de-5-chasubles-numerotees-de-1-a-5-softee-verde-tu",
+        imageUrl: "https://cdn.blazimg.com/1800/product/7/9/79008.004.2.webp",
+        sizes: ["TU"],
+      },
     ],
   },
-];
-
-const minedTrainingProductsChunk8: TrainingProduct[] = [
+  {
+    id: "softee-lote-de-5-petos-numerados-del-1-al-5-softee-verde-2",
+    brand: "Softee",
+    model: "Lote de 5 petos numerados del 1 al 5 Softee - Verde (79008.004.7)",
+    colour: "Verde",
+    type: "petos",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 28.24,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=42529286144&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fo%2Fsoftee_79008.003.1.webp&feedId=89032&k=bda13b36e76aa6c8c31178a0efed1a0058ed3a03",
+        sizes: [],
+      },
+      {
+        store: "FootStoreFR",
+        price: 27.75,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F79008-004-7-lot-de-5-chasubles-numerotes-du-1-a-5-softee-vert-tu",
+        imageUrl: "https://cdn.blazimg.com/1800/product/s/o/softee_79008.003.1.webp",
+        sizes: ["TU"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 27.75,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F79008-004-7-lot-de-5-chasubles-numerotes-du-1-a-5-softee-vert-tu",
+        imageUrl: "https://cdn.blazimg.com/1800/product/s/o/softee_79008.003.1.webp",
+        sizes: ["TU"],
+      },
+    ],
+  },
+  {
+    id: "softee-lote-de-5-petos-numerados-del-1-al-5-softee-verde-3",
+    brand: "Softee",
+    model: "Lote de 5 petos numerados del 1 al 5 Softee - Verde (79008.004.1)",
+    colour: "Verde",
+    type: "petos",
+    offers: [
+      {
+        store: "FootStoreES",
+        price: 28.24,
+        shipping: 10.49,
+        currency: "EUR",
+        url: "https://www.awin1.com/pclick.php?p=42529286146&a=3013769&m=65912",
+        imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fs%2Fo%2Fsoftee_79008.003.1.webp&feedId=89032&k=bda13b36e76aa6c8c31178a0efed1a0058ed3a03",
+        sizes: [],
+      },
+      {
+        store: "FootStoreFR",
+        price: 27.75,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F79008-004-1-lot-de-5-chasubles-numerotes-du-1-au-5-softee-vert-tu",
+        imageUrl: "https://cdn.blazimg.com/1800/product/s/o/softee_79008.003.1.webp",
+        sizes: ["TU"],
+      },
+      {
+        store: "SportIsGoodFR",
+        price: 27.75,
+        shipping: 7.99,
+        currency: "EUR",
+        url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F79008-004-1-lot-de-5-chasubles-numerotes-du-1-au-5-softee-vert-tu",
+        imageUrl: "https://cdn.blazimg.com/1800/product/s/o/softee_79008.003.1.webp",
+        sizes: ["TU"],
+      },
+    ],
+  },
   {
     id: "softee-lot-de-5-chasubles-numerotes-du-11-a-15-softee-bleu",
     brand: "Softee",
@@ -46673,6 +46763,9 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk9: TrainingProduct[] = [
   {
     id: "sporti-cono-de-banda-sporti-naranja",
     brand: "Sporti",
@@ -46817,9 +46910,6 @@ const minedTrainingProductsChunk8: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk9: TrainingProduct[] = [
   {
     id: "sporti-cuaderno-a4-con-espiral-para-el-entrenador-de-futbol-sporti-negro",
     brand: "Sporti",
@@ -52706,6 +52796,9 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk10: TrainingProduct[] = [
   {
     id: "sveltus-fitness-tubo-sveltus-medium-rojo",
     brand: "Sveltus",
@@ -52832,9 +52925,6 @@ const minedTrainingProductsChunk9: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk10: TrainingProduct[] = [
   {
     id: "sveltus-haie-de-velocite-sveltus-orange",
     brand: "Sveltus",
@@ -58862,6 +58952,9 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
     ],
   },
+];
+
+const minedTrainingProductsChunk11: TrainingProduct[] = [
   {
     id: "tremblay-ct-grasa-de-foca-zapatos-tremblay-blanco",
     brand: "Tremblay CT",
@@ -59024,9 +59117,6 @@ const minedTrainingProductsChunk10: TrainingProduct[] = [
       },
     ],
   },
-];
-
-const minedTrainingProductsChunk11: TrainingProduct[] = [
   {
     id: "tremblay-ct-juego-de-4-cuerdas-elasticas-rojo",
     brand: "Tremblay CT",
