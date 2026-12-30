@@ -23040,8 +23040,6 @@ const productsData = [
       { store: "SportIsGoodES", price: 74.08, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=47054961538&a=3013769&m=65906", title: "Camiseta Tercera Clermont Foot 63 2025/26", inStock: true, sizes: ["L"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fk%2Fa%2Fkappa-322e81w-a02-blue-iris-yellow-gold-rich-6ad629b35f814-1.webp&feedId=119546&k=7d11440a7fd5afa777b6aa21aa75d33c5d172780" },
       { store: "FootStoreFR", price: 71.95, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F322e81w-a02-maillot-third-clermont-foot-63-2025-26-blue-iris-yellow-gold-rich", title: "Maillot Third Clermont Foot 63 2025/26", inStock: true, sizes: ["L"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322e81w-a02-blue-iris-yellow-gold-rich-6ad629b35f814-1.webp" },
       { store: "SportIsGoodFR", price: 71.95, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F322e81w-a02-maillot-third-clermont-foot-63-2025-26-blue-iris-yellow-gold-rich", title: "Maillot Third Clermont Foot 63 2025/26", inStock: true, sizes: ["L"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322e81w-a02-blue-iris-yellow-gold-rich-6ad629b35f814-1.webp" },
-      { store: "FootStoreFR", price: 79.59, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F322e81w-s02-maillot-third-clermont-foot-63-2026-blue-iris-yellow-gold-rich-sponsor", title: "Maillot Third Clermont Foot 63 2026", inStock: true, sizes: ["S", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322e81w-s02-blue-iris-yellow-gold-rich-sponsor-1.webp" },
-      { store: "SportIsGoodFR", price: 80.8, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F322e81w-s02-maillot-third-clermont-foot-63-2026-blue-iris-yellow-gold-rich-sponsor", title: "Maillot Third Clermont Foot 63 2026", inStock: true, sizes: ["S", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322e81w-s02-blue-iris-yellow-gold-rich-sponsor-1.webp" },
     ],
   },
 {
@@ -94832,6 +94830,8 @@ const productsData = [
       { store: "FootStoreES", price: 78.5, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=46905516326&a=3013769&m=65912", title: "Camiseta Tercera Clermont Foot 63 2026/27", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fk%2Fa%2Fkappa-322b3uw-a07-grey-magnet-white-pristine-r-6aff00b49134e-1.webp&feedId=89032&k=da3df75dd8a8a748962bf7a6087fc2456cfdec9b" },
       { store: "FootStoreFR", price: 78.28, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F322b3uw-a07-maillot-third-clermont-foot-63-2026-27-grey-magnet-white-pristine-r", title: "Maillot Third Clermont Foot 63 2026/27", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322b3uw-a07-grey-magnet-white-pristine-r-6aff00b49134e-1.webp" },
       { store: "SportIsGoodFR", price: 78.28, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F322b3uw-a07-maillot-third-clermont-foot-63-2026-27-grey-magnet-white-pristine-r", title: "Maillot Third Clermont Foot 63 2026/27", inStock: true, sizes: ["S", "M", "L", "XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322b3uw-a07-grey-magnet-white-pristine-r-6aff00b49134e-1.webp" },
+      { store: "FootStoreFR", price: 79.59, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F322e81w-s02-maillot-third-clermont-foot-63-2026-blue-iris-yellow-gold-rich-sponsor", title: "Maillot Third Clermont Foot 63 2026", inStock: true, sizes: ["S", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322e81w-s02-blue-iris-yellow-gold-rich-sponsor-1.webp" },
+      { store: "SportIsGoodFR", price: 80.8, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F322e81w-s02-maillot-third-clermont-foot-63-2026-blue-iris-yellow-gold-rich-sponsor", title: "Maillot Third Clermont Foot 63 2026", inStock: true, sizes: ["S", "L", "XL", "XXL", "3XL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-322e81w-s02-blue-iris-yellow-gold-rich-sponsor-1.webp" },
     ],
   },
 {
@@ -97365,7 +97365,7 @@ const productsData = [
       { store: "eBay FR", price: 48.84, shipping: 14.0, currency: "EUR", url: "https://www.ebay.fr/itm/168914467733?_skw=Hellas+Verona+maillot+domicile&hash=item2754163b95%3Ag%3A45AAAOSwWyphzB8U&mkevt=1&mkcid=1&mkrid=709-53476-19255-0&campid=5339184386&customid=&toolid=10049", title: "Maillot de foot domicile Hellas Verona 2019/2020 Macron taille L haut adulte ...", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/45AAAOSwWyphzB8U/s-l1600.jpg" },
     ],
   },
-  {
+{
     id: "curacao-retro-202426-home",
     teamKey: "curacao",
     season: "2024/26",
@@ -97377,7 +97377,7 @@ const productsData = [
       { store: "eBay DE", price: 90.39, shipping: 14.28, currency: "EUR", url: "https://www.ebay.de/itm/880079554823?_skw=Cura%C3%A7ao+Heimtrikot&hash=itemcce8d44907%3Ag%3AmoIAAeSwWcNq2JoL&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Kelme Curacao Heim Fußballtrikot 2024-2026 NEU Herren L BNWOT Trikot Korsau", inStock: true, sizes: ["L"], imageUrl: "https://i.ebayimg.com/images/g/moIAAeSwWcNq2JoL/s-l1600.jpg" },
     ],
   },
-  {
+{
     id: "aekathens-retro-200910-home",
     teamKey: "aekathens",
     season: "2009/10",
@@ -97389,7 +97389,7 @@ const productsData = [
       { store: "eBay DE", price: 74.42, shipping: 15.81, currency: "EUR", url: "https://www.ebay.de/itm/327460119239?_skw=AEK+Athens+Heimtrikot&hash=item4c3e24e2c7%3Ag%3AqPMAAOSw1BBnYWaS&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "AEK ATHENS BNWT home shirt jersey PUMA 2009-2010 Size Small Adult 100% Authentic", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/qPMAAOSw1BBnYWaS/s-l1600.jpg" },
     ],
   },
-  {
+{
     id: "venezia-retro-202425-home",
     teamKey: "venezia",
     season: "2024/25",
@@ -97401,7 +97401,7 @@ const productsData = [
       { store: "eBay DE", price: 114.05, shipping: 17.71, currency: "EUR", url: "https://www.ebay.de/itm/167900389551?_skw=Venezia+FC+Heimtrikot&hash=item2717a4a0af%3Ag%3AjGIAAeSw2oZpB3mU&mkevt=1&mkcid=1&mkrid=707-53477-19255-0&campid=5339184386&customid=&toolid=10049", title: "Venezia FC Home jersey 24/25 Size Small ", inStock: true, sizes: ["S"], imageUrl: "https://i.ebayimg.com/images/g/jGIAAeSw2oZpB3mU/s-l1600.jpg" },
     ],
   },
-  {
+{
     id: "sunderland-goalkeeper-202627",
     teamKey: "sunderland",
     season: "2026/27",
@@ -97413,7 +97413,7 @@ const productsData = [
       { store: "eBay GB", price: 39.0, shipping: 2.95, currency: "GBP", url: "https://www.ebay.co.uk/itm/327260815528?_skw=Sunderland+goalkeeper+soccer+jersey&hash=item4c3243c0a8%3Ag%3Ab5wAAeSwbkxq-xnx&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Sunderland Football Shirt Goalkeeper 2026-27 Hummel Yellow Mens Premier League", inStock: true, sizes: ["M"], imageUrl: "https://i.ebayimg.com/images/g/b5wAAeSwbkxq-xnx/s-l1600.jpg" },
     ],
   },
-  {
+{
     id: "sunderland-training-202627",
     teamKey: "sunderland",
     season: "2026/27",
@@ -97425,7 +97425,7 @@ const productsData = [
       { store: "eBay GB", price: 26.7, shipping: 3.38, currency: "GBP", url: "https://www.ebay.co.uk/itm/128276222276?_skw=Sunderland+training+soccer+jersey&hash=item1ddddbd144%3Ag%3ALCUAAeSwCldrNAq5&mkevt=1&mkcid=1&mkrid=710-53481-19255-0&campid=5339184386&customid=&toolid=10049", title: "Hummel Sunderland AFC Training Shirt 26/27 XL", inStock: true, sizes: ["XL"], imageUrl: "https://i.ebayimg.com/images/g/LCUAAeSwCldrNAq5/s-l1600.jpg" },
     ],
   },
-  {
+{
     id: "coventry-away-202526",
     teamKey: "coventry",
     season: "2025/26",
