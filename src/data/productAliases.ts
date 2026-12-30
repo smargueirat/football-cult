@@ -347,7 +347,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "manutd-training-kids": "manutd-training-202627-kids",
   // 2026-12-09: agotadas 14+ días y sin clics, retiradas por
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
-  "nice-away-202526": "nice-away-202627",
   // 2026-12-09: fichas fundidas por dedupe_same_url.py (mismo anuncio en dos
   // fichas, o año suelto con gemela de temporada); redirigen a la que quedó.
   "speziacalcio-third-2026": "speziacalcio-third-202627",

@@ -79,6 +79,11 @@
   "qid": "Q244402"
  },
  "BC Place": null,
+ "BMO Field": {
+  "city": "Toronto",
+  "desc": "multisports venue in Toronto, Ontario",
+  "qid": "Q796351"
+ },
  "Bakcell Arena": {
   "city": "Baky",
   "desc": "stadion in Baky, Azerbaijan",
@@ -578,6 +583,11 @@
   "qid": "Q31670"
  },
  "London Stadium": null,
+ "Lumen Field": {
+  "city": "Seattle",
+  "desc": "multi-purpose stadium in Seattle, Washington, USA",
+  "qid": "Q612736"
+ },
  "Lyse Arena": null,
  "MAPEI Stadium - Citta del Tricolore": {
   "city": "Reggio Emilia",
