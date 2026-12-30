@@ -354,7 +354,7 @@ function jerseyTitles(locale: HubLocale) {
           .replace(/^[^-]+-/, "")
           .split("-")
           .filter((w) => w !== kit && !/^(retro|\d{4,6}|women|kids|mens)$/.test(w))
-          .map((w) => (w in typeNames ? typeNames[w as keyof typeof typeNames][locale].toLowerCase() : w));
+          .map((w) => (w in typeNames ? typeNames[w as keyof typeof typeNames][locale].toLowerCase() : /\d/.test(w) ? w.toUpperCase() : w));
         return tail.length ? tailWords(tail.join(" "), locale) : undefined;
       },
       (p) => productCode(p.offers),

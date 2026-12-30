@@ -5642,3 +5642,16 @@ conserva su URL. Para que no se vuelvan a mezclar:
   niño estaban en fichas de adulto).
 - `scripts/gear-mining/check_mixed.py` cuenta cada noche las que queden (hoy 3: la tienda publica el código de otra).
 - El color de la cola del id sale traducido en el título (`TAIL_WORDS`, `src/lib/seoMeta.ts`).
+
+### Fichas nuevas por código (2026-12-30)
+
+`attach_feeds.py` (`newcomers()`) crea la ficha cuando el código de una camiseta de entrenamiento o prepartido no
+está en ninguna: 92 el primer día. Entran todas las tiendas que venden ese código. Condiciones: camiseta (no
+pantalón, sudadera ni colección con licencia), código que diga el color, temporada escrita, un solo equipo y la
+marca que ese equipo ya tiene esa temporada (así caen el rugby de Francia y los All Blacks). Lo dudoso se cuenta
+en la línea "attach_feeds fichas nuevas" y no se crea; `-v` las lista.
+
+- El código se apunta en `offerMpns.json` al crear (por eso está en `FILES` de `daily_refresh.sh`): sin eso, la
+  noche siguiente se crearía otra vez. Comprobado: la segunda pasada crea 0.
+- PlanetFoot y BSTN pegan la talla al código ("KB5772S"): `SIZE_IN_CODE` se la quita.
+- "Haut" en Foot-Store FR es manga larga solo en adidas; en Nike también lo usan para la corta.
