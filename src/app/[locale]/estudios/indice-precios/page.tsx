@@ -64,7 +64,7 @@ function GroupTable({
   locale: string;
 }) {
   return (
-    <div className="vintage-card mt-5 overflow-x-auto rounded-2xl">
+    <div tabIndex={0} className="vintage-card mt-5 overflow-x-auto rounded-2xl">
       <table className="w-full text-sm">
         <thead>
           <tr className="border-b border-[#C9A24B]/25 text-left text-xs uppercase tracking-wide text-[#675c44]">
@@ -185,7 +185,7 @@ export default async function PriceIndexPage({ params }: P) {
           ) : (
             <p className="mt-3 text-sm leading-relaxed text-[#3a3a36]">{c.seriesNoChart(s.points.length)}</p>
           )}
-          <div className="vintage-card mt-4 overflow-x-auto rounded-2xl">
+          <div tabIndex={0} className="vintage-card mt-4 overflow-x-auto rounded-2xl">
             <table className="w-full text-sm">
               <thead>
                 <tr className="border-b border-[#C9A24B]/25 text-left text-xs uppercase tracking-wide text-[#675c44]">

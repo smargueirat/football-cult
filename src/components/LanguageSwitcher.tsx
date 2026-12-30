@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { Locale } from "@/lib/i18n/translations";
 import { LOCALES, isLocale } from "@/lib/i18n/locales";
+import { useEscape } from "@/lib/useEscape";
 
 const LABELS: Record<Locale, string> = {
   es: "Español",
@@ -36,6 +37,7 @@ export default function LanguageSwitcher() {
   const [open, setOpen] = useState(false);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const panelRef = useRef<HTMLDivElement>(null);
+  useEscape(open, () => setOpen(false));
   const firstSegment = pathname.split("/")[1];
   const rest = isLocale(firstSegment) ? pathname.slice(firstSegment.length + 1) : pathname;
 
@@ -83,7 +85,8 @@ export default function LanguageSwitcher() {
           {LOCALES.map((code) => (
             <NextLink
               key={code}
-              href={`/${code}${rest}`}
+              // El desplegable solo existe en el navegador: conserva la búsqueda (?q=).
+              href={`/${code}${rest}${window.location.search}`}
               onClick={() => {
                 document.cookie = `${COOKIE_KEY}=${code}; path=/; max-age=31536000; samesite=lax`;
                 setOpen(false);

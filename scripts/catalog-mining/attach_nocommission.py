@@ -251,7 +251,10 @@ def attach(src, mpn_of, snaps, verbose=False, where=None):
             else:
                 stats[st + "añadidas"] += 1
             add[i][k] = (it["price"], offer_line(store, cur, it["price"], it["ship"] if where is not None else ship(it["price"]), it["url"],
-                                                 clean_title(it["name"], it.get("mpn") or code), sizes, it.get("image")))
+                                                 clean_title(it["name"], it.get("mpn") or code), sizes,
+                                                 # Las tiendas sin acuerdo no prestan su foto: no es nuestra, y la de Futbolmania
+                                                 # además no carga (440 fichas con un hueco, 2026-12-30).
+                                                 it.get("image") if where is not None else None))
             if verbose:
                 print(f"  + {fld(b, 'id'):40} {it['price']:>7} {it['name']}")
     for i, by_key in add.items():
@@ -475,9 +478,9 @@ def _test():
            '      { store: "Futbolmania", price: 1, url: "old", inStock: true, sizes: [] },\n    ],\n  },\n'
            '  {\n    id: "b",\n    teamKey: "boca",\n    offers: [\n      { store: "X", price: 90, url: "u2", inStock: false },\n    ],\n  },\n'
            "];\n")
-    it = dict(inStock=True, sizes=["M"], price=80.0, brand="adidas", url="fm", name="Cam Boca Juniors JN1")
+    it = dict(inStock=True, sizes=["M"], price=80.0, brand="adidas", url="fm", image="foto", name="Cam Boca Juniors JN1")
     out, st = attach(src, {"u1": "JN1", "u2": "JN2", "u1b": "JN3"}, {"Futbolmania": {"JN1": it, "JN2": it, "JN3": {**it, "price": 70.0}}})
-    assert 'url: "old"' not in out and out.count('store: "Futbolmania"') == 1, out
+    assert 'url: "old"' not in out and out.count('store: "Futbolmania"') == 1 and "imageUrl" not in out, out
     assert 'price: 70.0, shipping: 5.99' in out and out.count('store: "Futbolmania"') == 1, out
     assert clean_title("Cam Boca Juniors JN1", "JN1") == "Cam Boca Juniors"
     assert newsport_shipping(149000) == 10900.0 and newsport_shipping(149999) == 0.0

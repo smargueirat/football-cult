@@ -35,7 +35,7 @@ export function DealTable({ rows, locale, mode }: { rows: DealRow[]; locale: Hub
   const th = "px-2 py-2 text-left font-semibold";
   const td = "dt-td";
   return (
-    <div className="overflow-x-auto rounded-2xl border border-[#C9A24B]/35 bg-[#fffdf8]">
+    <div tabIndex={0} className="overflow-x-auto rounded-2xl border border-[#C9A24B]/35 bg-[#fffdf8]">
       <table className="w-full min-w-[720px] text-sm text-[#3a3a36]">
         <thead className="bg-[#f6efdd] text-[#1B3B2B]">
           <tr>

@@ -14,6 +14,7 @@ import { useCountry } from "@/lib/country/CountryContext";
 import Portal from "./Portal";
 import { fold } from "@/lib/search/typeahead";
 import { useAnchoredDropdown } from "@/lib/useAnchoredDropdown";
+import { useEscape } from "@/lib/useEscape";
 
 const ALIASES: Record<string, string> = { US: "eeuu usa", GB: "uk inglaterra england escocia gales gran bretaña", NL: "holanda" };
 
@@ -24,6 +25,10 @@ export default function CountrySelector() {
   const [search, setSearch] = useState("");
   const buttonRef = useRef<HTMLButtonElement>(null);
   const position = useAnchoredDropdown(buttonRef, open);
+  useEscape(open, () => {
+    setOpen(false);
+    setSearch("");
+  });
 
   const sorted = useMemo(
     () => [...countries].sort((a, b) => a.name[locale].localeCompare(b.name[locale], locale)),

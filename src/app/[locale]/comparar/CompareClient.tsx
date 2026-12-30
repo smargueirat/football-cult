@@ -1,5 +1,6 @@
 "use client";
 
+import { shownModel } from "@/lib/gearText";
 import Link from "@/lib/i18n/LocaleLink";
 import type { Offer, Product } from "@/data/products";
 import { displayTitleForCountry, kitTypeName, teamNames } from "@/lib/productMeta";
@@ -186,7 +187,7 @@ export default function CompareClient() {
                       src={getDisplaySrc(photo, 700)}
                       srcSet={`${getDisplaySrc(photo, 350)} 350w, ${getDisplaySrc(photo, 600)} 600w, ${getDisplaySrc(photo, 900)} 900w`}
                       sizes="(max-width: 640px) 90vw, 30vw"
-                      alt={boot.model}
+                      alt={shownModel(boot, true, locale)}
                       loading="lazy"
                       className="absolute inset-0 h-full w-full object-contain"
                     />
@@ -200,7 +201,7 @@ export default function CompareClient() {
                   </div>
                   <div className="vintage-divider" />
                   <div className="flex flex-col gap-3 p-4">
-                    <h2 className="font-card-title text-lg text-[#1a1a1a]">{boot.model}</h2>
+                    <h2 className="font-card-title text-lg text-[#1a1a1a]">{shownModel(boot, true, locale)}</h2>
                     <CompareBootOfferRow offer={offer} isBest={isBest} kind="b" productId={productId} />
                     <Link
                       href={`/botas/${productId}`}
@@ -228,7 +229,7 @@ export default function CompareClient() {
                       src={getDisplaySrc(photo, 700)}
                       srcSet={`${getDisplaySrc(photo, 350)} 350w, ${getDisplaySrc(photo, 600)} 600w, ${getDisplaySrc(photo, 900)} 900w`}
                       sizes="(max-width: 640px) 90vw, 30vw"
-                      alt={gearItem.model}
+                      alt={shownModel(gearItem, false, locale)}
                       loading="lazy"
                       className="absolute inset-0 h-full w-full object-contain"
                     />
@@ -242,7 +243,7 @@ export default function CompareClient() {
                   </div>
                   <div className="vintage-divider" />
                   <div className="flex flex-col gap-3 p-4">
-                    <h2 className="font-card-title text-lg text-[#1a1a1a]">{gearItem.model}</h2>
+                    <h2 className="font-card-title text-lg text-[#1a1a1a]">{shownModel(gearItem, false, locale)}</h2>
                     <CompareBootOfferRow offer={offer} isBest={isBest} kind={card.kind === "glove" ? "g" : card.kind === "ball" ? "p" : "a"} productId={productId} />
                     <Link
                       href={`/${basePath}/${productId}`}

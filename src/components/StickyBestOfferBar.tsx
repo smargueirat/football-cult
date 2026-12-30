@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import NoCommissionTag from "@/components/NoCommissionTag";
 
 // Barra fija inferior del celular: UN toque lleva a la mejor tienda. Muestra
@@ -55,8 +55,23 @@ export default function StickyBestOfferBar({
     return () => io.disconnect();
   }, []);
 
+  // Alto en --offer-h: la barra de comparar se apoya encima en vez de taparla.
+  const root = useRef<HTMLDivElement>(null);
+  useEffect(() => {
+    const el = root.current;
+    if (!el || footerVisible) return;
+    const html = document.documentElement;
+    const ro = new ResizeObserver(() => html.style.setProperty("--offer-h", `${el.offsetHeight}px`));
+    ro.observe(el);
+    return () => {
+      ro.disconnect();
+      html.style.removeProperty("--offer-h");
+    };
+  }, [footerVisible]);
+
   return (
     <div
+      ref={root}
       // Encima del banner de cookies mientras está abierto (--consent-h, ver ConsentBanner).
       style={{ bottom: "var(--consent-h, 0px)" }}
       className={`shadow-vintage-lg fixed inset-x-0 z-40 border-t border-[#C9A24B]/30 bg-[#fffdf8]/95 backdrop-blur-md transition-transform duration-200 motion-reduce:transition-none ${

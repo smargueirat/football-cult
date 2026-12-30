@@ -115,11 +115,21 @@ const GIFT_DAYS: Record<HubLocale, [string, string]> = {
   it: ["Natale", "Befana"],
 };
 
-export function bannerParts(e: SeasonalEvent, l: HubLocale): { eyebrow: string; dates: string; headline: string; tag: string; cta: string } {
+// Pasada la Navidad queda Reyes: el aviso deja de hablar del 25.
+const KINGS_HEAD: L5 = {
+  es: "Regalos de fútbol para Reyes, por presupuesto y con precios reales",
+  en: "Football gifts for Three Kings' Day, by budget and with real prices",
+  pt: "Presentes de futebol para o Dia de Reis, por orçamento e com preços reais",
+  fr: "Cadeaux foot pour l'Épiphanie, par budget et avec de vrais prix",
+  it: "Regali di calcio per la Befana, per budget e con prezzi reali",
+};
+
+export function bannerParts(e: SeasonalEvent, l: HubLocale, today: string): { eyebrow: string; dates: string; headline: string; tag: string; cta: string } {
   if (e.id === "black-friday") {
     return { eyebrow: `Black Friday ${e.year}`, dates: `${dm(e.start, l)} – ${dm(e.end, l)}`, headline: BF_HEAD[l], tag: BF_TAG[l], cta: BF_CTA[l] };
   }
   // "25 dic – 6 ene" se leía como "los regalos recién desde el 25": se nombran las dos fiestas.
   const [xmas, kings] = GIFT_DAYS[l];
+  if (today > e.start) return { eyebrow: kings, dates: dm(e.end, l), headline: KINGS_HEAD[l], tag: "", cta: GIFT_CTA[l] };
   return { eyebrow: GIFT_TAG[l], dates: `${xmas} ${dm(e.start, l)} · ${kings} ${dm(e.end, l)}`, headline: bannerText(e, l), tag: "", cta: GIFT_CTA[l] };
 }

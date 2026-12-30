@@ -133,7 +133,7 @@ export default async function PriceStudyPage({ params }: P) {
       <section className="mt-12">
         <h2 className="font-vintage text-xl text-[#1B3B2B] sm:text-2xl">{c.storesTitle}</h2>
         <p className="mt-2 text-sm leading-relaxed text-[#675c44]">{c.storesIntro}</p>
-        <div className="vintage-card mt-5 overflow-x-auto rounded-2xl">
+        <div tabIndex={0} className="vintage-card mt-5 overflow-x-auto rounded-2xl">
           <table className="w-full text-sm">
             <thead>
               <tr className="border-b border-[#C9A24B]/25 text-left text-xs uppercase tracking-wide text-[#675c44]">

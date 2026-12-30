@@ -135,7 +135,7 @@ export default function HeroCarousel() {
           className={`absolute inset-0 transition-opacity duration-700 ease-out ${
             i === active ? "opacity-100" : "pointer-events-none opacity-0"
           }`}
-          aria-hidden={i !== active}
+          inert={i !== active}
         >
           {/* Foto a pantalla completa cuando la composición lo permite
               (object-cover) -- pero en una foto cuadrada de estudio con

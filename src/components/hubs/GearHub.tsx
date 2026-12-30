@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import type { HubLocale } from "@/data/teamMeta";
 import { formatOfferMoney } from "@/lib/offerMoney";
 import { getDisplaySrc } from "@/lib/images";
+import { shownModel } from "@/lib/gearText";
 import { translations } from "@/lib/i18n/translations";
 import { UI, brandHeadline, groundHeadline, groundName, sectionNoun, typeHeadline } from "@/lib/gearHubStrings";
 import {
@@ -129,10 +130,10 @@ export default function GearHub({ spec, locale }: { spec: GearSpec; locale: HubL
               >
                 <div className="aspect-[4/5] overflow-hidden bg-[#fffdf8] p-2">
                   {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src={getDisplaySrc(it.image, 400)} alt={it.model} loading="lazy" decoding="async" className="h-full w-full object-contain" />
+                  <img src={getDisplaySrc(it.image, 400)} alt={shownModel(it, section === "botas", locale)} loading="lazy" decoding="async" className="h-full w-full object-contain" />
                 </div>
                 <div className="flex flex-1 flex-col gap-1 p-3">
-                  <span className="text-sm font-medium leading-snug text-[#1B3B2B]">{it.model}</span>
+                  <span className="text-sm font-medium leading-snug text-[#1B3B2B]">{shownModel(it, section === "botas", locale)}</span>
                   <span className="mt-auto text-xs text-[#675c44]">
                     {ui.from} {money(it, locale)} · {ui.stores(it.stores)}
                   </span>

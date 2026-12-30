@@ -526,6 +526,10 @@ function frenchTitle(title: string, locale: HubLocale): string {
   return FRENCH.reduce((t, [re, w]) => t.replace(re, w[locale]), title).replace(/\s+/g, " ").trim();
 }
 
+/** Nombre que se ve: las botas en /es van con el de la tienda, que ya está en español. */
+export const shownModel = (item: { brand: string; model: string }, isBoot: boolean, locale: HubLocale) =>
+  isBoot && locale === "es" ? item.model : localizeGearModel(item.model, item.brand, locale);
+
 /** Traduce el sustantivo inicial y el color final; deja marca y modelo
  *  intactos. Si el prefijo no está en el glosario devuelve el título tal
  *  cual -- mejor el texto real del comercio que una traducción a medias. */

@@ -65,7 +65,9 @@ export function proxy(request: NextRequest) {
 
     const url = request.nextUrl.clone();
     url.pathname = `/${locale}${pathname === "/" ? "" : pathname}`;
-    return NextResponse.redirect(url, 308);
+    // 308 para los buscadores, sin guardar: el navegador recordaba "/" -> /es
+    // y seguía yendo al español después de elegir inglés.
+    return NextResponse.redirect(url, { status: 308, headers: { "Cache-Control": "no-store" } });
   }
 
   return NextResponse.next();

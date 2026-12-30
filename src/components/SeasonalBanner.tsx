@@ -40,7 +40,7 @@ export default function SeasonalBanner({ today = "", photos = [] }: { today?: st
   return (
     <div className="mb-5 flex flex-col gap-3">
       {events.map((e) => {
-        const p = bannerParts(e, locale);
+        const p = bannerParts(e, locale, day);
         const pics = e.id === "black-friday" ? photos.slice(0, 4) : [];
         return (
           <Link

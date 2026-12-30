@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
+import { useEscape } from "@/lib/useEscape";
 
 const REASONS = [
   "wrongPhoto",
@@ -22,6 +23,7 @@ export default function ReportProductModal({
   onClose: () => void;
 }) {
   const { t } = useLanguage();
+  useEscape(true, onClose);
   const [reason, setReason] = useState<Reason>("wrongPhoto");
   const [details, setDetails] = useState("");
   const [status, setStatus] = useState<"idle" | "sending" | "sent" | "error">("idle");
@@ -55,6 +57,9 @@ export default function ReportProductModal({
       onClick={onClose}
     >
       <div
+        role="dialog"
+        aria-modal="true"
+        aria-label={t.reportProduct.modalTitle}
         className="vintage-card w-full max-w-md rounded-3xl bg-[#fffdf8] p-6"
         onClick={(e) => e.stopPropagation()}
       >
@@ -107,10 +112,11 @@ export default function ReportProductModal({
             </div>
 
             <div>
-              <label className="mb-2 block text-sm font-medium text-[#5b5442]">
+              <label htmlFor="report-details" className="mb-2 block text-sm font-medium text-[#5b5442]">
                 {t.reportProduct.detailsLabel}
               </label>
               <textarea
+                id="report-details"
                 value={details}
                 onChange={(e) => setDetails(e.target.value)}
                 placeholder={t.reportProduct.detailsPlaceholder}

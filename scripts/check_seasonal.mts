@@ -15,7 +15,7 @@ import { trainingProducts } from "../src/data/training";
 import { MAX_EUR, MIN_PCT, type DealRow, type DealSection } from "../src/lib/dealsData";
 import { bfBands, bfDrops, bfLows, bfReference, giftPage } from "../src/lib/seasonalData";
 import { SEASONAL } from "../src/lib/seasonalStrings";
-import { activeSeasonal, bannerText, blackFriday, currentBlackFriday, currentGiftSeason, todayIso } from "../src/lib/seasonal";
+import { activeSeasonal, bannerParts, bannerText, blackFriday, currentBlackFriday, currentGiftSeason, todayIso } from "../src/lib/seasonal";
 import { MARKET } from "../src/lib/seoMeta";
 import { isVintageRetro, offerShipsTo, seasonSortValue, teamCategory } from "../src/lib/productMeta";
 import { shippingUnknown, ticketTemplatePrices } from "../src/lib/offerMoney";
@@ -47,6 +47,8 @@ eq(ids("2027-01-08"), [], "8-ene: regalos caducado");
 eq(ids("2027-10-29"), ["black-friday2027"], "el año siguiente se calcula solo");
 eq(currentBlackFriday("2026-12-01").year, 2026, "página BF: 1-dic sigue en 2026");
 eq(currentBlackFriday("2026-12-02").year, 2027, "página BF: 2-dic pasa a 2027");
+ok(!bannerParts(activeSeasonal("2026-12-26")[0], "es", "2026-12-26").headline.includes("Navidad"), "regalos: el 26-dic sigue diciendo Navidad");
+ok(bannerParts(activeSeasonal("2026-12-25")[0], "es", "2026-12-25").headline.includes("Navidad"), "regalos: el 25-dic ya no dice Navidad");
 eq(currentGiftSeason("2027-01-07").year, 2026, "regalos: 7-ene sigue en 2026");
 eq(currentGiftSeason("2027-01-08").year, 2027, "regalos: 8-ene pasa a 2027");
 

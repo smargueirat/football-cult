@@ -8,7 +8,7 @@ import { approxPriceLabel, formatOfferMoney, offerTotalInEUR, shippingNotMeasure
 import { trackOfferClick } from "@/lib/analytics";
 import { goHref, type GoKind } from "@/lib/go";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
-import { localizeGearModel } from "@/lib/gearText";
+import { shownModel } from "@/lib/gearText";
 import { useCountry } from "@/lib/country/CountryContext";
 import { offerShipsTo } from "@/lib/productMeta";
 import { rankOffers } from "@/lib/offerOrder";
@@ -106,8 +106,7 @@ export default function GearDetailClient({
   const medianSavings = savingsVsMedian(
     shippable.filter((o) => !shippingNotMeasured(o, countryCode)).map((o) => ({ store: o.store, total: offerTotalInEUR(o) })),
   );
-  // Botas en /es: el nombre real de la tienda (ya está en español).
-  const name = isBoot && locale === "es" ? item.model : localizeGearModel(item.model, item.brand, locale);
+  const name = shownModel(item, isBoot, locale);
 
   const [selectedOffer, setSelectedOffer] = useState<GearOffer>(leadOffer);
   const hasDistinctPhotos = new Set(offers.map((o) => o.imageUrl)).size > 1;
@@ -267,7 +266,7 @@ export default function GearDetailClient({
           )}
         </div>
         <div>
-          <span className="text-xs uppercase tracking-wide text-[#B8933F]">
+          <span className="text-xs uppercase tracking-wide text-[#8a6a1f]">
             {item.brand}
             {item.groundType ? ` · ${item.groundType}` : ""}
           </span>

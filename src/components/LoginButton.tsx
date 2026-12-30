@@ -7,6 +7,7 @@ import { useLanguage } from "@/lib/i18n/LanguageContext";
 import Portal from "./Portal";
 import SignInOptions from "./SignInOptions";
 import { useAnchoredDropdown } from "@/lib/useAnchoredDropdown";
+import { useEscape } from "@/lib/useEscape";
 
 export default function LoginButton() {
   const { t } = useLanguage();
@@ -14,6 +15,7 @@ export default function LoginButton() {
   const [open, setOpen] = useState(false);
   const buttonRef = useRef<HTMLButtonElement>(null);
   const position = useAnchoredDropdown(buttonRef, open);
+  useEscape(open, () => setOpen(false));
 
   return (
     <div className="relative">

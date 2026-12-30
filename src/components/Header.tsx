@@ -52,7 +52,7 @@ export default function Header() {
               <span className="font-vintage line-clamp-2 text-base leading-none text-[#1B3B2B] sm:truncate sm:text-2xl lg:text-3xl">
                 {t.brand}
               </span>
-              <span className="font-tagline hidden text-[10px] leading-none text-[#B8933F] sm:mt-1.5 sm:block sm:text-xs lg:text-sm">
+              <span className="font-tagline hidden text-[10px] leading-none text-[#8a6a1f] sm:mt-1.5 sm:block sm:text-xs lg:text-sm">
                 {t.brandTagline}
               </span>
             </span>

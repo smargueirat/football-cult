@@ -22,6 +22,7 @@ import { groupThousands, trustStats } from "@/lib/trustStrip";
 import { countries, type CountryCode } from "@/data/countries";
 import { homeMeta, siteFaq } from "@/lib/siteFacts";
 import type { Metadata } from "next";
+import { notFound } from "next/navigation";
 import { buildAlternates, OG_LOCALE } from "@/lib/i18n/locales";
 import { DEALS_NAV } from "@/lib/dealsNav";
 import { GUIDE_UI } from "@/lib/guideUi";
@@ -114,7 +115,9 @@ export async function generateMetadata({ params }: { params: Promise<{ locale: s
 
 export default async function Home({ params }: { params: Promise<{ locale: string }> }) {
   const { locale: rawLocale } = await params;
-  const locale = isLocale(rawLocale) ? rawLocale : DEFAULT_LOCALE;
+  // "/.env" o "/ads.txt" caen acá como idioma: sin esto armaban la portada entera para dar un 404.
+  if (!isLocale(rawLocale)) notFound();
+  const locale = rawLocale;
   const t = translations[locale];
   const suggestions = heroSuggestions(locale);
   const trust = trustStats();

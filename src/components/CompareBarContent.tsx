@@ -25,7 +25,11 @@ export default function CompareBarContent() {
     .filter((e): e is NonNullable<typeof e> => e !== null);
 
   return (
-    <div className="fixed inset-x-0 bottom-0 z-40 flex justify-center px-4 pb-4">
+    <div
+      // Encima de la barra de compra del celular (--offer-h) y del aviso de cookies.
+      style={{ bottom: "calc(var(--consent-h, 0px) + var(--offer-h, 0px))" }}
+      className="fixed inset-x-0 z-40 flex justify-center px-4 pb-4 pt-2 max-sm:pb-2"
+    >
       <div className="vintage-card flex w-full max-w-xl items-center gap-3 rounded-2xl p-3">
         <span className="font-tagline hidden shrink-0 text-xs not-italic text-[#5b5442] sm:block">
           {t.compare.barTitle}

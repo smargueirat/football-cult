@@ -39,47 +39,55 @@ export default function ContactoClient() {
         ) : (
           <form onSubmit={handleSubmit} className="flex flex-col gap-4">
             <div>
-              <label className="mb-2 block text-sm font-medium text-[#5b5442]">
+              <label htmlFor="contact-name" className="mb-2 block text-sm font-medium text-[#5b5442]">
                 {t.contact.nameLabel}
               </label>
               <input
                 type="text"
+                id="contact-name"
+                name="name"
+                autoComplete="name"
                 required
                 value={name}
                 onChange={(e) => setName(e.target.value)}
                 placeholder={t.contact.namePlaceholder}
                 maxLength={200}
-                className="w-full rounded-xl border border-[#C9A24B]/25 bg-white/60 p-3 text-sm text-[#1a1a1a] outline-none transition focus:border-[#1B3B2B]/50 focus:ring-2 focus:ring-[#1B3B2B]/10"
+                className="w-full rounded-xl border border-[#C9A24B]/25 bg-white/60 p-3 text-base text-[#1a1a1a] outline-none transition focus:border-[#1B3B2B]/50 focus:ring-2 focus:ring-[#1B3B2B]/10"
               />
             </div>
 
             <div>
-              <label className="mb-2 block text-sm font-medium text-[#5b5442]">
+              <label htmlFor="contact-email" className="mb-2 block text-sm font-medium text-[#5b5442]">
                 {t.contact.emailLabel}
               </label>
               <input
                 type="email"
+                id="contact-email"
+                name="email"
+                autoComplete="email"
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
                 placeholder="tu@email.com"
                 maxLength={320}
-                className="w-full rounded-xl border border-[#C9A24B]/25 bg-white/60 p-3 text-sm text-[#1a1a1a] outline-none transition focus:border-[#1B3B2B]/50 focus:ring-2 focus:ring-[#1B3B2B]/10"
+                className="w-full rounded-xl border border-[#C9A24B]/25 bg-white/60 p-3 text-base text-[#1a1a1a] outline-none transition focus:border-[#1B3B2B]/50 focus:ring-2 focus:ring-[#1B3B2B]/10"
               />
             </div>
 
             <div>
-              <label className="mb-2 block text-sm font-medium text-[#5b5442]">
+              <label htmlFor="contact-message" className="mb-2 block text-sm font-medium text-[#5b5442]">
                 {t.contact.messageLabel}
               </label>
               <textarea
+                id="contact-message"
+                name="message"
                 required
                 value={message}
                 onChange={(e) => setMessage(e.target.value)}
                 placeholder={t.contact.messagePlaceholder}
                 rows={5}
                 maxLength={4000}
-                className="w-full rounded-xl border border-[#C9A24B]/25 bg-white/60 p-3 text-sm text-[#1a1a1a] outline-none transition focus:border-[#1B3B2B]/50 focus:ring-2 focus:ring-[#1B3B2B]/10"
+                className="w-full rounded-xl border border-[#C9A24B]/25 bg-white/60 p-3 text-base text-[#1a1a1a] outline-none transition focus:border-[#1B3B2B]/50 focus:ring-2 focus:ring-[#1B3B2B]/10"
               />
             </div>
 

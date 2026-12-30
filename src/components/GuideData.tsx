@@ -102,7 +102,7 @@ export const hasGuideData = (slug: GuideSlug) => slug in QAS;
 
 function Table({ cols, children, min = 560 }: { cols: string[]; children: ReactNode; min?: number }) {
   return (
-    <div className="overflow-x-auto rounded-2xl border border-[#C9A24B]/35 bg-[#fffdf8]">
+    <div tabIndex={0} className="overflow-x-auto rounded-2xl border border-[#C9A24B]/35 bg-[#fffdf8]">
       <table className="w-full text-sm text-[#3a3a36]" style={{ minWidth: min }}>
         <thead className="bg-[#f6efdd] text-[#1B3B2B]">
           <tr>

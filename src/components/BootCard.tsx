@@ -9,6 +9,7 @@ import { useCountry } from "@/lib/country/CountryContext";
 import { offersForCountry } from "@/lib/productMeta";
 import { isKidsBoot } from "@/lib/bootLines";
 import { retailerCountText } from "@/lib/retailerFamily";
+import { shownModel } from "@/lib/gearText";
 import CatalogCard, { CardBadge } from "./CatalogCard";
 import BootSkeleton from "./BootSkeleton";
 
@@ -28,6 +29,7 @@ export default function BootCard({
 }) {
   const { t, locale } = useLanguage();
   const { countryCode } = useCountry();
+  const name = shownModel(boot, true, locale);
   // En EUR (Pro Soccer cobra en USD); un envío sin dato no cuenta como 0 €.
   const offers = offersForCountry(boot.offers, countryCode);
   const cheapest = rankOffers(offers.map((o) => localizeShipping(o, countryCode)), bootOfferTotalInEUR, undefined, (o) =>
@@ -43,7 +45,7 @@ export default function BootCard({
     <CatalogCard
       href={`/botas/${boot.id}`}
       photo={cheapest.imageUrl}
-      alt={boot.model}
+      alt={name}
       skeleton={<BootSkeleton className="absolute inset-0 h-full w-full" />}
       priority={priority}
       badges={
@@ -64,7 +66,7 @@ export default function BootCard({
       }}
       favoriteId={boot.id}
       compareStore={cheapest.store}
-      title={boot.model}
+      title={name}
       info={
         <p className="text-[10px] text-[#675c44] sm:text-xs">
           {retailerCountText(offers, t.product)}

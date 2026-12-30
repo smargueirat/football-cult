@@ -1,3 +1,4 @@
+import { shownModel } from "@/lib/gearText";
 import { catalogSeed } from "@/lib/catalogSeed";
 import Link from "next/link";
 import type { Metadata } from "next";
@@ -107,7 +108,7 @@ export default function BootListHub({ spec, locale }: { spec: BootHubSpec; local
       />
 
       <HubFaq locale={locale} subject={r.headline} facts={gearFacts(r.items)} variant="gear" />
-      <AllItemLinks title={x.allModels(r.items.length)} items={[...r.items].sort((a, b) => a.model.localeCompare(b.model)).map((i) => ({ href: `/${locale}/botas/${i.id}`, label: i.model }))} />
+      <AllItemLinks title={x.allModels(r.items.length)} items={[...r.items].sort((a, b) => a.model.localeCompare(b.model)).map((i) => ({ href: `/${locale}/botas/${i.id}`, label: shownModel(i, true, locale) }))} />
 
       {lines.length > 0 && (
         <Section title={x.byLine}>
