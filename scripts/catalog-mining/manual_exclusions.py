@@ -2802,6 +2802,198 @@ MANUAL_EXCLUDE_LINK_SUBSTRINGS = [
     "/itm/366905118902",  # 2026-12-29 rejected eBay DE malta|away|2024/26 4482 ERREA MALTA 2024-26 TRIKOT AUSWÄRTS T-SHIRT KURZE ÄRMEL LT1
     "/itm/236942089211",  # 2026-12-29 rejected eBay DE fcbasel|home|2013/14 FC Basel Trikot Heim 2013/2014 Gr. L signiert mit Wimpel ungetragen
     "/itm/236832570923",  # 2026-12-29 rejected eBay eslovenia|away plantilla blanca, no es la visitante 2026
+    "/itm/820352297732",  # 2026-12-30 rejected eBay croacia|away 2026/2027 Croatia Away Modric jersey player size nameset name number p
+    "/itm/801096588930",  # 2026-12-30 rejected eBay barcelona|away Curbasí #5 FC Barcelona 2026/27 Away Jersey Size 3XL
+    "/itm/307289366665",  # 2026-12-30 rejected eBay bayern|away Adidas Bayern Munich 2025/26 Away Müller #25 Special Edition Jersey
+    "/itm/407383977206",  # 2026-12-30 rejected eBay bayern|third Bayern Munich 2026/27 Third Jersey Harry Kane #9 UCL Player Version XL
+    "/itm/236728821535",  # 2026-12-30 rejected eBay riverplate|training RIVER PLATE - OFFICIAL JERSEY TRAINING ORIGINAL 2026 - Ask for availab
+    "/itm/237014554254",  # 2026-12-30 rejected eBay riverplate|prematch RIVER PLATE - OFFICIAL JERSEY Pre-match ORIGINAL 2026 - Ask for availa
+    "/itm/860184577853",  # 2026-12-30 rejected eBay chelsea|away Cole Palmer Chelsea 2026/27 Away Jersey #10 | Multiple Sizes Available
+    "/itm/278156663725",  # 2026-12-30 rejected eBay independiente|prematch INDEPENDIENTE - OFFICIAL Polo Shirt 2026 Pre-match Blue  - Cotton - As
+    "/itm/227610211920",  # 2026-12-30 rejected eBay como|away 2026-27 Como 1907 Away Fotball Jersey Nico Paz #10 White Soccer Shirt 
+    "/itm/840210229429",  # 2026-12-30 rejected eBay astonvilla|home Aston Villa FC Authentic 2026 2027 Adidas Home Soccer Jersey Shirt JZ4
+    "/itm/267858020086",  # 2026-12-30 rejected eBay brentford|away NWT Brentford 26/27 Away Jersey “Thiago 9” (Large)
+    "/itm/237190028550",  # 2026-12-30 rejected eBay brentford|training Brentford football jersey training zip shirt 2025-26 size XL 
+    "/itm/307311594994",  # 2026-12-30 rejected eBay croacia|home Nike Croatia Stadium Home Big Kids' Nike Dri-FIT Soccer Jersey, SIZE Y
+    "/itm/840203768026",  # 2026-12-30 rejected eBay realmadrid|home Adidas Real Madrid Football Home Soccer Jersey Youth XL Blokecore NWT 
+    "/itm/227652672326",  # 2026-12-30 rejected eBay realmadrid|away New Real Madrid Soccer Jersey Away green Kids Youth sizes ages 6 to 12
+    "/itm/227545343933",  # 2026-12-30 rejected eBay realmadrid|third Adidas Real Madrid CF 2026/27 Youth Third Jersey Pink Replica size 26 
+    "/itm/168636025285",  # 2026-12-30 rejected eBay boca|home Boca Junior Men's Home Jersey
+    "/itm/860250962529",  # 2026-12-30 rejected eBay manutd|away Manchester United Taylor Youth 9-10Y White Away Jersey Adidas AEROREAD
+    "/itm/116378559340",  # 2026-12-30 rejected eBay barcelona|home FC Barcelona Official Youth Soccer Poly Shirt Soccer Jersey Home Color
+    "/itm/900175379346",  # 2026-12-30 rejected eBay barcelona|third Kids FC Barcelona Away Jersey Third youth soccer set 2026/27 - Raphinh
+    "/itm/147725351366",  # 2026-12-30 rejected eBay liverpool|home NIKE Liverpool FC Stadium Home Gym Red S/S Soccer Jersey NEW Youth Sz 
+    "/itm/128146613828",  # 2026-12-30 rejected eBay bayern|away Adidas Youth VTG FC Bayern Munich Jersey White Opel Away 1896-98 Size 
+    "/itm/168933217720",  # 2026-12-30 rejected eBay juventus|away Adidas Juventus Away Jersey Youth XL White Pink IB0503 Soccer Shirt NE
+    "/itm/227253149908",  # 2026-12-30 rejected eBay chelsea|home Kids Nike Chelsea Home Shirt 2025/26 Andrey Santos 17 BNWT Size 12-13 
+    "/itm/377626359099",  # 2026-12-30 rejected eBay chelsea|away Youth Sizes/ Palmer 10 Chelsea Away 2026/27 Jersey Set (Kid Size 20)
+    "/itm/117584716609",  # 2026-12-30 rejected eBay independiente|home #27 Camiseta Niño Independiente Titular Roja (6-XS-S-M-L) CONSULTA TAL
+    "/itm/800983031138",  # 2026-12-30 rejected eBay arsenal|home PUMA Arsenal FC Home Jersey Youth Kids YL Red/ White
+    "/itm/940187698873",  # 2026-12-30 rejected eBay arsenal|away Bukayo Saka #7 Arsenal FC adidas 2025/26 Away Soccer Jersey Youth 11-1
+    "/itm/960267141756",  # 2026-12-30 rejected eBay colombia|home|2014 James #10 XL Colombia 2014 Soccer Jersey Retro Home X Large Yellow
+    "/itm/960280918587",  # 2026-12-30 rejected eBay colombia|away|2001 Valderrama #10 Colombia 2001 Medium Fit Soccer Jersey Retro Away M Blu
+    "/itm/138033414247",  # 2026-12-30 rejected eBay paisesbajos|home|2016/17 Nike Netherlands KNVB 2016 2017 Home Soccer Jersey Men's Size L Orange
+    "/itm/960331237072",  # 2026-12-30 rejected eBay paisesbajos|away|2014 Robben #11 2014 Netherlands XL Away Blue Jersey Soccer Football Retro 
+    "/itm/147350433920",  # 2026-12-30 rejected eBay paisesbajos|away|2013/14 New Netherlands 2013-14 Away Soccer Jersey Nike 447289-105 Men’s S L R
+    "/itm/960119520630",  # 2026-12-30 rejected eBay paisesbajos|away|2002 V. Nistelrooy #8 2002 Large Netherlands Away Jersey Soccer Football Re
+    "/itm/960089642642",  # 2026-12-30 rejected eBay paisesbajos|away|2010 Sneijder #10 2010 Netherlands Medium Away Jersey Soccer Football Retro
+    "/itm/127863422792",  # 2026-12-30 rejected eBay paisesbajos|away|2018 Nike Netherlands 2018 Away #4 Virgil Stadium Soccer Jersey Blue Size M
+    "/itm/227337793003",  # 2026-12-30 rejected eBay croacia|home|2018 Croatia 2018 Home Jersey Retro Mens Soccer
+    "/itm/960197963466",  # 2026-12-30 rejected eBay croacia|away|2010/11 2010/11 Croatia Away Jersey #10 Modric Small Nike Soccer World Cup Blu
+    "/itm/377643225349",  # 2026-12-30 rejected eBay croacia|away|2016 Croatia Euro 2016 Away Jersey Ivan Rakitic Size Medium Nike 724602-493
+    "/itm/860254053725",  # 2026-12-30 rejected eBay realmadrid|home|2013/14 Real Madrid #7 Cristiano Ronaldo - White Home Retro Jersey 2013-14
+    "/itm/128251043784",  # 2026-12-30 rejected eBay realmadrid|home|2011/12 Real Madrid 2011-12 Home Soccer Jersey SERGIO RAMOS #4 Adidas Men’s M
+    "/itm/257687003001",  # 2026-12-30 rejected eBay realmadrid|home|2019/20 REAL MADRID HOME 2019 - 2020 # 10 MODRIC FOOTBALL SOCCER JERSEY Size L
+    "/itm/366887469309",  # 2026-12-30 rejected eBay realmadrid|third|2011/12 Real Madrid 2011-12 Third Soccer Long Sleeve Jersey RONALDO #7 Men’s
+    "/itm/117127863053",  # 2026-12-30 rejected eBay realmadrid|third|2016/17 Real Madrid 2016-17 Third Long Sleeve Soccer Jersey Men's M RONALDO #7
+    "/itm/128240554226",  # 2026-12-30 rejected eBay boca|home|2020 BOCA JUNIORS 2020  Home shirt Size -L-  AEROREADY. CARLITOS
+    "/itm/860258044866",  # 2026-12-30 rejected eBay boca|away|2012/13 Boca Juniors Nike Season 12/13 Away Jersey - Official Printing 10 ROMA
+    "/itm/287708719928",  # 2026-12-30 rejected eBay boca|away|2001/02 JERSEY Boca Juniors Away Retro Mens 01-02
+    "/itm/860250238736",  # 2026-12-30 rejected eBay manutd|home|2007/09 Manchester United #7 Cristiano Ronaldo - Red Home Retro Jersey 2007-09
+    "/itm/407054497454",  # 2026-12-30 rejected eBay manutd|home|1999/00 Manchester United 1999-00 Home Soccer Long Sleeve Jersey BECKHAM #7 Um
+    "/itm/336897587326",  # 2026-12-30 rejected eBay manutd|home|2008 Manchester United Home 2008 Cristiano Ronaldo Champions League Jersey
+    "/itm/377769491885",  # 2026-12-30 rejected eBay manutd|home|2007 Manchester United 2007–08 long-sleeve home jersey Cristiano Ronaldo #7
+    "/itm/117455762360",  # 2026-12-30 rejected eBay manutd|away|2007/08 Manchester United 2007-08 Away Nike Jersey ROONEY #10 Men’s M
+    "/itm/198803265642",  # 2026-12-30 rejected eBay manutd|third|2023 MANCHESTER UNITED 2023 THIRD ANTONY FOOTBALL SOCCER JERSEY adidas
+    "/itm/366746575720",  # 2026-12-30 rejected eBay barcelona|home|2010/11 FC Barcelona 2010/11 Home Retro Jersey Messi #10 Men's Soccer Football
+    "/itm/117355911128",  # 2026-12-30 rejected eBay barcelona|away|2011/12 FC Barcelona 2011-12 Away Men's XL Soccer Jersey MESSI #10
+    "/itm/920255603239",  # 2026-12-30 rejected eBay barcelona|away|2024 Barcelona 2024 Away Jersey - PEDRI #8 - Men 2XL
+    "/itm/336968800813",  # 2026-12-30 rejected eBay barcelona|third|2018/19 Barcelona 2018/19 Lionel Messi #10 Third Soccer Jersey La Liga (Medium
+    "/itm/920252366133",  # 2026-12-30 rejected eBay barcelona|third|2000 Barcelona 98-2000 Orange Third shirt/kit - Xavi #26 SIZE LARGE - (SHIP
+    "/itm/128012710104",  # 2026-12-30 rejected eBay liverpool|home|2007/08 Liverpool FC 2007-08 Home Men’s M Long Sleeve Soccer Jersey TORRES #9
+    "/itm/297827868434",  # 2026-12-30 rejected eBay liverpool|home|2011/12 Liverpool 2011-12 Fernando Torres #9 Long Sleeve Home Premiere League 
+    "/itm/206596477813",  # 2026-12-30 rejected eBay liverpool|away|2003 LIVERPOOL 2003 2005 AWAY FOOTBALL SHIRT #17 GERRARD REEBOK JERSEY BNWT
+    "/itm/377456060376",  # 2026-12-30 rejected eBay liverpool|third|2018/19 Liverpool Third Jersey Shirt BNWT 2018-19 #11 Salah
+    "/itm/820042455833",  # 2026-12-30 rejected eBay bayern|home|2021/22 Bayern Munich 21/22 Home Jersey Robert Lewandowski #9 Red Adidas
+    "/itm/357966142732",  # 2026-12-30 rejected eBay bayern|home|2013 Bayern Munich 2013 Champions League Final Home Jersey Thomas Muller #2
+    "/itm/820446109630",  # 2026-12-30 rejected eBay bayern|away|2021/22 BAYERN MUNICH 2021/2022 AWAY FOOTBALL SHIRT JERSEY ADIDAS SIZE MENS L
+    "/itm/287770051851",  # 2026-12-30 rejected eBay bayern|third|2023/24 Adidas Bayern Munich Men's Jersey 23/24 Third Soccer Shirt KANE
+    "/itm/960351856241",  # 2026-12-30 rejected eBay bayern|third|2016/17 adidas Bayern Munich 16-17 Robben #10 UCL third Jersey XL White/Maroon
+    "/itm/801054681596",  # 2026-12-30 rejected eBay bayern|third|2019 Bayern Munich 2019 20 Third Thomas Muller 25 Jersey XL Adidas UCL Patc
+    "/itm/407424235376",  # 2026-12-30 rejected eBay psg|home|2000/01 Paris Saint-Germain 2000/01 Home Ronaldinho #21 LS Soccer Jersey Slim 
+    "/itm/128028011495",  # 2026-12-30 rejected eBay psg|away|2018/19 Paris Saint-Germain 2018-19 Away Long Sleeve Jersey NEYMAR JR #10 Men’
+    "/itm/117545585052",  # 2026-12-30 rejected eBay psg|away|2002/03 PSG Paris Saint Germain 2002/03 Ronaldinho #10 Away Soccer Jersey 2XL 
+    "/itm/860254056330",  # 2026-12-30 rejected eBay juventus|home|2004/05 Juventus #9 Zlatan Ibrahimovic - Black White Home Retro Jersey 2004-05
+    "/itm/860269770322",  # 2026-12-30 rejected eBay juventus|home|1999 JUVENTUS 1999 home KAPPA RETRO soccer jersey ZINEDINE ZIDANE #21 size 
+    "/itm/257922252372",  # 2026-12-30 rejected eBay juventus|away|2008/09 Vintage Nike Juventus 2008/09 Gold Away Soccer Jersey Trezeguet #17 L 
+    "/itm/306666949085",  # 2026-12-30 rejected eBay juventus|third|2015/16 Pre Owned Excellent Condition 15/16 Juventus Third Jersey Size XL
+    "/itm/376272001650",  # 2026-12-30 rejected eBay riverplate|away|2000/01 River Plate 2000-01 Away Retro Men Jersey
+    "/itm/376270482176",  # 2026-12-30 rejected eBay riverplate|third|2000/01 River Plate 2000-01 Third Retro Men Jersey
+    "/itm/407304325476",  # 2026-12-30 rejected eBay chelsea|home|2003/05 Didier Drogba #15 Chelsea 2003/2005 Home Jersey - Retro Shirt - Mens S
+    "/itm/158364322068",  # 2026-12-30 rejected eBay chelsea|away|2007/08 2007/08 Chelsea Away Jersey #11 Drogba Large adidas Soccer Champions L
+    "/itm/128271711490",  # 2026-12-30 rejected eBay chelsea|away|2003 Chelsea Drogba 15 Jersey 2003 2005 Size L Retro Football Away LS Umbro
+    "/itm/801003681938",  # 2026-12-30 rejected eBay chelsea|third|2022 Joao Felix Chelsea 2022 23 Third AUTHENTIC Footbal Soccer Jersey Nike 
+    "/itm/115892180202",  # 2026-12-30 rejected eBay chelsea|third|2021/22 2021/22 Nike Chelsea Mount Player Issue Third Jersey - Size M
+    "/itm/407123355051",  # 2026-12-30 rejected eBay arsenal|home|2001/02 Thierry Henry #14 Arsenal 2001/2002 Home Jersey Retro - Men’s Sizes - 
+    "/itm/127802786928",  # 2026-12-30 rejected eBay arsenal|home|2006/07 Arsenal FC 2006-07 Home Men’s M Soccer Jersey Henry #14
+    "/itm/800348883117",  # 2026-12-30 rejected eBay arsenal|away|2001/02 Bergkamp #10 Arsenal 2001/02 Away Jersey Retro Soccer Kit – Men Size S
+    "/itm/801042687347",  # 2026-12-30 rejected eBay arsenal|away|2002 Thierry Henry Arsenal 01/2002 Away Jersey Retro Soccer Kit – Mens' Siz
+    "/itm/920256409796",  # 2026-12-30 rejected eBay arsenal|away|1999/00 Arsenal 99/00 Away jersey - Henry #14 SIZE X-LARGE
+    "/itm/377707335089",  # 2026-12-30 rejected eBay astonvilla|home|2023/24 2023/24 EPL Aston Villa Home #11 Domicile Football Kit Soccer Jersey -
+    "/itm/840140752705",  # 2026-12-30 rejected eBay astonvilla|home|2010/11 Nike Aston Villa 2010 2011 Home Football Jersey Size XL Vintage FxPro 
+    "/itm/178310681760",  # 2026-12-30 rejected eBay astonvilla|away|2007 Gabriel Agbonlahor #11 Aston Villa 2007 nike away jersey Signed Size X
+    "/itm/307117932873",  # 2026-12-30 rejected eBay IT tailandia|home 2025-26 Chonburi FC Thailand Football Soccer Jersey Shirt Home Blue
+    "/itm/820245154886",  # 2026-12-30 rejected eBay IT caboverde|goalkeeper Cape Verde 2026/2027 World Cup Goalkeeper Shirt Vozinha #1 Jersey
+    "/itm/900206019445",  # 2026-12-30 rejected eBay IT espana|third Real Madrid RMCF Adidas Third Soccer Football Jersey Shirt 25/26 Spain
+    "/itm/147741676828",  # 2026-12-30 rejected eBay IT alemania|third Adidas Germany 2026 Third Long Sleeve Soccer Farewell Kit Jersey KS518
+    "/itm/820487424125",  # 2026-12-30 rejected eBay IT inglaterra|prematch Palace x Nike England 2026 Dri-FIT Pre Match Soccer Jersey Grey Red Me
+    "/itm/960349004353",  # 2026-12-30 rejected eBay IT portugal|home PUMA Portugal 2026 FIFA World Cup Home Soccer Jersey Men's 2XL Ronaldo
+    "/itm/295464136201",  # 2026-12-30 rejected eBay IT italia|home Maglia PUMA Ragazzi Italia Home Replica Jr - 765645 01 Nuova con etich
+    "/itm/227479639454",  # 2026-12-30 rejected eBay IT portugal|home New Kids Portugal Home Ronaldo Goat Soccer Jersey Kids youth sizes
+    "/itm/256544727518",  # 2026-12-30 rejected eBay IT jordania|away|2022/23 Air Jordan Jersey Men XL Paris Saint-German Away Soccer Futbol 22/23 D
+    "/itm/318675574001",  # 2026-12-30 rejected eBay IT india|home|2017/18 India National Team CHETRI #11 Nike 2017-18 Home Football Shirt Jersey
+    "/itm/860178128831",  # 2026-12-30 rejected eBay IT mali|home|2022/23 Maglia calcio Djoliba AC MALI Macron 2022-23 Home COULIBALY #5
+    "/itm/880058702086",  # 2026-12-30 rejected eBay IT argentina|home|2018/19 ⚽Maglia calcio home originale ARGENTINA 🇦🇷 2018-2019 🌟NUOVA CON ETICHE
+    "/itm/227650921051",  # 2026-12-30 rejected eBay IT argentina|home|2024/25 Adidas Argentina Home Shirt 2024/25 Messi #10 maglia calcio nuova con 
+    "/itm/168829600716",  # 2026-12-30 rejected eBay IT argentina|home|2019 ⚽Original ARGENTINA 🇦🇷 20l8-2019 Home Soccer Jersey 🌟BNWT🌟 ⚽Size M ⚽ME
+    "/itm/227602995187",  # 2026-12-30 rejected eBay IT argentina|home|2018 Argentina 2018 WC Home Jersey Soccer Player Version Football Shirt Mes
+    "/itm/900201342114",  # 2026-12-30 rejected eBay IT argentina|away|2022 Argentina AFA Away Adidas World Cup 2022 Soccer Jersey Shirt Messi #10
+    "/itm/960330774622",  # 2026-12-30 rejected eBay IT argentina|away|2011/13 2011/13 Argentina Away Jersey #10 Messi XL adidas Soccer Copa America 
+    "/itm/960241835326",  # 2026-12-30 rejected eBay IT argentina|away|2020/21 Maglia Away Argentina 2020/21 #10 Messi Large Adidas Calcio Copa Ameri
+    "/itm/960027126091",  # 2026-12-30 rejected eBay IT argentina|away|1998 Simeone #8 Small Fit 1998 Argentina Away Jersey Soccer Football Retro 
+    "/itm/267782688620",  # 2026-12-30 rejected eBay IT argentina|away|2024/25 ARGENTINA NATIONAL 2024 2025 AWAY FOOTBALL SHIRT #10 MESSI ADIDAS JERS
+    "/itm/127926008947",  # 2026-12-30 rejected eBay IT brasil|home|2019 Nike Brazil Home Jersey 2019 Copa America CBF Yellow Polo Soccer Shirt
+    "/itm/366470639448",  # 2026-12-30 rejected eBay IT brasil|home|2002 2002 World Cup Brazil  Home Retro Soccer Jersey
+    "/itm/398405155832",  # 2026-12-30 rejected eBay IT brasil|home|1998 Ronaldo #9 Brazil 1998 World Cup Home Jersey Yellow Retro Soccer Shirt
+    "/itm/127926154223",  # 2026-12-30 rejected eBay IT brasil|away|2018 Nike Brazil 2018 Away Jersey Blue CBF Dri-Fit Soccer Shirt Men
+    "/itm/198885718539",  # 2026-12-30 rejected eBay IT brasil|away|2014/15 Nike 2014/15 Brazil Away Jersey #10 Neymar JR Soccer Jersey Size Large
+    "/itm/128143295880",  # 2026-12-30 rejected eBay IT brasil|away|1994 Romario #11 Brazil 1994 Size large Soccer Away Blue jersey
+    "/itm/127976204470",  # 2026-12-30 rejected eBay IT brasil|away|2020/21 Nike CBF Brazil Away Jersey 2020 2021 Men Soccer Blue Shirt | Camiseta
+    "/itm/398302343418",  # 2026-12-30 rejected eBay IT brasil|away|2002 Brazil 2002 World Cup Edition Away kit - Ronaldo #9 Soccer Jersey ALL 
+    "/itm/406136355920",  # 2026-12-30 rejected eBay IT brasil|third|2016 2016 Umbro Chapecoense Third Soccer Jersey Dener Men M Brazil Copa Sud
+    "/itm/801053354150",  # 2026-12-30 rejected eBay IT espana|home|2012/13 Original Spain euro 2012-13 home soccer football jersey Small bundle 1
+    "/itm/960312365073",  # 2026-12-30 rejected eBay IT espana|home|2024/25 2024/25 Spain Home Jersey #19 Lamine Yamal Medium adidas Soccer Euro W
+    "/itm/158281858550",  # 2026-12-30 rejected eBay IT espana|home|2006 Alonso #14 Spain 2006 XL Soccer Jersey Retro Home Red X Large
+    "/itm/960306009467",  # 2026-12-30 rejected eBay IT espana|away|2010 David Villa #7 Spain 2010 Final Jersey Large Soccer Football Retro Awa
+    "/itm/136160001298",  # 2026-12-30 rejected eBay IT espana|away|2010/11 Maglia Adidas Rossa #88 Spain Away M 2010/11 Nuova senza etichette
+    "/itm/960042970505",  # 2026-12-30 rejected eBay IT espana|away|2006 Xavi #8 Spain 2006 XL Jersey Soccer Retro Away X Large White Hernandez
+    "/itm/960235233374",  # 2026-12-30 rejected eBay IT espana|away|2012/13 Maglia Spagna Away 2012/13 #5 Carles Puyol 2XL Adidas Calcio La Roja E
+    "/itm/267877910901",  # 2026-12-30 rejected eBay IT espana|away|2024/25 BNWT SPAIN NATIONAL TEAM AWAY FOOTBALL JERSEY SHIRT 2024 2025 #19 LAMI
+    "/itm/318490461749",  # 2026-12-30 rejected eBay IT francia|away|2000 FRANCIA Maglia AWAY Shirt Euro 2000 ZIDANE 10 Soccer Jersey Henry Thur
+    "/itm/900096861671",  # 2026-12-30 rejected eBay IT alemania|home|1996 [IT7749] MAGLIA CALCIO HOME UOMO ADIDAS GERMANY 1996
+    "/itm/336728153819",  # 2026-12-30 rejected eBay IT alemania|home|2024 Germany 2024 Adidas Home Soccer Jersey DFB Football Shirt Mens Small N
+    "/itm/336929508923",  # 2026-12-30 rejected eBay IT alemania|home|2014 2014 Germany World Cup Thomas Muller #13 Adidas Home Soccer Jersey Whi
+    "/itm/336900146149",  # 2026-12-30 rejected eBay IT alemania|home|2002/04 Authentic Adidas Germany 2002-04 Home Soccer Jersey Zeyer #10 Size 2XL
+    "/itm/960320829379",  # 2026-12-30 rejected eBay IT alemania|away|2010 Klose #11 Large 2010 Germany Away Jersey Retro Black Soccer Football L
+    "/itm/158299921939",  # 2026-12-30 rejected eBay IT alemania|away|2014 adidas Germany National Team Away Replica Jersey 2014 JZ6959 (2)
+    "/itm/960321502363",  # 2026-12-30 rejected eBay IT italia|home|2006 Pirlo #21 2006 Italy Home Jersey Large Soccer Football Retro L
+    "/itm/960115620782",  # 2026-12-30 rejected eBay IT italia|home|2000/01 Batistuta #18 Large 2000/2001 Italia Home Maglia Calcio Calcio Retro L
+    "/itm/960027211934",  # 2026-12-30 rejected eBay IT italia|home|2012 Pirlo #21 Large 2012 Italy Home Jersey Soccer Football Retro L
+    "/itm/960300955290",  # 2026-12-30 rejected eBay IT italia|home|2007/08 Pirlo #21 XL 2007/2008 Retro Jersey Italy Soccer X Large Home
+    "/itm/960159846973",  # 2026-12-30 rejected eBay IT italia|home|2001/02 Totti #10 Medium 2001/2002 Italy Home Jersey Soccer Football Retro M R
+    "/itm/318573375061",  # 2026-12-30 rejected eBay IT italia|away|2000 ITALIA Maglia AWAY Shirt Euro 2000 TOTTI 20 Soccer Jersey Del Piero Vi
+    "/itm/166704711908",  # 2026-12-30 rejected eBay IT italia|away|1996 Italy National Soccer 1996 Away Retro Jersey
+    "/itm/318660588055",  # 2026-12-30 rejected eBay IT italia|away|1994 ITALIA Maglia AWAY Shirt World Cup 1994 MASSARO 19 Soccer Jersey Bares
+    "/itm/117168674600",  # 2026-12-30 rejected eBay IT italia|away|2000/01 ITALIA Maglia Away Shirt 2000/01 TOTTI 20 Soccer Jersey Italy
+    "/itm/366428293982",  # 2026-12-30 rejected eBay IT italia|away|2024/25 Maglia calcio/calcio Adidas Italia 24/25 away #19 Udogie taglia 3XL nu
+    "/itm/158370842709",  # 2026-12-30 rejected eBay IT italia|away|2002/03 Inzaghi #9 Medium 2002/2003 Final Away Retro Soccer Jersey Italy M Whi
+    "/itm/960226370857",  # 2026-12-30 rejected eBay IT italia|away|1999/00 Del Piero #10 Medium 1999/2000 Maglia Away Retro Italia Calcio Manica 
+    "/itm/960266813082",  # 2026-12-30 rejected eBay IT italia|away|2010/11 Del Piero #10 XL 2010/2011 Maglia Away Bianca Italia Retro Calcio X La
+    "/itm/158202994975",  # 2026-12-30 rejected eBay IT italia|away|1995/96 Del Piero #10 Small 1995/1996 Away Retro Jersey Italy Soccer Longsleev
+    "/itm/800830983154",  # 2026-12-30 rejected eBay IT italia|away|2014/15 Maglia calcio manica lunga uomo PUMA Italy 2014/15 away taglia XL bian
+    "/itm/960356977899",  # 2026-12-30 rejected eBay IT italia|third|2006/07 Maldini #3 Medium 2006/2007 Third Black Longsleeve Retro Jersey Italy 
+    "/itm/158295805295",  # 2026-12-30 rejected eBay IT italia|third|2007/08 Maldini #3 XL 2007/2008 Black Third Retro Jersey Italy Soccer L
+    "/itm/960331276328",  # 2026-12-30 rejected eBay IT inglaterra|home|2011/12 Lampard #8 Medium 2011/2012 Home Retro Jersey England Soccer M Blue
+    "/itm/117514291138",  # 2026-12-30 rejected eBay IT inglaterra|home|1998 England 1998 World Cup Home Soccer Jersey Umbro Men’s S
+    "/itm/267769119132",  # 2026-12-30 rejected eBay IT inglaterra|away|1980/83 BWNT ENGLAND 1980/1983 AWAY FOOTBALL SHIRT JERSEY SCORE DRAW REPLICA S
+    "/itm/960353979176",  # 2026-12-30 rejected eBay IT inglaterra|away|2011/12 Arteta #8 Large 2011/2012 Soccer Jersey Retro Away Blue L England
+    "/itm/307346009869",  # 2026-12-30 rejected eBay IT inglaterra|away|2024 Jude Bellingham #10 England Nike 2024 Away Soccer Jersey Men’s XL
+    "/itm/840251028538",  # 2026-12-30 rejected eBay IT inglaterra|third|1990/92 England 1990/92 Third Football Shirt Retro Score Draw Soccer Jersey Si
+    "/itm/960316476751",  # 2026-12-30 rejected eBay IT portugal|home|2012/13 2012/13 Portugal Home Jersey #7 Ronaldo Medium Nike Soccer Euro CR7 re
+    "/itm/860251719501",  # 2026-12-30 rejected eBay IT portugal|home|2024 Portugal 2024 Nike Home Football Shirt Soccer Jersey Size M Men C. Ron
+    "/itm/820318002244",  # 2026-12-30 rejected eBay IT portugal|home|2004/06 Nike Portugal Home Soccer Jersey 2004/06-Men Size Extra Large-Brand Ne
+    "/itm/267846482440",  # 2026-12-30 rejected eBay IT portugal|home|2004 Portugal 2004 Ronaldo #17 Home Soccer Jersey Men’s 2XL
+    "/itm/307338692553",  # 2026-12-30 rejected eBay IT portugal|home|2006 2006 Cristiano Ronaldo Portugal Home World Cup Jersey Brand New Size M
+    "/itm/117576384417",  # 2026-12-30 rejected eBay IT portugal|away|2014 Nike Portugal Ronaldo 7 Away white Jersey 2014 size 2XL
+    "/itm/117447732353",  # 2026-12-30 rejected eBay IT portugal|away|2022/23 2022/23 Portugal Away Jersey #7 Ronaldo Medium Nike World Cup Soccer C
+    "/itm/116684541485",  # 2026-12-30 rejected eBay IT portugal|away|2020/21 2020/21 Nike Portugal #7 Ronaldo Vapor Away Match Soccer Jersey CD0600
+    "/itm/960188180862",  # 2026-12-30 rejected eBay IT portugal|away|2018/19 2018/19 Portugal Away Jersey #7 Ronaldo 2XL Nike Soccer World Cup CR7 
+    "/itm/960197927916",  # 2026-12-30 rejected eBay IT portugal|away|2010 2010 Portugal Away Jersey #10 EUSEBIO Large Nike Soccer World Cup Lege
+    "/itm/406900004407",  # 2026-12-30 rejected eBay IT uruguay|home|2022 2022 Umbro Club Nacional Football Home Soccer Jersey Luis Suarez Men M
+    "/itm/960246318122",  # 2026-12-30 rejected eBay IT uruguay|away|2016 Maglia Away Uruguay 2016 #9 Luis Suarez Medium Puma Soccer Copa Americ
+    "/itm/387215621363",  # 2026-12-30 rejected eBay IT uruguay|away|2022/23 Puma Uruguay Men's Away Jersey 22/23 D. NUNEZ #11 White-Blue
+    "/itm/406904249576",  # 2026-12-30 rejected eBay IT uruguay|third|2022 2022 Umbro Club Nacional Football Third Soccer Jersey Luis Suarez Men 
+    "/itm/327418766980",  # 2026-12-30 rejected eBay ES guatemala|third Camiseta de Fútbol ADIDAS Comunicaciones Guatemala Gris Talla XL Terce
+    "/itm/267225685160",  # 2026-12-30 rejected eBay ES guatemala|training JERSEY Guatemala Soccer Training Blue Men 2025-26
+    "/itm/317780149432",  # 2026-12-30 rejected eBay ES trinidadytobago|home|2021 Camiseta de fútbol de la selección nacional de Trinidad y Tobago HYLAN
+    "/itm/156281722331",  # 2026-12-30 rejected eBay ES romania|home|2024/25 JERSEY Romania Soccer Home 2024-25
+    "/itm/166858179249",  # 2026-12-30 rejected eBay ES romania|third|2024/25 JERSEY Romania Soccer Third 2024-25
+    "/itm/385735116693",  # 2026-12-30 rejected eBay ES georgia|home|2023 GEORGIA Football Soccer macron Official T-Shirt Jersey GFF Home Away 2
+    "/itm/168914481274",  # 2026-12-30 rejected eBay FR stokecity|away|2013/14 Maillot de football extérieur Adidas manches longues Stoke City FC 201
+    "/itm/168914466974",  # 2026-12-30 rejected eBay FR stokecity|away|2015/16 MAILLOT DE FOOTBALL EXTÉRIEUR STOKE CITY 2015 2016 NEW BALANCE TAILLE 
+    "/itm/407410099819",  # 2026-12-30 rejected eBay FR parmacalcio|home|2014/15 4800/625 ERREA 1' MAILLOT DE MATCH DOMICILE 2014-2015 PARMA CALCIO T-S
+    "/itm/366878218622",  # 2026-12-30 rejected eBay FR parmacalcio|home|2016/17 Erreà A23 Maillot Domicile Parma Calcio Lega Pro 16/17 Lucarelli 6 Hom
+    "/itm/366871863386",  # 2026-12-30 rejected eBay FR parmacalcio|home|2017/18 A135 ERREA 17/18 PARMA CALCIO CETILAR 1°MAILLOT MAILLE DOMICILE SHIRT 
+    "/itm/940176969988",  # 2026-12-30 rejected eBay FR parmacalcio|away|2016/17 Erreà A30 Maglia Extérieur Coupe Away Parma Calcio Lega Pro 16/17 Luca
+    "/itm/366888250305",  # 2026-12-30 rejected eBay FR parmacalcio|third|2022/23 7384 Erreà Parma Calcio Maillot De Match Third 2022-2023 Prometeon Uni
+    "/itm/366891522790",  # 2026-12-30 rejected eBay FR parmacalcio|third|2017/18 A132 ERREA 17/18 PARMA CALCIO CETILAR 3E MAILLOT MAGLIETTA THIRD SHIRT
+    "/itm/405043438191",  # 2026-12-30 rejected eBay DE belarus|home 6024/62 ERREA BELARUS FUSSBALLNATIONALMANNSCHAFT 1. TRIKOT SHIRT HOME 
+    "/itm/407257553262",  # 2026-12-30 rejected eBay DE belarus|goalkeeper 11109 ERREA BELARUS FUSSBALLNATIONALMANNSCHAFT 3. TRIKOT TORWART RENNE
+    "/itm/820405400296",  # 2026-12-30 rejected eBay DE pumasunam|home|2015/16 Herren Pumas Unam 2015/2016 Home Fußball Shirt Trikot Größe L #9 Sanch
+    "/itm/801073129522",  # 2026-12-30 rejected eBay DE venezia|home|2022/23 Venezia FC 2022-23 Kappa Home Long Sleeve Jersey Gara Football Italy L
+    "/itm/960322550011",  # 2026-12-30 rejected eBay GB nottinghamforest|away Nottingham Forest Away Shirt 26/27. 2XL
+    "/itm/298658223897",  # 2026-12-30 rejected eBay GB astonvilla|home|2020/21 es la 2021/22 a 16 GBP
+    "/itm/397323283974",  # 2026-12-30 rejected eBay GB barcelona|third cromo, no camiseta
 ]
 
 def is_manually_excluded(*links):
