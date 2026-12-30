@@ -5655,3 +5655,7 @@ en la línea "attach_feeds fichas nuevas" y no se crea; `-v` las lista.
   noche siguiente se crearía otra vez. Comprobado: la segunda pasada crea 0.
 - PlanetFoot y BSTN pegan la talla al código ("KB5772S"): `SIZE_IN_CODE` se la quita.
 - "Haut" en Foot-Store FR es manga larga solo en adidas; en Nike también lo usan para la corta.
+- "hay una ficha sin código que puede ser la misma": se miran por foto. Si es otra, `--sure "CÓDIGO,CÓDIGO"` la crea;
+  si es la misma, se pasan sus ofertas a la ficha que ya está. Las 31 del primer día: 16 nuevas, 10 que ya estaban y 5
+  que no son camiseta (`NOT_SHIRT_CODES`).
+- Las ofertas de Futbol Factory no tenían código (update_gtins.py no lee ese feed): ahora se apunta aquí (297).

@@ -16,7 +16,7 @@ todas las tiendas que lo venden, y se apunta en offerMpns.json para que mañana 
 con código de color, temporada escrita y marca que cuadre con la del equipo; lo dudoso se cuenta y se deja.
 Reemplaza a attach_by_code.py (2026-12-26), que solo miraba adulto y equipaciones de partido.
 
-Uso: python3 scripts/catalog-mining/attach_feeds.py [--apply] [-v] [--only "Tienda,Tienda"] [--test]
+Uso: python3 scripts/catalog-mining/attach_feeds.py [--apply] [-v] [--only "Tienda,Tienda"] [--sure "CÓDIGO,CÓDIGO"] [--test]
 """
 import csv, json, os, re, statistics, sys
 from collections import Counter, defaultdict
@@ -44,6 +44,9 @@ PRINTED = re.compile(r"\bN&N\b|dorsal|parche|flock|personali[sz]|floc?age|\bnom\
 TAIL_OK = re.compile(r"^(?:\s|authentic|match|pre-?match|stadium|training|tr|strike|academy|tiro|travel|portero|manga|larga|corta|pro|vapor|elite|ucl|mujer)*$", re.I)
 
 
+# Mirados por foto (2026-12-30): la tienda dice "camiseta" y es una chaqueta (JV5322, JV5351), una sudadera
+# (HM4280084) o una sin mangas que titula "manga larga" (78641610, 78641612).
+NOT_SHIRT_CODES = {"JV5322", "JV5351", "HM4280084", "78641610", "78641612"}
 # Entrenamiento/prepartido que no es la camiseta: otra prenda, otra línea o colección con licencia.
 TRAIN = re.compile("|".join(TYPES[k].pattern for k in ("training", "prematch")), re.I)
 PRE = re.compile(r"pr[eé]-?\s?match|pre-?partido|pr[eé]-?\s?jogo|avant-match|calentamiento|aquecimento|[eé]chauffement|warm", re.I)
@@ -119,7 +122,7 @@ def feed_products(store):
 def useful(store, keys):
     """Solo lo que puede colgarse o crear ficha: los feeds enteros son ~600.000 productos en memoria."""
     return {k: rs for k, rs in feed_products(store).items()
-            if any(nc.norm(r["code"]) in keys or r["ean"] and "EAN" + r["ean"].lstrip("0") in keys for r in rs) or any(TRAIN.search(r["title"]) for r in rs)}
+            if any(nc.norm(r["code"]) in keys or r["link"] in keys or r["ean"] and "EAN" + r["ean"].lstrip("0") in keys for r in rs) or any(TRAIN.search(r["title"]) for r in rs)}
 
 
 def ficha_index(blocks, mpn_of, gtin_of):
@@ -187,8 +190,9 @@ def full_code(code, brand):
     return bool(re.fullmatch(n, code))
 
 
-def newcomers(feeds, blocks, mpn_of, gtin_of, taken, colors, teams_known):
-    """([(bloque nuevo, {url: código})], motivos) para los códigos de entrenamiento/prepartido sin ficha."""
+def newcomers(feeds, blocks, mpn_of, gtin_of, taken, colors, teams_known, sure=()):
+    """([(bloque nuevo, {url: código})], motivos) para los códigos de entrenamiento/prepartido sin ficha.
+    sure: códigos ya mirados por foto, que no son ninguna de las fichas sin código (--sure "A,B")."""
     codes = [{nc.norm(mpn_of[u]) for u in re.findall(r'url: "([^"]+)"', b) if mpn_of.get(u)} | nc.adidas_photo_codes(b) for b in blocks]
     known = {c for cs in codes for c in cs if len(c) > 5}
     eans = {gtin_of[u].lstrip("0") for b in blocks for u in re.findall(r'url: "([^"]+)"', b) if gtin_of.get(u)}
@@ -211,7 +215,7 @@ def newcomers(feeds, blocks, mpn_of, gtin_of, taken, colors, teams_known):
         if not season:
             continue  # temporada vieja o que ninguna tienda escribe
         team = next(iter(teams)) if len(teams) == 1 else None
-        if any(NOT_SHIRT.search(t) for t in titles) or any(r["other"] for _, rs in group for r in rs):
+        if c in NOT_SHIRT_CODES or any(NOT_SHIRT.search(t) for t in titles) or any(r["other"] for _, rs in group for r in rs):
             why["otra prenda o deporte"] += 1
         elif not team or team not in teams_known or team not in colors or any(club_listing_for_national(t, team, TEAMS) for t in titles):
             why["sin equipo claro"] += 1
@@ -234,7 +238,7 @@ def newcomers(feeds, blocks, mpn_of, gtin_of, taken, colors, teams_known):
             if brands and brand not in brands:
                 why["otra marca que la del equipo"] += 1
                 continue
-            if any(fld(blocks[i], "typeKey") == typ and fld(blocks[i], "ageGroup") == age and not codes[i] for i in peers):
+            if c not in sure and any(fld(blocks[i], "typeKey") == typ and fld(blocks[i], "ageGroup") == age and not codes[i] for i in peers):
                 why["hay una ficha sin código que puede ser la misma"] += 1
                 continue
             offers = {}
@@ -269,9 +273,16 @@ def main(argv):
     start = src
     mpn_of, gtin_of = nc.load_json(nc.MPNS, {}), nc.load_json(nc.MPNS.replace("offerMpns", "offerGtins"), {})
     only = argv[argv.index("--only") + 1].split(",") if "--only" in argv else STORES
-    by = ficha_index(split_blocks(src)[1], mpn_of, gtin_of)
+    sure = argv[argv.index("--sure") + 1].split(",") if "--sure" in argv else ()
+    links = set(re.findall(r'url: "([^"]+)"', src))
     with ProcessPoolExecutor(4) as ex:
-        feeds = dict(zip(only, ex.map(useful, only, [set(by)] * len(only))))
+        feeds = dict(zip(only, ex.map(useful, only, [set(ficha_index(split_blocks(src)[1], mpn_of, gtin_of)) | links] * len(only))))
+    # update_gtins.py no lee Futbol Factory: sus ofertas quedaban sin código y su ficha parecía "sin código".
+    codes = {r["link"]: r["code"].upper() for r in (r for ps in feeds.values() for rs in ps.values() for r in rs)
+             if r["link"] in links and not mpn_of.get(r["link"]) and len(nc.norm(r["code"])) > 5}
+    mpn_of |= codes
+    by = ficha_index(split_blocks(src)[1], mpn_of, gtin_of)
+    print("attach_feeds ofertas que ya estaban y ahora tienen código:", len(codes))
     for store in only:
         _, blocks, _ = split_blocks(src)
         cur = re.search(rf'store: "{re.escape(store)}", price: [\d.]+, shipping: [\d.]+, currency: "(\w+)"', src)
@@ -284,13 +295,18 @@ def main(argv):
     head, blocks, tail = split_blocks(src)
     aliases = open(os.path.join(os.path.dirname(nc.PRODUCTS_TS), "productAliases.ts"), encoding="utf-8").read()
     taken = {fld(b, "id") for b in blocks} | set(re.findall(r'^  "([^"]+)":', aliases, re.M))
-    fresh, why = newcomers(feeds, blocks, mpn_of, gtin_of, taken, team_colors(), team_keys(src))
+    fresh, why = newcomers(feeds, blocks, mpn_of, gtin_of, taken, team_colors(), team_keys(src), sure)
     print("attach_feeds fichas nuevas:", json.dumps({"creadas": len(fresh), **why}, ensure_ascii=False))
     if "-v" in argv:
         for b, _ in fresh:
             print(f"  NUEVA {fld(b, 'id'):50}", " | ".join(re.findall(r'title: "([^"]*)"', b)))
     src = head + "".join(blocks) + "".join(b for b, _ in fresh) + tail
-    if "--apply" not in argv or src == start:
+    if "--apply" not in argv:
+        return 0
+    if fresh or codes:  # mismo formato que update_gtins.py
+        mpn_of |= {u: c for _, urls in fresh for u, c in urls.items()}
+        json.dump(dict(sorted(mpn_of.items())), open(nc.MPNS, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    if src == start:
         return 0
     ok, msg = nc.js_ok(src)
     if not ok:
@@ -298,9 +314,6 @@ def main(argv):
         return 1
     open(nc.PRODUCTS_TS + ".tmp", "w", encoding="utf-8").write(src)
     os.replace(nc.PRODUCTS_TS + ".tmp", nc.PRODUCTS_TS)
-    if fresh:  # mismo formato que update_gtins.py
-        mpn_of |= {u: c for _, urls in fresh for u, c in urls.items()}
-        json.dump(dict(sorted(mpn_of.items())), open(nc.MPNS, "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     print(f"products.ts escrito ({msg} fichas)")
     return 0
 
