@@ -294,7 +294,9 @@ const KNOWN_BRANDS = [
   "Le Coq Sportif", "Castore", "Diadora", "Admiral", "Charly", "Penalty", "Topper", "Marathon", "Capelli",
   "Athleta", "Givova", "Zeus", "Spyder", "Retro Kits", "Copa", "Masita", "Patrick", "Hungaria", "Meyba",
 ];
-const brandRe = new RegExp(`\\b(${KNOWN_BRANDS.map((b) => b.replace(/ /g, "\\s?")).join("|")})\\b`, "i");
+// COPA hace réplicas retro, pero "Copa del Mundo" o "Copa América" son torneos (2026-12-30: 60 fichas salían de marca Copa).
+const COPA_BRAND = "(?<!\\b(?:la|tercera) )Copa(?!\\s*(?:de\\b|del\\b|do\\b|da\\b|mundial|mundo|am[eé]rica|african|centenario|ee|oro|uefa|fifa|libertadores|sudamericana|dfb|puma))";
+const brandRe = new RegExp(`\\b(${KNOWN_BRANDS.map((b) => (b === "Copa" ? COPA_BRAND : b.replace(/ /g, "\\s?"))).join("|")})\\b`, "i");
 export function jerseyBrand(p: Product): string | undefined {
   if (p.brand && p.brand !== "other") return p.brand === "adidas" ? "adidas" : brandNames[p.brand];
   const votes = new Map<string, number>();
