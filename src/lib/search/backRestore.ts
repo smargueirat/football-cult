@@ -8,7 +8,14 @@ import { usePathname } from "next/navigation";
 // altura. Entrar por un enlace empieza de cero. En memoria: dura lo que la
 // pestaña sin recargar.
 let popAt = -Infinity;
-if (typeof window !== "undefined") window.addEventListener("popstate", () => (popAt = performance.now()));
+// En Botas la página se monta ANTES de que llegue popstate (medido 2026-12-30: 20 ms):
+// el aviso "navigate" del navegador sí llega primero. popstate queda para los que no lo tienen.
+if (typeof window !== "undefined") {
+  const mark = () => (popAt = performance.now());
+  window.addEventListener("popstate", mark, true);
+  const nav = (window as { navigation?: EventTarget }).navigation;
+  nav?.addEventListener("navigate", (e) => (e as Event & { navigationType?: string }).navigationType === "traverse" && mark());
+}
 const cameBack = () => performance.now() - popAt < 5000;
 
 const kept = new Map<string, unknown>();
@@ -20,10 +27,24 @@ type Spot = { y: number; href?: string; top: number };
 const spots = new Map<string, Spot>();
 const cards = () => [...document.querySelectorAll("main a.group[href]")];
 
-function restore(spot: Spot, frames = 12) {
-  const card = spot.href ? cards().find((c) => c.getAttribute("href") === spot.href) : undefined;
-  window.scrollTo({ top: card ? window.scrollY + card.getBoundingClientRect().top - spot.top : spot.y, behavior: "instant" });
-  if (frames) requestAnimationFrame(() => restore(spot, frames - 1));
+// Espera a que la tarjeta exista (el catálogo completo puede tardar en llegar) y
+// la sostiene 12 cuadros mientras se acomodan las alturas. Si la persona ya
+// está desplazándose, no le pelea.
+function restore(spot: Spot) {
+  let frames = 12;
+  let stop = false;
+  const cancel = () => (stop = true);
+  const events = ["wheel", "touchstart", "keydown", "pointerdown"] as const;
+  events.forEach((e) => window.addEventListener(e, cancel, { passive: true, once: true }));
+  const until = performance.now() + 3000;
+  const step = () => {
+    const card = spot.href ? cards().find((c) => c.getAttribute("href") === spot.href) : undefined;
+    if (!stop) window.scrollTo({ top: card ? window.scrollY + card.getBoundingClientRect().top - spot.top : spot.y, behavior: "instant" });
+    if (card || !spot.href) frames--;
+    if (!stop && frames > 0 && performance.now() < until) requestAnimationFrame(step);
+    else events.forEach((e) => window.removeEventListener(e, cancel));
+  };
+  step();
 }
 
 /** useState que recuerda su valor por página cuando se vuelve atrás. */
@@ -40,14 +61,26 @@ export function useKept<T>(name: string, initial: T): [T, Dispatch<SetStateActio
 export function useKeepScroll(ready: boolean) {
   const path = usePathname();
   const target = useRef<Spot | null>(null);
-  // useLayoutEffect: su limpieza corre antes de que Next suba la página
-  // nueva al inicio. Con useEffect se guardaba siempre 0 (revisión 2026-12-30).
+  // Se guarda al tocar un enlace, antes de que nada se mueva: en la limpieza del
+  // efecto Next a veces ya subió o acortó la página, y se guardaba otro lugar
+  // (Botas, 2026-12-30). La limpieza queda para lo que no es un clic (atrás/adelante).
   useLayoutEffect(() => {
     const spot = spots.get(path);
     if (cameBack() && spot?.y) target.current = spot;
-    return () => {
+    let clickAt = -Infinity;
+    const save = () => {
       const card = window.scrollY ? cards().find((c) => c.getBoundingClientRect().bottom > 120) : undefined;
       spots.set(path, { y: window.scrollY, href: card?.getAttribute("href") ?? undefined, top: card?.getBoundingClientRect().top ?? 0 });
+    };
+    const onClick = (e: MouseEvent) => {
+      if (!(e.target as Element | null)?.closest?.("a[href]")) return;
+      clickAt = performance.now();
+      save();
+    };
+    document.addEventListener("click", onClick, true);
+    return () => {
+      document.removeEventListener("click", onClick, true);
+      if (performance.now() - clickAt > 10_000) save();
     };
   }, [path]);
   useEffect(() => {
