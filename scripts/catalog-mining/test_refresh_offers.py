@@ -12,7 +12,7 @@ tmp = tempfile.mkdtemp()
 os.makedirs(f"{tmp}/repo/scripts/catalog-mining")
 os.makedirs(f"{tmp}/repo/src/data")
 os.makedirs(f"{tmp}/feeds")
-for f in ("refresh_offers.py", "shopify_feed_to_csv.py"):
+for f in ("refresh_offers.py", "shopify_feed_to_csv.py", "futbolfactory_feed.py"):
     shutil.copy(f"{HERE}/{f}", f"{tmp}/repo/scripts/catalog-mining/")
 
 L = '      {{ store: "FootStoreES", price: {p}, shipping: 8.99, currency: "EUR", url: "https://www.awin1.com/pclick.php?p={id}&a=3013769&m=65912", title: "{t}", inStock: true, sizes: ["S", "M"], imageUrl: "x" }},'
@@ -23,6 +23,7 @@ products = "\n".join([
     L.format(p=70.0, id=3, t="Camiseta C"),   # desapareció del feed
     "    ],", "  },", "];", ""])
 open(f"{tmp}/repo/src/data/products.ts", "w").write(products)
+open(f"{tmp}/repo/src/data/boots.ts", "w").write("export const SOICOS_VERIFIED: Record<string, string> = {};\n")
 
 HEAD = "aw_product_id,aw_deep_link,product_name,search_price,delivery_cost,parent_product_id,custom_1,merchant_deep_link\n"
 def row(i, t, p, size, parent):

@@ -41,6 +41,7 @@ from pick import score
 from refresh import split_blocks
 from refresh_offers import FEED_DIR, FREE_FROM, PRODUCTS_TS, ROWS_STATE, js_ok, load_json, read_feed, size_of, sort_sizes, tt_key
 from split_picks import explicit_season, season_end_year, seasons_equivalent
+from vtex_ar_feed import adidas_photo_codes, norm
 
 STORE = "Futbol Emotion"
 FEED = "futbolemotion_feed"
@@ -143,7 +144,7 @@ def variant(title):
     """Misma clave que variantKey() de jerseyVersion.ts (jugador/hincha + manga)."""
     t = title.lower()
     player = bool(re.search(r"\b(authentic|aut[eé]ntic[ao]|jugador|player version|match version|heat[ .-]*rdy|dri[ .-]*fit[ .-]*adv)\b", t))
-    long_ = bool(re.search(r"\b(manga larga|long sleeves?|ml)\b|m/l", t))
+    long_ = bool(re.search(r"\b(mangas? largas?|manga comprida|manches longues|maniche lunghe|langarm|long sleeves?|ml)\b|m/l", t))
     return ("player" if player else "fan", "long" if long_ else "short")
 
 
@@ -260,6 +261,15 @@ def main(argv):
         return [(re.search(r'url: "([^"]+)"', l).group(1), (re.search(r'title: "((?:[^"\\]|\\.)*)"', l) or [0, ""])[1])
                 for l in blocks[i].split("\n") if f'store: "{STORE}"' in l and 'url: "' in l]
 
+    def other_code(o, i):
+        """¿La ficha i (entrenamiento o prepartido de adulto) ya tiene código y es otro? Cada club saca
+        varias por temporada: "la única ficha" o "el mismo color" mezclaban productos (2026-12-30)."""
+        if o["type"] not in ("training", "prematch") or o["age"] == "kids" or len(o["mpn"]) < 6:
+            return False
+        has = {norm(mpn_of[u]) for u in re.findall(r'url: "([^"]+)"', blocks[i]) if mpn_of.get(u)} | adidas_photo_codes(blocks[i])
+        c = norm(o["mpn"])
+        return bool(has) and not any(h.startswith(c) or c.startswith(h) for h in has)
+
     def same_product(o, i):
         """¿La ficha i ya tiene de Futbol Emotion este mismo producto (otro código de
         fabricante, misma prenda: otra talla, Niño/Juvenil, 2 estrellas)? Mismo rasgo
@@ -276,7 +286,7 @@ def main(argv):
         same = [i for i in ficha_of_mpn.get(o["mpn"], ()) if fld(blocks[i], "teamKey") == o["team"]
                 and fld(blocks[i], "ageGroup") == o["age"]] if o["mpn"] else []
         if len(same) != 1:
-            cands = [i for i in by_key[(o["team"], o["type"], o["age"])] if seasons_equivalent(fld(blocks[i], "season"), o["season"])]
+            cands = [i for i in by_key[(o["team"], o["type"], o["age"])] if seasons_equivalent(fld(blocks[i], "season"), o["season"]) and not other_code(o, i)]
             # El código del fabricante suele ir en la URL o el título de otras tiendas.
             same = [i for i in cands if same_product(o, i) or len(o["mpn"]) >= 6 and o["mpn"].lower() in blocks[i].lower()
                     or len(o["colors"]) == 1 and id_has_color(fld(blocks[i], "id"), o["colors"])]

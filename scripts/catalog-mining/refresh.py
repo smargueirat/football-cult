@@ -104,12 +104,18 @@ def refresh(products_ts_path, picks_json_path, store_name, currency="EUR", dry_r
     skipped_ambiguous = []
     found_keys = set(key_to_indices.keys())
     target_index = {}  # key -> block index to touch, or None to skip
+    from attach_feeds import STORES as CODE_STORES  # aquí: attach_feeds importa este módulo
     from split_picks import explicit_season, seasons_equivalent
     skipped_season = []
     for key, indices in key_to_indices.items():
         if key not in picks or key in exclude_keys:
             continue
         if is_manually_excluded(picks[key].get("link"), picks[key].get("image")):
+            continue
+        # Entrenamiento y prepartido: cada club saca varias por temporada y el título no
+        # dice cuál, así que "la del equipo y tipo" mezclaba colores (68 fichas, 2026-12-30).
+        # Las tiendas con código las cuelga attach_feeds.py, por código.
+        if key.split("|")[1] in ("training", "prematch") and store_name in CODE_STORES:
             continue
         # Si el título dice la temporada, la oferta solo puede ir a una ficha
         # de ESA temporada. Sin esto, en cuanto salía la camiseta 26/27 el

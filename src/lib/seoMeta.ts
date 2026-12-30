@@ -308,6 +308,39 @@ export function jerseyBrand(p: Product): string | undefined {
   return best === "Adidas" ? "adidas" : best;
 }
 
+// La cola del id ("-prematch-azul-oscuro-") va en español o en inglés según quién creó
+// la ficha; en el título, en el idioma de la página (2026-12-30). Orden: es, en, pt, fr, it.
+const TAIL_WORDS: [RegExp, string[]][] = [
+  [/azul oscuro/, ["azul oscuro", "navy", "azul-escuro", "bleu marine", "blu scuro"]],
+  [/darkgreen/, ["verde oscuro", "dark green", "verde-escuro", "vert foncé", "verde scuro"]],
+  [/manga larga/, ["manga larga", "long sleeve", "manga comprida", "manches longues", "manica lunga"]],
+  [/sin mangas/, ["sin mangas", "sleeveless", "sem mangas", "sans manches", "senza maniche"]],
+  [/negro|black/, ["negra", "black", "preta", "noir", "nera"]],
+  [/blanco|white/, ["blanca", "white", "branca", "blanc", "bianca"]],
+  [/rojo|red/, ["roja", "red", "vermelha", "rouge", "rossa"]],
+  [/azul|blue/, ["azul", "blue", "azul", "bleu", "blu"]],
+  [/verde|green/, ["verde", "green", "verde", "vert", "verde"]],
+  [/granate/, ["granate", "burgundy", "grená", "bordeaux", "granata"]],
+  [/rosa|pink/, ["rosa", "pink", "rosa", "rose", "rosa"]],
+  [/gris/, ["gris", "grey", "cinza", "gris", "grigia"]],
+  [/purpura/, ["púrpura", "purple", "roxa", "violet", "viola"]],
+  [/celeste/, ["celeste", "sky blue", "azul-celeste", "bleu ciel", "celeste"]],
+  [/amarillo/, ["amarilla", "yellow", "amarela", "jaune", "gialla"]],
+  [/naranja|orange/, ["naranja", "orange", "laranja", "orange", "arancione"]],
+  [/turquesa/, ["turquesa", "turquoise", "turquesa", "turquoise", "turchese"]],
+  [/marron|brown/, ["marrón", "brown", "marrom", "marron", "marrone"]],
+  [/menta|mint/, ["menta", "mint", "menta", "menthe", "menta"]],
+  [/crema/, ["crema", "cream", "creme", "crème", "crema"]],
+  [/multicolor/, ["multicolor", "multicolour", "multicolor", "multicolore", "multicolore"]],
+  [/rayas/, ["a rayas", "striped", "às riscas", "rayé", "a righe"]],
+  [/caballo/, ["Año del Caballo", "Year of the Horse", "Ano do Cavalo", "Année du Cheval", "Anno del Cavallo"]],
+  [/jacket/, ["chaqueta", "jacket", "casaco", "veste", "giacca"]],
+];
+function tailWords(tail: string, locale: HubLocale): string {
+  const n = ["es", "en", "pt", "fr", "it"].indexOf(locale);
+  return TAIL_WORDS.reduce((t, [re, w]) => t.replace(new RegExp(`(?<![\\p{L}-])(?:${re.source})(?![\\p{L}-])`, "u"), w[n]), tail);
+}
+
 function jerseyTitles(locale: HubLocale) {
   return memo(`camisetas:${locale}`, () =>
     uniqueTitles(products, (p) => jerseyBase(p, locale), [
@@ -322,7 +355,7 @@ function jerseyTitles(locale: HubLocale) {
           .split("-")
           .filter((w) => w !== kit && !/^(retro|\d{4,6}|women|kids|mens)$/.test(w))
           .map((w) => (w in typeNames ? typeNames[w as keyof typeof typeNames][locale].toLowerCase() : w));
-        return tail.length ? tail.join(" ") : undefined;
+        return tail.length ? tailWords(tail.join(" "), locale) : undefined;
       },
       (p) => productCode(p.offers),
     ]),

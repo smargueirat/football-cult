@@ -5628,3 +5628,17 @@ eBay rotation IT, ES, US, then FR, DE, GB (day-of-year 364 mod 3 = 1). No 429s: 
 - **Sporting** and **Sportotal** (Argentina, no commission, `vtex_ar_feed.py`): Sporting's robots.txt forbids `/api/`, so it is read from its sitemap plus the product pages whose URL carries one of our codes (~200/night). Sportotal allows the VTEX search but not `O=`. Both use the same Argentine boot sizes as Newsport (Sporting checked by barcode, Sportotal by its size range). Free shipping from $159,999; the cost below that is not published. Checked and useless (no code matches): Megasports, Ferreira Sport, Moov. Shopify stores (Kelme, Hummel, Castore, Betis) answer 429 to bots: leave them.
 - **Gear guard**: `refresh_gear.py` no longer compares line counts (download_feeds.py already rejects cut files). That second guard froze DeporteOutlet's gear prices from 12-21 to 12-29.
 - **Sportsafe UK** renamed the category "Football Accessories" to "Football".
+
+## Camisetas de entrenamiento y prepartido: una ficha por código (2026-12-30)
+
+Cada club saca varias por temporada y los títulos no dicen cuál ("Camiseta de entrenamiento X 26/27"), así que
+la minería por equipo + tipo juntaba colores y prendas distintas en una ficha. Se separaron a mano, con código y
+foto, en 94 fichas nuevas (`{equipo}-{tipo}-{color|away|third|halfzip|manga-larga}-{temporada}`); la ficha vieja
+conserva su URL. Para que no se vuelvan a mezclar:
+
+- `refresh.py` no toca training/prematch de las tiendas con código: las cuelga `attach_feeds.py`, por código.
+- `mine_futbolemotion_jerseys.py` (`other_code`) crea ficha si la que hay tiene otro código.
+- `tradetracker_convert.py` agrega "Niño" al título cuando solo lo dice la URL (Futbol Factory: 30 ofertas de
+  niño estaban en fichas de adulto).
+- `scripts/gear-mining/check_mixed.py` cuenta cada noche las que queden (hoy 3: la tienda publica el código de otra).
+- El color de la cola del id sale traducido en el título (`TAIL_WORDS`, `src/lib/seoMeta.ts`).
