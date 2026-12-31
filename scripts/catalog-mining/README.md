@@ -5663,3 +5663,16 @@ en la línea "attach_feeds fichas nuevas" y no se crea; `-v` las lista.
   de hincha con licencia (PlanetFoot "FC BARCELONE"/"PSG"), que no son las de entrenamiento del club y se dejan fuera.
   ForumSport manda el código de Nike/Puma sin color: solo se crean con `--sure`, tras mirar la foto.
 - Nike y Castore de niño vienen en S/M/L: valen para una ficha de niño si el título lo dice (+36 ofertas de ForumSport).
+
+## Daily pass (2026-12-31)
+
+eBay rotation ES, US, IT, then FR, DE, GB (day-of-year 365 mod 3 = 2). No 429s, 20 teams each: ES 180/412 and IT 200/412 cycle 5, US 220/412 cycle 8, FR 180/412 and DE 160/412 cycle 2, GB 20/52 cycle 24. eBay answered slowly (08:01-09:47 UTC). Pro:Direct skipped (files from 12-20) and Soicos too (no Chrome). **Sport is Good FR: the morning download failed and Awin served the retry at ~10 KB/s, so it was stopped; that store was mined from the 12-30 file and its offers were not refreshed.** Boots / gear not re-run.
+
+- CSV feeds: new `como-fourth-202526` (adidas x Rhude, the club's official fourth kit, 275 EUR). Offers: Boca away (AdidasCO KD1518), Tottenham home (Subside II1897), Italy women's away 2025 (AdidasCO JF0600). Not added: FootStoreES "Túnez Pro 2026/27" (34255UW, presumably the authentic version; that store is already on the ficha). Women and kids: otherwise the known reject set.
+- **Crystal Palace home 26/27 had no buyable offer**: its FootStoreFR and SIG FR lines were the third shirt (600153300001), sold out, and they blocked the real home (600153340001 "Eagle S", in stock) because the store "was already there". Replaced by hand. If a ficha has only sold-out lines, check that their code is the right kit.
+- eBay: 23 new fichas (Thailand home/away/third 26/27, checked against the Footy Headlines release photo; Burnley away 25/26, Millwall GK 26/27, kids France 2025 / Barcelona away / Wolves third, 15 retro) and about 60 offers. `tailandia-home-2026` / `-away-2026` aliases now point to the 26/27 fichas. Dropped after creating them: Sunderland away 25/26 at $125+20, a sponsorless Crystal Palace 24/25 render, a "25/26" Betis kids shirt that is another season, and two twins (Wolves 1998/00, Tottenham 1999/01).
+- `ebay_gb_retro.py`: 3 inserted, 2 kept (the Newcastle 97/99 was Score Draw). 272 rejected item ids blocklisted. 133 same-listing prices patched.
+- **`grep` in this shell is ugrep and `grep -oP '^    id: ...'` over products.ts skips a few lines**: count and dupe-check ids in Python.
+- `mine_women.py` was killed for lack of memory when run next to `miss.py` (both read the 2.9 GB SIG FR file): run them one after the other.
+- Telegram dropped the connection after 3 of 10. A plain re-run would start the quota again; the remaining 6 (boots and gear) were sent with `--max 6` and the shirts quota at 0. The 4th message is marked as sent but may not have gone out.
+- Tickets 1781 (10 new, 19 dropped). GTIN 32680 of 49720. Colours 10 new. Price drops 1648. Totals: 6986 -> 7010 fichas.
