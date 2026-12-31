@@ -116,7 +116,7 @@ FREE_FROM = {"Reebok DE": (50, 5.99), "Reebok UK": (50, 5.99), "PlanetFoot": (30
 LINE_RE = re.compile(
     r'^(      \{ store: "(?P<store>[^"]+)", price: )(?P<price>[\d.]+)(, shipping: )(?P<ship>[\d.]+)'
     r'(, currency: "[A-Z]+", url: ")(?P<url>[^"]+)(", (?:title: "(?P<title>(?:[^"\\]|\\.)*)", )?inStock: )'
-    r'(?P<stock>true|false)(, sizes: \[)(?P<sizes>[^\]]*)(\], imageUrl: "[^"]*" \},)$')
+    r'(?P<stock>true|false)(, (?:version: "[^"]*", )?sizes: \[)(?P<sizes>[^\]]*)(\](?:, imageUrl: "[^"]*")? \},)$')
 ADULT = ["XS", "S", "M", "L", "XL", "XXL", "3XL", "4XL"]
 ADULT_MAP = {"XS": "XS", "S": "S", "M": "M", "L": "L", "XL": "XL", "2XL": "XXL", "XXL": "XXL",
              "3XL": "3XL", "XXXL": "3XL", "4XL": "4XL", "XXXXL": "4XL"}
