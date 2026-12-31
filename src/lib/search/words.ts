@@ -105,17 +105,24 @@ const CATEGORY_WORDS = { national: "selecciones seleccion selecao selections nat
 export const splitWords = (q: string) => fold(q).split(" ").filter(Boolean);
 /** Todas las palabras, en cualquier orden y por su comienzo: "boca 1993" encuentra
  *  "Boca Juniors 1993-95"; "tri" no encuentra "Patria". `hay` ya pasó por fold(). */
-export const hasWords = (hay: string, words: string[]) => words.every((w) => hay.startsWith(w) || hay.includes(` ${w}`));
+export const hasWords = (hay: string, words: string[]) =>
+  words.every((w, i) => hay.startsWith(w) || hay.includes(` ${w}`) || hasCode(hay, w) || hasCode(hay, (words[i - 1] ?? "") + w) || hasCode(hay, w + (words[i + 1] ?? ""))) ||
+  hasCode(hay, words.join(""));
+
+/** Código de fabricante, entero o su comienzo ("fq8446", "FQ8446-446"). Van en el
+ *  texto con "#" delante y desde 5 letras: si no, "vapor 16" traía los Puma 16xxxx. */
+export const isCode = (w: string) => w.length >= 5 && /\d/.test(w);
+const hasCode = (hay: string, w: string) => isCode(w) && hay.includes(` #${w}`);
 
 // Se arma una vez por ficha, no en cada tecla.
 const cache = new WeakMap<object, string>();
-function cached<T extends object>(item: T, build: () => string): string {
+function cached<T extends object>(item: T & { codes?: string }, build: () => string): string {
   let h = cache.get(item);
-  if (h === undefined) cache.set(item, (h = fold(build())));
+  if (h === undefined) cache.set(item, (h = fold(build()) + (item.codes ? ` #${item.codes.replaceAll(" ", " #")}` : "")));
   return h;
 }
 
-export function jerseyHay(p: Product): string {
+export function jerseyHay(p: Product & { codes?: string }): string {
   return cached(p, () => {
     // "retro" solo entra si es vintage de verdad: si no, traería reediciones
     // modernas etiquetadas "retro" por la minería. Las de 2007+ se buscan
@@ -136,32 +143,37 @@ export function jerseyHay(p: Product): string {
   });
 }
 
-export const bootHay = (b: { brand: string; model: string }) => cached(b, () => `${b.brand} ${b.model} ${BOOT_WORDS}`);
+export const bootHay = (b: { brand: string; model: string; codes?: string }) => cached(b, () => `${b.brand} ${b.model} ${BOOT_WORDS}`);
 
 /** Guantes, pelotas, ropa, entrenamiento: el nombre de la tienda (ES o FR) y el traducido que se ve en la tarjeta. */
 const GEAR_WORDS: Record<string, string> = {
-  shorts: "shorts pantalon corto bermudas",
-  jacket: "camperas chaquetas",
-  pants: "pantalones joggings",
-  socks: "medias calcetines",
-  sweatshirt: "buzos sudaderas hoodies",
+  shorts: "shorts pantalon corto pantalones cortos bermudas calcao calcoes pantaloncini",
+  jacket: "camperas chaquetas jackets jaquetas vestes giacche",
+  pants: "pantalones joggings pants calcas pantaloni",
+  socks: "medias calcetines socks meias chaussettes calzettoni",
+  sweatshirt: "buzos sudaderas hoodies poleras sweatshirts felpe",
   polo: "polos chombas",
-  set: "conjuntos chandal",
+  set: "conjuntos chandal tracksuits survetements tute",
   tshirt: "remeras camisetas",
   shinguards: "canilleras espinilleras",
   bag: "bolsos mochilas",
 };
-export const gearHay = (i: { brand: string; model: string; type?: string }, shown: string) =>
-  cached(i, () => `${i.brand} ${i.model} ${shown} ${GEAR_WORDS[i.type ?? ""] ?? ""} ${FILLER}`);
+/** Lo que nombra la sección entera: "guantes predator" en Guantes busca predator. */
+const SECTION_WORDS: Record<string, string> = {
+  guantes: "guantes gloves luvas gants guanti portero",
+  pelotas: "pelotas balones balls bolas ballons palloni pallone",
+};
+export const gearHay = (i: { brand: string; model: string; type?: string; codes?: string }, shown: string, section = "") =>
+  cached(i, () => `${i.brand} ${i.model} ${shown} ${GEAR_WORDS[i.type ?? ""] ?? ""} ${SECTION_WORDS[section] ?? ""} ${FILLER}`);
 export const ticketHay = (t: { event: string; competition: string; venue: string; city?: string }) =>
-  cached(t, () => `${t.event} ${t.competition} ${t.venue} ${t.city ?? ""} entradas tickets ${FILLER}`);
+  cached(t, () => `${t.event} ${t.competition} ${t.venue} ${t.city ?? ""} entradas tickets ingressos bilhetes billets biglietti biglietto ${FILLER}`);
 
 const SECTIONS = [
   { path: "/guantes", key: "guantes", re: /^(guantes?|gloves?|luvas?|gants?|guanti)$/ },
   { path: "/pelotas", key: "pelotas", re: /^(pelotas?|balon(es)?|balls?|bolas?|ballons?|pallon[ei])$/ },
   { path: "/tickets", key: "tickets", re: /^(entradas?|tickets?|ingressos?|bilhetes?|billets?|bigliett[oi])$/ },
   { path: "/ropa", key: "ropa", re: /^(shorts?|pantalon(es)?|pantaloncini|camperas?|chaquetas?|jackets?|buzos?|sudaderas?|hoodies?|medias|calcetines|socks|chandal|tracksuits?|poleras?|mochilas?|canilleras|espinilleras|calcao|meias|jaquetas?|veste|short)$/ },
-  { path: "/botas", key: "botas", re: /^(botas?|botin(es)?|chuteiras?|boots?|cleats|crampons|scarp[ei]|scarpini)$/ },
+  { path: "/botas", key: "botas", re: /^(botas?|botin(es)?|chuteiras?|boots?|cleats|crampons|scarp[aei]|scarpini)$/ },
 ] as const;
 
 /** Sección que nombra la búsqueda ("guantes boca" -> Guantes), para derivar cuando acá no hay nada. */

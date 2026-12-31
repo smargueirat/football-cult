@@ -12,7 +12,8 @@ import { brandNames, isClassicKit, isVintageRetro, kitOf, offerShipsTo, typeName
 import { formatOfferMoney, offerTotalInEUR, type OfferCurrencyCode } from "@/lib/offerMoney";
 import { countDistinctRetailers, storeDisplayName } from "@/lib/retailerFamily";
 import { localizeGearModel, localizeGearColour } from "@/lib/gearText";
-import { productCode, productMpn } from "@/lib/offerGtin";
+import { gearCode, gearMpn, productCode } from "@/lib/offerGtin";
+export { gearMpn };
 import { archive, lastChangeDate } from "@/lib/priceArchive";
 import { COLOR_LABEL_KEY } from "@/lib/colorClassify";
 import { bootColorKey } from "@/lib/catalogTags";
@@ -471,40 +472,6 @@ function gearBase(section: GearSection, item: GearLike, locale: HubLocale): stri
   if (cut > 0) t = t.slice(0, cut);
   if (brand && !t.toLowerCase().includes(brand.toLowerCase())) t = `${t} ${brand}`;
   return t + colour;
-}
-
-// Nike "fq8331-800", Puma "109139-01", adidas "ie1802", y el genérico.
-const SKU_TAIL = /-([a-z]{2}\d{4}-\d{3}|\d{6}-\d{2}|(?=[a-z0-9]*\d)(?=[a-z0-9]*[a-z])[a-z0-9]{5,12}|\d{6,})$/;
-/** Código de fabricante de una ficha de equipamiento que se puede MOSTRAR
- *  (texto, <title>, JSON-LD `mpn`): el MPN del feed o, si no, el de gearCode
- *  solo con forma de código real de adidas ("IE1802"), Nike ("FQ8331-800",
- *  "893873-100") o Puma ("107771-01"). gearCode a secas también devuelve
- *  restos del nombre de la foto ("2025-12", "033200-FTW") que sirven para
- *  desempatar títulos pero no como dato. */
-export function gearMpn(item: GearLike): string | undefined {
-  const mpn = productMpn([...item.offers]);
-  if (mpn) return mpn.toUpperCase();
-  const c = gearCode(item);
-  return c && /^(?:[A-Z]{2}\d{4}(?:-\d{3})?|\d{6}-\d{2,3})$/.test(c) ? c : undefined;
-}
-
-function gearCode(item: GearLike): string | undefined {
-  const mpn = productMpn([...item.offers]);
-  if (mpn) return mpn.toUpperCase();
-  const m = item.id.match(SKU_TAIL);
-  if (m) return m[1].toUpperCase();
-  // Ropa/equipamiento: la referencia del fabricante va en el nombre de la
-  // foto ("acerbis_0012185.041_...", "3814_89_glasgow_2_0"), la misma clave
-  // estable de gear_ids.json.
-  for (const o of item.offers) {
-    const raw = o.imageUrl ?? "";
-    const inner = raw.includes("url=") ? (new URLSearchParams(raw.slice(raw.indexOf("?") + 1)).get("url") ?? raw) : raw;
-    const file = inner.split("?")[0].split(/[/:]/).pop()?.replace(/\.(jpe?g|png|webp)$/i, "") ?? "";
-    const rest = file.replace(/^[a-z]+[_-]/i, "");
-    const m = rest.match(/^([a-z]{0,3}\d{3,}[a-z0-9]*)[_.-]([0-9a-z]{2,3})(?=[_.-]|$)/i) ?? rest.match(/()([a-z]{1,3}\d{4,}[a-z0-9]*)/i);
-    if (m) return (m[1] ? `${m[1]}-${m[2]}` : m[2]).toUpperCase();
-  }
-  return undefined;
 }
 
 function colourOf(item: GearLike, locale: HubLocale): string | undefined {

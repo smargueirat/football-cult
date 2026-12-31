@@ -12,7 +12,7 @@ import { bootProducts } from "@/data/boots";
 import { ticketProducts, type TicketProduct } from "@/data/tickets";
 import { ticketHasRealComparison } from "@/lib/offerMoney";
 import { ticketTeams } from "@/lib/ticketHubs";
-import { productsResolved } from "@/lib/offerGtin";
+import { productsResolved, searchCodes } from "@/lib/offerGtin";
 import { orderBoots, orderJerseys, orderWeek, weekRank } from "@/lib/weeklyOrder";
 import { isClassicKit, kitOf, shipsAnywhere } from "@/lib/productMeta";
 import { bootLinesOf, isKidsBoot } from "@/lib/bootLines";
@@ -36,8 +36,8 @@ let data: { jerseys: CatalogJersey[]; boots: CatalogBoot[]; tickets: TicketProdu
 /** Catálogo con color (por foto) y gama ya resueltos: el navegador no carga esos mapas. */
 export function catalogData() {
   data ??= {
-    jerseys: productsResolved().map((p) => ({ ...p, colorKey: productColorKey(p) })),
-    boots: bootProducts.map((b) => ({ ...b, colorKey: bootColorKey(b.id), tier: bootTierInfo(b.id)?.tier ?? null })),
+    jerseys: productsResolved().map((p) => ({ ...p, colorKey: productColorKey(p), codes: searchCodes(p) })),
+    boots: bootProducts.map((b) => ({ ...b, colorKey: bootColorKey(b.id), tier: bootTierInfo(b.id)?.tier ?? null, codes: searchCodes(b) })),
     tickets: ticketProducts,
   };
   return data;

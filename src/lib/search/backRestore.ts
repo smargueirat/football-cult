@@ -61,6 +61,23 @@ export function useKept<T>(name: string, initial: T): [T, Dispatch<SetStateActio
   return [value, setValue];
 }
 
+/** La búsqueda de un listado que no usa SearchFilterContext. Entra por ?q= (el
+ *  enlace "Guantes" de una búsqueda hecha en Clubes) y lo saca de la URL: si
+ *  quedara, al volver atrás o recargar pisaría lo que se escribió después. */
+export function useKeptQuery() {
+  const [query, setQuery] = useKept("q", "");
+  useEffect(() => {
+    const url = new URL(window.location.href);
+    const q = url.searchParams.get("q");
+    if (!q) return;
+    setQuery(q);
+    url.searchParams.delete("q");
+    // Después del montaje: antes, el router todavía no escucha replaceState.
+    setTimeout(() => window.history.replaceState(null, "", url));
+  }, [setQuery]);
+  return [query, setQuery] as const;
+}
+
 /** Vuelve al mismo lugar cuando el listado ya tiene lo que tenía al irse (`ready`). */
 export function useKeepScroll(ready: boolean) {
   const path = usePathname();

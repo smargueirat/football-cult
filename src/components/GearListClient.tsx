@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import BackToCatalogLink from "./BackToCatalogLink";
+import CodeHits from "./CodeHits";
 import GearCard from "./GearCard";
 import Chip from "./Chip";
 import ScrollArrowRow from "./ScrollArrowRow";
@@ -15,7 +16,7 @@ import { localizeGearColour, localizeGearModel } from "@/lib/gearText";
 import { offerTotalInEUR, type OfferCurrencyCode } from "@/lib/offerMoney";
 import { markCatalogVisited } from "@/lib/search/catalogVisit";
 import { useSearchFilter } from "@/lib/search/SearchFilterContext";
-import { useKeepScroll, useKept } from "@/lib/search/backRestore";
+import { useKeepScroll, useKept, useKeptQuery } from "@/lib/search/backRestore";
 import { gearHay, hasWords, splitWords } from "@/lib/search/words";
 import { offersWithSize, sortedSizes } from "@/lib/sizeScope";
 
@@ -78,7 +79,7 @@ export default function GearListClient({
 }) {
   const { t, locale } = useLanguage();
   const { countryCode, country } = useCountry();
-  const [query, setQuery] = useKept("q", "");
+  const [query, setQuery] = useKeptQuery();
   const [visible, setVisible] = useKept("n", PAGE_SIZE);
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [sortBy, setSortBy] = useKept<SortKey>("sort", relevance ? "relevance" : "priceAsc");
@@ -137,7 +138,7 @@ export default function GearListClient({
       ? items.map((i) => ({ ...i, offers: offersWithSize(i.offers, [sizeFilter]) })).filter((i) => i.offers.length > 0)
       : items;
     const base = pool.filter((i) => {
-      if (words.length && !hasWords(gearHay(i, localizeGearModel(i.model, i.brand, locale)), words)) return false;
+      if (words.length && !hasWords(gearHay(i, localizeGearModel(i.model, i.brand, locale), basePath), words)) return false;
       if (typeFilter && i.type !== typeFilter) return false;
       if (!shipsAnywhere(i.offers, countryCode)) return false;
       if (brandFilter && i.brand !== brandFilter) return false;
@@ -147,7 +148,7 @@ export default function GearListClient({
     const total = (p: GearProductLike) => Math.min(...offersForCountry(p.offers, countryCode).map(offerTotalInEUR));
     if (sortBy === "relevance") return base; // el orden del array ya es el de relevancia
     return [...base].sort((a, b) => (sortBy === "priceAsc" ? total(a) - total(b) : total(b) - total(a)));
-  }, [items, query, typeFilter, brandFilter, sizeFilter, colourFilter, sortBy, countryCode, locale]);
+  }, [items, query, typeFilter, brandFilter, sizeFilter, colourFilter, sortBy, countryCode, locale, basePath]);
 
   useKeepScroll(!pending || filtered.length >= visible);
 
@@ -220,9 +221,17 @@ export default function GearListClient({
         pending ? (
           <div className="mt-4 h-72 w-full animate-pulse rounded-2xl bg-[#C9A24B]/10" />
         ) : (
-          <p className="mt-6 text-sm text-[#675c44]">
-            {query.trim() || activeFilterCount ? CONV[locale].noGearMatch : CONV[locale].sectionNoShip.replace("{country}", country.name[locale])}
-          </p>
+          <div className="mt-6 flex flex-col items-start gap-3">
+            <p className="text-sm text-[#675c44]">
+              {query.trim() || activeFilterCount ? CONV[locale].noGearMatch : CONV[locale].sectionNoShip.replace("{country}", country.name[locale])}
+            </p>
+            <CodeHits query={query} />
+            {query.trim() && (
+              <button onClick={() => { setQuery(""); resetPage(); }} className="text-sm text-[#1B3B2B] underline underline-offset-4">
+                {t.search.clearAria}
+              </button>
+            )}
+          </div>
         )
       )}
 

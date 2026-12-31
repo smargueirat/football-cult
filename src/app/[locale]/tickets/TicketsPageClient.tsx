@@ -11,7 +11,7 @@ import FilterSheet from "@/components/FilterSheet";
 import SortDropdown from "@/components/SortDropdown";
 import { useLanguage } from "@/lib/i18n/LanguageContext";
 import { markCatalogVisited } from "@/lib/search/catalogVisit";
-import { useKeepScroll, useKept } from "@/lib/search/backRestore";
+import { useKeepScroll, useKept, useKeptQuery } from "@/lib/search/backRestore";
 import { hasWords, splitWords, ticketHay } from "@/lib/search/words";
 import { useCatalogPool } from "@/lib/useCatalogPool";
 import { ticketHasRealComparison } from "@/lib/offerMoney";
@@ -63,7 +63,7 @@ export default function TicketsPageClient({
     [all, forcedClub, forcedCompetition],
   );
   const comparedCount = useMemo(() => (loaded ? pool.filter((p) => ticketHasRealComparison(p.offers)).length : seed.compared), [pool, loaded, seed.compared]);
-  const [query, setQuery] = useKept("q", "");
+  const [query, setQuery] = useKeptQuery();
   const [visible, setVisible] = useKept("n", PAGE_SIZE);
   const [filtersOpen, setFiltersOpen] = useState(false);
   const [sortBy, setSortBy] = useKept<SortKey>("sort", "dateAsc");

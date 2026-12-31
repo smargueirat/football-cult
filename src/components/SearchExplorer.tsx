@@ -55,6 +55,7 @@ import {
 } from "@/lib/search/SearchFilterContext";
 import { markCatalogVisited } from "@/lib/search/catalogVisit";
 import { useKeepScroll } from "@/lib/search/backRestore";
+import CodeHits from "./CodeHits";
 import { bootHay, hasWords, jerseyHay, sectionForQuery, splitWords } from "@/lib/search/words";
 import { COLOR_LABEL_KEY, COLOR_ORDER, COLOR_SWATCH, type ColorKey } from "@/lib/colorClassify";
 import PriceRangeSlider from "./PriceRangeSlider";
@@ -93,8 +94,8 @@ export interface SearchExplorerProps {
 
 /** Primeras fichas (en el HTML) y adónde pedir el resto: ver catalogSeed.ts. */
 /** Fichas del buscador con color y gama ya resueltos en el servidor (catalogTags.ts). */
-export type CatalogJersey = Product & { colorKey: ColorKey };
-export type CatalogBoot = BootProduct & { colorKey: ColorKey | null; tier: BootTier | null };
+export type CatalogJersey = Product & { colorKey: ColorKey; codes?: string };
+export type CatalogBoot = BootProduct & { colorKey: ColorKey | null; tier: BootTier | null; codes?: string };
 
 export interface CatalogSeed {
   jerseys: CatalogJersey[];
@@ -651,12 +652,12 @@ export default function SearchExplorer({
         ? seed.jerseysTotal
         : seed.jerseysTotal + seed.bootsTotal;
 
-  // Sin nada que mostrar: a la sección que nombra la búsqueda ("guantes") o,
+  // Sin nada que mostrar: a la sección que nombra la búsqueda ("guantes"), ya buscada, o,
   // desde una categoría, a la misma búsqueda en todo el catálogo.
   const named = sectionForQuery(query);
   const elsewhere =
     named && !(named.path === "/botas" && effectiveSection === "boots")
-      ? { href: named.path, label: t[named.key].navLabel }
+      ? { href: `/${locale}${named.path}?q=${encodeURIComponent(query.trim())}`, label: t[named.key].navLabel }
       : query.trim() && (forcedSection || forcedType || forcedCategory || forcedAgeGroup || forcedTeam || forcedDecade)
         ? { href: `/${locale}?q=${encodeURIComponent(query.trim())}`, label: CONV[locale].searchAll }
         : undefined;
@@ -884,6 +885,7 @@ export default function SearchExplorer({
           <p className="text-[#675c44]">
             {query.trim() ? t.search.noResults.replace("{query}", query.trim()) : CONV[locale].noGearMatch}
           </p>
+          <CodeHits query={query} />
           {elsewhere && (
             <Link href={elsewhere.href} className="vintage-plaque rounded-xl px-5 py-2.5 text-sm font-semibold">
               {elsewhere.label} →

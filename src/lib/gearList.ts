@@ -1,5 +1,6 @@
 import { offerHash } from "@/lib/go";
 import { offerTotalInEUR, type OfferCurrencyCode } from "@/lib/offerMoney";
+import { searchCodes } from "@/lib/offerGtin";
 import { teamNames } from "@/lib/productMeta";
 
 // Versión liviana de una ficha de equipamiento para los listados: el
@@ -14,6 +15,8 @@ type FullItem = { id: string; brand: string; model: string; colour: string; type
 export type SlimGearItem = Omit<FullItem, "offers" | "type"> & {
   type: string;
   img: string;
+  /** Códigos de fabricante, para el buscador (searchCodes). */
+  codes?: string;
   offers: { store: string; price: number; priceMax?: number; shipping: number; currency: Currency; sizes: string[]; sizePrices?: { size: string; price: number }[]; h: string }[];
 };
 
@@ -25,6 +28,7 @@ export function slimGear(items: readonly FullItem[], section?: GearListSection):
     colour: p.colour,
     type: p.type ?? "",
     img: p.offers[0]?.imageUrl ?? "",
+    codes: searchCodes(p),
     offers: p.offers.map((o) => ({
       store: o.store,
       price: o.price,
@@ -87,7 +91,7 @@ const INITIAL = 48;
 
 export function gearListProps(items: SlimGearItem[], section: GearListSection): GearListProps {
   // ?v= cambia con los datos: el JSON se cachea un año en el navegador sin servir uno viejo.
-  const v = offerHash(items.map((p) => `${p.id}:${p.offers.map((o) => `${o.h}${o.price}${o.shipping}`).join()}`).join("|"));
+  const v = offerHash(items.map((p) => `${p.id}:${p.codes}:${p.offers.map((o) => `${o.h}${o.price}${o.shipping}`).join()}`).join("|"));
   const first = section === "ropa" ? items : [...items].sort((a, b) => totalEUR(a) - totalEUR(b));
   return { initial: first.slice(0, INITIAL), total: items.length, url: `/api/gear-list/${section}?v=${v}` };
 }

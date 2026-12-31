@@ -37,7 +37,8 @@ export function useCatalogPool<T>(initial: T[], url: string | undefined, eager: 
         .then((all) => live && setItems(all as T[]))
         .catch(() => {});
     };
-    if (eager) go();
+    // Ya pedido (el país cambió con la descarga en curso) o llega con ?q=: también de entrada.
+    if (eager || inflight.has(url) || new URLSearchParams(window.location.search).get("q")) go();
     else events.forEach((e) => window.addEventListener(e, go, { capture: true, passive: true }));
     return () => {
       live = false;
