@@ -5676,3 +5676,13 @@ eBay rotation ES, US, IT, then FR, DE, GB (day-of-year 365 mod 3 = 2). No 429s, 
 - `mine_women.py` was killed for lack of memory when run next to `miss.py` (both read the 2.9 GB SIG FR file): run them one after the other.
 - Telegram dropped the connection after 3 of 10. A plain re-run would start the quota again; the remaining 6 (boots and gear) were sent with `--max 6` and the shirts quota at 0. The 4th message is marked as sent but may not have gone out.
 - Tickets 1781 (10 new, 19 dropped). GTIN 32680 of 49720. Colours 10 new. Price drops 1648. Totals: 6986 -> 7010 fichas.
+
+## Daily pass (2027-01-01)
+
+eBay rotation IT, ES, US, then FR, DE, GB (day-of-year 1 mod 3 = 1). No 429s, 20 teams each: IT 220/412 and ES 200/412 cycle 5, US 240/412 cycle 8, FR 200/412 and DE 180/412 cycle 2, GB 40/52 cycle 24. Pro:Direct skipped (files from 12-20) and Soicos too (no Chrome). Boots / gear not re-run (32/32 feeds OK). Women: only the known reject set.
+
+- **A Bash call over 600 s goes to the background and is killed 10 minutes later.** IT, ES and US were cut that way (eBay was slow again), and `ebay_mine_cycle.py` only saved its state at the end. It now saves `done_teams` after every team (`quota_window` still only at the end, so a cut batch can be resumed: pass the number of teams left). Launch the chain with `run_in_background` and a long timeout and poll it in the same turn; a `setsid`/`nohup` launch is refused in auto mode.
+- CSV feeds: new `guingamp-away-202526` (Kappa 35275BW "Neo 2026" = 25/26, like its home), `barcelona-away-202627-kids` (II1852-505) and `barcelona-goalkeeper-away-202627-kids` (IO8337-013, grey with the Kobe logo). Offer: Egypt home (Subside 783552-01). Dropped: AdidasES Roma third KB8715 (women's), FJH Las Palmas third (same set as 12-04), blank Tiro/Academy shirts that `codes.py` matches to Gimnàstic and Mallorca.
+- eBay: 18 new fichas (Burnley home, Man City GK and Milan third GK 25/26, River pre-match 2026, 14 retro) and 47 offers. Removed from `acmilan-third-202526-kids`: a 24/25 third (Puma grey/mint). Dropped: FR +2.78 seller, an "England" GK that is the USA's, a Newcastle third that is Everton's, prints, long sleeves, same-photo cross-listings.
+- `ebay_gb_retro.py`: 6 inserted, 4 kept (a **used** Man City "6/10" and an Inter 08/09 remake with a yellow Pirelli went out). 177 rejected item ids blocklisted. 257 same-listing prices patched.
+- Tickets 1780 (4 new, 5 dropped). GTIN 32542 of 49671. Colours 13 new. Price drops 1924. Totals: 6989 -> 7010 fichas.

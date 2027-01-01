@@ -220,6 +220,11 @@ def mine_batch(out_dir, batch_size=DEFAULT_BATCH_SIZE, marketplace_id="EBAY_US",
         else:
             consecutive_rate_limited = 0
             newly_done.append(team_key)
+            # Por equipo, no al final: una corrida cortada a medias perdía todo
+            # el avance del lote (2026-12-29 y 2027-01-01).
+            # quota_window solo al terminar: si se corta, se puede seguir.
+            state["done_teams"] = sorted(done | set(newly_done))
+            save_state(state, marketplace_id)
 
         if consecutive_rate_limited >= MAX_CONSECUTIVE_RATE_LIMITED:
             print(f"{MAX_CONSECUTIVE_RATE_LIMITED} consecutive teams rate-limited -- quota's exhausted "
