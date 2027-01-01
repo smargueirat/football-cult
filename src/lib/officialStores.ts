@@ -67,9 +67,12 @@ type PhotoOffer = { store: string; title?: string; imageUrl?: string; inStock?: 
 // "-00-S-M" de Forum Sport siempre va con modelo (mirado en 60 fotos, 2027-01-01: la tercera
 // del City 26/27 abría con las espaldas de Futbol Emotion).
 const PRODUCT_ONLY = /front_center_view|_01_laydown|blazimg\.com.+[-_]1\.(?:webp|jpe?g|png)/i;
-// Futbol Emotion alterna frente y espalda en la "-1.jpg" (City y Real Madrid 26/27 abrían de espaldas): detrás de las demás.
-const ON_MODEL = /_21_model|on_model|medias-\d+-00-S-M|futbolemotion\.com/i;
-const photoRank = (url?: string) => (url && PRODUCT_ONLY.test(url) ? 0 : url && ON_MODEL.test(url) ? 2 : 1);
+const ON_MODEL = /_21_model|on_model|medias-\d+-00-S-M/i;
+// Futbol Emotion alterna frente y espalda en la "-1.jpg" de las camisetas (City y Real Madrid
+// 26/27 abrían de espaldas): detrás de la foto de otra tienda oficial, si la hay. No detrás de
+// las de vendedores (eBay, Amazon), que son peores.
+const MAYBE_BACK = /imagesarticulos\/\d+\/\d+\/camiseta|\/maillot[^/]*_messi/i; // y la de PlanetFoot con el dorsal de Messi
+const photoRank = ({ imageUrl: url = "" }: PhotoOffer) => (PRODUCT_ONLY.test(url) ? 0 : ON_MODEL.test(url) ? 2 : 1);
 
 /** Ofertas con foto, la de `preferred` primero y las de tiendas con marca de agua al final.
  *  Entre las limpias, primero las de la misma prenda que `preferred` (revisión 12-22: la
@@ -80,7 +83,11 @@ export function photoOrder<T extends PhotoOffer>(preferred: T | undefined, offer
   const key = preferred && variantKey(preferred);
   // Foto de producto solo antes que con modelo (pedido 12-22: la de Futbol Emotion del
   // Real Madrid 26/27 es un modelo de espaldas). sort es estable: el resto no cambia de orden.
-  const clean = pool.filter((o) => !hasWatermarkedPhotos(o.store)).sort((a, b) => photoRank(a.imageUrl) - photoRank(b.imageUrl));
+  const clean = pool.filter((o) => !hasWatermarkedPhotos(o.store));
+  const back = (o: T) => MAYBE_BACK.test(o.imageUrl ?? "");
+  const demote = clean.some(back) && clean.some((o) => !back(o) && !isMarketplace(o.store));
+  const rank = (o: T) => (demote && (back(o) || isMarketplace(o.store)) ? 3 : photoRank(o));
+  clean.sort((a, b) => rank(a) - rank(b));
   return [...clean.filter((o) => variantKey(o) === key), ...clean.filter((o) => variantKey(o) !== key),
     ...pool.filter((o) => hasWatermarkedPhotos(o.store))];
 }

@@ -25,3 +25,10 @@ if (mal.length) {
   process.exit(1);
 }
 console.log(`ok: ${CASOS.length + 1} casos`);
+
+// 2027-01-01: la "-1.jpg" de camiseta de Futbol Emotion puede ser la espalda. Cede ante otra tienda oficial, no ante eBay.
+const fe = { store: "Futbol Emotion", title: "Camiseta Primera Equipación", imageUrl: "https://www.futbolemotion.com/imagesarticulos/1/750/camiseta-puma-1.jpg" };
+const sig = { store: "SportIsGoodES", title: "Camiseta Primera Equipación", imageUrl: "https://cdn.blazimg.com/catalog/product/7/8/784326-01.jpg" };
+const ebay = { store: "eBay", title: "Camiseta Primera Equipación", imageUrl: "https://i.ebayimg.com/x.jpg" };
+if (mainPhoto(fe, [fe, ebay, sig]) !== sig.imageUrl || mainPhoto(fe, [fe, ebay]) !== fe.imageUrl) throw new Error("espalda de Futbol Emotion");
+console.log("ok: espalda de Futbol Emotion");

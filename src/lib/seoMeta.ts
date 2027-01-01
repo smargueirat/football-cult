@@ -435,7 +435,7 @@ function bootCore(item: GearLike): string {
   let m = item.model.replace(/\s+-\s+[^-]+$/, ""); // " - Black/Red": el color va aparte
   // DeporteOutlet mete el sustantivo en medio: "adidas Predator Club FG/MG
   // Hombre Botas de fútbol ID1324".
-  m = m.replace(BOOT_NOUN, "").replace(/\s+(?:hombre|botas?\s+de\s+f[uú]tbol)\b/gi, "");
+  m = m.replace(BOOT_NOUN, "").replace(/\b(?:adult |football |futsal |soccer )*(?:boots|shoes)\b/gi, "").replace(/\s+(?:hombre|botas?\s+de\s+f[uú]tbol)\b/gi, "");
   if (brand) m = m.replace(new RegExp(`\\b${brand.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}\\b`, "gi"), " ");
   m = tame(m.replace(/\s+/g, " ").trim());
   if (item.groundType && !GROUND_IN_TEXT.test(m)) m = `${m} ${item.groundType}`;
@@ -458,7 +458,7 @@ function gearBase(section: GearSection, item: GearLike, locale: HubLocale): stri
     const raw = bootCore(item) || item.model;
     const core = item.groundType === "IC" ? raw.replace(/\s+IC$/, "") : raw;
     // "Predator Pro FG, fold-over tongue": los detalles van detrás del sustantivo.
-    const [head, ...details] = (bootTitle(core, locale, !item.groundType) ?? (locale === "es" ? core : core.replace(/^(?:premium )?para /, ""))).split(", ");
+    const [head, ...details] = (bootTitle(core, locale, true) ?? (locale === "es" ? core : core.replace(/^(?:premium )?para /, ""))).split(", ");
     const t = [(item.groundType === "IC" ? FUTSAL_TITLE : BOOT_TITLE)[locale](brand, head), ...details].join(", ");
     // Botas de niño (ageGroup "kids"): que el título lo diga, o chocan con
     // la de adulto del mismo modelo.

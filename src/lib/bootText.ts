@@ -53,8 +53,8 @@ const COLOUR: Record<string, Words> = {
   jaune: w("yellow", "amarelo", "jaune", "giallo"),
 };
 
-/** null = no había nada que traducir: vale el glosario de gearText.ts. */
-export function bootTitle(model: string, locale: HubLocale, withGround = true): string | null {
+/** null = no había nada que traducir: vale el glosario de gearText.ts. `bare`: sin tipo ni superficie, que el título SEO ya pone. */
+export function bootTitle(model: string, locale: HubLocale, bare = false): string | null {
   if (locale === "es") return null;
   let rest = model.normalize("NFC");
   const take = (table: [RegExp, Words][], all = false) => {
@@ -70,8 +70,9 @@ export function bootTitle(model: string, locale: HubLocale, withGround = true): 
   const ground = take(GROUND, true);
   const details = take(DETAILS, true);
   const [who] = take(WHO);
-  const [noun] = take(NOUNS);
+  let [noun] = take(NOUNS);
   if (!noun && !who && !ground.length && !details.length && rest.replace(DROP, "") === rest) return null;
+  if (bare) noun = "";
   rest = rest
     .replace(DROP, " ")
     .replace(/(?<!\p{L})(?:premium )?para (?=["«\p{Lu}])/gu, "")
@@ -86,7 +87,7 @@ export function bootTitle(model: string, locale: HubLocale, withGround = true): 
   // En inglés "Kids' football boots X"; en el resto "Chuteiras infantil X" ->
   // detrás del tipo. Sin tipo en el título, detrás del modelo.
   const lower = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
-  const head = noun && who ? (locale === "en" ? `${who} ${lower(noun)}` : `${noun} ${who}`) : (noun ?? "");
+  const head = noun && who ? (locale === "en" ? `${who} ${lower(noun)}` : `${noun} ${who}`) : (noun || "");
   const tail = !noun && who ? (locale === "en" ? `(${who.replace(/'s?$/, "").toLowerCase()})` : `(${who})`) : "";
-  return [[head, rest, tail].filter(Boolean).join(" "), ...details, withGround ? ground.join(" / ") : ""].filter(Boolean).join(", ");
+  return [[head, rest, tail].filter(Boolean).join(" "), ...details, bare ? "" : ground.join(" / ")].filter(Boolean).join(", ");
 }
