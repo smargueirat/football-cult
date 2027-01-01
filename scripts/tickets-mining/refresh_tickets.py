@@ -87,7 +87,7 @@ def build_entries(mined):
     entries = []
     seen_ids = set()
     for d in mined:
-        base = slugify(f"{d['event']}-{d['date']}")
+        base = slugify(f"{d.get('id_event') or d['event']}-{d['date']}")
         sid = base
         i = 2
         while sid in seen_ids:

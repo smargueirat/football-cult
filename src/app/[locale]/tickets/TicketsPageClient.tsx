@@ -1,5 +1,6 @@
 "use client";
 
+import { countText } from "@/lib/i18n/count";
 import { useEffect, useMemo, useState } from "react";
 import BackToCatalogLink from "@/components/BackToCatalogLink";
 import type { TicketProduct } from "@/data/tickets";
@@ -194,7 +195,7 @@ export default function TicketsPageClient({
         </div>
       </div>
 
-      <p className="mt-4 text-xs text-[#675c44]">{t.search.resultsCountAll.replace("{n}", String(loaded ? filtered.length : seed.poolSize))}</p>
+      <p className="mt-4 text-xs text-[#675c44]">{countText(t.search.resultsCountAll, loaded ? filtered.length : seed.poolSize)}</p>
 
       <div className="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-5">
         {filtered.slice(0, visible).map((ticket, i) => (

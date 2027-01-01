@@ -62,9 +62,12 @@ export function hasWatermarkedPhotos(store: string): boolean {
 
 type PhotoOffer = { store: string; title?: string; imageUrl?: string; inStock?: boolean };
 
-// Solo nombres de archivo que lo dicen seguro (adidas y sus revendedores): el resto queda en el medio.
-const PRODUCT_ONLY = /front_center_view|_01_laydown/i;
-const ON_MODEL = /_21_model|on_model/i;
+// Solo nombres de archivo que lo dicen seguro: el resto queda en el medio. La "-1" de
+// Foot-Store / Sport is Good (blazimg) es siempre de frente y casi siempre la prenda sola; la
+// "-00-S-M" de Forum Sport siempre va con modelo (mirado en 60 fotos, 2027-01-01: la tercera
+// del City 26/27 abría con las espaldas de Futbol Emotion).
+const PRODUCT_ONLY = /front_center_view|_01_laydown|blazimg\.com.+[-_]1\.(?:webp|jpe?g|png)/i;
+const ON_MODEL = /_21_model|on_model|medias-\d+-00-S-M/i;
 const photoRank = (url?: string) => (url && PRODUCT_ONLY.test(url) ? 0 : url && ON_MODEL.test(url) ? 2 : 1);
 
 /** Ofertas con foto, la de `preferred` primero y las de tiendas con marca de agua al final.

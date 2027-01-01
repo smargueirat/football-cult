@@ -166,7 +166,7 @@ const SECTION_WORDS: Record<string, string> = {
 export const gearHay = (i: { brand: string; model: string; type?: string; codes?: string }, shown: string, section = "") =>
   cached(i, () => `${i.brand} ${i.model} ${shown} ${GEAR_WORDS[i.type ?? ""] ?? ""} ${SECTION_WORDS[section] ?? ""} ${FILLER}`);
 export const ticketHay = (t: { event: string; competition: string; venue: string; city?: string }) =>
-  cached(t, () => `${t.event} ${t.competition} ${t.venue} ${t.city ?? ""} entradas tickets ingressos bilhetes billets biglietti biglietto ${FILLER}`);
+  cached(t, () => `${t.event} ${t.competition} ${t.venue} ${t.city ?? ""} fc entradas tickets ingressos bilhetes billets biglietti biglietto ${FILLER}`);
 
 const SECTIONS = [
   { path: "/guantes", key: "guantes", re: /^(guantes?|gloves?|luvas?|gants?|guanti)$/ },

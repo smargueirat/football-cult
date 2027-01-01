@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
+import { permanentRedirect } from "next/navigation";
 import TicketHub, { ticketHubMetadata } from "@/components/hubs/TicketHub";
 import { asLocale } from "@/lib/hubPages";
+import { ticketTeamSlug } from "@/lib/ticketHubs";
 
 // ISR sin prerender (mismo criterio que el resto de los hubs).
 export const revalidate = 86400;
@@ -17,5 +19,7 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 
 export default async function Page({ params }: P) {
   const { locale, team } = await params;
+  const slug = ticketTeamSlug(team);
+  if (slug && slug !== team) permanentRedirect(`/${asLocale(locale)}/tickets/equipo/${slug}`);
   return <TicketHub spec={{ team }} locale={asLocale(locale)} />;
 }

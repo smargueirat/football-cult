@@ -5,7 +5,7 @@ import { countryTeams, leagueTeams, teamItems, teamKeysWithItems, teamName } fro
 import { getAgeGroup, kitTypeName, seasonSortValue, servesEurope, teamCategory } from "@/lib/productMeta";
 import { countDistinctRetailers } from "@/lib/retailerFamily";
 import { mainPhoto } from "@/lib/officialStores";
-import { localizeGearModel } from "@/lib/gearText";
+import { shownModel } from "@/lib/gearText";
 import { HUB } from "@/lib/hubStrings";
 import type { TypeaheadEntry } from "@/lib/search/typeahead";
 import { TEAM_SEARCH_ALIASES } from "@/lib/search/words";
@@ -88,7 +88,7 @@ export function searchIndex(locale: HubLocale): TypeaheadEntry[] {
   const boots: TypeaheadEntry[] = bootProducts
     .filter((b) => b.offers.length && countDistinctRetailers(b.offers) >= 2 && b.offers.some((o) => servesEurope(o.store)))
     .sort((a, b) => countDistinctRetailers(b.offers) - countDistinctRetailers(a.offers))
-    .map((b) => ({ g: "p", n: localizeGearModel(b.model, b.brand, locale), h: `/botas/${b.id}`, i: mainPhoto(undefined, b.offers) }));
+    .map((b) => ({ g: "p", n: shownModel(b, true, locale), h: `/botas/${b.id}`, i: mainPhoto(undefined, b.offers) }));
 
   // Un producto por nombre: los colorways de una misma bota (y las versiones
   // de una misma camiseta) se llaman igual y en la lista serían filas

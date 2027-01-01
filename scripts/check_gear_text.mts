@@ -52,3 +52,18 @@ assert.strictEqual(
   "Reversible mesh gilet Precision - Pink",
 );
 console.log("OK: encadenado de modificadores");
+
+// Botas fuera de /es (src/lib/bootText.ts): nada en castellano, el modelo intacto.
+const boots: [string, "en" | "pt" | "fr" | "it", string | null][] = [
+  ["Bota de fútbol con lengüeta plegable PREDATOR CLUB césped natural seco / multisuperficie", "en", "Football boots PREDATOR CLUB, fold-over tongue, firm ground / multi-ground"],
+  ["Bota de fútbol F50 Hyperfast Elite Y-3 para césped natural seco para niños", "en", "Kids' football boots F50 Hyperfast Elite Y-3, firm ground"],
+  ["Bota de fútbol F50 SPARKFUSION PRO de media caña para césped natural seco o artificial para mujer", "fr", "Chaussures de football femme F50 SPARKFUSION PRO, tige mi-haute, terrain sec / terrain synthétique"],
+  ["adidas adiPure Elite FG Niño", "en", "adidas adiPure Elite FG (kids)"],
+  ["adidas adiPure Elite FG Niño", "it", "adidas adiPure Elite FG (bambino)"],
+  ["Zapatilla de fútbol Copa Gloro 2 moqueta", "pt", "Chuteiras Copa Gloro 2, society"],
+  ["Nike Mercurial Vapor 17 Elite FG", "en", null],
+  ["Joma Top Sala 2601 IC", "en", null],
+];
+const { bootTitle } = await import("../src/lib/bootText");
+for (const [model, locale, want] of boots) assert.strictEqual(bootTitle(model, locale), want, `[${locale}] ${model}`);
+console.log(`OK: ${boots.length} botas`);

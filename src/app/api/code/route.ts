@@ -7,7 +7,7 @@ import { apparelProducts } from "@/data/apparel";
 import { trainingProducts } from "@/data/training";
 import type { HubLocale } from "@/data/teamMeta";
 import { asLocale } from "@/lib/hubPages";
-import { localizeGearModel } from "@/lib/gearText";
+import { shownModel } from "@/lib/gearText";
 import { searchCodes } from "@/lib/offerGtin";
 import { hasWords, isCode, splitWords } from "@/lib/search/words";
 
@@ -22,7 +22,7 @@ function allRows(): Row[] {
   const row = (codes: string | undefined, h: string, name: Row["name"]): Row[] => (codes ? [{ hay: ` #${codes.replaceAll(" ", " #")}`, h, name }] : []);
   return (rows ??= [
     ...products.flatMap((p) => row(searchCodes(p), `/camiseta/${p.id}`, () => (bestOffer(p) ?? p.offers[0])?.title ?? p.id)),
-    ...Object.entries(GEAR).flatMap(([path, items]) => items.flatMap((p) => row(searchCodes(p), `/${path}/${p.id}`, (l) => localizeGearModel(p.model, p.brand, l)))),
+    ...Object.entries(GEAR).flatMap(([path, items]) => items.flatMap((p) => row(searchCodes(p), `/${path}/${p.id}`, (l) => shownModel(p, path === "botas", l)))),
   ]);
 }
 

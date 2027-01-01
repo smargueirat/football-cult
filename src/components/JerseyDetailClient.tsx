@@ -600,8 +600,8 @@ export default function JerseyDetailClient({
   }
 
   return (
-    <div className="mx-auto w-full max-w-6xl flex-1 px-6 py-10 pb-28 lg:pb-10">
-      <BackToCatalogLink className="mb-6 inline-flex items-center gap-1.5 text-sm text-[#5b5b57] transition-colors hover:text-[#1a1a1a]" />
+    <div className="mx-auto w-full max-w-6xl flex-1 px-6 pt-4 pb-8 lg:py-10">
+      <BackToCatalogLink className="mb-4 lg:mb-6 inline-flex items-center gap-1.5 text-sm text-[#5b5b57] transition-colors hover:text-[#1a1a1a]" />
 
       <div className="grid grid-cols-1 gap-10 lg:grid-cols-2">
         {/* Left: showcase */}

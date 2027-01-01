@@ -6132,6 +6132,8 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   "astonvilla-retro-2018-third": "astonvilla-retro-201819-third",
   "pumasunam-away-202526": "pumasunam-third-202526",
   "finlandia-away-2026": "finlandia-away-2025",
+  // 2027-01-01: "1902-2002 centenary" se leyó como temporada 1902.
+  "norwich-retro-190202-away": "norwich-retro-200203-away",
 };
 // Resolves an id through the alias map (one hop -- every alias points at a
 // real current id, never at another alias, so this never needs to loop).

@@ -7,11 +7,9 @@ import NoCommissionTag from "@/components/NoCommissionTag";
 // la tienda y el total, así que el botón dice adónde va y cuánto cuesta.
 //
 // Sin saltos de layout: la barra es position:fixed (no ocupa lugar en el
-// flujo) y se renderiza ya en el HTML del servidor; el padding que le
-// reserva espacio al contenido lo pone la página con una clase estática
-// (pb-28), no se mide ni se calcula en el cliente.
+// flujo) y se renderiza ya en el HTML del servidor.
 //
-// No tapa contenido: la página reserva ese padding, y cuando el footer
+// No tapa contenido: siempre se puede seguir bajando, y cuando el footer
 // entra en pantalla la barra se desliza hacia abajo (solo transform, que
 // no dispara layout) para no quedar encima de los links legales.
 export default function StickyBestOfferBar({

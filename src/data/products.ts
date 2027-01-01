@@ -46898,9 +46898,9 @@ const productsData = [
     ],
   },
 {
-    id: "norwich-retro-190202-away",
+    id: "norwich-retro-200203-away",
     teamKey: "norwich",
-    season: "1902/02",
+    season: "2002/03",
     typeKey: "retro",
     colorHex: "#FFF200",
     colorHexSecondary: "#00A650",

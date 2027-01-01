@@ -357,6 +357,10 @@ def gamas(t):
     return {"pro" if w == "profesional" else w for w in re.findall(r"[a-z]+", t.lower())} & GAMAS
 
 
+def is_kids(it):
+    return bool(re.search(r"niñ|infantil|\bjunior\b|\bjr\b|bebé|-ninos", f"{it['name']} {it.get('url', '')}", re.I))
+
+
 def attach_gear(src, mpn_of, items, label, size_fn, store="Futbolmania", verbose=False):
     """Una oferta de la tienda por ficha, por código de fabricante. Foto: la
     de la propia ficha (tienda con feed aprobado), nunca la de la tienda."""
@@ -374,6 +378,10 @@ def attach_gear(src, mpn_of, items, label, size_fn, store="Futbolmania", verbose
         idx = fichas.get(code, set())
         if not idx:
             continue
+        if len(idx) > 1:
+            # Foot-Store vende el mismo código como adulto y como niño (dos fichas): va a la de su público.
+            kids = is_kids(it)
+            idx = {i for i in idx if ('ageGroup: "kids"' in src[slice(*spans[i])]) == kids}
         if len(idx) != 1:
             stats[st + "código en varias fichas"] += 1
             continue

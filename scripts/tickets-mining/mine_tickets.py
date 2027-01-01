@@ -189,7 +189,21 @@ def strip_accents(s):
     return "".join(c for c in unicodedata.normalize("NFKD", s) if not unicodedata.combining(c))
 
 
+# El mismo club con y sin siglas según la competición ("Liverpool FC" en la
+# Champions, "Liverpool" en la FA Cup): dos clubes en el filtro y dos hubs. Lista
+# a mano a propósito: quitar siglas a ciegas une "FC Andorra" con la selección.
+TEAM_ALIASES = {"Liverpool FC": "Liverpool", "Wrexham FC": "Wrexham", "AFC Bournemouth": "Bournemouth",
+                "Hearts FC": "Hearts", "AFC Ajax": "Ajax"}
+
+
+def alias_teams(event):
+    return " vs ".join(TEAM_ALIASES.get(t.strip(), t.strip()) for t in event.split(" vs "))
+
+
 def canonicalize_teams(merged):
+    for d in merged.values():
+        d["id_event"] = d["event"]  # la URL no cambia al unir nombres
+        d["event"] = alias_teams(d["event"])
     counts = {}
     for d in merged.values():
         for team in d["event"].split(" vs "):
@@ -242,7 +256,7 @@ GIGSBERG_DESC_RE = re.compile(r"Venue:\s*(.+?),\s*Date:\s*(\d{4}-\d{2}-\d{2}),\s
 
 
 def event_key(event, event_date):
-    s = strip_accents(event).lower()
+    s = strip_accents(alias_teams(event)).lower()
     return (" ".join(re.sub(r"[^a-z0-9 ]", " ", s).split()), event_date)
 
 

@@ -225,7 +225,7 @@ export default function GearDetailClient({
     : null;
 
   return (
-    <div className="mx-auto w-full max-w-6xl px-3 pt-8 pb-28 sm:px-6 sm:pb-8">
+    <div className="mx-auto w-full max-w-6xl px-3 pt-4 pb-8 sm:px-6 sm:pt-8">
       <BackToCatalogLink fallbackHref={`/${basePath}`} />
       <div className="grid grid-cols-1 gap-8 sm:grid-cols-[3fr_2fr]">
         <div>

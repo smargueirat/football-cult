@@ -5,7 +5,7 @@ import { ticketSeller, ticketOfferTotalInEUR } from "@/lib/offerMoney";
 import { buildAlternates, isLocale, DEFAULT_LOCALE } from "@/lib/i18n/locales";
 import { OG_LOCALE, SITE_URL, ldImage, ogImages, ticketDescription, ticketTitle } from "@/lib/seoMeta";
 import { ticketRelated, ticketTrail } from "@/lib/detailLinks";
-import { ticketTeamFacets } from "@/lib/ticketHubs";
+import { ticketTeamSlug } from "@/lib/ticketHubs";
 import { DetailCrumbs, RelatedLinks } from "@/components/DetailNav";
 import TicketDetailPageClient from "./TicketDetailPageClient";
 
@@ -70,7 +70,7 @@ export default async function TicketDetailPage({
     // o un enlace viejo ve los próximos partidos del equipo, no un 404. Si el
     // id no tiene forma de partido (o ningún equipo tiene hub), sigue el 404.
     const m = id.match(/^(.+?)-vs-(.+?)-\d{4}-\d{2}-\d{2}$/);
-    const hub = m && ticketTeamFacets().find((f) => f.slug === m[1] || f.slug === m[2])?.slug;
+    const hub = m && (ticketTeamSlug(m[1]) ?? ticketTeamSlug(m[2]));
     if (hub) redirect(`/${locale}/tickets/equipo/${hub}`);
     notFound();
   }

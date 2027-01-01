@@ -61,6 +61,10 @@ function ticketFacets(key: (t: TicketProduct) => string[]) {
 let teamFacetCache: ReturnType<typeof ticketFacets> | null = null;
 let compFacetCache: ReturnType<typeof ticketFacets> | null = null;
 export const ticketTeamFacets = () => (teamFacetCache ??= ticketFacets((t) => ticketTeams(t.event)));
+/** Slug del hub de un equipo, también con las siglas de una URL vieja
+ *  ("liverpool-fc" -> "liverpool", unidos el 2027-01-01). */
+export const ticketTeamSlug = (slug: string) =>
+  [slug, slug.replace(/^afc-|-fc$/, "")].find((s) => ticketTeamFacets().some((f) => f.slug === s));
 export const ticketCompetitionFacets = () => (compFacetCache ??= ticketFacets((t) => [t.competition]));
 
 export const byDate = (a: TicketProduct, b: TicketProduct) => `${a.date}T${a.time}`.localeCompare(`${b.date}T${b.time}`);

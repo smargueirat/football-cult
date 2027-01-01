@@ -28,6 +28,7 @@ import { useCatalogPool } from "@/lib/useCatalogPool";
 import { bootOfferTotalInEUR } from "@/lib/offerMoney";
 import { offerShipsTo, offersForCountry, shipsAnywhere } from "@/lib/productMeta";
 import BootCard from "./BootCard";
+import { countText } from "@/lib/i18n/count";
 import { offersWithSize } from "@/lib/sizeScope";
 import { byMoreRetailers } from "@/lib/retailerFamily";
 import { orderBoots, orderJerseys, weekRank } from "@/lib/weeklyOrder";
@@ -895,12 +896,12 @@ export default function SearchExplorer({
       ) : (
         <>
           <p className="min-h-4 text-xs text-[#675c44]">
-            {countKnown && (effectiveSection === "boots"
+            {countKnown && countText(effectiveSection === "boots"
               ? t.search.resultsCountBoots
               : effectiveSection === "all"
                 ? t.search.resultsCountAll
-                : t.search.resultsCount
-            ).replace("{n}", String(totalCount))}
+                : t.search.resultsCount,
+              totalCount)}
           </p>
           <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-5 lg:grid-cols-4 2xl:grid-cols-6">
             {visibleItems.map((item, i) => (

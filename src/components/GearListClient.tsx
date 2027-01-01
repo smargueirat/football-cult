@@ -1,5 +1,6 @@
 "use client";
 
+import { countText } from "@/lib/i18n/count";
 import { useEffect, useMemo, useState } from "react";
 import BackToCatalogLink from "./BackToCatalogLink";
 import CodeHits from "./CodeHits";
@@ -236,7 +237,7 @@ export default function GearListClient({
       )}
 
       {/* Con filtros puestos y el listado a medio bajar el número no vale: "3 artículos" donde hay 825. */}
-      {filtered.length > 0 && <p className="mt-4 min-h-4 text-xs text-[#675c44]">{(!pending || (!query.trim() && !activeFilterCount)) && t.search.resultsCountAll.replace("{n}", String(pending ? total : filtered.length))}</p>}
+      {filtered.length > 0 && <p className="mt-4 min-h-4 text-xs text-[#675c44]">{(!pending || (!query.trim() && !activeFilterCount)) && countText(t.search.resultsCountAll, pending ? total : filtered.length)}</p>}
 
       <div className="mt-2 grid grid-cols-2 gap-3 sm:grid-cols-3 sm:gap-4 lg:grid-cols-4 xl:grid-cols-5">
         {filtered.slice(0, visible).map((item, i) => (
