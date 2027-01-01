@@ -5,7 +5,7 @@ import { asLocale, breadcrumbLd, hubMetadata } from "@/lib/hubPages";
 import { priceDrops } from "@/lib/seasonHubs";
 import { sectionDrops } from "@/lib/offersFeed";
 import { translations } from "@/lib/i18n/translations";
-import { localizeGearModel } from "@/lib/gearText";
+import { shownModel } from "@/lib/gearText";
 import { offerTotalInEUR, type OfferCurrencyCode } from "@/lib/offerMoney";
 import { Crumbs, HubHeader, JerseyGrid, JsonLd, Section } from "@/components/hubs/HubParts";
 import DealCard from "@/components/hubs/DealCard";
@@ -139,7 +139,7 @@ export default async function Offers({ params }: P) {
                 <DealCard
                   key={x.id}
                   href={`/${locale}/${g.base}/${x.id}`}
-                  title={localizeGearModel(x.model, x.brand, locale)}
+                  title={shownModel(x, false, locale)}
                   image={o.imageUrl ?? ""}
                   price={o.price + (o.shipping ?? 0)}
                   currency={o.currency}

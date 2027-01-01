@@ -67,7 +67,8 @@ type PhotoOffer = { store: string; title?: string; imageUrl?: string; inStock?: 
 // "-00-S-M" de Forum Sport siempre va con modelo (mirado en 60 fotos, 2027-01-01: la tercera
 // del City 26/27 abría con las espaldas de Futbol Emotion).
 const PRODUCT_ONLY = /front_center_view|_01_laydown|blazimg\.com.+[-_]1\.(?:webp|jpe?g|png)/i;
-const ON_MODEL = /_21_model|on_model|medias-\d+-00-S-M/i;
+// Futbol Emotion alterna frente y espalda en la "-1.jpg" (City y Real Madrid 26/27 abrían de espaldas): detrás de las demás.
+const ON_MODEL = /_21_model|on_model|medias-\d+-00-S-M|futbolemotion\.com/i;
 const photoRank = (url?: string) => (url && PRODUCT_ONLY.test(url) ? 0 : url && ON_MODEL.test(url) ? 2 : 1);
 
 /** Ofertas con foto, la de `preferred` primero y las de tiendas con marca de agua al final.

@@ -40,7 +40,7 @@ const MULTI = w("multi-ground", "multissuperfície", "multi-surfaces", "multisup
 const GROUND: [RegExp, Words][] = [
   [re("(?:de |para )?(?:c[eé]sped|pasto) natural h[uú]medo|(?:para )?terreno blando"), SOFT],
   [re("(?:de |para )?c[eé]sped (?:natural )?seco|(?:para )?(?:terreno )?firme"), HARD],
-  [re("(?:de |para )?(?:c[eé]sped|pasto|terreno|cancha|piso|superficie) (?:artificial|sint[eé]tic[oa])(?: de 2\\.ª y 3\\.ª generación)?|artificial"), FAKE],
+  [re("(?:de |para )?(?:c[eé]sped|pasto|terreno|cancha|piso|superficie) (?:artificial|sint[eé]tic[oa])(?: de 2\\.ª y 3\\.ª generación)?|artificial(?! grass)"), FAKE],
   [re("(?:de |para )?(?:multisuperficies?|multi-?terreno|multisuelo|vers[aá]til)"), MULTI],
   [re("(?:de |para )?moqueta"), w("turf", "society", "turf", "turf")],
   [re("(?:de |para )?c[eé]sped(?: natural)?"), w("grass", "grama", "herbe", "erba")],
@@ -54,7 +54,7 @@ const COLOUR: Record<string, Words> = {
 };
 
 /** null = no había nada que traducir: vale el glosario de gearText.ts. */
-export function bootTitle(model: string, locale: HubLocale): string | null {
+export function bootTitle(model: string, locale: HubLocale, withGround = true): string | null {
   if (locale === "es") return null;
   let rest = model.normalize("NFC");
   const take = (table: [RegExp, Words][], all = false) => {
@@ -71,14 +71,16 @@ export function bootTitle(model: string, locale: HubLocale): string | null {
   const details = take(DETAILS, true);
   const [who] = take(WHO);
   const [noun] = take(NOUNS);
-  if (!noun && !who && !ground.length && !details.length) return null;
+  if (!noun && !who && !ground.length && !details.length && rest.replace(DROP, "") === rest) return null;
   rest = rest
     .replace(DROP, " ")
+    .replace(/(?<!\p{L})(?:premium )?para (?=["«\p{Lu}])/gu, "")
     .replace(re("noir|jaune"), (c) => COLOUR[c.toLowerCase()][locale])
     .replace(/\(\s*\)/g, " ")
     .replace(/\s+/g, " ")
     // Conectores y barras que quedaron colgando al sacar la superficie. La "Y" de "Y-3" se queda.
     .replace(/(?:\s*(?:\/|-|,|\s(?:y|o|de|para|con)))+(?=\s*$)/giu, "")
+    .replace(/ \/ (?=\S+$)/, " ")
     .replace(/^\s*(?:de|para|con)\s/i, "")
     .trim();
   // En inglés "Kids' football boots X"; en el resto "Chuteiras infantil X" ->
@@ -86,5 +88,5 @@ export function bootTitle(model: string, locale: HubLocale): string | null {
   const lower = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
   const head = noun && who ? (locale === "en" ? `${who} ${lower(noun)}` : `${noun} ${who}`) : (noun ?? "");
   const tail = !noun && who ? (locale === "en" ? `(${who.replace(/'s?$/, "").toLowerCase()})` : `(${who})`) : "";
-  return [[head, rest, tail].filter(Boolean).join(" "), ...details, ground.join(" / ")].filter(Boolean).join(", ");
+  return [[head, rest, tail].filter(Boolean).join(" "), ...details, withGround ? ground.join(" / ") : ""].filter(Boolean).join(", ");
 }

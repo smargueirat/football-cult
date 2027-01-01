@@ -12,6 +12,7 @@ import { brandNames, isClassicKit, isVintageRetro, kitOf, offerShipsTo, typeName
 import { formatOfferMoney, offerTotalInEUR, type OfferCurrencyCode } from "@/lib/offerMoney";
 import { countDistinctRetailers, storeDisplayName } from "@/lib/retailerFamily";
 import { localizeGearModel, localizeGearColour } from "@/lib/gearText";
+import { bootTitle } from "@/lib/bootText";
 import { gearCode, gearMpn, productCode } from "@/lib/offerGtin";
 export { gearMpn };
 import { archive, lastChangeDate } from "@/lib/priceArchive";
@@ -449,14 +450,16 @@ const FUTSAL_TITLE: Record<HubLocale, (b: string, m: string) => string> = {
   fr: (b, m) => `Chaussures de futsal ${b} ${m}`,
   it: (b, m) => `Scarpe da calcetto ${b} ${m}`,
 };
-const KIDS_IN_TEXT = /\b(niñ[oa]s?|kids?|junior|jr|enfants?|bambin[oi]|infantil|criança)\b/i;
+const KIDS_IN_TEXT = /(?<!\p{L})(niñ[oa]s?|kids?|junior|jr|enfants?|bambin[oi]|infantil|criança|baby|neonato|bebés?|bebê|bébé)(?![\p{L}])/iu;
 
 function gearBase(section: GearSection, item: GearLike, locale: HubLocale): string {
   const brand = brandLabel(item.brand);
   if (section === "botas") {
     const raw = bootCore(item) || item.model;
     const core = item.groundType === "IC" ? raw.replace(/\s+IC$/, "") : raw;
-    const t = (item.groundType === "IC" ? FUTSAL_TITLE : BOOT_TITLE)[locale](brand, core);
+    // "Predator Pro FG, fold-over tongue": los detalles van detrás del sustantivo.
+    const [head, ...details] = (bootTitle(core, locale, !item.groundType) ?? (locale === "es" ? core : core.replace(/^(?:premium )?para /, ""))).split(", ");
+    const t = [(item.groundType === "IC" ? FUTSAL_TITLE : BOOT_TITLE)[locale](brand, head), ...details].join(", ");
     // Botas de niño (ageGroup "kids"): que el título lo diga, o chocan con
     // la de adulto del mismo modelo.
     return item.ageGroup === "kids" && !KIDS_IN_TEXT.test(t) ? `${t} ${AGE[locale].kids}` : t;
