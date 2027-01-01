@@ -30570,6 +30570,7 @@ const productsData = [
       { store: "SportIsGoodFR", price: 78.4, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F783552-01-maillot-domicile-egypte-coupe-du-monde-2026-red-intense-red", title: "Maillot Domicile Égypte Coupe du Monde 2026", inStock: false, sizes: ["M"], imageUrl: "https://cdn.blazimg.com/1800/product/p/u/puma-783552-01-red-intense-red-69babca67dac6-1.webp" },
       { store: "Pro:Direct Soccer", price: 85.0, shipping: 4.99, currency: "GBP", url: "https://www.prodirectsport.com/products/puma-egypt-2026-home-shirt-puma-red-intense-red-mens-replica-1048266", title: "Puma Egypt 2026 Home Shirt", inStock: false, sizes: ["M"], imageUrl: "https://cdn.shopify.com/s/files/1/0695/5689/5834/files/1048266_list.jpg?v=1796098663" },
       { store: "Futbolmania", price: 98.99, shipping: 5.99, currency: "EUR", url: "https://www.futbolmania.com/es/783552-01", title: "Camiseta Puma Egipto 26", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"] },
+      { store: "Subside Sports", price: 99.95, shipping: 10.0, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=47346972943&a=3013769&m=130968", title: "Puma Egypt Home Shirt 2026", inStock: true, sizes: ["S", "M", "L", "XL", "XXL"], imageUrl: "https://media.e-subsidesports.com/feeds/images/product/hd/1000/EgyptHSS2627_a.jpg?height=8000" },
     ],
   },
 {
@@ -101010,6 +101011,47 @@ const productsData = [
     brand: "nike",
     offers: [
       { store: "Futbol Emotion", price: 39.99, shipping: 4.99, currency: "EUR", url: "https://tc.tradetracker.net/?c=35939&m=2066871&a=514692&r=&u=https%3A%2F%2Fwww.futbolemotion.com%2Fes%2Fcomprar%2Fcamiseta%2Fnike%2Frcd-mallorca-primera-equipacion-2025-2026-nino-university-red-black-white", title: "Camiseta Nike RCD Mallorca Primera Equipación 2025-2026 Niño", inStock: true, sizes: ["M", "L"], imageUrl: "https://www.futbolemotion.com/imagesarticulos/264323/750/camiseta-nike-rcd-mallorca-primera-equipacion-2025-2026-nino-university-red-black-white-1.jpg" },
+    ],
+  },
+{
+    id: "guingamp-away-202526",
+    teamKey: "guingamp",
+    season: "2025/26",
+    typeKey: "away",
+    colorHex: "#E4002B",
+    colorHexSecondary: "#000000",
+    jerseyPattern: "solid",
+    offers: [
+      { store: "FootStoreES", price: 80.09, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=47343732754&a=3013769&m=65912", title: "Maillot Exterior EA Guingamp Neo 2026", inStock: true, sizes: ["S", "XXL"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fk%2Fa%2Fkappa-35275bw-a09-white-black-red-6b29b39eddb6c-1.webp&feedId=89032&k=a1e9a1bd7e02bbb5f47253d2ef577ebc58eaabd3" },
+      { store: "FootStoreFR", price: 79.59, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2F35275bw-a09-maillot-exterieur-ea-guingamp-neo-2026-white-black-red", title: "Maillot Extérieur EA Guingamp Neo 2026", inStock: true, sizes: ["S", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-35275bw-a09-white-black-red-6b29b39eddb6c-1.webp" },
+      { store: "SportIsGoodFR", price: 80.8, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=61919&awinaffid=3013769&ued=https%3A%2F%2Fsportisgood.fr%2F35275bw-a09-maillot-exterieur-ea-guingamp-neo-2026-white-black-red", title: "Maillot Extérieur EA Guingamp Neo 2026", inStock: true, sizes: ["S", "XXL"], imageUrl: "https://cdn.blazimg.com/1800/product/k/a/kappa-35275bw-a09-white-black-red-6b29b39eddb6c-1.webp" },
+    ],
+  },
+  {
+    id: "barcelona-away-202627-kids",
+    teamKey: "barcelona",
+    season: "2026/27",
+    typeKey: "away",
+    colorHex: "#004D98",
+    colorHexSecondary: "#A50044",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    offers: [
+      { store: "FootStoreES", price: 111.81, shipping: 10.49, currency: "EUR", url: "https://www.awin1.com/pclick.php?p=45764484006&a=3013769&m=65912", title: "Camiseta Authentic Segunda Equipación Niño FC Barcelona 2026/27", inStock: true, sizes: ["12-13"], imageUrl: "https://images2.productserve.com/?w=200&h=200&bg=white&trim=5&t=letterbox&url=ssl%3Acdn.blazimg.com%2F1800%2Fproduct%2Fn%2Fi%2Fnike-ii1852-505-field-purple-field-purple-metallic-gold-6a45a0ac75fbd-1.webp&feedId=89032&k=0e0a71b61e82f83aef6e71b2f7c182d9cb6ba3a8" },
+      { store: "FootStoreFR", price: 111.38, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fii1852-505-maillot-exterieur-authentique-enfant-fc-barcelone-2026-27-field-purple-field-purple-metallic-gold", title: "Maillot Extérieur Authentique enfant FC Barcelone 2026/27", inStock: true, sizes: ["12-13"], imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-ii1852-505-field-purple-field-purple-metallic-gold-6a45a0ac75fbd-1.webp" },
+    ],
+  },
+  {
+    id: "barcelona-goalkeeper-away-202627-kids",
+    teamKey: "barcelona",
+    season: "2026/27",
+    typeKey: "goalkeeper",
+    colorHex: "#004D98",
+    colorHexSecondary: "#A50044",
+    jerseyPattern: "solid",
+    ageGroup: "kids",
+    offers: [
+      { store: "FootStoreFR", price: 89.0, shipping: 7.99, currency: "EUR", url: "https://www.awin1.com/cread.php?awinmid=55619&awinaffid=3013769&ued=https%3A%2F%2Ffoot-store.fr%2Fio8337-013-maillot-de-gardien-enfant-fc-barcelone-2026-27-wolf-grey-wolf-grey-black-black", title: "Maillot de gardien enfant FC Barcelone 2026/27", inStock: true, sizes: ["13-15"], imageUrl: "https://cdn.blazimg.com/1800/product/n/i/nike-io8337-013-wolf-grey-wolf-grey-black-black-6a45a07055ab0-1.webp" },
     ],
   },
 ];
