@@ -22,11 +22,12 @@ from collections import defaultdict
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from extract import analyze_kids
 from pick import score
-from refresh_offers import num, size_of
+from refresh_offers import num, size_of, sort_sizes
 from split_picks import explicit_season
 
 MIN_SEASON = 2026  # subir cuando salgan las 27/28 (mayo-julio 2027)
 AGE_RE = re.compile(r"^\d{1,2}-\d{1,2}$")
+JUNIOR_RE = re.compile(r"^J(XS|S|M|L|XL)$", re.I)  # Umbro UK
 NOT_THE_KIT_RE = re.compile(
     r"\bN&N\b|name\s*(?:&|and)\s*number|#\s?\d{1,2}\b|\bmessi\b|\bronaldo\b|aquecimento|calentamiento|"
     r"warm[\s-]?up|\bpolo\b|manga\s+(?:larga|comprida)|manches\s+longues|[ée]chauffement|long\s*sleeve|\bL/?S\b", re.I)
@@ -54,7 +55,8 @@ def from_google(feed):
     for r in csv.DictReader(open(feed, encoding="utf-8-sig", errors="replace")):
         if r["availability"].strip().lower() in ("in_stock", "in stock") and KIDS_TITLE_RE.search(r["title"]):
             ship = re.search(r"([\d.]+)\s*[A-Z]{3}", r.get("shipping") or "")
-            w.writerow([r["title"], num(r["sale_price"]) or num(r["price"]), ship.group(1) if ship else "",
+            # "Short Sleeve Shirt" (Umbro) caía por el "short" de la lista de exclusión
+            w.writerow([re.sub(r"\bshort sleeve ", "", r["title"], flags=re.I), num(r["sale_price"]) or num(r["price"]), ship.group(1) if ship else "",
                         r["aw_deep_link"], r["image_link"], r["size"]])
     tmp.close()
     return tmp.name
@@ -84,14 +86,14 @@ def main(feed, out, size_col="Fashion:size", season=None):
         elif newest < MIN_SEASON:
             continue
         title = min((t for t in by_title if season_rank(t) == newest), key=score)
-        rows = [r for r in by_title[title] if AGE_RE.match(size_of(r.get(size_col)))]
+        rows = [r for r in by_title[title] if AGE_RE.match(size_of(r.get(size_col))) or JUNIOR_RE.match((r.get(size_col) or "").strip())]
         if not rows:
             continue
         ages = {size_of(r.get(size_col)) for r in rows}
         rep = min(rows, key=lambda r: num(r["search_price"]) or 1e9)
         res[f"{team}|{typ}"] = {
             "title": title, "price": num(rep["search_price"]), "shipping": num(rep.get("delivery_cost")) or 0.0,
-            "sizes": sorted(ages, key=lambda a: int(a.split("-")[0])), "link": rep["aw_deep_link"],
+            "sizes": sort_sizes(ages), "link": rep["aw_deep_link"],
             "image": rep["aw_image_url"], "n_variants": len(rows),
         }
     json.dump(res, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)

@@ -14,7 +14,6 @@ export const PRODUCT_ID_ALIASES: Record<string, string> = {
   // scripts/fixes/seo_redirects.py; redirigen a la ficha viva más parecida.
   "lazio-home-kids": "lazio-home-202627-kids",
   "leon-retro-199899-home": "leon-retro-201314-home",
-  "ipswichtown-away-202627": "ipswichtown-away-202526",
   "bologna-retro-2015-away": "bologna-retro-201314-away",
   "porto-retro-202324-away": "porto-retro-202425-away",
   "realmadrid-training-rosa-202526": "realmadrid-training-brown-202526",

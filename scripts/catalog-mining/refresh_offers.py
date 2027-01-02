@@ -155,6 +155,8 @@ def size_of(raw, title=""):
         n = int(m.group(1))
         n = n if n < 100 else {116: 6, 128: 8, 140: 10, 152: 12, 164: 14, 176: 16}.get(n, 0)
         return f"{n - 1}-{n}" if n in (6, 8, 10, 12, 14, 16) else ""
+    if re.match(r"^J(XS|S|M|L|XL)$", s):  # Umbro UK, niño: junior S/M/L/XL (su tabla de edades no está en el feed)
+        return s[1:]
     k = KIDS_RE.search(s)
     return f"{int(k.group(1))}-{int(k.group(2))}" if k else ""
 

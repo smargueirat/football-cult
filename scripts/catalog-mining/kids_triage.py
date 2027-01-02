@@ -23,8 +23,9 @@ from refresh import split_blocks
 STORES = {"FootStoreES": ("FOOTSTORE_ES", "custom_1"), "FootStoreFR": ("FOOTSTORE_FR", None),
           "SportIsGoodES": ("SPORTISGOOD_ES", "custom_1"), "SportIsGoodFR": ("SPORTISGOOD_FR", None),
           "ForumSport": ("FORUMSPORT_jerseys", None), "AdidasES": ("ADIDAS_ES", None), "AdidasPT": ("ADIDAS_PT", None),
-          "AdidasCL": ("ADIDAS_CL", None), "AdidasMX": ("ADIDAS_MX", None), "AdidasCO": ("ADIDAS_CO", None)}
-BRAND_CODE = re.compile(r"(?:adidas|nike|puma|kappa|macron|hummel|jordan|umbro|castore|mizuno|joma|errea|new-balance)"
+          "AdidasCL": ("ADIDAS_CL", None), "AdidasMX": ("ADIDAS_MX", None), "AdidasCO": ("ADIDAS_CO", None),
+          "Umbro UK": ("UMBRO_UK", None)}
+BRAND_CODE = re.compile(r"(?:adidas|nike|puma|kappa|macron|hummel|jordan|castore|mizuno|joma|errea|new-balance)"
                         r"[-_]([a-z0-9]+(?:-\d{2,4})?)(?=[-_.])")
 
 
