@@ -5686,3 +5686,17 @@ eBay rotation IT, ES, US, then FR, DE, GB (day-of-year 1 mod 3 = 1). No 429s, 20
 - eBay: 18 new fichas (Burnley home, Man City GK and Milan third GK 25/26, River pre-match 2026, 14 retro) and 47 offers. Removed from `acmilan-third-202526-kids`: a 24/25 third (Puma grey/mint). Dropped: FR +2.78 seller, an "England" GK that is the USA's, a Newcastle third that is Everton's, prints, long sleeves, same-photo cross-listings.
 - `ebay_gb_retro.py`: 6 inserted, 4 kept (a **used** Man City "6/10" and an Inter 08/09 remake with a yellow Pirelli went out). 177 rejected item ids blocklisted. 257 same-listing prices patched.
 - Tickets 1780 (4 new, 5 dropped). GTIN 32542 of 49671. Colours 13 new. Price drops 1924. Totals: 6989 -> 7010 fichas.
+
+## Daily pass (2027-01-02)
+
+eBay rotation ES, US, IT, then FR, DE, GB (day-of-year 2 mod 3 = 2). No 429s: ES 220/412 and IT 240/412 cycle 5, US 260/412 cycle 8, FR 220/412 and DE 200/412 cycle 2, GB 52/52 (cycle 24 finished). Pro:Direct skipped (files from 12-20) and Soicos too (no Chrome). Boots / gear not re-run (morning log OK).
+
+- **ForumSport ES was not refreshed**: the feed came with 28,886 and then 28,987 lines against 112,321, so the line guard kept the file of 01-01 on all three tries.
+- **Gap closed: Umbro UK kids' shirts had never been mined.** `kids_triage.py` now has Umbro UK, `refresh_offers.size_of` reads JS/JM/JL..., and `mine_kids_awin.py` no longer throws away "Short Sleeve Shirt" because of "short". 16 new kids' fichas (Ipswich, Rangers, West Ham, Bournemouth) and an offer on `rangers-home-kids`.
+- **Open: Umbro UK women's shirts (~15, UK 8-18)** are not in: no official number-to-letter size table could be verified (umbro.co.uk answers 403 to bots). Sheffield Wednesday 26/27 has no team key.
+- Other feeds: new `ipswichtown-away-202627`, `tigresuanl-third-202627-women` (KF9399), `boca-away-kids` (KB6250), `inglaterra-goalkeeper-kids`. Offers: Subside on Fiorentina and St. Pauli home 26/27, FootStore/Sport is Good ES and FR on `manutd-training-negro-kc4873-202627`.
+- eBay: 22 new fichas (Gladbach third and Wrexham third 26/27, Augsburg home 25/26, 19 retro), one of them (Villa 1990/92 away) then merged into its twin `astonvilla-retro-1990-away`. Titles like "2026 27" (US seller, "Non-Marking") are parsed as 2025/26: target the 26/27 ficha by hand.
+- `ebay_gb_retro.py`: 7 inserted, 5 kept (a Brazil 1998 remake and a long-sleeved custom Portugal 2010 went out). 232 rejected item ids blocklisted. 199 same-listing prices patched.
+- **/tmp is a tmpfs with a per-user quota and it filled up** ("Disk quota exceeded") right when Telegram was about to start; nothing had been sent (checked on the public channel page) and the re-run posted 10. `mine_kids_awin.py` was leaking ~140 MB of CSV a night and now deletes its temp file. Still there: old `tmp*.csv`, `/tmp/tsx-cache-1000` (1.9 GB) and another session's scratchpad (2.4 GB). Workaround: `TMPDIR=~/.cache/fc-tmp TSX_DISABLE_CACHE=1`.
+- The price archive grew by 33069 lines: ~16900 Awin offers moved exactly -3 % today (same swing as 12-27 / 12-28).
+- Tickets 1765 (4 new, 19 dropped). GTIN 32700 of 49998. Colours 35 new. Price drops 1624. Totals: 6977 -> 7018 fichas.

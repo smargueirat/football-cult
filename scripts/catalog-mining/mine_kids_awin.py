@@ -16,7 +16,7 @@ rango "9/10 ans") y se descartan estampados (N&N, "Messi", "#10") y camisetas de
 
 Uso: python3 mine_kids_awin.py <feed.csv> <salida.json> [columna_talla=Fashion:size] [--season=2025]
 """
-import csv, json, os, re, sys, tempfile
+import atexit, csv, json, os, re, sys, tempfile
 from collections import defaultdict
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -50,6 +50,7 @@ def from_google(feed):
     temporal con las columnas Awin que lee analyze_kids; solo filas en stock de niño (SIG FR pesa ~3 GB)."""
     csv.field_size_limit(10**9)
     tmp = tempfile.NamedTemporaryFile("w", suffix=".csv", delete=False, encoding="utf-8", newline="")
+    atexit.register(os.unlink, tmp.name)  # /tmp es tmpfs con cuota: se llenó el 2027-01-02
     w = csv.writer(tmp)
     w.writerow(["product_name", "search_price", "delivery_cost", "aw_deep_link", "aw_image_url", "size"])
     for r in csv.DictReader(open(feed, encoding="utf-8-sig", errors="replace")):
